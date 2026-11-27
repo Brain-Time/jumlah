@@ -20,7 +20,7 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "com.jumlah.jumlah"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 36
     // Hoehere Version als flutter.ndkVersion, da in_app_purchase_android und
     // sqflite_android Android NDK 27 voraussetzen (rueckwaertskompatibel).
     ndkVersion = "27.0.12077973"
@@ -52,7 +52,7 @@ android {
         // Die folgenden Werte entsprechen dem Flutter-Ziel (siehe pubspec.yaml,
         // versionCode = build number, versionName = Versionsnummer).
         minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
+        targetSdk = 36 // Play-Vorgabe: mindestens API 36
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
