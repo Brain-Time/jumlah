@@ -83,7 +83,7 @@ class _AnalysisWidgetState extends State<AnalysisWidget> {
             ),
             child: Text(
               entry.word,
-              style: AppTheme.arabicTextStyle(fontSize: 20),
+              style: AppTheme.arabicTextStyle(context, fontSize: 20),
             ),
           ),
           if (isHighlighted)

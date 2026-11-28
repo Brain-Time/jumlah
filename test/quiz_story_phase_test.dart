@@ -75,6 +75,8 @@ void main() {
           guard < 300) {
         guard++;
         final correct = container.read(quizProvider).currentQuestion!.correctAnswer;
+        await tester.ensureVisible(find.text(correct));
+        await tester.pump();
         await tester.tap(find.text(correct));
         await tester.pump();
         await tester.tap(find.text('Weiter'));
@@ -155,6 +157,8 @@ void main() {
         guard++;
         final correct =
             container.read(quizProvider).currentQuestion!.correctAnswer;
+        await tester.ensureVisible(find.text(correct));
+        await tester.pump();
         await tester.tap(find.text(correct));
         await tester.pump();
         await tester.tap(find.text('Weiter'));

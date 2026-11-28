@@ -121,7 +121,7 @@ class _LetterRow extends StatelessWidget {
               textDirection: TextDirection.rtl,
               child: Text(
                 entry.arabic,
-                style: AppTheme.arabicTextStyle(
+                style: AppTheme.arabicTextStyle(context, 
                   fontSize: 22,
                 ),
               ),

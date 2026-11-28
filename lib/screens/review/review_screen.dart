@@ -250,7 +250,7 @@ class _WordCard extends StatelessWidget {
             child: Text(
               word.arabic,
               textAlign: TextAlign.center,
-              style: AppTheme.arabicTextStyle(
+              style: AppTheme.arabicTextStyle(context, 
                 fontSize: 42,
                 color: AppColors.gold,
               ),

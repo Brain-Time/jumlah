@@ -118,6 +118,16 @@ class AppTheme {
   /// verwendet werden, wenn arabischer Text dargestellt wird.
   static const String arabicFontFamily = 'Amiri';
 
+  /// Vergrößerung aller arabischen Texte (Amiri wirkt bei gleicher Punktgröße
+  /// deutlich kleiner als die lateinische Schrift), abhängig vom Bildschirm:
+  /// Tablet > Handy quer > Handy hochkant.
+  static double arabicFontScale(BuildContext context) {
+    final size = MediaQuery.sizeOf(context);
+    if (size.shortestSide >= 600) return 2.5;
+    if (size.width > size.height) return 2.1;
+    return 1.3;
+  }
+
   static const double cardRadius = 16;
   static const double cardPadding = 18;
   static const EdgeInsets cardPaddingAll = EdgeInsets.all(cardPadding);
@@ -243,14 +253,17 @@ class AppTheme {
   /// Für arabische Wörter/Sätze: größere Schriftgröße, Amiri-Font. Ohne explizite
   /// [color] wird die aktive Haupt-Textfarbe der Palette verwendet, damit der
   /// Text in Dark- wie Light-Mode lesbar bleibt (bisher hart weiß).
-  static TextStyle arabicTextStyle({
+  static TextStyle arabicTextStyle(
+    BuildContext context, {
     double fontSize = 28,
     Color? color,
     FontWeight fontWeight = FontWeight.normal,
+    // Dekorative Texte (z. B. Begrüßung) bleiben überall bei der Handygröße.
+    bool decorative = false,
   }) {
     return TextStyle(
       fontFamily: arabicFontFamily,
-      fontSize: fontSize,
+      fontSize: fontSize * (decorative ? 1.3 : arabicFontScale(context)),
       color: color ?? AppColors.textPrimary,
       fontWeight: fontWeight,
     );

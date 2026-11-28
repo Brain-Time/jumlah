@@ -167,7 +167,7 @@ class ResultScreen extends StatelessWidget {
                       textDirection: TextDirection.rtl,
                       child: Text(
                         word.arabic,
-                        style: AppTheme.arabicTextStyle(fontSize: 20),
+                        style: AppTheme.arabicTextStyle(context, fontSize: 20),
                       ),
                     ),
                     subtitle: Text(

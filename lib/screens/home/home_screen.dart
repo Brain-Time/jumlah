@@ -617,9 +617,10 @@ class _HeroBanner extends StatelessWidget {
                       textDirection: TextDirection.rtl,
                       child: Text(
                         'أَهْلًا وَسَهْلًا',
-                        style: AppTheme.arabicTextStyle(
+                        style: AppTheme.arabicTextStyle(context, 
                           fontSize: 22,
                           color: AppColors.gold,
+                          decorative: true,
                         ),
                       ),
                     ),

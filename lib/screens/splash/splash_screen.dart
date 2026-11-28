@@ -99,7 +99,7 @@ class _SplashScreenState extends State<SplashScreen>
                 textDirection: TextDirection.rtl,
                 child: Text(
                   'جُمْلَة',
-                  style: AppTheme.arabicTextStyle(
+                  style: AppTheme.arabicTextStyle(context, 
                     fontSize: 32,
                     color: AppColors.gold,
                   ),

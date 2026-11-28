@@ -169,7 +169,7 @@ class _ResultTile extends StatelessWidget {
                             textDirection: TextDirection.rtl,
                             child: Text(
                               word.arabic,
-                              style: AppTheme.arabicTextStyle(fontSize: 24),
+                              style: AppTheme.arabicTextStyle(context, fontSize: 24),
                             ),
                           ),
                           const SizedBox(width: 10),
@@ -263,7 +263,7 @@ class _WordDetailScreenState extends ConsumerState<_WordDetailScreen> {
                     textDirection: TextDirection.rtl,
                     child: Text(
                       word.arabic,
-                      style: AppTheme.arabicTextStyle(fontSize: 44),
+                      style: AppTheme.arabicTextStyle(context, fontSize: 44),
                       textAlign: TextAlign.center,
                     ),
                   ),
@@ -310,7 +310,7 @@ class _WordDetailScreenState extends ConsumerState<_WordDetailScreen> {
                       textDirection: TextDirection.rtl,
                       child: Text(
                         word.masdar,
-                        style: AppTheme.arabicTextStyle(
+                        style: AppTheme.arabicTextStyle(context, 
                           fontSize: 20,
                           color: AppColors.gold,
                         ),
@@ -371,7 +371,7 @@ if (_sentences.isNotEmpty) ...[
           textDirection: TextDirection.rtl,
           child: Text(
             sentence.arabic,
-            style: AppTheme.arabicTextStyle(fontSize: 18),
+            style: AppTheme.arabicTextStyle(context, fontSize: 18),
           ),
         ),
         if (showTransliteration && sentence.transliteration.isNotEmpty) ...[

@@ -303,7 +303,7 @@ class _SingleSentence extends StatelessWidget {
             child: Text(
               sentence.arabic,
               textAlign: TextAlign.center,
-              style: AppTheme.arabicTextStyle(
+              style: AppTheme.arabicTextStyle(context, 
                 fontSize: 22,
                 color: AppColors.gold,
               ),
@@ -406,7 +406,7 @@ class _RootSection extends StatelessWidget {
                 textDirection: TextDirection.rtl,
                 child: Text(
                   root.root,
-                  style: AppTheme.arabicTextStyle(
+                  style: AppTheme.arabicTextStyle(context, 
                     fontSize: 20,
                     color: AppColors.primary,
                   ),
@@ -454,7 +454,7 @@ class _MasdarSection extends StatelessWidget {
                 textDirection: TextDirection.rtl,
                 child: Text(
                   word.masdar,
-                  style: AppTheme.arabicTextStyle(
+                  style: AppTheme.arabicTextStyle(context, 
                     fontSize: 20,
                     color: AppColors.gold,
                   ),
@@ -515,7 +515,7 @@ class _WordCard extends StatelessWidget {
               textDirection: TextDirection.rtl,
               child: Text(
                 word.arabic,
-                style: AppTheme.arabicTextStyle(fontSize: 52),
+                style: AppTheme.arabicTextStyle(context, fontSize: 52),
                 textAlign: TextAlign.center,
               ),
             ),

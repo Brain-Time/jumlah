@@ -173,8 +173,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     if (group != null && batchIndex != null) {
       navigator.push(
         MaterialPageRoute(
-          builder: (_) =>
-              LearnScreen(group: group, batchIndex: batchIndex + 1),
+          builder: (_) => LearnScreen(group: group, batchIndex: batchIndex + 1),
         ),
       );
     }
@@ -270,56 +269,66 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           AnimatedProgressBar(value: state.stageProgress),
-          const SizedBox(height: 32),
-          Center(
-            child: question.isAudio
-                ? _AudioPrompt(question: question)
-                : question.isStory
-                ? _StoryPrompt(
-                    question: question,
-                    showTransliteration: showTransliteration,
-                  )
-                : question.isWholeSentence
-                ? _WholeSentencePrompt(
-                    question: question,
-                    showTransliteration: showTransliteration,
-                  )
-                : question.direction == QuizDirection.arabicToGerman
-                ? Column(
-                    children: [
-                      Directionality(
-                        textDirection: TextDirection.rtl,
-                        child: Text(
-                          question.prompt,
-                          style: AppTheme.arabicTextStyle(fontSize: 40),
-                          textAlign: TextAlign.center,
-                        ),
-                      ),
-                      if (showTransliteration &&
-                          question.word.transliteration.isNotEmpty)
-                        Padding(
-                          padding: const EdgeInsets.only(top: 4),
-                          child: Text(
-                            question.word.transliteration,
-                            style: TextStyle(
-                              color: AppColors.textMuted,
-                              fontStyle: FontStyle.italic,
-                            ),
-                          ),
-                        ),
-                    ],
-                  )
-                : Text(
-                    question.prompt,
-                    style: TextStyle(fontSize: 26, color: AppColors.textPrimary),
-                    textAlign: TextAlign.center,
-                  ),
-          ),
-          const SizedBox(height: 32),
+          const SizedBox(height: 16),
+          // Frage und Antworten scrollen gemeinsam: große arabische Schrift
+          // (Tablet, Querformat) darf die Antworten nicht verdrängen.
           Expanded(
             child: SingleChildScrollView(
               child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
+                  const SizedBox(height: 16),
+                  Center(
+                    child: question.isAudio
+                        ? _AudioPrompt(question: question)
+                        : question.isStory
+                        ? _StoryPrompt(
+                            question: question,
+                            showTransliteration: showTransliteration,
+                          )
+                        : question.isWholeSentence
+                        ? _WholeSentencePrompt(
+                            question: question,
+                            showTransliteration: showTransliteration,
+                          )
+                        : question.direction == QuizDirection.arabicToGerman
+                        ? Column(
+                            children: [
+                              Directionality(
+                                textDirection: TextDirection.rtl,
+                                child: Text(
+                                  question.prompt,
+                                  style: AppTheme.arabicTextStyle(
+                                    context,
+                                    fontSize: 40,
+                                  ),
+                                  textAlign: TextAlign.center,
+                                ),
+                              ),
+                              if (showTransliteration &&
+                                  question.word.transliteration.isNotEmpty)
+                                Padding(
+                                  padding: const EdgeInsets.only(top: 4),
+                                  child: Text(
+                                    question.word.transliteration,
+                                    style: TextStyle(
+                                      color: AppColors.textMuted,
+                                      fontStyle: FontStyle.italic,
+                                    ),
+                                  ),
+                                ),
+                            ],
+                          )
+                        : Text(
+                            question.prompt,
+                            style: TextStyle(
+                              fontSize: 26,
+                              color: AppColors.textPrimary,
+                            ),
+                            textAlign: TextAlign.center,
+                          ),
+                  ),
+                  const SizedBox(height: 32),
                   for (final option in question.options)
                     _OptionButton(
                       text: option,
@@ -391,6 +400,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                                   child: Text(
                                     sentence.arabic,
                                     style: AppTheme.arabicTextStyle(
+                                      context,
                                       fontSize: 24,
                                     ),
                                     textAlign: TextAlign.right,
@@ -481,7 +491,11 @@ class _StoryPrompt extends StatelessWidget {
           textDirection: TextDirection.rtl,
           child: Text(
             question.sentence!.arabic,
-            style: AppTheme.arabicTextStyle(fontSize: 28, color: AppColors.gold),
+            style: AppTheme.arabicTextStyle(
+              context,
+              fontSize: 28,
+              color: AppColors.gold,
+            ),
             textAlign: TextAlign.center,
           ),
         ),
@@ -525,7 +539,7 @@ class _WholeSentencePrompt extends StatelessWidget {
             textDirection: TextDirection.rtl,
             child: Text(
               sentence.arabic,
-              style: AppTheme.arabicTextStyle(fontSize: 28),
+              style: AppTheme.arabicTextStyle(context, fontSize: 28),
               textAlign: TextAlign.center,
             ),
           ),
@@ -589,6 +603,7 @@ class _OptionButton extends StatelessWidget {
                   child: Text(
                     text,
                     style: AppTheme.arabicTextStyle(
+                      context,
                       fontSize: 20,
                       color: AppColors.textPrimary,
                     ),
@@ -616,9 +631,8 @@ class _StoryPlayButton extends StatelessWidget {
         final playing = service.isStoryPlaying(sentence);
         return IconButton(
           tooltip: context.l10n.listenSentence,
-          onPressed: () => playing
-              ? service.stop()
-              : service.playStorySentence(sentence),
+          onPressed: () =>
+              playing ? service.stop() : service.playStorySentence(sentence),
           icon: Icon(
             playing ? Icons.stop_circle : Icons.play_circle_fill,
             color: AppColors.gold,
