@@ -48,7 +48,7 @@ void main() {
         expect(find.text('Jumlah'), findsOneWidget);
 
         // Wartet, bis Mindestanzeigedauer + Asset-Import abgeschlossen sind.
-        await Future<void>.delayed(const Duration(milliseconds: 1200));
+        await Future<void>.delayed(const Duration(milliseconds: 2800));
         await tester.pump();
         await Future<void>.delayed(const Duration(milliseconds: 200));
         await tester.pump();

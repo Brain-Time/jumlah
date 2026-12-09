@@ -50,7 +50,7 @@ void main() {
         expect(find.text('Jumlah'), findsOneWidget);
         expect(find.text('جُمْلَة'), findsOneWidget);
 
-        await Future<void>.delayed(const Duration(milliseconds: 1200));
+        await Future<void>.delayed(const Duration(milliseconds: 2800));
         await tester.pumpAndSettle();
         await Future<void>.delayed(const Duration(milliseconds: 200));
         await tester.pumpAndSettle();
@@ -111,7 +111,7 @@ void main() {
         );
         await tester.pump();
 
-        await Future<void>.delayed(const Duration(milliseconds: 1200));
+        await Future<void>.delayed(const Duration(milliseconds: 2800));
         await tester.pumpAndSettle();
         await Future<void>.delayed(const Duration(milliseconds: 200));
         await tester.pumpAndSettle();

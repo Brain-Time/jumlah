@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/database/database_helper.dart';
 import '../../core/theme/app_theme.dart';
+import '../../l10n/l10n.dart';
 import '../home/home_screen.dart';
 import '../onboarding/onboarding_screen.dart';
 
@@ -20,7 +21,7 @@ class SplashScreen extends StatefulWidget {
 
 class _SplashScreenState extends State<SplashScreen>
     with SingleTickerProviderStateMixin {
-  static const _minDisplayDuration = Duration(milliseconds: 900);
+  static const _minDisplayDuration = Duration(milliseconds: 2500);
 
   late final AnimationController _controller;
   late final Animation<double> _opacity;
@@ -30,7 +31,7 @@ class _SplashScreenState extends State<SplashScreen>
     super.initState();
     _controller = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 600),
+      duration: const Duration(milliseconds: 900),
     );
     _opacity = CurvedAnimation(parent: _controller, curve: Curves.easeIn);
     _controller.forward();
@@ -85,6 +86,10 @@ class _SplashScreenState extends State<SplashScreen>
 
   @override
   Widget build(BuildContext context) {
+    // Auf Tablets skaliert das Logo mit der Bildschirmgröße.
+    final shortest = MediaQuery.sizeOf(context).shortestSide;
+    final logoWidth = (shortest * 0.4).clamp(160.0, 380.0);
+    final scale = logoWidth / 160;
     return Scaffold(
       backgroundColor: AppColors.dark,
       body: Center(
@@ -93,14 +98,14 @@ class _SplashScreenState extends State<SplashScreen>
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Image.asset('assets/branding/jumla_logo.png', width: 160),
+              Image.asset('assets/branding/jumla_logo.png', width: logoWidth),
               const SizedBox(height: 24),
               Directionality(
                 textDirection: TextDirection.rtl,
                 child: Text(
                   'جُمْلَة',
                   style: AppTheme.arabicTextStyle(context, 
-                    fontSize: 32,
+                    fontSize: 32 * scale,
                     color: AppColors.gold,
                   ),
                 ),
@@ -108,7 +113,23 @@ class _SplashScreenState extends State<SplashScreen>
               const SizedBox(height: 4),
               Text(
                 'Jumlah',
-                style: TextStyle(color: AppColors.textSecondary, letterSpacing: 2),
+                style: TextStyle(
+                  color: AppColors.textSecondary,
+                  letterSpacing: 2,
+                  fontSize: 14 * scale,
+                ),
+              ),
+              const SizedBox(height: 16),
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 32),
+                child: Text(
+                  context.l10n.heroSubtitle,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    color: AppColors.textSecondary,
+                    fontSize: 14 * scale,
+                  ),
+                ),
               ),
             ],
           ),
