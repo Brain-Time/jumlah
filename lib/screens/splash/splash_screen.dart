@@ -62,9 +62,7 @@ class _SplashScreenState extends State<SplashScreen>
     if (!mounted) {
       return;
     }
-    final next = onboardingSeen
-        ? const HomeScreen()
-        : const OnboardingScreen();
+    final next = onboardingSeen ? const HomeScreen() : const OnboardingScreen();
     Navigator.of(
       context,
     ).pushReplacement(MaterialPageRoute(builder: (_) => next));
@@ -87,51 +85,57 @@ class _SplashScreenState extends State<SplashScreen>
   @override
   Widget build(BuildContext context) {
     // Auf Tablets skaliert das Logo mit der Bildschirmgröße.
-    final shortest = MediaQuery.sizeOf(context).shortestSide;
-    final logoWidth = (shortest * 0.4).clamp(160.0, 380.0);
-    final scale = logoWidth / 160;
+    final size = MediaQuery.sizeOf(context);
+    final logoWidth = (size.shortestSide * 0.6)
+        .clamp(220.0, 520.0)
+        .clamp(0.0, size.height * 0.4);
+    final scale = (logoWidth / 220).clamp(1.0, 1.6);
     return Scaffold(
       backgroundColor: AppColors.dark,
       body: Center(
         child: FadeTransition(
           opacity: _opacity,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Image.asset('assets/branding/jumla_logo.png', width: logoWidth),
-              const SizedBox(height: 24),
-              Directionality(
-                textDirection: TextDirection.rtl,
-                child: Text(
-                  'جُمْلَة',
-                  style: AppTheme.arabicTextStyle(context, 
-                    fontSize: 32 * scale,
-                    color: AppColors.gold,
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Image.asset('assets/branding/jumla_logo.png', width: logoWidth),
+                const SizedBox(height: 24),
+                Directionality(
+                  textDirection: TextDirection.rtl,
+                  child: Text(
+                    'جُمْلَة',
+                    style: AppTheme.arabicTextStyle(
+                      context,
+                      fontSize: 32 * scale,
+                      color: AppColors.gold,
+                    ),
                   ),
                 ),
-              ),
-              const SizedBox(height: 4),
-              Text(
-                'Jumlah',
-                style: TextStyle(
-                  color: AppColors.textSecondary,
-                  letterSpacing: 2,
-                  fontSize: 14 * scale,
-                ),
-              ),
-              const SizedBox(height: 16),
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 32),
-                child: Text(
-                  context.l10n.heroSubtitle,
-                  textAlign: TextAlign.center,
+                const SizedBox(height: 4),
+                Text(
+                  'Jumlah',
                   style: TextStyle(
                     color: AppColors.textSecondary,
+                    letterSpacing: 2,
                     fontSize: 14 * scale,
                   ),
                 ),
-              ),
-            ],
+                const SizedBox(height: 16),
+                SizedBox(
+                  width: size.width - 64,
+                  child: Text(
+                    context.l10n.heroSubtitle,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 14 * scale,
+                    ),
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
