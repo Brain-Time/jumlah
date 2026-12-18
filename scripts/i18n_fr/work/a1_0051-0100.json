@@ -1,0 +1,1579 @@
+{
+ "words": {
+  "51": [
+   "évoquer / se souvenir",
+   "le rappel / la mention"
+  ],
+  "52": [
+   "regarder",
+   "le regard"
+  ],
+  "53": [
+   "ouvrir",
+   "l’ouverture"
+  ],
+  "54": [
+   "fermer",
+   "la fermeture"
+  ],
+  "55": [
+   "casser",
+   "le fait de casser"
+  ],
+  "56": [
+   "porter",
+   "le port"
+  ],
+  "57": [
+   "jeter",
+   "le jet"
+  ],
+  "58": [
+   "prendre",
+   "la prise"
+  ],
+  "59": [
+   "donner",
+   "le don"
+  ],
+  "60": [
+   "vendre",
+   "la vente"
+  ],
+  "61": [
+   "acheter",
+   "l’achat"
+  ],
+  "62": [
+   "frapper",
+   "le coup"
+  ],
+  "63": [
+   "tuer",
+   "le meurtre"
+  ],
+  "64": [
+   "garder / apprendre par cœur",
+   "la préservation"
+  ],
+  "65": [
+   "oublier",
+   "l’oubli"
+  ],
+  "66": [
+   "cacher",
+   "le fait de cacher"
+  ],
+  "67": [
+   "enfiler (un vêtement)",
+   "le fait de s’habiller"
+  ],
+  "68": [
+   "dormir",
+   "le sommeil"
+  ],
+  "69": [
+   "se réveiller",
+   "le réveil"
+  ],
+  "70": [
+   "rire",
+   "le rire"
+  ],
+  "71": [
+   "pleurer",
+   "les pleurs"
+  ],
+  "72": [
+   "jouer",
+   "le jeu"
+  ],
+  "73": [
+   "enseigner",
+   "l’enseignement"
+  ],
+  "74": [
+   "revenir",
+   "le retour"
+  ],
+  "75": [
+   "quitter",
+   "le fait de quitter"
+  ],
+  "76": [
+   "commencer",
+   "le commencement"
+  ],
+  "77": [
+   "se terminer",
+   "la fin"
+  ],
+  "78": [
+   "vaincre / gagner",
+   "la victoire"
+  ],
+  "79": [
+   "perdre",
+   "la perte"
+  ],
+  "80": [
+   "rencontrer",
+   "la rencontre"
+  ],
+  "81": [
+   "connaître / reconnaître",
+   "la connaissance"
+  ],
+  "82": [
+   "avoir besoin",
+   "le besoin"
+  ],
+  "83": [
+   "posséder / régner",
+   "la royauté / la possession"
+  ],
+  "84": [
+   "être en colère",
+   "la colère"
+  ],
+  "85": [
+   "être satisfait",
+   "la satisfaction"
+  ],
+  "86": [
+   "lutter / s’efforcer",
+   "la lutte / l’effort"
+  ],
+  "87": [
+   "fabriquer",
+   "la fabrication"
+  ],
+  "88": [
+   "planter",
+   "la plantation"
+  ],
+  "89": [
+   "récolter",
+   "la récolte"
+  ],
+  "90": [
+   "cuisiner",
+   "la cuisine"
+  ],
+  "91": [
+   "laver",
+   "le lavage"
+  ],
+  "92": [
+   "demeurer",
+   "le séjour"
+  ],
+  "93": [
+   "voyager",
+   "le voyage"
+  ],
+  "94": [
+   "espérer",
+   "l’espoir"
+  ],
+  "95": [
+   "voler",
+   "le vol"
+  ],
+  "96": [
+   "nager",
+   "la natation"
+  ],
+  "97": [
+   "courir / couler",
+   "la course / l’écoulement"
+  ],
+  "98": [
+   "brûler",
+   "le fait de brûler"
+  ],
+  "99": [
+   "couper",
+   "la coupe"
+  ],
+  "100": [
+   "être bon / convenable",
+   "la droiture"
+  ]
+ },
+ "sentences": {
+  "51": [
+   [
+    "L’homme a mentionné le nom de son ami.",
+    [
+     "a mentionné",
+     "l’homme",
+     "le nom",
+     "de son ami"
+    ]
+   ],
+   [
+    "La femme a évoqué une vieille histoire.",
+    [
+     "a évoqué",
+     "la femme",
+     "une histoire",
+     "ancienne"
+    ]
+   ],
+   [
+    "Nous avons évoqué Allah en tout temps.",
+    [
+     "nous avons évoqué",
+     "Allah",
+     "en",
+     "tout",
+     "temps"
+    ]
+   ]
+  ],
+  "52": [
+   [
+    "Le garçon a regardé le ciel.",
+    [
+     "a regardé",
+     "le garçon",
+     "vers",
+     "le ciel"
+    ]
+   ],
+   [
+    "L’étudiante a regardé dans le livre.",
+    [
+     "a regardé",
+     "l’étudiante",
+     "dans",
+     "le livre"
+    ]
+   ],
+   [
+    "Nous avons regardé la haute montagne.",
+    [
+     "nous avons regardé",
+     "vers",
+     "la montagne",
+     "haute"
+    ]
+   ]
+  ],
+  "53": [
+   [
+    "L’homme a ouvert la porte.",
+    [
+     "a ouvert",
+     "l’homme",
+     "la porte"
+    ]
+   ],
+   [
+    "La femme a ouvert la fenêtre.",
+    [
+     "a ouvert",
+     "la femme",
+     "la fenêtre"
+    ]
+   ],
+   [
+    "Nous avons ouvert le livre ensemble.",
+    [
+     "nous avons ouvert",
+     "le livre",
+     "ensemble"
+    ]
+   ]
+  ],
+  "54": [
+   [
+    "L’homme a fermé la porte.",
+    [
+     "a fermé",
+     "l’homme",
+     "la porte"
+    ]
+   ],
+   [
+    "L’étudiante a fermé le livre.",
+    [
+     "a fermé",
+     "l’étudiante",
+     "le livre"
+    ]
+   ],
+   [
+    "Nous avons fermé la boutique tôt.",
+    [
+     "nous avons fermé",
+     "la boutique",
+     "tôt"
+    ]
+   ]
+  ],
+  "55": [
+   [
+    "Le garçon a cassé le verre.",
+    [
+     "a cassé",
+     "le garçon",
+     "le verre"
+    ]
+   ],
+   [
+    "La femme a cassé le stylo.",
+    [
+     "a cassé",
+     "la femme",
+     "le stylo"
+    ]
+   ],
+   [
+    "Nous avons cassé la vieille porte.",
+    [
+     "nous avons cassé",
+     "la porte",
+     "vieille"
+    ]
+   ]
+  ],
+  "56": [
+   [
+    "L’homme a porté le sac.",
+    [
+     "a porté",
+     "l’homme",
+     "le sac"
+    ]
+   ],
+   [
+    "La femme a porté son enfant.",
+    [
+     "a porté",
+     "la femme",
+     "son enfant"
+    ]
+   ],
+   [
+    "Nous avons porté les livres à l’école.",
+    [
+     "nous avons porté",
+     "les livres",
+     "vers",
+     "l’école"
+    ]
+   ]
+  ],
+  "57": [
+   [
+    "Le garçon a lancé le ballon.",
+    [
+     "a lancé",
+     "le garçon",
+     "le ballon"
+    ]
+   ],
+   [
+    "La femme a jeté la pierre dans la mer.",
+    [
+     "a jeté",
+     "la femme",
+     "la pierre",
+     "dans",
+     "la mer"
+    ]
+   ],
+   [
+    "Nous avons jeté le filet dans le fleuve.",
+    [
+     "nous avons jeté",
+     "le filet",
+     "dans",
+     "le fleuve"
+    ]
+   ]
+  ],
+  "58": [
+   [
+    "L’homme a pris la clé.",
+    [
+     "a pris",
+     "l’homme",
+     "la clé"
+    ]
+   ],
+   [
+    "L’étudiante a pris le stylo.",
+    [
+     "a pris",
+     "l’étudiante",
+     "le stylo"
+    ]
+   ],
+   [
+    "Nous avons pris un autre chemin.",
+    [
+     "nous avons pris",
+     "un chemin",
+     "autre"
+    ]
+   ]
+  ],
+  "59": [
+   [
+    "L’homme a donné de la nourriture au pauvre.",
+    [
+     "a donné",
+     "l’homme",
+     "au pauvre",
+     "de la nourriture"
+    ]
+   ],
+   [
+    "La professeure a donné un livre à l’étudiant.",
+    [
+     "a donné",
+     "la professeure",
+     "à l’étudiant",
+     "un livre"
+    ]
+   ],
+   [
+    "Nous avons donné de l’argent au nécessiteux.",
+    [
+     "nous avons donné",
+     "au nécessiteux",
+     "de l’argent"
+    ]
+   ]
+  ],
+  "60": [
+   [
+    "L’homme a vendu sa maison.",
+    [
+     "a vendu",
+     "l’homme",
+     "sa maison"
+    ]
+   ],
+   [
+    "La femme a vendu ses bijoux.",
+    [
+     "a vendu",
+     "la femme",
+     "ses bijoux"
+    ]
+   ],
+   [
+    "Nous avons vendu la récolte au marché.",
+    [
+     "nous avons vendu",
+     "la récolte",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "61": [
+   [
+    "L’homme a acheté une nouvelle voiture.",
+    [
+     "a acheté",
+     "l’homme",
+     "une voiture",
+     "nouvelle"
+    ]
+   ],
+   [
+    "La femme a acheté une robe.",
+    [
+     "a acheté",
+     "la femme",
+     "une robe"
+    ]
+   ],
+   [
+    "Nous avons acheté du pain au marché.",
+    [
+     "nous avons acheté",
+     "du pain",
+     "de",
+     "le marché"
+    ]
+   ]
+  ],
+  "62": [
+   [
+    "L’homme a battu le tambour.",
+    [
+     "a battu",
+     "l’homme",
+     "le tambour"
+    ]
+   ],
+   [
+    "Le vent a battu les arbres.",
+    [
+     "a battu",
+     "le vent",
+     "les arbres"
+    ]
+   ],
+   [
+    "Nous avons donné un exemple aux étudiants.",
+    [
+     "nous avons donné (un exemple)",
+     "une parabole",
+     "aux étudiants"
+    ]
+   ]
+  ],
+  "63": [
+   [
+    "Le chasseur a tué le lion.",
+    [
+     "a tué",
+     "le chasseur",
+     "le lion"
+    ]
+   ],
+   [
+    "La guerre a tué beaucoup de gens.",
+    [
+     "a tué",
+     "la guerre",
+     "beaucoup",
+     "de",
+     "les gens"
+    ]
+   ],
+   [
+    "Nous avons passé le temps à discuter.",
+    [
+     "nous avons passé",
+     "le temps",
+     "en discutant"
+    ]
+   ]
+  ],
+  "64": [
+   [
+    "L’étudiant a appris la leçon par cœur.",
+    [
+     "a appris par cœur",
+     "l’étudiant",
+     "la leçon"
+    ]
+   ],
+   [
+    "L’étudiante a appris le Coran par cœur.",
+    [
+     "a appris par cœur",
+     "l’étudiante",
+     "le Coran"
+    ]
+   ],
+   [
+    "Nous avons gardé les secrets.",
+    [
+     "nous avons gardé",
+     "les secrets"
+    ]
+   ]
+  ],
+  "65": [
+   [
+    "L’homme a oublié son nom.",
+    [
+     "a oublié",
+     "l’homme",
+     "son nom"
+    ]
+   ],
+   [
+    "La femme a oublié sa clé.",
+    [
+     "a oublié",
+     "la femme",
+     "sa clé"
+    ]
+   ],
+   [
+    "Nous avons oublié le rendez-vous.",
+    [
+     "nous avons oublié",
+     "le rendez-vous"
+    ]
+   ]
+  ],
+  "66": [
+   [
+    "L’homme a caché son secret.",
+    [
+     "a caché",
+     "l’homme",
+     "son secret"
+    ]
+   ],
+   [
+    "La femme a caché sa colère.",
+    [
+     "a caché",
+     "la femme",
+     "sa colère"
+    ]
+   ],
+   [
+    "Nous leur avons caché la nouvelle.",
+    [
+     "nous avons caché",
+     "la nouvelle",
+     "à eux"
+    ]
+   ]
+  ],
+  "67": [
+   [
+    "L’homme a enfilé un nouveau vêtement.",
+    [
+     "a enfilé",
+     "l’homme",
+     "un vêtement",
+     "nouveau"
+    ]
+   ],
+   [
+    "L’étudiante a enfilé un manteau.",
+    [
+     "a enfilé",
+     "l’étudiante",
+     "un manteau"
+    ]
+   ],
+   [
+    "Nous avons mis des vêtements d’hiver.",
+    [
+     "nous avons mis",
+     "vêtements",
+     "de l’hiver"
+    ]
+   ]
+  ],
+  "68": [
+   [
+    "Le garçon s’est endormi tôt.",
+    [
+     "s’est endormi",
+     "le garçon",
+     "tôt"
+    ]
+   ],
+   [
+    "La petite fille a dormi dans les bras de sa mère.",
+    [
+     "a dormi",
+     "la petite fille",
+     "dans",
+     "les bras",
+     "de sa mère"
+    ]
+   ],
+   [
+    "Nous avons dormi sous les étoiles.",
+    [
+     "nous avons dormi",
+     "sous",
+     "les étoiles"
+    ]
+   ]
+  ],
+  "69": [
+   [
+    "L’homme s’est réveillé de son sommeil.",
+    [
+     "s’est réveillé",
+     "l’homme",
+     "de",
+     "le sommeil"
+    ]
+   ],
+   [
+    "L’étudiante s’est réveillée au son du réveil.",
+    [
+     "s’est réveillée",
+     "l’étudiante",
+     "au",
+     "le son",
+     "le réveil"
+    ]
+   ],
+   [
+    "Nous nous sommes réveillés avant l’aube.",
+    [
+     "nous nous sommes réveillés",
+     "avant",
+     "l’aube"
+    ]
+   ]
+  ],
+  "70": [
+   [
+    "Le garçon a beaucoup ri.",
+    [
+     "a ri",
+     "le garçon",
+     "beaucoup"
+    ]
+   ],
+   [
+    "L’étudiante a ri de la plaisanterie.",
+    [
+     "a ri",
+     "l’étudiante",
+     "de",
+     "la plaisanterie"
+    ]
+   ],
+   [
+    "Nous avons ri ensemble à la fête.",
+    [
+     "nous avons ri",
+     "ensemble",
+     "à",
+     "la fête"
+    ]
+   ]
+  ],
+  "71": [
+   [
+    "Le garçon a pleuré de douleur.",
+    [
+     "a pleuré",
+     "le garçon",
+     "de",
+     "la douleur"
+    ]
+   ],
+   [
+    "La femme a pleuré son enfant.",
+    [
+     "a pleuré",
+     "la femme",
+     "sur",
+     "son enfant"
+    ]
+   ],
+   [
+    "Nous avons pleuré de joie pour le succès.",
+    [
+     "nous avons pleuré",
+     "de joie",
+     "pour le succès"
+    ]
+   ]
+  ],
+  "72": [
+   [
+    "Le garçon a joué au ballon.",
+    [
+     "a joué",
+     "le garçon",
+     "avec le ballon"
+    ]
+   ],
+   [
+    "La petite fille a joué dans le jardin.",
+    [
+     "a joué",
+     "la petite fille",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "Nous avons joué avec les amis.",
+    [
+     "nous avons joué",
+     "avec",
+     "les amis"
+    ]
+   ]
+  ],
+  "73": [
+   [
+    "L’homme a enseigné la langue arabe.",
+    [
+     "a enseigné",
+     "l’homme",
+     "la langue",
+     "arabe"
+    ]
+   ],
+   [
+    "La professeure a enseigné l’histoire.",
+    [
+     "a enseigné",
+     "la professeure",
+     "l’histoire"
+    ]
+   ],
+   [
+    "Nous avons enseigné la lecture aux enfants.",
+    [
+     "nous avons enseigné",
+     "aux enfants",
+     "la lecture"
+    ]
+   ]
+  ],
+  "74": [
+   [
+    "L’homme est retourné chez lui.",
+    [
+     "est retourné",
+     "l’homme",
+     "à",
+     "sa maison"
+    ]
+   ],
+   [
+    "L’étudiante est revenue de l’école.",
+    [
+     "est revenue",
+     "l’étudiante",
+     "de",
+     "l’école"
+    ]
+   ],
+   [
+    "Nous sommes revenus après le voyage.",
+    [
+     "nous sommes revenus",
+     "après",
+     "le voyage"
+    ]
+   ]
+  ],
+  "75": [
+   [
+    "L’homme a quitté la ville.",
+    [
+     "a quitté",
+     "l’homme",
+     "la ville"
+    ]
+   ],
+   [
+    "La femme a quitté son travail.",
+    [
+     "a quitté",
+     "la femme",
+     "son travail"
+    ]
+   ],
+   [
+    "Nous avons quitté la maison tôt.",
+    [
+     "nous avons quitté",
+     "la maison",
+     "tôt"
+    ]
+   ]
+  ],
+  "76": [
+   [
+    "L’homme a commencé le travail.",
+    [
+     "a commencé",
+     "l’homme",
+     "le travail"
+    ]
+   ],
+   [
+    "L’étudiante a commencé la leçon.",
+    [
+     "a commencé",
+     "l’étudiante",
+     "la leçon"
+    ]
+   ],
+   [
+    "Nous avons commencé le voyage à l’aube.",
+    [
+     "nous avons commencé",
+     "le voyage",
+     "à",
+     "l’aube"
+    ]
+   ]
+  ],
+  "77": [
+   [
+    "La leçon s’est terminée à midi.",
+    [
+     "s’est terminée",
+     "la leçon",
+     "à",
+     "midi"
+    ]
+   ],
+   [
+    "Le voyage s’est terminé en paix.",
+    [
+     "s’est terminé",
+     "le voyage",
+     "en paix"
+    ]
+   ],
+   [
+    "Nous avons terminé le travail le soir.",
+    [
+     "nous avons terminé",
+     "de",
+     "le travail",
+     "le soir"
+    ]
+   ]
+  ],
+  "78": [
+   [
+    "L’homme a gagné la course.",
+    [
+     "a gagné",
+     "l’homme",
+     "dans",
+     "la course"
+    ]
+   ],
+   [
+    "L’étudiante a remporté le prix.",
+    [
+     "a remporté",
+     "l’étudiante",
+     "le prix"
+    ]
+   ],
+   [
+    "Nous avons gagné le match.",
+    [
+     "nous avons gagné",
+     "dans",
+     "le match"
+    ]
+   ]
+  ],
+  "79": [
+   [
+    "L’homme a perdu son argent.",
+    [
+     "a perdu",
+     "l’homme",
+     "son argent"
+    ]
+   ],
+   [
+    "L’entreprise a beaucoup perdu.",
+    [
+     "a perdu",
+     "l’entreprise",
+     "beaucoup"
+    ]
+   ],
+   [
+    "Nous avons perdu le match.",
+    [
+     "nous avons perdu",
+     "le match"
+    ]
+   ]
+  ],
+  "80": [
+   [
+    "L’homme a rencontré son ami au marché.",
+    [
+     "a rencontré",
+     "l’homme",
+     "son ami",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "La femme a rencontré sa voisine.",
+    [
+     "a rencontré",
+     "la femme",
+     "sa voisine"
+    ]
+   ],
+   [
+    "Nous avons rencontré notre ancien professeur.",
+    [
+     "nous avons rencontré",
+     "notre professeur",
+     "ancien"
+    ]
+   ]
+  ],
+  "81": [
+   [
+    "L’homme connaissait le chemin.",
+    [
+     "connaissait",
+     "l’homme",
+     "le chemin"
+    ]
+   ],
+   [
+    "La femme a reconnu la vérité.",
+    [
+     "a reconnu",
+     "la femme",
+     "la vérité"
+    ]
+   ],
+   [
+    "Nous connaissions l’homme depuis des années.",
+    [
+     "nous connaissions",
+     "l’homme",
+     "depuis",
+     "des années"
+    ]
+   ]
+  ],
+  "82": [
+   [
+    "L’homme avait besoin d’argent.",
+    [
+     "avait besoin",
+     "l’homme",
+     "de",
+     "argent"
+    ]
+   ],
+   [
+    "L’étudiante avait besoin d’aide.",
+    [
+     "avait besoin",
+     "l’étudiante",
+     "de",
+     "aide"
+    ]
+   ],
+   [
+    "Nous avions besoin de beaucoup de temps.",
+    [
+     "nous avions besoin",
+     "de",
+     "temps",
+     "beaucoup"
+    ]
+   ]
+  ],
+  "83": [
+   [
+    "L’homme possédait de vastes terres.",
+    [
+     "possédait",
+     "l’homme",
+     "terre",
+     "vaste"
+    ]
+   ],
+   [
+    "La reine a régné sur le pays.",
+    [
+     "a régné",
+     "la reine",
+     "le pays"
+    ]
+   ],
+   [
+    "Nous possédions une petite maison.",
+    [
+     "nous possédions",
+     "une maison",
+     "petite"
+    ]
+   ]
+  ],
+  "84": [
+   [
+    "L’homme était en colère contre son ami.",
+    [
+     "était en colère",
+     "l’homme",
+     "contre",
+     "son ami"
+    ]
+   ],
+   [
+    "La professeure était en colère contre l’étudiant.",
+    [
+     "était en colère",
+     "la professeure",
+     "contre",
+     "l’étudiant"
+    ]
+   ],
+   [
+    "Nous étions en colère contre l’injustice.",
+    [
+     "nous étions en colère",
+     "contre",
+     "l’injustice"
+    ]
+   ]
+  ],
+  "85": [
+   [
+    "L’homme était satisfait du résultat.",
+    [
+     "était satisfait",
+     "l’homme",
+     "du résultat"
+    ]
+   ],
+   [
+    "La femme était satisfaite de son fils.",
+    [
+     "était satisfaite",
+     "la femme",
+     "de",
+     "son fils"
+    ]
+   ],
+   [
+    "Nous étions satisfaits de ce que nous avions.",
+    [
+     "nous étions satisfaits",
+     "de ce que",
+     "nous avions"
+    ]
+   ]
+  ],
+  "86": [
+   [
+    "L’homme s’est battu pour la vérité.",
+    [
+     "s’est battu",
+     "l’homme",
+     "pour",
+     "la vérité"
+    ]
+   ],
+   [
+    "L’étudiante s’est efforcée de réussir.",
+    [
+     "s’est efforcée",
+     "l’étudiante",
+     "pour réussir"
+    ]
+   ],
+   [
+    "Nous nous sommes engagés pour la paix.",
+    [
+     "nous nous sommes engagés",
+     "pour",
+     "la paix"
+    ]
+   ]
+  ],
+  "87": [
+   [
+    "L’homme a fabriqué une table en bois.",
+    [
+     "a fabriqué",
+     "l’homme",
+     "une table",
+     "en",
+     "bois"
+    ]
+   ],
+   [
+    "La femme a confectionné une belle robe.",
+    [
+     "a confectionné",
+     "la femme",
+     "une robe",
+     "belle"
+    ]
+   ],
+   [
+    "Nous avons fait du pain à la maison.",
+    [
+     "nous avons fait",
+     "du pain",
+     "à",
+     "la maison"
+    ]
+   ]
+  ],
+  "88": [
+   [
+    "L’homme a planté un arbre dans le jardin.",
+    [
+     "a planté",
+     "l’homme",
+     "un arbre",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "La femme a semé du blé.",
+    [
+     "a semé",
+     "la femme",
+     "du blé"
+    ]
+   ],
+   [
+    "Nous avons planté les légumes au printemps.",
+    [
+     "nous avons planté",
+     "les légumes",
+     "au",
+     "le printemps"
+    ]
+   ]
+  ],
+  "89": [
+   [
+    "L’homme a récolté le blé.",
+    [
+     "a récolté",
+     "l’homme",
+     "le blé"
+    ]
+   ],
+   [
+    "La femme a récolté les légumes.",
+    [
+     "a récolté",
+     "la femme",
+     "les légumes"
+    ]
+   ],
+   [
+    "Nous avons fait la récolte en été.",
+    [
+     "nous avons récolté",
+     "la récolte",
+     "en",
+     "l’été"
+    ]
+   ]
+  ],
+  "90": [
+   [
+    "L’homme a cuisiné le repas.",
+    [
+     "a cuisiné",
+     "l’homme",
+     "le repas"
+    ]
+   ],
+   [
+    "La femme a cuit le riz.",
+    [
+     "a cuit",
+     "la femme",
+     "le riz"
+    ]
+   ],
+   [
+    "Nous avons préparé le dîner ensemble.",
+    [
+     "nous avons cuisiné",
+     "le dîner",
+     "ensemble"
+    ]
+   ]
+  ],
+  "91": [
+   [
+    "L’homme a lavé sa voiture.",
+    [
+     "a lavé",
+     "l’homme",
+     "sa voiture"
+    ]
+   ],
+   [
+    "La femme a lavé les vêtements.",
+    [
+     "a lavé",
+     "la femme",
+     "les vêtements"
+    ]
+   ],
+   [
+    "Nous avons lavé la vaisselle après le repas.",
+    [
+     "nous avons lavé",
+     "la vaisselle",
+     "après",
+     "le repas"
+    ]
+   ]
+  ],
+  "92": [
+   [
+    "L’homme est resté un an dans la ville.",
+    [
+     "est resté",
+     "l’homme",
+     "dans",
+     "la ville",
+     "un an"
+    ]
+   ],
+   [
+    "La femme est restée un peu, puis elle est partie.",
+    [
+     "est restée",
+     "la femme",
+     "un peu",
+     "puis",
+     "est partie"
+    ]
+   ],
+   [
+    "Nous avons attendu longtemps.",
+    [
+     "nous avons demeuré",
+     "dans son attente",
+     "longtemps"
+    ]
+   ]
+  ],
+  "93": [
+   [
+    "L’homme a voyagé en Égypte.",
+    [
+     "a voyagé",
+     "l’homme",
+     "vers",
+     "l’Égypte"
+    ]
+   ],
+   [
+    "La famille a voyagé en été.",
+    [
+     "a voyagé",
+     "la famille",
+     "en",
+     "l’été"
+    ]
+   ],
+   [
+    "Nous avons voyagé en avion.",
+    [
+     "nous avons voyagé",
+     "en avion"
+    ]
+   ]
+  ],
+  "94": [
+   [
+    "L’homme a espéré la miséricorde d’Allah.",
+    [
+     "a espéré",
+     "l’homme",
+     "la miséricorde",
+     "d’Allah"
+    ]
+   ],
+   [
+    "La femme a espéré la guérison de son enfant.",
+    [
+     "a espéré",
+     "la femme",
+     "la guérison",
+     "pour son enfant"
+    ]
+   ],
+   [
+    "Nous avons espéré du bien dans l’avenir.",
+    [
+     "nous avons espéré",
+     "du bien",
+     "dans",
+     "l’avenir"
+    ]
+   ]
+  ],
+  "95": [
+   [
+    "L’oiseau a volé vers le ciel.",
+    [
+     "a volé",
+     "l’oiseau",
+     "vers",
+     "le ciel"
+    ]
+   ],
+   [
+    "L’avion a volé au-dessus de la mer.",
+    [
+     "a volé",
+     "l’avion",
+     "au-dessus de",
+     "la mer"
+    ]
+   ],
+   [
+    "Nous avons volé au-dessus des montagnes.",
+    [
+     "nous avons volé",
+     "au-dessus de",
+     "les montagnes"
+    ]
+   ]
+  ],
+  "96": [
+   [
+    "Le garçon a nagé dans le fleuve.",
+    [
+     "a nagé",
+     "le garçon",
+     "dans",
+     "le fleuve"
+    ]
+   ],
+   [
+    "La petite fille a nagé dans la mer.",
+    [
+     "a nagé",
+     "la petite fille",
+     "dans",
+     "la mer"
+    ]
+   ],
+   [
+    "Nous avons nagé chaque jour en été.",
+    [
+     "nous avons nagé",
+     "en",
+     "l’été",
+     "chaque",
+     "jour"
+    ]
+   ]
+  ],
+  "97": [
+   [
+    "L’eau a coulé dans le fleuve.",
+    [
+     "a coulé",
+     "l’eau",
+     "dans",
+     "le fleuve"
+    ]
+   ],
+   [
+    "La jument a couru vite.",
+    [
+     "a couru",
+     "la jument",
+     "vite"
+    ]
+   ],
+   [
+    "Nous avons couru vers la maison.",
+    [
+     "nous avons couru",
+     "vers",
+     "la maison"
+    ]
+   ]
+  ],
+  "98": [
+   [
+    "L’homme a brûlé les papiers.",
+    [
+     "a brûlé",
+     "l’homme",
+     "les papiers"
+    ]
+   ],
+   [
+    "Le feu a brûlé la maison.",
+    [
+     "a brûlé",
+     "le feu",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous avons brûlé les ordures dans le jardin.",
+    [
+     "nous avons brûlé",
+     "les ordures",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "99": [
+   [
+    "L’homme a coupé la corde.",
+    [
+     "a coupé",
+     "l’homme",
+     "la corde"
+    ]
+   ],
+   [
+    "La femme a coupé le pain.",
+    [
+     "a coupé",
+     "la femme",
+     "le pain"
+    ]
+   ],
+   [
+    "Nous avons parcouru le chemin en une heure.",
+    [
+     "nous avons parcouru",
+     "le chemin",
+     "en",
+     "une heure"
+    ]
+   ]
+  ],
+  "100": [
+   [
+    "L’état de l’homme s’est amélioré après le voyage.",
+    [
+     "s’est amélioré",
+     "l’état",
+     "de l’homme",
+     "après",
+     "le voyage"
+    ]
+   ],
+   [
+    "L’intention de la femme était droite.",
+    [
+     "était droite",
+     "l’intention",
+     "de la femme"
+    ]
+   ],
+   [
+    "Nous nous sommes réconciliés après une longue dispute.",
+    [
+     "nous nous sommes réconciliés",
+     "après",
+     "dispute",
+     "longue"
+    ]
+   ]
+  ]
+ }
+}

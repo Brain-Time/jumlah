@@ -248,5 +248,255 @@
 "id": 50,
 "translation": "être juste",
 "masdar_translation": "la justice"
+},
+{
+"id": 51,
+"translation": "évoquer / se souvenir",
+"masdar_translation": "le rappel / la mention"
+},
+{
+"id": 52,
+"translation": "regarder",
+"masdar_translation": "le regard"
+},
+{
+"id": 53,
+"translation": "ouvrir",
+"masdar_translation": "l’ouverture"
+},
+{
+"id": 54,
+"translation": "fermer",
+"masdar_translation": "la fermeture"
+},
+{
+"id": 55,
+"translation": "casser",
+"masdar_translation": "le fait de casser"
+},
+{
+"id": 56,
+"translation": "porter",
+"masdar_translation": "le port"
+},
+{
+"id": 57,
+"translation": "jeter",
+"masdar_translation": "le jet"
+},
+{
+"id": 58,
+"translation": "prendre",
+"masdar_translation": "la prise"
+},
+{
+"id": 59,
+"translation": "donner",
+"masdar_translation": "le don"
+},
+{
+"id": 60,
+"translation": "vendre",
+"masdar_translation": "la vente"
+},
+{
+"id": 61,
+"translation": "acheter",
+"masdar_translation": "l’achat"
+},
+{
+"id": 62,
+"translation": "frapper",
+"masdar_translation": "le coup"
+},
+{
+"id": 63,
+"translation": "tuer",
+"masdar_translation": "le meurtre"
+},
+{
+"id": 64,
+"translation": "garder / apprendre par cœur",
+"masdar_translation": "la préservation"
+},
+{
+"id": 65,
+"translation": "oublier",
+"masdar_translation": "l’oubli"
+},
+{
+"id": 66,
+"translation": "cacher",
+"masdar_translation": "le fait de cacher"
+},
+{
+"id": 67,
+"translation": "enfiler (un vêtement)",
+"masdar_translation": "le fait de s’habiller"
+},
+{
+"id": 68,
+"translation": "dormir",
+"masdar_translation": "le sommeil"
+},
+{
+"id": 69,
+"translation": "se réveiller",
+"masdar_translation": "le réveil"
+},
+{
+"id": 70,
+"translation": "rire",
+"masdar_translation": "le rire"
+},
+{
+"id": 71,
+"translation": "pleurer",
+"masdar_translation": "les pleurs"
+},
+{
+"id": 72,
+"translation": "jouer",
+"masdar_translation": "le jeu"
+},
+{
+"id": 73,
+"translation": "enseigner",
+"masdar_translation": "l’enseignement"
+},
+{
+"id": 74,
+"translation": "revenir",
+"masdar_translation": "le retour"
+},
+{
+"id": 75,
+"translation": "quitter",
+"masdar_translation": "le fait de quitter"
+},
+{
+"id": 76,
+"translation": "commencer",
+"masdar_translation": "le commencement"
+},
+{
+"id": 77,
+"translation": "se terminer",
+"masdar_translation": "la fin"
+},
+{
+"id": 78,
+"translation": "vaincre / gagner",
+"masdar_translation": "la victoire"
+},
+{
+"id": 79,
+"translation": "perdre",
+"masdar_translation": "la perte"
+},
+{
+"id": 80,
+"translation": "rencontrer",
+"masdar_translation": "la rencontre"
+},
+{
+"id": 81,
+"translation": "connaître / reconnaître",
+"masdar_translation": "la connaissance"
+},
+{
+"id": 82,
+"translation": "avoir besoin",
+"masdar_translation": "le besoin"
+},
+{
+"id": 83,
+"translation": "posséder / régner",
+"masdar_translation": "la royauté / la possession"
+},
+{
+"id": 84,
+"translation": "être en colère",
+"masdar_translation": "la colère"
+},
+{
+"id": 85,
+"translation": "être satisfait",
+"masdar_translation": "la satisfaction"
+},
+{
+"id": 86,
+"translation": "lutter / s’efforcer",
+"masdar_translation": "la lutte / l’effort"
+},
+{
+"id": 87,
+"translation": "fabriquer",
+"masdar_translation": "la fabrication"
+},
+{
+"id": 88,
+"translation": "planter",
+"masdar_translation": "la plantation"
+},
+{
+"id": 89,
+"translation": "récolter",
+"masdar_translation": "la récolte"
+},
+{
+"id": 90,
+"translation": "cuisiner",
+"masdar_translation": "la cuisine"
+},
+{
+"id": 91,
+"translation": "laver",
+"masdar_translation": "le lavage"
+},
+{
+"id": 92,
+"translation": "demeurer",
+"masdar_translation": "le séjour"
+},
+{
+"id": 93,
+"translation": "voyager",
+"masdar_translation": "le voyage"
+},
+{
+"id": 94,
+"translation": "espérer",
+"masdar_translation": "l’espoir"
+},
+{
+"id": 95,
+"translation": "voler",
+"masdar_translation": "le vol"
+},
+{
+"id": 96,
+"translation": "nager",
+"masdar_translation": "la natation"
+},
+{
+"id": 97,
+"translation": "courir / couler",
+"masdar_translation": "la course / l’écoulement"
+},
+{
+"id": 98,
+"translation": "brûler",
+"masdar_translation": "le fait de brûler"
+},
+{
+"id": 99,
+"translation": "couper",
+"masdar_translation": "la coupe"
+},
+{
+"id": 100,
+"translation": "être bon / convenable",
+"masdar_translation": "la droiture"
 }
 ]
