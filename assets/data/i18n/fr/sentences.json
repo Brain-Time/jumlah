@@ -9429,5 +9429,1537 @@
 "dans",
 "la pièce"
 ]
+},
+{
+"word_id": 301,
+"index": 0,
+"translation": "Le garçon a ouvert la fenêtre.",
+"analysis": [
+"a ouvert",
+"le garçon",
+"la fenêtre"
+]
+},
+{
+"word_id": 301,
+"index": 1,
+"translation": "J’ai regardé par la fenêtre.",
+"analysis": [
+"j’ai regardé",
+"de",
+"la fenêtre"
+]
+},
+{
+"word_id": 301,
+"index": 2,
+"translation": "Cette fenêtre est grande.",
+"analysis": [
+"cette",
+"la fenêtre",
+"grande"
+]
+},
+{
+"word_id": 302,
+"index": 0,
+"translation": "L’homme a construit un mur.",
+"analysis": [
+"a construit",
+"l’homme",
+"un mur"
+]
+},
+{
+"word_id": 302,
+"index": 1,
+"translation": "Le mur s’est effondré.",
+"analysis": [
+"s’est effondré",
+"le mur"
+]
+},
+{
+"word_id": 302,
+"index": 2,
+"translation": "Il y a un tableau sur le mur.",
+"analysis": [
+"sur",
+"le mur",
+"un tableau"
+]
+},
+{
+"word_id": 303,
+"index": 0,
+"translation": "La femme s’est assise sur la chaise.",
+"analysis": [
+"s’est assise",
+"la femme",
+"sur",
+"la chaise"
+]
+},
+{
+"word_id": 303,
+"index": 1,
+"translation": "Cette chaise est ancienne.",
+"analysis": [
+"cette",
+"la chaise",
+"ancienne"
+]
+},
+{
+"word_id": 303,
+"index": 2,
+"translation": "Nous avons porté les chaises dans la pièce.",
+"analysis": [
+"nous avons porté",
+"les chaises",
+"dans",
+"la pièce"
+]
+},
+{
+"word_id": 304,
+"index": 0,
+"translation": "L’enfant a dormi sur le lit.",
+"analysis": [
+"a dormi",
+"l’enfant",
+"sur",
+"le lit"
+]
+},
+{
+"word_id": 304,
+"index": 1,
+"translation": "Ce lit est doux.",
+"analysis": [
+"ce",
+"le lit",
+"doux"
+]
+},
+{
+"word_id": 304,
+"index": 2,
+"translation": "La femme était assise sur le lit.",
+"analysis": [
+"était assise",
+"la femme",
+"sur",
+"le lit"
+]
+},
+{
+"word_id": 305,
+"index": 0,
+"translation": "L’homme a allumé la lampe.",
+"analysis": [
+"a allumé",
+"l’homme",
+"la lampe"
+]
+},
+{
+"word_id": 305,
+"index": 1,
+"translation": "Cette lampe est puissante.",
+"analysis": [
+"cette",
+"la lampe",
+"puissante"
+]
+},
+{
+"word_id": 305,
+"index": 2,
+"translation": "La lampe a éclairé la pièce.",
+"analysis": [
+"a éclairé",
+"la lampe",
+"la pièce"
+]
+},
+{
+"word_id": 306,
+"index": 0,
+"translation": "L’homme a attaché la corde.",
+"analysis": [
+"a attaché",
+"l’homme",
+"la corde"
+]
+},
+{
+"word_id": 306,
+"index": 1,
+"translation": "Cette corde est longue.",
+"analysis": [
+"cette",
+"la corde",
+"longue"
+]
+},
+{
+"word_id": 306,
+"index": 2,
+"translation": "Il est tombé de la corde.",
+"analysis": [
+"il est tombé",
+"de",
+"la corde"
+]
+},
+{
+"word_id": 307,
+"index": 0,
+"translation": "La femme a cousu avec l’aiguille.",
+"analysis": [
+"a cousu",
+"la femme",
+"avec l’aiguille"
+]
+},
+{
+"word_id": 307,
+"index": 1,
+"translation": "Cette aiguille est petite.",
+"analysis": [
+"cette",
+"l’aiguille",
+"petite"
+]
+},
+{
+"word_id": 307,
+"index": 2,
+"translation": "La mère a perdu son aiguille.",
+"analysis": [
+"a perdu",
+"la mère",
+"son aiguille"
+]
+},
+{
+"word_id": 308,
+"index": 0,
+"translation": "La femme s’est regardée dans le miroir.",
+"analysis": [
+"a regardé",
+"la femme",
+"dans",
+"le miroir"
+]
+},
+{
+"word_id": 308,
+"index": 1,
+"translation": "Ce miroir est ancien.",
+"analysis": [
+"ce",
+"le miroir",
+"ancien"
+]
+},
+{
+"word_id": 308,
+"index": 2,
+"translation": "Le garçon a cassé le miroir.",
+"analysis": [
+"a cassé",
+"le garçon",
+"le miroir"
+]
+},
+{
+"word_id": 309,
+"index": 0,
+"translation": "Il a regardé l’horloge.",
+"analysis": [
+"il a regardé",
+"vers",
+"l’horloge"
+]
+},
+{
+"word_id": 309,
+"index": 1,
+"translation": "Nous avons attendu une heure entière.",
+"analysis": [
+"nous avons attendu",
+"une heure",
+"entière"
+]
+},
+{
+"word_id": 309,
+"index": 2,
+"translation": "Cette montre est chère.",
+"analysis": [
+"cette",
+"la montre",
+"chère"
+]
+},
+{
+"word_id": 310,
+"index": 0,
+"translation": "L’homme a trouvé une bonne occasion.",
+"analysis": [
+"a trouvé",
+"l’homme",
+"une occasion",
+"bonne"
+]
+},
+{
+"word_id": 310,
+"index": 1,
+"translation": "Ne manque pas l’occasion.",
+"analysis": [
+"ne … pas",
+"manque",
+"l’occasion"
+]
+},
+{
+"word_id": 310,
+"index": 2,
+"translation": "C’est une occasion rare.",
+"analysis": [
+"c’est",
+"une occasion",
+"rare"
+]
+},
+{
+"word_id": 311,
+"index": 0,
+"translation": "Nous avons résolu le problème.",
+"analysis": [
+"nous avons résolu",
+"le problème"
+]
+},
+{
+"word_id": 311,
+"index": 1,
+"translation": "C’est un grand problème.",
+"analysis": [
+"c’est",
+"un problème",
+"grand"
+]
+},
+{
+"word_id": 311,
+"index": 2,
+"translation": "Nous avons fait face à un nouveau problème.",
+"analysis": [
+"nous avons affronté",
+"un problème",
+"nouveau"
+]
+},
+{
+"word_id": 312,
+"index": 0,
+"translation": "Nous avons trouvé une solution au problème.",
+"analysis": [
+"nous avons trouvé",
+"une solution",
+"pour le problème"
+]
+},
+{
+"word_id": 312,
+"index": 1,
+"translation": "Il n’y a pas de solution à ce problème.",
+"analysis": [
+"il n’y a pas",
+"solution",
+"pour ce",
+"problème"
+]
+},
+{
+"word_id": 312,
+"index": 2,
+"translation": "La solution était simple.",
+"analysis": [
+"était",
+"la solution",
+"simple"
+]
+},
+{
+"word_id": 313,
+"index": 0,
+"translation": "Cette question est difficile.",
+"analysis": [
+"cette",
+"la question",
+"difficile"
+]
+},
+{
+"word_id": 313,
+"index": 1,
+"translation": "Le voyage a été difficile.",
+"analysis": [
+"était",
+"le voyage",
+"difficile"
+]
+},
+{
+"word_id": 313,
+"index": 2,
+"translation": "Le chemin est difficile en hiver.",
+"analysis": [
+"le chemin",
+"difficile",
+"en",
+"l’hiver"
+]
+},
+{
+"word_id": 314,
+"index": 0,
+"translation": "Cette chose est possible.",
+"analysis": [
+"cette",
+"la chose",
+"possible"
+]
+},
+{
+"word_id": 314,
+"index": 1,
+"translation": "Il est possible qu’il réussisse.",
+"analysis": [
+"de",
+"le possible",
+"que",
+"il réussisse"
+]
+},
+{
+"word_id": 314,
+"index": 2,
+"translation": "Est-ce possible ?",
+"analysis": [
+"(particule interrogative)",
+"cela",
+"possible"
+]
+},
+{
+"word_id": 315,
+"index": 0,
+"translation": "Cette chose est importante.",
+"analysis": [
+"cette",
+"la chose",
+"importante"
+]
+},
+{
+"word_id": 315,
+"index": 1,
+"translation": "La santé est plus importante que l’argent.",
+"analysis": [
+"la santé",
+"plus importante",
+"que",
+"l’argent"
+]
+},
+{
+"word_id": 315,
+"index": 2,
+"translation": "C’est une leçon importante.",
+"analysis": [
+"c’est",
+"une leçon",
+"importante"
+]
+},
+{
+"word_id": 316,
+"index": 0,
+"translation": "Ce chemin est dangereux.",
+"analysis": [
+"ce",
+"le chemin",
+"dangereux"
+]
+},
+{
+"word_id": 316,
+"index": 1,
+"translation": "La maladie était dangereuse.",
+"analysis": [
+"était",
+"la maladie",
+"dangereuse"
+]
+},
+{
+"word_id": 316,
+"index": 2,
+"translation": "La mer est dangereuse à cette époque.",
+"analysis": [
+"la mer",
+"dangereuse",
+"à",
+"cette",
+"période"
+]
+},
+{
+"word_id": 317,
+"index": 0,
+"translation": "Ce pays est sûr.",
+"analysis": [
+"ce",
+"le pays",
+"sûr"
+]
+},
+{
+"word_id": 317,
+"index": 1,
+"translation": "Nous avons vécu dans un endroit sûr.",
+"analysis": [
+"nous avons vécu",
+"dans",
+"un endroit",
+"sûr"
+]
+},
+{
+"word_id": 317,
+"index": 2,
+"translation": "Le chemin est sûr maintenant.",
+"analysis": [
+"le chemin",
+"sûr",
+"maintenant"
+]
+},
+{
+"word_id": 318,
+"index": 0,
+"translation": "Les gens ont des opinions différentes.",
+"analysis": [
+"les gens ont",
+"opinions",
+"différentes"
+]
+},
+{
+"word_id": 318,
+"index": 1,
+"translation": "Ce livre est différent de celui-là.",
+"analysis": [
+"ce",
+"le livre",
+"différent",
+"de",
+"celui-là"
+]
+},
+{
+"word_id": 318,
+"index": 2,
+"translation": "Les gens sont différents dans leurs opinions.",
+"analysis": [
+"les gens",
+"différents",
+"dans",
+"leurs opinions"
+]
+},
+{
+"word_id": 319,
+"index": 0,
+"translation": "Cette situation est semblable à la première.",
+"analysis": [
+"cette",
+"la situation",
+"semblable",
+"à la première"
+]
+},
+{
+"word_id": 319,
+"index": 1,
+"translation": "Sa voix ressemble à la voix de son père.",
+"analysis": [
+"sa voix",
+"semblable",
+"à la voix",
+"de son père"
+]
+},
+{
+"word_id": 319,
+"index": 2,
+"translation": "Nous avons trouvé une solution semblable.",
+"analysis": [
+"nous avons trouvé",
+"une solution",
+"semblable"
+]
+},
+{
+"word_id": 320,
+"index": 0,
+"translation": "La réponse est claire.",
+"analysis": [
+"la réponse",
+"claire"
+]
+},
+{
+"word_id": 320,
+"index": 1,
+"translation": "Ses paroles étaient claires.",
+"analysis": [
+"était",
+"ses paroles",
+"claires"
+]
+},
+{
+"word_id": 320,
+"index": 2,
+"translation": "Cette chose est claire pour tous.",
+"analysis": [
+"cette",
+"la chose",
+"claire",
+"pour tous"
+]
+},
+{
+"word_id": 321,
+"index": 0,
+"translation": "L’homme s’est hâté sur le chemin.",
+"analysis": [
+"s’est hâté",
+"l’homme",
+"dans",
+"le chemin"
+]
+},
+{
+"word_id": 321,
+"index": 1,
+"translation": "Nous nous sommes hâtés pour arriver avant la nuit.",
+"analysis": [
+"nous nous sommes hâtés",
+"pour arriver",
+"avant",
+"la nuit"
+]
+},
+{
+"word_id": 321,
+"index": 2,
+"translation": "Le cheval s’est précipité vers la maison.",
+"analysis": [
+"s’est précipité",
+"le cheval",
+"vers",
+"la maison"
+]
+},
+{
+"word_id": 322,
+"index": 0,
+"translation": "L’homme était lent dans son travail.",
+"analysis": [
+"était lent",
+"l’homme",
+"dans",
+"son travail"
+]
+},
+{
+"word_id": 322,
+"index": 1,
+"translation": "L’horloge retardait.",
+"analysis": [
+"retardait",
+"l’horloge"
+]
+},
+{
+"word_id": 322,
+"index": 2,
+"translation": "La réponse est arrivée tard.",
+"analysis": [
+"est arrivée tard",
+"la réponse"
+]
+},
+{
+"word_id": 323,
+"index": 0,
+"translation": "Le soir approchait.",
+"analysis": [
+"s’approchait",
+"le soir"
+]
+},
+{
+"word_id": 323,
+"index": 1,
+"translation": "Nous nous sommes approchés de la ville.",
+"analysis": [
+"nous nous sommes approchés",
+"-",
+"la ville"
+]
+},
+{
+"word_id": 323,
+"index": 2,
+"translation": "L’heure de la prière approchait.",
+"analysis": [
+"s’approchait",
+"l’heure",
+"de la prière"
+]
+},
+{
+"word_id": 324,
+"index": 0,
+"translation": "Le roi a envoyé un messager au peuple.",
+"analysis": [
+"a envoyé",
+"le roi",
+"un messager",
+"vers",
+"le peuple"
+]
+},
+{
+"word_id": 324,
+"index": 1,
+"translation": "Allah a envoyé les prophètes aux gens.",
+"analysis": [
+"a envoyé",
+"Allah",
+"les prophètes",
+"aux gens"
+]
+},
+{
+"word_id": 324,
+"index": 2,
+"translation": "L’émir a envoyé une armée.",
+"analysis": [
+"a envoyé",
+"l’émir",
+"une armée"
+]
+},
+{
+"word_id": 325,
+"index": 0,
+"translation": "L’homme a atteint la ville.",
+"analysis": [
+"a atteint",
+"l’homme",
+"la ville"
+]
+},
+{
+"word_id": 325,
+"index": 1,
+"translation": "Le garçon a atteint l’âge adulte.",
+"analysis": [
+"a atteint",
+"le garçon",
+"l’âge",
+"de la maturité"
+]
+},
+{
+"word_id": 325,
+"index": 2,
+"translation": "Une bonne nouvelle nous est parvenue.",
+"analysis": [
+"nous est parvenue",
+"une nouvelle",
+"joyeuse"
+]
+},
+{
+"word_id": 326,
+"index": 0,
+"translation": "L’homme a scellé la lettre.",
+"analysis": [
+"a scellé",
+"l’homme",
+"la lettre"
+]
+},
+{
+"word_id": 326,
+"index": 1,
+"translation": "L’étudiant a terminé la récitation du Coran.",
+"analysis": [
+"a terminé",
+"l’étudiant",
+"le Coran"
+]
+},
+{
+"word_id": 326,
+"index": 2,
+"translation": "Nous avons clos la réunion par des remerciements.",
+"analysis": [
+"nous avons clos",
+"la réunion",
+"avec le remerciement"
+]
+},
+{
+"word_id": 327,
+"index": 0,
+"translation": "Le garçon est tombé par terre.",
+"analysis": [
+"est tombé",
+"le garçon",
+"sur",
+"le sol"
+]
+},
+{
+"word_id": 327,
+"index": 1,
+"translation": "Les feuilles sont tombées de l’arbre.",
+"analysis": [
+"sont tombées",
+"les feuilles",
+"de",
+"l’arbre"
+]
+},
+{
+"word_id": 327,
+"index": 2,
+"translation": "La pluie est tombée la nuit.",
+"analysis": [
+"est tombée",
+"la pluie",
+"la nuit"
+]
+},
+{
+"word_id": 328,
+"index": 0,
+"translation": "L’homme a attaché le cheval.",
+"analysis": [
+"a attaché",
+"l’homme",
+"le cheval"
+]
+},
+{
+"word_id": 328,
+"index": 1,
+"translation": "Nous avons attaché le bateau avec la corde.",
+"analysis": [
+"nous avons attaché",
+"le bateau",
+"avec la corde"
+]
+},
+{
+"word_id": 328,
+"index": 2,
+"translation": "La femme a noué ses cheveux.",
+"analysis": [
+"a noué",
+"la femme",
+"ses cheveux"
+]
+},
+{
+"word_id": 329,
+"index": 0,
+"translation": "Les nuages ont couvert le ciel.",
+"analysis": [
+"ont couvert",
+"les nuages",
+"le ciel"
+]
+},
+{
+"word_id": 329,
+"index": 1,
+"translation": "Ce nuage est noir.",
+"analysis": [
+"ce",
+"le nuage",
+"noir"
+]
+},
+{
+"word_id": 329,
+"index": 2,
+"translation": "La pluie est venue des nuages.",
+"analysis": [
+"est venue",
+"la pluie",
+"de",
+"les nuages"
+]
+},
+{
+"word_id": 330,
+"index": 0,
+"translation": "Nous avons vu l’éclair dans le ciel.",
+"analysis": [
+"nous avons vu",
+"l’éclair",
+"dans",
+"le ciel"
+]
+},
+{
+"word_id": 330,
+"index": 1,
+"translation": "L’éclair était puissant.",
+"analysis": [
+"était",
+"l’éclair",
+"puissant"
+]
+},
+{
+"word_id": 330,
+"index": 2,
+"translation": "Nous avons entendu le tonnerre après l’éclair.",
+"analysis": [
+"nous avons entendu",
+"le tonnerre",
+"après",
+"l’éclair"
+]
+},
+{
+"word_id": 331,
+"index": 0,
+"translation": "Le tonnerre était fort.",
+"analysis": [
+"était",
+"le tonnerre",
+"fort"
+]
+},
+{
+"word_id": 331,
+"index": 1,
+"translation": "Le tonnerre nous a effrayés.",
+"analysis": [
+"nous a effrayés",
+"le tonnerre"
+]
+},
+{
+"word_id": 331,
+"index": 2,
+"translation": "Le tonnerre est venu avec la pluie.",
+"analysis": [
+"est venu",
+"le tonnerre",
+"avec",
+"la pluie"
+]
+},
+{
+"word_id": 332,
+"index": 0,
+"translation": "La neige a couvert la montagne.",
+"analysis": [
+"a couvert",
+"la neige",
+"la montagne"
+]
+},
+{
+"word_id": 332,
+"index": 1,
+"translation": "Cette neige est blanche.",
+"analysis": [
+"cette",
+"la neige",
+"blanche"
+]
+},
+{
+"word_id": 332,
+"index": 2,
+"translation": "La neige est très froide.",
+"analysis": [
+"la neige",
+"froide",
+"très"
+]
+},
+{
+"word_id": 333,
+"index": 0,
+"translation": "Nous avons voyagé vers une île lointaine.",
+"analysis": [
+"nous avons voyagé",
+"vers",
+"une île",
+"lointaine"
+]
+},
+{
+"word_id": 333,
+"index": 1,
+"translation": "Cette île est petite.",
+"analysis": [
+"cette",
+"l’île",
+"petite"
+]
+},
+{
+"word_id": 333,
+"index": 2,
+"translation": "La mer entourait l’île.",
+"analysis": [
+"a entouré",
+"la mer",
+"l’île"
+]
+},
+{
+"word_id": 334,
+"index": 0,
+"translation": "L’homme a creusé un puits.",
+"analysis": [
+"a creusé",
+"l’homme",
+"un puits"
+]
+},
+{
+"word_id": 334,
+"index": 1,
+"translation": "Nous avons bu au puits.",
+"analysis": [
+"nous avons bu",
+"de",
+"le puits"
+]
+},
+{
+"word_id": 334,
+"index": 2,
+"translation": "Ce puits est profond.",
+"analysis": [
+"ce",
+"le puits",
+"profond"
+]
+},
+{
+"word_id": 335,
+"index": 0,
+"translation": "L’homme a traversé le pont.",
+"analysis": [
+"a traversé",
+"l’homme",
+"le pont"
+]
+},
+{
+"word_id": 335,
+"index": 1,
+"translation": "Ce pont est long.",
+"analysis": [
+"ce",
+"le pont",
+"long"
+]
+},
+{
+"word_id": 335,
+"index": 2,
+"translation": "L’ingénieur a construit un nouveau pont.",
+"analysis": [
+"a construit",
+"l’ingénieur",
+"un pont",
+"nouveau"
+]
+},
+{
+"word_id": 336,
+"index": 0,
+"translation": "L’os de sa jambe s’est brisé.",
+"analysis": [
+"s’est brisé",
+"l’os",
+"de sa jambe"
+]
+},
+{
+"word_id": 336,
+"index": 1,
+"translation": "Cet os est grand.",
+"analysis": [
+"cet",
+"l’os",
+"grand"
+]
+},
+{
+"word_id": 336,
+"index": 2,
+"translation": "Nous avons trouvé un vieil os.",
+"analysis": [
+"nous avons trouvé",
+"un os",
+"ancien"
+]
+},
+{
+"word_id": 337,
+"index": 0,
+"translation": "Ses cheveux sont longs.",
+"analysis": [
+"ses cheveux",
+"longs"
+]
+},
+{
+"word_id": 337,
+"index": 1,
+"translation": "La femme a coupé ses cheveux.",
+"analysis": [
+"a coupé",
+"la femme",
+"ses cheveux"
+]
+},
+{
+"word_id": 337,
+"index": 2,
+"translation": "Les cheveux de l’homme sont blancs.",
+"analysis": [
+"les cheveux",
+"de l’homme",
+"blancs"
+]
+},
+{
+"word_id": 338,
+"index": 0,
+"translation": "La mère a coupé les ongles de son enfant.",
+"analysis": [
+"a coupé",
+"la mère",
+"les ongles",
+"de son enfant"
+]
+},
+{
+"word_id": 338,
+"index": 1,
+"translation": "Son ongle est long.",
+"analysis": [
+"son ongle",
+"long"
+]
+},
+{
+"word_id": 338,
+"index": 2,
+"translation": "La femme s’est cassé l’ongle.",
+"analysis": [
+"a cassé",
+"la femme",
+"son ongle"
+]
+},
+{
+"word_id": 339,
+"index": 0,
+"translation": "Le chasseur a brisé l’aile de l’oiseau.",
+"analysis": [
+"a brisé",
+"le chasseur",
+"l’aile",
+"de l’oiseau"
+]
+},
+{
+"word_id": 339,
+"index": 1,
+"translation": "L’aile de l’oiseau est grande.",
+"analysis": [
+"l’aile",
+"de l’oiseau",
+"grande"
+]
+},
+{
+"word_id": 339,
+"index": 2,
+"translation": "L’oiseau a ouvert son aile.",
+"analysis": [
+"a ouvert",
+"l’oiseau",
+"son aile"
+]
+},
+{
+"word_id": 340,
+"index": 0,
+"translation": "La poussière a couvert le chemin.",
+"analysis": [
+"a couvert",
+"la poussière",
+"le chemin"
+]
+},
+{
+"word_id": 340,
+"index": 1,
+"translation": "Nous avons semé les graines dans la terre.",
+"analysis": [
+"nous avons semé",
+"les graines",
+"dans",
+"la terre"
+]
+},
+{
+"word_id": 340,
+"index": 2,
+"translation": "Cette terre est fertile.",
+"analysis": [
+"cette",
+"la terre",
+"fertile"
+]
+},
+{
+"word_id": 341,
+"index": 0,
+"translation": "Nous avons marché sur le sable.",
+"analysis": [
+"nous avons marché",
+"sur",
+"le sable"
+]
+},
+{
+"word_id": 341,
+"index": 1,
+"translation": "Ce sable est chaud.",
+"analysis": [
+"ce",
+"le sable",
+"chaud"
+]
+},
+{
+"word_id": 341,
+"index": 2,
+"translation": "Les enfants ont construit une maison de sable.",
+"analysis": [
+"ont construit",
+"les enfants",
+"une maison",
+"de",
+"sable"
+]
+},
+{
+"word_id": 342,
+"index": 0,
+"translation": "L’homme est entré dans la grotte.",
+"analysis": [
+"est entré",
+"l’homme",
+"la grotte"
+]
+},
+{
+"word_id": 342,
+"index": 1,
+"translation": "Cette grotte est sombre.",
+"analysis": [
+"cette",
+"la grotte",
+"sombre"
+]
+},
+{
+"word_id": 342,
+"index": 2,
+"translation": "Le garçon s’est caché dans la grotte.",
+"analysis": [
+"s’est caché",
+"le garçon",
+"dans",
+"la grotte"
+]
+},
+{
+"word_id": 343,
+"index": 0,
+"translation": "Ce chemin est large.",
+"analysis": [
+"ce",
+"le chemin",
+"large"
+]
+},
+{
+"word_id": 343,
+"index": 1,
+"translation": "Il a de larges épaules.",
+"analysis": [
+"il a",
+"une épaule",
+"large"
+]
+},
+{
+"word_id": 343,
+"index": 2,
+"translation": "Le fleuve était large.",
+"analysis": [
+"était",
+"le fleuve",
+"large"
+]
+},
+{
+"word_id": 344,
+"index": 0,
+"translation": "Le fleuve était profond.",
+"analysis": [
+"était",
+"le fleuve",
+"profond"
+]
+},
+{
+"word_id": 344,
+"index": 1,
+"translation": "Le puits était profond.",
+"analysis": [
+"était",
+"le puits",
+"profond"
+]
+},
+{
+"word_id": 344,
+"index": 2,
+"translation": "Nous avons creusé un trou profond.",
+"analysis": [
+"nous avons creusé",
+"un trou",
+"profond"
+]
+},
+{
+"word_id": 345,
+"index": 0,
+"translation": "Cette pierre est rugueuse.",
+"analysis": [
+"cette",
+"la pierre",
+"rugueuse"
+]
+},
+{
+"word_id": 345,
+"index": 1,
+"translation": "Sa voix est rauque.",
+"analysis": [
+"sa voix",
+"rauque"
+]
+},
+{
+"word_id": 345,
+"index": 2,
+"translation": "Le tissu était rêche.",
+"analysis": [
+"était",
+"le tissu",
+"rêche"
+]
+},
+{
+"word_id": 346,
+"index": 0,
+"translation": "La maison est sombre la nuit.",
+"analysis": [
+"la maison",
+"sombre",
+"la nuit"
+]
+},
+{
+"word_id": 346,
+"index": 1,
+"translation": "La pièce était sombre.",
+"analysis": [
+"était",
+"la pièce",
+"sombre"
+]
+},
+{
+"word_id": 346,
+"index": 2,
+"translation": "Le chemin est sombre sans lampe.",
+"analysis": [
+"le chemin",
+"sombre",
+"sans",
+"lampe"
+]
+},
+{
+"word_id": 347,
+"index": 0,
+"translation": "Cet homme est petit.",
+"analysis": [
+"cet",
+"l’homme",
+"petit"
+]
+},
+{
+"word_id": 347,
+"index": 1,
+"translation": "Le chemin était court.",
+"analysis": [
+"était",
+"le chemin",
+"court"
+]
+},
+{
+"word_id": 347,
+"index": 2,
+"translation": "Ses cheveux sont courts.",
+"analysis": [
+"ses cheveux",
+"courts"
+]
+},
+{
+"word_id": 348,
+"index": 0,
+"translation": "Ce pain est sec.",
+"analysis": [
+"ce",
+"le pain",
+"sec"
+]
+},
+{
+"word_id": 348,
+"index": 1,
+"translation": "Le sol était sec.",
+"analysis": [
+"était",
+"le sol",
+"sec"
+]
+},
+{
+"word_id": 348,
+"index": 2,
+"translation": "Cette branche est sèche.",
+"analysis": [
+"cette",
+"la branche",
+"sèche"
+]
+},
+{
+"word_id": 349,
+"index": 0,
+"translation": "Cet aliment est moelleux.",
+"analysis": [
+"cet",
+"l’aliment",
+"moelleux"
+]
+},
+{
+"word_id": 349,
+"index": 1,
+"translation": "Le sol était humide après la pluie.",
+"analysis": [
+"était",
+"le sol",
+"humide",
+"après",
+"la pluie"
+]
+},
+{
+"word_id": 349,
+"index": 2,
+"translation": "Ce pain est moelleux.",
+"analysis": [
+"ce",
+"le pain",
+"moelleux"
+]
+},
+{
+"word_id": 350,
+"index": 0,
+"translation": "Nous avons peu d’eau.",
+"analysis": [
+"nous avons",
+"eau",
+"peu"
+]
+},
+{
+"word_id": 350,
+"index": 1,
+"translation": "La nourriture était peu abondante.",
+"analysis": [
+"était",
+"la nourriture",
+"peu"
+]
+},
+{
+"word_id": 350,
+"index": 2,
+"translation": "Son savoir est maigre.",
+"analysis": [
+"son savoir",
+"maigre"
+]
 }
 ]

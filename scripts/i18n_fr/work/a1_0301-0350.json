@@ -1,0 +1,1496 @@
+{
+ "words": {
+  "301": [
+   "la fenêtre"
+  ],
+  "302": [
+   "le mur"
+  ],
+  "303": [
+   "la chaise"
+  ],
+  "304": [
+   "le lit"
+  ],
+  "305": [
+   "la lampe"
+  ],
+  "306": [
+   "la corde"
+  ],
+  "307": [
+   "l’aiguille"
+  ],
+  "308": [
+   "le miroir"
+  ],
+  "309": [
+   "l’horloge / l’heure"
+  ],
+  "310": [
+   "l’occasion"
+  ],
+  "311": [
+   "le problème"
+  ],
+  "312": [
+   "la solution"
+  ],
+  "313": [
+   "difficile"
+  ],
+  "314": [
+   "possible"
+  ],
+  "315": [
+   "important"
+  ],
+  "316": [
+   "dangereux"
+  ],
+  "317": [
+   "sûr"
+  ],
+  "318": [
+   "différent"
+  ],
+  "319": [
+   "semblable"
+  ],
+  "320": [
+   "clair"
+  ],
+  "321": [
+   "se hâter",
+   "la hâte"
+  ],
+  "322": [
+   "être lent",
+   "la lenteur"
+  ],
+  "323": [
+   "s’approcher",
+   "l’approche"
+  ],
+  "324": [
+   "envoyer / ressusciter",
+   "l’envoi / la résurrection"
+  ],
+  "325": [
+   "atteindre",
+   "le fait d’atteindre"
+  ],
+  "326": [
+   "sceller / achever",
+   "le scellement"
+  ],
+  "327": [
+   "tomber",
+   "la chute"
+  ],
+  "328": [
+   "attacher",
+   "le fait d’attacher"
+  ],
+  "329": [
+   "le nuage"
+  ],
+  "330": [
+   "l’éclair"
+  ],
+  "331": [
+   "le tonnerre"
+  ],
+  "332": [
+   "la neige"
+  ],
+  "333": [
+   "l’île"
+  ],
+  "334": [
+   "le puits"
+  ],
+  "335": [
+   "le pont"
+  ],
+  "336": [
+   "l’os"
+  ],
+  "337": [
+   "les cheveux"
+  ],
+  "338": [
+   "l’ongle"
+  ],
+  "339": [
+   "l’aile"
+  ],
+  "340": [
+   "la poussière / la terre"
+  ],
+  "341": [
+   "le sable"
+  ],
+  "342": [
+   "la grotte"
+  ],
+  "343": [
+   "large"
+  ],
+  "344": [
+   "profond"
+  ],
+  "345": [
+   "rugueux"
+  ],
+  "346": [
+   "sombre"
+  ],
+  "347": [
+   "court / petit"
+  ],
+  "348": [
+   "sec"
+  ],
+  "349": [
+   "humide / moelleux"
+  ],
+  "350": [
+   "peu / rare"
+  ]
+ },
+ "sentences": {
+  "301": [
+   [
+    "Le garçon a ouvert la fenêtre.",
+    [
+     "a ouvert",
+     "le garçon",
+     "la fenêtre"
+    ]
+   ],
+   [
+    "J’ai regardé par la fenêtre.",
+    [
+     "j’ai regardé",
+     "de",
+     "la fenêtre"
+    ]
+   ],
+   [
+    "Cette fenêtre est grande.",
+    [
+     "cette",
+     "la fenêtre",
+     "grande"
+    ]
+   ]
+  ],
+  "302": [
+   [
+    "L’homme a construit un mur.",
+    [
+     "a construit",
+     "l’homme",
+     "un mur"
+    ]
+   ],
+   [
+    "Le mur s’est effondré.",
+    [
+     "s’est effondré",
+     "le mur"
+    ]
+   ],
+   [
+    "Il y a un tableau sur le mur.",
+    [
+     "sur",
+     "le mur",
+     "un tableau"
+    ]
+   ]
+  ],
+  "303": [
+   [
+    "La femme s’est assise sur la chaise.",
+    [
+     "s’est assise",
+     "la femme",
+     "sur",
+     "la chaise"
+    ]
+   ],
+   [
+    "Cette chaise est ancienne.",
+    [
+     "cette",
+     "la chaise",
+     "ancienne"
+    ]
+   ],
+   [
+    "Nous avons porté les chaises dans la pièce.",
+    [
+     "nous avons porté",
+     "les chaises",
+     "dans",
+     "la pièce"
+    ]
+   ]
+  ],
+  "304": [
+   [
+    "L’enfant a dormi sur le lit.",
+    [
+     "a dormi",
+     "l’enfant",
+     "sur",
+     "le lit"
+    ]
+   ],
+   [
+    "Ce lit est doux.",
+    [
+     "ce",
+     "le lit",
+     "doux"
+    ]
+   ],
+   [
+    "La femme était assise sur le lit.",
+    [
+     "était assise",
+     "la femme",
+     "sur",
+     "le lit"
+    ]
+   ]
+  ],
+  "305": [
+   [
+    "L’homme a allumé la lampe.",
+    [
+     "a allumé",
+     "l’homme",
+     "la lampe"
+    ]
+   ],
+   [
+    "Cette lampe est puissante.",
+    [
+     "cette",
+     "la lampe",
+     "puissante"
+    ]
+   ],
+   [
+    "La lampe a éclairé la pièce.",
+    [
+     "a éclairé",
+     "la lampe",
+     "la pièce"
+    ]
+   ]
+  ],
+  "306": [
+   [
+    "L’homme a attaché la corde.",
+    [
+     "a attaché",
+     "l’homme",
+     "la corde"
+    ]
+   ],
+   [
+    "Cette corde est longue.",
+    [
+     "cette",
+     "la corde",
+     "longue"
+    ]
+   ],
+   [
+    "Il est tombé de la corde.",
+    [
+     "il est tombé",
+     "de",
+     "la corde"
+    ]
+   ]
+  ],
+  "307": [
+   [
+    "La femme a cousu avec l’aiguille.",
+    [
+     "a cousu",
+     "la femme",
+     "avec l’aiguille"
+    ]
+   ],
+   [
+    "Cette aiguille est petite.",
+    [
+     "cette",
+     "l’aiguille",
+     "petite"
+    ]
+   ],
+   [
+    "La mère a perdu son aiguille.",
+    [
+     "a perdu",
+     "la mère",
+     "son aiguille"
+    ]
+   ]
+  ],
+  "308": [
+   [
+    "La femme s’est regardée dans le miroir.",
+    [
+     "a regardé",
+     "la femme",
+     "dans",
+     "le miroir"
+    ]
+   ],
+   [
+    "Ce miroir est ancien.",
+    [
+     "ce",
+     "le miroir",
+     "ancien"
+    ]
+   ],
+   [
+    "Le garçon a cassé le miroir.",
+    [
+     "a cassé",
+     "le garçon",
+     "le miroir"
+    ]
+   ]
+  ],
+  "309": [
+   [
+    "Il a regardé l’horloge.",
+    [
+     "il a regardé",
+     "vers",
+     "l’horloge"
+    ]
+   ],
+   [
+    "Nous avons attendu une heure entière.",
+    [
+     "nous avons attendu",
+     "une heure",
+     "entière"
+    ]
+   ],
+   [
+    "Cette montre est chère.",
+    [
+     "cette",
+     "la montre",
+     "chère"
+    ]
+   ]
+  ],
+  "310": [
+   [
+    "L’homme a trouvé une bonne occasion.",
+    [
+     "a trouvé",
+     "l’homme",
+     "une occasion",
+     "bonne"
+    ]
+   ],
+   [
+    "Ne manque pas l’occasion.",
+    [
+     "ne … pas",
+     "manque",
+     "l’occasion"
+    ]
+   ],
+   [
+    "C’est une occasion rare.",
+    [
+     "c’est",
+     "une occasion",
+     "rare"
+    ]
+   ]
+  ],
+  "311": [
+   [
+    "Nous avons résolu le problème.",
+    [
+     "nous avons résolu",
+     "le problème"
+    ]
+   ],
+   [
+    "C’est un grand problème.",
+    [
+     "c’est",
+     "un problème",
+     "grand"
+    ]
+   ],
+   [
+    "Nous avons fait face à un nouveau problème.",
+    [
+     "nous avons affronté",
+     "un problème",
+     "nouveau"
+    ]
+   ]
+  ],
+  "312": [
+   [
+    "Nous avons trouvé une solution au problème.",
+    [
+     "nous avons trouvé",
+     "une solution",
+     "pour le problème"
+    ]
+   ],
+   [
+    "Il n’y a pas de solution à ce problème.",
+    [
+     "il n’y a pas",
+     "solution",
+     "pour ce",
+     "problème"
+    ]
+   ],
+   [
+    "La solution était simple.",
+    [
+     "était",
+     "la solution",
+     "simple"
+    ]
+   ]
+  ],
+  "313": [
+   [
+    "Cette question est difficile.",
+    [
+     "cette",
+     "la question",
+     "difficile"
+    ]
+   ],
+   [
+    "Le voyage a été difficile.",
+    [
+     "était",
+     "le voyage",
+     "difficile"
+    ]
+   ],
+   [
+    "Le chemin est difficile en hiver.",
+    [
+     "le chemin",
+     "difficile",
+     "en",
+     "l’hiver"
+    ]
+   ]
+  ],
+  "314": [
+   [
+    "Cette chose est possible.",
+    [
+     "cette",
+     "la chose",
+     "possible"
+    ]
+   ],
+   [
+    "Il est possible qu’il réussisse.",
+    [
+     "de",
+     "le possible",
+     "que",
+     "il réussisse"
+    ]
+   ],
+   [
+    "Est-ce possible ?",
+    [
+     "(particule interrogative)",
+     "cela",
+     "possible"
+    ]
+   ]
+  ],
+  "315": [
+   [
+    "Cette chose est importante.",
+    [
+     "cette",
+     "la chose",
+     "importante"
+    ]
+   ],
+   [
+    "La santé est plus importante que l’argent.",
+    [
+     "la santé",
+     "plus importante",
+     "que",
+     "l’argent"
+    ]
+   ],
+   [
+    "C’est une leçon importante.",
+    [
+     "c’est",
+     "une leçon",
+     "importante"
+    ]
+   ]
+  ],
+  "316": [
+   [
+    "Ce chemin est dangereux.",
+    [
+     "ce",
+     "le chemin",
+     "dangereux"
+    ]
+   ],
+   [
+    "La maladie était dangereuse.",
+    [
+     "était",
+     "la maladie",
+     "dangereuse"
+    ]
+   ],
+   [
+    "La mer est dangereuse à cette époque.",
+    [
+     "la mer",
+     "dangereuse",
+     "à",
+     "cette",
+     "période"
+    ]
+   ]
+  ],
+  "317": [
+   [
+    "Ce pays est sûr.",
+    [
+     "ce",
+     "le pays",
+     "sûr"
+    ]
+   ],
+   [
+    "Nous avons vécu dans un endroit sûr.",
+    [
+     "nous avons vécu",
+     "dans",
+     "un endroit",
+     "sûr"
+    ]
+   ],
+   [
+    "Le chemin est sûr maintenant.",
+    [
+     "le chemin",
+     "sûr",
+     "maintenant"
+    ]
+   ]
+  ],
+  "318": [
+   [
+    "Les gens ont des opinions différentes.",
+    [
+     "les gens ont",
+     "opinions",
+     "différentes"
+    ]
+   ],
+   [
+    "Ce livre est différent de celui-là.",
+    [
+     "ce",
+     "le livre",
+     "différent",
+     "de",
+     "celui-là"
+    ]
+   ],
+   [
+    "Les gens sont différents dans leurs opinions.",
+    [
+     "les gens",
+     "différents",
+     "dans",
+     "leurs opinions"
+    ]
+   ]
+  ],
+  "319": [
+   [
+    "Cette situation est semblable à la première.",
+    [
+     "cette",
+     "la situation",
+     "semblable",
+     "à la première"
+    ]
+   ],
+   [
+    "Sa voix ressemble à la voix de son père.",
+    [
+     "sa voix",
+     "semblable",
+     "à la voix",
+     "de son père"
+    ]
+   ],
+   [
+    "Nous avons trouvé une solution semblable.",
+    [
+     "nous avons trouvé",
+     "une solution",
+     "semblable"
+    ]
+   ]
+  ],
+  "320": [
+   [
+    "La réponse est claire.",
+    [
+     "la réponse",
+     "claire"
+    ]
+   ],
+   [
+    "Ses paroles étaient claires.",
+    [
+     "était",
+     "ses paroles",
+     "claires"
+    ]
+   ],
+   [
+    "Cette chose est claire pour tous.",
+    [
+     "cette",
+     "la chose",
+     "claire",
+     "pour tous"
+    ]
+   ]
+  ],
+  "321": [
+   [
+    "L’homme s’est hâté sur le chemin.",
+    [
+     "s’est hâté",
+     "l’homme",
+     "dans",
+     "le chemin"
+    ]
+   ],
+   [
+    "Nous nous sommes hâtés pour arriver avant la nuit.",
+    [
+     "nous nous sommes hâtés",
+     "pour arriver",
+     "avant",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le cheval s’est précipité vers la maison.",
+    [
+     "s’est précipité",
+     "le cheval",
+     "vers",
+     "la maison"
+    ]
+   ]
+  ],
+  "322": [
+   [
+    "L’homme était lent dans son travail.",
+    [
+     "était lent",
+     "l’homme",
+     "dans",
+     "son travail"
+    ]
+   ],
+   [
+    "L’horloge retardait.",
+    [
+     "retardait",
+     "l’horloge"
+    ]
+   ],
+   [
+    "La réponse est arrivée tard.",
+    [
+     "est arrivée tard",
+     "la réponse"
+    ]
+   ]
+  ],
+  "323": [
+   [
+    "Le soir approchait.",
+    [
+     "s’approchait",
+     "le soir"
+    ]
+   ],
+   [
+    "Nous nous sommes approchés de la ville.",
+    [
+     "nous nous sommes approchés",
+     "-",
+     "la ville"
+    ]
+   ],
+   [
+    "L’heure de la prière approchait.",
+    [
+     "s’approchait",
+     "l’heure",
+     "de la prière"
+    ]
+   ]
+  ],
+  "324": [
+   [
+    "Le roi a envoyé un messager au peuple.",
+    [
+     "a envoyé",
+     "le roi",
+     "un messager",
+     "vers",
+     "le peuple"
+    ]
+   ],
+   [
+    "Allah a envoyé les prophètes aux gens.",
+    [
+     "a envoyé",
+     "Allah",
+     "les prophètes",
+     "aux gens"
+    ]
+   ],
+   [
+    "L’émir a envoyé une armée.",
+    [
+     "a envoyé",
+     "l’émir",
+     "une armée"
+    ]
+   ]
+  ],
+  "325": [
+   [
+    "L’homme a atteint la ville.",
+    [
+     "a atteint",
+     "l’homme",
+     "la ville"
+    ]
+   ],
+   [
+    "Le garçon a atteint l’âge adulte.",
+    [
+     "a atteint",
+     "le garçon",
+     "l’âge",
+     "de la maturité"
+    ]
+   ],
+   [
+    "Une bonne nouvelle nous est parvenue.",
+    [
+     "nous est parvenue",
+     "une nouvelle",
+     "joyeuse"
+    ]
+   ]
+  ],
+  "326": [
+   [
+    "L’homme a scellé la lettre.",
+    [
+     "a scellé",
+     "l’homme",
+     "la lettre"
+    ]
+   ],
+   [
+    "L’étudiant a terminé la récitation du Coran.",
+    [
+     "a terminé",
+     "l’étudiant",
+     "le Coran"
+    ]
+   ],
+   [
+    "Nous avons clos la réunion par des remerciements.",
+    [
+     "nous avons clos",
+     "la réunion",
+     "avec le remerciement"
+    ]
+   ]
+  ],
+  "327": [
+   [
+    "Le garçon est tombé par terre.",
+    [
+     "est tombé",
+     "le garçon",
+     "sur",
+     "le sol"
+    ]
+   ],
+   [
+    "Les feuilles sont tombées de l’arbre.",
+    [
+     "sont tombées",
+     "les feuilles",
+     "de",
+     "l’arbre"
+    ]
+   ],
+   [
+    "La pluie est tombée la nuit.",
+    [
+     "est tombée",
+     "la pluie",
+     "la nuit"
+    ]
+   ]
+  ],
+  "328": [
+   [
+    "L’homme a attaché le cheval.",
+    [
+     "a attaché",
+     "l’homme",
+     "le cheval"
+    ]
+   ],
+   [
+    "Nous avons attaché le bateau avec la corde.",
+    [
+     "nous avons attaché",
+     "le bateau",
+     "avec la corde"
+    ]
+   ],
+   [
+    "La femme a noué ses cheveux.",
+    [
+     "a noué",
+     "la femme",
+     "ses cheveux"
+    ]
+   ]
+  ],
+  "329": [
+   [
+    "Les nuages ont couvert le ciel.",
+    [
+     "ont couvert",
+     "les nuages",
+     "le ciel"
+    ]
+   ],
+   [
+    "Ce nuage est noir.",
+    [
+     "ce",
+     "le nuage",
+     "noir"
+    ]
+   ],
+   [
+    "La pluie est venue des nuages.",
+    [
+     "est venue",
+     "la pluie",
+     "de",
+     "les nuages"
+    ]
+   ]
+  ],
+  "330": [
+   [
+    "Nous avons vu l’éclair dans le ciel.",
+    [
+     "nous avons vu",
+     "l’éclair",
+     "dans",
+     "le ciel"
+    ]
+   ],
+   [
+    "L’éclair était puissant.",
+    [
+     "était",
+     "l’éclair",
+     "puissant"
+    ]
+   ],
+   [
+    "Nous avons entendu le tonnerre après l’éclair.",
+    [
+     "nous avons entendu",
+     "le tonnerre",
+     "après",
+     "l’éclair"
+    ]
+   ]
+  ],
+  "331": [
+   [
+    "Le tonnerre était fort.",
+    [
+     "était",
+     "le tonnerre",
+     "fort"
+    ]
+   ],
+   [
+    "Le tonnerre nous a effrayés.",
+    [
+     "nous a effrayés",
+     "le tonnerre"
+    ]
+   ],
+   [
+    "Le tonnerre est venu avec la pluie.",
+    [
+     "est venu",
+     "le tonnerre",
+     "avec",
+     "la pluie"
+    ]
+   ]
+  ],
+  "332": [
+   [
+    "La neige a couvert la montagne.",
+    [
+     "a couvert",
+     "la neige",
+     "la montagne"
+    ]
+   ],
+   [
+    "Cette neige est blanche.",
+    [
+     "cette",
+     "la neige",
+     "blanche"
+    ]
+   ],
+   [
+    "La neige est très froide.",
+    [
+     "la neige",
+     "froide",
+     "très"
+    ]
+   ]
+  ],
+  "333": [
+   [
+    "Nous avons voyagé vers une île lointaine.",
+    [
+     "nous avons voyagé",
+     "vers",
+     "une île",
+     "lointaine"
+    ]
+   ],
+   [
+    "Cette île est petite.",
+    [
+     "cette",
+     "l’île",
+     "petite"
+    ]
+   ],
+   [
+    "La mer entourait l’île.",
+    [
+     "a entouré",
+     "la mer",
+     "l’île"
+    ]
+   ]
+  ],
+  "334": [
+   [
+    "L’homme a creusé un puits.",
+    [
+     "a creusé",
+     "l’homme",
+     "un puits"
+    ]
+   ],
+   [
+    "Nous avons bu au puits.",
+    [
+     "nous avons bu",
+     "de",
+     "le puits"
+    ]
+   ],
+   [
+    "Ce puits est profond.",
+    [
+     "ce",
+     "le puits",
+     "profond"
+    ]
+   ]
+  ],
+  "335": [
+   [
+    "L’homme a traversé le pont.",
+    [
+     "a traversé",
+     "l’homme",
+     "le pont"
+    ]
+   ],
+   [
+    "Ce pont est long.",
+    [
+     "ce",
+     "le pont",
+     "long"
+    ]
+   ],
+   [
+    "L’ingénieur a construit un nouveau pont.",
+    [
+     "a construit",
+     "l’ingénieur",
+     "un pont",
+     "nouveau"
+    ]
+   ]
+  ],
+  "336": [
+   [
+    "L’os de sa jambe s’est brisé.",
+    [
+     "s’est brisé",
+     "l’os",
+     "de sa jambe"
+    ]
+   ],
+   [
+    "Cet os est grand.",
+    [
+     "cet",
+     "l’os",
+     "grand"
+    ]
+   ],
+   [
+    "Nous avons trouvé un vieil os.",
+    [
+     "nous avons trouvé",
+     "un os",
+     "ancien"
+    ]
+   ]
+  ],
+  "337": [
+   [
+    "Ses cheveux sont longs.",
+    [
+     "ses cheveux",
+     "longs"
+    ]
+   ],
+   [
+    "La femme a coupé ses cheveux.",
+    [
+     "a coupé",
+     "la femme",
+     "ses cheveux"
+    ]
+   ],
+   [
+    "Les cheveux de l’homme sont blancs.",
+    [
+     "les cheveux",
+     "de l’homme",
+     "blancs"
+    ]
+   ]
+  ],
+  "338": [
+   [
+    "La mère a coupé les ongles de son enfant.",
+    [
+     "a coupé",
+     "la mère",
+     "les ongles",
+     "de son enfant"
+    ]
+   ],
+   [
+    "Son ongle est long.",
+    [
+     "son ongle",
+     "long"
+    ]
+   ],
+   [
+    "La femme s’est cassé l’ongle.",
+    [
+     "a cassé",
+     "la femme",
+     "son ongle"
+    ]
+   ]
+  ],
+  "339": [
+   [
+    "Le chasseur a brisé l’aile de l’oiseau.",
+    [
+     "a brisé",
+     "le chasseur",
+     "l’aile",
+     "de l’oiseau"
+    ]
+   ],
+   [
+    "L’aile de l’oiseau est grande.",
+    [
+     "l’aile",
+     "de l’oiseau",
+     "grande"
+    ]
+   ],
+   [
+    "L’oiseau a ouvert son aile.",
+    [
+     "a ouvert",
+     "l’oiseau",
+     "son aile"
+    ]
+   ]
+  ],
+  "340": [
+   [
+    "La poussière a couvert le chemin.",
+    [
+     "a couvert",
+     "la poussière",
+     "le chemin"
+    ]
+   ],
+   [
+    "Nous avons semé les graines dans la terre.",
+    [
+     "nous avons semé",
+     "les graines",
+     "dans",
+     "la terre"
+    ]
+   ],
+   [
+    "Cette terre est fertile.",
+    [
+     "cette",
+     "la terre",
+     "fertile"
+    ]
+   ]
+  ],
+  "341": [
+   [
+    "Nous avons marché sur le sable.",
+    [
+     "nous avons marché",
+     "sur",
+     "le sable"
+    ]
+   ],
+   [
+    "Ce sable est chaud.",
+    [
+     "ce",
+     "le sable",
+     "chaud"
+    ]
+   ],
+   [
+    "Les enfants ont construit une maison de sable.",
+    [
+     "ont construit",
+     "les enfants",
+     "une maison",
+     "de",
+     "sable"
+    ]
+   ]
+  ],
+  "342": [
+   [
+    "L’homme est entré dans la grotte.",
+    [
+     "est entré",
+     "l’homme",
+     "la grotte"
+    ]
+   ],
+   [
+    "Cette grotte est sombre.",
+    [
+     "cette",
+     "la grotte",
+     "sombre"
+    ]
+   ],
+   [
+    "Le garçon s’est caché dans la grotte.",
+    [
+     "s’est caché",
+     "le garçon",
+     "dans",
+     "la grotte"
+    ]
+   ]
+  ],
+  "343": [
+   [
+    "Ce chemin est large.",
+    [
+     "ce",
+     "le chemin",
+     "large"
+    ]
+   ],
+   [
+    "Il a de larges épaules.",
+    [
+     "il a",
+     "une épaule",
+     "large"
+    ]
+   ],
+   [
+    "Le fleuve était large.",
+    [
+     "était",
+     "le fleuve",
+     "large"
+    ]
+   ]
+  ],
+  "344": [
+   [
+    "Le fleuve était profond.",
+    [
+     "était",
+     "le fleuve",
+     "profond"
+    ]
+   ],
+   [
+    "Le puits était profond.",
+    [
+     "était",
+     "le puits",
+     "profond"
+    ]
+   ],
+   [
+    "Nous avons creusé un trou profond.",
+    [
+     "nous avons creusé",
+     "un trou",
+     "profond"
+    ]
+   ]
+  ],
+  "345": [
+   [
+    "Cette pierre est rugueuse.",
+    [
+     "cette",
+     "la pierre",
+     "rugueuse"
+    ]
+   ],
+   [
+    "Sa voix est rauque.",
+    [
+     "sa voix",
+     "rauque"
+    ]
+   ],
+   [
+    "Le tissu était rêche.",
+    [
+     "était",
+     "le tissu",
+     "rêche"
+    ]
+   ]
+  ],
+  "346": [
+   [
+    "La maison est sombre la nuit.",
+    [
+     "la maison",
+     "sombre",
+     "la nuit"
+    ]
+   ],
+   [
+    "La pièce était sombre.",
+    [
+     "était",
+     "la pièce",
+     "sombre"
+    ]
+   ],
+   [
+    "Le chemin est sombre sans lampe.",
+    [
+     "le chemin",
+     "sombre",
+     "sans",
+     "lampe"
+    ]
+   ]
+  ],
+  "347": [
+   [
+    "Cet homme est petit.",
+    [
+     "cet",
+     "l’homme",
+     "petit"
+    ]
+   ],
+   [
+    "Le chemin était court.",
+    [
+     "était",
+     "le chemin",
+     "court"
+    ]
+   ],
+   [
+    "Ses cheveux sont courts.",
+    [
+     "ses cheveux",
+     "courts"
+    ]
+   ]
+  ],
+  "348": [
+   [
+    "Ce pain est sec.",
+    [
+     "ce",
+     "le pain",
+     "sec"
+    ]
+   ],
+   [
+    "Le sol était sec.",
+    [
+     "était",
+     "le sol",
+     "sec"
+    ]
+   ],
+   [
+    "Cette branche est sèche.",
+    [
+     "cette",
+     "la branche",
+     "sèche"
+    ]
+   ]
+  ],
+  "349": [
+   [
+    "Cet aliment est moelleux.",
+    [
+     "cet",
+     "l’aliment",
+     "moelleux"
+    ]
+   ],
+   [
+    "Le sol était humide après la pluie.",
+    [
+     "était",
+     "le sol",
+     "humide",
+     "après",
+     "la pluie"
+    ]
+   ],
+   [
+    "Ce pain est moelleux.",
+    [
+     "ce",
+     "le pain",
+     "moelleux"
+    ]
+   ]
+  ],
+  "350": [
+   [
+    "Nous avons peu d’eau.",
+    [
+     "nous avons",
+     "eau",
+     "peu"
+    ]
+   ],
+   [
+    "La nourriture était peu abondante.",
+    [
+     "était",
+     "la nourriture",
+     "peu"
+    ]
+   ],
+   [
+    "Son savoir est maigre.",
+    [
+     "son savoir",
+     "maigre"
+    ]
+   ]
+  ]
+ }
+}

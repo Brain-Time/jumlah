@@ -1353,5 +1353,213 @@
 {
 "id": 300,
 "translation": "la pièce"
+},
+{
+"id": 301,
+"translation": "la fenêtre"
+},
+{
+"id": 302,
+"translation": "le mur"
+},
+{
+"id": 303,
+"translation": "la chaise"
+},
+{
+"id": 304,
+"translation": "le lit"
+},
+{
+"id": 305,
+"translation": "la lampe"
+},
+{
+"id": 306,
+"translation": "la corde"
+},
+{
+"id": 307,
+"translation": "l’aiguille"
+},
+{
+"id": 308,
+"translation": "le miroir"
+},
+{
+"id": 309,
+"translation": "l’horloge / l’heure"
+},
+{
+"id": 310,
+"translation": "l’occasion"
+},
+{
+"id": 311,
+"translation": "le problème"
+},
+{
+"id": 312,
+"translation": "la solution"
+},
+{
+"id": 313,
+"translation": "difficile"
+},
+{
+"id": 314,
+"translation": "possible"
+},
+{
+"id": 315,
+"translation": "important"
+},
+{
+"id": 316,
+"translation": "dangereux"
+},
+{
+"id": 317,
+"translation": "sûr"
+},
+{
+"id": 318,
+"translation": "différent"
+},
+{
+"id": 319,
+"translation": "semblable"
+},
+{
+"id": 320,
+"translation": "clair"
+},
+{
+"id": 321,
+"translation": "se hâter",
+"masdar_translation": "la hâte"
+},
+{
+"id": 322,
+"translation": "être lent",
+"masdar_translation": "la lenteur"
+},
+{
+"id": 323,
+"translation": "s’approcher",
+"masdar_translation": "l’approche"
+},
+{
+"id": 324,
+"translation": "envoyer / ressusciter",
+"masdar_translation": "l’envoi / la résurrection"
+},
+{
+"id": 325,
+"translation": "atteindre",
+"masdar_translation": "le fait d’atteindre"
+},
+{
+"id": 326,
+"translation": "sceller / achever",
+"masdar_translation": "le scellement"
+},
+{
+"id": 327,
+"translation": "tomber",
+"masdar_translation": "la chute"
+},
+{
+"id": 328,
+"translation": "attacher",
+"masdar_translation": "le fait d’attacher"
+},
+{
+"id": 329,
+"translation": "le nuage"
+},
+{
+"id": 330,
+"translation": "l’éclair"
+},
+{
+"id": 331,
+"translation": "le tonnerre"
+},
+{
+"id": 332,
+"translation": "la neige"
+},
+{
+"id": 333,
+"translation": "l’île"
+},
+{
+"id": 334,
+"translation": "le puits"
+},
+{
+"id": 335,
+"translation": "le pont"
+},
+{
+"id": 336,
+"translation": "l’os"
+},
+{
+"id": 337,
+"translation": "les cheveux"
+},
+{
+"id": 338,
+"translation": "l’ongle"
+},
+{
+"id": 339,
+"translation": "l’aile"
+},
+{
+"id": 340,
+"translation": "la poussière / la terre"
+},
+{
+"id": 341,
+"translation": "le sable"
+},
+{
+"id": 342,
+"translation": "la grotte"
+},
+{
+"id": 343,
+"translation": "large"
+},
+{
+"id": 344,
+"translation": "profond"
+},
+{
+"id": 345,
+"translation": "rugueux"
+},
+{
+"id": 346,
+"translation": "sombre"
+},
+{
+"id": 347,
+"translation": "court / petit"
+},
+{
+"id": 348,
+"translation": "sec"
+},
+{
+"id": 349,
+"translation": "humide / moelleux"
+},
+{
+"id": 350,
+"translation": "peu / rare"
 }
 ]
