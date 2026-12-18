@@ -1561,5 +1561,221 @@
 {
 "id": 350,
 "translation": "peu / rare"
+},
+{
+"id": 351,
+"translation": "faire le pèlerinage (à la Kaaba)",
+"masdar_translation": "le pèlerinage"
+},
+{
+"id": 352,
+"translation": "jeûner",
+"masdar_translation": "le jeûne"
+},
+{
+"id": 353,
+"translation": "prier",
+"masdar_translation": "la prière"
+},
+{
+"id": 354,
+"translation": "croître / être béni",
+"masdar_translation": "la croissance / la bénédiction"
+},
+{
+"id": 355,
+"translation": "faire le tour de",
+"masdar_translation": "le tour"
+},
+{
+"id": 356,
+"translation": "se prosterner",
+"masdar_translation": "la prosternation"
+},
+{
+"id": 357,
+"translation": "protéger",
+"masdar_translation": "la protection"
+},
+{
+"id": 358,
+"translation": "avoir la charge de / administrer",
+"masdar_translation": "la charge / le pouvoir"
+},
+{
+"id": 359,
+"translation": "la mosquée"
+},
+{
+"id": 360,
+"translation": "la lance"
+},
+{
+"id": 361,
+"translation": "la zakât (l’aumône légale)"
+},
+{
+"id": 362,
+"translation": "l’imam / le guide"
+},
+{
+"id": 363,
+"translation": "le successeur / le calife"
+},
+{
+"id": 364,
+"translation": "le soldat"
+},
+{
+"id": 365,
+"translation": "l’arme"
+},
+{
+"id": 366,
+"translation": "la couronne"
+},
+{
+"id": 367,
+"translation": "le trône"
+},
+{
+"id": 368,
+"translation": "le palais"
+},
+{
+"id": 369,
+"translation": "le commerce"
+},
+{
+"id": 370,
+"translation": "l’argent (métal)"
+},
+{
+"id": 371,
+"translation": "le joyau / la pierre précieuse"
+},
+{
+"id": 372,
+"translation": "la sainteté"
+},
+{
+"id": 373,
+"translation": "indulgent / longanime"
+},
+{
+"id": 374,
+"translation": "miséricordieux"
+},
+{
+"id": 375,
+"translation": "qui pardonne beaucoup"
+},
+{
+"id": 376,
+"translation": "patient"
+},
+{
+"id": 377,
+"translation": "reconnaissant"
+},
+{
+"id": 378,
+"translation": "digne de confiance"
+},
+{
+"id": 379,
+"translation": "sage"
+},
+{
+"id": 380,
+"translation": "omniscient"
+},
+{
+"id": 381,
+"translation": "enfiler / ordonner",
+"masdar_translation": "l’ordonnancement / l’enfilage"
+},
+{
+"id": 382,
+"translation": "être long / devenir long",
+"masdar_translation": "la longueur"
+},
+{
+"id": 383,
+"translation": "être lourd / devenir lourd",
+"masdar_translation": "la lourdeur"
+},
+{
+"id": 384,
+"translation": "être léger / devenir léger",
+"masdar_translation": "la légèreté"
+},
+{
+"id": 385,
+"translation": "être doux / devenir doux",
+"masdar_translation": "la douceur"
+},
+{
+"id": 386,
+"translation": "aider / soutenir",
+"masdar_translation": "l’aide"
+},
+{
+"id": 387,
+"translation": "apprendre",
+"masdar_translation": "l’apprentissage"
+},
+{
+"id": 388,
+"translation": "se souvenir",
+"masdar_translation": "le souvenir"
+},
+{
+"id": 389,
+"translation": "l’oreille"
+},
+{
+"id": 390,
+"translation": "le cou"
+},
+{
+"id": 391,
+"translation": "le dos"
+},
+{
+"id": 392,
+"translation": "le ventre"
+},
+{
+"id": 393,
+"translation": "le doigt"
+},
+{
+"id": 394,
+"translation": "la bouche"
+},
+{
+"id": 395,
+"translation": "le nez"
+},
+{
+"id": 396,
+"translation": "la joue"
+},
+{
+"id": 397,
+"translation": "la jambe / le tibia"
+},
+{
+"id": 398,
+"translation": "l’épaule"
+},
+{
+"id": 399,
+"translation": "l’époux / le conjoint"
+},
+{
+"id": 400,
+"translation": "la mariée / le marié"
 }
 ]

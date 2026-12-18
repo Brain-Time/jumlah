@@ -10961,5 +10961,1571 @@
 "son savoir",
 "maigre"
 ]
+},
+{
+"word_id": 351,
+"index": 0,
+"translation": "L’homme a fait le pèlerinage à La Mecque.",
+"analysis": [
+"a fait le pèlerinage",
+"l’homme",
+"à",
+"La Mecque"
+]
+},
+{
+"word_id": 351,
+"index": 1,
+"translation": "Nous avons fait le pèlerinage cette année.",
+"analysis": [
+"nous avons fait le pèlerinage",
+"en",
+"cette",
+"année"
+]
+},
+{
+"word_id": 351,
+"index": 2,
+"translation": "La femme a fait le pèlerinage avec son mari.",
+"analysis": [
+"a fait le pèlerinage",
+"la femme",
+"avec",
+"son mari"
+]
+},
+{
+"word_id": 352,
+"index": 0,
+"translation": "L’homme a jeûné toute une journée.",
+"analysis": [
+"a jeûné",
+"l’homme",
+"un jour",
+"entier"
+]
+},
+{
+"word_id": 352,
+"index": 1,
+"translation": "Nous avons jeûné ce mois-ci.",
+"analysis": [
+"nous avons jeûné",
+"en",
+"ce",
+"mois"
+]
+},
+{
+"word_id": 352,
+"index": 2,
+"translation": "La femme a jeûné par reconnaissance envers Allah.",
+"analysis": [
+"a jeûné",
+"la femme",
+"par reconnaissance",
+"envers Allah"
+]
+},
+{
+"word_id": 353,
+"index": 0,
+"translation": "L’homme a prié à la mosquée.",
+"analysis": [
+"a prié",
+"l’homme",
+"dans",
+"la mosquée"
+]
+},
+{
+"word_id": 353,
+"index": 1,
+"translation": "Nous avons prié avant le coucher du soleil.",
+"analysis": [
+"nous avons prié",
+"avant",
+"le coucher du soleil"
+]
+},
+{
+"word_id": 353,
+"index": 2,
+"translation": "La femme a prié dans sa maison.",
+"analysis": [
+"a prié",
+"la femme",
+"dans",
+"sa maison"
+]
+},
+{
+"word_id": 354,
+"index": 0,
+"translation": "Les semis ont prospéré après la pluie.",
+"analysis": [
+"a prospéré",
+"les semis",
+"après",
+"la pluie"
+]
+},
+{
+"word_id": 354,
+"index": 1,
+"translation": "Sa fortune s’est accrue grâce à l’aumône.",
+"analysis": [
+"s’est accrue",
+"sa fortune",
+"grâce à l’aumône"
+]
+},
+{
+"word_id": 354,
+"index": 2,
+"translation": "Son action a été bénie auprès d’Allah.",
+"analysis": [
+"a été bénie",
+"son action",
+"auprès d’",
+"Allah"
+]
+},
+{
+"word_id": 355,
+"index": 0,
+"translation": "Le pèlerin a fait le tour de la Kaaba.",
+"analysis": [
+"a fait le tour",
+"le pèlerin",
+"autour de",
+"la Kaaba"
+]
+},
+{
+"word_id": 355,
+"index": 1,
+"translation": "Nous avons fait le tour de la ville.",
+"analysis": [
+"nous avons fait le tour",
+"autour de",
+"la ville"
+]
+},
+{
+"word_id": 355,
+"index": 2,
+"translation": "L’oiseau a tournoyé autour de la montagne.",
+"analysis": [
+"a tournoyé",
+"l’oiseau",
+"autour de",
+"la montagne"
+]
+},
+{
+"word_id": 356,
+"index": 0,
+"translation": "L’homme s’est prosterné devant Allah.",
+"analysis": [
+"s’est prosterné",
+"l’homme",
+"devant Allah"
+]
+},
+{
+"word_id": 356,
+"index": 1,
+"translation": "Nous nous sommes prosternés par gratitude.",
+"analysis": [
+"nous nous sommes prosternés",
+"par gratitude"
+]
+},
+{
+"word_id": 356,
+"index": 2,
+"translation": "Les anges se sont prosternés devant Adam.",
+"analysis": [
+"se sont prosternés",
+"les anges",
+"devant Adam"
+]
+},
+{
+"word_id": 357,
+"index": 0,
+"translation": "L’homme a protégé sa maison.",
+"analysis": [
+"a protégé",
+"l’homme",
+"sa maison"
+]
+},
+{
+"word_id": 357,
+"index": 1,
+"translation": "Allah nous a protégés du mal.",
+"analysis": [
+"nous a protégés",
+"Allah",
+"de",
+"le mal"
+]
+},
+{
+"word_id": 357,
+"index": 2,
+"translation": "Le soldat a défendu la ville.",
+"analysis": [
+"a défendu",
+"le soldat",
+"la ville"
+]
+},
+{
+"word_id": 358,
+"index": 0,
+"translation": "L’homme a pris en charge les affaires du peuple.",
+"analysis": [
+"a pris en charge",
+"l’homme",
+"les affaires",
+"du peuple"
+]
+},
+{
+"word_id": 358,
+"index": 1,
+"translation": "Le calife a pris le pouvoir.",
+"analysis": [
+"a pris",
+"le calife",
+"le pouvoir"
+]
+},
+{
+"word_id": 358,
+"index": 2,
+"translation": "L’homme a administré la ville pendant dix ans.",
+"analysis": [
+"a administré",
+"l’homme",
+"la ville",
+"dix",
+"ans"
+]
+},
+{
+"word_id": 359,
+"index": 0,
+"translation": "Les musulmans ont construit une mosquée.",
+"analysis": [
+"ont construit",
+"les musulmans",
+"une mosquée"
+]
+},
+{
+"word_id": 359,
+"index": 1,
+"translation": "Cette mosquée est grande.",
+"analysis": [
+"cette",
+"mosquée",
+"grande"
+]
+},
+{
+"word_id": 359,
+"index": 2,
+"translation": "L’homme est entré dans la mosquée.",
+"analysis": [
+"est entré",
+"l’homme",
+"la mosquée"
+]
+},
+{
+"word_id": 360,
+"index": 0,
+"translation": "Le soldat portait une lance.",
+"analysis": [
+"portait",
+"le soldat",
+"une lance"
+]
+},
+{
+"word_id": 360,
+"index": 1,
+"translation": "Cette lance est longue.",
+"analysis": [
+"cette",
+"lance",
+"longue"
+]
+},
+{
+"word_id": 360,
+"index": 2,
+"translation": "L’homme a lancé avec la lance.",
+"analysis": [
+"a lancé",
+"l’homme",
+"avec la lance"
+]
+},
+{
+"word_id": 361,
+"index": 0,
+"translation": "L’homme a donné la zakât sur sa fortune.",
+"analysis": [
+"a donné",
+"l’homme",
+"la zakât",
+"de sa fortune"
+]
+},
+{
+"word_id": 361,
+"index": 1,
+"translation": "La zakât est un droit des pauvres.",
+"analysis": [
+"la zakât",
+"un droit",
+"des pauvres"
+]
+},
+{
+"word_id": 361,
+"index": 2,
+"translation": "Nous avons versé la zakât ce mois-ci.",
+"analysis": [
+"nous avons versé",
+"la zakât",
+"en",
+"ce",
+"mois"
+]
+},
+{
+"word_id": 362,
+"index": 0,
+"translation": "L’homme était un guide pour son peuple.",
+"analysis": [
+"était",
+"l’homme",
+"un guide",
+"pour son peuple"
+]
+},
+{
+"word_id": 362,
+"index": 1,
+"translation": "Ce guide est sage.",
+"analysis": [
+"ce",
+"guide",
+"sage"
+]
+},
+{
+"word_id": 362,
+"index": 2,
+"translation": "Les gens ont prié derrière l’imam.",
+"analysis": [
+"ont prié",
+"les gens",
+"derrière",
+"l’imam"
+]
+},
+{
+"word_id": 363,
+"index": 0,
+"translation": "L’homme était le successeur du roi.",
+"analysis": [
+"était",
+"l’homme",
+"le successeur",
+"du roi"
+]
+},
+{
+"word_id": 363,
+"index": 1,
+"translation": "Le calife a gouverné avec justice.",
+"analysis": [
+"a gouverné",
+"le calife",
+"avec justice"
+]
+},
+{
+"word_id": 363,
+"index": 2,
+"translation": "Le calife était juste.",
+"analysis": [
+"était",
+"le calife",
+"juste"
+]
+},
+{
+"word_id": 364,
+"index": 0,
+"translation": "Le soldat a combattu avec courage.",
+"analysis": [
+"a combattu",
+"le soldat",
+"avec courage"
+]
+},
+{
+"word_id": 364,
+"index": 1,
+"translation": "Le soldat était courageux.",
+"analysis": [
+"était",
+"le soldat",
+"courageux"
+]
+},
+{
+"word_id": 364,
+"index": 2,
+"translation": "Le soldat portait son arme.",
+"analysis": [
+"portait",
+"le soldat",
+"son arme"
+]
+},
+{
+"word_id": 365,
+"index": 0,
+"translation": "Les soldats portaient l’arme.",
+"analysis": [
+"portaient",
+"les soldats",
+"l’arme"
+]
+},
+{
+"word_id": 365,
+"index": 1,
+"translation": "Cette arme est dangereuse.",
+"analysis": [
+"cette",
+"arme",
+"dangereuse"
+]
+},
+{
+"word_id": 365,
+"index": 2,
+"translation": "L’homme a fabriqué une nouvelle arme.",
+"analysis": [
+"a fabriqué",
+"l’homme",
+"une arme",
+"nouvelle"
+]
+},
+{
+"word_id": 366,
+"index": 0,
+"translation": "Le roi portait la couronne.",
+"analysis": [
+"portait",
+"le roi",
+"la couronne"
+]
+},
+{
+"word_id": 366,
+"index": 1,
+"translation": "Cette couronne est en or.",
+"analysis": [
+"cette",
+"couronne",
+"en",
+"or"
+]
+},
+{
+"word_id": 366,
+"index": 2,
+"translation": "L’orfèvre a fabriqué une belle couronne.",
+"analysis": [
+"a fabriqué",
+"l’orfèvre",
+"une couronne",
+"belle"
+]
+},
+{
+"word_id": 367,
+"index": 0,
+"translation": "Le roi était assis sur le trône.",
+"analysis": [
+"était assis",
+"le roi",
+"sur",
+"le trône"
+]
+},
+{
+"word_id": 367,
+"index": 1,
+"translation": "Ce trône est imposant.",
+"analysis": [
+"ce",
+"trône",
+"imposant"
+]
+},
+{
+"word_id": 367,
+"index": 2,
+"translation": "Le garçon a hérité du trône.",
+"analysis": [
+"a hérité",
+"le garçon",
+"le trône"
+]
+},
+{
+"word_id": 368,
+"index": 0,
+"translation": "Le roi a construit un palais.",
+"analysis": [
+"a construit",
+"le roi",
+"un palais"
+]
+},
+{
+"word_id": 368,
+"index": 1,
+"translation": "Ce palais est grand.",
+"analysis": [
+"ce",
+"palais",
+"grand"
+]
+},
+{
+"word_id": 368,
+"index": 2,
+"translation": "Le calife habitait dans le palais.",
+"analysis": [
+"habitait",
+"le calife",
+"dans",
+"le palais"
+]
+},
+{
+"word_id": 369,
+"index": 0,
+"translation": "L’homme travaillait dans le commerce.",
+"analysis": [
+"travaillait",
+"l’homme",
+"dans",
+"le commerce"
+]
+},
+{
+"word_id": 369,
+"index": 1,
+"translation": "Ce commerce est utile.",
+"analysis": [
+"ce",
+"commerce",
+"utile"
+]
+},
+{
+"word_id": 369,
+"index": 2,
+"translation": "Le marchand a voyagé pour le commerce.",
+"analysis": [
+"a voyagé",
+"le marchand",
+"pour le commerce"
+]
+},
+{
+"word_id": 370,
+"index": 0,
+"translation": "La femme a acheté une bague en argent.",
+"analysis": [
+"a acheté",
+"la femme",
+"une bague",
+"en",
+"argent"
+]
+},
+{
+"word_id": 370,
+"index": 1,
+"translation": "Cet argent est pur.",
+"analysis": [
+"cet",
+"argent",
+"pur"
+]
+},
+{
+"word_id": 370,
+"index": 2,
+"translation": "L’argent est moins cher que l’or.",
+"analysis": [
+"l’argent",
+"moins cher",
+"que",
+"l’or"
+]
+},
+{
+"word_id": 371,
+"index": 0,
+"translation": "L’homme a trouvé un joyau précieux.",
+"analysis": [
+"a trouvé",
+"l’homme",
+"un joyau",
+"précieux"
+]
+},
+{
+"word_id": 371,
+"index": 1,
+"translation": "Ce joyau est rare.",
+"analysis": [
+"ce",
+"joyau",
+"rare"
+]
+},
+{
+"word_id": 371,
+"index": 2,
+"translation": "Le marchand a vendu les joyaux.",
+"analysis": [
+"a vendu",
+"le marchand",
+"les joyaux"
+]
+},
+{
+"word_id": 372,
+"index": 0,
+"translation": "La sainteté de ce lieu est connue.",
+"analysis": [
+"la sainteté",
+"de ce",
+"lieu",
+"connue"
+]
+},
+{
+"word_id": 372,
+"index": 1,
+"translation": "C’est un lieu d’une sainteté particulière.",
+"analysis": [
+"c’est",
+"un lieu",
+"qui a",
+"une sainteté",
+"particulière"
+]
+},
+{
+"word_id": 372,
+"index": 2,
+"translation": "L’imam a parlé de la sainteté de ce lieu.",
+"analysis": [
+"a parlé",
+"l’imam",
+"de",
+"la sainteté",
+"de ce",
+"lieu"
+]
+},
+{
+"word_id": 373,
+"index": 0,
+"translation": "L’homme était indulgent envers ses enfants.",
+"analysis": [
+"était",
+"l’homme",
+"indulgent",
+"envers",
+"ses enfants"
+]
+},
+{
+"word_id": 373,
+"index": 1,
+"translation": "Allah est longanime envers Ses serviteurs.",
+"analysis": [
+"Allah",
+"longanime",
+"envers",
+"Ses serviteurs"
+]
+},
+{
+"word_id": 373,
+"index": 2,
+"translation": "L’enseignante était indulgente envers les étudiants.",
+"analysis": [
+"était",
+"l’enseignante",
+"indulgente",
+"envers",
+"les étudiants"
+]
+},
+{
+"word_id": 374,
+"index": 0,
+"translation": "Allah est miséricordieux envers Ses serviteurs.",
+"analysis": [
+"Allah",
+"miséricordieux",
+"envers Ses serviteurs"
+]
+},
+{
+"word_id": 374,
+"index": 1,
+"translation": "Le roi était miséricordieux envers les pauvres.",
+"analysis": [
+"était",
+"le roi",
+"miséricordieux",
+"envers les pauvres"
+]
+},
+{
+"word_id": 374,
+"index": 2,
+"translation": "Son cœur est miséricordieux.",
+"analysis": [
+"son cœur",
+"miséricordieux"
+]
+},
+{
+"word_id": 375,
+"index": 0,
+"translation": "Allah est Pardonneur et Miséricordieux.",
+"analysis": [
+"Allah",
+"Pardonneur",
+"Miséricordieux"
+]
+},
+{
+"word_id": 375,
+"index": 1,
+"translation": "Le père était très indulgent envers les erreurs de son fils.",
+"analysis": [
+"était",
+"le père",
+"très indulgent",
+"envers les erreurs",
+"de son fils"
+]
+},
+{
+"word_id": 375,
+"index": 2,
+"translation": "Notre Seigneur est Pardonneur.",
+"analysis": [
+"notre Seigneur",
+"Pardonneur"
+]
+},
+{
+"word_id": 376,
+"index": 0,
+"translation": "L’homme était patient face à la douleur.",
+"analysis": [
+"était",
+"l’homme",
+"patient",
+"face à",
+"la douleur"
+]
+},
+{
+"word_id": 376,
+"index": 1,
+"translation": "Il est patient face aux problèmes.",
+"analysis": [
+"il",
+"patient",
+"face à",
+"les problèmes"
+]
+},
+{
+"word_id": 376,
+"index": 2,
+"translation": "La mère était patiente face à sa fatigue.",
+"analysis": [
+"était",
+"la mère",
+"patiente",
+"face à",
+"sa fatigue"
+]
+},
+{
+"word_id": 377,
+"index": 0,
+"translation": "L’homme était reconnaissant envers son Seigneur.",
+"analysis": [
+"était",
+"l’homme",
+"reconnaissant",
+"envers son Seigneur"
+]
+},
+{
+"word_id": 377,
+"index": 1,
+"translation": "Elle est reconnaissante pour la grâce d’Allah.",
+"analysis": [
+"elle",
+"reconnaissante",
+"pour la grâce",
+"d’Allah"
+]
+},
+{
+"word_id": 377,
+"index": 2,
+"translation": "Nous étions reconnaissants envers l’invité.",
+"analysis": [
+"nous étions",
+"reconnaissants",
+"envers l’invité"
+]
+},
+{
+"word_id": 378,
+"index": 0,
+"translation": "Cet homme est digne de confiance.",
+"analysis": [
+"cet",
+"homme",
+"digne de confiance"
+]
+},
+{
+"word_id": 378,
+"index": 1,
+"translation": "Le prince était digne de confiance dans la gestion de l’argent des gens.",
+"analysis": [
+"était",
+"le prince",
+"digne de confiance",
+"dans la gestion de",
+"l’argent",
+"des gens"
+]
+},
+{
+"word_id": 378,
+"index": 2,
+"translation": "Mon ami est un homme digne de confiance.",
+"analysis": [
+"mon ami",
+"un homme",
+"digne de confiance"
+]
+},
+{
+"word_id": 379,
+"index": 0,
+"translation": "L’homme était sage.",
+"analysis": [
+"était",
+"l’homme",
+"sage"
+]
+},
+{
+"word_id": 379,
+"index": 1,
+"translation": "Allah est Omniscient et Sage.",
+"analysis": [
+"Allah",
+"Omniscient",
+"Sage"
+]
+},
+{
+"word_id": 379,
+"index": 2,
+"translation": "Ce cheikh est sage.",
+"analysis": [
+"ce",
+"cheikh",
+"sage"
+]
+},
+{
+"word_id": 380,
+"index": 0,
+"translation": "Allah est omniscient en toutes choses.",
+"analysis": [
+"Allah",
+"omniscient",
+"en toutes",
+"choses"
+]
+},
+{
+"word_id": 380,
+"index": 1,
+"translation": "Notre Seigneur est Omniscient.",
+"analysis": [
+"notre Seigneur",
+"Omniscient"
+]
+},
+{
+"word_id": 380,
+"index": 2,
+"translation": "Allah est Celui qui entend tout et qui sait tout.",
+"analysis": [
+"Allah",
+"Celui qui entend tout",
+"Omniscient"
+]
+},
+{
+"word_id": 381,
+"index": 0,
+"translation": "La femme a enfilé les perles.",
+"analysis": [
+"a enfilé",
+"la femme",
+"les perles"
+]
+},
+{
+"word_id": 381,
+"index": 1,
+"translation": "Le poète a composé un poème.",
+"analysis": [
+"a composé",
+"le poète",
+"un poème"
+]
+},
+{
+"word_id": 381,
+"index": 2,
+"translation": "Nous avons rangé les livres sur l’étagère.",
+"analysis": [
+"nous avons rangé",
+"les livres",
+"sur",
+"l’étagère"
+]
+},
+{
+"word_id": 382,
+"index": 0,
+"translation": "Ses cheveux sont devenus longs.",
+"analysis": [
+"sont devenus longs",
+"ses cheveux"
+]
+},
+{
+"word_id": 382,
+"index": 1,
+"translation": "Le chemin devant nous s’est allongé.",
+"analysis": [
+"s’est allongé",
+"le chemin",
+"devant nous"
+]
+},
+{
+"word_id": 382,
+"index": 2,
+"translation": "Les nuits lui ont paru longues.",
+"analysis": [
+"ont paru longues",
+"les nuits",
+"à lui"
+]
+},
+{
+"word_id": 383,
+"index": 0,
+"translation": "La pierre était trop lourde pour lui.",
+"analysis": [
+"était trop lourde",
+"la pierre",
+"pour lui"
+]
+},
+{
+"word_id": 383,
+"index": 1,
+"translation": "Le sac est devenu lourd.",
+"analysis": [
+"est devenu lourd",
+"le sac"
+]
+},
+{
+"word_id": 383,
+"index": 2,
+"translation": "Le travail lui pesait.",
+"analysis": [
+"pesait",
+"à lui",
+"le travail"
+]
+},
+{
+"word_id": 384,
+"index": 0,
+"translation": "Le poids de la caisse s’est allégé.",
+"analysis": [
+"s’est allégé",
+"le poids",
+"de la caisse"
+]
+},
+{
+"word_id": 384,
+"index": 1,
+"translation": "Le vent s’est calmé.",
+"analysis": [
+"s’est calmé",
+"le vent"
+]
+},
+{
+"word_id": 384,
+"index": 2,
+"translation": "La douleur s’est apaisée après le médicament.",
+"analysis": [
+"s’est apaisée",
+"la douleur",
+"après",
+"le médicament"
+]
+},
+{
+"word_id": 385,
+"index": 0,
+"translation": "Le plat est devenu sucré grâce au miel.",
+"analysis": [
+"est devenu sucré",
+"le plat",
+"grâce au miel"
+]
+},
+{
+"word_id": 385,
+"index": 1,
+"translation": "Ces paroles lui ont beaucoup plu.",
+"analysis": [
+"a plu",
+"à lui",
+"les paroles"
+]
+},
+{
+"word_id": 385,
+"index": 2,
+"translation": "Cette eau est devenue douce.",
+"analysis": [
+"est devenue douce",
+"cette",
+"eau"
+]
+},
+{
+"word_id": 386,
+"index": 0,
+"translation": "L’homme a aidé son ami.",
+"analysis": [
+"a aidé",
+"l’homme",
+"son ami"
+]
+},
+{
+"word_id": 386,
+"index": 1,
+"translation": "La femme nous a aidés dans le travail.",
+"analysis": [
+"nous a aidés",
+"la femme",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 386,
+"index": 2,
+"translation": "Nous avons aidé les pauvres.",
+"analysis": [
+"nous avons aidé",
+"les pauvres"
+]
+},
+{
+"word_id": 387,
+"index": 0,
+"translation": "Le garçon a appris à lire.",
+"analysis": [
+"a appris",
+"le garçon",
+"la lecture"
+]
+},
+{
+"word_id": 387,
+"index": 1,
+"translation": "Nous avons appris la langue arabe.",
+"analysis": [
+"nous avons appris",
+"la langue",
+"arabe"
+]
+},
+{
+"word_id": 387,
+"index": 2,
+"translation": "La femme a appris un nouveau métier.",
+"analysis": [
+"a appris",
+"la femme",
+"un métier",
+"nouveau"
+]
+},
+{
+"word_id": 388,
+"index": 0,
+"translation": "L’homme s’est souvenu de son vieil ami.",
+"analysis": [
+"s’est souvenu",
+"l’homme",
+"son ami",
+"vieil"
+]
+},
+{
+"word_id": 388,
+"index": 1,
+"translation": "Nous nous sommes souvenus des jours de l’enfance.",
+"analysis": [
+"nous nous sommes souvenus",
+"les jours",
+"de l’enfance"
+]
+},
+{
+"word_id": 388,
+"index": 2,
+"translation": "La femme ne s’est pas souvenue de son nom.",
+"analysis": [
+"ne … pas",
+"s’est souvenue",
+"la femme",
+"son nom"
+]
+},
+{
+"word_id": 389,
+"index": 0,
+"translation": "L’homme a entendu avec son oreille.",
+"analysis": [
+"a entendu",
+"l’homme",
+"avec son oreille"
+]
+},
+{
+"word_id": 389,
+"index": 1,
+"translation": "L’oreille de l’enfant est petite.",
+"analysis": [
+"l’oreille",
+"de l’enfant",
+"petite"
+]
+},
+{
+"word_id": 389,
+"index": 2,
+"translation": "Il a posé sa main sur son oreille.",
+"analysis": [
+"a posé",
+"sa main",
+"sur",
+"son oreille"
+]
+},
+{
+"word_id": 390,
+"index": 0,
+"translation": "Son cou est long.",
+"analysis": [
+"son cou",
+"long"
+]
+},
+{
+"word_id": 390,
+"index": 1,
+"translation": "La femme portait un collier autour du cou.",
+"analysis": [
+"portait",
+"la femme",
+"un collier",
+"autour de",
+"son cou"
+]
+},
+{
+"word_id": 390,
+"index": 2,
+"translation": "Une douleur dans mon cou.",
+"analysis": [
+"une douleur",
+"dans",
+"mon cou"
+]
+},
+{
+"word_id": 391,
+"index": 0,
+"translation": "L’homme portait le sac sur son dos.",
+"analysis": [
+"portait",
+"l’homme",
+"le sac",
+"sur",
+"son dos"
+]
+},
+{
+"word_id": 391,
+"index": 1,
+"translation": "Une douleur dans son dos.",
+"analysis": [
+"une douleur",
+"dans",
+"son dos"
+]
+},
+{
+"word_id": 391,
+"index": 2,
+"translation": "L’homme est monté sur le dos du cheval.",
+"analysis": [
+"est monté",
+"l’homme",
+"sur",
+"le dos",
+"du cheval"
+]
+},
+{
+"word_id": 392,
+"index": 0,
+"translation": "Une douleur dans son ventre.",
+"analysis": [
+"une douleur",
+"dans",
+"son ventre"
+]
+},
+{
+"word_id": 392,
+"index": 1,
+"translation": "Le ventre de l’enfant est petit.",
+"analysis": [
+"le ventre",
+"de l’enfant",
+"petit"
+]
+},
+{
+"word_id": 392,
+"index": 2,
+"translation": "Il a mangé jusqu’à ce que son ventre soit plein.",
+"analysis": [
+"il a mangé",
+"jusqu’à ce que",
+"soit rempli",
+"son ventre"
+]
+},
+{
+"word_id": 393,
+"index": 0,
+"translation": "L’homme s’est blessé le doigt.",
+"analysis": [
+"a blessé",
+"l’homme",
+"son doigt"
+]
+},
+{
+"word_id": 393,
+"index": 1,
+"translation": "Il a fait signe de son doigt vers la porte.",
+"analysis": [
+"a fait signe",
+"de son doigt",
+"vers",
+"la porte"
+]
+},
+{
+"word_id": 393,
+"index": 2,
+"translation": "Son doigt est long.",
+"analysis": [
+"son doigt",
+"long"
+]
+},
+{
+"word_id": 394,
+"index": 0,
+"translation": "L’enfant a ouvert la bouche.",
+"analysis": [
+"a ouvert",
+"l’enfant",
+"sa bouche"
+]
+},
+{
+"word_id": 394,
+"index": 1,
+"translation": "Sa bouche est petite.",
+"analysis": [
+"sa bouche",
+"petite"
+]
+},
+{
+"word_id": 394,
+"index": 2,
+"translation": "Il a parlé la bouche pleine.",
+"analysis": [
+"il a parlé",
+"avec une bouche",
+"pleine"
+]
+},
+{
+"word_id": 395,
+"index": 0,
+"translation": "Son nez est long.",
+"analysis": [
+"son nez",
+"long"
+]
+},
+{
+"word_id": 395,
+"index": 1,
+"translation": "L’enfant a touché son nez.",
+"analysis": [
+"a touché",
+"l’enfant",
+"son nez"
+]
+},
+{
+"word_id": 395,
+"index": 2,
+"translation": "Il a senti avec son nez l’odeur du pain.",
+"analysis": [
+"a senti",
+"avec son nez",
+"l’odeur",
+"du pain"
+]
+},
+{
+"word_id": 396,
+"index": 0,
+"translation": "La mère a embrassé la joue de son enfant.",
+"analysis": [
+"a embrassé",
+"la mère",
+"la joue",
+"de son enfant"
+]
+},
+{
+"word_id": 396,
+"index": 1,
+"translation": "Sa joue est rouge.",
+"analysis": [
+"sa joue",
+"rouge"
+]
+},
+{
+"word_id": 396,
+"index": 2,
+"translation": "Une larme est tombée sur sa joue.",
+"analysis": [
+"est tombée",
+"une larme",
+"sur",
+"sa joue"
+]
+},
+{
+"word_id": 397,
+"index": 0,
+"translation": "Sa jambe s’est cassée.",
+"analysis": [
+"s’est cassée",
+"sa jambe"
+]
+},
+{
+"word_id": 397,
+"index": 1,
+"translation": "La jambe de l’enfant est petite.",
+"analysis": [
+"la jambe",
+"de l’enfant",
+"petite"
+]
+},
+{
+"word_id": 397,
+"index": 2,
+"translation": "Il se tenait sur une seule jambe.",
+"analysis": [
+"se tenait",
+"sur",
+"une jambe",
+"seule"
+]
+},
+{
+"word_id": 398,
+"index": 0,
+"translation": "Il a posé sa main sur son épaule.",
+"analysis": [
+"a posé",
+"sa main",
+"sur",
+"son épaule"
+]
+},
+{
+"word_id": 398,
+"index": 1,
+"translation": "Son épaule est large.",
+"analysis": [
+"son épaule",
+"large"
+]
+},
+{
+"word_id": 398,
+"index": 2,
+"translation": "Le soldat portait la lance sur son épaule.",
+"analysis": [
+"portait",
+"le soldat",
+"la lance",
+"sur",
+"son épaule"
+]
+},
+{
+"word_id": 399,
+"index": 0,
+"translation": "Voici mon mari.",
+"analysis": [
+"voici",
+"mon mari"
+]
+},
+{
+"word_id": 399,
+"index": 1,
+"translation": "La femme a voyagé avec son mari.",
+"analysis": [
+"a voyagé",
+"la femme",
+"avec",
+"son mari"
+]
+},
+{
+"word_id": 399,
+"index": 2,
+"translation": "Son mari était médecin.",
+"analysis": [
+"était",
+"son mari",
+"médecin"
+]
+},
+{
+"word_id": 400,
+"index": 0,
+"translation": "La mariée était belle.",
+"analysis": [
+"était",
+"la mariée",
+"belle"
+]
+},
+{
+"word_id": 400,
+"index": 1,
+"translation": "La mariée portait une robe blanche.",
+"analysis": [
+"portait",
+"la mariée",
+"une robe",
+"blanche"
+]
+},
+{
+"word_id": 400,
+"index": 2,
+"translation": "Le marié s’est réjoui de son jour de mariage.",
+"analysis": [
+"s’est réjoui",
+"le marié",
+"du jour",
+"de son mariage"
+]
 }
 ]

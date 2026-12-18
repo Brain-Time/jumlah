@@ -1,0 +1,1538 @@
+{
+ "words": {
+  "351": [
+   "faire le pèlerinage (à la Kaaba)",
+   "le pèlerinage"
+  ],
+  "352": [
+   "jeûner",
+   "le jeûne"
+  ],
+  "353": [
+   "prier",
+   "la prière"
+  ],
+  "354": [
+   "croître / être béni",
+   "la croissance / la bénédiction"
+  ],
+  "355": [
+   "faire le tour de",
+   "le tour"
+  ],
+  "356": [
+   "se prosterner",
+   "la prosternation"
+  ],
+  "357": [
+   "protéger",
+   "la protection"
+  ],
+  "358": [
+   "avoir la charge de / administrer",
+   "la charge / le pouvoir"
+  ],
+  "359": [
+   "la mosquée"
+  ],
+  "360": [
+   "la lance"
+  ],
+  "361": [
+   "la zakât (l’aumône légale)"
+  ],
+  "362": [
+   "l’imam / le guide"
+  ],
+  "363": [
+   "le successeur / le calife"
+  ],
+  "364": [
+   "le soldat"
+  ],
+  "365": [
+   "l’arme"
+  ],
+  "366": [
+   "la couronne"
+  ],
+  "367": [
+   "le trône"
+  ],
+  "368": [
+   "le palais"
+  ],
+  "369": [
+   "le commerce"
+  ],
+  "370": [
+   "l’argent (métal)"
+  ],
+  "371": [
+   "le joyau / la pierre précieuse"
+  ],
+  "372": [
+   "la sainteté"
+  ],
+  "373": [
+   "indulgent / longanime"
+  ],
+  "374": [
+   "miséricordieux"
+  ],
+  "375": [
+   "qui pardonne beaucoup"
+  ],
+  "376": [
+   "patient"
+  ],
+  "377": [
+   "reconnaissant"
+  ],
+  "378": [
+   "digne de confiance"
+  ],
+  "379": [
+   "sage"
+  ],
+  "380": [
+   "omniscient"
+  ],
+  "381": [
+   "enfiler / ordonner",
+   "l’ordonnancement / l’enfilage"
+  ],
+  "382": [
+   "être long / devenir long",
+   "la longueur"
+  ],
+  "383": [
+   "être lourd / devenir lourd",
+   "la lourdeur"
+  ],
+  "384": [
+   "être léger / devenir léger",
+   "la légèreté"
+  ],
+  "385": [
+   "être doux / devenir doux",
+   "la douceur"
+  ],
+  "386": [
+   "aider / soutenir",
+   "l’aide"
+  ],
+  "387": [
+   "apprendre",
+   "l’apprentissage"
+  ],
+  "388": [
+   "se souvenir",
+   "le souvenir"
+  ],
+  "389": [
+   "l’oreille"
+  ],
+  "390": [
+   "le cou"
+  ],
+  "391": [
+   "le dos"
+  ],
+  "392": [
+   "le ventre"
+  ],
+  "393": [
+   "le doigt"
+  ],
+  "394": [
+   "la bouche"
+  ],
+  "395": [
+   "le nez"
+  ],
+  "396": [
+   "la joue"
+  ],
+  "397": [
+   "la jambe / le tibia"
+  ],
+  "398": [
+   "l’épaule"
+  ],
+  "399": [
+   "l’époux / le conjoint"
+  ],
+  "400": [
+   "la mariée / le marié"
+  ]
+ },
+ "sentences": {
+  "351": [
+   [
+    "L’homme a fait le pèlerinage à La Mecque.",
+    [
+     "a fait le pèlerinage",
+     "l’homme",
+     "à",
+     "La Mecque"
+    ]
+   ],
+   [
+    "Nous avons fait le pèlerinage cette année.",
+    [
+     "nous avons fait le pèlerinage",
+     "en",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "La femme a fait le pèlerinage avec son mari.",
+    [
+     "a fait le pèlerinage",
+     "la femme",
+     "avec",
+     "son mari"
+    ]
+   ]
+  ],
+  "352": [
+   [
+    "L’homme a jeûné toute une journée.",
+    [
+     "a jeûné",
+     "l’homme",
+     "un jour",
+     "entier"
+    ]
+   ],
+   [
+    "Nous avons jeûné ce mois-ci.",
+    [
+     "nous avons jeûné",
+     "en",
+     "ce",
+     "mois"
+    ]
+   ],
+   [
+    "La femme a jeûné par reconnaissance envers Allah.",
+    [
+     "a jeûné",
+     "la femme",
+     "par reconnaissance",
+     "envers Allah"
+    ]
+   ]
+  ],
+  "353": [
+   [
+    "L’homme a prié à la mosquée.",
+    [
+     "a prié",
+     "l’homme",
+     "dans",
+     "la mosquée"
+    ]
+   ],
+   [
+    "Nous avons prié avant le coucher du soleil.",
+    [
+     "nous avons prié",
+     "avant",
+     "le coucher du soleil"
+    ]
+   ],
+   [
+    "La femme a prié dans sa maison.",
+    [
+     "a prié",
+     "la femme",
+     "dans",
+     "sa maison"
+    ]
+   ]
+  ],
+  "354": [
+   [
+    "Les semis ont prospéré après la pluie.",
+    [
+     "a prospéré",
+     "les semis",
+     "après",
+     "la pluie"
+    ]
+   ],
+   [
+    "Sa fortune s’est accrue grâce à l’aumône.",
+    [
+     "s’est accrue",
+     "sa fortune",
+     "grâce à l’aumône"
+    ]
+   ],
+   [
+    "Son action a été bénie auprès d’Allah.",
+    [
+     "a été bénie",
+     "son action",
+     "auprès d’",
+     "Allah"
+    ]
+   ]
+  ],
+  "355": [
+   [
+    "Le pèlerin a fait le tour de la Kaaba.",
+    [
+     "a fait le tour",
+     "le pèlerin",
+     "autour de",
+     "la Kaaba"
+    ]
+   ],
+   [
+    "Nous avons fait le tour de la ville.",
+    [
+     "nous avons fait le tour",
+     "autour de",
+     "la ville"
+    ]
+   ],
+   [
+    "L’oiseau a tournoyé autour de la montagne.",
+    [
+     "a tournoyé",
+     "l’oiseau",
+     "autour de",
+     "la montagne"
+    ]
+   ]
+  ],
+  "356": [
+   [
+    "L’homme s’est prosterné devant Allah.",
+    [
+     "s’est prosterné",
+     "l’homme",
+     "devant Allah"
+    ]
+   ],
+   [
+    "Nous nous sommes prosternés par gratitude.",
+    [
+     "nous nous sommes prosternés",
+     "par gratitude"
+    ]
+   ],
+   [
+    "Les anges se sont prosternés devant Adam.",
+    [
+     "se sont prosternés",
+     "les anges",
+     "devant Adam"
+    ]
+   ]
+  ],
+  "357": [
+   [
+    "L’homme a protégé sa maison.",
+    [
+     "a protégé",
+     "l’homme",
+     "sa maison"
+    ]
+   ],
+   [
+    "Allah nous a protégés du mal.",
+    [
+     "nous a protégés",
+     "Allah",
+     "de",
+     "le mal"
+    ]
+   ],
+   [
+    "Le soldat a défendu la ville.",
+    [
+     "a défendu",
+     "le soldat",
+     "la ville"
+    ]
+   ]
+  ],
+  "358": [
+   [
+    "L’homme a pris en charge les affaires du peuple.",
+    [
+     "a pris en charge",
+     "l’homme",
+     "les affaires",
+     "du peuple"
+    ]
+   ],
+   [
+    "Le calife a pris le pouvoir.",
+    [
+     "a pris",
+     "le calife",
+     "le pouvoir"
+    ]
+   ],
+   [
+    "L’homme a administré la ville pendant dix ans.",
+    [
+     "a administré",
+     "l’homme",
+     "la ville",
+     "dix",
+     "ans"
+    ]
+   ]
+  ],
+  "359": [
+   [
+    "Les musulmans ont construit une mosquée.",
+    [
+     "ont construit",
+     "les musulmans",
+     "une mosquée"
+    ]
+   ],
+   [
+    "Cette mosquée est grande.",
+    [
+     "cette",
+     "mosquée",
+     "grande"
+    ]
+   ],
+   [
+    "L’homme est entré dans la mosquée.",
+    [
+     "est entré",
+     "l’homme",
+     "la mosquée"
+    ]
+   ]
+  ],
+  "360": [
+   [
+    "Le soldat portait une lance.",
+    [
+     "portait",
+     "le soldat",
+     "une lance"
+    ]
+   ],
+   [
+    "Cette lance est longue.",
+    [
+     "cette",
+     "lance",
+     "longue"
+    ]
+   ],
+   [
+    "L’homme a lancé avec la lance.",
+    [
+     "a lancé",
+     "l’homme",
+     "avec la lance"
+    ]
+   ]
+  ],
+  "361": [
+   [
+    "L’homme a donné la zakât sur sa fortune.",
+    [
+     "a donné",
+     "l’homme",
+     "la zakât",
+     "de sa fortune"
+    ]
+   ],
+   [
+    "La zakât est un droit des pauvres.",
+    [
+     "la zakât",
+     "un droit",
+     "des pauvres"
+    ]
+   ],
+   [
+    "Nous avons versé la zakât ce mois-ci.",
+    [
+     "nous avons versé",
+     "la zakât",
+     "en",
+     "ce",
+     "mois"
+    ]
+   ]
+  ],
+  "362": [
+   [
+    "L’homme était un guide pour son peuple.",
+    [
+     "était",
+     "l’homme",
+     "un guide",
+     "pour son peuple"
+    ]
+   ],
+   [
+    "Ce guide est sage.",
+    [
+     "ce",
+     "guide",
+     "sage"
+    ]
+   ],
+   [
+    "Les gens ont prié derrière l’imam.",
+    [
+     "ont prié",
+     "les gens",
+     "derrière",
+     "l’imam"
+    ]
+   ]
+  ],
+  "363": [
+   [
+    "L’homme était le successeur du roi.",
+    [
+     "était",
+     "l’homme",
+     "le successeur",
+     "du roi"
+    ]
+   ],
+   [
+    "Le calife a gouverné avec justice.",
+    [
+     "a gouverné",
+     "le calife",
+     "avec justice"
+    ]
+   ],
+   [
+    "Le calife était juste.",
+    [
+     "était",
+     "le calife",
+     "juste"
+    ]
+   ]
+  ],
+  "364": [
+   [
+    "Le soldat a combattu avec courage.",
+    [
+     "a combattu",
+     "le soldat",
+     "avec courage"
+    ]
+   ],
+   [
+    "Le soldat était courageux.",
+    [
+     "était",
+     "le soldat",
+     "courageux"
+    ]
+   ],
+   [
+    "Le soldat portait son arme.",
+    [
+     "portait",
+     "le soldat",
+     "son arme"
+    ]
+   ]
+  ],
+  "365": [
+   [
+    "Les soldats portaient l’arme.",
+    [
+     "portaient",
+     "les soldats",
+     "l’arme"
+    ]
+   ],
+   [
+    "Cette arme est dangereuse.",
+    [
+     "cette",
+     "arme",
+     "dangereuse"
+    ]
+   ],
+   [
+    "L’homme a fabriqué une nouvelle arme.",
+    [
+     "a fabriqué",
+     "l’homme",
+     "une arme",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "366": [
+   [
+    "Le roi portait la couronne.",
+    [
+     "portait",
+     "le roi",
+     "la couronne"
+    ]
+   ],
+   [
+    "Cette couronne est en or.",
+    [
+     "cette",
+     "couronne",
+     "en",
+     "or"
+    ]
+   ],
+   [
+    "L’orfèvre a fabriqué une belle couronne.",
+    [
+     "a fabriqué",
+     "l’orfèvre",
+     "une couronne",
+     "belle"
+    ]
+   ]
+  ],
+  "367": [
+   [
+    "Le roi était assis sur le trône.",
+    [
+     "était assis",
+     "le roi",
+     "sur",
+     "le trône"
+    ]
+   ],
+   [
+    "Ce trône est imposant.",
+    [
+     "ce",
+     "trône",
+     "imposant"
+    ]
+   ],
+   [
+    "Le garçon a hérité du trône.",
+    [
+     "a hérité",
+     "le garçon",
+     "le trône"
+    ]
+   ]
+  ],
+  "368": [
+   [
+    "Le roi a construit un palais.",
+    [
+     "a construit",
+     "le roi",
+     "un palais"
+    ]
+   ],
+   [
+    "Ce palais est grand.",
+    [
+     "ce",
+     "palais",
+     "grand"
+    ]
+   ],
+   [
+    "Le calife habitait dans le palais.",
+    [
+     "habitait",
+     "le calife",
+     "dans",
+     "le palais"
+    ]
+   ]
+  ],
+  "369": [
+   [
+    "L’homme travaillait dans le commerce.",
+    [
+     "travaillait",
+     "l’homme",
+     "dans",
+     "le commerce"
+    ]
+   ],
+   [
+    "Ce commerce est utile.",
+    [
+     "ce",
+     "commerce",
+     "utile"
+    ]
+   ],
+   [
+    "Le marchand a voyagé pour le commerce.",
+    [
+     "a voyagé",
+     "le marchand",
+     "pour le commerce"
+    ]
+   ]
+  ],
+  "370": [
+   [
+    "La femme a acheté une bague en argent.",
+    [
+     "a acheté",
+     "la femme",
+     "une bague",
+     "en",
+     "argent"
+    ]
+   ],
+   [
+    "Cet argent est pur.",
+    [
+     "cet",
+     "argent",
+     "pur"
+    ]
+   ],
+   [
+    "L’argent est moins cher que l’or.",
+    [
+     "l’argent",
+     "moins cher",
+     "que",
+     "l’or"
+    ]
+   ]
+  ],
+  "371": [
+   [
+    "L’homme a trouvé un joyau précieux.",
+    [
+     "a trouvé",
+     "l’homme",
+     "un joyau",
+     "précieux"
+    ]
+   ],
+   [
+    "Ce joyau est rare.",
+    [
+     "ce",
+     "joyau",
+     "rare"
+    ]
+   ],
+   [
+    "Le marchand a vendu les joyaux.",
+    [
+     "a vendu",
+     "le marchand",
+     "les joyaux"
+    ]
+   ]
+  ],
+  "372": [
+   [
+    "La sainteté de ce lieu est connue.",
+    [
+     "la sainteté",
+     "de ce",
+     "lieu",
+     "connue"
+    ]
+   ],
+   [
+    "C’est un lieu d’une sainteté particulière.",
+    [
+     "c’est",
+     "un lieu",
+     "qui a",
+     "une sainteté",
+     "particulière"
+    ]
+   ],
+   [
+    "L’imam a parlé de la sainteté de ce lieu.",
+    [
+     "a parlé",
+     "l’imam",
+     "de",
+     "la sainteté",
+     "de ce",
+     "lieu"
+    ]
+   ]
+  ],
+  "373": [
+   [
+    "L’homme était indulgent envers ses enfants.",
+    [
+     "était",
+     "l’homme",
+     "indulgent",
+     "envers",
+     "ses enfants"
+    ]
+   ],
+   [
+    "Allah est longanime envers Ses serviteurs.",
+    [
+     "Allah",
+     "longanime",
+     "envers",
+     "Ses serviteurs"
+    ]
+   ],
+   [
+    "L’enseignante était indulgente envers les étudiants.",
+    [
+     "était",
+     "l’enseignante",
+     "indulgente",
+     "envers",
+     "les étudiants"
+    ]
+   ]
+  ],
+  "374": [
+   [
+    "Allah est miséricordieux envers Ses serviteurs.",
+    [
+     "Allah",
+     "miséricordieux",
+     "envers Ses serviteurs"
+    ]
+   ],
+   [
+    "Le roi était miséricordieux envers les pauvres.",
+    [
+     "était",
+     "le roi",
+     "miséricordieux",
+     "envers les pauvres"
+    ]
+   ],
+   [
+    "Son cœur est miséricordieux.",
+    [
+     "son cœur",
+     "miséricordieux"
+    ]
+   ]
+  ],
+  "375": [
+   [
+    "Allah est Pardonneur et Miséricordieux.",
+    [
+     "Allah",
+     "Pardonneur",
+     "Miséricordieux"
+    ]
+   ],
+   [
+    "Le père était très indulgent envers les erreurs de son fils.",
+    [
+     "était",
+     "le père",
+     "très indulgent",
+     "envers les erreurs",
+     "de son fils"
+    ]
+   ],
+   [
+    "Notre Seigneur est Pardonneur.",
+    [
+     "notre Seigneur",
+     "Pardonneur"
+    ]
+   ]
+  ],
+  "376": [
+   [
+    "L’homme était patient face à la douleur.",
+    [
+     "était",
+     "l’homme",
+     "patient",
+     "face à",
+     "la douleur"
+    ]
+   ],
+   [
+    "Il est patient face aux problèmes.",
+    [
+     "il",
+     "patient",
+     "face à",
+     "les problèmes"
+    ]
+   ],
+   [
+    "La mère était patiente face à sa fatigue.",
+    [
+     "était",
+     "la mère",
+     "patiente",
+     "face à",
+     "sa fatigue"
+    ]
+   ]
+  ],
+  "377": [
+   [
+    "L’homme était reconnaissant envers son Seigneur.",
+    [
+     "était",
+     "l’homme",
+     "reconnaissant",
+     "envers son Seigneur"
+    ]
+   ],
+   [
+    "Elle est reconnaissante pour la grâce d’Allah.",
+    [
+     "elle",
+     "reconnaissante",
+     "pour la grâce",
+     "d’Allah"
+    ]
+   ],
+   [
+    "Nous étions reconnaissants envers l’invité.",
+    [
+     "nous étions",
+     "reconnaissants",
+     "envers l’invité"
+    ]
+   ]
+  ],
+  "378": [
+   [
+    "Cet homme est digne de confiance.",
+    [
+     "cet",
+     "homme",
+     "digne de confiance"
+    ]
+   ],
+   [
+    "Le prince était digne de confiance dans la gestion de l’argent des gens.",
+    [
+     "était",
+     "le prince",
+     "digne de confiance",
+     "dans la gestion de",
+     "l’argent",
+     "des gens"
+    ]
+   ],
+   [
+    "Mon ami est un homme digne de confiance.",
+    [
+     "mon ami",
+     "un homme",
+     "digne de confiance"
+    ]
+   ]
+  ],
+  "379": [
+   [
+    "L’homme était sage.",
+    [
+     "était",
+     "l’homme",
+     "sage"
+    ]
+   ],
+   [
+    "Allah est Omniscient et Sage.",
+    [
+     "Allah",
+     "Omniscient",
+     "Sage"
+    ]
+   ],
+   [
+    "Ce cheikh est sage.",
+    [
+     "ce",
+     "cheikh",
+     "sage"
+    ]
+   ]
+  ],
+  "380": [
+   [
+    "Allah est omniscient en toutes choses.",
+    [
+     "Allah",
+     "omniscient",
+     "en toutes",
+     "choses"
+    ]
+   ],
+   [
+    "Notre Seigneur est Omniscient.",
+    [
+     "notre Seigneur",
+     "Omniscient"
+    ]
+   ],
+   [
+    "Allah est Celui qui entend tout et qui sait tout.",
+    [
+     "Allah",
+     "Celui qui entend tout",
+     "Omniscient"
+    ]
+   ]
+  ],
+  "381": [
+   [
+    "La femme a enfilé les perles.",
+    [
+     "a enfilé",
+     "la femme",
+     "les perles"
+    ]
+   ],
+   [
+    "Le poète a composé un poème.",
+    [
+     "a composé",
+     "le poète",
+     "un poème"
+    ]
+   ],
+   [
+    "Nous avons rangé les livres sur l’étagère.",
+    [
+     "nous avons rangé",
+     "les livres",
+     "sur",
+     "l’étagère"
+    ]
+   ]
+  ],
+  "382": [
+   [
+    "Ses cheveux sont devenus longs.",
+    [
+     "sont devenus longs",
+     "ses cheveux"
+    ]
+   ],
+   [
+    "Le chemin devant nous s’est allongé.",
+    [
+     "s’est allongé",
+     "le chemin",
+     "devant nous"
+    ]
+   ],
+   [
+    "Les nuits lui ont paru longues.",
+    [
+     "ont paru longues",
+     "les nuits",
+     "à lui"
+    ]
+   ]
+  ],
+  "383": [
+   [
+    "La pierre était trop lourde pour lui.",
+    [
+     "était trop lourde",
+     "la pierre",
+     "pour lui"
+    ]
+   ],
+   [
+    "Le sac est devenu lourd.",
+    [
+     "est devenu lourd",
+     "le sac"
+    ]
+   ],
+   [
+    "Le travail lui pesait.",
+    [
+     "pesait",
+     "à lui",
+     "le travail"
+    ]
+   ]
+  ],
+  "384": [
+   [
+    "Le poids de la caisse s’est allégé.",
+    [
+     "s’est allégé",
+     "le poids",
+     "de la caisse"
+    ]
+   ],
+   [
+    "Le vent s’est calmé.",
+    [
+     "s’est calmé",
+     "le vent"
+    ]
+   ],
+   [
+    "La douleur s’est apaisée après le médicament.",
+    [
+     "s’est apaisée",
+     "la douleur",
+     "après",
+     "le médicament"
+    ]
+   ]
+  ],
+  "385": [
+   [
+    "Le plat est devenu sucré grâce au miel.",
+    [
+     "est devenu sucré",
+     "le plat",
+     "grâce au miel"
+    ]
+   ],
+   [
+    "Ces paroles lui ont beaucoup plu.",
+    [
+     "a plu",
+     "à lui",
+     "les paroles"
+    ]
+   ],
+   [
+    "Cette eau est devenue douce.",
+    [
+     "est devenue douce",
+     "cette",
+     "eau"
+    ]
+   ]
+  ],
+  "386": [
+   [
+    "L’homme a aidé son ami.",
+    [
+     "a aidé",
+     "l’homme",
+     "son ami"
+    ]
+   ],
+   [
+    "La femme nous a aidés dans le travail.",
+    [
+     "nous a aidés",
+     "la femme",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "Nous avons aidé les pauvres.",
+    [
+     "nous avons aidé",
+     "les pauvres"
+    ]
+   ]
+  ],
+  "387": [
+   [
+    "Le garçon a appris à lire.",
+    [
+     "a appris",
+     "le garçon",
+     "la lecture"
+    ]
+   ],
+   [
+    "Nous avons appris la langue arabe.",
+    [
+     "nous avons appris",
+     "la langue",
+     "arabe"
+    ]
+   ],
+   [
+    "La femme a appris un nouveau métier.",
+    [
+     "a appris",
+     "la femme",
+     "un métier",
+     "nouveau"
+    ]
+   ]
+  ],
+  "388": [
+   [
+    "L’homme s’est souvenu de son vieil ami.",
+    [
+     "s’est souvenu",
+     "l’homme",
+     "son ami",
+     "vieil"
+    ]
+   ],
+   [
+    "Nous nous sommes souvenus des jours de l’enfance.",
+    [
+     "nous nous sommes souvenus",
+     "les jours",
+     "de l’enfance"
+    ]
+   ],
+   [
+    "La femme ne s’est pas souvenue de son nom.",
+    [
+     "ne … pas",
+     "s’est souvenue",
+     "la femme",
+     "son nom"
+    ]
+   ]
+  ],
+  "389": [
+   [
+    "L’homme a entendu avec son oreille.",
+    [
+     "a entendu",
+     "l’homme",
+     "avec son oreille"
+    ]
+   ],
+   [
+    "L’oreille de l’enfant est petite.",
+    [
+     "l’oreille",
+     "de l’enfant",
+     "petite"
+    ]
+   ],
+   [
+    "Il a posé sa main sur son oreille.",
+    [
+     "a posé",
+     "sa main",
+     "sur",
+     "son oreille"
+    ]
+   ]
+  ],
+  "390": [
+   [
+    "Son cou est long.",
+    [
+     "son cou",
+     "long"
+    ]
+   ],
+   [
+    "La femme portait un collier autour du cou.",
+    [
+     "portait",
+     "la femme",
+     "un collier",
+     "autour de",
+     "son cou"
+    ]
+   ],
+   [
+    "Une douleur dans mon cou.",
+    [
+     "une douleur",
+     "dans",
+     "mon cou"
+    ]
+   ]
+  ],
+  "391": [
+   [
+    "L’homme portait le sac sur son dos.",
+    [
+     "portait",
+     "l’homme",
+     "le sac",
+     "sur",
+     "son dos"
+    ]
+   ],
+   [
+    "Une douleur dans son dos.",
+    [
+     "une douleur",
+     "dans",
+     "son dos"
+    ]
+   ],
+   [
+    "L’homme est monté sur le dos du cheval.",
+    [
+     "est monté",
+     "l’homme",
+     "sur",
+     "le dos",
+     "du cheval"
+    ]
+   ]
+  ],
+  "392": [
+   [
+    "Une douleur dans son ventre.",
+    [
+     "une douleur",
+     "dans",
+     "son ventre"
+    ]
+   ],
+   [
+    "Le ventre de l’enfant est petit.",
+    [
+     "le ventre",
+     "de l’enfant",
+     "petit"
+    ]
+   ],
+   [
+    "Il a mangé jusqu’à ce que son ventre soit plein.",
+    [
+     "il a mangé",
+     "jusqu’à ce que",
+     "soit rempli",
+     "son ventre"
+    ]
+   ]
+  ],
+  "393": [
+   [
+    "L’homme s’est blessé le doigt.",
+    [
+     "a blessé",
+     "l’homme",
+     "son doigt"
+    ]
+   ],
+   [
+    "Il a fait signe de son doigt vers la porte.",
+    [
+     "a fait signe",
+     "de son doigt",
+     "vers",
+     "la porte"
+    ]
+   ],
+   [
+    "Son doigt est long.",
+    [
+     "son doigt",
+     "long"
+    ]
+   ]
+  ],
+  "394": [
+   [
+    "L’enfant a ouvert la bouche.",
+    [
+     "a ouvert",
+     "l’enfant",
+     "sa bouche"
+    ]
+   ],
+   [
+    "Sa bouche est petite.",
+    [
+     "sa bouche",
+     "petite"
+    ]
+   ],
+   [
+    "Il a parlé la bouche pleine.",
+    [
+     "il a parlé",
+     "avec une bouche",
+     "pleine"
+    ]
+   ]
+  ],
+  "395": [
+   [
+    "Son nez est long.",
+    [
+     "son nez",
+     "long"
+    ]
+   ],
+   [
+    "L’enfant a touché son nez.",
+    [
+     "a touché",
+     "l’enfant",
+     "son nez"
+    ]
+   ],
+   [
+    "Il a senti avec son nez l’odeur du pain.",
+    [
+     "a senti",
+     "avec son nez",
+     "l’odeur",
+     "du pain"
+    ]
+   ]
+  ],
+  "396": [
+   [
+    "La mère a embrassé la joue de son enfant.",
+    [
+     "a embrassé",
+     "la mère",
+     "la joue",
+     "de son enfant"
+    ]
+   ],
+   [
+    "Sa joue est rouge.",
+    [
+     "sa joue",
+     "rouge"
+    ]
+   ],
+   [
+    "Une larme est tombée sur sa joue.",
+    [
+     "est tombée",
+     "une larme",
+     "sur",
+     "sa joue"
+    ]
+   ]
+  ],
+  "397": [
+   [
+    "Sa jambe s’est cassée.",
+    [
+     "s’est cassée",
+     "sa jambe"
+    ]
+   ],
+   [
+    "La jambe de l’enfant est petite.",
+    [
+     "la jambe",
+     "de l’enfant",
+     "petite"
+    ]
+   ],
+   [
+    "Il se tenait sur une seule jambe.",
+    [
+     "se tenait",
+     "sur",
+     "une jambe",
+     "seule"
+    ]
+   ]
+  ],
+  "398": [
+   [
+    "Il a posé sa main sur son épaule.",
+    [
+     "a posé",
+     "sa main",
+     "sur",
+     "son épaule"
+    ]
+   ],
+   [
+    "Son épaule est large.",
+    [
+     "son épaule",
+     "large"
+    ]
+   ],
+   [
+    "Le soldat portait la lance sur son épaule.",
+    [
+     "portait",
+     "le soldat",
+     "la lance",
+     "sur",
+     "son épaule"
+    ]
+   ]
+  ],
+  "399": [
+   [
+    "Voici mon mari.",
+    [
+     "voici",
+     "mon mari"
+    ]
+   ],
+   [
+    "La femme a voyagé avec son mari.",
+    [
+     "a voyagé",
+     "la femme",
+     "avec",
+     "son mari"
+    ]
+   ],
+   [
+    "Son mari était médecin.",
+    [
+     "était",
+     "son mari",
+     "médecin"
+    ]
+   ]
+  ],
+  "400": [
+   [
+    "La mariée était belle.",
+    [
+     "était",
+     "la mariée",
+     "belle"
+    ]
+   ],
+   [
+    "La mariée portait une robe blanche.",
+    [
+     "portait",
+     "la mariée",
+     "une robe",
+     "blanche"
+    ]
+   ],
+   [
+    "Le marié s’est réjoui de son jour de mariage.",
+    [
+     "s’est réjoui",
+     "le marié",
+     "du jour",
+     "de son mariage"
+    ]
+   ]
+  ]
+ }
+}
