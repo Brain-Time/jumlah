@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../core/content_i18n.dart';
 import '../core/database/database_helper.dart';
 
 /// H1 — Mehrsprachige UI (DE/EN/AR/FR): hält die aktuelle UI-Sprache der App.
@@ -36,6 +37,7 @@ class LocaleNotifier extends Notifier<Locale> {
       return;
     }
     state = Locale(code);
+    await ContentI18n.instance.setLanguage(code);
   }
 
   /// Wechselt die UI-Sprache sofort und persistiert sie fire-and-forget.
@@ -44,6 +46,7 @@ class LocaleNotifier extends Notifier<Locale> {
       return;
     }
     state = locale;
+    await ContentI18n.instance.setLanguage(locale.languageCode);
     await DatabaseHelper.instance.saveLocaleCode(locale.languageCode);
   }
 }

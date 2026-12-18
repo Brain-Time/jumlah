@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../core/content_i18n.dart';
 import '../core/database/database_helper.dart';
 import '../core/word_groups.dart' show nextLevelAfter;
 import '../models/quiz_session.dart';
@@ -995,7 +996,11 @@ class QuizNotifier extends Notifier<QuizState> {
   /// passende Geschichte wird anhand des aktuellen [QuizState.batchIndex]
   /// gewählt. Die Sätze werden als Lesetext angezeigt und dienen als Grundlage
   /// der Zuordnungs-Fragen.
-  List<Sentence> _buildStory() {
+  List<Sentence> _buildStory() =>
+      ContentI18n.instance.localizeStory(_buildStoryRaw());
+
+  /// Deutsche Quell-Geschichte (siehe [_buildStory] für die Inhaltssprache).
+  List<Sentence> _buildStoryRaw() {
     // Word-IDs, für die Wortobjekte (für die Zuordnungs-Fragen) vorhanden sind.
     final poolIds = state.storyWords.map((w) => w.id).toSet();
 

@@ -237,10 +237,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get toQuiz => 'Vers le quiz';
 
   @override
-  String get stageArabicToGerman => 'Étape 1/6 · Arabe → Allemand';
+  String get stageArabicToGerman => 'Étape 1/6 · Arabe → Français';
 
   @override
-  String get stageGermanToArabic => 'Étape 2/6 · Allemand → Arabe';
+  String get stageGermanToArabic => 'Étape 2/6 · Français → Arabe';
 
   @override
   String get stageMixed => 'Étape 3/6 · En alternance';
@@ -261,7 +261,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get continueToMatching => 'Continuer vers l’association';
 
   @override
-  String get audioPrompt => 'Écoute et choisis le sens en allemand :';
+  String get audioPrompt => 'Écoute et choisis le sens en français :';
 
   @override
   String get listenSentence => 'Écouter la phrase';
@@ -480,11 +480,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get dictionaryHint =>
-      'Chercher un mot (arabe, allemand, translittération)…';
+      'Chercher un mot (arabe, français, translittération)…';
 
   @override
   String get dictionaryEmptyHint =>
-      'Cherche un mot arabe, son sens en allemand ou sa translittération scientifique.';
+      'Cherche un mot arabe, son sens en français ou sa translittération scientifique.';
 
   @override
   String get noResults => 'Aucun résultat.';
@@ -528,7 +528,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get languageBody =>
-      'Choisis la langue de l’interface — le contenu d’apprentissage reste arabe ↔ allemand.';
+      'Choisis la langue de l’interface et du contenu — l’apprentissage se fait arabe ↔ français.';
 
   @override
   String get themeHeading => 'Thème';

@@ -6,6 +6,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:path/path.dart' as p;
 import 'package:sqflite/sqflite.dart';
 
+import '../content_i18n.dart';
 import '../../models/progress.dart';
 import '../../models/quiz_session.dart';
 import '../../models/root.dart';
@@ -573,7 +574,9 @@ class DatabaseHelper {
     final byWordId = <int, List<Sentence>>{};
     for (final row in rows) {
       final sentence = Sentence.fromMap(row);
-      byWordId.putIfAbsent(sentence.wordId, () => []).add(sentence);
+      final list = byWordId.putIfAbsent(sentence.wordId, () => []);
+      // Inhaltssprache: Übersetzung über (word_id, Position) überlagern.
+      list.add(ContentI18n.instance.localizeSentence(sentence, list.length));
     }
     return byWordId;
   }
@@ -593,7 +596,10 @@ class DatabaseHelper {
       whereArgs: roots.toList(),
     );
     return {
-      for (final row in rows) row['root'] as String: WordRoot.fromMap(row),
+      for (final row in rows)
+        row['root'] as String: ContentI18n.instance.localizeRoot(
+          WordRoot.fromMap(row),
+        ),
     };
   }
 
@@ -605,7 +611,7 @@ class DatabaseHelper {
       whereArgs: [group],
       orderBy: 'frequency_rank ASC',
     );
-    return rows.map(Word.fromMap).toList();
+    return rows.map(_wordFromRow).toList();
   }
 
   /// Alle Wörter einer Gruppe bis einschließlich [maxRank] (frequency_rank),
@@ -623,7 +629,7 @@ class DatabaseHelper {
       whereArgs: [group, maxRank],
       orderBy: 'frequency_rank ASC',
     );
-    return rows.map(Word.fromMap).toList();
+    return rows.map(_wordFromRow).toList();
   }
 
   /// Volltext-ähnliche Suche über `arabic`/`german`/`transliteration`
@@ -651,21 +657,28 @@ class DatabaseHelper {
       tableWords,
       orderBy: 'frequency_rank ASC',
     );
-    final all = rows.map(Word.fromMap).toList();
+    // Treffer in der Inhaltssprache *und* im deutschen Original zulassen.
+    final originals = rows.map(Word.fromMap).toList();
+    final all = originals.map(ContentI18n.instance.localizeWord).toList();
 
     final arabicQuery = stripHarakat(trimmed);
     final translitQuery = normalizeTransliterationForSearch(trimmed);
     final lowerQuery = trimmed.toLowerCase();
 
     return [
-      for (final w in all)
-        if (stripHarakat(w.arabic).contains(arabicQuery) ||
-            w.german.toLowerCase().contains(lowerQuery) ||
-            normalizeTransliterationForSearch(w.transliteration)
+      for (var i = 0; i < all.length; i++)
+        if (stripHarakat(all[i].arabic).contains(arabicQuery) ||
+            all[i].german.toLowerCase().contains(lowerQuery) ||
+            originals[i].german.toLowerCase().contains(lowerQuery) ||
+            normalizeTransliterationForSearch(all[i].transliteration)
                 .contains(translitQuery))
-          w,
+          all[i],
     ];
   }
+
+  /// Zeile → [Word], mit Bedeutung in der Inhaltssprache (Rückfall Deutsch).
+  Word _wordFromRow(Map<String, Object?> row) =>
+      ContentI18n.instance.localizeWord(Word.fromMap(row));
 
   /// Erhöht correct_count bzw. wrong_count für [wordId] und aktualisiert
   /// last_seen. Legt bei erstem Aufruf einen neuen Progress-Eintrag an.
@@ -1373,7 +1386,7 @@ class DatabaseHelper {
       whereArgs: ids,
     );
     final wordsById = <int, Word>{
-      for (final row in wordRows) row['id'] as int: Word.fromMap(row),
+      for (final row in wordRows) row['id'] as int: _wordFromRow(row),
     };
     return [
       for (final id in ids)
