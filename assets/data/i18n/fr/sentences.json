@@ -6266,5 +6266,1580 @@
 "ne … pas",
 "suffit"
 ]
+},
+{
+"word_id": 201,
+"index": 0,
+"translation": "L’homme était médecin.",
+"analysis": [
+"était",
+"l’homme",
+"médecin"
+]
+},
+{
+"word_id": 201,
+"index": 1,
+"translation": "La ville était grande.",
+"analysis": [
+"était",
+"la ville",
+"grande"
+]
+},
+{
+"word_id": 201,
+"index": 2,
+"translation": "Nous étions dans la maison.",
+"analysis": [
+"nous étions",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 202,
+"index": 0,
+"translation": "Allah a fait de la nuit un lieu de repos.",
+"analysis": [
+"a fait",
+"Allah",
+"la nuit",
+"un lieu de repos"
+]
+},
+{
+"word_id": 202,
+"index": 1,
+"translation": "Nous avons rendu la maison propre.",
+"analysis": [
+"nous avons rendu",
+"la maison",
+"propre"
+]
+},
+{
+"word_id": 202,
+"index": 2,
+"translation": "Le professeur a rendu la leçon facile.",
+"analysis": [
+"a rendu",
+"le professeur",
+"la leçon",
+"facile"
+]
+},
+{
+"word_id": 203,
+"index": 0,
+"translation": "La lune est apparue dans la nuit.",
+"analysis": [
+"est apparue",
+"la lune",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 203,
+"index": 1,
+"translation": "La ville est apparue de loin.",
+"analysis": [
+"est apparue",
+"la ville",
+"de",
+"loin"
+]
+},
+{
+"word_id": 203,
+"index": 2,
+"translation": "La vérité est apparue aux gens.",
+"analysis": [
+"est apparue",
+"la vérité",
+"aux gens"
+]
+},
+{
+"word_id": 204,
+"index": 0,
+"translation": "L’homme se tenait à la porte.",
+"analysis": [
+"se tenait",
+"l’homme",
+"à",
+"la porte"
+]
+},
+{
+"word_id": 204,
+"index": 1,
+"translation": "Nous sommes restés longtemps debout sur le chemin.",
+"analysis": [
+"nous nous sommes tenus",
+"longtemps",
+"sur",
+"le chemin"
+]
+},
+{
+"word_id": 204,
+"index": 2,
+"translation": "Le garçon se tenait devant le professeur.",
+"analysis": [
+"se tenait",
+"le garçon",
+"devant",
+"le professeur"
+]
+},
+{
+"word_id": 205,
+"index": 0,
+"translation": "Le garçon a devancé ses amis.",
+"analysis": [
+"a devancé",
+"le garçon",
+"ses amis"
+]
+},
+{
+"word_id": 205,
+"index": 1,
+"translation": "L’homme est arrivé avant nous à la porte.",
+"analysis": [
+"est arrivé avant nous",
+"l’homme",
+"à",
+"la porte"
+]
+},
+{
+"word_id": 205,
+"index": 2,
+"translation": "Le savoir précède l’action.",
+"analysis": [
+"précède",
+"le savoir",
+"l’action"
+]
+},
+{
+"word_id": 206,
+"index": 0,
+"translation": "L’homme a échappé au danger.",
+"analysis": [
+"a échappé",
+"l’homme",
+"à",
+"le danger"
+]
+},
+{
+"word_id": 206,
+"index": 1,
+"translation": "Nous avons échappé au feu.",
+"analysis": [
+"nous avons échappé",
+"à",
+"le feu"
+]
+},
+{
+"word_id": 206,
+"index": 2,
+"translation": "Le garçon a été sauvé de la mer.",
+"analysis": [
+"a été sauvé",
+"le garçon",
+"de",
+"la mer"
+]
+},
+{
+"word_id": 207,
+"index": 0,
+"translation": "L’homme a fui la guerre.",
+"analysis": [
+"a fui",
+"l’homme",
+"devant",
+"la guerre"
+]
+},
+{
+"word_id": 207,
+"index": 1,
+"translation": "Nous avons fui la pluie.",
+"analysis": [
+"nous avons fui",
+"devant",
+"la pluie"
+]
+},
+{
+"word_id": 207,
+"index": 2,
+"translation": "L’enfant s’est réfugié auprès de sa mère.",
+"analysis": [
+"s’est réfugié",
+"l’enfant",
+"vers",
+"sa mère"
+]
+},
+{
+"word_id": 208,
+"index": 0,
+"translation": "L’homme a habité dans la ville.",
+"analysis": [
+"a habité",
+"l’homme",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 208,
+"index": 1,
+"translation": "Nous avons habité une petite maison.",
+"analysis": [
+"nous avons habité",
+"une maison",
+"petite"
+]
+},
+{
+"word_id": 208,
+"index": 2,
+"translation": "Son cœur s’est apaisé après la peur.",
+"analysis": [
+"s’est apaisé",
+"son cœur",
+"après",
+"la peur"
+]
+},
+{
+"word_id": 209,
+"index": 0,
+"translation": "L’homme est passé devant la maison.",
+"analysis": [
+"est passé",
+"l’homme",
+"devant la maison"
+]
+},
+{
+"word_id": 209,
+"index": 1,
+"translation": "Nous sommes passés devant le marché le matin.",
+"analysis": [
+"nous sommes passés",
+"devant le marché",
+"le matin"
+]
+},
+{
+"word_id": 209,
+"index": 2,
+"translation": "L’année est passée vite.",
+"analysis": [
+"est passée",
+"l’année",
+"vite"
+]
+},
+{
+"word_id": 210,
+"index": 0,
+"translation": "Cette vie est courte.",
+"analysis": [
+"cette",
+"la vie",
+"courte"
+]
+},
+{
+"word_id": 210,
+"index": 1,
+"translation": "L’homme a vécu une longue vie.",
+"analysis": [
+"a vécu",
+"l’homme",
+"une vie",
+"longue"
+]
+},
+{
+"word_id": 210,
+"index": 2,
+"translation": "La femme a aimé la vie.",
+"analysis": [
+"a aimé",
+"la femme",
+"la vie"
+]
+},
+{
+"word_id": 211,
+"index": 0,
+"translation": "Nous avons vu une lumière dans l’obscurité.",
+"analysis": [
+"nous avons vu",
+"une lumière",
+"dans",
+"l’obscurité"
+]
+},
+{
+"word_id": 211,
+"index": 1,
+"translation": "Cette lumière est forte.",
+"analysis": [
+"cette",
+"la lumière",
+"forte"
+]
+},
+{
+"word_id": 211,
+"index": 2,
+"translation": "La lumière sortait de la maison.",
+"analysis": [
+"est sortie",
+"la lumière",
+"de",
+"la maison"
+]
+},
+{
+"word_id": 212,
+"index": 0,
+"translation": "L’homme a fait le bien.",
+"analysis": [
+"a fait",
+"l’homme",
+"du bien"
+]
+},
+{
+"word_id": 212,
+"index": 1,
+"translation": "C’est bien pour nous.",
+"analysis": [
+"ceci",
+"du bien",
+"pour nous"
+]
+},
+{
+"word_id": 212,
+"index": 2,
+"translation": "Le professeur a voulu le bien pour les étudiants.",
+"analysis": [
+"a voulu",
+"le professeur",
+"le bien",
+"pour les étudiants"
+]
+},
+{
+"word_id": 213,
+"index": 0,
+"translation": "L’homme a un esprit fort.",
+"analysis": [
+"l’homme a",
+"une raison",
+"forte"
+]
+},
+{
+"word_id": 213,
+"index": 1,
+"translation": "Le garçon a compris avec sa raison.",
+"analysis": [
+"a compris",
+"le garçon",
+"avec sa raison"
+]
+},
+{
+"word_id": 213,
+"index": 2,
+"translation": "Cette raison est sage.",
+"analysis": [
+"cette",
+"la raison",
+"sage"
+]
+},
+{
+"word_id": 214,
+"index": 0,
+"translation": "L’être humain a une âme et un corps.",
+"analysis": [
+"l’être humain a",
+"une âme",
+"et un corps"
+]
+},
+{
+"word_id": 214,
+"index": 1,
+"translation": "Cette âme est calme.",
+"analysis": [
+"cette",
+"l’âme",
+"calme"
+]
+},
+{
+"word_id": 214,
+"index": 2,
+"translation": "L’âme a quitté le corps.",
+"analysis": [
+"a quitté",
+"l’âme",
+"de",
+"le corps"
+]
+},
+{
+"word_id": 215,
+"index": 0,
+"translation": "Cette langue est l’arabe.",
+"analysis": [
+"cette",
+"la langue",
+"arabe"
+]
+},
+{
+"word_id": 215,
+"index": 1,
+"translation": "L’homme a parlé d’une langue éloquente.",
+"analysis": [
+"a parlé",
+"l’homme",
+"avec une langue",
+"éloquente"
+]
+},
+{
+"word_id": 215,
+"index": 2,
+"translation": "Le professeur nous a enseigné la langue arabe.",
+"analysis": [
+"nous a enseigné",
+"le professeur",
+"la langue",
+"arabe"
+]
+},
+{
+"word_id": 216,
+"index": 0,
+"translation": "Le sang a coulé de la blessure.",
+"analysis": [
+"a coulé",
+"le sang",
+"de",
+"la blessure"
+]
+},
+{
+"word_id": 216,
+"index": 1,
+"translation": "Ce sang est rouge.",
+"analysis": [
+"ce",
+"le sang",
+"rouge"
+]
+},
+{
+"word_id": 216,
+"index": 2,
+"translation": "Nous avons vu du sang sur la pierre.",
+"analysis": [
+"nous avons vu",
+"du sang",
+"sur",
+"la pierre"
+]
+},
+{
+"word_id": 217,
+"index": 0,
+"translation": "Le garçon a lancé une pierre.",
+"analysis": [
+"a lancé",
+"le garçon",
+"une pierre"
+]
+},
+{
+"word_id": 217,
+"index": 1,
+"translation": "Cette pierre est lourde.",
+"analysis": [
+"cette",
+"la pierre",
+"lourde"
+]
+},
+{
+"word_id": 217,
+"index": 2,
+"translation": "L’homme a construit la maison en pierres.",
+"analysis": [
+"a construit",
+"l’homme",
+"la maison",
+"de",
+"pierres"
+]
+},
+{
+"word_id": 218,
+"index": 0,
+"translation": "Le vent a soufflé fort.",
+"analysis": [
+"a soufflé",
+"le vent",
+"avec force"
+]
+},
+{
+"word_id": 218,
+"index": 1,
+"translation": "Ce vent est froid.",
+"analysis": [
+"ce",
+"le vent",
+"froid"
+]
+},
+{
+"word_id": 218,
+"index": 2,
+"translation": "Le vent a emporté les feuilles.",
+"analysis": [
+"a emporté",
+"le vent",
+"les feuilles"
+]
+},
+{
+"word_id": 219,
+"index": 0,
+"translation": "La pluie est tombée sur la ville.",
+"analysis": [
+"est tombée",
+"la pluie",
+"sur",
+"la ville"
+]
+},
+{
+"word_id": 219,
+"index": 1,
+"translation": "Cette pluie est abondante.",
+"analysis": [
+"cette",
+"la pluie",
+"abondante"
+]
+},
+{
+"word_id": 219,
+"index": 2,
+"translation": "La pluie est venue après le soleil.",
+"analysis": [
+"est venue",
+"la pluie",
+"après",
+"le soleil"
+]
+},
+{
+"word_id": 220,
+"index": 0,
+"translation": "Nous avons vu une étoile dans le ciel.",
+"analysis": [
+"nous avons vu",
+"une étoile",
+"dans",
+"le ciel"
+]
+},
+{
+"word_id": 220,
+"index": 1,
+"translation": "Cette étoile est très lointaine.",
+"analysis": [
+"cette",
+"l’étoile",
+"lointaine",
+"très"
+]
+},
+{
+"word_id": 220,
+"index": 2,
+"translation": "Les étoiles sont apparues dans la nuit.",
+"analysis": [
+"sont apparues",
+"les étoiles",
+"la nuit"
+]
+},
+{
+"word_id": 221,
+"index": 0,
+"translation": "L’homme a mangé un repas délicieux.",
+"analysis": [
+"a mangé",
+"l’homme",
+"un repas",
+"délicieux"
+]
+},
+{
+"word_id": 221,
+"index": 1,
+"translation": "Ce repas est chaud.",
+"analysis": [
+"ce",
+"le repas",
+"chaud"
+]
+},
+{
+"word_id": 221,
+"index": 2,
+"translation": "La femme a cuisiné le repas.",
+"analysis": [
+"a cuisiné",
+"la femme",
+"le repas"
+]
+},
+{
+"word_id": 222,
+"index": 0,
+"translation": "C’est un grand homme.",
+"analysis": [
+"c’est",
+"un homme",
+"grand"
+]
+},
+{
+"word_id": 222,
+"index": 1,
+"translation": "La mer est immense.",
+"analysis": [
+"la mer",
+"immense"
+]
+},
+{
+"word_id": 222,
+"index": 2,
+"translation": "Le roi était grand.",
+"analysis": [
+"était",
+"le roi",
+"grand"
+]
+},
+{
+"word_id": 223,
+"index": 0,
+"translation": "Cet homme est fort.",
+"analysis": [
+"cet",
+"l’homme",
+"fort"
+]
+},
+{
+"word_id": 223,
+"index": 1,
+"translation": "Le vent est fort aujourd’hui.",
+"analysis": [
+"le vent",
+"fort",
+"aujourd’hui"
+]
+},
+{
+"word_id": 223,
+"index": 2,
+"translation": "Son armée était forte.",
+"analysis": [
+"était",
+"son armée",
+"forte"
+]
+},
+{
+"word_id": 224,
+"index": 0,
+"translation": "Ce garçon est faible.",
+"analysis": [
+"ce",
+"le garçon",
+"faible"
+]
+},
+{
+"word_id": 224,
+"index": 1,
+"translation": "Son cœur était faible.",
+"analysis": [
+"était",
+"son cœur",
+"faible"
+]
+},
+{
+"word_id": 224,
+"index": 2,
+"translation": "La lumière est faible dans cette maison.",
+"analysis": [
+"la lumière",
+"faible",
+"dans",
+"cette",
+"maison"
+]
+},
+{
+"word_id": 225,
+"index": 0,
+"translation": "Cet homme est riche.",
+"analysis": [
+"cet",
+"l’homme",
+"riche"
+]
+},
+{
+"word_id": 225,
+"index": 1,
+"translation": "Le roi était très riche.",
+"analysis": [
+"était",
+"le roi",
+"riche",
+"très"
+]
+},
+{
+"word_id": 225,
+"index": 2,
+"translation": "Cette ville est riche.",
+"analysis": [
+"cette",
+"la ville",
+"riche"
+]
+},
+{
+"word_id": 226,
+"index": 0,
+"translation": "Cet homme est pauvre.",
+"analysis": [
+"cet",
+"l’homme",
+"pauvre"
+]
+},
+{
+"word_id": 226,
+"index": 1,
+"translation": "Nous avons donné de la nourriture au pauvre.",
+"analysis": [
+"nous avons donné",
+"au pauvre",
+"de la nourriture"
+]
+},
+{
+"word_id": 226,
+"index": 2,
+"translation": "La femme était pauvre.",
+"analysis": [
+"était",
+"la femme",
+"pauvre"
+]
+},
+{
+"word_id": 227,
+"index": 0,
+"translation": "Cette leçon est facile.",
+"analysis": [
+"cette",
+"la leçon",
+"facile"
+]
+},
+{
+"word_id": 227,
+"index": 1,
+"translation": "La question était facile.",
+"analysis": [
+"était",
+"la question",
+"facile"
+]
+},
+{
+"word_id": 227,
+"index": 2,
+"translation": "Ce chemin est facile.",
+"analysis": [
+"ce",
+"le chemin",
+"facile"
+]
+},
+{
+"word_id": 228,
+"index": 0,
+"translation": "Cette maison est loin.",
+"analysis": [
+"cette",
+"la maison",
+"loin"
+]
+},
+{
+"word_id": 228,
+"index": 1,
+"translation": "Ce pays est loin de nous.",
+"analysis": [
+"ce",
+"le pays",
+"loin",
+"de nous"
+]
+},
+{
+"word_id": 228,
+"index": 2,
+"translation": "L’étoile est loin de la terre.",
+"analysis": [
+"l’étoile",
+"loin",
+"de",
+"la terre"
+]
+},
+{
+"word_id": 229,
+"index": 0,
+"translation": "Notre maison est proche de l’école.",
+"analysis": [
+"notre maison",
+"proche",
+"de",
+"l’école"
+]
+},
+{
+"word_id": 229,
+"index": 1,
+"translation": "Le chemin était proche.",
+"analysis": [
+"était",
+"le chemin",
+"proche"
+]
+},
+{
+"word_id": 229,
+"index": 2,
+"translation": "Le marché est près d’ici.",
+"analysis": [
+"le marché",
+"proche",
+"de",
+"ici"
+]
+},
+{
+"word_id": 230,
+"index": 0,
+"translation": "L’homme a dit : Oui.",
+"analysis": [
+"a dit",
+"l’homme",
+"Oui"
+]
+},
+{
+"word_id": 230,
+"index": 1,
+"translation": "Oui, c’est exact.",
+"analysis": [
+"oui",
+"c’est",
+"exact"
+]
+},
+{
+"word_id": 230,
+"index": 2,
+"translation": "Le garçon a répondu : Oui, je comprends.",
+"analysis": [
+"a répondu",
+"le garçon",
+"oui",
+"je comprends"
+]
+},
+{
+"word_id": 231,
+"index": 0,
+"translation": "Il incombait à l’homme de travailler.",
+"analysis": [
+"il incombait",
+"à",
+"l’homme",
+"que",
+"il travaille"
+]
+},
+{
+"word_id": 231,
+"index": 1,
+"translation": "L’obéissance nous est devenue une obligation.",
+"analysis": [
+"est devenue une obligation",
+"l’obéissance",
+"à nous"
+]
+},
+{
+"word_id": 231,
+"index": 2,
+"translation": "La gratitude t’incombe déjà.",
+"analysis": [
+"déjà",
+"incombe",
+"à toi",
+"la gratitude"
+]
+},
+{
+"word_id": 232,
+"index": 0,
+"translation": "Une grande chose s’est produite.",
+"analysis": [
+"s’est produite",
+"une chose",
+"grande"
+]
+},
+{
+"word_id": 232,
+"index": 1,
+"translation": "Une guerre a éclaté dans la ville.",
+"analysis": [
+"a éclaté",
+"une guerre",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 232,
+"index": 2,
+"translation": "Qu’est-il arrivé ici ?",
+"analysis": [
+"que",
+"s’est passé",
+"ici"
+]
+},
+{
+"word_id": 233,
+"index": 0,
+"translation": "L’homme est resté dans la maison.",
+"analysis": [
+"est resté",
+"l’homme",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 233,
+"index": 1,
+"translation": "La femme est restée silencieuse.",
+"analysis": [
+"est restée",
+"la femme",
+"silencieuse"
+]
+},
+{
+"word_id": 233,
+"index": 2,
+"translation": "Nous sommes restés là trois jours.",
+"analysis": [
+"nous sommes restés",
+"là-bas",
+"trois",
+"jours"
+]
+},
+{
+"word_id": 234,
+"index": 0,
+"translation": "Le garçon a suivi son père.",
+"analysis": [
+"a suivi",
+"le garçon",
+"son père"
+]
+},
+{
+"word_id": 234,
+"index": 1,
+"translation": "La mère a suivi son fils.",
+"analysis": [
+"a suivi",
+"la mère",
+"son fils"
+]
+},
+{
+"word_id": 234,
+"index": 2,
+"translation": "Nous avons suivi le long chemin.",
+"analysis": [
+"nous avons suivi",
+"le chemin",
+"long"
+]
+},
+{
+"word_id": 235,
+"index": 0,
+"translation": "Le roi a envoyé un messager.",
+"analysis": [
+"a envoyé",
+"le roi",
+"un messager"
+]
+},
+{
+"word_id": 235,
+"index": 1,
+"translation": "Nous avons envoyé une lettre à l’ami.",
+"analysis": [
+"nous avons envoyé",
+"une lettre",
+"à",
+"l’ami"
+]
+},
+{
+"word_id": 235,
+"index": 2,
+"translation": "Allah a envoyé les messagers aux gens.",
+"analysis": [
+"a envoyé",
+"Allah",
+"les messagers",
+"aux gens"
+]
+},
+{
+"word_id": 236,
+"index": 0,
+"translation": "L’homme a appelé son ami.",
+"analysis": [
+"a appelé",
+"l’homme",
+"son ami"
+]
+},
+{
+"word_id": 236,
+"index": 1,
+"translation": "La mère a appelé son fils.",
+"analysis": [
+"a appelé",
+"la mère",
+"son fils"
+]
+},
+{
+"word_id": 236,
+"index": 2,
+"translation": "Nous l’avons appelé de loin.",
+"analysis": [
+"nous avons appelé",
+"lui",
+"de",
+"loin"
+]
+},
+{
+"word_id": 237,
+"index": 0,
+"translation": "L’eau du fleuve a augmenté.",
+"analysis": [
+"a augmenté",
+"l’eau",
+"dans",
+"le fleuve"
+]
+},
+{
+"word_id": 237,
+"index": 1,
+"translation": "Sa confiance en lui a grandi.",
+"analysis": [
+"a grandi",
+"sa confiance",
+"en lui-même"
+]
+},
+{
+"word_id": 237,
+"index": 2,
+"translation": "Le nombre de gens dans la ville a augmenté.",
+"analysis": [
+"a augmenté",
+"le nombre",
+"des gens",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 238,
+"index": 0,
+"translation": "Le médecin a découvert la maladie.",
+"analysis": [
+"a découvert",
+"le médecin",
+"sur",
+"la maladie"
+]
+},
+{
+"word_id": 238,
+"index": 1,
+"translation": "La femme a découvert son visage.",
+"analysis": [
+"a découvert",
+"la femme",
+"son visage"
+]
+},
+{
+"word_id": 238,
+"index": 2,
+"translation": "Nous avons enfin dévoilé la vérité.",
+"analysis": [
+"nous avons dévoilé",
+"la vérité",
+"enfin"
+]
+},
+{
+"word_id": 239,
+"index": 0,
+"translation": "Cet homme est un ennemi pour nous.",
+"analysis": [
+"cet",
+"l’homme",
+"un ennemi",
+"pour nous"
+]
+},
+{
+"word_id": 239,
+"index": 1,
+"translation": "Nous avons combattu l’ennemi avec courage.",
+"analysis": [
+"nous avons combattu",
+"l’ennemi",
+"avec courage"
+]
+},
+{
+"word_id": 239,
+"index": 2,
+"translation": "L’ennemi connaissait notre faiblesse.",
+"analysis": [
+"connaissait",
+"l’ennemi",
+"notre faiblesse"
+]
+},
+{
+"word_id": 240,
+"index": 0,
+"translation": "Nous avons entendu une voix de loin.",
+"analysis": [
+"nous avons entendu",
+"une voix",
+"de",
+"le lointain"
+]
+},
+{
+"word_id": 240,
+"index": 1,
+"translation": "La voix de l’homme était forte.",
+"analysis": [
+"la voix",
+"de l’homme",
+"était",
+"forte"
+]
+},
+{
+"word_id": 240,
+"index": 2,
+"translation": "Elle a une belle voix.",
+"analysis": [
+"elle a",
+"une voix",
+"belle"
+]
+},
+{
+"word_id": 241,
+"index": 0,
+"translation": "Le messager était véridique.",
+"analysis": [
+"était",
+"le messager",
+"véridique"
+]
+},
+{
+"word_id": 241,
+"index": 1,
+"translation": "Les gens ont cru au messager.",
+"analysis": [
+"ont cru",
+"les gens",
+"au messager"
+]
+},
+{
+"word_id": 241,
+"index": 2,
+"translation": "Allah a envoyé un messager à chaque peuple.",
+"analysis": [
+"a envoyé",
+"Allah",
+"un messager",
+"vers",
+"chaque",
+"peuple"
+]
+},
+{
+"word_id": 242,
+"index": 0,
+"translation": "La guerre a commencé cette année-là.",
+"analysis": [
+"a commencé",
+"la guerre",
+"dans",
+"cette",
+"année"
+]
+},
+{
+"word_id": 242,
+"index": 1,
+"translation": "La guerre est un grand mal.",
+"analysis": [
+"la guerre",
+"un mal",
+"grand"
+]
+},
+{
+"word_id": 242,
+"index": 2,
+"translation": "Les gens ont fui la guerre.",
+"analysis": [
+"ont fui",
+"les gens",
+"devant",
+"la guerre"
+]
+},
+{
+"word_id": 243,
+"index": 0,
+"translation": "Le roi a voulu la paix, pas la guerre.",
+"analysis": [
+"a voulu",
+"le roi",
+"la paix",
+"pas",
+"la guerre"
+]
+},
+{
+"word_id": 243,
+"index": 1,
+"translation": "Nous avons vécu dans une longue paix.",
+"analysis": [
+"nous avons vécu",
+"dans",
+"paix",
+"longue"
+]
+},
+{
+"word_id": 243,
+"index": 2,
+"translation": "La paix vaut mieux que la guerre.",
+"analysis": [
+"la paix",
+"mieux",
+"que",
+"la guerre"
+]
+},
+{
+"word_id": 244,
+"index": 0,
+"translation": "Nous avons mangé de la viande et du pain.",
+"analysis": [
+"nous avons mangé",
+"de la viande",
+"et du pain"
+]
+},
+{
+"word_id": 244,
+"index": 1,
+"translation": "La femme a cuit la viande.",
+"analysis": [
+"a cuit",
+"la femme",
+"la viande"
+]
+},
+{
+"word_id": 244,
+"index": 2,
+"translation": "L’homme a acheté de la viande au marché.",
+"analysis": [
+"a acheté",
+"l’homme",
+"de la viande",
+"de",
+"le marché"
+]
+},
+{
+"word_id": 245,
+"index": 0,
+"translation": "L’enfant a mangé le pain.",
+"analysis": [
+"a mangé",
+"l’enfant",
+"le pain"
+]
+},
+{
+"word_id": 245,
+"index": 1,
+"translation": "Le pain est un aliment de base.",
+"analysis": [
+"le pain",
+"un aliment",
+"de base"
+]
+},
+{
+"word_id": 245,
+"index": 2,
+"translation": "Il n’y a pas de pain dans la maison.",
+"analysis": [
+"n’est pas",
+"dans",
+"la maison",
+"du pain"
+]
+},
+{
+"word_id": 246,
+"index": 0,
+"translation": "Ce miel est doux.",
+"analysis": [
+"ce",
+"le miel",
+"doux"
+]
+},
+{
+"word_id": 246,
+"index": 1,
+"translation": "Nous avons bu de l’eau au miel.",
+"analysis": [
+"nous avons bu",
+"de l’eau",
+"avec le miel"
+]
+},
+{
+"word_id": 246,
+"index": 2,
+"translation": "Dans le miel il y a une guérison pour les gens.",
+"analysis": [
+"dans",
+"le miel",
+"guérison",
+"pour les gens"
+]
+},
+{
+"word_id": 247,
+"index": 0,
+"translation": "La femme a acheté de l’or.",
+"analysis": [
+"a acheté",
+"la femme",
+"de l’or"
+]
+},
+{
+"word_id": 247,
+"index": 1,
+"translation": "Cette bague est en or.",
+"analysis": [
+"cette",
+"la bague",
+"en",
+"or"
+]
+},
+{
+"word_id": 247,
+"index": 2,
+"translation": "L’or est un métal précieux.",
+"analysis": [
+"l’or",
+"un métal",
+"précieux"
+]
+},
+{
+"word_id": 248,
+"index": 0,
+"translation": "Nous avons vu un bel oiseau.",
+"analysis": [
+"nous avons vu",
+"un oiseau",
+"beau"
+]
+},
+{
+"word_id": 248,
+"index": 1,
+"translation": "L’oiseau a volé au-dessus de la montagne.",
+"analysis": [
+"a volé",
+"l’oiseau",
+"au-dessus de",
+"la montagne"
+]
+},
+{
+"word_id": 248,
+"index": 2,
+"translation": "L’oiseau a construit son nid dans l’arbre.",
+"analysis": [
+"a construit",
+"l’oiseau",
+"son nid",
+"dans",
+"l’arbre"
+]
+},
+{
+"word_id": 249,
+"index": 0,
+"translation": "Cette réponse est correcte.",
+"analysis": [
+"cette",
+"la réponse",
+"correcte"
+]
+},
+{
+"word_id": 249,
+"index": 1,
+"translation": "Ses paroles étaient justes.",
+"analysis": [
+"étaient",
+"ses paroles",
+"justes"
+]
+},
+{
+"word_id": 249,
+"index": 2,
+"translation": "Son corps est sain, aucune maladie n’est en lui.",
+"analysis": [
+"son corps",
+"sain",
+"aucune",
+"maladie",
+"en lui"
+]
+},
+{
+"word_id": 250,
+"index": 0,
+"translation": "Le garçon est heureux de son cadeau.",
+"analysis": [
+"le garçon",
+"heureux",
+"de son cadeau"
+]
+},
+{
+"word_id": 250,
+"index": 1,
+"translation": "Nous étions heureux ce jour-là.",
+"analysis": [
+"nous étions",
+"heureux",
+"dans",
+"ce",
+"jour"
+]
+},
+{
+"word_id": 250,
+"index": 2,
+"translation": "Elle est heureuse de son succès.",
+"analysis": [
+"elle",
+"heureuse",
+"de son succès"
+]
 }
 ]

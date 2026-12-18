@@ -1,0 +1,1548 @@
+{
+ "words": {
+  "201": [
+   "être / devenir",
+   "l’être / l’existence"
+  ],
+  "202": [
+   "faire / établir",
+   "le fait de faire"
+  ],
+  "203": [
+   "apparaître",
+   "l’apparition"
+  ],
+  "204": [
+   "se tenir debout / s’arrêter",
+   "le fait de se tenir debout / l’arrêt"
+  ],
+  "205": [
+   "devancer / surpasser",
+   "le fait de précéder"
+  ],
+  "206": [
+   "être sauvé / échapper",
+   "le salut"
+  ],
+  "207": [
+   "fuir",
+   "la fuite"
+  ],
+  "208": [
+   "habiter / s’apaiser",
+   "l’habitation / le calme"
+  ],
+  "209": [
+   "passer (devant)",
+   "le passage"
+  ],
+  "210": [
+   "la vie"
+  ],
+  "211": [
+   "la lumière"
+  ],
+  "212": [
+   "le bien"
+  ],
+  "213": [
+   "la raison"
+  ],
+  "214": [
+   "l’âme / l’esprit"
+  ],
+  "215": [
+   "la langue"
+  ],
+  "216": [
+   "le sang"
+  ],
+  "217": [
+   "la pierre"
+  ],
+  "218": [
+   "le vent"
+  ],
+  "219": [
+   "la pluie"
+  ],
+  "220": [
+   "l’étoile"
+  ],
+  "221": [
+   "la nourriture"
+  ],
+  "222": [
+   "grand / immense"
+  ],
+  "223": [
+   "fort"
+  ],
+  "224": [
+   "faible"
+  ],
+  "225": [
+   "riche"
+  ],
+  "226": [
+   "pauvre"
+  ],
+  "227": [
+   "facile"
+  ],
+  "228": [
+   "lointain"
+  ],
+  "229": [
+   "proche"
+  ],
+  "230": [
+   "oui"
+  ],
+  "231": [
+   "devoir / être obligatoire",
+   "la nécessité"
+  ],
+  "232": [
+   "se produire",
+   "l’événement"
+  ],
+  "233": [
+   "rester",
+   "le fait de rester"
+  ],
+  "234": [
+   "suivre",
+   "le fait de suivre"
+  ],
+  "235": [
+   "envoyer",
+   "l’envoi"
+  ],
+  "236": [
+   "appeler",
+   "l’appel"
+  ],
+  "237": [
+   "augmenter",
+   "l’augmentation"
+  ],
+  "238": [
+   "dévoiler / découvrir",
+   "la découverte"
+  ],
+  "239": [
+   "l’ennemi"
+  ],
+  "240": [
+   "la voix"
+  ],
+  "241": [
+   "le messager"
+  ],
+  "242": [
+   "la guerre"
+  ],
+  "243": [
+   "la paix"
+  ],
+  "244": [
+   "la viande"
+  ],
+  "245": [
+   "le pain"
+  ],
+  "246": [
+   "le miel"
+  ],
+  "247": [
+   "l’or"
+  ],
+  "248": [
+   "l’oiseau"
+  ],
+  "249": [
+   "correct / sain"
+  ],
+  "250": [
+   "heureux"
+  ]
+ },
+ "sentences": {
+  "201": [
+   [
+    "L’homme était médecin.",
+    [
+     "était",
+     "l’homme",
+     "médecin"
+    ]
+   ],
+   [
+    "La ville était grande.",
+    [
+     "était",
+     "la ville",
+     "grande"
+    ]
+   ],
+   [
+    "Nous étions dans la maison.",
+    [
+     "nous étions",
+     "dans",
+     "la maison"
+    ]
+   ]
+  ],
+  "202": [
+   [
+    "Allah a fait de la nuit un lieu de repos.",
+    [
+     "a fait",
+     "Allah",
+     "la nuit",
+     "un lieu de repos"
+    ]
+   ],
+   [
+    "Nous avons rendu la maison propre.",
+    [
+     "nous avons rendu",
+     "la maison",
+     "propre"
+    ]
+   ],
+   [
+    "Le professeur a rendu la leçon facile.",
+    [
+     "a rendu",
+     "le professeur",
+     "la leçon",
+     "facile"
+    ]
+   ]
+  ],
+  "203": [
+   [
+    "La lune est apparue dans la nuit.",
+    [
+     "est apparue",
+     "la lune",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La ville est apparue de loin.",
+    [
+     "est apparue",
+     "la ville",
+     "de",
+     "loin"
+    ]
+   ],
+   [
+    "La vérité est apparue aux gens.",
+    [
+     "est apparue",
+     "la vérité",
+     "aux gens"
+    ]
+   ]
+  ],
+  "204": [
+   [
+    "L’homme se tenait à la porte.",
+    [
+     "se tenait",
+     "l’homme",
+     "à",
+     "la porte"
+    ]
+   ],
+   [
+    "Nous sommes restés longtemps debout sur le chemin.",
+    [
+     "nous nous sommes tenus",
+     "longtemps",
+     "sur",
+     "le chemin"
+    ]
+   ],
+   [
+    "Le garçon se tenait devant le professeur.",
+    [
+     "se tenait",
+     "le garçon",
+     "devant",
+     "le professeur"
+    ]
+   ]
+  ],
+  "205": [
+   [
+    "Le garçon a devancé ses amis.",
+    [
+     "a devancé",
+     "le garçon",
+     "ses amis"
+    ]
+   ],
+   [
+    "L’homme est arrivé avant nous à la porte.",
+    [
+     "est arrivé avant nous",
+     "l’homme",
+     "à",
+     "la porte"
+    ]
+   ],
+   [
+    "Le savoir précède l’action.",
+    [
+     "précède",
+     "le savoir",
+     "l’action"
+    ]
+   ]
+  ],
+  "206": [
+   [
+    "L’homme a échappé au danger.",
+    [
+     "a échappé",
+     "l’homme",
+     "à",
+     "le danger"
+    ]
+   ],
+   [
+    "Nous avons échappé au feu.",
+    [
+     "nous avons échappé",
+     "à",
+     "le feu"
+    ]
+   ],
+   [
+    "Le garçon a été sauvé de la mer.",
+    [
+     "a été sauvé",
+     "le garçon",
+     "de",
+     "la mer"
+    ]
+   ]
+  ],
+  "207": [
+   [
+    "L’homme a fui la guerre.",
+    [
+     "a fui",
+     "l’homme",
+     "devant",
+     "la guerre"
+    ]
+   ],
+   [
+    "Nous avons fui la pluie.",
+    [
+     "nous avons fui",
+     "devant",
+     "la pluie"
+    ]
+   ],
+   [
+    "L’enfant s’est réfugié auprès de sa mère.",
+    [
+     "s’est réfugié",
+     "l’enfant",
+     "vers",
+     "sa mère"
+    ]
+   ]
+  ],
+  "208": [
+   [
+    "L’homme a habité dans la ville.",
+    [
+     "a habité",
+     "l’homme",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Nous avons habité une petite maison.",
+    [
+     "nous avons habité",
+     "une maison",
+     "petite"
+    ]
+   ],
+   [
+    "Son cœur s’est apaisé après la peur.",
+    [
+     "s’est apaisé",
+     "son cœur",
+     "après",
+     "la peur"
+    ]
+   ]
+  ],
+  "209": [
+   [
+    "L’homme est passé devant la maison.",
+    [
+     "est passé",
+     "l’homme",
+     "devant la maison"
+    ]
+   ],
+   [
+    "Nous sommes passés devant le marché le matin.",
+    [
+     "nous sommes passés",
+     "devant le marché",
+     "le matin"
+    ]
+   ],
+   [
+    "L’année est passée vite.",
+    [
+     "est passée",
+     "l’année",
+     "vite"
+    ]
+   ]
+  ],
+  "210": [
+   [
+    "Cette vie est courte.",
+    [
+     "cette",
+     "la vie",
+     "courte"
+    ]
+   ],
+   [
+    "L’homme a vécu une longue vie.",
+    [
+     "a vécu",
+     "l’homme",
+     "une vie",
+     "longue"
+    ]
+   ],
+   [
+    "La femme a aimé la vie.",
+    [
+     "a aimé",
+     "la femme",
+     "la vie"
+    ]
+   ]
+  ],
+  "211": [
+   [
+    "Nous avons vu une lumière dans l’obscurité.",
+    [
+     "nous avons vu",
+     "une lumière",
+     "dans",
+     "l’obscurité"
+    ]
+   ],
+   [
+    "Cette lumière est forte.",
+    [
+     "cette",
+     "la lumière",
+     "forte"
+    ]
+   ],
+   [
+    "La lumière sortait de la maison.",
+    [
+     "est sortie",
+     "la lumière",
+     "de",
+     "la maison"
+    ]
+   ]
+  ],
+  "212": [
+   [
+    "L’homme a fait le bien.",
+    [
+     "a fait",
+     "l’homme",
+     "du bien"
+    ]
+   ],
+   [
+    "C’est bien pour nous.",
+    [
+     "ceci",
+     "du bien",
+     "pour nous"
+    ]
+   ],
+   [
+    "Le professeur a voulu le bien pour les étudiants.",
+    [
+     "a voulu",
+     "le professeur",
+     "le bien",
+     "pour les étudiants"
+    ]
+   ]
+  ],
+  "213": [
+   [
+    "L’homme a un esprit fort.",
+    [
+     "l’homme a",
+     "une raison",
+     "forte"
+    ]
+   ],
+   [
+    "Le garçon a compris avec sa raison.",
+    [
+     "a compris",
+     "le garçon",
+     "avec sa raison"
+    ]
+   ],
+   [
+    "Cette raison est sage.",
+    [
+     "cette",
+     "la raison",
+     "sage"
+    ]
+   ]
+  ],
+  "214": [
+   [
+    "L’être humain a une âme et un corps.",
+    [
+     "l’être humain a",
+     "une âme",
+     "et un corps"
+    ]
+   ],
+   [
+    "Cette âme est calme.",
+    [
+     "cette",
+     "l’âme",
+     "calme"
+    ]
+   ],
+   [
+    "L’âme a quitté le corps.",
+    [
+     "a quitté",
+     "l’âme",
+     "de",
+     "le corps"
+    ]
+   ]
+  ],
+  "215": [
+   [
+    "Cette langue est l’arabe.",
+    [
+     "cette",
+     "la langue",
+     "arabe"
+    ]
+   ],
+   [
+    "L’homme a parlé d’une langue éloquente.",
+    [
+     "a parlé",
+     "l’homme",
+     "avec une langue",
+     "éloquente"
+    ]
+   ],
+   [
+    "Le professeur nous a enseigné la langue arabe.",
+    [
+     "nous a enseigné",
+     "le professeur",
+     "la langue",
+     "arabe"
+    ]
+   ]
+  ],
+  "216": [
+   [
+    "Le sang a coulé de la blessure.",
+    [
+     "a coulé",
+     "le sang",
+     "de",
+     "la blessure"
+    ]
+   ],
+   [
+    "Ce sang est rouge.",
+    [
+     "ce",
+     "le sang",
+     "rouge"
+    ]
+   ],
+   [
+    "Nous avons vu du sang sur la pierre.",
+    [
+     "nous avons vu",
+     "du sang",
+     "sur",
+     "la pierre"
+    ]
+   ]
+  ],
+  "217": [
+   [
+    "Le garçon a lancé une pierre.",
+    [
+     "a lancé",
+     "le garçon",
+     "une pierre"
+    ]
+   ],
+   [
+    "Cette pierre est lourde.",
+    [
+     "cette",
+     "la pierre",
+     "lourde"
+    ]
+   ],
+   [
+    "L’homme a construit la maison en pierres.",
+    [
+     "a construit",
+     "l’homme",
+     "la maison",
+     "de",
+     "pierres"
+    ]
+   ]
+  ],
+  "218": [
+   [
+    "Le vent a soufflé fort.",
+    [
+     "a soufflé",
+     "le vent",
+     "avec force"
+    ]
+   ],
+   [
+    "Ce vent est froid.",
+    [
+     "ce",
+     "le vent",
+     "froid"
+    ]
+   ],
+   [
+    "Le vent a emporté les feuilles.",
+    [
+     "a emporté",
+     "le vent",
+     "les feuilles"
+    ]
+   ]
+  ],
+  "219": [
+   [
+    "La pluie est tombée sur la ville.",
+    [
+     "est tombée",
+     "la pluie",
+     "sur",
+     "la ville"
+    ]
+   ],
+   [
+    "Cette pluie est abondante.",
+    [
+     "cette",
+     "la pluie",
+     "abondante"
+    ]
+   ],
+   [
+    "La pluie est venue après le soleil.",
+    [
+     "est venue",
+     "la pluie",
+     "après",
+     "le soleil"
+    ]
+   ]
+  ],
+  "220": [
+   [
+    "Nous avons vu une étoile dans le ciel.",
+    [
+     "nous avons vu",
+     "une étoile",
+     "dans",
+     "le ciel"
+    ]
+   ],
+   [
+    "Cette étoile est très lointaine.",
+    [
+     "cette",
+     "l’étoile",
+     "lointaine",
+     "très"
+    ]
+   ],
+   [
+    "Les étoiles sont apparues dans la nuit.",
+    [
+     "sont apparues",
+     "les étoiles",
+     "la nuit"
+    ]
+   ]
+  ],
+  "221": [
+   [
+    "L’homme a mangé un repas délicieux.",
+    [
+     "a mangé",
+     "l’homme",
+     "un repas",
+     "délicieux"
+    ]
+   ],
+   [
+    "Ce repas est chaud.",
+    [
+     "ce",
+     "le repas",
+     "chaud"
+    ]
+   ],
+   [
+    "La femme a cuisiné le repas.",
+    [
+     "a cuisiné",
+     "la femme",
+     "le repas"
+    ]
+   ]
+  ],
+  "222": [
+   [
+    "C’est un grand homme.",
+    [
+     "c’est",
+     "un homme",
+     "grand"
+    ]
+   ],
+   [
+    "La mer est immense.",
+    [
+     "la mer",
+     "immense"
+    ]
+   ],
+   [
+    "Le roi était grand.",
+    [
+     "était",
+     "le roi",
+     "grand"
+    ]
+   ]
+  ],
+  "223": [
+   [
+    "Cet homme est fort.",
+    [
+     "cet",
+     "l’homme",
+     "fort"
+    ]
+   ],
+   [
+    "Le vent est fort aujourd’hui.",
+    [
+     "le vent",
+     "fort",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Son armée était forte.",
+    [
+     "était",
+     "son armée",
+     "forte"
+    ]
+   ]
+  ],
+  "224": [
+   [
+    "Ce garçon est faible.",
+    [
+     "ce",
+     "le garçon",
+     "faible"
+    ]
+   ],
+   [
+    "Son cœur était faible.",
+    [
+     "était",
+     "son cœur",
+     "faible"
+    ]
+   ],
+   [
+    "La lumière est faible dans cette maison.",
+    [
+     "la lumière",
+     "faible",
+     "dans",
+     "cette",
+     "maison"
+    ]
+   ]
+  ],
+  "225": [
+   [
+    "Cet homme est riche.",
+    [
+     "cet",
+     "l’homme",
+     "riche"
+    ]
+   ],
+   [
+    "Le roi était très riche.",
+    [
+     "était",
+     "le roi",
+     "riche",
+     "très"
+    ]
+   ],
+   [
+    "Cette ville est riche.",
+    [
+     "cette",
+     "la ville",
+     "riche"
+    ]
+   ]
+  ],
+  "226": [
+   [
+    "Cet homme est pauvre.",
+    [
+     "cet",
+     "l’homme",
+     "pauvre"
+    ]
+   ],
+   [
+    "Nous avons donné de la nourriture au pauvre.",
+    [
+     "nous avons donné",
+     "au pauvre",
+     "de la nourriture"
+    ]
+   ],
+   [
+    "La femme était pauvre.",
+    [
+     "était",
+     "la femme",
+     "pauvre"
+    ]
+   ]
+  ],
+  "227": [
+   [
+    "Cette leçon est facile.",
+    [
+     "cette",
+     "la leçon",
+     "facile"
+    ]
+   ],
+   [
+    "La question était facile.",
+    [
+     "était",
+     "la question",
+     "facile"
+    ]
+   ],
+   [
+    "Ce chemin est facile.",
+    [
+     "ce",
+     "le chemin",
+     "facile"
+    ]
+   ]
+  ],
+  "228": [
+   [
+    "Cette maison est loin.",
+    [
+     "cette",
+     "la maison",
+     "loin"
+    ]
+   ],
+   [
+    "Ce pays est loin de nous.",
+    [
+     "ce",
+     "le pays",
+     "loin",
+     "de nous"
+    ]
+   ],
+   [
+    "L’étoile est loin de la terre.",
+    [
+     "l’étoile",
+     "loin",
+     "de",
+     "la terre"
+    ]
+   ]
+  ],
+  "229": [
+   [
+    "Notre maison est proche de l’école.",
+    [
+     "notre maison",
+     "proche",
+     "de",
+     "l’école"
+    ]
+   ],
+   [
+    "Le chemin était proche.",
+    [
+     "était",
+     "le chemin",
+     "proche"
+    ]
+   ],
+   [
+    "Le marché est près d’ici.",
+    [
+     "le marché",
+     "proche",
+     "de",
+     "ici"
+    ]
+   ]
+  ],
+  "230": [
+   [
+    "L’homme a dit : Oui.",
+    [
+     "a dit",
+     "l’homme",
+     "Oui"
+    ]
+   ],
+   [
+    "Oui, c’est exact.",
+    [
+     "oui",
+     "c’est",
+     "exact"
+    ]
+   ],
+   [
+    "Le garçon a répondu : Oui, je comprends.",
+    [
+     "a répondu",
+     "le garçon",
+     "oui",
+     "je comprends"
+    ]
+   ]
+  ],
+  "231": [
+   [
+    "Il incombait à l’homme de travailler.",
+    [
+     "il incombait",
+     "à",
+     "l’homme",
+     "que",
+     "il travaille"
+    ]
+   ],
+   [
+    "L’obéissance nous est devenue une obligation.",
+    [
+     "est devenue une obligation",
+     "l’obéissance",
+     "à nous"
+    ]
+   ],
+   [
+    "La gratitude t’incombe déjà.",
+    [
+     "déjà",
+     "incombe",
+     "à toi",
+     "la gratitude"
+    ]
+   ]
+  ],
+  "232": [
+   [
+    "Une grande chose s’est produite.",
+    [
+     "s’est produite",
+     "une chose",
+     "grande"
+    ]
+   ],
+   [
+    "Une guerre a éclaté dans la ville.",
+    [
+     "a éclaté",
+     "une guerre",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Qu’est-il arrivé ici ?",
+    [
+     "que",
+     "s’est passé",
+     "ici"
+    ]
+   ]
+  ],
+  "233": [
+   [
+    "L’homme est resté dans la maison.",
+    [
+     "est resté",
+     "l’homme",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "La femme est restée silencieuse.",
+    [
+     "est restée",
+     "la femme",
+     "silencieuse"
+    ]
+   ],
+   [
+    "Nous sommes restés là trois jours.",
+    [
+     "nous sommes restés",
+     "là-bas",
+     "trois",
+     "jours"
+    ]
+   ]
+  ],
+  "234": [
+   [
+    "Le garçon a suivi son père.",
+    [
+     "a suivi",
+     "le garçon",
+     "son père"
+    ]
+   ],
+   [
+    "La mère a suivi son fils.",
+    [
+     "a suivi",
+     "la mère",
+     "son fils"
+    ]
+   ],
+   [
+    "Nous avons suivi le long chemin.",
+    [
+     "nous avons suivi",
+     "le chemin",
+     "long"
+    ]
+   ]
+  ],
+  "235": [
+   [
+    "Le roi a envoyé un messager.",
+    [
+     "a envoyé",
+     "le roi",
+     "un messager"
+    ]
+   ],
+   [
+    "Nous avons envoyé une lettre à l’ami.",
+    [
+     "nous avons envoyé",
+     "une lettre",
+     "à",
+     "l’ami"
+    ]
+   ],
+   [
+    "Allah a envoyé les messagers aux gens.",
+    [
+     "a envoyé",
+     "Allah",
+     "les messagers",
+     "aux gens"
+    ]
+   ]
+  ],
+  "236": [
+   [
+    "L’homme a appelé son ami.",
+    [
+     "a appelé",
+     "l’homme",
+     "son ami"
+    ]
+   ],
+   [
+    "La mère a appelé son fils.",
+    [
+     "a appelé",
+     "la mère",
+     "son fils"
+    ]
+   ],
+   [
+    "Nous l’avons appelé de loin.",
+    [
+     "nous avons appelé",
+     "lui",
+     "de",
+     "loin"
+    ]
+   ]
+  ],
+  "237": [
+   [
+    "L’eau du fleuve a augmenté.",
+    [
+     "a augmenté",
+     "l’eau",
+     "dans",
+     "le fleuve"
+    ]
+   ],
+   [
+    "Sa confiance en lui a grandi.",
+    [
+     "a grandi",
+     "sa confiance",
+     "en lui-même"
+    ]
+   ],
+   [
+    "Le nombre de gens dans la ville a augmenté.",
+    [
+     "a augmenté",
+     "le nombre",
+     "des gens",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "238": [
+   [
+    "Le médecin a découvert la maladie.",
+    [
+     "a découvert",
+     "le médecin",
+     "sur",
+     "la maladie"
+    ]
+   ],
+   [
+    "La femme a découvert son visage.",
+    [
+     "a découvert",
+     "la femme",
+     "son visage"
+    ]
+   ],
+   [
+    "Nous avons enfin dévoilé la vérité.",
+    [
+     "nous avons dévoilé",
+     "la vérité",
+     "enfin"
+    ]
+   ]
+  ],
+  "239": [
+   [
+    "Cet homme est un ennemi pour nous.",
+    [
+     "cet",
+     "l’homme",
+     "un ennemi",
+     "pour nous"
+    ]
+   ],
+   [
+    "Nous avons combattu l’ennemi avec courage.",
+    [
+     "nous avons combattu",
+     "l’ennemi",
+     "avec courage"
+    ]
+   ],
+   [
+    "L’ennemi connaissait notre faiblesse.",
+    [
+     "connaissait",
+     "l’ennemi",
+     "notre faiblesse"
+    ]
+   ]
+  ],
+  "240": [
+   [
+    "Nous avons entendu une voix de loin.",
+    [
+     "nous avons entendu",
+     "une voix",
+     "de",
+     "le lointain"
+    ]
+   ],
+   [
+    "La voix de l’homme était forte.",
+    [
+     "la voix",
+     "de l’homme",
+     "était",
+     "forte"
+    ]
+   ],
+   [
+    "Elle a une belle voix.",
+    [
+     "elle a",
+     "une voix",
+     "belle"
+    ]
+   ]
+  ],
+  "241": [
+   [
+    "Le messager était véridique.",
+    [
+     "était",
+     "le messager",
+     "véridique"
+    ]
+   ],
+   [
+    "Les gens ont cru au messager.",
+    [
+     "ont cru",
+     "les gens",
+     "au messager"
+    ]
+   ],
+   [
+    "Allah a envoyé un messager à chaque peuple.",
+    [
+     "a envoyé",
+     "Allah",
+     "un messager",
+     "vers",
+     "chaque",
+     "peuple"
+    ]
+   ]
+  ],
+  "242": [
+   [
+    "La guerre a commencé cette année-là.",
+    [
+     "a commencé",
+     "la guerre",
+     "dans",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "La guerre est un grand mal.",
+    [
+     "la guerre",
+     "un mal",
+     "grand"
+    ]
+   ],
+   [
+    "Les gens ont fui la guerre.",
+    [
+     "ont fui",
+     "les gens",
+     "devant",
+     "la guerre"
+    ]
+   ]
+  ],
+  "243": [
+   [
+    "Le roi a voulu la paix, pas la guerre.",
+    [
+     "a voulu",
+     "le roi",
+     "la paix",
+     "pas",
+     "la guerre"
+    ]
+   ],
+   [
+    "Nous avons vécu dans une longue paix.",
+    [
+     "nous avons vécu",
+     "dans",
+     "paix",
+     "longue"
+    ]
+   ],
+   [
+    "La paix vaut mieux que la guerre.",
+    [
+     "la paix",
+     "mieux",
+     "que",
+     "la guerre"
+    ]
+   ]
+  ],
+  "244": [
+   [
+    "Nous avons mangé de la viande et du pain.",
+    [
+     "nous avons mangé",
+     "de la viande",
+     "et du pain"
+    ]
+   ],
+   [
+    "La femme a cuit la viande.",
+    [
+     "a cuit",
+     "la femme",
+     "la viande"
+    ]
+   ],
+   [
+    "L’homme a acheté de la viande au marché.",
+    [
+     "a acheté",
+     "l’homme",
+     "de la viande",
+     "de",
+     "le marché"
+    ]
+   ]
+  ],
+  "245": [
+   [
+    "L’enfant a mangé le pain.",
+    [
+     "a mangé",
+     "l’enfant",
+     "le pain"
+    ]
+   ],
+   [
+    "Le pain est un aliment de base.",
+    [
+     "le pain",
+     "un aliment",
+     "de base"
+    ]
+   ],
+   [
+    "Il n’y a pas de pain dans la maison.",
+    [
+     "n’est pas",
+     "dans",
+     "la maison",
+     "du pain"
+    ]
+   ]
+  ],
+  "246": [
+   [
+    "Ce miel est doux.",
+    [
+     "ce",
+     "le miel",
+     "doux"
+    ]
+   ],
+   [
+    "Nous avons bu de l’eau au miel.",
+    [
+     "nous avons bu",
+     "de l’eau",
+     "avec le miel"
+    ]
+   ],
+   [
+    "Dans le miel il y a une guérison pour les gens.",
+    [
+     "dans",
+     "le miel",
+     "guérison",
+     "pour les gens"
+    ]
+   ]
+  ],
+  "247": [
+   [
+    "La femme a acheté de l’or.",
+    [
+     "a acheté",
+     "la femme",
+     "de l’or"
+    ]
+   ],
+   [
+    "Cette bague est en or.",
+    [
+     "cette",
+     "la bague",
+     "en",
+     "or"
+    ]
+   ],
+   [
+    "L’or est un métal précieux.",
+    [
+     "l’or",
+     "un métal",
+     "précieux"
+    ]
+   ]
+  ],
+  "248": [
+   [
+    "Nous avons vu un bel oiseau.",
+    [
+     "nous avons vu",
+     "un oiseau",
+     "beau"
+    ]
+   ],
+   [
+    "L’oiseau a volé au-dessus de la montagne.",
+    [
+     "a volé",
+     "l’oiseau",
+     "au-dessus de",
+     "la montagne"
+    ]
+   ],
+   [
+    "L’oiseau a construit son nid dans l’arbre.",
+    [
+     "a construit",
+     "l’oiseau",
+     "son nid",
+     "dans",
+     "l’arbre"
+    ]
+   ]
+  ],
+  "249": [
+   [
+    "Cette réponse est correcte.",
+    [
+     "cette",
+     "la réponse",
+     "correcte"
+    ]
+   ],
+   [
+    "Ses paroles étaient justes.",
+    [
+     "étaient",
+     "ses paroles",
+     "justes"
+    ]
+   ],
+   [
+    "Son corps est sain, aucune maladie n’est en lui.",
+    [
+     "son corps",
+     "sain",
+     "aucune",
+     "maladie",
+     "en lui"
+    ]
+   ]
+  ],
+  "250": [
+   [
+    "Le garçon est heureux de son cadeau.",
+    [
+     "le garçon",
+     "heureux",
+     "de son cadeau"
+    ]
+   ],
+   [
+    "Nous étions heureux ce jour-là.",
+    [
+     "nous étions",
+     "heureux",
+     "dans",
+     "ce",
+     "jour"
+    ]
+   ],
+   [
+    "Elle est heureuse de son succès.",
+    [
+     "elle",
+     "heureuse",
+     "de son succès"
+    ]
+   ]
+  ]
+ }
+}

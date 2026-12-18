@@ -920,5 +920,222 @@
 {
 "id": 200,
 "translation": "ne … pas / non"
+},
+{
+"id": 201,
+"translation": "être / devenir",
+"masdar_translation": "l’être / l’existence"
+},
+{
+"id": 202,
+"translation": "faire / établir",
+"masdar_translation": "le fait de faire"
+},
+{
+"id": 203,
+"translation": "apparaître",
+"masdar_translation": "l’apparition"
+},
+{
+"id": 204,
+"translation": "se tenir debout / s’arrêter",
+"masdar_translation": "le fait de se tenir debout / l’arrêt"
+},
+{
+"id": 205,
+"translation": "devancer / surpasser",
+"masdar_translation": "le fait de précéder"
+},
+{
+"id": 206,
+"translation": "être sauvé / échapper",
+"masdar_translation": "le salut"
+},
+{
+"id": 207,
+"translation": "fuir",
+"masdar_translation": "la fuite"
+},
+{
+"id": 208,
+"translation": "habiter / s’apaiser",
+"masdar_translation": "l’habitation / le calme"
+},
+{
+"id": 209,
+"translation": "passer (devant)",
+"masdar_translation": "le passage"
+},
+{
+"id": 210,
+"translation": "la vie"
+},
+{
+"id": 211,
+"translation": "la lumière"
+},
+{
+"id": 212,
+"translation": "le bien"
+},
+{
+"id": 213,
+"translation": "la raison"
+},
+{
+"id": 214,
+"translation": "l’âme / l’esprit"
+},
+{
+"id": 215,
+"translation": "la langue"
+},
+{
+"id": 216,
+"translation": "le sang"
+},
+{
+"id": 217,
+"translation": "la pierre"
+},
+{
+"id": 218,
+"translation": "le vent"
+},
+{
+"id": 219,
+"translation": "la pluie"
+},
+{
+"id": 220,
+"translation": "l’étoile"
+},
+{
+"id": 221,
+"translation": "la nourriture"
+},
+{
+"id": 222,
+"translation": "grand / immense"
+},
+{
+"id": 223,
+"translation": "fort"
+},
+{
+"id": 224,
+"translation": "faible"
+},
+{
+"id": 225,
+"translation": "riche"
+},
+{
+"id": 226,
+"translation": "pauvre"
+},
+{
+"id": 227,
+"translation": "facile"
+},
+{
+"id": 228,
+"translation": "lointain"
+},
+{
+"id": 229,
+"translation": "proche"
+},
+{
+"id": 230,
+"translation": "oui"
+},
+{
+"id": 231,
+"translation": "devoir / être obligatoire",
+"masdar_translation": "la nécessité"
+},
+{
+"id": 232,
+"translation": "se produire",
+"masdar_translation": "l’événement"
+},
+{
+"id": 233,
+"translation": "rester",
+"masdar_translation": "le fait de rester"
+},
+{
+"id": 234,
+"translation": "suivre",
+"masdar_translation": "le fait de suivre"
+},
+{
+"id": 235,
+"translation": "envoyer",
+"masdar_translation": "l’envoi"
+},
+{
+"id": 236,
+"translation": "appeler",
+"masdar_translation": "l’appel"
+},
+{
+"id": 237,
+"translation": "augmenter",
+"masdar_translation": "l’augmentation"
+},
+{
+"id": 238,
+"translation": "dévoiler / découvrir",
+"masdar_translation": "la découverte"
+},
+{
+"id": 239,
+"translation": "l’ennemi"
+},
+{
+"id": 240,
+"translation": "la voix"
+},
+{
+"id": 241,
+"translation": "le messager"
+},
+{
+"id": 242,
+"translation": "la guerre"
+},
+{
+"id": 243,
+"translation": "la paix"
+},
+{
+"id": 244,
+"translation": "la viande"
+},
+{
+"id": 245,
+"translation": "le pain"
+},
+{
+"id": 246,
+"translation": "le miel"
+},
+{
+"id": 247,
+"translation": "l’or"
+},
+{
+"id": 248,
+"translation": "l’oiseau"
+},
+{
+"id": 249,
+"translation": "correct / sain"
+},
+{
+"id": 250,
+"translation": "heureux"
 }
 ]
