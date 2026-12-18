@@ -8,6 +8,7 @@ import 'package:intl/intl.dart' as intl;
 import 'app_localizations_ar.dart';
 import 'app_localizations_de.dart';
 import 'app_localizations_en.dart';
+import 'app_localizations_fr.dart';
 
 // ignore_for_file: type=lint
 
@@ -98,6 +99,7 @@ abstract class AppLocalizations {
     Locale('ar'),
     Locale('de'),
     Locale('en'),
+    Locale('fr'),
   ];
 
   /// No description provided for @appTitle.
@@ -1042,6 +1044,12 @@ abstract class AppLocalizations {
   /// **'العربية'**
   String get languageAr;
 
+  /// No description provided for @languageFr.
+  ///
+  /// In de, this message translates to:
+  /// **'Français'**
+  String get languageFr;
+
   /// No description provided for @welcomeTitle.
   ///
   /// In de, this message translates to:
@@ -1450,7 +1458,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['ar', 'de', 'en'].contains(locale.languageCode);
+      <String>['ar', 'de', 'en', 'fr'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -1465,6 +1473,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsDe();
     case 'en':
       return AppLocalizationsEn();
+    case 'fr':
+      return AppLocalizationsFr();
   }
 
   throw FlutterError(

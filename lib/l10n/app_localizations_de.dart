@@ -551,6 +551,9 @@ class AppLocalizationsDe extends AppLocalizations {
   String get languageAr => 'العربية';
 
   @override
+  String get languageFr => 'Français';
+
+  @override
   String get welcomeTitle => 'Willkommen bei Jumlah';
 
   @override

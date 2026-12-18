@@ -112,6 +112,12 @@ void main() {
     'Design-Karte im Info-Screen wechselt die App sofort (Dunkel → Hell → '
         'Dunkel)',
     (tester) async {
+      // Mit vier UI-Sprachen ist der Info-Screen höher als die
+      // Standard-Test-Fläche; höheres Fenster, damit die Design-Karte
+      // antippbar bleibt (analog locale_provider_test.dart).
+      await tester.binding.setSurfaceSize(const Size(800, 1600));
+      addTearDown(() => tester.binding.setSurfaceSize(null));
+
       await tester.runAsync(() async {
         await tester.pumpWidget(
           const ProviderScope(

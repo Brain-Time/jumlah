@@ -542,6 +542,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get languageAr => 'العربية';
 
   @override
+  String get languageFr => 'Français';
+
+  @override
   String get welcomeTitle => 'مرحبًا بك في جُمْلَة';
 
   @override

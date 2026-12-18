@@ -123,8 +123,8 @@ class InfoScreen extends ConsumerWidget {
   }
 }
 
-/// H1 — Karte für die UI-Sprachwahl: drei antippbare Einträge (Deutsch /
-/// English / العربية); die aktive Sprache ist markiert und wird bei Auswahl
+/// H1 — Karte für die UI-Sprachwahl: vier antippbare Einträge (Deutsch /
+/// English / العربية / Français); die aktive Sprache ist markiert und wird bei Auswahl
 /// sofort über den [localeProvider] umgestellt.
 class _LanguageCard extends StatelessWidget {
   const _LanguageCard({required this.activeLocale, required this.onSelect});
@@ -137,6 +137,7 @@ class _LanguageCard extends StatelessWidget {
     MapEntry(Locale('de'), 'Deutsch'),
     MapEntry(Locale('en'), 'English'),
     MapEntry(Locale('ar'), 'العربية'),
+    MapEntry(Locale('fr'), 'Français'),
   ];
 
   @override

@@ -85,11 +85,12 @@ void main() {
       const Locale('de'),
       const Locale('en'),
       const Locale('ar'),
+      const Locale('fr'),
     ]);
   });
 
   testWidgets(
-    'Sprachumschalter im Info-Screen wechselt die UI sofort (DE → EN → AR, RTL)',
+    'Sprachumschalter im Info-Screen wechselt die UI sofort (DE → EN → AR → FR, RTL)',
     (tester) async {
       // Der Info-Screen ist seit der „Design“-Karte höher als die
       // Standard-Test-Fläche (800×600); die ListView baut Einträge unterhalb
@@ -130,6 +131,17 @@ void main() {
         tester.element(find.text('ادعم المطوّر ☕')),
       );
       expect(directionality, TextDirection.rtl);
+
+      // Auf Französisch umschalten → wieder LTR.
+      await tester.tap(find.text('Français'));
+      await tester.pump();
+      await tester.pump();
+      expect(find.text('Soutenir le développeur ☕'), findsOneWidget);
+      expect(find.text('Langue'), findsOneWidget);
+      expect(
+        Directionality.of(tester.element(find.text('Langue'))),
+        TextDirection.ltr,
+      );
 
       // Zurück zu Deutsch.
       await tester.tap(find.text('Deutsch'));

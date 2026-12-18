@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../core/database/database_helper.dart';
 
-/// H1 — Mehrsprachige UI (DE/EN/AR): hält die aktuelle UI-Sprache der App.
+/// H1 — Mehrsprachige UI (DE/EN/AR/FR): hält die aktuelle UI-Sprache der App.
 ///
 /// Standard ist Deutsch (bestehendes Verhalten). Die Wahl wird beim ersten
 /// Start über die bestehende SQLite-`metadata`-Tabelle wiederhergestellt
@@ -17,6 +17,7 @@ class LocaleNotifier extends Notifier<Locale> {
     Locale('de'),
     Locale('en'),
     Locale('ar'),
+    Locale('fr'),
   ];
 
   @override
