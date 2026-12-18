@@ -1,1 +1,252 @@
-[]
+[
+{
+"id": 1,
+"translation": "écrire",
+"masdar_translation": "l’écriture"
+},
+{
+"id": 2,
+"translation": "lire",
+"masdar_translation": "la lecture"
+},
+{
+"id": 3,
+"translation": "dire",
+"masdar_translation": "le fait de dire / la parole"
+},
+{
+"id": 4,
+"translation": "aller",
+"masdar_translation": "le fait d’aller"
+},
+{
+"id": 5,
+"translation": "venir",
+"masdar_translation": "le fait de venir"
+},
+{
+"id": 6,
+"translation": "savoir",
+"masdar_translation": "le savoir"
+},
+{
+"id": 7,
+"translation": "faire",
+"masdar_translation": "le fait de faire / l’action"
+},
+{
+"id": 8,
+"translation": "voir",
+"masdar_translation": "la vue"
+},
+{
+"id": 9,
+"translation": "entendre",
+"masdar_translation": "l’écoute"
+},
+{
+"id": 10,
+"translation": "manger",
+"masdar_translation": "le fait de manger"
+},
+{
+"id": 11,
+"translation": "boire",
+"masdar_translation": "le fait de boire"
+},
+{
+"id": 12,
+"translation": "créer",
+"masdar_translation": "la création"
+},
+{
+"id": 13,
+"translation": "adorer",
+"masdar_translation": "l’adoration"
+},
+{
+"id": 14,
+"translation": "croire",
+"masdar_translation": "la foi"
+},
+{
+"id": 15,
+"translation": "ne pas croire",
+"masdar_translation": "l’incroyance"
+},
+{
+"id": 16,
+"translation": "avoir pitié",
+"masdar_translation": "la miséricorde"
+},
+{
+"id": 17,
+"translation": "pardonner",
+"masdar_translation": "le pardon"
+},
+{
+"id": 18,
+"translation": "guider",
+"masdar_translation": "la guidance"
+},
+{
+"id": 19,
+"translation": "s’égarer",
+"masdar_translation": "l’égarement"
+},
+{
+"id": 20,
+"translation": "descendre",
+"masdar_translation": "la descente"
+},
+{
+"id": 21,
+"translation": "monter",
+"masdar_translation": "la montée"
+},
+{
+"id": 22,
+"translation": "entrer",
+"masdar_translation": "l’entrée"
+},
+{
+"id": 23,
+"translation": "sortir",
+"masdar_translation": "la sortie"
+},
+{
+"id": 24,
+"translation": "s’asseoir",
+"masdar_translation": "le fait d’être assis"
+},
+{
+"id": 25,
+"translation": "se lever",
+"masdar_translation": "le fait de se lever"
+},
+{
+"id": 26,
+"translation": "marcher",
+"masdar_translation": "la marche"
+},
+{
+"id": 27,
+"translation": "trouver",
+"masdar_translation": "le fait de trouver"
+},
+{
+"id": 28,
+"translation": "chercher / demander",
+"masdar_translation": "la demande"
+},
+{
+"id": 29,
+"translation": "interroger",
+"masdar_translation": "la question"
+},
+{
+"id": 30,
+"translation": "répondre",
+"masdar_translation": "la réponse"
+},
+{
+"id": 31,
+"translation": "comprendre",
+"masdar_translation": "la compréhension"
+},
+{
+"id": 32,
+"translation": "supposer",
+"masdar_translation": "la supposition"
+},
+{
+"id": 33,
+"translation": "compter / penser",
+"masdar_translation": "la supposition / le calcul"
+},
+{
+"id": 34,
+"translation": "vouloir",
+"masdar_translation": "la volonté"
+},
+{
+"id": 35,
+"translation": "pouvoir / être capable",
+"masdar_translation": "la capacité"
+},
+{
+"id": 36,
+"translation": "aimer",
+"masdar_translation": "l’amour"
+},
+{
+"id": 37,
+"translation": "détester",
+"masdar_translation": "la haine / l’aversion"
+},
+{
+"id": 38,
+"translation": "craindre",
+"masdar_translation": "la crainte"
+},
+{
+"id": 39,
+"translation": "se sentir en sécurité",
+"masdar_translation": "la sécurité"
+},
+{
+"id": 40,
+"translation": "être patient",
+"masdar_translation": "la patience"
+},
+{
+"id": 41,
+"translation": "remercier",
+"masdar_translation": "le remerciement"
+},
+{
+"id": 42,
+"translation": "travailler / agir",
+"masdar_translation": "le travail / l’œuvre"
+},
+{
+"id": 43,
+"translation": "construire",
+"masdar_translation": "la construction"
+},
+{
+"id": 44,
+"translation": "périr",
+"masdar_translation": "la ruine"
+},
+{
+"id": 45,
+"translation": "vivre",
+"masdar_translation": "la vie"
+},
+{
+"id": 46,
+"translation": "mourir",
+"masdar_translation": "la mort"
+},
+{
+"id": 47,
+"translation": "donner naissance",
+"masdar_translation": "la naissance"
+},
+{
+"id": 48,
+"translation": "aider / soutenir",
+"masdar_translation": "l’aide / la victoire"
+},
+{
+"id": 49,
+"translation": "juger / gouverner",
+"masdar_translation": "le jugement / le gouvernement"
+},
+{
+"id": 50,
+"translation": "être juste",
+"masdar_translation": "la justice"
+}
+]

@@ -1,1 +1,1541 @@
-[]
+[
+{
+"word_id": 1,
+"index": 0,
+"translation": "L’étudiant a écrit la leçon.",
+"analysis": [
+"a écrit",
+"l’étudiant",
+"la leçon"
+]
+},
+{
+"word_id": 1,
+"index": 1,
+"translation": "La femme a écrit une lettre.",
+"analysis": [
+"a écrit",
+"la femme",
+"une lettre"
+]
+},
+{
+"word_id": 1,
+"index": 2,
+"translation": "L’homme a écrit un nouveau livre.",
+"analysis": [
+"a écrit",
+"l’homme",
+"un livre",
+"nouveau"
+]
+},
+{
+"word_id": 2,
+"index": 0,
+"translation": "Le garçon a lu le livre.",
+"analysis": [
+"a lu",
+"le garçon",
+"le livre"
+]
+},
+{
+"word_id": 2,
+"index": 1,
+"translation": "Le croyant a lu le Coran.",
+"analysis": [
+"a lu",
+"le croyant",
+"le Coran"
+]
+},
+{
+"word_id": 2,
+"index": 2,
+"translation": "Nous avons lu un beau livre.",
+"analysis": [
+"nous avons lu",
+"un livre",
+"beau"
+]
+},
+{
+"word_id": 3,
+"index": 0,
+"translation": "L’homme a dit la vérité.",
+"analysis": [
+"a dit",
+"l’homme",
+"la vérité"
+]
+},
+{
+"word_id": 3,
+"index": 1,
+"translation": "La femme a dit un bon mot.",
+"analysis": [
+"a dit",
+"la femme",
+"un mot",
+"bon"
+]
+},
+{
+"word_id": 3,
+"index": 2,
+"translation": "Le garçon a dit : J’ai faim.",
+"analysis": [
+"a dit",
+"le garçon",
+"je",
+"affamé"
+]
+},
+{
+"word_id": 4,
+"index": 0,
+"translation": "L’homme est allé au marché.",
+"analysis": [
+"est allé",
+"l’homme",
+"à",
+"le marché"
+]
+},
+{
+"word_id": 4,
+"index": 1,
+"translation": "La femme est allée à la maison.",
+"analysis": [
+"est allée",
+"la femme",
+"à",
+"la maison"
+]
+},
+{
+"word_id": 4,
+"index": 2,
+"translation": "Nous sommes allés à la mosquée.",
+"analysis": [
+"nous sommes allés",
+"à",
+"la mosquée"
+]
+},
+{
+"word_id": 5,
+"index": 0,
+"translation": "L’homme est venu du marché.",
+"analysis": [
+"est venu",
+"l’homme",
+"de",
+"le marché"
+]
+},
+{
+"word_id": 5,
+"index": 1,
+"translation": "L’étudiante est venue à l’école.",
+"analysis": [
+"est venue",
+"l’étudiante",
+"à",
+"l’école"
+]
+},
+{
+"word_id": 5,
+"index": 2,
+"translation": "Le garçon est venu avec son père.",
+"analysis": [
+"est venu",
+"le garçon",
+"avec",
+"son père"
+]
+},
+{
+"word_id": 6,
+"index": 0,
+"translation": "L’homme connaissait la vérité.",
+"analysis": [
+"connaissait",
+"l’homme",
+"la vérité"
+]
+},
+{
+"word_id": 6,
+"index": 1,
+"translation": "Le professeur connaissait le nom de l’étudiant.",
+"analysis": [
+"connaissait",
+"le professeur",
+"le nom",
+"de l’étudiant"
+]
+},
+{
+"word_id": 6,
+"index": 2,
+"translation": "Nous connaissions la réponse.",
+"analysis": [
+"nous connaissions",
+"la réponse"
+]
+},
+{
+"word_id": 7,
+"index": 0,
+"translation": "Le garçon a fait cela.",
+"analysis": [
+"a fait",
+"le garçon",
+"cela"
+]
+},
+{
+"word_id": 7,
+"index": 1,
+"translation": "J’ai fait le bien.",
+"analysis": [
+"j’ai fait",
+"le bien"
+]
+},
+{
+"word_id": 7,
+"index": 2,
+"translation": "La femme a fait une bonne action.",
+"analysis": [
+"a fait",
+"la femme",
+"une action",
+"bonne"
+]
+},
+{
+"word_id": 8,
+"index": 0,
+"translation": "L’homme a vu l’oiseau.",
+"analysis": [
+"a vu",
+"l’homme",
+"l’oiseau"
+]
+},
+{
+"word_id": 8,
+"index": 1,
+"translation": "La femme a vu la lune.",
+"analysis": [
+"a vu",
+"la femme",
+"la lune"
+]
+},
+{
+"word_id": 8,
+"index": 2,
+"translation": "Nous avons vu la mer.",
+"analysis": [
+"nous avons vu",
+"la mer"
+]
+},
+{
+"word_id": 9,
+"index": 0,
+"translation": "Le garçon a entendu une voix.",
+"analysis": [
+"a entendu",
+"le garçon",
+"une voix"
+]
+},
+{
+"word_id": 9,
+"index": 1,
+"translation": "L’étudiante a écouté la leçon.",
+"analysis": [
+"a écouté",
+"l’étudiante",
+"la leçon"
+]
+},
+{
+"word_id": 9,
+"index": 2,
+"translation": "Nous avons entendu l’appel à la prière.",
+"analysis": [
+"nous avons entendu",
+"l’appel à la prière"
+]
+},
+{
+"word_id": 10,
+"index": 0,
+"translation": "Le garçon a mangé la pomme.",
+"analysis": [
+"a mangé",
+"le garçon",
+"la pomme"
+]
+},
+{
+"word_id": 10,
+"index": 1,
+"translation": "La femme a mangé le pain.",
+"analysis": [
+"a mangé",
+"la femme",
+"le pain"
+]
+},
+{
+"word_id": 10,
+"index": 2,
+"translation": "Nous avons mangé la nourriture ensemble.",
+"analysis": [
+"nous avons mangé",
+"la nourriture",
+"ensemble"
+]
+},
+{
+"word_id": 11,
+"index": 0,
+"translation": "L’homme a bu l’eau.",
+"analysis": [
+"a bu",
+"l’homme",
+"l’eau"
+]
+},
+{
+"word_id": 11,
+"index": 1,
+"translation": "L’étudiante a bu le lait.",
+"analysis": [
+"a bu",
+"l’étudiante",
+"le lait"
+]
+},
+{
+"word_id": 11,
+"index": 2,
+"translation": "Nous avons bu le thé.",
+"analysis": [
+"nous avons bu",
+"le thé"
+]
+},
+{
+"word_id": 12,
+"index": 0,
+"translation": "Allah a créé les cieux et la terre.",
+"analysis": [
+"a créé",
+"Allah",
+"les cieux",
+"et",
+"la terre"
+]
+},
+{
+"word_id": 12,
+"index": 1,
+"translation": "Allah a créé l’être humain.",
+"analysis": [
+"a créé",
+"Allah",
+"l’être humain"
+]
+},
+{
+"word_id": 12,
+"index": 2,
+"translation": "Allah a créé toutes choses.",
+"analysis": [
+"a créé",
+"Allah",
+"toutes",
+"choses"
+]
+},
+{
+"word_id": 13,
+"index": 0,
+"translation": "Le croyant a adoré Allah.",
+"analysis": [
+"a adoré",
+"le croyant",
+"Allah"
+]
+},
+{
+"word_id": 13,
+"index": 1,
+"translation": "Les gens ont adoré Allah seul.",
+"analysis": [
+"ont adoré",
+"les gens",
+"Allah",
+"seul"
+]
+},
+{
+"word_id": 13,
+"index": 2,
+"translation": "Nous avons adoré Allah dans la mosquée.",
+"analysis": [
+"nous avons adoré",
+"Allah",
+"dans",
+"la mosquée"
+]
+},
+{
+"word_id": 14,
+"index": 0,
+"translation": "L’homme a cru en Allah.",
+"analysis": [
+"a cru",
+"l’homme",
+"en Allah"
+]
+},
+{
+"word_id": 14,
+"index": 1,
+"translation": "La femme a cru au Jour dernier.",
+"analysis": [
+"a cru",
+"la femme",
+"au jour",
+"dernier"
+]
+},
+{
+"word_id": 14,
+"index": 2,
+"translation": "Nous avons cru en la vérité.",
+"analysis": [
+"nous avons cru",
+"en la vérité"
+]
+},
+{
+"word_id": 15,
+"index": 0,
+"translation": "L’homme a renié la vérité.",
+"analysis": [
+"a renié",
+"l’homme",
+"la vérité"
+]
+},
+{
+"word_id": 15,
+"index": 1,
+"translation": "Certaines personnes ont renié leur Seigneur.",
+"analysis": [
+"ont renié",
+"certains",
+"des gens",
+"leur Seigneur"
+]
+},
+{
+"word_id": 15,
+"index": 2,
+"translation": "Un peuple a renié ses messagers.",
+"analysis": [
+"a renié",
+"un peuple",
+"ses messagers"
+]
+},
+{
+"word_id": 16,
+"index": 0,
+"translation": "Allah a eu pitié des croyants.",
+"analysis": [
+"a eu pitié",
+"Allah",
+"des croyants"
+]
+},
+{
+"word_id": 16,
+"index": 1,
+"translation": "La mère a eu pitié de son enfant.",
+"analysis": [
+"a eu pitié",
+"la mère",
+"de son enfant"
+]
+},
+{
+"word_id": 16,
+"index": 2,
+"translation": "L’homme a eu pitié du pauvre.",
+"analysis": [
+"a eu pitié",
+"l’homme",
+"du pauvre"
+]
+},
+{
+"word_id": 17,
+"index": 0,
+"translation": "Allah a pardonné les péchés des croyants.",
+"analysis": [
+"a pardonné",
+"Allah",
+"les péchés",
+"des croyants"
+]
+},
+{
+"word_id": 17,
+"index": 1,
+"translation": "L’homme a pardonné à son frère.",
+"analysis": [
+"a pardonné",
+"l’homme",
+"à son frère"
+]
+},
+{
+"word_id": 17,
+"index": 2,
+"translation": "La mère a pardonné à son enfant.",
+"analysis": [
+"a pardonné",
+"la mère",
+"à son enfant"
+]
+},
+{
+"word_id": 18,
+"index": 0,
+"translation": "Allah a guidé le croyant vers la vérité.",
+"analysis": [
+"a guidé",
+"Allah",
+"le croyant",
+"vers",
+"la vérité"
+]
+},
+{
+"word_id": 18,
+"index": 1,
+"translation": "Le professeur a guidé l’étudiant vers le chemin.",
+"analysis": [
+"a guidé",
+"le professeur",
+"l’étudiant",
+"vers",
+"le chemin"
+]
+},
+{
+"word_id": 18,
+"index": 2,
+"translation": "Allah nous a guidés vers le droit chemin.",
+"analysis": [
+"nous a guidés",
+"Allah",
+"vers",
+"le chemin",
+"droit"
+]
+},
+{
+"word_id": 19,
+"index": 0,
+"translation": "L’homme s’est égaré.",
+"analysis": [
+"s’est égaré",
+"l’homme",
+"le chemin"
+]
+},
+{
+"word_id": 19,
+"index": 1,
+"translation": "Le garçon s’est égaré dans le marché.",
+"analysis": [
+"s’est égaré",
+"le garçon",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 19,
+"index": 2,
+"translation": "Un peuple s’est écarté du droit chemin.",
+"analysis": [
+"s’est écarté",
+"un peuple",
+"de",
+"la vérité"
+]
+},
+{
+"word_id": 20,
+"index": 0,
+"translation": "La pluie est tombée du ciel.",
+"analysis": [
+"est tombée",
+"la pluie",
+"de",
+"le ciel"
+]
+},
+{
+"word_id": 20,
+"index": 1,
+"translation": "L’homme est descendu de la montagne.",
+"analysis": [
+"est descendu",
+"l’homme",
+"de",
+"la montagne"
+]
+},
+{
+"word_id": 20,
+"index": 2,
+"translation": "L’invité a séjourné dans la maison.",
+"analysis": [
+"a séjourné",
+"l’invité",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 21,
+"index": 0,
+"translation": "L’homme a gravi la montagne.",
+"analysis": [
+"a gravi",
+"l’homme",
+"la montagne"
+]
+},
+{
+"word_id": 21,
+"index": 1,
+"translation": "Le garçon est monté sur le toit.",
+"analysis": [
+"est monté",
+"le garçon",
+"vers",
+"le toit"
+]
+},
+{
+"word_id": 21,
+"index": 2,
+"translation": "La fumée est montée vers le ciel.",
+"analysis": [
+"est montée",
+"la fumée",
+"vers",
+"le ciel"
+]
+},
+{
+"word_id": 22,
+"index": 0,
+"translation": "L’homme est entré dans la maison.",
+"analysis": [
+"est entré",
+"l’homme",
+"la maison"
+]
+},
+{
+"word_id": 22,
+"index": 1,
+"translation": "L’étudiante est entrée à l’école.",
+"analysis": [
+"est entrée",
+"l’étudiante",
+"l’école"
+]
+},
+{
+"word_id": 22,
+"index": 2,
+"translation": "Nous sommes entrés dans la mosquée.",
+"analysis": [
+"nous sommes entrés",
+"la mosquée"
+]
+},
+{
+"word_id": 23,
+"index": 0,
+"translation": "L’homme est sorti de la maison.",
+"analysis": [
+"est sorti",
+"l’homme",
+"de",
+"la maison"
+]
+},
+{
+"word_id": 23,
+"index": 1,
+"translation": "La femme est sortie du marché.",
+"analysis": [
+"est sortie",
+"la femme",
+"de",
+"le marché"
+]
+},
+{
+"word_id": 23,
+"index": 2,
+"translation": "Nous sommes sortis de la ville.",
+"analysis": [
+"nous sommes sortis",
+"de",
+"la ville"
+]
+},
+{
+"word_id": 24,
+"index": 0,
+"translation": "L’homme s’est assis sur la chaise.",
+"analysis": [
+"s’est assis",
+"l’homme",
+"sur",
+"la chaise"
+]
+},
+{
+"word_id": 24,
+"index": 1,
+"translation": "L’étudiante était assise dans la classe.",
+"analysis": [
+"était assise",
+"l’étudiante",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 24,
+"index": 2,
+"translation": "Nous étions assis sous l’arbre.",
+"analysis": [
+"nous étions assis",
+"sous",
+"l’arbre"
+]
+},
+{
+"word_id": 25,
+"index": 0,
+"translation": "L’homme s’est levé de son sommeil.",
+"analysis": [
+"s’est levé",
+"l’homme",
+"de",
+"le sommeil"
+]
+},
+{
+"word_id": 25,
+"index": 1,
+"translation": "L’étudiante s’est levée pour la prière.",
+"analysis": [
+"s’est levée",
+"l’étudiante",
+"pour la prière"
+]
+},
+{
+"word_id": 25,
+"index": 2,
+"translation": "Nous nous sommes levés tôt.",
+"analysis": [
+"nous nous sommes levés",
+"tôt"
+]
+},
+{
+"word_id": 26,
+"index": 0,
+"translation": "L’homme a marché dans la rue.",
+"analysis": [
+"a marché",
+"l’homme",
+"dans",
+"la rue"
+]
+},
+{
+"word_id": 26,
+"index": 1,
+"translation": "La femme est allée à pied au marché.",
+"analysis": [
+"est allée à pied",
+"la femme",
+"vers",
+"le marché"
+]
+},
+{
+"word_id": 26,
+"index": 2,
+"translation": "Nous avons marché longtemps.",
+"analysis": [
+"nous avons marché",
+"longtemps"
+]
+},
+{
+"word_id": 27,
+"index": 0,
+"translation": "L’homme a trouvé le livre.",
+"analysis": [
+"a trouvé",
+"l’homme",
+"le livre"
+]
+},
+{
+"word_id": 27,
+"index": 1,
+"translation": "La femme a trouvé la clé.",
+"analysis": [
+"a trouvé",
+"la femme",
+"la clé"
+]
+},
+{
+"word_id": 27,
+"index": 2,
+"translation": "Nous avons trouvé un nouveau chemin.",
+"analysis": [
+"nous avons trouvé",
+"un chemin",
+"nouveau"
+]
+},
+{
+"word_id": 28,
+"index": 0,
+"translation": "L’homme a recherché le savoir.",
+"analysis": [
+"a recherché",
+"l’homme",
+"le savoir"
+]
+},
+{
+"word_id": 28,
+"index": 1,
+"translation": "L’étudiante a demandé de l’aide.",
+"analysis": [
+"a demandé",
+"l’étudiante",
+"de l’aide"
+]
+},
+{
+"word_id": 28,
+"index": 2,
+"translation": "Nous avons demandé pardon à Allah.",
+"analysis": [
+"nous avons demandé",
+"à",
+"Allah",
+"le pardon"
+]
+},
+{
+"word_id": 29,
+"index": 0,
+"translation": "Le garçon a posé une question au professeur.",
+"analysis": [
+"a posé",
+"le garçon",
+"au professeur",
+"une question"
+]
+},
+{
+"word_id": 29,
+"index": 1,
+"translation": "La femme a demandé le chemin.",
+"analysis": [
+"a demandé",
+"la femme",
+"sur",
+"le chemin"
+]
+},
+{
+"word_id": 29,
+"index": 2,
+"translation": "Nous avons demandé des nouvelles.",
+"analysis": [
+"nous avons demandé",
+"sur",
+"la nouvelle"
+]
+},
+{
+"word_id": 30,
+"index": 0,
+"translation": "L’étudiant a répondu au professeur.",
+"analysis": [
+"a répondu",
+"l’étudiant",
+"au professeur"
+]
+},
+{
+"word_id": 30,
+"index": 1,
+"translation": "La femme a répondu à la question.",
+"analysis": [
+"a répondu",
+"la femme",
+"à",
+"la question"
+]
+},
+{
+"word_id": 30,
+"index": 2,
+"translation": "Nous avons répondu rapidement.",
+"analysis": [
+"nous avons répondu",
+"rapidement"
+]
+},
+{
+"word_id": 31,
+"index": 0,
+"translation": "L’étudiant a compris la leçon.",
+"analysis": [
+"a compris",
+"l’étudiant",
+"la leçon"
+]
+},
+{
+"word_id": 31,
+"index": 1,
+"translation": "La femme a compris l’affaire.",
+"analysis": [
+"a compris",
+"la femme",
+"l’affaire"
+]
+},
+{
+"word_id": 31,
+"index": 2,
+"translation": "Nous avons compris le discours.",
+"analysis": [
+"nous avons compris",
+"le discours"
+]
+},
+{
+"word_id": 32,
+"index": 0,
+"translation": "L’homme a supposé du bien.",
+"analysis": [
+"a supposé",
+"l’homme",
+"du bien"
+]
+},
+{
+"word_id": 32,
+"index": 1,
+"translation": "La femme a jugé l’affaire facile.",
+"analysis": [
+"a jugé",
+"la femme",
+"l’affaire",
+"facile"
+]
+},
+{
+"word_id": 32,
+"index": 2,
+"translation": "Les gens ont supposé cela.",
+"analysis": [
+"ont supposé",
+"les gens",
+"cela"
+]
+},
+{
+"word_id": 33,
+"index": 0,
+"translation": "L’homme a compté l’argent.",
+"analysis": [
+"a compté",
+"l’homme",
+"l’argent"
+]
+},
+{
+"word_id": 33,
+"index": 1,
+"translation": "La femme a compté les jours.",
+"analysis": [
+"a compté",
+"la femme",
+"les jours"
+]
+},
+{
+"word_id": 33,
+"index": 2,
+"translation": "Nous avons calculé le résultat.",
+"analysis": [
+"nous avons calculé",
+"le résultat"
+]
+},
+{
+"word_id": 34,
+"index": 0,
+"translation": "L’homme a voulu voyager.",
+"analysis": [
+"a voulu",
+"l’homme",
+"voyager"
+]
+},
+{
+"word_id": 34,
+"index": 1,
+"translation": "L’étudiante a voulu le succès.",
+"analysis": [
+"a voulu",
+"l’étudiante",
+"le succès"
+]
+},
+{
+"word_id": 34,
+"index": 2,
+"translation": "Nous avons voulu le bien.",
+"analysis": [
+"nous avons voulu",
+"le bien"
+]
+},
+{
+"word_id": 35,
+"index": 0,
+"translation": "L’homme a pu porter la pierre.",
+"analysis": [
+"a pu",
+"l’homme",
+"porter",
+"la pierre"
+]
+},
+{
+"word_id": 35,
+"index": 1,
+"translation": "L’étudiante a pu résoudre le problème.",
+"analysis": [
+"a pu",
+"l’étudiante",
+"résoudre",
+"le problème"
+]
+},
+{
+"word_id": 35,
+"index": 2,
+"translation": "Nous n’avons pas pu arriver.",
+"analysis": [
+"ne … pas",
+"nous avons pu",
+"arriver"
+]
+},
+{
+"word_id": 36,
+"index": 0,
+"translation": "L’homme a aimé sa patrie.",
+"analysis": [
+"a aimé",
+"l’homme",
+"sa patrie"
+]
+},
+{
+"word_id": 36,
+"index": 1,
+"translation": "La mère a aimé son enfant.",
+"analysis": [
+"a aimé",
+"la mère",
+"son enfant"
+]
+},
+{
+"word_id": 36,
+"index": 2,
+"translation": "Le croyant a aimé son Seigneur.",
+"analysis": [
+"a aimé",
+"le croyant",
+"son Seigneur"
+]
+},
+{
+"word_id": 37,
+"index": 0,
+"translation": "L’homme a détesté l’injustice.",
+"analysis": [
+"a détesté",
+"l’homme",
+"l’injustice"
+]
+},
+{
+"word_id": 37,
+"index": 1,
+"translation": "La femme a détesté le mensonge.",
+"analysis": [
+"a détesté",
+"la femme",
+"le mensonge"
+]
+},
+{
+"word_id": 37,
+"index": 2,
+"translation": "Nous avons détesté la guerre.",
+"analysis": [
+"nous avons détesté",
+"la guerre"
+]
+},
+{
+"word_id": 38,
+"index": 0,
+"translation": "L’homme a eu peur du lion.",
+"analysis": [
+"a eu peur",
+"l’homme",
+"de",
+"le lion"
+]
+},
+{
+"word_id": 38,
+"index": 1,
+"translation": "La femme a eu peur de l’obscurité.",
+"analysis": [
+"a eu peur",
+"la femme",
+"de",
+"l’obscurité"
+]
+},
+{
+"word_id": 38,
+"index": 2,
+"translation": "Nous avons eu peur de la tempête.",
+"analysis": [
+"nous avons eu peur",
+"de",
+"la tempête"
+]
+},
+{
+"word_id": 39,
+"index": 0,
+"translation": "L’homme s’est senti en sécurité dans sa maison.",
+"analysis": [
+"s’est senti en sécurité",
+"l’homme",
+"dans",
+"sa maison"
+]
+},
+{
+"word_id": 39,
+"index": 1,
+"translation": "La femme s’est sentie en sécurité après la nouvelle.",
+"analysis": [
+"s’est sentie en sécurité",
+"la femme",
+"après",
+"la nouvelle"
+]
+},
+{
+"word_id": 39,
+"index": 2,
+"translation": "Nous nous sommes sentis en sécurité dans la ville.",
+"analysis": [
+"nous nous sommes sentis en sécurité",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 40,
+"index": 0,
+"translation": "L’homme a été patient face à la douleur.",
+"analysis": [
+"a été patient",
+"l’homme",
+"face à",
+"la douleur"
+]
+},
+{
+"word_id": 40,
+"index": 1,
+"translation": "La femme a été patiente face aux difficultés.",
+"analysis": [
+"a été patiente",
+"la femme",
+"face à",
+"les difficultés"
+]
+},
+{
+"word_id": 40,
+"index": 2,
+"translation": "Nous avons été patients longtemps.",
+"analysis": [
+"nous avons été patients",
+"longtemps"
+]
+},
+{
+"word_id": 41,
+"index": 0,
+"translation": "L’homme a remercié Allah.",
+"analysis": [
+"a remercié",
+"l’homme",
+"Allah"
+]
+},
+{
+"word_id": 41,
+"index": 1,
+"translation": "L’étudiante a remercié le professeur.",
+"analysis": [
+"a remercié",
+"l’étudiante",
+"le professeur"
+]
+},
+{
+"word_id": 41,
+"index": 2,
+"translation": "Nous avons remercié notre ami.",
+"analysis": [
+"nous avons remercié",
+"notre ami"
+]
+},
+{
+"word_id": 42,
+"index": 0,
+"translation": "L’homme a travaillé au marché.",
+"analysis": [
+"a travaillé",
+"l’homme",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 42,
+"index": 1,
+"translation": "La femme a travaillé à l’école.",
+"analysis": [
+"a travaillé",
+"la femme",
+"dans",
+"l’école"
+]
+},
+{
+"word_id": 42,
+"index": 2,
+"translation": "Nous avons travaillé avec application.",
+"analysis": [
+"nous avons travaillé",
+"avec application"
+]
+},
+{
+"word_id": 43,
+"index": 0,
+"translation": "L’homme a construit une maison.",
+"analysis": [
+"a construit",
+"l’homme",
+"une maison"
+]
+},
+{
+"word_id": 43,
+"index": 1,
+"translation": "L’entreprise a construit une mosquée.",
+"analysis": [
+"a construit",
+"l’entreprise",
+"une mosquée"
+]
+},
+{
+"word_id": 43,
+"index": 2,
+"translation": "Nous avons construit une nouvelle école.",
+"analysis": [
+"nous avons construit",
+"une école",
+"nouvelle"
+]
+},
+{
+"word_id": 44,
+"index": 0,
+"translation": "L’injuste a péri.",
+"analysis": [
+"a péri",
+"l’injuste"
+]
+},
+{
+"word_id": 44,
+"index": 1,
+"translation": "Les peuples précédents ont péri.",
+"analysis": [
+"ont péri",
+"les peuples",
+"précédents"
+]
+},
+{
+"word_id": 44,
+"index": 2,
+"translation": "De nombreux villages ont péri.",
+"analysis": [
+"ont péri",
+"villages",
+"nombreux"
+]
+},
+{
+"word_id": 45,
+"index": 0,
+"translation": "L’homme a vécu dans le village.",
+"analysis": [
+"a vécu",
+"l’homme",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 45,
+"index": 1,
+"translation": "La famille a vécu heureuse.",
+"analysis": [
+"a vécu",
+"la famille",
+"dans le bonheur"
+]
+},
+{
+"word_id": 45,
+"index": 2,
+"translation": "Nous avons vécu dans la ville.",
+"analysis": [
+"nous avons vécu",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 46,
+"index": 0,
+"translation": "Le vieil homme est mort.",
+"analysis": [
+"est mort",
+"l’homme",
+"vieux"
+]
+},
+{
+"word_id": 46,
+"index": 1,
+"translation": "L’arbre est mort de soif.",
+"analysis": [
+"est mort",
+"l’arbre",
+"de",
+"la soif"
+]
+},
+{
+"word_id": 46,
+"index": 2,
+"translation": "Beaucoup de gens sont morts.",
+"analysis": [
+"sont morts",
+"beaucoup",
+"de",
+"les gens"
+]
+},
+{
+"word_id": 47,
+"index": 0,
+"translation": "La femme a donné naissance à un garçon.",
+"analysis": [
+"a donné naissance",
+"la femme",
+"un garçon"
+]
+},
+{
+"word_id": 47,
+"index": 1,
+"translation": "La chamelle a mis bas son petit.",
+"analysis": [
+"a mis bas",
+"la chamelle",
+"son petit"
+]
+},
+{
+"word_id": 47,
+"index": 2,
+"translation": "La mère a donné naissance à une belle fille.",
+"analysis": [
+"a donné naissance",
+"la mère",
+"une fille",
+"belle"
+]
+},
+{
+"word_id": 48,
+"index": 0,
+"translation": "Allah a aidé les croyants.",
+"analysis": [
+"a aidé",
+"Allah",
+"les croyants"
+]
+},
+{
+"word_id": 48,
+"index": 1,
+"translation": "L’homme a aidé son ami.",
+"analysis": [
+"a aidé",
+"l’homme",
+"son ami"
+]
+},
+{
+"word_id": 48,
+"index": 2,
+"translation": "Nous avons soutenu la vérité.",
+"analysis": [
+"nous avons soutenu",
+"la vérité"
+]
+},
+{
+"word_id": 49,
+"index": 0,
+"translation": "Le juge a jugé avec justice.",
+"analysis": [
+"a jugé",
+"le juge",
+"avec justice"
+]
+},
+{
+"word_id": 49,
+"index": 1,
+"translation": "Le roi a gouverné le pays.",
+"analysis": [
+"a gouverné",
+"le roi",
+"le pays"
+]
+},
+{
+"word_id": 49,
+"index": 2,
+"translation": "Nous avons jugé selon la vérité.",
+"analysis": [
+"nous avons jugé",
+"selon la vérité"
+]
+},
+{
+"word_id": 50,
+"index": 0,
+"translation": "Le juge a été juste envers les gens.",
+"analysis": [
+"a été juste",
+"le juge",
+"parmi",
+"les gens"
+]
+},
+{
+"word_id": 50,
+"index": 1,
+"translation": "La souveraine a été juste dans son jugement.",
+"analysis": [
+"a été juste",
+"la souveraine",
+"dans",
+"son jugement"
+]
+},
+{
+"word_id": 50,
+"index": 2,
+"translation": "Nous avons été justes dans la parole.",
+"analysis": [
+"nous avons été justes",
+"dans",
+"la parole"
+]
+}
+]

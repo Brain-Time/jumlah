@@ -1,0 +1,1545 @@
+{
+ "words": {
+  "1": [
+   "écrire",
+   "l’écriture"
+  ],
+  "2": [
+   "lire",
+   "la lecture"
+  ],
+  "3": [
+   "dire",
+   "le fait de dire / la parole"
+  ],
+  "4": [
+   "aller",
+   "le fait d’aller"
+  ],
+  "5": [
+   "venir",
+   "le fait de venir"
+  ],
+  "6": [
+   "savoir",
+   "le savoir"
+  ],
+  "7": [
+   "faire",
+   "le fait de faire / l’action"
+  ],
+  "8": [
+   "voir",
+   "la vue"
+  ],
+  "9": [
+   "entendre",
+   "l’écoute"
+  ],
+  "10": [
+   "manger",
+   "le fait de manger"
+  ],
+  "11": [
+   "boire",
+   "le fait de boire"
+  ],
+  "12": [
+   "créer",
+   "la création"
+  ],
+  "13": [
+   "adorer",
+   "l’adoration"
+  ],
+  "14": [
+   "croire",
+   "la foi"
+  ],
+  "15": [
+   "ne pas croire",
+   "l’incroyance"
+  ],
+  "16": [
+   "avoir pitié",
+   "la miséricorde"
+  ],
+  "17": [
+   "pardonner",
+   "le pardon"
+  ],
+  "18": [
+   "guider",
+   "la guidance"
+  ],
+  "19": [
+   "s’égarer",
+   "l’égarement"
+  ],
+  "20": [
+   "descendre",
+   "la descente"
+  ],
+  "21": [
+   "monter",
+   "la montée"
+  ],
+  "22": [
+   "entrer",
+   "l’entrée"
+  ],
+  "23": [
+   "sortir",
+   "la sortie"
+  ],
+  "24": [
+   "s’asseoir",
+   "le fait d’être assis"
+  ],
+  "25": [
+   "se lever",
+   "le fait de se lever"
+  ],
+  "26": [
+   "marcher",
+   "la marche"
+  ],
+  "27": [
+   "trouver",
+   "le fait de trouver"
+  ],
+  "28": [
+   "chercher / demander",
+   "la demande"
+  ],
+  "29": [
+   "interroger",
+   "la question"
+  ],
+  "30": [
+   "répondre",
+   "la réponse"
+  ],
+  "31": [
+   "comprendre",
+   "la compréhension"
+  ],
+  "32": [
+   "supposer",
+   "la supposition"
+  ],
+  "33": [
+   "compter / penser",
+   "la supposition / le calcul"
+  ],
+  "34": [
+   "vouloir",
+   "la volonté"
+  ],
+  "35": [
+   "pouvoir / être capable",
+   "la capacité"
+  ],
+  "36": [
+   "aimer",
+   "l’amour"
+  ],
+  "37": [
+   "détester",
+   "la haine / l’aversion"
+  ],
+  "38": [
+   "craindre",
+   "la crainte"
+  ],
+  "39": [
+   "se sentir en sécurité",
+   "la sécurité"
+  ],
+  "40": [
+   "être patient",
+   "la patience"
+  ],
+  "41": [
+   "remercier",
+   "le remerciement"
+  ],
+  "42": [
+   "travailler / agir",
+   "le travail / l’œuvre"
+  ],
+  "43": [
+   "construire",
+   "la construction"
+  ],
+  "44": [
+   "périr",
+   "la ruine"
+  ],
+  "45": [
+   "vivre",
+   "la vie"
+  ],
+  "46": [
+   "mourir",
+   "la mort"
+  ],
+  "47": [
+   "donner naissance",
+   "la naissance"
+  ],
+  "48": [
+   "aider / soutenir",
+   "l’aide / la victoire"
+  ],
+  "49": [
+   "juger / gouverner",
+   "le jugement / le gouvernement"
+  ],
+  "50": [
+   "être juste",
+   "la justice"
+  ]
+ },
+ "sentences": {
+  "1": [
+   [
+    "L’étudiant a écrit la leçon.",
+    [
+     "a écrit",
+     "l’étudiant",
+     "la leçon"
+    ]
+   ],
+   [
+    "La femme a écrit une lettre.",
+    [
+     "a écrit",
+     "la femme",
+     "une lettre"
+    ]
+   ],
+   [
+    "L’homme a écrit un nouveau livre.",
+    [
+     "a écrit",
+     "l’homme",
+     "un livre",
+     "nouveau"
+    ]
+   ]
+  ],
+  "2": [
+   [
+    "Le garçon a lu le livre.",
+    [
+     "a lu",
+     "le garçon",
+     "le livre"
+    ]
+   ],
+   [
+    "Le croyant a lu le Coran.",
+    [
+     "a lu",
+     "le croyant",
+     "le Coran"
+    ]
+   ],
+   [
+    "Nous avons lu un beau livre.",
+    [
+     "nous avons lu",
+     "un livre",
+     "beau"
+    ]
+   ]
+  ],
+  "3": [
+   [
+    "L’homme a dit la vérité.",
+    [
+     "a dit",
+     "l’homme",
+     "la vérité"
+    ]
+   ],
+   [
+    "La femme a dit un bon mot.",
+    [
+     "a dit",
+     "la femme",
+     "un mot",
+     "bon"
+    ]
+   ],
+   [
+    "Le garçon a dit : J’ai faim.",
+    [
+     "a dit",
+     "le garçon",
+     "je",
+     "affamé"
+    ]
+   ]
+  ],
+  "4": [
+   [
+    "L’homme est allé au marché.",
+    [
+     "est allé",
+     "l’homme",
+     "à",
+     "le marché"
+    ]
+   ],
+   [
+    "La femme est allée à la maison.",
+    [
+     "est allée",
+     "la femme",
+     "à",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous sommes allés à la mosquée.",
+    [
+     "nous sommes allés",
+     "à",
+     "la mosquée"
+    ]
+   ]
+  ],
+  "5": [
+   [
+    "L’homme est venu du marché.",
+    [
+     "est venu",
+     "l’homme",
+     "de",
+     "le marché"
+    ]
+   ],
+   [
+    "L’étudiante est venue à l’école.",
+    [
+     "est venue",
+     "l’étudiante",
+     "à",
+     "l’école"
+    ]
+   ],
+   [
+    "Le garçon est venu avec son père.",
+    [
+     "est venu",
+     "le garçon",
+     "avec",
+     "son père"
+    ]
+   ]
+  ],
+  "6": [
+   [
+    "L’homme connaissait la vérité.",
+    [
+     "connaissait",
+     "l’homme",
+     "la vérité"
+    ]
+   ],
+   [
+    "Le professeur connaissait le nom de l’étudiant.",
+    [
+     "connaissait",
+     "le professeur",
+     "le nom",
+     "de l’étudiant"
+    ]
+   ],
+   [
+    "Nous connaissions la réponse.",
+    [
+     "nous connaissions",
+     "la réponse"
+    ]
+   ]
+  ],
+  "7": [
+   [
+    "Le garçon a fait cela.",
+    [
+     "a fait",
+     "le garçon",
+     "cela"
+    ]
+   ],
+   [
+    "J’ai fait le bien.",
+    [
+     "j’ai fait",
+     "le bien"
+    ]
+   ],
+   [
+    "La femme a fait une bonne action.",
+    [
+     "a fait",
+     "la femme",
+     "une action",
+     "bonne"
+    ]
+   ]
+  ],
+  "8": [
+   [
+    "L’homme a vu l’oiseau.",
+    [
+     "a vu",
+     "l’homme",
+     "l’oiseau"
+    ]
+   ],
+   [
+    "La femme a vu la lune.",
+    [
+     "a vu",
+     "la femme",
+     "la lune"
+    ]
+   ],
+   [
+    "Nous avons vu la mer.",
+    [
+     "nous avons vu",
+     "la mer"
+    ]
+   ]
+  ],
+  "9": [
+   [
+    "Le garçon a entendu une voix.",
+    [
+     "a entendu",
+     "le garçon",
+     "une voix"
+    ]
+   ],
+   [
+    "L’étudiante a écouté la leçon.",
+    [
+     "a écouté",
+     "l’étudiante",
+     "la leçon"
+    ]
+   ],
+   [
+    "Nous avons entendu l’appel à la prière.",
+    [
+     "nous avons entendu",
+     "l’appel à la prière"
+    ]
+   ]
+  ],
+  "10": [
+   [
+    "Le garçon a mangé la pomme.",
+    [
+     "a mangé",
+     "le garçon",
+     "la pomme"
+    ]
+   ],
+   [
+    "La femme a mangé le pain.",
+    [
+     "a mangé",
+     "la femme",
+     "le pain"
+    ]
+   ],
+   [
+    "Nous avons mangé la nourriture ensemble.",
+    [
+     "nous avons mangé",
+     "la nourriture",
+     "ensemble"
+    ]
+   ]
+  ],
+  "11": [
+   [
+    "L’homme a bu l’eau.",
+    [
+     "a bu",
+     "l’homme",
+     "l’eau"
+    ]
+   ],
+   [
+    "L’étudiante a bu le lait.",
+    [
+     "a bu",
+     "l’étudiante",
+     "le lait"
+    ]
+   ],
+   [
+    "Nous avons bu le thé.",
+    [
+     "nous avons bu",
+     "le thé"
+    ]
+   ]
+  ],
+  "12": [
+   [
+    "Allah a créé les cieux et la terre.",
+    [
+     "a créé",
+     "Allah",
+     "les cieux",
+     "et",
+     "la terre"
+    ]
+   ],
+   [
+    "Allah a créé l’être humain.",
+    [
+     "a créé",
+     "Allah",
+     "l’être humain"
+    ]
+   ],
+   [
+    "Allah a créé toutes choses.",
+    [
+     "a créé",
+     "Allah",
+     "toutes",
+     "choses"
+    ]
+   ]
+  ],
+  "13": [
+   [
+    "Le croyant a adoré Allah.",
+    [
+     "a adoré",
+     "le croyant",
+     "Allah"
+    ]
+   ],
+   [
+    "Les gens ont adoré Allah seul.",
+    [
+     "ont adoré",
+     "les gens",
+     "Allah",
+     "seul"
+    ]
+   ],
+   [
+    "Nous avons adoré Allah dans la mosquée.",
+    [
+     "nous avons adoré",
+     "Allah",
+     "dans",
+     "la mosquée"
+    ]
+   ]
+  ],
+  "14": [
+   [
+    "L’homme a cru en Allah.",
+    [
+     "a cru",
+     "l’homme",
+     "en Allah"
+    ]
+   ],
+   [
+    "La femme a cru au Jour dernier.",
+    [
+     "a cru",
+     "la femme",
+     "au jour",
+     "dernier"
+    ]
+   ],
+   [
+    "Nous avons cru en la vérité.",
+    [
+     "nous avons cru",
+     "en la vérité"
+    ]
+   ]
+  ],
+  "15": [
+   [
+    "L’homme a renié la vérité.",
+    [
+     "a renié",
+     "l’homme",
+     "la vérité"
+    ]
+   ],
+   [
+    "Certaines personnes ont renié leur Seigneur.",
+    [
+     "ont renié",
+     "certains",
+     "des gens",
+     "leur Seigneur"
+    ]
+   ],
+   [
+    "Un peuple a renié ses messagers.",
+    [
+     "a renié",
+     "un peuple",
+     "ses messagers"
+    ]
+   ]
+  ],
+  "16": [
+   [
+    "Allah a eu pitié des croyants.",
+    [
+     "a eu pitié",
+     "Allah",
+     "des croyants"
+    ]
+   ],
+   [
+    "La mère a eu pitié de son enfant.",
+    [
+     "a eu pitié",
+     "la mère",
+     "de son enfant"
+    ]
+   ],
+   [
+    "L’homme a eu pitié du pauvre.",
+    [
+     "a eu pitié",
+     "l’homme",
+     "du pauvre"
+    ]
+   ]
+  ],
+  "17": [
+   [
+    "Allah a pardonné les péchés des croyants.",
+    [
+     "a pardonné",
+     "Allah",
+     "les péchés",
+     "des croyants"
+    ]
+   ],
+   [
+    "L’homme a pardonné à son frère.",
+    [
+     "a pardonné",
+     "l’homme",
+     "à son frère"
+    ]
+   ],
+   [
+    "La mère a pardonné à son enfant.",
+    [
+     "a pardonné",
+     "la mère",
+     "à son enfant"
+    ]
+   ]
+  ],
+  "18": [
+   [
+    "Allah a guidé le croyant vers la vérité.",
+    [
+     "a guidé",
+     "Allah",
+     "le croyant",
+     "vers",
+     "la vérité"
+    ]
+   ],
+   [
+    "Le professeur a guidé l’étudiant vers le chemin.",
+    [
+     "a guidé",
+     "le professeur",
+     "l’étudiant",
+     "vers",
+     "le chemin"
+    ]
+   ],
+   [
+    "Allah nous a guidés vers le droit chemin.",
+    [
+     "nous a guidés",
+     "Allah",
+     "vers",
+     "le chemin",
+     "droit"
+    ]
+   ]
+  ],
+  "19": [
+   [
+    "L’homme s’est égaré.",
+    [
+     "s’est égaré",
+     "l’homme",
+     "le chemin"
+    ]
+   ],
+   [
+    "Le garçon s’est égaré dans le marché.",
+    [
+     "s’est égaré",
+     "le garçon",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Un peuple s’est écarté du droit chemin.",
+    [
+     "s’est écarté",
+     "un peuple",
+     "de",
+     "la vérité"
+    ]
+   ]
+  ],
+  "20": [
+   [
+    "La pluie est tombée du ciel.",
+    [
+     "est tombée",
+     "la pluie",
+     "de",
+     "le ciel"
+    ]
+   ],
+   [
+    "L’homme est descendu de la montagne.",
+    [
+     "est descendu",
+     "l’homme",
+     "de",
+     "la montagne"
+    ]
+   ],
+   [
+    "L’invité a séjourné dans la maison.",
+    [
+     "a séjourné",
+     "l’invité",
+     "dans",
+     "la maison"
+    ]
+   ]
+  ],
+  "21": [
+   [
+    "L’homme a gravi la montagne.",
+    [
+     "a gravi",
+     "l’homme",
+     "la montagne"
+    ]
+   ],
+   [
+    "Le garçon est monté sur le toit.",
+    [
+     "est monté",
+     "le garçon",
+     "vers",
+     "le toit"
+    ]
+   ],
+   [
+    "La fumée est montée vers le ciel.",
+    [
+     "est montée",
+     "la fumée",
+     "vers",
+     "le ciel"
+    ]
+   ]
+  ],
+  "22": [
+   [
+    "L’homme est entré dans la maison.",
+    [
+     "est entré",
+     "l’homme",
+     "la maison"
+    ]
+   ],
+   [
+    "L’étudiante est entrée à l’école.",
+    [
+     "est entrée",
+     "l’étudiante",
+     "l’école"
+    ]
+   ],
+   [
+    "Nous sommes entrés dans la mosquée.",
+    [
+     "nous sommes entrés",
+     "la mosquée"
+    ]
+   ]
+  ],
+  "23": [
+   [
+    "L’homme est sorti de la maison.",
+    [
+     "est sorti",
+     "l’homme",
+     "de",
+     "la maison"
+    ]
+   ],
+   [
+    "La femme est sortie du marché.",
+    [
+     "est sortie",
+     "la femme",
+     "de",
+     "le marché"
+    ]
+   ],
+   [
+    "Nous sommes sortis de la ville.",
+    [
+     "nous sommes sortis",
+     "de",
+     "la ville"
+    ]
+   ]
+  ],
+  "24": [
+   [
+    "L’homme s’est assis sur la chaise.",
+    [
+     "s’est assis",
+     "l’homme",
+     "sur",
+     "la chaise"
+    ]
+   ],
+   [
+    "L’étudiante était assise dans la classe.",
+    [
+     "était assise",
+     "l’étudiante",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Nous étions assis sous l’arbre.",
+    [
+     "nous étions assis",
+     "sous",
+     "l’arbre"
+    ]
+   ]
+  ],
+  "25": [
+   [
+    "L’homme s’est levé de son sommeil.",
+    [
+     "s’est levé",
+     "l’homme",
+     "de",
+     "le sommeil"
+    ]
+   ],
+   [
+    "L’étudiante s’est levée pour la prière.",
+    [
+     "s’est levée",
+     "l’étudiante",
+     "pour la prière"
+    ]
+   ],
+   [
+    "Nous nous sommes levés tôt.",
+    [
+     "nous nous sommes levés",
+     "tôt"
+    ]
+   ]
+  ],
+  "26": [
+   [
+    "L’homme a marché dans la rue.",
+    [
+     "a marché",
+     "l’homme",
+     "dans",
+     "la rue"
+    ]
+   ],
+   [
+    "La femme est allée à pied au marché.",
+    [
+     "est allée à pied",
+     "la femme",
+     "vers",
+     "le marché"
+    ]
+   ],
+   [
+    "Nous avons marché longtemps.",
+    [
+     "nous avons marché",
+     "longtemps"
+    ]
+   ]
+  ],
+  "27": [
+   [
+    "L’homme a trouvé le livre.",
+    [
+     "a trouvé",
+     "l’homme",
+     "le livre"
+    ]
+   ],
+   [
+    "La femme a trouvé la clé.",
+    [
+     "a trouvé",
+     "la femme",
+     "la clé"
+    ]
+   ],
+   [
+    "Nous avons trouvé un nouveau chemin.",
+    [
+     "nous avons trouvé",
+     "un chemin",
+     "nouveau"
+    ]
+   ]
+  ],
+  "28": [
+   [
+    "L’homme a recherché le savoir.",
+    [
+     "a recherché",
+     "l’homme",
+     "le savoir"
+    ]
+   ],
+   [
+    "L’étudiante a demandé de l’aide.",
+    [
+     "a demandé",
+     "l’étudiante",
+     "de l’aide"
+    ]
+   ],
+   [
+    "Nous avons demandé pardon à Allah.",
+    [
+     "nous avons demandé",
+     "à",
+     "Allah",
+     "le pardon"
+    ]
+   ]
+  ],
+  "29": [
+   [
+    "Le garçon a posé une question au professeur.",
+    [
+     "a posé",
+     "le garçon",
+     "au professeur",
+     "une question"
+    ]
+   ],
+   [
+    "La femme a demandé le chemin.",
+    [
+     "a demandé",
+     "la femme",
+     "sur",
+     "le chemin"
+    ]
+   ],
+   [
+    "Nous avons demandé des nouvelles.",
+    [
+     "nous avons demandé",
+     "sur",
+     "la nouvelle"
+    ]
+   ]
+  ],
+  "30": [
+   [
+    "L’étudiant a répondu au professeur.",
+    [
+     "a répondu",
+     "l’étudiant",
+     "au professeur"
+    ]
+   ],
+   [
+    "La femme a répondu à la question.",
+    [
+     "a répondu",
+     "la femme",
+     "à",
+     "la question"
+    ]
+   ],
+   [
+    "Nous avons répondu rapidement.",
+    [
+     "nous avons répondu",
+     "rapidement"
+    ]
+   ]
+  ],
+  "31": [
+   [
+    "L’étudiant a compris la leçon.",
+    [
+     "a compris",
+     "l’étudiant",
+     "la leçon"
+    ]
+   ],
+   [
+    "La femme a compris l’affaire.",
+    [
+     "a compris",
+     "la femme",
+     "l’affaire"
+    ]
+   ],
+   [
+    "Nous avons compris le discours.",
+    [
+     "nous avons compris",
+     "le discours"
+    ]
+   ]
+  ],
+  "32": [
+   [
+    "L’homme a supposé du bien.",
+    [
+     "a supposé",
+     "l’homme",
+     "du bien"
+    ]
+   ],
+   [
+    "La femme a jugé l’affaire facile.",
+    [
+     "a jugé",
+     "la femme",
+     "l’affaire",
+     "facile"
+    ]
+   ],
+   [
+    "Les gens ont supposé cela.",
+    [
+     "ont supposé",
+     "les gens",
+     "cela"
+    ]
+   ]
+  ],
+  "33": [
+   [
+    "L’homme a compté l’argent.",
+    [
+     "a compté",
+     "l’homme",
+     "l’argent"
+    ]
+   ],
+   [
+    "La femme a compté les jours.",
+    [
+     "a compté",
+     "la femme",
+     "les jours"
+    ]
+   ],
+   [
+    "Nous avons calculé le résultat.",
+    [
+     "nous avons calculé",
+     "le résultat"
+    ]
+   ]
+  ],
+  "34": [
+   [
+    "L’homme a voulu voyager.",
+    [
+     "a voulu",
+     "l’homme",
+     "voyager"
+    ]
+   ],
+   [
+    "L’étudiante a voulu le succès.",
+    [
+     "a voulu",
+     "l’étudiante",
+     "le succès"
+    ]
+   ],
+   [
+    "Nous avons voulu le bien.",
+    [
+     "nous avons voulu",
+     "le bien"
+    ]
+   ]
+  ],
+  "35": [
+   [
+    "L’homme a pu porter la pierre.",
+    [
+     "a pu",
+     "l’homme",
+     "porter",
+     "la pierre"
+    ]
+   ],
+   [
+    "L’étudiante a pu résoudre le problème.",
+    [
+     "a pu",
+     "l’étudiante",
+     "résoudre",
+     "le problème"
+    ]
+   ],
+   [
+    "Nous n’avons pas pu arriver.",
+    [
+     "ne … pas",
+     "nous avons pu",
+     "arriver"
+    ]
+   ]
+  ],
+  "36": [
+   [
+    "L’homme a aimé sa patrie.",
+    [
+     "a aimé",
+     "l’homme",
+     "sa patrie"
+    ]
+   ],
+   [
+    "La mère a aimé son enfant.",
+    [
+     "a aimé",
+     "la mère",
+     "son enfant"
+    ]
+   ],
+   [
+    "Le croyant a aimé son Seigneur.",
+    [
+     "a aimé",
+     "le croyant",
+     "son Seigneur"
+    ]
+   ]
+  ],
+  "37": [
+   [
+    "L’homme a détesté l’injustice.",
+    [
+     "a détesté",
+     "l’homme",
+     "l’injustice"
+    ]
+   ],
+   [
+    "La femme a détesté le mensonge.",
+    [
+     "a détesté",
+     "la femme",
+     "le mensonge"
+    ]
+   ],
+   [
+    "Nous avons détesté la guerre.",
+    [
+     "nous avons détesté",
+     "la guerre"
+    ]
+   ]
+  ],
+  "38": [
+   [
+    "L’homme a eu peur du lion.",
+    [
+     "a eu peur",
+     "l’homme",
+     "de",
+     "le lion"
+    ]
+   ],
+   [
+    "La femme a eu peur de l’obscurité.",
+    [
+     "a eu peur",
+     "la femme",
+     "de",
+     "l’obscurité"
+    ]
+   ],
+   [
+    "Nous avons eu peur de la tempête.",
+    [
+     "nous avons eu peur",
+     "de",
+     "la tempête"
+    ]
+   ]
+  ],
+  "39": [
+   [
+    "L’homme s’est senti en sécurité dans sa maison.",
+    [
+     "s’est senti en sécurité",
+     "l’homme",
+     "dans",
+     "sa maison"
+    ]
+   ],
+   [
+    "La femme s’est sentie en sécurité après la nouvelle.",
+    [
+     "s’est sentie en sécurité",
+     "la femme",
+     "après",
+     "la nouvelle"
+    ]
+   ],
+   [
+    "Nous nous sommes sentis en sécurité dans la ville.",
+    [
+     "nous nous sommes sentis en sécurité",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "40": [
+   [
+    "L’homme a été patient face à la douleur.",
+    [
+     "a été patient",
+     "l’homme",
+     "face à",
+     "la douleur"
+    ]
+   ],
+   [
+    "La femme a été patiente face aux difficultés.",
+    [
+     "a été patiente",
+     "la femme",
+     "face à",
+     "les difficultés"
+    ]
+   ],
+   [
+    "Nous avons été patients longtemps.",
+    [
+     "nous avons été patients",
+     "longtemps"
+    ]
+   ]
+  ],
+  "41": [
+   [
+    "L’homme a remercié Allah.",
+    [
+     "a remercié",
+     "l’homme",
+     "Allah"
+    ]
+   ],
+   [
+    "L’étudiante a remercié le professeur.",
+    [
+     "a remercié",
+     "l’étudiante",
+     "le professeur"
+    ]
+   ],
+   [
+    "Nous avons remercié notre ami.",
+    [
+     "nous avons remercié",
+     "notre ami"
+    ]
+   ]
+  ],
+  "42": [
+   [
+    "L’homme a travaillé au marché.",
+    [
+     "a travaillé",
+     "l’homme",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "La femme a travaillé à l’école.",
+    [
+     "a travaillé",
+     "la femme",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "Nous avons travaillé avec application.",
+    [
+     "nous avons travaillé",
+     "avec application"
+    ]
+   ]
+  ],
+  "43": [
+   [
+    "L’homme a construit une maison.",
+    [
+     "a construit",
+     "l’homme",
+     "une maison"
+    ]
+   ],
+   [
+    "L’entreprise a construit une mosquée.",
+    [
+     "a construit",
+     "l’entreprise",
+     "une mosquée"
+    ]
+   ],
+   [
+    "Nous avons construit une nouvelle école.",
+    [
+     "nous avons construit",
+     "une école",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "44": [
+   [
+    "L’injuste a péri.",
+    [
+     "a péri",
+     "l’injuste"
+    ]
+   ],
+   [
+    "Les peuples précédents ont péri.",
+    [
+     "ont péri",
+     "les peuples",
+     "précédents"
+    ]
+   ],
+   [
+    "De nombreux villages ont péri.",
+    [
+     "ont péri",
+     "villages",
+     "nombreux"
+    ]
+   ]
+  ],
+  "45": [
+   [
+    "L’homme a vécu dans le village.",
+    [
+     "a vécu",
+     "l’homme",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "La famille a vécu heureuse.",
+    [
+     "a vécu",
+     "la famille",
+     "dans le bonheur"
+    ]
+   ],
+   [
+    "Nous avons vécu dans la ville.",
+    [
+     "nous avons vécu",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "46": [
+   [
+    "Le vieil homme est mort.",
+    [
+     "est mort",
+     "l’homme",
+     "vieux"
+    ]
+   ],
+   [
+    "L’arbre est mort de soif.",
+    [
+     "est mort",
+     "l’arbre",
+     "de",
+     "la soif"
+    ]
+   ],
+   [
+    "Beaucoup de gens sont morts.",
+    [
+     "sont morts",
+     "beaucoup",
+     "de",
+     "les gens"
+    ]
+   ]
+  ],
+  "47": [
+   [
+    "La femme a donné naissance à un garçon.",
+    [
+     "a donné naissance",
+     "la femme",
+     "un garçon"
+    ]
+   ],
+   [
+    "La chamelle a mis bas son petit.",
+    [
+     "a mis bas",
+     "la chamelle",
+     "son petit"
+    ]
+   ],
+   [
+    "La mère a donné naissance à une belle fille.",
+    [
+     "a donné naissance",
+     "la mère",
+     "une fille",
+     "belle"
+    ]
+   ]
+  ],
+  "48": [
+   [
+    "Allah a aidé les croyants.",
+    [
+     "a aidé",
+     "Allah",
+     "les croyants"
+    ]
+   ],
+   [
+    "L’homme a aidé son ami.",
+    [
+     "a aidé",
+     "l’homme",
+     "son ami"
+    ]
+   ],
+   [
+    "Nous avons soutenu la vérité.",
+    [
+     "nous avons soutenu",
+     "la vérité"
+    ]
+   ]
+  ],
+  "49": [
+   [
+    "Le juge a jugé avec justice.",
+    [
+     "a jugé",
+     "le juge",
+     "avec justice"
+    ]
+   ],
+   [
+    "Le roi a gouverné le pays.",
+    [
+     "a gouverné",
+     "le roi",
+     "le pays"
+    ]
+   ],
+   [
+    "Nous avons jugé selon la vérité.",
+    [
+     "nous avons jugé",
+     "selon la vérité"
+    ]
+   ]
+  ],
+  "50": [
+   [
+    "Le juge a été juste envers les gens.",
+    [
+     "a été juste",
+     "le juge",
+     "parmi",
+     "les gens"
+    ]
+   ],
+   [
+    "La souveraine a été juste dans son jugement.",
+    [
+     "a été juste",
+     "la souveraine",
+     "dans",
+     "son jugement"
+    ]
+   ],
+   [
+    "Nous avons été justes dans la parole.",
+    [
+     "nous avons été justes",
+     "dans",
+     "la parole"
+    ]
+   ]
+  ]
+ }
+}

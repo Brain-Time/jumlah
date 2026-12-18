@@ -274,6 +274,17 @@ void main() {
     },
   );
 
+  test('Echte fr-Assets werden geladen (Etappe 1 läuft, A1 Wörter 1–50)', () async {
+    await ContentI18n.instance.setLanguage('fr');
+    expect(ContentI18n.instance.language, 'fr');
+    expect(ContentI18n.instance.localizeWord(_word).german, 'écrire');
+    expect(
+      ContentI18n.instance.localizeSentence(_sentence, 0).german,
+      'L’étudiant a écrit la leçon.',
+    );
+    expect(ContentI18n.instance.wordCount, greaterThanOrEqualTo(50));
+  });
+
   group('SQLite-Anbindung', () {
     late Directory tempDir;
 
