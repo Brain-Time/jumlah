@@ -1,0 +1,1511 @@
+{
+ "words": {
+  "451": [
+   "l’été"
+  ],
+  "452": [
+   "l’hiver"
+  ],
+  "453": [
+   "le printemps"
+  ],
+  "454": [
+   "l’automne"
+  ],
+  "455": [
+   "le croissant de lune"
+  ],
+  "456": [
+   "la forêt"
+  ],
+  "457": [
+   "le rocher"
+  ],
+  "458": [
+   "l’aube"
+  ],
+  "459": [
+   "midi"
+  ],
+  "460": [
+   "le soir"
+  ],
+  "461": [
+   "la lumière"
+  ],
+  "462": [
+   "l’ombre"
+  ],
+  "463": [
+   "rouge"
+  ],
+  "464": [
+   "bleu"
+  ],
+  "465": [
+   "jaune"
+  ],
+  "466": [
+   "vert"
+  ],
+  "467": [
+   "noir"
+  ],
+  "468": [
+   "blanc"
+  ],
+  "469": [
+   "sec"
+  ],
+  "470": [
+   "lourd"
+  ],
+  "471": [
+   "choisir",
+   "le choix"
+  ],
+  "472": [
+   "écouter",
+   "l’écoute"
+  ],
+  "473": [
+   "réparer",
+   "la réparation"
+  ],
+  "474": [
+   "dessiner",
+   "le dessin"
+  ],
+  "475": [
+   "s’excuser",
+   "l’excuse"
+  ],
+  "476": [
+   "accueillir",
+   "l’accueil"
+  ],
+  "477": [
+   "démolir",
+   "la démolition"
+  ],
+  "478": [
+   "sculpter / tailler",
+   "la sculpture"
+  ],
+  "479": [
+   "le grand-père"
+  ],
+  "480": [
+   "la grand-mère"
+  ],
+  "481": [
+   "le petit-fils / la petite-fille"
+  ],
+  "482": [
+   "la sœur"
+  ],
+  "483": [
+   "l’oncle paternel"
+  ],
+  "484": [
+   "l’oncle maternel"
+  ],
+  "485": [
+   "l’épouse"
+  ],
+  "486": [
+   "la poitrine"
+  ],
+  "487": [
+   "la jambe / le pied"
+  ],
+  "488": [
+   "le chef"
+  ],
+  "489": [
+   "l’ouvrier"
+  ],
+  "490": [
+   "l’agriculteur"
+  ],
+  "491": [
+   "la queue"
+  ],
+  "492": [
+   "l’encre"
+  ],
+  "493": [
+   "occupé"
+  ],
+  "494": [
+   "vide / libre"
+  ],
+  "495": [
+   "haut"
+  ],
+  "496": [
+   "bas"
+  ],
+  "497": [
+   "plein"
+  ],
+  "498": [
+   "spécial / privé"
+  ],
+  "499": [
+   "général / public"
+  ],
+  "500": [
+   "calme / tranquille"
+  ]
+ },
+ "sentences": {
+  "451": [
+   [
+    "L’été est chaud.",
+    [
+     "l’été",
+     "chaud"
+    ]
+   ],
+   [
+    "Nous voyageons en été.",
+    [
+     "nous voyageons",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "L’été est venu après le printemps.",
+    [
+     "est venu",
+     "l’été",
+     "après",
+     "le printemps"
+    ]
+   ]
+  ],
+  "452": [
+   [
+    "L’hiver est froid.",
+    [
+     "l’hiver",
+     "froid"
+    ]
+   ],
+   [
+    "La neige tombe en hiver.",
+    [
+     "tombe",
+     "la neige",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "L’hiver est une saison froide.",
+    [
+     "l’hiver",
+     "une saison",
+     "froide"
+    ]
+   ]
+  ],
+  "453": [
+   [
+    "Le printemps est la saison des fleurs.",
+    [
+     "le printemps",
+     "la saison",
+     "des fleurs"
+    ]
+   ],
+   [
+    "Les fleurs poussent au printemps.",
+    [
+     "poussent",
+     "les fleurs",
+     "en",
+     "printemps"
+    ]
+   ],
+   [
+    "Le printemps est venu après l’hiver.",
+    [
+     "est venu",
+     "le printemps",
+     "après",
+     "l’hiver"
+    ]
+   ]
+  ],
+  "454": [
+   [
+    "Les feuilles tombent en automne.",
+    [
+     "tombent",
+     "les feuilles",
+     "en",
+     "automne"
+    ]
+   ],
+   [
+    "L’automne est la saison de la récolte des fruits.",
+    [
+     "l’automne",
+     "la saison",
+     "de la récolte",
+     "des fruits"
+    ]
+   ],
+   [
+    "L’automne est venu après l’été.",
+    [
+     "est venu",
+     "l’automne",
+     "après",
+     "l’été"
+    ]
+   ]
+  ],
+  "455": [
+   [
+    "Nous avons vu le croissant dans le ciel.",
+    [
+     "nous avons vu",
+     "le croissant",
+     "dans",
+     "le ciel"
+    ]
+   ],
+   [
+    "Ce croissant est petit.",
+    [
+     "ce",
+     "croissant",
+     "petit"
+    ]
+   ],
+   [
+    "Le croissant apparaît au début du mois.",
+    [
+     "apparaît",
+     "le croissant",
+     "au",
+     "début",
+     "du mois"
+    ]
+   ]
+  ],
+  "456": [
+   [
+    "Nous sommes allés dans la forêt.",
+    [
+     "nous sommes allés",
+     "dans",
+     "la forêt"
+    ]
+   ],
+   [
+    "Dans la forêt, il y a beaucoup d’arbres.",
+    [
+     "dans",
+     "la forêt",
+     "il y a des arbres",
+     "nombreux"
+    ]
+   ],
+   [
+    "L’homme vivait dans la forêt.",
+    [
+     "vivait",
+     "l’homme",
+     "dans",
+     "la forêt"
+    ]
+   ]
+  ],
+  "457": [
+   [
+    "L’homme était assis sur le rocher.",
+    [
+     "était assis",
+     "l’homme",
+     "sur",
+     "le rocher"
+    ]
+   ],
+   [
+    "Ce rocher est grand.",
+    [
+     "ce",
+     "rocher",
+     "grand"
+    ]
+   ],
+   [
+    "L’eau est tombée sur le rocher.",
+    [
+     "est tombée",
+     "l’eau",
+     "sur",
+     "le rocher"
+    ]
+   ]
+  ],
+  "458": [
+   [
+    "Nous nous sommes réveillés à l’aube.",
+    [
+     "nous nous sommes réveillés",
+     "à",
+     "l’aube"
+    ]
+   ],
+   [
+    "La lumière de l’aube est apparue.",
+    [
+     "est apparue",
+     "la lumière",
+     "de l’aube"
+    ]
+   ],
+   [
+    "L’homme est sorti avant l’aube.",
+    [
+     "est sorti",
+     "l’homme",
+     "avant",
+     "l’aube"
+    ]
+   ]
+  ],
+  "459": [
+   [
+    "Nous avons mangé à midi.",
+    [
+     "nous avons mangé",
+     "à",
+     "midi"
+    ]
+   ],
+   [
+    "Le soleil est chaud à midi.",
+    [
+     "le soleil",
+     "chaud",
+     "à",
+     "midi"
+    ]
+   ],
+   [
+    "L’homme est rentré chez lui à midi.",
+    [
+     "est rentré",
+     "l’homme",
+     "à",
+     "la maison",
+     "à midi"
+    ]
+   ]
+  ],
+  "460": [
+   [
+    "Nous avons rendu visite à notre ami le soir.",
+    [
+     "nous avons rendu visite",
+     "à notre ami",
+     "le soir"
+    ]
+   ],
+   [
+    "Cette soirée est belle.",
+    [
+     "cette",
+     "soirée",
+     "belle"
+    ]
+   ],
+   [
+    "L’enfant s’est endormi le soir.",
+    [
+     "s’est endormi",
+     "l’enfant",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "461": [
+   [
+    "Nous avons vu une lumière dans l’obscurité.",
+    [
+     "nous avons vu",
+     "une lumière",
+     "dans",
+     "l’obscurité"
+    ]
+   ],
+   [
+    "La lumière du soleil est forte.",
+    [
+     "la lumière",
+     "du soleil",
+     "forte"
+    ]
+   ],
+   [
+    "Le clair de lune éclairait le chemin.",
+    [
+     "éclairait",
+     "la lumière",
+     "de la lune",
+     "le chemin"
+    ]
+   ]
+  ],
+  "462": [
+   [
+    "Nous étions assis à l’ombre de l’arbre.",
+    [
+     "nous étions assis",
+     "à",
+     "l’ombre",
+     "de l’arbre"
+    ]
+   ],
+   [
+    "Cette ombre est fraîche.",
+    [
+     "cette",
+     "ombre",
+     "fraîche"
+    ]
+   ],
+   [
+    "L’ombre s’est allongée le soir.",
+    [
+     "s’est allongée",
+     "l’ombre",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "463": [
+   [
+    "Cette chemise est rouge.",
+    [
+     "cette",
+     "chemise",
+     "rouge"
+    ]
+   ],
+   [
+    "La rose est rouge.",
+    [
+     "la rose",
+     "rouge"
+    ]
+   ],
+   [
+    "Nous avons vu un oiseau rouge.",
+    [
+     "nous avons vu",
+     "un oiseau",
+     "rouge"
+    ]
+   ]
+  ],
+  "464": [
+   [
+    "Le ciel est bleu.",
+    [
+     "le ciel",
+     "bleu"
+    ]
+   ],
+   [
+    "La mer est bleue.",
+    [
+     "la mer",
+     "bleue"
+    ]
+   ],
+   [
+    "La femme a acheté une chemise bleue.",
+    [
+     "a acheté",
+     "la femme",
+     "une chemise",
+     "bleue"
+    ]
+   ]
+  ],
+  "465": [
+   [
+    "Le soleil est jaune.",
+    [
+     "le soleil",
+     "jaune"
+    ]
+   ],
+   [
+    "Cette pomme est jaune.",
+    [
+     "cette",
+     "pomme",
+     "jaune"
+    ]
+   ],
+   [
+    "La fille portait une robe jaune.",
+    [
+     "portait",
+     "la fille",
+     "une robe",
+     "jaune"
+    ]
+   ]
+  ],
+  "466": [
+   [
+    "L’herbe est verte.",
+    [
+     "l’herbe",
+     "verte"
+    ]
+   ],
+   [
+    "Cet arbre est vert.",
+    [
+     "cet",
+     "arbre",
+     "vert"
+    ]
+   ],
+   [
+    "Nous avons vu un champ vert.",
+    [
+     "nous avons vu",
+     "un champ",
+     "vert"
+    ]
+   ]
+  ],
+  "467": [
+   [
+    "Ce chat est noir.",
+    [
+     "ce",
+     "chat",
+     "noir"
+    ]
+   ],
+   [
+    "L’homme portait un vêtement noir.",
+    [
+     "portait",
+     "l’homme",
+     "un vêtement",
+     "noir"
+    ]
+   ],
+   [
+    "Le nuage est noir aujourd’hui.",
+    [
+     "le nuage",
+     "noir",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "468": [
+   [
+    "La neige est blanche.",
+    [
+     "la neige",
+     "blanche"
+    ]
+   ],
+   [
+    "Le médecin portait une blouse blanche.",
+    [
+     "portait",
+     "le médecin",
+     "une blouse",
+     "blanche"
+    ]
+   ],
+   [
+    "Le cheval blanc est beau.",
+    [
+     "le cheval",
+     "le blanc",
+     "beau"
+    ]
+   ]
+  ],
+  "469": [
+   [
+    "Ce pain est sec.",
+    [
+     "ce",
+     "pain",
+     "sec"
+    ]
+   ],
+   [
+    "Le sol est sec en été.",
+    [
+     "le sol",
+     "sec",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "L’air est sec aujourd’hui.",
+    [
+     "l’air",
+     "sec",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "470": [
+   [
+    "Le sac était lourd.",
+    [
+     "était",
+     "le sac",
+     "lourd"
+    ]
+   ],
+   [
+    "L’homme portait une lourde charge.",
+    [
+     "portait",
+     "l’homme",
+     "une charge",
+     "lourde"
+    ]
+   ],
+   [
+    "Le livre était lourd.",
+    [
+     "était",
+     "le livre",
+     "lourd"
+    ]
+   ]
+  ],
+  "471": [
+   [
+    "L’homme a choisi le chemin court.",
+    [
+     "a choisi",
+     "l’homme",
+     "le chemin",
+     "court"
+    ]
+   ],
+   [
+    "Nous avons choisi cette maison.",
+    [
+     "nous avons choisi",
+     "cette",
+     "maison"
+    ]
+   ],
+   [
+    "La femme a choisi une belle robe.",
+    [
+     "a choisi",
+     "la femme",
+     "une robe",
+     "belle"
+    ]
+   ]
+  ],
+  "472": [
+   [
+    "Les étudiants ont écouté le professeur.",
+    [
+     "ont écouté",
+     "les étudiants",
+     "à",
+     "le professeur"
+    ]
+   ],
+   [
+    "Nous avons écouté le Coran.",
+    [
+     "nous avons écouté",
+     "à",
+     "le Coran"
+    ]
+   ],
+   [
+    "La mère a écouté son fils.",
+    [
+     "a écouté",
+     "la mère",
+     "son fils"
+    ]
+   ]
+  ],
+  "473": [
+   [
+    "L’homme a réparé la porte.",
+    [
+     "a réparé",
+     "l’homme",
+     "la porte"
+    ]
+   ],
+   [
+    "Nous avons réparé l’horloge.",
+    [
+     "nous avons réparé",
+     "l’horloge"
+    ]
+   ],
+   [
+    "Le menuisier a réparé la chaise.",
+    [
+     "a réparé",
+     "le menuisier",
+     "la chaise"
+    ]
+   ]
+  ],
+  "474": [
+   [
+    "Le garçon a dessiné une maison.",
+    [
+     "a dessiné",
+     "le garçon",
+     "une maison"
+    ]
+   ],
+   [
+    "La fille a dessiné une fleur.",
+    [
+     "a dessiné",
+     "la fille",
+     "une fleur"
+    ]
+   ],
+   [
+    "Nous avons dessiné une carte.",
+    [
+     "nous avons dessiné",
+     "une carte"
+    ]
+   ]
+  ],
+  "475": [
+   [
+    "L’homme s’est excusé de son retard.",
+    [
+     "s’est excusé",
+     "l’homme",
+     "de",
+     "son retard"
+    ]
+   ],
+   [
+    "Nous nous sommes excusés auprès du professeur.",
+    [
+     "nous nous sommes excusés",
+     "auprès de",
+     "le professeur"
+    ]
+   ],
+   [
+    "La fille s’est excusée auprès de son amie.",
+    [
+     "s’est excusée",
+     "la fille",
+     "auprès de son amie"
+    ]
+   ]
+  ],
+  "476": [
+   [
+    "L’homme a accueilli ses invités.",
+    [
+     "a accueilli",
+     "l’homme",
+     "ses invités"
+    ]
+   ],
+   [
+    "Nous avons accueilli l’invité à la porte.",
+    [
+     "nous avons accueilli",
+     "l’invité",
+     "à",
+     "la porte"
+    ]
+   ],
+   [
+    "La ville a accueilli les pèlerins.",
+    [
+     "a accueilli",
+     "la ville",
+     "les pèlerins"
+    ]
+   ]
+  ],
+  "477": [
+   [
+    "Les ouvriers ont démoli la vieille maison.",
+    [
+     "ont démoli",
+     "les ouvriers",
+     "la maison",
+     "vieille"
+    ]
+   ],
+   [
+    "Le vent a abattu le mur.",
+    [
+     "a abattu",
+     "le vent",
+     "le mur"
+    ]
+   ],
+   [
+    "Nous avons abattu le vieux mur.",
+    [
+     "nous avons abattu",
+     "le mur",
+     "vieux"
+    ]
+   ]
+  ],
+  "478": [
+   [
+    "L’homme a sculpté une statue dans la pierre.",
+    [
+     "a sculpté",
+     "l’homme",
+     "une statue",
+     "dans",
+     "la pierre"
+    ]
+   ],
+   [
+    "Nous avons sculpté du bois.",
+    [
+     "nous avons sculpté",
+     "du bois"
+    ]
+   ],
+   [
+    "Le menuisier a sculpté une porte en bois.",
+    [
+     "a sculpté",
+     "le menuisier",
+     "une porte",
+     "dans",
+     "le bois"
+    ]
+   ]
+  ],
+  "479": [
+   [
+    "Le garçon a rendu visite à son grand-père.",
+    [
+     "a rendu visite",
+     "le garçon",
+     "son grand-père"
+    ]
+   ],
+   [
+    "Mon grand-père est un homme sage.",
+    [
+     "mon grand-père est",
+     "un homme",
+     "sage"
+    ]
+   ],
+   [
+    "Le grand-père vit avec ses enfants.",
+    [
+     "vit",
+     "le grand-père",
+     "avec",
+     "ses enfants"
+    ]
+   ]
+  ],
+  "480": [
+   [
+    "La grand-mère a cuisiné un plat délicieux.",
+    [
+     "a cuisiné",
+     "la grand-mère",
+     "un plat",
+     "délicieux"
+    ]
+   ],
+   [
+    "Les enfants aimaient leur grand-mère.",
+    [
+     "aimaient",
+     "les enfants",
+     "leur grand-mère"
+    ]
+   ],
+   [
+    "Ma grand-mère a bon cœur.",
+    [
+     "ma grand-mère a",
+     "bon",
+     "cœur"
+    ]
+   ]
+  ],
+  "481": [
+   [
+    "Le grand-père a un jeune petit-fils.",
+    [
+     "le grand-père a",
+     "un petit-fils",
+     "jeune"
+    ]
+   ],
+   [
+    "Le petit-fils a rendu visite à sa grand-mère.",
+    [
+     "a rendu visite",
+     "le petit-fils",
+     "sa grand-mère"
+    ]
+   ],
+   [
+    "La grand-mère aimait son petit-fils.",
+    [
+     "aimait",
+     "la grand-mère",
+     "son petit-fils"
+    ]
+   ]
+  ],
+  "482": [
+   [
+    "J’ai une petite sœur.",
+    [
+     "j’ai",
+     "une sœur",
+     "petite"
+    ]
+   ],
+   [
+    "Ma sœur aime lire.",
+    [
+     "aime",
+     "ma sœur",
+     "la lecture"
+    ]
+   ],
+   [
+    "Les deux sœurs ont joué ensemble.",
+    [
+     "ont joué",
+     "les deux sœurs",
+     "ensemble"
+    ]
+   ]
+  ],
+  "483": [
+   [
+    "Mon oncle nous a rendu visite hier.",
+    [
+     "nous a rendu visite",
+     "mon oncle",
+     "hier"
+    ]
+   ],
+   [
+    "Mon oncle est un commerçant connu.",
+    [
+     "mon oncle est",
+     "un commerçant",
+     "connu"
+    ]
+   ],
+   [
+    "Mon oncle a beaucoup d’enfants.",
+    [
+     "mon oncle a",
+     "des enfants",
+     "nombreux"
+    ]
+   ]
+  ],
+  "484": [
+   [
+    "Mon oncle travaille dans le commerce.",
+    [
+     "travaille",
+     "mon oncle",
+     "dans",
+     "le commerce"
+    ]
+   ],
+   [
+    "Mon oncle est un homme généreux.",
+    [
+     "mon oncle est",
+     "un homme",
+     "généreux"
+    ]
+   ],
+   [
+    "J’ai rendu visite à mon oncle au village.",
+    [
+     "j’ai rendu visite",
+     "à mon oncle",
+     "dans",
+     "le village"
+    ]
+   ]
+  ],
+  "485": [
+   [
+    "Son épouse est enseignante.",
+    [
+     "son épouse est",
+     "enseignante"
+    ]
+   ],
+   [
+    "L’homme aimait son épouse.",
+    [
+     "aimait",
+     "l’homme",
+     "son épouse"
+    ]
+   ],
+   [
+    "L’épouse a voyagé avec son mari.",
+    [
+     "a voyagé",
+     "l’épouse",
+     "avec",
+     "son mari"
+    ]
+   ]
+  ],
+  "486": [
+   [
+    "L’homme a posé sa main sur sa poitrine.",
+    [
+     "a posé",
+     "l’homme",
+     "sa main",
+     "sur",
+     "sa poitrine"
+    ]
+   ],
+   [
+    "La poitrine de l’oiseau est blanche.",
+    [
+     "la poitrine",
+     "de l’oiseau",
+     "est blanche"
+    ]
+   ],
+   [
+    "Il a ressenti une douleur dans la poitrine.",
+    [
+     "il a ressenti",
+     "une douleur",
+     "dans",
+     "sa poitrine"
+    ]
+   ]
+  ],
+  "487": [
+   [
+    "Le garçon s’est cassé la jambe.",
+    [
+     "a cassé",
+     "le garçon",
+     "sa jambe"
+    ]
+   ],
+   [
+    "L’homme a lavé ses pieds.",
+    [
+     "a lavé",
+     "l’homme",
+     "ses pieds"
+    ]
+   ],
+   [
+    "Il se tenait sur une seule jambe.",
+    [
+     "il se tenait",
+     "sur",
+     "une jambe",
+     "seule"
+    ]
+   ]
+  ],
+  "488": [
+   [
+    "L’homme était le chef du village.",
+    [
+     "était",
+     "l’homme",
+     "le chef",
+     "du village"
+    ]
+   ],
+   [
+    "Le chef s’est réuni avec les ouvriers.",
+    [
+     "s’est réuni",
+     "le chef",
+     "avec les ouvriers"
+    ]
+   ],
+   [
+    "Les gens ont choisi un nouveau chef.",
+    [
+     "ont choisi",
+     "les gens",
+     "un chef",
+     "nouveau"
+    ]
+   ]
+  ],
+  "489": [
+   [
+    "L’ouvrier travaillait à l’usine.",
+    [
+     "travaillait",
+     "l’ouvrier",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "L’ouvrier est fatigué après le travail.",
+    [
+     "l’ouvrier est",
+     "fatigué",
+     "après",
+     "le travail"
+    ]
+   ],
+   [
+    "Le chef a aidé l’ouvrier.",
+    [
+     "a aidé",
+     "le chef",
+     "l’ouvrier"
+    ]
+   ]
+  ],
+  "490": [
+   [
+    "L’agriculteur a planté le blé.",
+    [
+     "a planté",
+     "l’agriculteur",
+     "le blé"
+    ]
+   ],
+   [
+    "L’agriculteur travaille dans le champ.",
+    [
+     "travaille",
+     "l’agriculteur",
+     "dans",
+     "le champ"
+    ]
+   ],
+   [
+    "L’agriculteur a récolté le blé.",
+    [
+     "a récolté",
+     "l’agriculteur",
+     "le blé"
+    ]
+   ]
+  ],
+  "491": [
+   [
+    "Le chien a une longue queue.",
+    [
+     "le chien a",
+     "une queue",
+     "longue"
+    ]
+   ],
+   [
+    "Le chat a remué sa queue.",
+    [
+     "a remué",
+     "le chat",
+     "sa queue"
+    ]
+   ],
+   [
+    "L’homme a coupé la queue de l’animal.",
+    [
+     "a coupé",
+     "l’homme",
+     "la queue",
+     "de l’animal"
+    ]
+   ]
+  ],
+  "492": [
+   [
+    "L’homme a écrit à l’encre noire.",
+    [
+     "a écrit",
+     "l’homme",
+     "à l’encre",
+     "noire"
+    ]
+   ],
+   [
+    "L’encre est tombée sur le papier.",
+    [
+     "est tombée",
+     "l’encre",
+     "sur",
+     "le papier"
+    ]
+   ],
+   [
+    "Nous avons acheté un stylo et de l’encre.",
+    [
+     "nous avons acheté",
+     "un stylo",
+     "et de l’encre"
+    ]
+   ]
+  ],
+  "493": [
+   [
+    "L’homme est occupé aujourd’hui.",
+    [
+     "l’homme est",
+     "occupé",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La femme était occupée par son travail.",
+    [
+     "était",
+     "la femme",
+     "occupée",
+     "par son travail"
+    ]
+   ],
+   [
+    "Cette place est occupée.",
+    [
+     "cette",
+     "place est",
+     "occupée"
+    ]
+   ]
+  ],
+  "494": [
+   [
+    "Le gobelet est vide.",
+    [
+     "le gobelet est",
+     "vide"
+    ]
+   ],
+   [
+    "La maison était vide.",
+    [
+     "était",
+     "la maison",
+     "vide"
+    ]
+   ],
+   [
+    "L’homme est libre aujourd’hui.",
+    [
+     "l’homme est",
+     "libre",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "495": [
+   [
+    "La montagne est très haute.",
+    [
+     "la montagne",
+     "haute",
+     "très"
+    ]
+   ],
+   [
+    "L’homme a construit une haute tour.",
+    [
+     "a construit",
+     "l’homme",
+     "une tour",
+     "haute"
+    ]
+   ],
+   [
+    "Sa voix est forte.",
+    [
+     "sa voix",
+     "forte"
+    ]
+   ]
+  ],
+  "496": [
+   [
+    "Cette montagne est basse.",
+    [
+     "cette",
+     "montagne",
+     "basse"
+    ]
+   ],
+   [
+    "Le plafond était bas.",
+    [
+     "était",
+     "le plafond",
+     "bas"
+    ]
+   ],
+   [
+    "La voix est basse.",
+    [
+     "la voix",
+     "basse"
+    ]
+   ]
+  ],
+  "497": [
+   [
+    "Le gobelet est plein d’eau.",
+    [
+     "le gobelet",
+     "plein",
+     "d’eau"
+    ]
+   ],
+   [
+    "La maison était pleine de gens.",
+    [
+     "était",
+     "la maison",
+     "pleine",
+     "de gens"
+    ]
+   ],
+   [
+    "Le marché est plein de monde.",
+    [
+     "le marché",
+     "plein",
+     "de gens"
+    ]
+   ]
+  ],
+  "498": [
+   [
+    "Il a une maison privée.",
+    [
+     "il a",
+     "une maison",
+     "privée"
+    ]
+   ],
+   [
+    "C’est un repas spécial pour les enfants.",
+    [
+     "c’est",
+     "un repas",
+     "spécial",
+     "pour les enfants"
+    ]
+   ],
+   [
+    "Chaque personne a sa propre opinion.",
+    [
+     "chaque",
+     "personne a",
+     "une opinion",
+     "propre"
+    ]
+   ]
+  ],
+  "499": [
+   [
+    "C’est un chemin public.",
+    [
+     "c’est",
+     "un chemin",
+     "public"
+    ]
+   ],
+   [
+    "Le chef a parlé dans une réunion publique.",
+    [
+     "a parlé",
+     "le chef",
+     "dans",
+     "une réunion",
+     "publique"
+    ]
+   ],
+   [
+    "C’est une opinion générale.",
+    [
+     "c’est",
+     "une opinion",
+     "générale"
+    ]
+   ]
+  ],
+  "500": [
+   [
+    "La mer est calme aujourd’hui.",
+    [
+     "la mer",
+     "calme",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La maison était silencieuse.",
+    [
+     "était",
+     "la maison",
+     "silencieuse"
+    ]
+   ],
+   [
+    "La nuit est calme.",
+    [
+     "la nuit",
+     "calme"
+    ]
+   ]
+  ]
+ }
+}

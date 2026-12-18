@@ -1993,5 +1993,213 @@
 {
 "id": 450,
 "translation": "la saison"
+},
+{
+"id": 451,
+"translation": "l’été"
+},
+{
+"id": 452,
+"translation": "l’hiver"
+},
+{
+"id": 453,
+"translation": "le printemps"
+},
+{
+"id": 454,
+"translation": "l’automne"
+},
+{
+"id": 455,
+"translation": "le croissant de lune"
+},
+{
+"id": 456,
+"translation": "la forêt"
+},
+{
+"id": 457,
+"translation": "le rocher"
+},
+{
+"id": 458,
+"translation": "l’aube"
+},
+{
+"id": 459,
+"translation": "midi"
+},
+{
+"id": 460,
+"translation": "le soir"
+},
+{
+"id": 461,
+"translation": "la lumière"
+},
+{
+"id": 462,
+"translation": "l’ombre"
+},
+{
+"id": 463,
+"translation": "rouge"
+},
+{
+"id": 464,
+"translation": "bleu"
+},
+{
+"id": 465,
+"translation": "jaune"
+},
+{
+"id": 466,
+"translation": "vert"
+},
+{
+"id": 467,
+"translation": "noir"
+},
+{
+"id": 468,
+"translation": "blanc"
+},
+{
+"id": 469,
+"translation": "sec"
+},
+{
+"id": 470,
+"translation": "lourd"
+},
+{
+"id": 471,
+"translation": "choisir",
+"masdar_translation": "le choix"
+},
+{
+"id": 472,
+"translation": "écouter",
+"masdar_translation": "l’écoute"
+},
+{
+"id": 473,
+"translation": "réparer",
+"masdar_translation": "la réparation"
+},
+{
+"id": 474,
+"translation": "dessiner",
+"masdar_translation": "le dessin"
+},
+{
+"id": 475,
+"translation": "s’excuser",
+"masdar_translation": "l’excuse"
+},
+{
+"id": 476,
+"translation": "accueillir",
+"masdar_translation": "l’accueil"
+},
+{
+"id": 477,
+"translation": "démolir",
+"masdar_translation": "la démolition"
+},
+{
+"id": 478,
+"translation": "sculpter / tailler",
+"masdar_translation": "la sculpture"
+},
+{
+"id": 479,
+"translation": "le grand-père"
+},
+{
+"id": 480,
+"translation": "la grand-mère"
+},
+{
+"id": 481,
+"translation": "le petit-fils / la petite-fille"
+},
+{
+"id": 482,
+"translation": "la sœur"
+},
+{
+"id": 483,
+"translation": "l’oncle paternel"
+},
+{
+"id": 484,
+"translation": "l’oncle maternel"
+},
+{
+"id": 485,
+"translation": "l’épouse"
+},
+{
+"id": 486,
+"translation": "la poitrine"
+},
+{
+"id": 487,
+"translation": "la jambe / le pied"
+},
+{
+"id": 488,
+"translation": "le chef"
+},
+{
+"id": 489,
+"translation": "l’ouvrier"
+},
+{
+"id": 490,
+"translation": "l’agriculteur"
+},
+{
+"id": 491,
+"translation": "la queue"
+},
+{
+"id": 492,
+"translation": "l’encre"
+},
+{
+"id": 493,
+"translation": "occupé"
+},
+{
+"id": 494,
+"translation": "vide / libre"
+},
+{
+"id": 495,
+"translation": "haut"
+},
+{
+"id": 496,
+"translation": "bas"
+},
+{
+"id": 497,
+"translation": "plein"
+},
+{
+"id": 498,
+"translation": "spécial / privé"
+},
+{
+"id": 499,
+"translation": "général / public"
+},
+{
+"id": 500,
+"translation": "calme / tranquille"
 }
 ]
