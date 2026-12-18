@@ -1,1 +1,2002 @@
-[]
+[
+{
+"word_id": 1,
+"translation": "L’homme a écrit une lettre."
+},
+{
+"word_id": 2,
+"translation": "L’homme a lu le livre."
+},
+{
+"word_id": 3,
+"translation": "L’homme a dit : Bonjour."
+},
+{
+"word_id": 4,
+"translation": "L’homme est allé à la maison."
+},
+{
+"word_id": 5,
+"translation": "Son ami est venu plein de joie."
+},
+{
+"word_id": 6,
+"translation": "L’homme a appris la nouvelle."
+},
+{
+"word_id": 7,
+"translation": "L’homme a fait un travail."
+},
+{
+"word_id": 8,
+"translation": "L’homme a vu un beau livre."
+},
+{
+"word_id": 9,
+"translation": "L’homme a entendu un bruit."
+},
+{
+"word_id": 10,
+"translation": "L’homme a mangé le repas."
+},
+{
+"word_id": 11,
+"translation": "L’homme a bu de l’eau fraîche."
+},
+{
+"word_id": 12,
+"translation": "Allah a créé les cieux et la terre."
+},
+{
+"word_id": 13,
+"translation": "L’homme a adoré Allah seul."
+},
+{
+"word_id": 14,
+"translation": "L’homme a cru en Allah et en Son messager."
+},
+{
+"word_id": 15,
+"translation": "Après la bonne direction, l’homme a renié le bienfait d’Allah."
+},
+{
+"word_id": 16,
+"translation": "Allah a fait miséricorde à Ses serviteurs croyants."
+},
+{
+"word_id": 17,
+"translation": "Allah a pardonné son péché à l’homme."
+},
+{
+"word_id": 18,
+"translation": "Allah a guidé l’homme sur le droit chemin."
+},
+{
+"word_id": 19,
+"translation": "L’homme s’est égaré loin du chemin droit."
+},
+{
+"word_id": 20,
+"translation": "La miséricorde est descendue du ciel."
+},
+{
+"word_id": 21,
+"translation": "L’homme est monté sur le toit."
+},
+{
+"word_id": 22,
+"translation": "L’homme est entré au marché."
+},
+{
+"word_id": 23,
+"translation": "L’homme est sorti de la pièce."
+},
+{
+"word_id": 24,
+"translation": "L’homme s’est assis avec son ami."
+},
+{
+"word_id": 25,
+"translation": "L’homme s’est levé à l’heure de la prière."
+},
+{
+"word_id": 26,
+"translation": "L’homme est allé au marché."
+},
+{
+"word_id": 27,
+"translation": "L’homme a trouvé son ami au marché."
+},
+{
+"word_id": 28,
+"translation": "L’homme a demandé de l’aide."
+},
+{
+"word_id": 29,
+"translation": "L’homme a posé une question à son ami."
+},
+{
+"word_id": 30,
+"translation": "Son ami a répondu plein de joie."
+},
+{
+"word_id": 31,
+"translation": "L’homme a compris la sagesse du jour."
+},
+{
+"word_id": 32,
+"translation": "L’homme a supposé du bien."
+},
+{
+"word_id": 33,
+"translation": "L’homme a pensé qu’il s’était trompé."
+},
+{
+"word_id": 34,
+"translation": "L’homme a voulu remercier son Seigneur."
+},
+{
+"word_id": 35,
+"translation": "L’homme a pu exécuter le travail."
+},
+{
+"word_id": 36,
+"translation": "L’homme aimait beaucoup sa mère."
+},
+{
+"word_id": 37,
+"translation": "L’homme détestait le mensonge."
+},
+{
+"word_id": 38,
+"translation": "L’homme a craint la pauvreté."
+},
+{
+"word_id": 39,
+"translation": "L’homme s’est senti en sécurité dans sa maison."
+},
+{
+"word_id": 40,
+"translation": "L’homme a été patient face à l’épreuve."
+},
+{
+"word_id": 41,
+"translation": "L’homme a remercié son Seigneur pour tout bien."
+},
+{
+"word_id": 42,
+"translation": "L’homme a travaillé avec application dans son champ."
+},
+{
+"word_id": 43,
+"translation": "L’homme a construit une maison pour sa famille."
+},
+{
+"word_id": 44,
+"translation": "L’injuste a péri à cause de son injustice."
+},
+{
+"word_id": 45,
+"translation": "L’homme a vécu de longues années en paix."
+},
+{
+"word_id": 46,
+"translation": "L’homme est mort après une vie bénie."
+},
+{
+"word_id": 47,
+"translation": "La femme a donné naissance à un beau garçon."
+},
+{
+"word_id": 48,
+"translation": "L’homme a secouru son ami dans l’épreuve."
+},
+{
+"word_id": 49,
+"translation": "L’homme a jugé entre les gens avec vérité."
+},
+{
+"word_id": 50,
+"translation": "L’homme a été juste dans son jugement entre les gens."
+},
+{
+"word_id": 51,
+"translation": "L’homme a mentionné le nom de son ami."
+},
+{
+"word_id": 52,
+"translation": "L’homme a regardé le marché."
+},
+{
+"word_id": 53,
+"translation": "L’homme a ouvert la porte."
+},
+{
+"word_id": 54,
+"translation": "L’homme a fermé la porte."
+},
+{
+"word_id": 55,
+"translation": "Le garçon a cassé le verre."
+},
+{
+"word_id": 56,
+"translation": "L’homme a porté le sac."
+},
+{
+"word_id": 57,
+"translation": "L’homme a jeté le verre brisé."
+},
+{
+"word_id": 58,
+"translation": "L’homme a pris la clé."
+},
+{
+"word_id": 59,
+"translation": "L’homme a donné de la nourriture au pauvre."
+},
+{
+"word_id": 60,
+"translation": "L’homme a vendu sa marchandise."
+},
+{
+"word_id": 61,
+"translation": "L’homme a acheté du pain au marché."
+},
+{
+"word_id": 62,
+"translation": "Un voleur a frappé l’homme."
+},
+{
+"word_id": 63,
+"translation": "Le chasseur a tué le loup."
+},
+{
+"word_id": 64,
+"translation": "L’homme a gardé sa marchandise."
+},
+{
+"word_id": 65,
+"translation": "L’homme a oublié son argent."
+},
+{
+"word_id": 66,
+"translation": "L’homme a caché sa peur."
+},
+{
+"word_id": 67,
+"translation": "L’homme a mis son vêtement."
+},
+{
+"word_id": 68,
+"translation": "Le soir, l’homme a dormi."
+},
+{
+"word_id": 69,
+"translation": "L’homme s’est réveillé tôt."
+},
+{
+"word_id": 70,
+"translation": "L’homme a ri aux éclats."
+},
+{
+"word_id": 71,
+"translation": "Le garçon a pleuré parce qu’il avait perdu."
+},
+{
+"word_id": 72,
+"translation": "Le garçon a joué avec ses amis."
+},
+{
+"word_id": 73,
+"translation": "L’homme a enseigné aux élèves."
+},
+{
+"word_id": 74,
+"translation": "L’homme est retourné chez lui."
+},
+{
+"word_id": 75,
+"translation": "L’homme a quitté sa maison le matin."
+},
+{
+"word_id": 76,
+"translation": "L’homme a commencé son nouveau travail."
+},
+{
+"word_id": 77,
+"translation": "La journée s’est terminée dans la joie."
+},
+{
+"word_id": 78,
+"translation": "Son ami a gagné le prix."
+},
+{
+"word_id": 79,
+"translation": "L’homme a perdu la compétition."
+},
+{
+"word_id": 80,
+"translation": "L’homme a rencontré son ami au marché."
+},
+{
+"word_id": 81,
+"translation": "L’agriculteur connaissait bien sa terre."
+},
+{
+"word_id": 82,
+"translation": "L’agriculteur avait besoin d’eau."
+},
+{
+"word_id": 83,
+"translation": "L’agriculteur possédait un vaste champ."
+},
+{
+"word_id": 84,
+"translation": "L’agriculteur s’est mis en colère à cause de la sécheresse."
+},
+{
+"word_id": 85,
+"translation": "L’agriculteur a été satisfait quand la pluie est venue."
+},
+{
+"word_id": 86,
+"translation": "L’agriculteur s’est donné de la peine dans son travail."
+},
+{
+"word_id": 87,
+"translation": "L’agriculteur a fait du pain avec le blé."
+},
+{
+"word_id": 88,
+"translation": "L’agriculteur a semé les graines."
+},
+{
+"word_id": 89,
+"translation": "L’agriculteur a récolté le blé."
+},
+{
+"word_id": 90,
+"translation": "L’agriculteur a cuisiné un repas pour sa famille."
+},
+{
+"word_id": 91,
+"translation": "L’homme a lavé sa voiture."
+},
+{
+"word_id": 92,
+"translation": "L’homme est resté un an dans la ville."
+},
+{
+"word_id": 93,
+"translation": "L’homme a voyagé en Égypte."
+},
+{
+"word_id": 94,
+"translation": "L’homme a espéré la miséricorde d’Allah."
+},
+{
+"word_id": 95,
+"translation": "L’oiseau a volé vers le ciel."
+},
+{
+"word_id": 96,
+"translation": "Le garçon a nagé dans le fleuve."
+},
+{
+"word_id": 97,
+"translation": "L’eau a coulé dans le fleuve."
+},
+{
+"word_id": 98,
+"translation": "L’homme a brûlé les papiers."
+},
+{
+"word_id": 99,
+"translation": "L’homme a coupé la corde."
+},
+{
+"word_id": 100,
+"translation": "L’état de l’homme s’est amélioré après le voyage."
+},
+{
+"word_id": 101,
+"translation": "Un homme est entré dans la maison."
+},
+{
+"word_id": 102,
+"translation": "Une femme est entrée à l’école."
+},
+{
+"word_id": 103,
+"translation": "L’homme a acheté une petite maison."
+},
+{
+"word_id": 104,
+"translation": "Le garçon a bu de l’eau froide."
+},
+{
+"word_id": 105,
+"translation": "Un nouveau jour est arrivé."
+},
+{
+"word_id": 106,
+"translation": "Le cœur de l’homme est bon."
+},
+{
+"word_id": 107,
+"translation": "L’œil du garçon est bleu."
+},
+{
+"word_id": 108,
+"translation": "Le garçon a nagé dans la mer."
+},
+{
+"word_id": 109,
+"translation": "La neige est tombée sur la montagne."
+},
+{
+"word_id": 110,
+"translation": "Le soleil s’est levé le matin."
+},
+{
+"word_id": 111,
+"translation": "La lune s’est levée la nuit."
+},
+{
+"word_id": 112,
+"translation": "La nuit est venue après le jour."
+},
+{
+"word_id": 113,
+"translation": "L’homme a travaillé toute la journée."
+},
+{
+"word_id": 114,
+"translation": "Nous avons voyagé vers une grande ville."
+},
+{
+"word_id": 115,
+"translation": "L’homme a marché sur le chemin."
+},
+{
+"word_id": 116,
+"translation": "La femme a fermé la porte avec force."
+},
+{
+"word_id": 117,
+"translation": "Le Seigneur est miséricordieux envers Ses serviteurs."
+},
+{
+"word_id": 118,
+"translation": "L’homme a écrit un mot sur la feuille."
+},
+{
+"word_id": 119,
+"translation": "Nous avons distingué la vérité du faux."
+},
+{
+"word_id": 120,
+"translation": "Le feu s’est allumé dans la forêt."
+},
+{
+"word_id": 121,
+"translation": "L’homme possédait beaucoup d’argent."
+},
+{
+"word_id": 122,
+"translation": "Nous n’avons pas le temps."
+},
+{
+"word_id": 123,
+"translation": "L’étudiante a porté un livre lourd."
+},
+{
+"word_id": 124,
+"translation": "Le roi était juste."
+},
+{
+"word_id": 125,
+"translation": "Le savant a diffusé le savoir."
+},
+{
+"word_id": 126,
+"translation": "Le père a empêché son fils de jouer."
+},
+{
+"word_id": 127,
+"translation": "Le roi a ordonné aux soldats de partir en voyage."
+},
+{
+"word_id": 128,
+"translation": "L’homme a promis son aide à son ami."
+},
+{
+"word_id": 129,
+"translation": "L’homme a supplié Allah de le guérir."
+},
+{
+"word_id": 130,
+"translation": "L’homme a témoigné de la vérité."
+},
+{
+"word_id": 131,
+"translation": "Le garçon a menti à son père."
+},
+{
+"word_id": 132,
+"translation": "L’homme a été véridique dans sa promesse."
+},
+{
+"word_id": 133,
+"translation": "Le soldat a gardé la porte."
+},
+{
+"word_id": 134,
+"translation": "L’homme a rassemblé les livres."
+},
+{
+"word_id": 135,
+"translation": "L’homme a distingué le juste du faux."
+},
+{
+"word_id": 136,
+"translation": "L’éclair a brillé dans le ciel."
+},
+{
+"word_id": 137,
+"translation": "Allah a créé la terre."
+},
+{
+"word_id": 138,
+"translation": "L’homme se connaissait lui-même."
+},
+{
+"word_id": 139,
+"translation": "L’homme a porté le livre à la main."
+},
+{
+"word_id": 140,
+"translation": "L’homme s’est lavé le visage."
+},
+{
+"word_id": 141,
+"translation": "L’homme a levé la tête."
+},
+{
+"word_id": 142,
+"translation": "Le croyant est entré au paradis."
+},
+{
+"word_id": 143,
+"translation": "Cette religion est simple."
+},
+{
+"word_id": 144,
+"translation": "L’homme a voyagé un mois entier."
+},
+{
+"word_id": 145,
+"translation": "Un an s’est écoulé depuis notre voyage."
+},
+{
+"word_id": 146,
+"translation": "Nous avons bu de l’eau froide."
+},
+{
+"word_id": 147,
+"translation": "L’homme était assis dans la maison."
+},
+{
+"word_id": 148,
+"translation": "Nous avons posé le livre sur la table."
+},
+{
+"word_id": 149,
+"translation": "La femme a regardé la lune."
+},
+{
+"word_id": 150,
+"translation": "L’homme a parlé de son voyage."
+},
+{
+"word_id": 151,
+"translation": "Le garçon a joué avec ses amis."
+},
+{
+"word_id": 152,
+"translation": "L’homme est revenu après le voyage."
+},
+{
+"word_id": 153,
+"translation": "L’homme s’est réveillé avant l’aube."
+},
+{
+"word_id": 154,
+"translation": "Nous nous sommes assis au bord du fleuve."
+},
+{
+"word_id": 155,
+"translation": "L’homme s’est assis entre ses deux fils."
+},
+{
+"word_id": 156,
+"translation": "Nous avons attendu jusqu’au matin."
+},
+{
+"word_id": 157,
+"translation": "Quand la nuit venait, nous dormions."
+},
+{
+"word_id": 158,
+"translation": "Le soleil s’est levé derrière la montagne."
+},
+{
+"word_id": 159,
+"translation": "Le soleil s’est couché derrière la mer."
+},
+{
+"word_id": 160,
+"translation": "L’homme est arrivé dans la ville."
+},
+{
+"word_id": 161,
+"translation": "L’homme a posé la clé sur la table."
+},
+{
+"word_id": 162,
+"translation": "L’homme a soulevé la pierre."
+},
+{
+"word_id": 163,
+"translation": "L’homme a baissé la voix."
+},
+{
+"word_id": 164,
+"translation": "L’homme a nettoyé la maison."
+},
+{
+"word_id": 165,
+"translation": "L’homme a réfléchi au problème."
+},
+{
+"word_id": 166,
+"translation": "L’homme a indiqué la porte."
+},
+{
+"word_id": 167,
+"translation": "L’homme a rendu visite à son ami."
+},
+{
+"word_id": 168,
+"translation": "L’homme a défendu sa famille."
+},
+{
+"word_id": 169,
+"translation": "Les hommes se sont réunis sur la place."
+},
+{
+"word_id": 170,
+"translation": "Cet homme a un seul fils."
+},
+{
+"word_id": 171,
+"translation": "L’enfant a pleuré pendant la nuit."
+},
+{
+"word_id": 172,
+"translation": "L’homme a rendu visite à son vieil ami."
+},
+{
+"word_id": 173,
+"translation": "L’étudiant a étudié à la bibliothèque."
+},
+{
+"word_id": 174,
+"translation": "La mère a cuisiné le repas."
+},
+{
+"word_id": 175,
+"translation": "Le père a travaillé au marché."
+},
+{
+"word_id": 176,
+"translation": "L’homme a aidé son frère."
+},
+{
+"word_id": 177,
+"translation": "L’arbre a poussé vite."
+},
+{
+"word_id": 178,
+"translation": "Les enfants ont joué dans le jardin."
+},
+{
+"word_id": 179,
+"translation": "Le gouvernement a construit une nouvelle école."
+},
+{
+"word_id": 180,
+"translation": "La femme a vendu les légumes au marché."
+},
+{
+"word_id": 181,
+"translation": "Les moutons ont bu au fleuve."
+},
+{
+"word_id": 182,
+"translation": "C’est une grande maison."
+},
+{
+"word_id": 183,
+"translation": "C’est une petite maison."
+},
+{
+"word_id": 184,
+"translation": "C’est un beau paysage."
+},
+{
+"word_id": 185,
+"translation": "C’est un homme de grande taille."
+},
+{
+"word_id": 186,
+"translation": "L’homme a acheté une nouvelle maison."
+},
+{
+"word_id": 187,
+"translation": "C’est une vieille maison."
+},
+{
+"word_id": 188,
+"translation": "Il a beaucoup d’argent."
+},
+{
+"word_id": 189,
+"translation": "C’est une bonne nourriture."
+},
+{
+"word_id": 190,
+"translation": "Il fait chaud aujourd’hui."
+},
+{
+"word_id": 191,
+"translation": "Il fait froid en hiver."
+},
+{
+"word_id": 192,
+"translation": "Vas-tu bien ?"
+},
+{
+"word_id": 193,
+"translation": "Comment vas-tu ?"
+},
+{
+"word_id": 194,
+"translation": "Où est ta maison ?"
+},
+{
+"word_id": 195,
+"translation": "Quand reviens-tu ?"
+},
+{
+"word_id": 196,
+"translation": "Pourquoi as-tu pleuré ?"
+},
+{
+"word_id": 197,
+"translation": "Qui est cet homme ?"
+},
+{
+"word_id": 198,
+"translation": "Qu’as-tu fait aujourd’hui ?"
+},
+{
+"word_id": 199,
+"translation": "Chaque homme a une opinion."
+},
+{
+"word_id": 200,
+"translation": "Je ne connais pas la réponse."
+},
+{
+"word_id": 201,
+"translation": "L’homme était médecin."
+},
+{
+"word_id": 202,
+"translation": "Allah a fait de la nuit un lieu de repos."
+},
+{
+"word_id": 203,
+"translation": "La lune est apparue dans la nuit."
+},
+{
+"word_id": 204,
+"translation": "L’homme se tenait à la porte."
+},
+{
+"word_id": 205,
+"translation": "Le garçon a devancé ses amis."
+},
+{
+"word_id": 206,
+"translation": "L’homme a échappé au danger."
+},
+{
+"word_id": 207,
+"translation": "L’homme a fui la guerre."
+},
+{
+"word_id": 208,
+"translation": "L’homme a habité dans la ville."
+},
+{
+"word_id": 209,
+"translation": "L’homme est passé devant la maison."
+},
+{
+"word_id": 210,
+"translation": "Cette vie est courte."
+},
+{
+"word_id": 211,
+"translation": "Nous avons vu une lumière dans l’obscurité."
+},
+{
+"word_id": 212,
+"translation": "L’homme a fait le bien."
+},
+{
+"word_id": 213,
+"translation": "L’homme a un esprit fort."
+},
+{
+"word_id": 214,
+"translation": "L’être humain a une âme et un corps."
+},
+{
+"word_id": 215,
+"translation": "Cette langue est l’arabe."
+},
+{
+"word_id": 216,
+"translation": "Le sang a coulé de la blessure."
+},
+{
+"word_id": 217,
+"translation": "Le garçon a lancé une pierre."
+},
+{
+"word_id": 218,
+"translation": "Le vent a soufflé fort."
+},
+{
+"word_id": 219,
+"translation": "La pluie est tombée sur la ville."
+},
+{
+"word_id": 220,
+"translation": "Nous avons vu une étoile dans le ciel."
+},
+{
+"word_id": 221,
+"translation": "L’homme a mangé un repas délicieux."
+},
+{
+"word_id": 222,
+"translation": "C’est un grand homme."
+},
+{
+"word_id": 223,
+"translation": "Cet homme est fort."
+},
+{
+"word_id": 224,
+"translation": "Ce garçon est faible."
+},
+{
+"word_id": 225,
+"translation": "Cet homme est riche."
+},
+{
+"word_id": 226,
+"translation": "Cet homme est pauvre."
+},
+{
+"word_id": 227,
+"translation": "Cette leçon est facile."
+},
+{
+"word_id": 228,
+"translation": "Cette maison est loin."
+},
+{
+"word_id": 229,
+"translation": "Notre maison est proche de l’école."
+},
+{
+"word_id": 230,
+"translation": "L’homme a dit : Oui."
+},
+{
+"word_id": 231,
+"translation": "Il incombait à l’homme de travailler."
+},
+{
+"word_id": 232,
+"translation": "Une grande chose s’est produite."
+},
+{
+"word_id": 233,
+"translation": "L’homme est resté dans la maison."
+},
+{
+"word_id": 234,
+"translation": "Le garçon a suivi son père."
+},
+{
+"word_id": 235,
+"translation": "Le roi a envoyé un messager."
+},
+{
+"word_id": 236,
+"translation": "L’homme a appelé son ami."
+},
+{
+"word_id": 237,
+"translation": "L’eau du fleuve a augmenté."
+},
+{
+"word_id": 238,
+"translation": "Le médecin a découvert la maladie."
+},
+{
+"word_id": 239,
+"translation": "Cet homme est un ennemi pour nous."
+},
+{
+"word_id": 240,
+"translation": "Nous avons entendu une voix de loin."
+},
+{
+"word_id": 241,
+"translation": "Le messager était véridique."
+},
+{
+"word_id": 242,
+"translation": "La guerre a commencé cette année-là."
+},
+{
+"word_id": 243,
+"translation": "Le roi a voulu la paix, pas la guerre."
+},
+{
+"word_id": 244,
+"translation": "Nous avons mangé de la viande et du pain."
+},
+{
+"word_id": 245,
+"translation": "L’enfant a mangé le pain."
+},
+{
+"word_id": 246,
+"translation": "Ce miel est doux."
+},
+{
+"word_id": 247,
+"translation": "La femme a acheté de l’or."
+},
+{
+"word_id": 248,
+"translation": "Nous avons vu un bel oiseau."
+},
+{
+"word_id": 249,
+"translation": "Cette réponse est correcte."
+},
+{
+"word_id": 250,
+"translation": "Le garçon est heureux de son cadeau."
+},
+{
+"word_id": 251,
+"translation": "L’homme était triste pour son ami."
+},
+{
+"word_id": 252,
+"translation": "Cet homme est ignorant de la vérité."
+},
+{
+"word_id": 253,
+"translation": "L’homme raisonnable est patient."
+},
+{
+"word_id": 254,
+"translation": "Cet aliment est licite."
+},
+{
+"word_id": 255,
+"translation": "Consommer l’usure est interdit."
+},
+{
+"word_id": 256,
+"translation": "L’homme croyant supporte patiemment l’épreuve."
+},
+{
+"word_id": 257,
+"translation": "Veux-tu de l’eau ou du miel ?"
+},
+{
+"word_id": 258,
+"translation": "Il est entré dans la maison, puis il s’est assis."
+},
+{
+"word_id": 259,
+"translation": "Il est allé au marché, mais n’a rien trouvé."
+},
+{
+"word_id": 260,
+"translation": "J’ai déjà compris la leçon."
+},
+{
+"word_id": 261,
+"translation": "Allah lui a accordé un fils."
+},
+{
+"word_id": 262,
+"translation": "L’homme s’est dirigé vers la ville."
+},
+{
+"word_id": 263,
+"translation": "Le professeur a expliqué la leçon."
+},
+{
+"word_id": 264,
+"translation": "L’homme a volé de l’argent."
+},
+{
+"word_id": 265,
+"translation": "L’homme a trahi son ami."
+},
+{
+"word_id": 266,
+"translation": "L’homme a émigré vers une autre ville."
+},
+{
+"word_id": 267,
+"translation": "Le garçon s’est réjoui de son cadeau."
+},
+{
+"word_id": 268,
+"translation": "L’homme s’est reposé après le travail."
+},
+{
+"word_id": 269,
+"translation": "Le soldat portait une épée."
+},
+{
+"word_id": 270,
+"translation": "L’armée du roi était immense."
+},
+{
+"word_id": 271,
+"translation": "La justice est le fondement du pouvoir."
+},
+{
+"word_id": 272,
+"translation": "L’injustice est interdite."
+},
+{
+"word_id": 273,
+"translation": "Il a parlé avec sincérité."
+},
+{
+"word_id": 274,
+"translation": "Le mensonge est interdit."
+},
+{
+"word_id": 275,
+"translation": "La miséricorde d’Allah est vaste."
+},
+{
+"word_id": 276,
+"translation": "La patience est la clé du soulagement."
+},
+{
+"word_id": 277,
+"translation": "Le remerciement revient à Allah."
+},
+{
+"word_id": 278,
+"translation": "La foi est dans le cœur."
+},
+{
+"word_id": 279,
+"translation": "Aucune crainte ne sera sur eux."
+},
+{
+"word_id": 280,
+"translation": "L’amour est dans le cœur."
+},
+{
+"word_id": 281,
+"translation": "Le vieil homme s’est assis devant la maison."
+},
+{
+"word_id": 282,
+"translation": "Une grande récompense l’attend."
+},
+{
+"word_id": 283,
+"translation": "L’eau est pure."
+},
+{
+"word_id": 284,
+"translation": "Cet homme est noble."
+},
+{
+"word_id": 285,
+"translation": "Le soldat est courageux."
+},
+{
+"word_id": 286,
+"translation": "Cet homme n’est pas lâche."
+},
+{
+"word_id": 287,
+"translation": "Cet homme est généreux."
+},
+{
+"word_id": 288,
+"translation": "Cet homme est avare."
+},
+{
+"word_id": 289,
+"translation": "Il a vécu humilié après la défaite."
+},
+{
+"word_id": 290,
+"translation": "Cette maison est propre."
+},
+{
+"word_id": 291,
+"translation": "L’homme a perdu son argent."
+},
+{
+"word_id": 292,
+"translation": "L’étudiant a obtenu le livre."
+},
+{
+"word_id": 293,
+"translation": "L’homme a cherché du travail."
+},
+{
+"word_id": 294,
+"translation": "L’homme a changé d’avis."
+},
+{
+"word_id": 295,
+"translation": "L’homme est retourné chez lui."
+},
+{
+"word_id": 296,
+"translation": "L’homme a rendu le livre à son propriétaire."
+},
+{
+"word_id": 297,
+"translation": "Le cheikh a enseigné aux étudiants."
+},
+{
+"word_id": 298,
+"translation": "Le professeur a remarqué l’erreur de l’étudiant."
+},
+{
+"word_id": 299,
+"translation": "L’homme a pris la clé de la maison."
+},
+{
+"word_id": 300,
+"translation": "Le garçon est entré dans la pièce."
+},
+{
+"word_id": 301,
+"translation": "Le garçon a ouvert la fenêtre."
+},
+{
+"word_id": 302,
+"translation": "L’homme a construit un mur."
+},
+{
+"word_id": 303,
+"translation": "La femme s’est assise sur la chaise."
+},
+{
+"word_id": 304,
+"translation": "L’enfant a dormi sur le lit."
+},
+{
+"word_id": 305,
+"translation": "L’homme a allumé la lampe."
+},
+{
+"word_id": 306,
+"translation": "L’homme a attaché la corde."
+},
+{
+"word_id": 307,
+"translation": "La femme a cousu avec l’aiguille."
+},
+{
+"word_id": 308,
+"translation": "La femme s’est regardée dans le miroir."
+},
+{
+"word_id": 309,
+"translation": "Il a regardé l’horloge."
+},
+{
+"word_id": 310,
+"translation": "L’homme a trouvé une bonne occasion."
+},
+{
+"word_id": 311,
+"translation": "Nous avons résolu le problème."
+},
+{
+"word_id": 312,
+"translation": "Nous avons trouvé une solution au problème."
+},
+{
+"word_id": 313,
+"translation": "Cette question est difficile."
+},
+{
+"word_id": 314,
+"translation": "Cette chose est possible."
+},
+{
+"word_id": 315,
+"translation": "Cette chose est importante."
+},
+{
+"word_id": 316,
+"translation": "Ce chemin est dangereux."
+},
+{
+"word_id": 317,
+"translation": "Ce pays est sûr."
+},
+{
+"word_id": 318,
+"translation": "Les gens ont des opinions différentes."
+},
+{
+"word_id": 319,
+"translation": "Cette situation est semblable à la première."
+},
+{
+"word_id": 320,
+"translation": "La réponse est claire."
+},
+{
+"word_id": 321,
+"translation": "L’homme s’est hâté sur le chemin."
+},
+{
+"word_id": 322,
+"translation": "L’homme était lent dans son travail."
+},
+{
+"word_id": 323,
+"translation": "Le soir approchait."
+},
+{
+"word_id": 324,
+"translation": "Le roi a envoyé un messager au peuple."
+},
+{
+"word_id": 325,
+"translation": "L’homme a atteint la ville."
+},
+{
+"word_id": 326,
+"translation": "L’homme a scellé la lettre."
+},
+{
+"word_id": 327,
+"translation": "Le garçon est tombé par terre."
+},
+{
+"word_id": 328,
+"translation": "L’homme a attaché le cheval."
+},
+{
+"word_id": 329,
+"translation": "Les nuages ont couvert le ciel."
+},
+{
+"word_id": 330,
+"translation": "Nous avons vu l’éclair dans le ciel."
+},
+{
+"word_id": 331,
+"translation": "Le tonnerre était fort."
+},
+{
+"word_id": 332,
+"translation": "La neige a couvert la montagne."
+},
+{
+"word_id": 333,
+"translation": "Nous avons voyagé vers une île lointaine."
+},
+{
+"word_id": 334,
+"translation": "L’homme a creusé un puits."
+},
+{
+"word_id": 335,
+"translation": "L’homme a traversé le pont."
+},
+{
+"word_id": 336,
+"translation": "L’os de sa jambe s’est brisé."
+},
+{
+"word_id": 337,
+"translation": "Ses cheveux sont longs."
+},
+{
+"word_id": 338,
+"translation": "La mère a coupé les ongles de son enfant."
+},
+{
+"word_id": 339,
+"translation": "Le chasseur a brisé l’aile de l’oiseau."
+},
+{
+"word_id": 340,
+"translation": "La poussière a couvert le chemin."
+},
+{
+"word_id": 341,
+"translation": "Nous avons marché sur le sable."
+},
+{
+"word_id": 342,
+"translation": "L’homme est entré dans la grotte."
+},
+{
+"word_id": 343,
+"translation": "Ce chemin est large."
+},
+{
+"word_id": 344,
+"translation": "Le fleuve était profond."
+},
+{
+"word_id": 345,
+"translation": "Cette pierre est rugueuse."
+},
+{
+"word_id": 346,
+"translation": "La maison est sombre la nuit."
+},
+{
+"word_id": 347,
+"translation": "Cet homme est petit."
+},
+{
+"word_id": 348,
+"translation": "Ce pain est sec."
+},
+{
+"word_id": 349,
+"translation": "Cet aliment est moelleux."
+},
+{
+"word_id": 350,
+"translation": "Nous avons peu d’eau."
+},
+{
+"word_id": 351,
+"translation": "L’homme a fait le pèlerinage à La Mecque."
+},
+{
+"word_id": 352,
+"translation": "L’homme a jeûné toute une journée."
+},
+{
+"word_id": 353,
+"translation": "L’homme a prié à la mosquée."
+},
+{
+"word_id": 354,
+"translation": "Les semis ont prospéré après la pluie."
+},
+{
+"word_id": 355,
+"translation": "Le pèlerin a fait le tour de la Kaaba."
+},
+{
+"word_id": 356,
+"translation": "L’homme s’est prosterné devant Allah."
+},
+{
+"word_id": 357,
+"translation": "L’homme a protégé sa maison."
+},
+{
+"word_id": 358,
+"translation": "L’homme a pris en charge les affaires du peuple."
+},
+{
+"word_id": 359,
+"translation": "Les musulmans ont construit une mosquée."
+},
+{
+"word_id": 360,
+"translation": "Le soldat portait une lance."
+},
+{
+"word_id": 361,
+"translation": "L’homme a donné la zakât sur sa fortune."
+},
+{
+"word_id": 362,
+"translation": "L’homme était un guide pour son peuple."
+},
+{
+"word_id": 363,
+"translation": "L’homme était le successeur du roi."
+},
+{
+"word_id": 364,
+"translation": "Le soldat a combattu avec courage."
+},
+{
+"word_id": 365,
+"translation": "Les soldats portaient l’arme."
+},
+{
+"word_id": 366,
+"translation": "Le roi portait la couronne."
+},
+{
+"word_id": 367,
+"translation": "Le roi était assis sur le trône."
+},
+{
+"word_id": 368,
+"translation": "Le roi a construit un palais."
+},
+{
+"word_id": 369,
+"translation": "L’homme travaillait dans le commerce."
+},
+{
+"word_id": 370,
+"translation": "La femme a acheté une bague en argent."
+},
+{
+"word_id": 371,
+"translation": "L’homme a trouvé un joyau précieux."
+},
+{
+"word_id": 372,
+"translation": "La sainteté de ce lieu est connue."
+},
+{
+"word_id": 373,
+"translation": "L’homme était indulgent envers ses enfants."
+},
+{
+"word_id": 374,
+"translation": "Allah est miséricordieux envers Ses serviteurs."
+},
+{
+"word_id": 375,
+"translation": "Allah est Pardonneur et Miséricordieux."
+},
+{
+"word_id": 376,
+"translation": "L’homme était patient face à la douleur."
+},
+{
+"word_id": 377,
+"translation": "L’homme était reconnaissant envers son Seigneur."
+},
+{
+"word_id": 378,
+"translation": "Cet homme est digne de confiance."
+},
+{
+"word_id": 379,
+"translation": "L’homme était sage."
+},
+{
+"word_id": 380,
+"translation": "Allah est omniscient en toutes choses."
+},
+{
+"word_id": 381,
+"translation": "La femme a enfilé les perles."
+},
+{
+"word_id": 382,
+"translation": "Ses cheveux sont devenus longs."
+},
+{
+"word_id": 383,
+"translation": "La pierre était trop lourde pour lui."
+},
+{
+"word_id": 384,
+"translation": "Le poids de la caisse s’est allégé."
+},
+{
+"word_id": 385,
+"translation": "Le plat est devenu sucré grâce au miel."
+},
+{
+"word_id": 386,
+"translation": "L’homme a aidé son ami."
+},
+{
+"word_id": 387,
+"translation": "Le garçon a appris à lire."
+},
+{
+"word_id": 388,
+"translation": "L’homme s’est souvenu de son vieil ami."
+},
+{
+"word_id": 389,
+"translation": "L’homme a entendu avec son oreille."
+},
+{
+"word_id": 390,
+"translation": "Son cou est long."
+},
+{
+"word_id": 391,
+"translation": "L’homme portait le sac sur son dos."
+},
+{
+"word_id": 392,
+"translation": "Une douleur dans son ventre."
+},
+{
+"word_id": 393,
+"translation": "L’homme s’est blessé le doigt."
+},
+{
+"word_id": 394,
+"translation": "L’enfant a ouvert la bouche."
+},
+{
+"word_id": 395,
+"translation": "Son nez est long."
+},
+{
+"word_id": 396,
+"translation": "La mère a embrassé la joue de son enfant."
+},
+{
+"word_id": 397,
+"translation": "Sa jambe s’est cassée."
+},
+{
+"word_id": 398,
+"translation": "Il a posé sa main sur son épaule."
+},
+{
+"word_id": 399,
+"translation": "Voici mon mari."
+},
+{
+"word_id": 400,
+"translation": "La mariée était belle."
+},
+{
+"word_id": 401,
+"translation": "Sa peau est rugueuse."
+},
+{
+"word_id": 402,
+"translation": "Sa lèvre est sèche."
+},
+{
+"word_id": 403,
+"translation": "Le garçon avait faim."
+},
+{
+"word_id": 404,
+"translation": "L’homme avait soif."
+},
+{
+"word_id": 405,
+"translation": "L’homme était malade."
+},
+{
+"word_id": 406,
+"translation": "Le soldat est rentré sain et sauf."
+},
+{
+"word_id": 407,
+"translation": "L’homme était fatigué."
+},
+{
+"word_id": 408,
+"translation": "Ce vêtement est sale."
+},
+{
+"word_id": 409,
+"translation": "Ce plat est acide."
+},
+{
+"word_id": 410,
+"translation": "Le garçon était actif."
+},
+{
+"word_id": 411,
+"translation": "L’homme a fait du profit dans le commerce."
+},
+{
+"word_id": 412,
+"translation": "L’homme a quitté la ville."
+},
+{
+"word_id": 413,
+"translation": "Le père a mis son fils en garde contre le danger."
+},
+{
+"word_id": 414,
+"translation": "L’homme a fait le vœu de jeûner."
+},
+{
+"word_id": 415,
+"translation": "La femme a voilé son visage."
+},
+{
+"word_id": 416,
+"translation": "L’étudiant a réussi dans sa leçon."
+},
+{
+"word_id": 417,
+"translation": "L’homme a échoué dans son travail."
+},
+{
+"word_id": 418,
+"translation": "Son travail est achevé."
+},
+{
+"word_id": 419,
+"translation": "L’homme a rendu visite au médecin."
+},
+{
+"word_id": 420,
+"translation": "L’homme a monté le cheval."
+},
+{
+"word_id": 421,
+"translation": "L’homme portait une chemise."
+},
+{
+"word_id": 422,
+"translation": "L’homme a bu dans le gobelet."
+},
+{
+"word_id": 423,
+"translation": "La femme a posé le repas sur la table."
+},
+{
+"word_id": 424,
+"translation": "Il a mis le repas dans l’assiette."
+},
+{
+"word_id": 425,
+"translation": "La femme a mis du sel dans le repas."
+},
+{
+"word_id": 426,
+"translation": "La femme a cuisiné à l’huile."
+},
+{
+"word_id": 427,
+"translation": "L’enfant a mangé une pomme."
+},
+{
+"word_id": 428,
+"translation": "Nous avons mangé du raisin."
+},
+{
+"word_id": 429,
+"translation": "L’homme a mangé des dattes."
+},
+{
+"word_id": 430,
+"translation": "L’ingénieur a conçu la maison."
+},
+{
+"word_id": 431,
+"translation": "La femme a mis du sucre dans l’eau."
+},
+{
+"word_id": 432,
+"translation": "Le garçon a écrit avec le stylo."
+},
+{
+"word_id": 433,
+"translation": "L’homme était rapide dans son travail."
+},
+{
+"word_id": 434,
+"translation": "Cette chemise est bon marché."
+},
+{
+"word_id": 435,
+"translation": "L’homme était aimable avec ses invités."
+},
+{
+"word_id": 436,
+"translation": "C’est une chose étonnante."
+},
+{
+"word_id": 437,
+"translation": "Un homme étranger est venu dans la ville."
+},
+{
+"word_id": 438,
+"translation": "Il est digne de confiance."
+},
+{
+"word_id": 439,
+"translation": "L’homme était célèbre dans sa ville."
+},
+{
+"word_id": 440,
+"translation": "Les étudiants étaient présents."
+},
+{
+"word_id": 441,
+"translation": "Le garçon a sauté par-dessus le mur."
+},
+{
+"word_id": 442,
+"translation": "L’enfant a rampé sur le sol."
+},
+{
+"word_id": 443,
+"translation": "L’homme a crié de douleur."
+},
+{
+"word_id": 444,
+"translation": "L’homme a chuchoté à l’oreille de son ami."
+},
+{
+"word_id": 445,
+"translation": "Les hommes ont dansé au mariage."
+},
+{
+"word_id": 446,
+"translation": "L’homme a chanté une belle chanson."
+},
+{
+"word_id": 447,
+"translation": "La femme a balayé la maison."
+},
+{
+"word_id": 448,
+"translation": "L’homme a frappé à la porte."
+},
+{
+"word_id": 449,
+"translation": "Le nuage a couvert le ciel."
+},
+{
+"word_id": 450,
+"translation": "L’été est une saison chaude."
+},
+{
+"word_id": 451,
+"translation": "L’été est chaud."
+},
+{
+"word_id": 452,
+"translation": "L’hiver est froid."
+},
+{
+"word_id": 453,
+"translation": "Le printemps est la saison des fleurs."
+},
+{
+"word_id": 454,
+"translation": "Les feuilles tombent en automne."
+},
+{
+"word_id": 455,
+"translation": "Nous avons vu le croissant dans le ciel."
+},
+{
+"word_id": 456,
+"translation": "Nous sommes allés dans la forêt."
+},
+{
+"word_id": 457,
+"translation": "L’homme était assis sur le rocher."
+},
+{
+"word_id": 458,
+"translation": "Nous nous sommes réveillés à l’aube."
+},
+{
+"word_id": 459,
+"translation": "Nous avons mangé à midi."
+},
+{
+"word_id": 460,
+"translation": "Nous avons rendu visite à notre ami le soir."
+},
+{
+"word_id": 461,
+"translation": "Nous avons vu une lumière dans l’obscurité."
+},
+{
+"word_id": 462,
+"translation": "Nous étions assis à l’ombre de l’arbre."
+},
+{
+"word_id": 463,
+"translation": "Cette chemise est rouge."
+},
+{
+"word_id": 464,
+"translation": "Le ciel est bleu."
+},
+{
+"word_id": 465,
+"translation": "Le soleil est jaune."
+},
+{
+"word_id": 466,
+"translation": "L’herbe est verte."
+},
+{
+"word_id": 467,
+"translation": "Ce chat est noir."
+},
+{
+"word_id": 468,
+"translation": "La neige est blanche."
+},
+{
+"word_id": 469,
+"translation": "Ce pain est sec."
+},
+{
+"word_id": 470,
+"translation": "Le sac était lourd."
+},
+{
+"word_id": 471,
+"translation": "L’homme a choisi le chemin court."
+},
+{
+"word_id": 472,
+"translation": "Les étudiants ont écouté le professeur."
+},
+{
+"word_id": 473,
+"translation": "L’homme a réparé la porte."
+},
+{
+"word_id": 474,
+"translation": "Le garçon a dessiné une maison."
+},
+{
+"word_id": 475,
+"translation": "L’homme s’est excusé de son retard."
+},
+{
+"word_id": 476,
+"translation": "L’homme a accueilli ses invités."
+},
+{
+"word_id": 477,
+"translation": "Les ouvriers ont démoli la vieille maison."
+},
+{
+"word_id": 478,
+"translation": "L’homme a sculpté une statue dans la pierre."
+},
+{
+"word_id": 479,
+"translation": "Le garçon a rendu visite à son grand-père."
+},
+{
+"word_id": 480,
+"translation": "La grand-mère a cuisiné un plat délicieux."
+},
+{
+"word_id": 481,
+"translation": "Le grand-père a un jeune petit-fils."
+},
+{
+"word_id": 482,
+"translation": "J’ai une petite sœur."
+},
+{
+"word_id": 483,
+"translation": "Mon oncle nous a rendu visite hier."
+},
+{
+"word_id": 484,
+"translation": "Mon oncle travaille dans le commerce."
+},
+{
+"word_id": 485,
+"translation": "Son épouse est enseignante."
+},
+{
+"word_id": 486,
+"translation": "L’homme a posé sa main sur sa poitrine."
+},
+{
+"word_id": 487,
+"translation": "Le garçon s’est cassé la jambe."
+},
+{
+"word_id": 488,
+"translation": "L’homme était le chef du village."
+},
+{
+"word_id": 489,
+"translation": "L’ouvrier travaillait à l’usine."
+},
+{
+"word_id": 490,
+"translation": "L’agriculteur a planté le blé."
+},
+{
+"word_id": 491,
+"translation": "Le chien a une longue queue."
+},
+{
+"word_id": 492,
+"translation": "L’homme a écrit à l’encre noire."
+},
+{
+"word_id": 493,
+"translation": "L’homme est occupé aujourd’hui."
+},
+{
+"word_id": 494,
+"translation": "Le gobelet est vide."
+},
+{
+"word_id": 495,
+"translation": "La montagne est très haute."
+},
+{
+"word_id": 496,
+"translation": "Cette montagne est basse."
+},
+{
+"word_id": 497,
+"translation": "Le gobelet est plein d’eau."
+},
+{
+"word_id": 498,
+"translation": "Il a une maison privée."
+},
+{
+"word_id": 499,
+"translation": "C’est un chemin public."
+},
+{
+"word_id": 500,
+"translation": "La mer est calme aujourd’hui."
+}
+]
