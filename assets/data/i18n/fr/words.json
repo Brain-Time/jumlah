@@ -1137,5 +1137,221 @@
 {
 "id": 250,
 "translation": "heureux"
+},
+{
+"id": 251,
+"translation": "triste"
+},
+{
+"id": 252,
+"translation": "ignorant"
+},
+{
+"id": 253,
+"translation": "raisonnable"
+},
+{
+"id": 254,
+"translation": "licite"
+},
+{
+"id": 255,
+"translation": "interdit"
+},
+{
+"id": 256,
+"translation": "croyant"
+},
+{
+"id": 257,
+"translation": "ou"
+},
+{
+"id": 258,
+"translation": "puis"
+},
+{
+"id": 259,
+"translation": "mais"
+},
+{
+"id": 260,
+"translation": "déjà"
+},
+{
+"id": 261,
+"translation": "offrir",
+"masdar_translation": "le cadeau"
+},
+{
+"id": 262,
+"translation": "avoir l’intention",
+"masdar_translation": "l’intention"
+},
+{
+"id": 263,
+"translation": "expliquer",
+"masdar_translation": "l’explication"
+},
+{
+"id": 264,
+"translation": "voler (dérober)",
+"masdar_translation": "le vol"
+},
+{
+"id": 265,
+"translation": "trahir",
+"masdar_translation": "la trahison"
+},
+{
+"id": 266,
+"translation": "émigrer",
+"masdar_translation": "l’émigration"
+},
+{
+"id": 267,
+"translation": "se réjouir",
+"masdar_translation": "la joie"
+},
+{
+"id": 268,
+"translation": "se reposer",
+"masdar_translation": "le repos"
+},
+{
+"id": 269,
+"translation": "l’épée"
+},
+{
+"id": 270,
+"translation": "l’armée"
+},
+{
+"id": 271,
+"translation": "la justice"
+},
+{
+"id": 272,
+"translation": "l’injustice"
+},
+{
+"id": 273,
+"translation": "la sincérité"
+},
+{
+"id": 274,
+"translation": "le mensonge"
+},
+{
+"id": 275,
+"translation": "la miséricorde"
+},
+{
+"id": 276,
+"translation": "la patience"
+},
+{
+"id": 277,
+"translation": "le remerciement"
+},
+{
+"id": 278,
+"translation": "la foi"
+},
+{
+"id": 279,
+"translation": "la crainte"
+},
+{
+"id": 280,
+"translation": "l’amour"
+},
+{
+"id": 281,
+"translation": "le cheikh / le vieil homme"
+},
+{
+"id": 282,
+"translation": "la récompense"
+},
+{
+"id": 283,
+"translation": "pur"
+},
+{
+"id": 284,
+"translation": "noble"
+},
+{
+"id": 285,
+"translation": "courageux"
+},
+{
+"id": 286,
+"translation": "lâche"
+},
+{
+"id": 287,
+"translation": "généreux"
+},
+{
+"id": 288,
+"translation": "avare"
+},
+{
+"id": 289,
+"translation": "humilié"
+},
+{
+"id": 290,
+"translation": "propre"
+},
+{
+"id": 291,
+"translation": "perdre",
+"masdar_translation": "la perte"
+},
+{
+"id": 292,
+"translation": "obtenir / se produire",
+"masdar_translation": "l’obtention"
+},
+{
+"id": 293,
+"translation": "chercher / rechercher",
+"masdar_translation": "la recherche"
+},
+{
+"id": 294,
+"translation": "changer",
+"masdar_translation": "le changement"
+},
+{
+"id": 295,
+"translation": "revenir",
+"masdar_translation": "le retour"
+},
+{
+"id": 296,
+"translation": "rendre / répondre",
+"masdar_translation": "la réponse / la restitution"
+},
+{
+"id": 297,
+"translation": "enseigner",
+"masdar_translation": "l’enseignement"
+},
+{
+"id": 298,
+"translation": "remarquer",
+"masdar_translation": "l’observation / la remarque"
+},
+{
+"id": 299,
+"translation": "la clé"
+},
+{
+"id": 300,
+"translation": "la pièce"
 }
 ]

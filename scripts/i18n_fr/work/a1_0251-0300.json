@@ -1,0 +1,1560 @@
+{
+ "words": {
+  "251": [
+   "triste"
+  ],
+  "252": [
+   "ignorant"
+  ],
+  "253": [
+   "raisonnable"
+  ],
+  "254": [
+   "licite"
+  ],
+  "255": [
+   "interdit"
+  ],
+  "256": [
+   "croyant"
+  ],
+  "257": [
+   "ou"
+  ],
+  "258": [
+   "puis"
+  ],
+  "259": [
+   "mais"
+  ],
+  "260": [
+   "déjà"
+  ],
+  "261": [
+   "offrir",
+   "le cadeau"
+  ],
+  "262": [
+   "avoir l’intention",
+   "l’intention"
+  ],
+  "263": [
+   "expliquer",
+   "l’explication"
+  ],
+  "264": [
+   "voler (dérober)",
+   "le vol"
+  ],
+  "265": [
+   "trahir",
+   "la trahison"
+  ],
+  "266": [
+   "émigrer",
+   "l’émigration"
+  ],
+  "267": [
+   "se réjouir",
+   "la joie"
+  ],
+  "268": [
+   "se reposer",
+   "le repos"
+  ],
+  "269": [
+   "l’épée"
+  ],
+  "270": [
+   "l’armée"
+  ],
+  "271": [
+   "la justice"
+  ],
+  "272": [
+   "l’injustice"
+  ],
+  "273": [
+   "la sincérité"
+  ],
+  "274": [
+   "le mensonge"
+  ],
+  "275": [
+   "la miséricorde"
+  ],
+  "276": [
+   "la patience"
+  ],
+  "277": [
+   "le remerciement"
+  ],
+  "278": [
+   "la foi"
+  ],
+  "279": [
+   "la crainte"
+  ],
+  "280": [
+   "l’amour"
+  ],
+  "281": [
+   "le cheikh / le vieil homme"
+  ],
+  "282": [
+   "la récompense"
+  ],
+  "283": [
+   "pur"
+  ],
+  "284": [
+   "noble"
+  ],
+  "285": [
+   "courageux"
+  ],
+  "286": [
+   "lâche"
+  ],
+  "287": [
+   "généreux"
+  ],
+  "288": [
+   "avare"
+  ],
+  "289": [
+   "humilié"
+  ],
+  "290": [
+   "propre"
+  ],
+  "291": [
+   "perdre",
+   "la perte"
+  ],
+  "292": [
+   "obtenir / se produire",
+   "l’obtention"
+  ],
+  "293": [
+   "chercher / rechercher",
+   "la recherche"
+  ],
+  "294": [
+   "changer",
+   "le changement"
+  ],
+  "295": [
+   "revenir",
+   "le retour"
+  ],
+  "296": [
+   "rendre / répondre",
+   "la réponse / la restitution"
+  ],
+  "297": [
+   "enseigner",
+   "l’enseignement"
+  ],
+  "298": [
+   "remarquer",
+   "l’observation / la remarque"
+  ],
+  "299": [
+   "la clé"
+  ],
+  "300": [
+   "la pièce"
+  ]
+ },
+ "sentences": {
+  "251": [
+   [
+    "L’homme était triste pour son ami.",
+    [
+     "était",
+     "l’homme",
+     "triste",
+     "pour",
+     "son ami"
+    ]
+   ],
+   [
+    "Son cœur est triste.",
+    [
+     "son cœur",
+     "triste"
+    ]
+   ],
+   [
+    "Nous étions tristes de son départ.",
+    [
+     "nous étions",
+     "tristes",
+     "de",
+     "son départ"
+    ]
+   ]
+  ],
+  "252": [
+   [
+    "Cet homme est ignorant de la vérité.",
+    [
+     "ce",
+     "l’homme",
+     "ignorant",
+     "de la vérité"
+    ]
+   ],
+   [
+    "Ne sois pas ignorant.",
+    [
+     "ne … pas",
+     "sois",
+     "ignorant"
+    ]
+   ],
+   [
+    "L’ignorant ne connaît pas sa valeur.",
+    [
+     "l’ignorant",
+     "ne … pas",
+     "connaît",
+     "sa valeur"
+    ]
+   ]
+  ],
+  "253": [
+   [
+    "L’homme raisonnable est patient.",
+    [
+     "l’homme",
+     "le raisonnable",
+     "est patient"
+    ]
+   ],
+   [
+    "La femme était raisonnable.",
+    [
+     "était",
+     "la femme",
+     "raisonnable"
+    ]
+   ],
+   [
+    "Le sage réfléchit avant de parler.",
+    [
+     "le raisonnable",
+     "réfléchit",
+     "avant",
+     "que",
+     "il parle"
+    ]
+   ]
+  ],
+  "254": [
+   [
+    "Cet aliment est licite.",
+    [
+     "cet",
+     "l’aliment",
+     "licite"
+    ]
+   ],
+   [
+    "Il a acquis sa fortune par une voie licite.",
+    [
+     "il a acquis",
+     "sa fortune",
+     "par",
+     "voie",
+     "licite"
+    ]
+   ],
+   [
+    "Le licite est clair et l’illicite est clair.",
+    [
+     "le licite",
+     "clair",
+     "et l’illicite",
+     "clair"
+    ]
+   ]
+  ],
+  "255": [
+   [
+    "Consommer l’usure est interdit.",
+    [
+     "le fait de consommer",
+     "l’usure",
+     "interdit"
+    ]
+   ],
+   [
+    "Cet acte t’est interdit.",
+    [
+     "cet",
+     "l’acte",
+     "interdit",
+     "à toi"
+    ]
+   ],
+   [
+    "Ne mange pas l’interdit.",
+    [
+     "ne … pas",
+     "mange",
+     "l’interdit"
+    ]
+   ]
+  ],
+  "256": [
+   [
+    "L’homme croyant supporte patiemment l’épreuve.",
+    [
+     "l’homme",
+     "le croyant",
+     "patiente",
+     "dans",
+     "l’épreuve"
+    ]
+   ],
+   [
+    "La femme était une vraie croyante.",
+    [
+     "était",
+     "la femme",
+     "croyante",
+     "sincère"
+    ]
+   ],
+   [
+    "Le croyant remercie son Seigneur.",
+    [
+     "le croyant",
+     "remercie",
+     "son Seigneur"
+    ]
+   ]
+  ],
+  "257": [
+   [
+    "Veux-tu de l’eau ou du miel ?",
+    [
+     "(particule interrogative)",
+     "veux-tu",
+     "de l’eau",
+     "ou",
+     "du miel"
+    ]
+   ],
+   [
+    "Nous partons le matin ou le soir.",
+    [
+     "nous partons",
+     "le matin",
+     "ou",
+     "le soir"
+    ]
+   ],
+   [
+    "C’est juste ou faux.",
+    [
+     "c’est",
+     "juste",
+     "ou",
+     "faux"
+    ]
+   ]
+  ],
+  "258": [
+   [
+    "Il est entré dans la maison, puis il s’est assis.",
+    [
+     "il est entré",
+     "la maison",
+     "puis",
+     "il s’est assis"
+    ]
+   ],
+   [
+    "Nous avons mangé, puis nous avons bu.",
+    [
+     "nous avons mangé",
+     "puis",
+     "nous avons bu"
+    ]
+   ],
+   [
+    "Il a lu la leçon, puis il l’a écrite.",
+    [
+     "il a lu",
+     "la leçon",
+     "puis",
+     "il l’a écrite"
+    ]
+   ]
+  ],
+  "259": [
+   [
+    "Il est allé au marché, mais n’a rien trouvé.",
+    [
+     "il est allé",
+     "à",
+     "le marché",
+     "mais",
+     "ne … pas",
+     "il a trouvé",
+     "quelque chose"
+    ]
+   ],
+   [
+    "L’homme est pauvre, mais son cœur est riche.",
+    [
+     "l’homme",
+     "pauvre",
+     "mais",
+     "son cœur",
+     "riche"
+    ]
+   ],
+   [
+    "Nous voulions voyager, mais la route est lointaine.",
+    [
+     "nous voulions",
+     "le voyage",
+     "mais",
+     "le chemin",
+     "lointain"
+    ]
+   ]
+  ],
+  "260": [
+   [
+    "J’ai déjà compris la leçon.",
+    [
+     "déjà",
+     "j’ai compris",
+     "la leçon"
+    ]
+   ],
+   [
+    "Il viendra peut-être demain.",
+    [
+     "peut-être",
+     "il vient",
+     "demain"
+    ]
+   ],
+   [
+    "Nous avons déjà vu cela auparavant.",
+    [
+     "déjà",
+     "nous avons vu",
+     "cela",
+     "de",
+     "auparavant"
+    ]
+   ]
+  ],
+  "261": [
+   [
+    "Allah lui a accordé un fils.",
+    [
+     "a accordé",
+     "Allah",
+     "à lui",
+     "un fils"
+    ]
+   ],
+   [
+    "Le roi a donné de l’argent au pauvre.",
+    [
+     "a offert",
+     "le roi",
+     "de l’argent",
+     "au pauvre"
+    ]
+   ],
+   [
+    "Nous avons offert un livre à notre ami.",
+    [
+     "nous avons offert",
+     "notre ami",
+     "un livre"
+    ]
+   ]
+  ],
+  "262": [
+   [
+    "L’homme s’est dirigé vers la ville.",
+    [
+     "s’est dirigé vers",
+     "l’homme",
+     "la ville"
+    ]
+   ],
+   [
+    "Nous avions l’intention de faire le bien.",
+    [
+     "nous avions l’intention",
+     "le fait de faire",
+     "du bien"
+    ]
+   ],
+   [
+    "Qu’as-tu voulu dire par ces paroles ?",
+    [
+     "que",
+     "as-tu voulu dire",
+     "par ces",
+     "paroles"
+    ]
+   ]
+  ],
+  "263": [
+   [
+    "Le professeur a expliqué la leçon.",
+    [
+     "a expliqué",
+     "le professeur",
+     "la leçon"
+    ]
+   ],
+   [
+    "Je lui ai expliqué l’affaire.",
+    [
+     "j’ai expliqué",
+     "à lui",
+     "l’affaire"
+    ]
+   ],
+   [
+    "La professeure a expliqué l’histoire aux étudiants.",
+    [
+     "a expliqué",
+     "la professeure",
+     "l’histoire",
+     "aux étudiants"
+    ]
+   ]
+  ],
+  "264": [
+   [
+    "L’homme a volé de l’argent.",
+    [
+     "a volé",
+     "l’homme",
+     "de l’argent"
+    ]
+   ],
+   [
+    "La femme a volé une bague en or.",
+    [
+     "a volé",
+     "la femme",
+     "une bague",
+     "en",
+     "or"
+    ]
+   ],
+   [
+    "Ne vole pas l’argent des gens.",
+    [
+     "ne … pas",
+     "vole",
+     "l’argent",
+     "des gens"
+    ]
+   ]
+  ],
+  "265": [
+   [
+    "L’homme a trahi son ami.",
+    [
+     "a trahi",
+     "l’homme",
+     "son ami"
+    ]
+   ],
+   [
+    "La femme a rompu sa promesse.",
+    [
+     "a rompu",
+     "la femme",
+     "sa promesse"
+    ]
+   ],
+   [
+    "Le soldat a trahi sa patrie.",
+    [
+     "a trahi",
+     "le soldat",
+     "sa patrie"
+    ]
+   ]
+  ],
+  "266": [
+   [
+    "L’homme a émigré vers une autre ville.",
+    [
+     "a émigré",
+     "l’homme",
+     "vers",
+     "une ville",
+     "autre"
+    ]
+   ],
+   [
+    "La tribu a émigré à la recherche d’eau.",
+    [
+     "a émigré",
+     "la tribu",
+     "à la recherche",
+     "de",
+     "l’eau"
+    ]
+   ],
+   [
+    "Nous avons émigré vers un pays sûr.",
+    [
+     "nous avons émigré",
+     "vers",
+     "un pays",
+     "sûr"
+    ]
+   ]
+  ],
+  "267": [
+   [
+    "Le garçon s’est réjoui de son cadeau.",
+    [
+     "s’est réjoui",
+     "le garçon",
+     "de son cadeau"
+    ]
+   ],
+   [
+    "La mère s’est réjouie du succès de son fils.",
+    [
+     "s’est réjouie",
+     "la mère",
+     "du succès",
+     "de son fils"
+    ]
+   ],
+   [
+    "Nous nous sommes réjouis de son retour.",
+    [
+     "nous nous sommes réjouis",
+     "de son retour"
+    ]
+   ]
+  ],
+  "268": [
+   [
+    "L’homme s’est reposé après le travail.",
+    [
+     "s’est reposé",
+     "l’homme",
+     "après",
+     "le travail"
+    ]
+   ],
+   [
+    "Nous nous sommes reposés sous l’arbre.",
+    [
+     "nous nous sommes reposés",
+     "sous",
+     "l’arbre"
+    ]
+   ],
+   [
+    "La femme s’est un peu reposée, puis elle est retournée au travail.",
+    [
+     "s’est reposée",
+     "la femme",
+     "un peu",
+     "puis",
+     "est retournée",
+     "à",
+     "le travail"
+    ]
+   ]
+  ],
+  "269": [
+   [
+    "Le soldat portait une épée.",
+    [
+     "portait",
+     "le soldat",
+     "une épée"
+    ]
+   ],
+   [
+    "Son épée était tranchante.",
+    [
+     "était",
+     "son épée",
+     "tranchante"
+    ]
+   ],
+   [
+    "Cette épée est ancienne.",
+    [
+     "cette",
+     "l’épée",
+     "ancienne"
+    ]
+   ]
+  ],
+  "270": [
+   [
+    "L’armée du roi était immense.",
+    [
+     "était",
+     "l’armée",
+     "du roi",
+     "immense"
+    ]
+   ],
+   [
+    "L’armée est entrée dans la ville.",
+    [
+     "est entrée",
+     "l’armée",
+     "la ville"
+    ]
+   ],
+   [
+    "L’armée a fui la guerre.",
+    [
+     "a fui",
+     "l’armée",
+     "devant",
+     "la guerre"
+    ]
+   ]
+  ],
+  "271": [
+   [
+    "La justice est le fondement du pouvoir.",
+    [
+     "la justice",
+     "le fondement",
+     "du pouvoir"
+    ]
+   ],
+   [
+    "Le roi a gouverné avec justice.",
+    [
+     "a gouverné",
+     "le roi",
+     "avec la justice"
+    ]
+   ],
+   [
+    "Les gens ont voulu la justice.",
+    [
+     "ont voulu",
+     "les gens",
+     "la justice"
+    ]
+   ]
+  ],
+  "272": [
+   [
+    "L’injustice est interdite.",
+    [
+     "l’injustice",
+     "interdite"
+    ]
+   ],
+   [
+    "Les gens ont souffert de l’injustice.",
+    [
+     "ont souffert",
+     "les gens",
+     "de",
+     "l’injustice"
+    ]
+   ],
+   [
+    "N’accepte pas l’injustice.",
+    [
+     "ne … pas",
+     "accepte",
+     "l’injustice"
+    ]
+   ]
+  ],
+  "273": [
+   [
+    "Il a parlé avec sincérité.",
+    [
+     "il a parlé",
+     "avec sincérité"
+    ]
+   ],
+   [
+    "La sincérité sauve son possesseur.",
+    [
+     "la sincérité",
+     "sauve",
+     "son possesseur"
+    ]
+   ],
+   [
+    "Nous avons reconnu sa sincérité à ses paroles.",
+    [
+     "nous avons reconnu",
+     "sa sincérité",
+     "de",
+     "ses paroles"
+    ]
+   ]
+  ],
+  "274": [
+   [
+    "Le mensonge est interdit.",
+    [
+     "le mensonge",
+     "interdit"
+    ]
+   ],
+   [
+    "J’ai reconnu son mensonge.",
+    [
+     "j’ai reconnu",
+     "son mensonge"
+    ]
+   ],
+   [
+    "Il n’y a rien de bon dans le mensonge.",
+    [
+     "il n’y a pas",
+     "de bien",
+     "dans",
+     "le mensonge"
+    ]
+   ]
+  ],
+  "275": [
+   [
+    "La miséricorde d’Allah est vaste.",
+    [
+     "la miséricorde",
+     "d’Allah",
+     "vaste"
+    ]
+   ],
+   [
+    "Nous avons demandé la miséricorde au roi.",
+    [
+     "nous avons demandé",
+     "la miséricorde",
+     "de",
+     "le roi"
+    ]
+   ],
+   [
+    "Il nous a traités avec miséricorde.",
+    [
+     "il nous a traités",
+     "avec miséricorde"
+    ]
+   ]
+  ],
+  "276": [
+   [
+    "La patience est la clé du soulagement.",
+    [
+     "la patience",
+     "la clé",
+     "du soulagement"
+    ]
+   ],
+   [
+    "Nous avons eu besoin de beaucoup de patience.",
+    [
+     "nous avons eu besoin",
+     "de",
+     "patience",
+     "longue"
+    ]
+   ],
+   [
+    "Sa patience face à la douleur était immense.",
+    [
+     "sa patience",
+     "face à",
+     "la douleur",
+     "était",
+     "immense"
+    ]
+   ]
+  ],
+  "277": [
+   [
+    "Le remerciement revient à Allah.",
+    [
+     "le remerciement",
+     "revient à Allah"
+    ]
+   ],
+   [
+    "Nous lui avons adressé nos remerciements.",
+    [
+     "nous avons adressé",
+     "à lui",
+     "le remerciement"
+    ]
+   ],
+   [
+    "Merci pour ton aide.",
+    [
+     "merci",
+     "pour",
+     "ton aide"
+    ]
+   ]
+  ],
+  "278": [
+   [
+    "La foi est dans le cœur.",
+    [
+     "la foi",
+     "dans",
+     "le cœur"
+    ]
+   ],
+   [
+    "Sa foi est devenue forte après l’épreuve.",
+    [
+     "est devenue forte",
+     "sa foi",
+     "après",
+     "l’épreuve"
+    ]
+   ],
+   [
+    "Sa foi est sincère.",
+    [
+     "sa foi",
+     "sincère"
+    ]
+   ]
+  ],
+  "279": [
+   [
+    "Aucune crainte ne sera sur eux.",
+    [
+     "aucune",
+     "crainte",
+     "sur eux"
+    ]
+   ],
+   [
+    "Il a ressenti de la peur dans la nuit.",
+    [
+     "il a ressenti",
+     "la peur",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Sa peur de la mer est grande.",
+    [
+     "sa peur",
+     "de",
+     "la mer",
+     "grande"
+    ]
+   ]
+  ],
+  "280": [
+   [
+    "L’amour est dans le cœur.",
+    [
+     "l’amour",
+     "dans",
+     "le cœur"
+    ]
+   ],
+   [
+    "Son amour pour sa patrie est grand.",
+    [
+     "son amour",
+     "pour sa patrie",
+     "grand"
+    ]
+   ],
+   [
+    "Ils ont vécu dans l’amour et la paix.",
+    [
+     "ils ont vécu",
+     "dans",
+     "l’amour",
+     "et la paix"
+    ]
+   ]
+  ],
+  "281": [
+   [
+    "Le vieil homme s’est assis devant la maison.",
+    [
+     "s’est assis",
+     "le vieil homme",
+     "devant",
+     "la maison"
+    ]
+   ],
+   [
+    "Le vieil homme était sage.",
+    [
+     "était",
+     "le vieil homme",
+     "sage"
+    ]
+   ],
+   [
+    "Nous avons demandé son avis au cheikh.",
+    [
+     "nous avons demandé",
+     "le cheikh",
+     "au sujet de",
+     "son avis"
+    ]
+   ]
+  ],
+  "282": [
+   [
+    "Une grande récompense l’attend.",
+    [
+     "pour lui",
+     "une récompense",
+     "grande"
+    ]
+   ],
+   [
+    "L’ouvrier a pris son salaire.",
+    [
+     "a pris",
+     "l’ouvrier",
+     "son salaire"
+    ]
+   ],
+   [
+    "Allah ne laisse pas perdre la récompense de ceux qui font le bien.",
+    [
+     "Allah",
+     "ne … pas",
+     "laisse perdre",
+     "la récompense",
+     "de ceux qui font le bien"
+    ]
+   ]
+  ],
+  "283": [
+   [
+    "L’eau est pure.",
+    [
+     "l’eau",
+     "pure"
+    ]
+   ],
+   [
+    "Son cœur est pur.",
+    [
+     "son cœur",
+     "pur"
+    ]
+   ],
+   [
+    "Ses vêtements étaient purs.",
+    [
+     "étaient",
+     "ses vêtements",
+     "purs"
+    ]
+   ]
+  ],
+  "284": [
+   [
+    "Cet homme est noble.",
+    [
+     "cet",
+     "l’homme",
+     "noble"
+    ]
+   ],
+   [
+    "Sa lignée était noble.",
+    [
+     "était",
+     "sa lignée",
+     "noble"
+    ]
+   ],
+   [
+    "Il nous a traités avec un noble caractère.",
+    [
+     "il nous a traités",
+     "avec un caractère",
+     "noble"
+    ]
+   ]
+  ],
+  "285": [
+   [
+    "Le soldat est courageux.",
+    [
+     "le soldat",
+     "courageux"
+    ]
+   ],
+   [
+    "Le roi était courageux à la guerre.",
+    [
+     "était",
+     "le roi",
+     "courageux",
+     "dans",
+     "la guerre"
+    ]
+   ],
+   [
+    "Il a combattu avec un cœur courageux.",
+    [
+     "il a combattu",
+     "avec un cœur",
+     "courageux"
+    ]
+   ]
+  ],
+  "286": [
+   [
+    "Cet homme n’est pas lâche.",
+    [
+     "n’est pas",
+     "cet",
+     "l’homme",
+     "lâche"
+    ]
+   ],
+   [
+    "Le lâche fuit la guerre.",
+    [
+     "le lâche",
+     "fuit",
+     "devant",
+     "la guerre"
+    ]
+   ],
+   [
+    "Ne sois pas lâche.",
+    [
+     "ne … pas",
+     "sois",
+     "lâche"
+    ]
+   ]
+  ],
+  "287": [
+   [
+    "Cet homme est généreux.",
+    [
+     "cet",
+     "l’homme",
+     "généreux"
+    ]
+   ],
+   [
+    "Le roi était généreux envers les pauvres.",
+    [
+     "était",
+     "le roi",
+     "généreux",
+     "envers",
+     "les pauvres"
+    ]
+   ],
+   [
+    "Son père est un homme généreux.",
+    [
+     "son père",
+     "un homme",
+     "généreux"
+    ]
+   ]
+  ],
+  "288": [
+   [
+    "Cet homme est avare.",
+    [
+     "cet",
+     "l’homme",
+     "avare"
+    ]
+   ],
+   [
+    "Ne sois pas avare envers ta famille.",
+    [
+     "ne … pas",
+     "sois",
+     "avare",
+     "envers",
+     "ta famille"
+    ]
+   ],
+   [
+    "Les gens n’aiment pas l’avare.",
+    [
+     "l’avare",
+     "ne … pas",
+     "l’aiment",
+     "les gens"
+    ]
+   ]
+  ],
+  "289": [
+   [
+    "Il a vécu humilié après la défaite.",
+    [
+     "il a vécu",
+     "humilié",
+     "après",
+     "la défaite"
+    ]
+   ],
+   [
+    "Il est resté humilié toute sa vie.",
+    [
+     "il est resté",
+     "humilié",
+     "durant",
+     "sa vie"
+    ]
+   ],
+   [
+    "Son attitude était humiliante.",
+    [
+     "était",
+     "son attitude",
+     "humiliante"
+    ]
+   ]
+  ],
+  "290": [
+   [
+    "Cette maison est propre.",
+    [
+     "cette",
+     "la maison",
+     "propre"
+    ]
+   ],
+   [
+    "L’eau propre est indispensable à la vie.",
+    [
+     "l’eau",
+     "propre",
+     "indispensable",
+     "pour la vie"
+    ]
+   ],
+   [
+    "La femme a nettoyé la robe jusqu’à ce qu’elle soit propre.",
+    [
+     "a nettoyé",
+     "la femme",
+     "la robe",
+     "jusqu’à",
+     "elle est devenue",
+     "propre"
+    ]
+   ]
+  ],
+  "291": [
+   [
+    "L’homme a perdu son argent.",
+    [
+     "a perdu",
+     "l’homme",
+     "son argent"
+    ]
+   ],
+   [
+    "La mère a perdu son fils au marché.",
+    [
+     "a perdu",
+     "la mère",
+     "son fils",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Nous avons perdu le chemin dans la nuit.",
+    [
+     "nous avons perdu",
+     "le chemin",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "292": [
+   [
+    "L’étudiant a obtenu le livre.",
+    [
+     "a obtenu",
+     "l’étudiant",
+     "-",
+     "le livre"
+    ]
+   ],
+   [
+    "La femme a obtenu un nouvel emploi.",
+    [
+     "a obtenu",
+     "la femme",
+     "-",
+     "un travail",
+     "nouveau"
+    ]
+   ],
+   [
+    "Que s’est-il passé au marché ?",
+    [
+     "que",
+     "s’est passé",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "293": [
+   [
+    "L’homme a cherché du travail.",
+    [
+     "a cherché",
+     "l’homme",
+     "après",
+     "du travail"
+    ]
+   ],
+   [
+    "Nous avons cherché la vérité.",
+    [
+     "nous avons cherché",
+     "après",
+     "la vérité"
+    ]
+   ],
+   [
+    "La femme a cherché son fils partout.",
+    [
+     "a cherché",
+     "la femme",
+     "après",
+     "son fils",
+     "dans",
+     "chaque",
+     "endroit"
+    ]
+   ]
+  ],
+  "294": [
+   [
+    "L’homme a changé d’avis.",
+    [
+     "a changé",
+     "l’homme",
+     "son avis"
+    ]
+   ],
+   [
+    "Nous avons changé notre plan.",
+    [
+     "nous avons changé",
+     "notre plan"
+    ]
+   ],
+   [
+    "La ville a beaucoup changé après la guerre.",
+    [
+     "a changé",
+     "la ville",
+     "beaucoup",
+     "après",
+     "la guerre"
+    ]
+   ]
+  ],
+  "295": [
+   [
+    "L’homme est retourné chez lui.",
+    [
+     "est retourné",
+     "l’homme",
+     "à",
+     "sa maison"
+    ]
+   ],
+   [
+    "Les oiseaux sont revenus au printemps.",
+    [
+     "sont revenus",
+     "les oiseaux",
+     "au",
+     "le printemps"
+    ]
+   ],
+   [
+    "Nous sommes revenus du voyage sains et saufs.",
+    [
+     "nous sommes revenus",
+     "de",
+     "le voyage",
+     "sains et saufs"
+    ]
+   ]
+  ],
+  "296": [
+   [
+    "L’homme a rendu le livre à son propriétaire.",
+    [
+     "a rendu",
+     "l’homme",
+     "le livre",
+     "-",
+     "son propriétaire"
+    ]
+   ],
+   [
+    "La femme a répondu à la question.",
+    [
+     "a répondu",
+     "la femme",
+     "à",
+     "la question"
+    ]
+   ],
+   [
+    "Nous avons rendu le salut.",
+    [
+     "nous avons rendu",
+     "le salut"
+    ]
+   ]
+  ],
+  "297": [
+   [
+    "Le cheikh a enseigné aux étudiants.",
+    [
+     "a enseigné",
+     "le cheikh",
+     "les étudiants"
+    ]
+   ],
+   [
+    "La mère nous a enseigné la sincérité.",
+    [
+     "nous a enseigné",
+     "la mère",
+     "la sincérité"
+    ]
+   ],
+   [
+    "Mon père m’a enseigné la patience.",
+    [
+     "m’a enseigné",
+     "mon père",
+     "la patience"
+    ]
+   ]
+  ],
+  "298": [
+   [
+    "Le professeur a remarqué l’erreur de l’étudiant.",
+    [
+     "a remarqué",
+     "le professeur",
+     "l’erreur",
+     "de l’étudiant"
+    ]
+   ],
+   [
+    "Nous avons remarqué un changement dans la ville.",
+    [
+     "nous avons remarqué",
+     "un changement",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "La femme a remarqué sa tristesse.",
+    [
+     "a remarqué",
+     "la femme",
+     "sa tristesse"
+    ]
+   ]
+  ],
+  "299": [
+   [
+    "L’homme a pris la clé de la maison.",
+    [
+     "a pris",
+     "l’homme",
+     "la clé",
+     "de la maison"
+    ]
+   ],
+   [
+    "J’ai perdu ma clé.",
+    [
+     "j’ai perdu",
+     "ma clé"
+    ]
+   ],
+   [
+    "Cette clé est petite.",
+    [
+     "cette",
+     "la clé",
+     "petite"
+    ]
+   ]
+  ],
+  "300": [
+   [
+    "Le garçon est entré dans la pièce.",
+    [
+     "est entré",
+     "le garçon",
+     "la pièce"
+    ]
+   ],
+   [
+    "Cette pièce est propre.",
+    [
+     "cette",
+     "la pièce",
+     "propre"
+    ]
+   ],
+   [
+    "Nous nous sommes assis dans la pièce.",
+    [
+     "nous nous sommes assis",
+     "dans",
+     "la pièce"
+    ]
+   ]
+  ]
+ }
+}

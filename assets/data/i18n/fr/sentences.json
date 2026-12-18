@@ -7841,5 +7841,1593 @@
 "heureuse",
 "de son succès"
 ]
+},
+{
+"word_id": 251,
+"index": 0,
+"translation": "L’homme était triste pour son ami.",
+"analysis": [
+"était",
+"l’homme",
+"triste",
+"pour",
+"son ami"
+]
+},
+{
+"word_id": 251,
+"index": 1,
+"translation": "Son cœur est triste.",
+"analysis": [
+"son cœur",
+"triste"
+]
+},
+{
+"word_id": 251,
+"index": 2,
+"translation": "Nous étions tristes de son départ.",
+"analysis": [
+"nous étions",
+"tristes",
+"de",
+"son départ"
+]
+},
+{
+"word_id": 252,
+"index": 0,
+"translation": "Cet homme est ignorant de la vérité.",
+"analysis": [
+"ce",
+"l’homme",
+"ignorant",
+"de la vérité"
+]
+},
+{
+"word_id": 252,
+"index": 1,
+"translation": "Ne sois pas ignorant.",
+"analysis": [
+"ne … pas",
+"sois",
+"ignorant"
+]
+},
+{
+"word_id": 252,
+"index": 2,
+"translation": "L’ignorant ne connaît pas sa valeur.",
+"analysis": [
+"l’ignorant",
+"ne … pas",
+"connaît",
+"sa valeur"
+]
+},
+{
+"word_id": 253,
+"index": 0,
+"translation": "L’homme raisonnable est patient.",
+"analysis": [
+"l’homme",
+"le raisonnable",
+"est patient"
+]
+},
+{
+"word_id": 253,
+"index": 1,
+"translation": "La femme était raisonnable.",
+"analysis": [
+"était",
+"la femme",
+"raisonnable"
+]
+},
+{
+"word_id": 253,
+"index": 2,
+"translation": "Le sage réfléchit avant de parler.",
+"analysis": [
+"le raisonnable",
+"réfléchit",
+"avant",
+"que",
+"il parle"
+]
+},
+{
+"word_id": 254,
+"index": 0,
+"translation": "Cet aliment est licite.",
+"analysis": [
+"cet",
+"l’aliment",
+"licite"
+]
+},
+{
+"word_id": 254,
+"index": 1,
+"translation": "Il a acquis sa fortune par une voie licite.",
+"analysis": [
+"il a acquis",
+"sa fortune",
+"par",
+"voie",
+"licite"
+]
+},
+{
+"word_id": 254,
+"index": 2,
+"translation": "Le licite est clair et l’illicite est clair.",
+"analysis": [
+"le licite",
+"clair",
+"et l’illicite",
+"clair"
+]
+},
+{
+"word_id": 255,
+"index": 0,
+"translation": "Consommer l’usure est interdit.",
+"analysis": [
+"le fait de consommer",
+"l’usure",
+"interdit"
+]
+},
+{
+"word_id": 255,
+"index": 1,
+"translation": "Cet acte t’est interdit.",
+"analysis": [
+"cet",
+"l’acte",
+"interdit",
+"à toi"
+]
+},
+{
+"word_id": 255,
+"index": 2,
+"translation": "Ne mange pas l’interdit.",
+"analysis": [
+"ne … pas",
+"mange",
+"l’interdit"
+]
+},
+{
+"word_id": 256,
+"index": 0,
+"translation": "L’homme croyant supporte patiemment l’épreuve.",
+"analysis": [
+"l’homme",
+"le croyant",
+"patiente",
+"dans",
+"l’épreuve"
+]
+},
+{
+"word_id": 256,
+"index": 1,
+"translation": "La femme était une vraie croyante.",
+"analysis": [
+"était",
+"la femme",
+"croyante",
+"sincère"
+]
+},
+{
+"word_id": 256,
+"index": 2,
+"translation": "Le croyant remercie son Seigneur.",
+"analysis": [
+"le croyant",
+"remercie",
+"son Seigneur"
+]
+},
+{
+"word_id": 257,
+"index": 0,
+"translation": "Veux-tu de l’eau ou du miel ?",
+"analysis": [
+"(particule interrogative)",
+"veux-tu",
+"de l’eau",
+"ou",
+"du miel"
+]
+},
+{
+"word_id": 257,
+"index": 1,
+"translation": "Nous partons le matin ou le soir.",
+"analysis": [
+"nous partons",
+"le matin",
+"ou",
+"le soir"
+]
+},
+{
+"word_id": 257,
+"index": 2,
+"translation": "C’est juste ou faux.",
+"analysis": [
+"c’est",
+"juste",
+"ou",
+"faux"
+]
+},
+{
+"word_id": 258,
+"index": 0,
+"translation": "Il est entré dans la maison, puis il s’est assis.",
+"analysis": [
+"il est entré",
+"la maison",
+"puis",
+"il s’est assis"
+]
+},
+{
+"word_id": 258,
+"index": 1,
+"translation": "Nous avons mangé, puis nous avons bu.",
+"analysis": [
+"nous avons mangé",
+"puis",
+"nous avons bu"
+]
+},
+{
+"word_id": 258,
+"index": 2,
+"translation": "Il a lu la leçon, puis il l’a écrite.",
+"analysis": [
+"il a lu",
+"la leçon",
+"puis",
+"il l’a écrite"
+]
+},
+{
+"word_id": 259,
+"index": 0,
+"translation": "Il est allé au marché, mais n’a rien trouvé.",
+"analysis": [
+"il est allé",
+"à",
+"le marché",
+"mais",
+"ne … pas",
+"il a trouvé",
+"quelque chose"
+]
+},
+{
+"word_id": 259,
+"index": 1,
+"translation": "L’homme est pauvre, mais son cœur est riche.",
+"analysis": [
+"l’homme",
+"pauvre",
+"mais",
+"son cœur",
+"riche"
+]
+},
+{
+"word_id": 259,
+"index": 2,
+"translation": "Nous voulions voyager, mais la route est lointaine.",
+"analysis": [
+"nous voulions",
+"le voyage",
+"mais",
+"le chemin",
+"lointain"
+]
+},
+{
+"word_id": 260,
+"index": 0,
+"translation": "J’ai déjà compris la leçon.",
+"analysis": [
+"déjà",
+"j’ai compris",
+"la leçon"
+]
+},
+{
+"word_id": 260,
+"index": 1,
+"translation": "Il viendra peut-être demain.",
+"analysis": [
+"peut-être",
+"il vient",
+"demain"
+]
+},
+{
+"word_id": 260,
+"index": 2,
+"translation": "Nous avons déjà vu cela auparavant.",
+"analysis": [
+"déjà",
+"nous avons vu",
+"cela",
+"de",
+"auparavant"
+]
+},
+{
+"word_id": 261,
+"index": 0,
+"translation": "Allah lui a accordé un fils.",
+"analysis": [
+"a accordé",
+"Allah",
+"à lui",
+"un fils"
+]
+},
+{
+"word_id": 261,
+"index": 1,
+"translation": "Le roi a donné de l’argent au pauvre.",
+"analysis": [
+"a offert",
+"le roi",
+"de l’argent",
+"au pauvre"
+]
+},
+{
+"word_id": 261,
+"index": 2,
+"translation": "Nous avons offert un livre à notre ami.",
+"analysis": [
+"nous avons offert",
+"notre ami",
+"un livre"
+]
+},
+{
+"word_id": 262,
+"index": 0,
+"translation": "L’homme s’est dirigé vers la ville.",
+"analysis": [
+"s’est dirigé vers",
+"l’homme",
+"la ville"
+]
+},
+{
+"word_id": 262,
+"index": 1,
+"translation": "Nous avions l’intention de faire le bien.",
+"analysis": [
+"nous avions l’intention",
+"le fait de faire",
+"du bien"
+]
+},
+{
+"word_id": 262,
+"index": 2,
+"translation": "Qu’as-tu voulu dire par ces paroles ?",
+"analysis": [
+"que",
+"as-tu voulu dire",
+"par ces",
+"paroles"
+]
+},
+{
+"word_id": 263,
+"index": 0,
+"translation": "Le professeur a expliqué la leçon.",
+"analysis": [
+"a expliqué",
+"le professeur",
+"la leçon"
+]
+},
+{
+"word_id": 263,
+"index": 1,
+"translation": "Je lui ai expliqué l’affaire.",
+"analysis": [
+"j’ai expliqué",
+"à lui",
+"l’affaire"
+]
+},
+{
+"word_id": 263,
+"index": 2,
+"translation": "La professeure a expliqué l’histoire aux étudiants.",
+"analysis": [
+"a expliqué",
+"la professeure",
+"l’histoire",
+"aux étudiants"
+]
+},
+{
+"word_id": 264,
+"index": 0,
+"translation": "L’homme a volé de l’argent.",
+"analysis": [
+"a volé",
+"l’homme",
+"de l’argent"
+]
+},
+{
+"word_id": 264,
+"index": 1,
+"translation": "La femme a volé une bague en or.",
+"analysis": [
+"a volé",
+"la femme",
+"une bague",
+"en",
+"or"
+]
+},
+{
+"word_id": 264,
+"index": 2,
+"translation": "Ne vole pas l’argent des gens.",
+"analysis": [
+"ne … pas",
+"vole",
+"l’argent",
+"des gens"
+]
+},
+{
+"word_id": 265,
+"index": 0,
+"translation": "L’homme a trahi son ami.",
+"analysis": [
+"a trahi",
+"l’homme",
+"son ami"
+]
+},
+{
+"word_id": 265,
+"index": 1,
+"translation": "La femme a rompu sa promesse.",
+"analysis": [
+"a rompu",
+"la femme",
+"sa promesse"
+]
+},
+{
+"word_id": 265,
+"index": 2,
+"translation": "Le soldat a trahi sa patrie.",
+"analysis": [
+"a trahi",
+"le soldat",
+"sa patrie"
+]
+},
+{
+"word_id": 266,
+"index": 0,
+"translation": "L’homme a émigré vers une autre ville.",
+"analysis": [
+"a émigré",
+"l’homme",
+"vers",
+"une ville",
+"autre"
+]
+},
+{
+"word_id": 266,
+"index": 1,
+"translation": "La tribu a émigré à la recherche d’eau.",
+"analysis": [
+"a émigré",
+"la tribu",
+"à la recherche",
+"de",
+"l’eau"
+]
+},
+{
+"word_id": 266,
+"index": 2,
+"translation": "Nous avons émigré vers un pays sûr.",
+"analysis": [
+"nous avons émigré",
+"vers",
+"un pays",
+"sûr"
+]
+},
+{
+"word_id": 267,
+"index": 0,
+"translation": "Le garçon s’est réjoui de son cadeau.",
+"analysis": [
+"s’est réjoui",
+"le garçon",
+"de son cadeau"
+]
+},
+{
+"word_id": 267,
+"index": 1,
+"translation": "La mère s’est réjouie du succès de son fils.",
+"analysis": [
+"s’est réjouie",
+"la mère",
+"du succès",
+"de son fils"
+]
+},
+{
+"word_id": 267,
+"index": 2,
+"translation": "Nous nous sommes réjouis de son retour.",
+"analysis": [
+"nous nous sommes réjouis",
+"de son retour"
+]
+},
+{
+"word_id": 268,
+"index": 0,
+"translation": "L’homme s’est reposé après le travail.",
+"analysis": [
+"s’est reposé",
+"l’homme",
+"après",
+"le travail"
+]
+},
+{
+"word_id": 268,
+"index": 1,
+"translation": "Nous nous sommes reposés sous l’arbre.",
+"analysis": [
+"nous nous sommes reposés",
+"sous",
+"l’arbre"
+]
+},
+{
+"word_id": 268,
+"index": 2,
+"translation": "La femme s’est un peu reposée, puis elle est retournée au travail.",
+"analysis": [
+"s’est reposée",
+"la femme",
+"un peu",
+"puis",
+"est retournée",
+"à",
+"le travail"
+]
+},
+{
+"word_id": 269,
+"index": 0,
+"translation": "Le soldat portait une épée.",
+"analysis": [
+"portait",
+"le soldat",
+"une épée"
+]
+},
+{
+"word_id": 269,
+"index": 1,
+"translation": "Son épée était tranchante.",
+"analysis": [
+"était",
+"son épée",
+"tranchante"
+]
+},
+{
+"word_id": 269,
+"index": 2,
+"translation": "Cette épée est ancienne.",
+"analysis": [
+"cette",
+"l’épée",
+"ancienne"
+]
+},
+{
+"word_id": 270,
+"index": 0,
+"translation": "L’armée du roi était immense.",
+"analysis": [
+"était",
+"l’armée",
+"du roi",
+"immense"
+]
+},
+{
+"word_id": 270,
+"index": 1,
+"translation": "L’armée est entrée dans la ville.",
+"analysis": [
+"est entrée",
+"l’armée",
+"la ville"
+]
+},
+{
+"word_id": 270,
+"index": 2,
+"translation": "L’armée a fui la guerre.",
+"analysis": [
+"a fui",
+"l’armée",
+"devant",
+"la guerre"
+]
+},
+{
+"word_id": 271,
+"index": 0,
+"translation": "La justice est le fondement du pouvoir.",
+"analysis": [
+"la justice",
+"le fondement",
+"du pouvoir"
+]
+},
+{
+"word_id": 271,
+"index": 1,
+"translation": "Le roi a gouverné avec justice.",
+"analysis": [
+"a gouverné",
+"le roi",
+"avec la justice"
+]
+},
+{
+"word_id": 271,
+"index": 2,
+"translation": "Les gens ont voulu la justice.",
+"analysis": [
+"ont voulu",
+"les gens",
+"la justice"
+]
+},
+{
+"word_id": 272,
+"index": 0,
+"translation": "L’injustice est interdite.",
+"analysis": [
+"l’injustice",
+"interdite"
+]
+},
+{
+"word_id": 272,
+"index": 1,
+"translation": "Les gens ont souffert de l’injustice.",
+"analysis": [
+"ont souffert",
+"les gens",
+"de",
+"l’injustice"
+]
+},
+{
+"word_id": 272,
+"index": 2,
+"translation": "N’accepte pas l’injustice.",
+"analysis": [
+"ne … pas",
+"accepte",
+"l’injustice"
+]
+},
+{
+"word_id": 273,
+"index": 0,
+"translation": "Il a parlé avec sincérité.",
+"analysis": [
+"il a parlé",
+"avec sincérité"
+]
+},
+{
+"word_id": 273,
+"index": 1,
+"translation": "La sincérité sauve son possesseur.",
+"analysis": [
+"la sincérité",
+"sauve",
+"son possesseur"
+]
+},
+{
+"word_id": 273,
+"index": 2,
+"translation": "Nous avons reconnu sa sincérité à ses paroles.",
+"analysis": [
+"nous avons reconnu",
+"sa sincérité",
+"de",
+"ses paroles"
+]
+},
+{
+"word_id": 274,
+"index": 0,
+"translation": "Le mensonge est interdit.",
+"analysis": [
+"le mensonge",
+"interdit"
+]
+},
+{
+"word_id": 274,
+"index": 1,
+"translation": "J’ai reconnu son mensonge.",
+"analysis": [
+"j’ai reconnu",
+"son mensonge"
+]
+},
+{
+"word_id": 274,
+"index": 2,
+"translation": "Il n’y a rien de bon dans le mensonge.",
+"analysis": [
+"il n’y a pas",
+"de bien",
+"dans",
+"le mensonge"
+]
+},
+{
+"word_id": 275,
+"index": 0,
+"translation": "La miséricorde d’Allah est vaste.",
+"analysis": [
+"la miséricorde",
+"d’Allah",
+"vaste"
+]
+},
+{
+"word_id": 275,
+"index": 1,
+"translation": "Nous avons demandé la miséricorde au roi.",
+"analysis": [
+"nous avons demandé",
+"la miséricorde",
+"de",
+"le roi"
+]
+},
+{
+"word_id": 275,
+"index": 2,
+"translation": "Il nous a traités avec miséricorde.",
+"analysis": [
+"il nous a traités",
+"avec miséricorde"
+]
+},
+{
+"word_id": 276,
+"index": 0,
+"translation": "La patience est la clé du soulagement.",
+"analysis": [
+"la patience",
+"la clé",
+"du soulagement"
+]
+},
+{
+"word_id": 276,
+"index": 1,
+"translation": "Nous avons eu besoin de beaucoup de patience.",
+"analysis": [
+"nous avons eu besoin",
+"de",
+"patience",
+"longue"
+]
+},
+{
+"word_id": 276,
+"index": 2,
+"translation": "Sa patience face à la douleur était immense.",
+"analysis": [
+"sa patience",
+"face à",
+"la douleur",
+"était",
+"immense"
+]
+},
+{
+"word_id": 277,
+"index": 0,
+"translation": "Le remerciement revient à Allah.",
+"analysis": [
+"le remerciement",
+"revient à Allah"
+]
+},
+{
+"word_id": 277,
+"index": 1,
+"translation": "Nous lui avons adressé nos remerciements.",
+"analysis": [
+"nous avons adressé",
+"à lui",
+"le remerciement"
+]
+},
+{
+"word_id": 277,
+"index": 2,
+"translation": "Merci pour ton aide.",
+"analysis": [
+"merci",
+"pour",
+"ton aide"
+]
+},
+{
+"word_id": 278,
+"index": 0,
+"translation": "La foi est dans le cœur.",
+"analysis": [
+"la foi",
+"dans",
+"le cœur"
+]
+},
+{
+"word_id": 278,
+"index": 1,
+"translation": "Sa foi est devenue forte après l’épreuve.",
+"analysis": [
+"est devenue forte",
+"sa foi",
+"après",
+"l’épreuve"
+]
+},
+{
+"word_id": 278,
+"index": 2,
+"translation": "Sa foi est sincère.",
+"analysis": [
+"sa foi",
+"sincère"
+]
+},
+{
+"word_id": 279,
+"index": 0,
+"translation": "Aucune crainte ne sera sur eux.",
+"analysis": [
+"aucune",
+"crainte",
+"sur eux"
+]
+},
+{
+"word_id": 279,
+"index": 1,
+"translation": "Il a ressenti de la peur dans la nuit.",
+"analysis": [
+"il a ressenti",
+"la peur",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 279,
+"index": 2,
+"translation": "Sa peur de la mer est grande.",
+"analysis": [
+"sa peur",
+"de",
+"la mer",
+"grande"
+]
+},
+{
+"word_id": 280,
+"index": 0,
+"translation": "L’amour est dans le cœur.",
+"analysis": [
+"l’amour",
+"dans",
+"le cœur"
+]
+},
+{
+"word_id": 280,
+"index": 1,
+"translation": "Son amour pour sa patrie est grand.",
+"analysis": [
+"son amour",
+"pour sa patrie",
+"grand"
+]
+},
+{
+"word_id": 280,
+"index": 2,
+"translation": "Ils ont vécu dans l’amour et la paix.",
+"analysis": [
+"ils ont vécu",
+"dans",
+"l’amour",
+"et la paix"
+]
+},
+{
+"word_id": 281,
+"index": 0,
+"translation": "Le vieil homme s’est assis devant la maison.",
+"analysis": [
+"s’est assis",
+"le vieil homme",
+"devant",
+"la maison"
+]
+},
+{
+"word_id": 281,
+"index": 1,
+"translation": "Le vieil homme était sage.",
+"analysis": [
+"était",
+"le vieil homme",
+"sage"
+]
+},
+{
+"word_id": 281,
+"index": 2,
+"translation": "Nous avons demandé son avis au cheikh.",
+"analysis": [
+"nous avons demandé",
+"le cheikh",
+"au sujet de",
+"son avis"
+]
+},
+{
+"word_id": 282,
+"index": 0,
+"translation": "Une grande récompense l’attend.",
+"analysis": [
+"pour lui",
+"une récompense",
+"grande"
+]
+},
+{
+"word_id": 282,
+"index": 1,
+"translation": "L’ouvrier a pris son salaire.",
+"analysis": [
+"a pris",
+"l’ouvrier",
+"son salaire"
+]
+},
+{
+"word_id": 282,
+"index": 2,
+"translation": "Allah ne laisse pas perdre la récompense de ceux qui font le bien.",
+"analysis": [
+"Allah",
+"ne … pas",
+"laisse perdre",
+"la récompense",
+"de ceux qui font le bien"
+]
+},
+{
+"word_id": 283,
+"index": 0,
+"translation": "L’eau est pure.",
+"analysis": [
+"l’eau",
+"pure"
+]
+},
+{
+"word_id": 283,
+"index": 1,
+"translation": "Son cœur est pur.",
+"analysis": [
+"son cœur",
+"pur"
+]
+},
+{
+"word_id": 283,
+"index": 2,
+"translation": "Ses vêtements étaient purs.",
+"analysis": [
+"étaient",
+"ses vêtements",
+"purs"
+]
+},
+{
+"word_id": 284,
+"index": 0,
+"translation": "Cet homme est noble.",
+"analysis": [
+"cet",
+"l’homme",
+"noble"
+]
+},
+{
+"word_id": 284,
+"index": 1,
+"translation": "Sa lignée était noble.",
+"analysis": [
+"était",
+"sa lignée",
+"noble"
+]
+},
+{
+"word_id": 284,
+"index": 2,
+"translation": "Il nous a traités avec un noble caractère.",
+"analysis": [
+"il nous a traités",
+"avec un caractère",
+"noble"
+]
+},
+{
+"word_id": 285,
+"index": 0,
+"translation": "Le soldat est courageux.",
+"analysis": [
+"le soldat",
+"courageux"
+]
+},
+{
+"word_id": 285,
+"index": 1,
+"translation": "Le roi était courageux à la guerre.",
+"analysis": [
+"était",
+"le roi",
+"courageux",
+"dans",
+"la guerre"
+]
+},
+{
+"word_id": 285,
+"index": 2,
+"translation": "Il a combattu avec un cœur courageux.",
+"analysis": [
+"il a combattu",
+"avec un cœur",
+"courageux"
+]
+},
+{
+"word_id": 286,
+"index": 0,
+"translation": "Cet homme n’est pas lâche.",
+"analysis": [
+"n’est pas",
+"cet",
+"l’homme",
+"lâche"
+]
+},
+{
+"word_id": 286,
+"index": 1,
+"translation": "Le lâche fuit la guerre.",
+"analysis": [
+"le lâche",
+"fuit",
+"devant",
+"la guerre"
+]
+},
+{
+"word_id": 286,
+"index": 2,
+"translation": "Ne sois pas lâche.",
+"analysis": [
+"ne … pas",
+"sois",
+"lâche"
+]
+},
+{
+"word_id": 287,
+"index": 0,
+"translation": "Cet homme est généreux.",
+"analysis": [
+"cet",
+"l’homme",
+"généreux"
+]
+},
+{
+"word_id": 287,
+"index": 1,
+"translation": "Le roi était généreux envers les pauvres.",
+"analysis": [
+"était",
+"le roi",
+"généreux",
+"envers",
+"les pauvres"
+]
+},
+{
+"word_id": 287,
+"index": 2,
+"translation": "Son père est un homme généreux.",
+"analysis": [
+"son père",
+"un homme",
+"généreux"
+]
+},
+{
+"word_id": 288,
+"index": 0,
+"translation": "Cet homme est avare.",
+"analysis": [
+"cet",
+"l’homme",
+"avare"
+]
+},
+{
+"word_id": 288,
+"index": 1,
+"translation": "Ne sois pas avare envers ta famille.",
+"analysis": [
+"ne … pas",
+"sois",
+"avare",
+"envers",
+"ta famille"
+]
+},
+{
+"word_id": 288,
+"index": 2,
+"translation": "Les gens n’aiment pas l’avare.",
+"analysis": [
+"l’avare",
+"ne … pas",
+"l’aiment",
+"les gens"
+]
+},
+{
+"word_id": 289,
+"index": 0,
+"translation": "Il a vécu humilié après la défaite.",
+"analysis": [
+"il a vécu",
+"humilié",
+"après",
+"la défaite"
+]
+},
+{
+"word_id": 289,
+"index": 1,
+"translation": "Il est resté humilié toute sa vie.",
+"analysis": [
+"il est resté",
+"humilié",
+"durant",
+"sa vie"
+]
+},
+{
+"word_id": 289,
+"index": 2,
+"translation": "Son attitude était humiliante.",
+"analysis": [
+"était",
+"son attitude",
+"humiliante"
+]
+},
+{
+"word_id": 290,
+"index": 0,
+"translation": "Cette maison est propre.",
+"analysis": [
+"cette",
+"la maison",
+"propre"
+]
+},
+{
+"word_id": 290,
+"index": 1,
+"translation": "L’eau propre est indispensable à la vie.",
+"analysis": [
+"l’eau",
+"propre",
+"indispensable",
+"pour la vie"
+]
+},
+{
+"word_id": 290,
+"index": 2,
+"translation": "La femme a nettoyé la robe jusqu’à ce qu’elle soit propre.",
+"analysis": [
+"a nettoyé",
+"la femme",
+"la robe",
+"jusqu’à",
+"elle est devenue",
+"propre"
+]
+},
+{
+"word_id": 291,
+"index": 0,
+"translation": "L’homme a perdu son argent.",
+"analysis": [
+"a perdu",
+"l’homme",
+"son argent"
+]
+},
+{
+"word_id": 291,
+"index": 1,
+"translation": "La mère a perdu son fils au marché.",
+"analysis": [
+"a perdu",
+"la mère",
+"son fils",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 291,
+"index": 2,
+"translation": "Nous avons perdu le chemin dans la nuit.",
+"analysis": [
+"nous avons perdu",
+"le chemin",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 292,
+"index": 0,
+"translation": "L’étudiant a obtenu le livre.",
+"analysis": [
+"a obtenu",
+"l’étudiant",
+"-",
+"le livre"
+]
+},
+{
+"word_id": 292,
+"index": 1,
+"translation": "La femme a obtenu un nouvel emploi.",
+"analysis": [
+"a obtenu",
+"la femme",
+"-",
+"un travail",
+"nouveau"
+]
+},
+{
+"word_id": 292,
+"index": 2,
+"translation": "Que s’est-il passé au marché ?",
+"analysis": [
+"que",
+"s’est passé",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 293,
+"index": 0,
+"translation": "L’homme a cherché du travail.",
+"analysis": [
+"a cherché",
+"l’homme",
+"après",
+"du travail"
+]
+},
+{
+"word_id": 293,
+"index": 1,
+"translation": "Nous avons cherché la vérité.",
+"analysis": [
+"nous avons cherché",
+"après",
+"la vérité"
+]
+},
+{
+"word_id": 293,
+"index": 2,
+"translation": "La femme a cherché son fils partout.",
+"analysis": [
+"a cherché",
+"la femme",
+"après",
+"son fils",
+"dans",
+"chaque",
+"endroit"
+]
+},
+{
+"word_id": 294,
+"index": 0,
+"translation": "L’homme a changé d’avis.",
+"analysis": [
+"a changé",
+"l’homme",
+"son avis"
+]
+},
+{
+"word_id": 294,
+"index": 1,
+"translation": "Nous avons changé notre plan.",
+"analysis": [
+"nous avons changé",
+"notre plan"
+]
+},
+{
+"word_id": 294,
+"index": 2,
+"translation": "La ville a beaucoup changé après la guerre.",
+"analysis": [
+"a changé",
+"la ville",
+"beaucoup",
+"après",
+"la guerre"
+]
+},
+{
+"word_id": 295,
+"index": 0,
+"translation": "L’homme est retourné chez lui.",
+"analysis": [
+"est retourné",
+"l’homme",
+"à",
+"sa maison"
+]
+},
+{
+"word_id": 295,
+"index": 1,
+"translation": "Les oiseaux sont revenus au printemps.",
+"analysis": [
+"sont revenus",
+"les oiseaux",
+"au",
+"le printemps"
+]
+},
+{
+"word_id": 295,
+"index": 2,
+"translation": "Nous sommes revenus du voyage sains et saufs.",
+"analysis": [
+"nous sommes revenus",
+"de",
+"le voyage",
+"sains et saufs"
+]
+},
+{
+"word_id": 296,
+"index": 0,
+"translation": "L’homme a rendu le livre à son propriétaire.",
+"analysis": [
+"a rendu",
+"l’homme",
+"le livre",
+"-",
+"son propriétaire"
+]
+},
+{
+"word_id": 296,
+"index": 1,
+"translation": "La femme a répondu à la question.",
+"analysis": [
+"a répondu",
+"la femme",
+"à",
+"la question"
+]
+},
+{
+"word_id": 296,
+"index": 2,
+"translation": "Nous avons rendu le salut.",
+"analysis": [
+"nous avons rendu",
+"le salut"
+]
+},
+{
+"word_id": 297,
+"index": 0,
+"translation": "Le cheikh a enseigné aux étudiants.",
+"analysis": [
+"a enseigné",
+"le cheikh",
+"les étudiants"
+]
+},
+{
+"word_id": 297,
+"index": 1,
+"translation": "La mère nous a enseigné la sincérité.",
+"analysis": [
+"nous a enseigné",
+"la mère",
+"la sincérité"
+]
+},
+{
+"word_id": 297,
+"index": 2,
+"translation": "Mon père m’a enseigné la patience.",
+"analysis": [
+"m’a enseigné",
+"mon père",
+"la patience"
+]
+},
+{
+"word_id": 298,
+"index": 0,
+"translation": "Le professeur a remarqué l’erreur de l’étudiant.",
+"analysis": [
+"a remarqué",
+"le professeur",
+"l’erreur",
+"de l’étudiant"
+]
+},
+{
+"word_id": 298,
+"index": 1,
+"translation": "Nous avons remarqué un changement dans la ville.",
+"analysis": [
+"nous avons remarqué",
+"un changement",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 298,
+"index": 2,
+"translation": "La femme a remarqué sa tristesse.",
+"analysis": [
+"a remarqué",
+"la femme",
+"sa tristesse"
+]
+},
+{
+"word_id": 299,
+"index": 0,
+"translation": "L’homme a pris la clé de la maison.",
+"analysis": [
+"a pris",
+"l’homme",
+"la clé",
+"de la maison"
+]
+},
+{
+"word_id": 299,
+"index": 1,
+"translation": "J’ai perdu ma clé.",
+"analysis": [
+"j’ai perdu",
+"ma clé"
+]
+},
+{
+"word_id": 299,
+"index": 2,
+"translation": "Cette clé est petite.",
+"analysis": [
+"cette",
+"la clé",
+"petite"
+]
+},
+{
+"word_id": 300,
+"index": 0,
+"translation": "Le garçon est entré dans la pièce.",
+"analysis": [
+"est entré",
+"le garçon",
+"la pièce"
+]
+},
+{
+"word_id": 300,
+"index": 1,
+"translation": "Cette pièce est propre.",
+"analysis": [
+"cette",
+"la pièce",
+"propre"
+]
+},
+{
+"word_id": 300,
+"index": 2,
+"translation": "Nous nous sommes assis dans la pièce.",
+"analysis": [
+"nous nous sommes assis",
+"dans",
+"la pièce"
+]
 }
 ]
