@@ -1,0 +1,1538 @@
+{
+ "words": {
+  "151": [
+   "avec"
+  ],
+  "152": [
+   "après"
+  ],
+  "153": [
+   "avant"
+  ],
+  "154": [
+   "chez / auprès de"
+  ],
+  "155": [
+   "entre"
+  ],
+  "156": [
+   "jusqu’à"
+  ],
+  "157": [
+   "quand / si"
+  ],
+  "158": [
+   "se lever / apparaître",
+   "le lever"
+  ],
+  "159": [
+   "se coucher (soleil)",
+   "le coucher du soleil"
+  ],
+  "160": [
+   "arriver",
+   "l’arrivée"
+  ],
+  "161": [
+   "poser / placer",
+   "le fait de poser / la position"
+  ],
+  "162": [
+   "lever",
+   "le fait de lever"
+  ],
+  "163": [
+   "baisser",
+   "le fait de baisser"
+  ],
+  "164": [
+   "nettoyer",
+   "le nettoyage"
+  ],
+  "165": [
+   "réfléchir",
+   "la réflexion"
+  ],
+  "166": [
+   "indiquer",
+   "l’indication / le signe"
+  ],
+  "167": [
+   "rendre visite",
+   "la visite"
+  ],
+  "168": [
+   "défendre",
+   "la défense"
+  ],
+  "169": [
+   "se réunir",
+   "la réunion"
+  ],
+  "170": [
+   "le garçon / l’enfant"
+  ],
+  "171": [
+   "l’enfant"
+  ],
+  "172": [
+   "l’ami"
+  ],
+  "173": [
+   "l’étudiant"
+  ],
+  "174": [
+   "la mère"
+  ],
+  "175": [
+   "le père"
+  ],
+  "176": [
+   "le frère"
+  ],
+  "177": [
+   "l’arbre"
+  ],
+  "178": [
+   "le jardin"
+  ],
+  "179": [
+   "l’école"
+  ],
+  "180": [
+   "le marché"
+  ],
+  "181": [
+   "le fleuve"
+  ],
+  "182": [
+   "grand"
+  ],
+  "183": [
+   "petit"
+  ],
+  "184": [
+   "beau"
+  ],
+  "185": [
+   "long / grand"
+  ],
+  "186": [
+   "nouveau"
+  ],
+  "187": [
+   "ancien"
+  ],
+  "188": [
+   "beaucoup"
+  ],
+  "189": [
+   "bon"
+  ],
+  "190": [
+   "chaud"
+  ],
+  "191": [
+   "froid"
+  ],
+  "192": [
+   "particule interrogative"
+  ],
+  "193": [
+   "comment"
+  ],
+  "194": [
+   "où"
+  ],
+  "195": [
+   "quand (interrogatif)"
+  ],
+  "196": [
+   "pourquoi"
+  ],
+  "197": [
+   "qui"
+  ],
+  "198": [
+   "que / quoi"
+  ],
+  "199": [
+   "chaque / tout"
+  ],
+  "200": [
+   "ne … pas / non"
+  ]
+ },
+ "sentences": {
+  "151": [
+   [
+    "Le garçon a joué avec ses amis.",
+    [
+     "a joué",
+     "le garçon",
+     "avec",
+     "ses amis"
+    ]
+   ],
+   [
+    "La femme s’est assise avec sa mère.",
+    [
+     "s’est assise",
+     "la femme",
+     "avec",
+     "sa mère"
+    ]
+   ],
+   [
+    "Nous avons voyagé avec la famille.",
+    [
+     "nous avons voyagé",
+     "avec",
+     "la famille"
+    ]
+   ]
+  ],
+  "152": [
+   [
+    "L’homme est revenu après le voyage.",
+    [
+     "est revenu",
+     "l’homme",
+     "après",
+     "le voyage"
+    ]
+   ],
+   [
+    "Nous avons dormi après le dîner.",
+    [
+     "nous avons dormi",
+     "après",
+     "le dîner"
+    ]
+   ],
+   [
+    "Nous avons compris la leçon après l’explication.",
+    [
+     "nous avons compris",
+     "la leçon",
+     "après",
+     "l’explication"
+    ]
+   ]
+  ],
+  "153": [
+   [
+    "L’homme s’est réveillé avant l’aube.",
+    [
+     "s’est réveillé",
+     "l’homme",
+     "avant",
+     "l’aube"
+    ]
+   ],
+   [
+    "Nous sommes arrivés avant le rendez-vous.",
+    [
+     "nous sommes arrivés",
+     "avant",
+     "le rendez-vous"
+    ]
+   ],
+   [
+    "L’homme a travaillé avant le lever du soleil.",
+    [
+     "a travaillé",
+     "l’homme",
+     "avant",
+     "le lever",
+     "le soleil"
+    ]
+   ]
+  ],
+  "154": [
+   [
+    "Nous nous sommes assis au bord du fleuve.",
+    [
+     "nous nous sommes assis",
+     "au bord de",
+     "le fleuve"
+    ]
+   ],
+   [
+    "L’homme n’a pas d’argent.",
+    [
+     "n’est pas",
+     "auprès de",
+     "l’homme",
+     "argent"
+    ]
+   ],
+   [
+    "Nous nous sommes réunis près de la mosquée.",
+    [
+     "nous nous sommes réunis",
+     "près de",
+     "la mosquée"
+    ]
+   ]
+  ],
+  "155": [
+   [
+    "L’homme s’est assis entre ses deux fils.",
+    [
+     "s’est assis",
+     "l’homme",
+     "entre",
+     "ses deux fils"
+    ]
+   ],
+   [
+    "Une dispute a éclaté entre les deux voisins.",
+    [
+     "a éclaté",
+     "une dispute",
+     "entre",
+     "les deux voisins"
+    ]
+   ],
+   [
+    "Nous avons séparé les deux frères.",
+    [
+     "nous avons séparé",
+     "entre",
+     "les deux frères"
+    ]
+   ]
+  ],
+  "156": [
+   [
+    "Nous avons attendu jusqu’au matin.",
+    [
+     "nous avons attendu",
+     "jusqu’à",
+     "le matin"
+    ]
+   ],
+   [
+    "Nous avons marché jusqu’à la ville.",
+    [
+     "nous avons marché",
+     "jusqu’à",
+     "la ville"
+    ]
+   ],
+   [
+    "L’homme a été patient jusqu’à la fin.",
+    [
+     "a été patient",
+     "l’homme",
+     "jusqu’à",
+     "la fin"
+    ]
+   ]
+  ],
+  "157": [
+   [
+    "Quand la nuit venait, nous dormions.",
+    [
+     "quand",
+     "est venue",
+     "la nuit",
+     "nous dormions"
+    ]
+   ],
+   [
+    "Si tu voyages, prends de l’eau.",
+    [
+     "quand",
+     "tu voyages",
+     "alors prends",
+     "de l’eau"
+    ]
+   ],
+   [
+    "Quand le soleil se levait, nous nous réveillions.",
+    [
+     "quand",
+     "s’est levé",
+     "le soleil",
+     "nous nous réveillions"
+    ]
+   ]
+  ],
+  "158": [
+   [
+    "Le soleil s’est levé derrière la montagne.",
+    [
+     "s’est levé",
+     "le soleil",
+     "derrière",
+     "la montagne"
+    ]
+   ],
+   [
+    "La lune s’est levée au-dessus de la mer.",
+    [
+     "s’est levée",
+     "la lune",
+     "au-dessus de",
+     "la mer"
+    ]
+   ],
+   [
+    "Les étoiles sont apparues le soir.",
+    [
+     "sont apparues",
+     "les étoiles",
+     "le soir"
+    ]
+   ]
+  ],
+  "159": [
+   [
+    "Le soleil s’est couché derrière la mer.",
+    [
+     "s’est couché",
+     "le soleil",
+     "derrière",
+     "la mer"
+    ]
+   ],
+   [
+    "Quand le soleil s’est couché, nous sommes rentrés.",
+    [
+     "quand",
+     "s’est couché",
+     "le soleil",
+     "nous sommes rentrés"
+    ]
+   ],
+   [
+    "L’étoile a disparu avant l’aube.",
+    [
+     "a disparu",
+     "l’étoile",
+     "avant",
+     "l’aube"
+    ]
+   ]
+  ],
+  "160": [
+   [
+    "L’homme est arrivé dans la ville.",
+    [
+     "est arrivé",
+     "l’homme",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "La lettre est arrivée aujourd’hui.",
+    [
+     "est arrivée",
+     "la lettre",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Nous sommes arrivés avant le coucher du soleil.",
+    [
+     "nous sommes arrivés",
+     "avant",
+     "le coucher",
+     "le soleil"
+    ]
+   ]
+  ],
+  "161": [
+   [
+    "L’homme a posé la clé sur la table.",
+    [
+     "a posé",
+     "l’homme",
+     "la clé",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "La mère a couché l’enfant dans le lit.",
+    [
+     "a couché",
+     "la mère",
+     "l’enfant",
+     "dans",
+     "le lit"
+    ]
+   ],
+   [
+    "Nous avons établi un nouveau plan.",
+    [
+     "nous avons établi",
+     "un plan",
+     "nouveau"
+    ]
+   ]
+  ],
+  "162": [
+   [
+    "L’homme a soulevé la pierre.",
+    [
+     "a soulevé",
+     "l’homme",
+     "la pierre"
+    ]
+   ],
+   [
+    "L’étudiante a levé la main.",
+    [
+     "a levé",
+     "l’étudiante",
+     "sa main"
+    ]
+   ],
+   [
+    "Nous avons élevé la voix.",
+    [
+     "nous avons élevé",
+     "notre voix"
+    ]
+   ]
+  ],
+  "163": [
+   [
+    "L’homme a baissé la voix.",
+    [
+     "a baissé",
+     "l’homme",
+     "sa voix"
+    ]
+   ],
+   [
+    "L’entreprise a baissé les prix.",
+    [
+     "a baissé",
+     "l’entreprise",
+     "les prix"
+    ]
+   ],
+   [
+    "Nous avons baissé la tête par respect.",
+    [
+     "nous avons baissé",
+     "nos têtes",
+     "par respect"
+    ]
+   ]
+  ],
+  "164": [
+   [
+    "L’homme a nettoyé la maison.",
+    [
+     "a nettoyé",
+     "l’homme",
+     "la maison"
+    ]
+   ],
+   [
+    "La femme a nettoyé la cuisine.",
+    [
+     "a nettoyé",
+     "la femme",
+     "la cuisine"
+    ]
+   ],
+   [
+    "Nous avons nettoyé le jardin ensemble.",
+    [
+     "nous avons nettoyé",
+     "le jardin",
+     "ensemble"
+    ]
+   ]
+  ],
+  "165": [
+   [
+    "L’homme a réfléchi au problème.",
+    [
+     "a réfléchi",
+     "l’homme",
+     "à",
+     "le problème"
+    ]
+   ],
+   [
+    "L’étudiante a longuement réfléchi.",
+    [
+     "a réfléchi",
+     "l’étudiante",
+     "longtemps"
+    ]
+   ],
+   [
+    "Nous avons réfléchi à une nouvelle solution.",
+    [
+     "nous avons réfléchi",
+     "à",
+     "une solution",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "166": [
+   [
+    "L’homme a indiqué la porte.",
+    [
+     "a indiqué",
+     "l’homme",
+     "vers",
+     "la porte"
+    ]
+   ],
+   [
+    "La professeure a montré la carte.",
+    [
+     "a montré",
+     "la professeure",
+     "vers",
+     "la carte"
+    ]
+   ],
+   [
+    "Nous avons indiqué le bon chemin.",
+    [
+     "nous avons indiqué",
+     "vers",
+     "le chemin",
+     "juste"
+    ]
+   ]
+  ],
+  "167": [
+   [
+    "L’homme a rendu visite à son ami.",
+    [
+     "a rendu visite",
+     "l’homme",
+     "son ami"
+    ]
+   ],
+   [
+    "La famille a visité le musée.",
+    [
+     "a visité",
+     "la famille",
+     "le musée"
+    ]
+   ],
+   [
+    "Nous avons rendu visite à notre grand-mère au village.",
+    [
+     "nous avons rendu visite",
+     "notre grand-mère",
+     "dans",
+     "le village"
+    ]
+   ]
+  ],
+  "168": [
+   [
+    "L’homme a défendu sa famille.",
+    [
+     "a défendu",
+     "l’homme",
+     "pour",
+     "sa famille"
+    ]
+   ],
+   [
+    "L’avocate a défendu l’homme.",
+    [
+     "a défendu",
+     "l’avocate",
+     "pour",
+     "l’homme"
+    ]
+   ],
+   [
+    "Nous avons défendu nos opinions.",
+    [
+     "nous avons défendu",
+     "pour",
+     "nos opinions"
+    ]
+   ]
+  ],
+  "169": [
+   [
+    "Les hommes se sont réunis sur la place.",
+    [
+     "se sont réunis",
+     "les hommes",
+     "sur",
+     "la place"
+    ]
+   ],
+   [
+    "La famille s’est réunie pour le dîner.",
+    [
+     "s’est réunie",
+     "la famille",
+     "pour le dîner"
+    ]
+   ],
+   [
+    "Nous nous sommes réunis pour discuter du problème.",
+    [
+     "nous nous sommes réunis",
+     "pour discuter de",
+     "le problème"
+    ]
+   ]
+  ],
+  "170": [
+   [
+    "Cet homme a un seul fils.",
+    [
+     "pour ce",
+     "l’homme",
+     "un fils",
+     "unique"
+    ]
+   ],
+   [
+    "Ce garçon est intelligent.",
+    [
+     "ce",
+     "le garçon",
+     "intelligent"
+    ]
+   ],
+   [
+    "La mère a porté son enfant.",
+    [
+     "a porté",
+     "la mère",
+     "son enfant"
+    ]
+   ]
+  ],
+  "171": [
+   [
+    "L’enfant a pleuré pendant la nuit.",
+    [
+     "a pleuré",
+     "l’enfant",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Cet enfant est beau.",
+    [
+     "cet",
+     "l’enfant",
+     "beau"
+    ]
+   ],
+   [
+    "L’enfant a joué dans la rue.",
+    [
+     "a joué",
+     "l’enfant",
+     "dans",
+     "la rue"
+    ]
+   ]
+  ],
+  "172": [
+   [
+    "L’homme a rendu visite à son vieil ami.",
+    [
+     "a rendu visite",
+     "l’homme",
+     "son ami",
+     "ancien"
+    ]
+   ],
+   [
+    "Cet homme est mon ami.",
+    [
+     "ce",
+     "l’homme",
+     "mon ami"
+    ]
+   ],
+   [
+    "Nous avons écrit une lettre à notre ami.",
+    [
+     "nous avons écrit",
+     "une lettre",
+     "à notre ami"
+    ]
+   ]
+  ],
+  "173": [
+   [
+    "L’étudiant a étudié à la bibliothèque.",
+    [
+     "a étudié",
+     "l’étudiant",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "Cet étudiant est assidu.",
+    [
+     "cet",
+     "l’étudiant",
+     "assidu"
+    ]
+   ],
+   [
+    "L’étudiant a répondu à la question.",
+    [
+     "a répondu",
+     "l’étudiant",
+     "à",
+     "la question"
+    ]
+   ]
+  ],
+  "174": [
+   [
+    "La mère a cuisiné le repas.",
+    [
+     "a cuisiné",
+     "la mère",
+     "le repas"
+    ]
+   ],
+   [
+    "Cette mère est patiente.",
+    [
+     "cette",
+     "la mère",
+     "patiente"
+    ]
+   ],
+   [
+    "Le garçon a remercié sa mère.",
+    [
+     "a remercié",
+     "le garçon",
+     "sa mère"
+    ]
+   ]
+  ],
+  "175": [
+   [
+    "Le père a travaillé au marché.",
+    [
+     "a travaillé",
+     "le père",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Ce père est généreux.",
+    [
+     "ce",
+     "le père",
+     "généreux"
+    ]
+   ],
+   [
+    "L’enfant a aimé son père.",
+    [
+     "a aimé",
+     "l’enfant",
+     "son père"
+    ]
+   ]
+  ],
+  "176": [
+   [
+    "L’homme a aidé son frère.",
+    [
+     "a aidé",
+     "l’homme",
+     "son frère"
+    ]
+   ],
+   [
+    "C’est mon grand frère.",
+    [
+     "c’est",
+     "mon frère",
+     "l’aîné"
+    ]
+   ],
+   [
+    "Les deux garçons ont joué avec leurs frères.",
+    [
+     "ont joué",
+     "les deux garçons",
+     "avec",
+     "leurs frères"
+    ]
+   ]
+  ],
+  "177": [
+   [
+    "L’arbre a poussé vite.",
+    [
+     "a poussé",
+     "l’arbre",
+     "vite"
+    ]
+   ],
+   [
+    "Cet arbre est haut.",
+    [
+     "cet",
+     "l’arbre",
+     "haut"
+    ]
+   ],
+   [
+    "L’homme a abattu l’arbre.",
+    [
+     "a abattu",
+     "l’homme",
+     "l’arbre"
+    ]
+   ]
+  ],
+  "178": [
+   [
+    "Les enfants ont joué dans le jardin.",
+    [
+     "ont joué",
+     "les enfants",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "Ce jardin est beau.",
+    [
+     "ce",
+     "le jardin",
+     "beau"
+    ]
+   ],
+   [
+    "Nous avons planté les roses dans le jardin.",
+    [
+     "nous avons planté",
+     "les roses",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "179": [
+   [
+    "Le gouvernement a construit une nouvelle école.",
+    [
+     "a construit",
+     "le gouvernement",
+     "une école",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Cette école est grande.",
+    [
+     "cette",
+     "l’école",
+     "grande"
+    ]
+   ],
+   [
+    "L’homme a enseigné dans cette école.",
+    [
+     "a enseigné",
+     "l’homme",
+     "dans",
+     "cette",
+     "école"
+    ]
+   ]
+  ],
+  "180": [
+   [
+    "La femme a vendu les légumes au marché.",
+    [
+     "a vendu",
+     "la femme",
+     "les légumes",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Ce marché est bondé.",
+    [
+     "ce",
+     "le marché",
+     "bondé"
+    ]
+   ],
+   [
+    "Nous avons acheté les fruits au marché.",
+    [
+     "nous avons acheté",
+     "les fruits",
+     "de",
+     "le marché"
+    ]
+   ]
+  ],
+  "181": [
+   [
+    "Les moutons ont bu au fleuve.",
+    [
+     "ont bu",
+     "les moutons",
+     "de",
+     "le fleuve"
+    ]
+   ],
+   [
+    "Ce fleuve est long.",
+    [
+     "ce",
+     "le fleuve",
+     "long"
+    ]
+   ],
+   [
+    "Les garçons ont nagé dans le fleuve.",
+    [
+     "ont nagé",
+     "les garçons",
+     "dans",
+     "le fleuve"
+    ]
+   ]
+  ],
+  "182": [
+   [
+    "C’est une grande maison.",
+    [
+     "c’est",
+     "une maison",
+     "grande"
+    ]
+   ],
+   [
+    "L’éléphant est un grand animal.",
+    [
+     "l’éléphant",
+     "un animal",
+     "grand"
+    ]
+   ],
+   [
+    "Le garçon est devenu un grand homme.",
+    [
+     "est devenu",
+     "le garçon",
+     "un homme",
+     "grand"
+    ]
+   ]
+  ],
+  "183": [
+   [
+    "C’est une petite maison.",
+    [
+     "c’est",
+     "une maison",
+     "petite"
+    ]
+   ],
+   [
+    "L’enfant est très petit.",
+    [
+     "l’enfant",
+     "petit",
+     "très"
+    ]
+   ],
+   [
+    "Nous avons acheté un petit livre.",
+    [
+     "nous avons acheté",
+     "un livre",
+     "petit"
+    ]
+   ]
+  ],
+  "184": [
+   [
+    "C’est un beau paysage.",
+    [
+     "c’est",
+     "un paysage",
+     "beau"
+    ]
+   ],
+   [
+    "Sa voix est belle.",
+    [
+     "sa voix",
+     "belle"
+    ]
+   ],
+   [
+    "Nous avons vu un beau paysage depuis la montagne.",
+    [
+     "nous avons vu",
+     "un paysage",
+     "beau",
+     "de",
+     "la montagne"
+    ]
+   ]
+  ],
+  "185": [
+   [
+    "C’est un homme de grande taille.",
+    [
+     "c’est",
+     "un homme",
+     "de grande taille"
+    ]
+   ],
+   [
+    "L’attente a été longue.",
+    [
+     "était",
+     "l’attente",
+     "longue"
+    ]
+   ],
+   [
+    "Nous avons lu un long livre.",
+    [
+     "nous avons lu",
+     "un livre",
+     "long"
+    ]
+   ]
+  ],
+  "186": [
+   [
+    "L’homme a acheté une nouvelle maison.",
+    [
+     "a acheté",
+     "l’homme",
+     "une maison",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Ce livre est nouveau.",
+    [
+     "ce",
+     "le livre",
+     "nouveau"
+    ]
+   ],
+   [
+    "Nous avons commencé une nouvelle vie.",
+    [
+     "nous avons commencé",
+     "une vie",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "187": [
+   [
+    "C’est une vieille maison.",
+    [
+     "c’est",
+     "une maison",
+     "vieille"
+    ]
+   ],
+   [
+    "Nous avons lu un vieux livre.",
+    [
+     "nous avons lu",
+     "un livre",
+     "vieux"
+    ]
+   ],
+   [
+    "Ce chemin est très ancien.",
+    [
+     "ce",
+     "le chemin",
+     "ancien",
+     "très"
+    ]
+   ]
+  ],
+  "188": [
+   [
+    "Il a beaucoup d’argent.",
+    [
+     "il a",
+     "argent",
+     "beaucoup"
+    ]
+   ],
+   [
+    "Nous avons bu beaucoup d’eau.",
+    [
+     "nous avons bu",
+     "eau",
+     "beaucoup"
+    ]
+   ],
+   [
+    "Dans cette ville il y a beaucoup de gens.",
+    [
+     "dans",
+     "cette",
+     "la ville",
+     "gens",
+     "nombreux"
+    ]
+   ]
+  ],
+  "189": [
+   [
+    "C’est une bonne nourriture.",
+    [
+     "c’est",
+     "nourriture",
+     "bonne"
+    ]
+   ],
+   [
+    "Ton travail est bon.",
+    [
+     "ton travail",
+     "bon"
+    ]
+   ],
+   [
+    "Cet étudiant est bon dans ses leçons.",
+    [
+     "cet",
+     "l’étudiant",
+     "bon",
+     "dans",
+     "ses leçons"
+    ]
+   ]
+  ],
+  "190": [
+   [
+    "Il fait chaud aujourd’hui.",
+    [
+     "le temps",
+     "chaud",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "L’homme a bu du thé chaud.",
+    [
+     "a bu",
+     "l’homme",
+     "du thé",
+     "chaud"
+    ]
+   ],
+   [
+    "Cette eau est très chaude.",
+    [
+     "cette",
+     "l’eau",
+     "chaude",
+     "très"
+    ]
+   ]
+  ],
+  "191": [
+   [
+    "Il fait froid en hiver.",
+    [
+     "le temps",
+     "froid",
+     "en",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Nous avons bu de l’eau froide.",
+    [
+     "nous avons bu",
+     "de l’eau",
+     "froide"
+    ]
+   ],
+   [
+    "Cette maison est froide la nuit.",
+    [
+     "cette",
+     "la maison",
+     "froide",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "192": [
+   [
+    "Vas-tu bien ?",
+    [
+     "(particule interrogative)",
+     "toi",
+     "bien"
+    ]
+   ],
+   [
+    "As-tu vu l’homme ?",
+    [
+     "(particule interrogative)",
+     "as-tu vu",
+     "l’homme"
+    ]
+   ],
+   [
+    "As-tu le temps ?",
+    [
+     "(particule interrogative)",
+     "as-tu",
+     "temps"
+    ]
+   ]
+  ],
+  "193": [
+   [
+    "Comment vas-tu ?",
+    [
+     "comment",
+     "ton état"
+    ]
+   ],
+   [
+    "Comment es-tu arrivé ici ?",
+    [
+     "comment",
+     "es-tu arrivé",
+     "à",
+     "ici"
+    ]
+   ],
+   [
+    "Je ne sais pas comment il a fait cela.",
+    [
+     "ne … pas",
+     "je sais",
+     "comment",
+     "il a fait",
+     "cela"
+    ]
+   ]
+  ],
+  "194": [
+   [
+    "Où est ta maison ?",
+    [
+     "où",
+     "ta maison"
+    ]
+   ],
+   [
+    "Où la femme est-elle allée ?",
+    [
+     "où",
+     "est allée",
+     "la femme"
+    ]
+   ],
+   [
+    "Je ne sais pas où est l’école.",
+    [
+     "ne … pas",
+     "je sais",
+     "où",
+     "l’école"
+    ]
+   ]
+  ],
+  "195": [
+   [
+    "Quand reviens-tu ?",
+    [
+     "quand",
+     "reviens-tu"
+    ]
+   ],
+   [
+    "Quand la leçon a-t-elle commencé ?",
+    [
+     "quand",
+     "a commencé",
+     "la leçon"
+    ]
+   ],
+   [
+    "Je ne sais pas quand il arrive.",
+    [
+     "ne … pas",
+     "je sais",
+     "quand",
+     "il arrive"
+    ]
+   ]
+  ],
+  "196": [
+   [
+    "Pourquoi as-tu pleuré ?",
+    [
+     "pourquoi",
+     "as-tu pleuré"
+    ]
+   ],
+   [
+    "Pourquoi as-tu quitté la maison ?",
+    [
+     "pourquoi",
+     "as-tu quitté",
+     "la maison"
+    ]
+   ],
+   [
+    "Pourquoi ce chemin est-il si long ?",
+    [
+     "pourquoi",
+     "ce",
+     "chemin",
+     "long"
+    ]
+   ]
+  ],
+  "197": [
+   [
+    "Qui est cet homme ?",
+    [
+     "qui",
+     "ce",
+     "homme"
+    ]
+   ],
+   [
+    "Qui a écrit ce livre ?",
+    [
+     "qui",
+     "a écrit",
+     "ce",
+     "livre"
+    ]
+   ],
+   [
+    "Je ne sais pas qui a fait cela.",
+    [
+     "ne … pas",
+     "je sais",
+     "qui",
+     "a fait",
+     "cela"
+    ]
+   ]
+  ],
+  "198": [
+   [
+    "Qu’as-tu fait aujourd’hui ?",
+    [
+     "que",
+     "as-tu fait",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Que veux-tu ?",
+    [
+     "que",
+     "veux-tu"
+    ]
+   ],
+   [
+    "Je ne sais pas ce qui s’est passé.",
+    [
+     "ne … pas",
+     "je sais",
+     "ce que",
+     "s’est passé"
+    ]
+   ]
+  ],
+  "199": [
+   [
+    "Chaque homme a une opinion.",
+    [
+     "chaque",
+     "homme",
+     "il a",
+     "une opinion"
+    ]
+   ],
+   [
+    "Nous avons lu chaque livre de la bibliothèque.",
+    [
+     "nous avons lu",
+     "chaque",
+     "livre",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "Tous les gens sont venus.",
+    [
+     "sont venus",
+     "tous",
+     "les gens"
+    ]
+   ]
+  ],
+  "200": [
+   [
+    "Je ne connais pas la réponse.",
+    [
+     "ne … pas",
+     "je sais",
+     "la réponse"
+    ]
+   ],
+   [
+    "Non, je ne suis pas allé.",
+    [
+     "non",
+     "je ne suis pas allé"
+    ]
+   ],
+   [
+    "Cela ne suffit pas.",
+    [
+     "cela",
+     "ne … pas",
+     "suffit"
+    ]
+   ]
+  ]
+ }
+}

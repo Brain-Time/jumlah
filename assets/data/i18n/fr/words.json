@@ -708,5 +708,217 @@
 {
 "id": 150,
 "translation": "au sujet de / de"
+},
+{
+"id": 151,
+"translation": "avec"
+},
+{
+"id": 152,
+"translation": "après"
+},
+{
+"id": 153,
+"translation": "avant"
+},
+{
+"id": 154,
+"translation": "chez / auprès de"
+},
+{
+"id": 155,
+"translation": "entre"
+},
+{
+"id": 156,
+"translation": "jusqu’à"
+},
+{
+"id": 157,
+"translation": "quand / si"
+},
+{
+"id": 158,
+"translation": "se lever / apparaître",
+"masdar_translation": "le lever"
+},
+{
+"id": 159,
+"translation": "se coucher (soleil)",
+"masdar_translation": "le coucher du soleil"
+},
+{
+"id": 160,
+"translation": "arriver",
+"masdar_translation": "l’arrivée"
+},
+{
+"id": 161,
+"translation": "poser / placer",
+"masdar_translation": "le fait de poser / la position"
+},
+{
+"id": 162,
+"translation": "lever",
+"masdar_translation": "le fait de lever"
+},
+{
+"id": 163,
+"translation": "baisser",
+"masdar_translation": "le fait de baisser"
+},
+{
+"id": 164,
+"translation": "nettoyer",
+"masdar_translation": "le nettoyage"
+},
+{
+"id": 165,
+"translation": "réfléchir",
+"masdar_translation": "la réflexion"
+},
+{
+"id": 166,
+"translation": "indiquer",
+"masdar_translation": "l’indication / le signe"
+},
+{
+"id": 167,
+"translation": "rendre visite",
+"masdar_translation": "la visite"
+},
+{
+"id": 168,
+"translation": "défendre",
+"masdar_translation": "la défense"
+},
+{
+"id": 169,
+"translation": "se réunir",
+"masdar_translation": "la réunion"
+},
+{
+"id": 170,
+"translation": "le garçon / l’enfant"
+},
+{
+"id": 171,
+"translation": "l’enfant"
+},
+{
+"id": 172,
+"translation": "l’ami"
+},
+{
+"id": 173,
+"translation": "l’étudiant"
+},
+{
+"id": 174,
+"translation": "la mère"
+},
+{
+"id": 175,
+"translation": "le père"
+},
+{
+"id": 176,
+"translation": "le frère"
+},
+{
+"id": 177,
+"translation": "l’arbre"
+},
+{
+"id": 178,
+"translation": "le jardin"
+},
+{
+"id": 179,
+"translation": "l’école"
+},
+{
+"id": 180,
+"translation": "le marché"
+},
+{
+"id": 181,
+"translation": "le fleuve"
+},
+{
+"id": 182,
+"translation": "grand"
+},
+{
+"id": 183,
+"translation": "petit"
+},
+{
+"id": 184,
+"translation": "beau"
+},
+{
+"id": 185,
+"translation": "long / grand"
+},
+{
+"id": 186,
+"translation": "nouveau"
+},
+{
+"id": 187,
+"translation": "ancien"
+},
+{
+"id": 188,
+"translation": "beaucoup"
+},
+{
+"id": 189,
+"translation": "bon"
+},
+{
+"id": 190,
+"translation": "chaud"
+},
+{
+"id": 191,
+"translation": "froid"
+},
+{
+"id": 192,
+"translation": "particule interrogative"
+},
+{
+"id": 193,
+"translation": "comment"
+},
+{
+"id": 194,
+"translation": "où"
+},
+{
+"id": 195,
+"translation": "quand (interrogatif)"
+},
+{
+"id": 196,
+"translation": "pourquoi"
+},
+{
+"id": 197,
+"translation": "qui"
+},
+{
+"id": 198,
+"translation": "que / quoi"
+},
+{
+"id": 199,
+"translation": "chaque / tout"
+},
+{
+"id": 200,
+"translation": "ne … pas / non"
 }
 ]
