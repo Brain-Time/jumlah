@@ -498,5 +498,215 @@
 "id": 100,
 "translation": "être bon / convenable",
 "masdar_translation": "la droiture"
+},
+{
+"id": 101,
+"translation": "l’homme"
+},
+{
+"id": 102,
+"translation": "la femme"
+},
+{
+"id": 103,
+"translation": "la maison"
+},
+{
+"id": 104,
+"translation": "l’eau"
+},
+{
+"id": 105,
+"translation": "le jour"
+},
+{
+"id": 106,
+"translation": "le cœur"
+},
+{
+"id": 107,
+"translation": "l’œil"
+},
+{
+"id": 108,
+"translation": "la mer"
+},
+{
+"id": 109,
+"translation": "la montagne"
+},
+{
+"id": 110,
+"translation": "le soleil"
+},
+{
+"id": 111,
+"translation": "la lune"
+},
+{
+"id": 112,
+"translation": "la nuit"
+},
+{
+"id": 113,
+"translation": "le jour / la journée"
+},
+{
+"id": 114,
+"translation": "la ville"
+},
+{
+"id": 115,
+"translation": "le chemin"
+},
+{
+"id": 116,
+"translation": "la porte"
+},
+{
+"id": 117,
+"translation": "le Seigneur"
+},
+{
+"id": 118,
+"translation": "le mot"
+},
+{
+"id": 119,
+"translation": "la vérité / le droit"
+},
+{
+"id": 120,
+"translation": "le feu"
+},
+{
+"id": 121,
+"translation": "l’argent / les biens"
+},
+{
+"id": 122,
+"translation": "le temps"
+},
+{
+"id": 123,
+"translation": "le livre"
+},
+{
+"id": 124,
+"translation": "le roi"
+},
+{
+"id": 125,
+"translation": "le savoir"
+},
+{
+"id": 126,
+"translation": "empêcher",
+"masdar_translation": "l’empêchement"
+},
+{
+"id": 127,
+"translation": "ordonner",
+"masdar_translation": "l’ordre"
+},
+{
+"id": 128,
+"translation": "promettre",
+"masdar_translation": "la promesse"
+},
+{
+"id": 129,
+"translation": "appeler / invoquer",
+"masdar_translation": "l’invocation / l’appel"
+},
+{
+"id": 130,
+"translation": "témoigner",
+"masdar_translation": "le témoignage"
+},
+{
+"id": 131,
+"translation": "mentir",
+"masdar_translation": "le mensonge"
+},
+{
+"id": 132,
+"translation": "être véridique",
+"masdar_translation": "la sincérité"
+},
+{
+"id": 133,
+"translation": "garder / surveiller",
+"masdar_translation": "la garde"
+},
+{
+"id": 134,
+"translation": "rassembler",
+"masdar_translation": "le rassemblement"
+},
+{
+"id": 135,
+"translation": "séparer",
+"masdar_translation": "la séparation / la différence"
+},
+{
+"id": 136,
+"translation": "le ciel"
+},
+{
+"id": 137,
+"translation": "la terre"
+},
+{
+"id": 138,
+"translation": "l’âme / soi-même"
+},
+{
+"id": 139,
+"translation": "la main"
+},
+{
+"id": 140,
+"translation": "le visage"
+},
+{
+"id": 141,
+"translation": "la tête"
+},
+{
+"id": 142,
+"translation": "le paradis / le jardin"
+},
+{
+"id": 143,
+"translation": "la religion"
+},
+{
+"id": 144,
+"translation": "le mois"
+},
+{
+"id": 145,
+"translation": "l’année"
+},
+{
+"id": 146,
+"translation": "de / à partir de"
+},
+{
+"id": 147,
+"translation": "dans / en"
+},
+{
+"id": 148,
+"translation": "sur"
+},
+{
+"id": 149,
+"translation": "vers / à"
+},
+{
+"id": 150,
+"translation": "au sujet de / de"
 }
 ]

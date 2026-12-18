@@ -1,0 +1,1552 @@
+{
+ "words": {
+  "101": [
+   "l’homme"
+  ],
+  "102": [
+   "la femme"
+  ],
+  "103": [
+   "la maison"
+  ],
+  "104": [
+   "l’eau"
+  ],
+  "105": [
+   "le jour"
+  ],
+  "106": [
+   "le cœur"
+  ],
+  "107": [
+   "l’œil"
+  ],
+  "108": [
+   "la mer"
+  ],
+  "109": [
+   "la montagne"
+  ],
+  "110": [
+   "le soleil"
+  ],
+  "111": [
+   "la lune"
+  ],
+  "112": [
+   "la nuit"
+  ],
+  "113": [
+   "le jour / la journée"
+  ],
+  "114": [
+   "la ville"
+  ],
+  "115": [
+   "le chemin"
+  ],
+  "116": [
+   "la porte"
+  ],
+  "117": [
+   "le Seigneur"
+  ],
+  "118": [
+   "le mot"
+  ],
+  "119": [
+   "la vérité / le droit"
+  ],
+  "120": [
+   "le feu"
+  ],
+  "121": [
+   "l’argent / les biens"
+  ],
+  "122": [
+   "le temps"
+  ],
+  "123": [
+   "le livre"
+  ],
+  "124": [
+   "le roi"
+  ],
+  "125": [
+   "le savoir"
+  ],
+  "126": [
+   "empêcher",
+   "l’empêchement"
+  ],
+  "127": [
+   "ordonner",
+   "l’ordre"
+  ],
+  "128": [
+   "promettre",
+   "la promesse"
+  ],
+  "129": [
+   "appeler / invoquer",
+   "l’invocation / l’appel"
+  ],
+  "130": [
+   "témoigner",
+   "le témoignage"
+  ],
+  "131": [
+   "mentir",
+   "le mensonge"
+  ],
+  "132": [
+   "être véridique",
+   "la sincérité"
+  ],
+  "133": [
+   "garder / surveiller",
+   "la garde"
+  ],
+  "134": [
+   "rassembler",
+   "le rassemblement"
+  ],
+  "135": [
+   "séparer",
+   "la séparation / la différence"
+  ],
+  "136": [
+   "le ciel"
+  ],
+  "137": [
+   "la terre"
+  ],
+  "138": [
+   "l’âme / soi-même"
+  ],
+  "139": [
+   "la main"
+  ],
+  "140": [
+   "le visage"
+  ],
+  "141": [
+   "la tête"
+  ],
+  "142": [
+   "le paradis / le jardin"
+  ],
+  "143": [
+   "la religion"
+  ],
+  "144": [
+   "le mois"
+  ],
+  "145": [
+   "l’année"
+  ],
+  "146": [
+   "de / à partir de"
+  ],
+  "147": [
+   "dans / en"
+  ],
+  "148": [
+   "sur"
+  ],
+  "149": [
+   "vers / à"
+  ],
+  "150": [
+   "au sujet de / de"
+  ]
+ },
+ "sentences": {
+  "101": [
+   [
+    "Un homme est entré dans la maison.",
+    [
+     "est entré",
+     "un homme",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous avons vu un grand homme.",
+    [
+     "nous avons vu",
+     "un homme",
+     "grand"
+    ]
+   ],
+   [
+    "Cet homme est un professeur.",
+    [
+     "ce",
+     "l’homme",
+     "un professeur"
+    ]
+   ]
+  ],
+  "102": [
+   [
+    "Une femme est entrée à l’école.",
+    [
+     "est entrée",
+     "une femme",
+     "l’école"
+    ]
+   ],
+   [
+    "J’ai vu une femme dans le jardin.",
+    [
+     "j’ai vu",
+     "une femme",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "Cette femme est médecin.",
+    [
+     "cette",
+     "la femme",
+     "une femme médecin"
+    ]
+   ]
+  ],
+  "103": [
+   [
+    "L’homme a acheté une petite maison.",
+    [
+     "a acheté",
+     "l’homme",
+     "une maison",
+     "petite"
+    ]
+   ],
+   [
+    "Cette maison est grande.",
+    [
+     "cette",
+     "la maison",
+     "grande"
+    ]
+   ],
+   [
+    "Nous sommes rentrés à la maison le soir.",
+    [
+     "nous sommes rentrés",
+     "à",
+     "la maison",
+     "le soir"
+    ]
+   ]
+  ],
+  "104": [
+   [
+    "Le garçon a bu de l’eau froide.",
+    [
+     "a bu",
+     "le garçon",
+     "de l’eau",
+     "froide"
+    ]
+   ],
+   [
+    "Cette eau est propre.",
+    [
+     "cette",
+     "l’eau",
+     "propre"
+    ]
+   ],
+   [
+    "L’eau a coulé de la montagne.",
+    [
+     "a coulé",
+     "l’eau",
+     "de",
+     "la montagne"
+    ]
+   ]
+  ],
+  "105": [
+   [
+    "Un nouveau jour est arrivé.",
+    [
+     "est arrivé",
+     "un jour",
+     "nouveau"
+    ]
+   ],
+   [
+    "Nous avons travaillé toute la journée.",
+    [
+     "nous avons travaillé",
+     "toute",
+     "la journée"
+    ]
+   ],
+   [
+    "Ce jour est beau.",
+    [
+     "ce",
+     "le jour",
+     "beau"
+    ]
+   ]
+  ],
+  "106": [
+   [
+    "Le cœur de l’homme est bon.",
+    [
+     "le cœur",
+     "de l’homme",
+     "bon"
+    ]
+   ],
+   [
+    "Le cœur du garçon a eu peur.",
+    [
+     "a eu peur",
+     "le cœur",
+     "du garçon"
+    ]
+   ],
+   [
+    "Dans son cœur il y a un grand amour.",
+    [
+     "dans",
+     "son cœur",
+     "amour",
+     "grand"
+    ]
+   ]
+  ],
+  "107": [
+   [
+    "L’œil du garçon est bleu.",
+    [
+     "l’œil",
+     "du garçon",
+     "bleu"
+    ]
+   ],
+   [
+    "La femme a vu de ses yeux.",
+    [
+     "a vu",
+     "la femme",
+     "avec son œil"
+    ]
+   ],
+   [
+    "Dans la montagne il y a une source d’eau.",
+    [
+     "dans",
+     "la montagne",
+     "une source",
+     "d’eau"
+    ]
+   ]
+  ],
+  "108": [
+   [
+    "Le garçon a nagé dans la mer.",
+    [
+     "a nagé",
+     "le garçon",
+     "dans",
+     "la mer"
+    ]
+   ],
+   [
+    "Cette mer est profonde.",
+    [
+     "cette",
+     "la mer",
+     "profonde"
+    ]
+   ],
+   [
+    "Nous avons voyagé à travers la mer.",
+    [
+     "nous avons voyagé",
+     "à travers",
+     "la mer"
+    ]
+   ]
+  ],
+  "109": [
+   [
+    "La neige est tombée sur la montagne.",
+    [
+     "est tombée",
+     "la neige",
+     "sur",
+     "la montagne"
+    ]
+   ],
+   [
+    "Cette montagne est très haute.",
+    [
+     "cette",
+     "la montagne",
+     "haute",
+     "très"
+    ]
+   ],
+   [
+    "L’oiseau a volé au-dessus de la montagne.",
+    [
+     "a volé",
+     "l’oiseau",
+     "au-dessus de",
+     "la montagne"
+    ]
+   ]
+  ],
+  "110": [
+   [
+    "Le soleil s’est levé le matin.",
+    [
+     "s’est levé",
+     "le soleil",
+     "le matin"
+    ]
+   ],
+   [
+    "Le soleil est chaud aujourd’hui.",
+    [
+     "le soleil",
+     "chaud",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Nous avons regardé le soleil.",
+    [
+     "nous avons regardé",
+     "vers",
+     "le soleil"
+    ]
+   ]
+  ],
+  "111": [
+   [
+    "La lune s’est levée la nuit.",
+    [
+     "s’est levée",
+     "la lune",
+     "la nuit"
+    ]
+   ],
+   [
+    "La lune est belle cette nuit.",
+    [
+     "la lune",
+     "belle",
+     "cette nuit"
+    ]
+   ],
+   [
+    "Les enfants ont vu la lune.",
+    [
+     "a vu",
+     "les enfants",
+     "la lune"
+    ]
+   ]
+  ],
+  "112": [
+   [
+    "La nuit est venue après le jour.",
+    [
+     "est venue",
+     "la nuit",
+     "après",
+     "le jour"
+    ]
+   ],
+   [
+    "La nuit était longue.",
+    [
+     "était",
+     "la nuit",
+     "longue"
+    ]
+   ],
+   [
+    "Nous avons voyagé pendant la nuit.",
+    [
+     "nous avons voyagé",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "113": [
+   [
+    "L’homme a travaillé toute la journée.",
+    [
+     "a travaillé",
+     "l’homme",
+     "toute",
+     "la journée"
+    ]
+   ],
+   [
+    "Le jour est chaud en été.",
+    [
+     "le jour",
+     "chaud",
+     "en",
+     "l’été"
+    ]
+   ],
+   [
+    "Les enfants ont joué pendant la journée.",
+    [
+     "a joué",
+     "les enfants",
+     "pendant",
+     "la journée"
+    ]
+   ]
+  ],
+  "114": [
+   [
+    "Nous avons voyagé vers une grande ville.",
+    [
+     "nous avons voyagé",
+     "vers",
+     "une ville",
+     "grande"
+    ]
+   ],
+   [
+    "Cette ville est ancienne.",
+    [
+     "cette",
+     "la ville",
+     "ancienne"
+    ]
+   ],
+   [
+    "Nous sommes sortis de la ville la nuit.",
+    [
+     "nous sommes sortis",
+     "de",
+     "la ville",
+     "la nuit"
+    ]
+   ]
+  ],
+  "115": [
+   [
+    "L’homme a marché sur le chemin.",
+    [
+     "a marché",
+     "l’homme",
+     "sur",
+     "le chemin"
+    ]
+   ],
+   [
+    "Ce chemin est long.",
+    [
+     "ce",
+     "le chemin",
+     "long"
+    ]
+   ],
+   [
+    "Nous avons quitté la route principale.",
+    [
+     "nous avons quitté",
+     "la route",
+     "principale"
+    ]
+   ]
+  ],
+  "116": [
+   [
+    "La femme a fermé la porte avec force.",
+    [
+     "a fermé",
+     "la femme",
+     "la porte",
+     "avec force"
+    ]
+   ],
+   [
+    "Cette porte est en bois.",
+    [
+     "cette",
+     "la porte",
+     "en bois"
+    ]
+   ],
+   [
+    "Le garçon se tenait à la porte.",
+    [
+     "se tenait",
+     "le garçon",
+     "à",
+     "la porte"
+    ]
+   ]
+  ],
+  "117": [
+   [
+    "Le Seigneur est miséricordieux envers Ses serviteurs.",
+    [
+     "le Seigneur",
+     "miséricordieux",
+     "envers Ses serviteurs"
+    ]
+   ],
+   [
+    "L’homme a invoqué son Seigneur.",
+    [
+     "a invoqué",
+     "l’homme",
+     "son Seigneur"
+    ]
+   ],
+   [
+    "Nous avons remercié notre Seigneur pour la grâce.",
+    [
+     "nous avons remercié",
+     "notre Seigneur",
+     "pour",
+     "la grâce"
+    ]
+   ]
+  ],
+  "118": [
+   [
+    "L’homme a écrit un mot sur la feuille.",
+    [
+     "a écrit",
+     "l’homme",
+     "un mot",
+     "sur",
+     "la feuille"
+    ]
+   ],
+   [
+    "Ce mot est difficile.",
+    [
+     "ce",
+     "le mot",
+     "difficile"
+    ]
+   ],
+   [
+    "Nous avons appris chaque mot par cœur.",
+    [
+     "nous avons appris par cœur",
+     "chaque",
+     "mot"
+    ]
+   ]
+  ],
+  "119": [
+   [
+    "Nous avons distingué la vérité du faux.",
+    [
+     "nous avons reconnu",
+     "la vérité",
+     "de",
+     "le faux"
+    ]
+   ],
+   [
+    "C’est une vérité sans aucun doute.",
+    [
+     "c’est",
+     "une vérité",
+     "sans doute",
+     "en cela"
+    ]
+   ],
+   [
+    "Nous avons défendu le droit.",
+    [
+     "nous avons défendu",
+     "pour",
+     "le droit"
+    ]
+   ]
+  ],
+  "120": [
+   [
+    "Le feu s’est allumé dans la forêt.",
+    [
+     "s’est allumé",
+     "le feu",
+     "dans",
+     "la forêt"
+    ]
+   ],
+   [
+    "Ce feu est grand.",
+    [
+     "ce",
+     "le feu",
+     "grand"
+    ]
+   ],
+   [
+    "Les enfants ont eu peur du feu.",
+    [
+     "a eu peur",
+     "les enfants",
+     "de",
+     "le feu"
+    ]
+   ]
+  ],
+  "121": [
+   [
+    "L’homme possédait beaucoup d’argent.",
+    [
+     "possédait",
+     "l’homme",
+     "argent",
+     "beaucoup"
+    ]
+   ],
+   [
+    "L’homme a donné de l’argent au pauvre.",
+    [
+     "a donné",
+     "l’homme",
+     "argent",
+     "au pauvre"
+    ]
+   ],
+   [
+    "Cet argent est licite.",
+    [
+     "cet",
+     "l’argent",
+     "licite"
+    ]
+   ]
+  ],
+  "122": [
+   [
+    "Nous n’avons pas le temps.",
+    [
+     "n’est pas",
+     "chez nous",
+     "temps"
+    ]
+   ],
+   [
+    "Le moment opportun est arrivé.",
+    [
+     "est arrivé",
+     "le temps",
+     "opportun"
+    ]
+   ],
+   [
+    "Le temps a passé vite.",
+    [
+     "a passé",
+     "le temps",
+     "vite"
+    ]
+   ]
+  ],
+  "123": [
+   [
+    "L’étudiante a porté un livre lourd.",
+    [
+     "a porté",
+     "l’étudiante",
+     "un livre",
+     "lourd"
+    ]
+   ],
+   [
+    "Ce livre est utile.",
+    [
+     "ce",
+     "le livre",
+     "utile"
+    ]
+   ],
+   [
+    "L’étudiant a appris des versets du livre par cœur.",
+    [
+     "a appris par cœur",
+     "l’étudiant",
+     "versets",
+     "de",
+     "le livre"
+    ]
+   ]
+  ],
+  "124": [
+   [
+    "Le roi était juste.",
+    [
+     "était",
+     "le roi",
+     "juste"
+    ]
+   ],
+   [
+    "Le roi a visité la ville.",
+    [
+     "a visité",
+     "le roi",
+     "la ville"
+    ]
+   ],
+   [
+    "Les gens ont obéi au roi.",
+    [
+     "ont obéi",
+     "les gens",
+     "au roi"
+    ]
+   ]
+  ],
+  "125": [
+   [
+    "Le savant a diffusé le savoir.",
+    [
+     "a diffusé",
+     "le savant",
+     "le savoir"
+    ]
+   ],
+   [
+    "Ce savoir est utile aux gens.",
+    [
+     "ce",
+     "le savoir",
+     "utile",
+     "pour les gens"
+    ]
+   ],
+   [
+    "Nous avons recherché le savoir depuis l’enfance.",
+    [
+     "nous avons recherché",
+     "le savoir",
+     "depuis",
+     "l’enfance"
+    ]
+   ]
+  ],
+  "126": [
+   [
+    "Le père a empêché son fils de jouer.",
+    [
+     "a empêché",
+     "le père",
+     "son fils",
+     "de",
+     "le jeu"
+    ]
+   ],
+   [
+    "La femme a empêché le garçon de sortir.",
+    [
+     "a empêché",
+     "la femme",
+     "le garçon",
+     "de",
+     "la sortie"
+    ]
+   ],
+   [
+    "Nous avons empêché l’injustice dans notre maison.",
+    [
+     "nous avons empêché",
+     "l’injustice",
+     "dans",
+     "notre maison"
+    ]
+   ]
+  ],
+  "127": [
+   [
+    "Le roi a ordonné aux soldats de partir en voyage.",
+    [
+     "a ordonné",
+     "le roi",
+     "aux soldats",
+     "de voyager"
+    ]
+   ],
+   [
+    "La professeure a ordonné aux étudiants de se taire.",
+    [
+     "a ordonné",
+     "la professeure",
+     "aux étudiants",
+     "de se taire"
+    ]
+   ],
+   [
+    "Nous avons ordonné aux enfants d’être patients.",
+    [
+     "nous avons ordonné",
+     "aux enfants",
+     "d’être patients"
+    ]
+   ]
+  ],
+  "128": [
+   [
+    "L’homme a promis son aide à son ami.",
+    [
+     "a promis",
+     "l’homme",
+     "son ami",
+     "l’aide"
+    ]
+   ],
+   [
+    "La mère a promis un cadeau à son enfant.",
+    [
+     "a promis",
+     "la mère",
+     "à son enfant",
+     "un cadeau"
+    ]
+   ],
+   [
+    "Nous avons promis de revenir bientôt.",
+    [
+     "nous avons promis",
+     "de revenir",
+     "bientôt"
+    ]
+   ]
+  ],
+  "129": [
+   [
+    "L’homme a supplié Allah de le guérir.",
+    [
+     "a supplié",
+     "l’homme",
+     "Allah",
+     "pour la guérison"
+    ]
+   ],
+   [
+    "La femme a invité son amie à la maison.",
+    [
+     "a invité",
+     "la femme",
+     "son amie",
+     "vers",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous avons invoqué notre Seigneur à chaque prière.",
+    [
+     "nous avons invoqué",
+     "notre Seigneur",
+     "dans",
+     "chaque",
+     "prière"
+    ]
+   ]
+  ],
+  "130": [
+   [
+    "L’homme a témoigné de la vérité.",
+    [
+     "a témoigné",
+     "l’homme",
+     "de la vérité"
+    ]
+   ],
+   [
+    "La femme a témoigné de l’incident.",
+    [
+     "a témoigné",
+     "la femme",
+     "au sujet de",
+     "l’incident"
+    ]
+   ],
+   [
+    "Nous avons été témoins du mariage de notre ami.",
+    [
+     "nous avons témoigné",
+     "le mariage",
+     "de notre ami"
+    ]
+   ]
+  ],
+  "131": [
+   [
+    "Le garçon a menti à son père.",
+    [
+     "a menti",
+     "le garçon",
+     "à",
+     "son père"
+    ]
+   ],
+   [
+    "La femme a menti dans ses paroles.",
+    [
+     "a menti",
+     "la femme",
+     "dans",
+     "ses paroles"
+    ]
+   ],
+   [
+    "Nous n’avons pas menti dans notre témoignage.",
+    [
+     "ne … pas",
+     "nous avons menti",
+     "dans",
+     "notre témoignage"
+    ]
+   ]
+  ],
+  "132": [
+   [
+    "L’homme a été véridique dans sa promesse.",
+    [
+     "a été véridique",
+     "l’homme",
+     "dans",
+     "sa promesse"
+    ]
+   ],
+   [
+    "L’étudiante a été honnête dans sa réponse.",
+    [
+     "a été honnête",
+     "l’étudiante",
+     "dans",
+     "sa réponse"
+    ]
+   ],
+   [
+    "Nous avons été véridiques dans chaque mot.",
+    [
+     "nous avons été véridiques",
+     "dans",
+     "chaque",
+     "mot"
+    ]
+   ]
+  ],
+  "133": [
+   [
+    "Le soldat a gardé la porte.",
+    [
+     "a gardé",
+     "le soldat",
+     "la porte"
+    ]
+   ],
+   [
+    "La police a surveillé la ville la nuit.",
+    [
+     "a surveillé",
+     "la police",
+     "la ville",
+     "la nuit"
+    ]
+   ],
+   [
+    "Nous avons gardé la maison contre les voleurs.",
+    [
+     "nous avons gardé",
+     "la maison",
+     "contre",
+     "les voleurs"
+    ]
+   ]
+  ],
+  "134": [
+   [
+    "L’homme a rassemblé les livres.",
+    [
+     "a rassemblé",
+     "l’homme",
+     "les livres"
+    ]
+   ],
+   [
+    "La femme a réuni ses enfants.",
+    [
+     "a réuni",
+     "la femme",
+     "ses enfants"
+    ]
+   ],
+   [
+    "Nous avons collecté de l’argent pour les pauvres.",
+    [
+     "nous avons collecté",
+     "de l’argent",
+     "pour les pauvres"
+    ]
+   ]
+  ],
+  "135": [
+   [
+    "L’homme a distingué le juste du faux.",
+    [
+     "a distingué",
+     "l’homme",
+     "entre",
+     "le juste",
+     "et le faux"
+    ]
+   ],
+   [
+    "La guerre a séparé les amis.",
+    [
+     "a séparé",
+     "la guerre",
+     "entre",
+     "les amis"
+    ]
+   ],
+   [
+    "Nous avons distingué la vérité de la fausseté.",
+    [
+     "nous avons distingué",
+     "entre",
+     "vérité",
+     "et fausseté"
+    ]
+   ]
+  ],
+  "136": [
+   [
+    "L’éclair a brillé dans le ciel.",
+    [
+     "a brillé",
+     "l’éclair",
+     "dans",
+     "le ciel"
+    ]
+   ],
+   [
+    "Ce ciel est clair.",
+    [
+     "ce",
+     "le ciel",
+     "clair"
+    ]
+   ],
+   [
+    "Allah a élevé le ciel sans piliers.",
+    [
+     "a élevé",
+     "Allah",
+     "le ciel",
+     "sans",
+     "piliers"
+    ]
+   ]
+  ],
+  "137": [
+   [
+    "Allah a créé la terre.",
+    [
+     "a créé",
+     "Allah",
+     "la terre"
+    ]
+   ],
+   [
+    "Cette terre est fertile.",
+    [
+     "cette",
+     "la terre",
+     "fertile"
+    ]
+   ],
+   [
+    "Nous avons semé du blé sur la terre.",
+    [
+     "nous avons planté",
+     "la terre",
+     "avec du blé"
+    ]
+   ]
+  ],
+  "138": [
+   [
+    "L’homme se connaissait lui-même.",
+    [
+     "connaissait",
+     "l’homme",
+     "lui-même"
+    ]
+   ],
+   [
+    "La femme a été patiente avec elle-même.",
+    [
+     "a été patiente",
+     "la femme",
+     "avec",
+     "elle-même"
+    ]
+   ],
+   [
+    "Toute âme goûtera la mort.",
+    [
+     "toute",
+     "âme",
+     "goûtant",
+     "la mort"
+    ]
+   ]
+  ],
+  "139": [
+   [
+    "L’homme a porté le livre à la main.",
+    [
+     "a porté",
+     "l’homme",
+     "le livre",
+     "dans sa main"
+    ]
+   ],
+   [
+    "La main de la petite fille est petite.",
+    [
+     "la main",
+     "de la petite fille",
+     "petite"
+    ]
+   ],
+   [
+    "Nous avons serré la main.",
+    [
+     "nous avons serré la main",
+     "avec la main"
+    ]
+   ]
+  ],
+  "140": [
+   [
+    "L’homme s’est lavé le visage.",
+    [
+     "a lavé",
+     "l’homme",
+     "son visage"
+    ]
+   ],
+   [
+    "Le visage de l’enfant est beau.",
+    [
+     "le visage",
+     "de l’enfant",
+     "beau"
+    ]
+   ],
+   [
+    "Nous avons regardé son visage.",
+    [
+     "nous avons regardé",
+     "dans",
+     "son visage"
+    ]
+   ]
+  ],
+  "141": [
+   [
+    "L’homme a levé la tête.",
+    [
+     "a levé",
+     "l’homme",
+     "sa tête"
+    ]
+   ],
+   [
+    "Le sommet de la montagne est couvert de neige.",
+    [
+     "le sommet",
+     "de la montagne",
+     "couvert",
+     "de neige"
+    ]
+   ],
+   [
+    "Douleur dans ma tête.",
+    [
+     "douleur",
+     "dans",
+     "ma tête"
+    ]
+   ]
+  ],
+  "142": [
+   [
+    "Le croyant est entré au paradis.",
+    [
+     "est entré",
+     "le croyant",
+     "le paradis"
+    ]
+   ],
+   [
+    "Ce jardin est vaste.",
+    [
+     "ce",
+     "le jardin",
+     "vaste"
+    ]
+   ],
+   [
+    "L’homme a espéré le paradis.",
+    [
+     "a espéré",
+     "l’homme",
+     "le paradis"
+    ]
+   ]
+  ],
+  "143": [
+   [
+    "Cette religion est simple.",
+    [
+     "cette",
+     "la religion",
+     "simple"
+    ]
+   ],
+   [
+    "L’homme a cru en cette religion.",
+    [
+     "a cru",
+     "l’homme",
+     "en cette",
+     "religion"
+    ]
+   ],
+   [
+    "Nous connaissions les règles de la religion.",
+    [
+     "nous connaissions",
+     "les règles",
+     "de la religion"
+    ]
+   ]
+  ],
+  "144": [
+   [
+    "L’homme a voyagé un mois entier.",
+    [
+     "a voyagé",
+     "l’homme",
+     "un mois",
+     "entier"
+    ]
+   ],
+   [
+    "Ce mois est chaud.",
+    [
+     "ce",
+     "le mois",
+     "chaud"
+    ]
+   ],
+   [
+    "Nous avons vécu deux mois dans cette ville.",
+    [
+     "nous avons vécu",
+     "dans",
+     "cette",
+     "la ville",
+     "deux mois"
+    ]
+   ]
+  ],
+  "145": [
+   [
+    "Un an s’est écoulé depuis notre voyage.",
+    [
+     "s’est écoulé",
+     "un an",
+     "depuis",
+     "notre voyage"
+    ]
+   ],
+   [
+    "Cette année est bonne.",
+    [
+     "cette",
+     "l’année",
+     "bonne"
+    ]
+   ],
+   [
+    "Nous avons récolté le blé cette année.",
+    [
+     "nous avons récolté",
+     "le blé",
+     "dans",
+     "cette",
+     "année"
+    ]
+   ]
+  ],
+  "146": [
+   [
+    "Nous avons bu de l’eau froide.",
+    [
+     "nous avons bu",
+     "de",
+     "l’eau",
+     "froide"
+    ]
+   ],
+   [
+    "Cet homme est d’Égypte.",
+    [
+     "cet",
+     "l’homme",
+     "de",
+     "l’Égypte"
+    ]
+   ],
+   [
+    "Nous avons pris le livre à la bibliothèque.",
+    [
+     "nous avons pris",
+     "le livre",
+     "de",
+     "la bibliothèque"
+    ]
+   ]
+  ],
+  "147": [
+   [
+    "L’homme était assis dans la maison.",
+    [
+     "était assis",
+     "l’homme",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "Le livre est dans le sac.",
+    [
+     "le livre",
+     "dans",
+     "le sac"
+    ]
+   ],
+   [
+    "Nous avons réfléchi à l’avenir.",
+    [
+     "nous avons réfléchi",
+     "à",
+     "l’avenir"
+    ]
+   ]
+  ],
+  "148": [
+   [
+    "Nous avons posé le livre sur la table.",
+    [
+     "nous avons posé",
+     "le livre",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "Le chat a marché sur le mur.",
+    [
+     "a marché",
+     "le chat",
+     "sur",
+     "le mur"
+    ]
+   ],
+   [
+    "Le juge a statué sur l’homme.",
+    [
+     "a statué",
+     "le juge",
+     "sur",
+     "l’homme"
+    ]
+   ]
+  ],
+  "149": [
+   [
+    "La femme a regardé la lune.",
+    [
+     "a regardé",
+     "la femme",
+     "vers",
+     "la lune"
+    ]
+   ],
+   [
+    "Nous avons voyagé vers un pays lointain.",
+    [
+     "nous avons voyagé",
+     "vers",
+     "un pays",
+     "lointain"
+    ]
+   ],
+   [
+    "Le garçon a montré la maison du doigt.",
+    [
+     "a montré",
+     "le garçon",
+     "vers",
+     "la maison"
+    ]
+   ]
+  ],
+  "150": [
+   [
+    "L’homme a parlé de son voyage.",
+    [
+     "a parlé",
+     "l’homme",
+     "au sujet de",
+     "son voyage"
+    ]
+   ],
+   [
+    "Nous avons demandé de ses nouvelles.",
+    [
+     "nous avons demandé",
+     "au sujet de",
+     "sa santé"
+    ]
+   ],
+   [
+    "L’homme a défendu son pays.",
+    [
+     "a défendu",
+     "l’homme",
+     "pour",
+     "son pays"
+    ]
+   ]
+  ]
+ }
+}
