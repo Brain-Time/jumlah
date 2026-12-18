@@ -1,0 +1,1534 @@
+{
+ "words": {
+  "401": [
+   "la peau"
+  ],
+  "402": [
+   "la lèvre"
+  ],
+  "403": [
+   "affamé"
+  ],
+  "404": [
+   "assoiffé"
+  ],
+  "405": [
+   "malade"
+  ],
+  "406": [
+   "sain et sauf / en bonne santé"
+  ],
+  "407": [
+   "fatigué"
+  ],
+  "408": [
+   "sale"
+  ],
+  "409": [
+   "acide / aigre"
+  ],
+  "410": [
+   "actif / vif"
+  ],
+  "411": [
+   "gagner / réaliser un profit",
+   "le profit"
+  ],
+  "412": [
+   "quitter / partir",
+   "le départ"
+  ],
+  "413": [
+   "mettre en garde",
+   "la mise en garde"
+  ],
+  "414": [
+   "faire le vœu de / vouer",
+   "le vœu"
+  ],
+  "415": [
+   "voiler / cacher",
+   "le voilement"
+  ],
+  "416": [
+   "réussir",
+   "la réussite"
+  ],
+  "417": [
+   "échouer",
+   "l’échec"
+  ],
+  "418": [
+   "être complet / parfait",
+   "la perfection"
+  ],
+  "419": [
+   "le médecin"
+  ],
+  "420": [
+   "le cheval"
+  ],
+  "421": [
+   "la chemise"
+  ],
+  "422": [
+   "le gobelet"
+  ],
+  "423": [
+   "la table"
+  ],
+  "424": [
+   "l’assiette"
+  ],
+  "425": [
+   "le sel"
+  ],
+  "426": [
+   "l’huile"
+  ],
+  "427": [
+   "la pomme"
+  ],
+  "428": [
+   "le raisin"
+  ],
+  "429": [
+   "la datte"
+  ],
+  "430": [
+   "l’ingénieur"
+  ],
+  "431": [
+   "le sucre"
+  ],
+  "432": [
+   "le stylo / la plume"
+  ],
+  "433": [
+   "rapide"
+  ],
+  "434": [
+   "bon marché"
+  ],
+  "435": [
+   "doux / aimable"
+  ],
+  "436": [
+   "étonnant / étrange"
+  ],
+  "437": [
+   "étranger / étrange"
+  ],
+  "438": [
+   "digne / apte"
+  ],
+  "439": [
+   "célèbre"
+  ],
+  "440": [
+   "présent"
+  ],
+  "441": [
+   "sauter",
+   "le saut"
+  ],
+  "442": [
+   "ramper",
+   "le fait de ramper"
+  ],
+  "443": [
+   "crier",
+   "le cri"
+  ],
+  "444": [
+   "chuchoter",
+   "le chuchotement"
+  ],
+  "445": [
+   "danser",
+   "la danse"
+  ],
+  "446": [
+   "chanter",
+   "le chant"
+  ],
+  "447": [
+   "balayer",
+   "le balayage"
+  ],
+  "448": [
+   "frapper (à la porte)",
+   "le fait de frapper"
+  ],
+  "449": [
+   "le nuage"
+  ],
+  "450": [
+   "la saison"
+  ]
+ },
+ "sentences": {
+  "401": [
+   [
+    "Sa peau est rugueuse.",
+    [
+     "sa peau",
+     "rugueuse"
+    ]
+   ],
+   [
+    "L’homme a fabriqué une chaussure en cuir.",
+    [
+     "a fabriqué",
+     "l’homme",
+     "une chaussure",
+     "en",
+     "cuir"
+    ]
+   ],
+   [
+    "La peau de l’enfant est douce.",
+    [
+     "la peau",
+     "de l’enfant",
+     "douce"
+    ]
+   ]
+  ],
+  "402": [
+   [
+    "Sa lèvre est sèche.",
+    [
+     "sa lèvre",
+     "sèche"
+    ]
+   ],
+   [
+    "Il a touché sa lèvre de sa main.",
+    [
+     "a touché",
+     "sa lèvre",
+     "de sa main"
+    ]
+   ],
+   [
+    "Sur sa lèvre, il y a un sourire.",
+    [
+     "sur",
+     "sa lèvre",
+     "un sourire"
+    ]
+   ]
+  ],
+  "403": [
+   [
+    "Le garçon avait faim.",
+    [
+     "était",
+     "le garçon",
+     "affamé"
+    ]
+   ],
+   [
+    "Les enfants affamés pleurent.",
+    [
+     "les enfants",
+     "les affamés",
+     "pleurent"
+    ]
+   ],
+   [
+    "Nous avons donné de la nourriture à l’homme affamé.",
+    [
+     "nous avons donné",
+     "à l’homme",
+     "l’affamé",
+     "de la nourriture"
+    ]
+   ]
+  ],
+  "404": [
+   [
+    "L’homme avait soif.",
+    [
+     "était",
+     "l’homme",
+     "assoiffé"
+    ]
+   ],
+   [
+    "L’enfant assoiffé pleure.",
+    [
+     "l’enfant",
+     "l’assoiffé",
+     "pleure"
+    ]
+   ],
+   [
+    "L’homme assoiffé a bu beaucoup d’eau.",
+    [
+     "a bu",
+     "l’homme",
+     "l’assoiffé",
+     "de l’eau",
+     "beaucoup"
+    ]
+   ]
+  ],
+  "405": [
+   [
+    "L’homme était malade.",
+    [
+     "était",
+     "l’homme",
+     "malade"
+    ]
+   ],
+   [
+    "Nous avons rendu visite à l’ami malade.",
+    [
+     "nous avons rendu visite",
+     "à l’ami",
+     "le malade"
+    ]
+   ],
+   [
+    "Elle est malade depuis deux jours.",
+    [
+     "elle",
+     "malade",
+     "depuis",
+     "deux jours"
+    ]
+   ]
+  ],
+  "406": [
+   [
+    "Le soldat est rentré sain et sauf.",
+    [
+     "est rentré",
+     "le soldat",
+     "sain et sauf"
+    ]
+   ],
+   [
+    "Son corps est en bonne santé.",
+    [
+     "son corps",
+     "en bonne santé"
+    ]
+   ],
+   [
+    "Le navire est arrivé intact.",
+    [
+     "est arrivé",
+     "le navire",
+     "intact"
+    ]
+   ]
+  ],
+  "407": [
+   [
+    "L’homme était fatigué.",
+    [
+     "était",
+     "l’homme",
+     "fatigué"
+    ]
+   ],
+   [
+    "La mère est rentrée fatiguée du travail.",
+    [
+     "est rentrée",
+     "la mère",
+     "fatiguée",
+     "de",
+     "le travail"
+    ]
+   ],
+   [
+    "Nous sommes fatigués après le voyage.",
+    [
+     "nous",
+     "fatigués",
+     "après",
+     "le voyage"
+    ]
+   ]
+  ],
+  "408": [
+   [
+    "Ce vêtement est sale.",
+    [
+     "ce",
+     "vêtement",
+     "sale"
+    ]
+   ],
+   [
+    "Sa main était sale.",
+    [
+     "était",
+     "sa main",
+     "sale"
+    ]
+   ],
+   [
+    "Nous avons lavé le vêtement sale.",
+    [
+     "nous avons lavé",
+     "le vêtement",
+     "sale"
+    ]
+   ]
+  ],
+  "409": [
+   [
+    "Ce plat est acide.",
+    [
+     "ce",
+     "plat",
+     "acide"
+    ]
+   ],
+   [
+    "Ce lait est aigre.",
+    [
+     "ce",
+     "lait",
+     "aigre"
+    ]
+   ],
+   [
+    "Son goût est acide.",
+    [
+     "son goût",
+     "acide"
+    ]
+   ]
+  ],
+  "410": [
+   [
+    "Le garçon était actif.",
+    [
+     "était",
+     "le garçon",
+     "actif"
+    ]
+   ],
+   [
+    "Elle est active dans son travail.",
+    [
+     "elle",
+     "active",
+     "dans",
+     "son travail"
+    ]
+   ],
+   [
+    "Les étudiants étaient actifs en cours.",
+    [
+     "étaient",
+     "les étudiants",
+     "actifs",
+     "en",
+     "le cours"
+    ]
+   ]
+  ],
+  "411": [
+   [
+    "L’homme a fait du profit dans le commerce.",
+    [
+     "a fait du profit",
+     "l’homme",
+     "dans",
+     "le commerce"
+    ]
+   ],
+   [
+    "Le marchand a gagné beaucoup d’argent.",
+    [
+     "a gagné",
+     "le marchand",
+     "de l’argent",
+     "beaucoup"
+    ]
+   ],
+   [
+    "Nous avons gagné dans ce travail.",
+    [
+     "nous avons gagné",
+     "dans",
+     "ce",
+     "travail"
+    ]
+   ]
+  ],
+  "412": [
+   [
+    "L’homme a quitté la ville.",
+    [
+     "a quitté",
+     "l’homme",
+     "la ville"
+    ]
+   ],
+   [
+    "Nous avons quitté la maison le matin.",
+    [
+     "nous avons quitté",
+     "la maison",
+     "le matin"
+    ]
+   ],
+   [
+    "Les oiseaux ont quitté l’arbre.",
+    [
+     "ont quitté",
+     "les oiseaux",
+     "l’arbre"
+    ]
+   ]
+  ],
+  "413": [
+   [
+    "Le père a mis son fils en garde contre le danger.",
+    [
+     "a mis en garde",
+     "le père",
+     "son fils",
+     "contre",
+     "le danger"
+    ]
+   ],
+   [
+    "Le professeur nous a mis en garde contre la paresse.",
+    [
+     "nous a mis en garde",
+     "le professeur",
+     "contre",
+     "la paresse"
+    ]
+   ],
+   [
+    "La mère a mis ses enfants en garde contre le feu.",
+    [
+     "a mis en garde",
+     "la mère",
+     "ses enfants",
+     "contre",
+     "le feu"
+    ]
+   ]
+  ],
+  "414": [
+   [
+    "L’homme a fait le vœu de jeûner.",
+    [
+     "a fait le vœu",
+     "l’homme",
+     "de",
+     "jeûner"
+    ]
+   ],
+   [
+    "La femme a fait le vœu de donner une aumône.",
+    [
+     "a fait le vœu",
+     "la femme",
+     "une aumône"
+    ]
+   ],
+   [
+    "Nous avons fait un vœu à Allah.",
+    [
+     "nous avons fait vœu",
+     "à Allah",
+     "un vœu"
+    ]
+   ]
+  ],
+  "415": [
+   [
+    "La femme a voilé son visage.",
+    [
+     "a voilé",
+     "la femme",
+     "son visage"
+    ]
+   ],
+   [
+    "Allah a caché nos défauts.",
+    [
+     "a caché",
+     "Allah",
+     "nos défauts"
+    ]
+   ],
+   [
+    "Nous avons couvert la fenêtre d’un tissu.",
+    [
+     "nous avons couvert",
+     "la fenêtre",
+     "d’un tissu"
+    ]
+   ]
+  ],
+  "416": [
+   [
+    "L’étudiant a réussi dans sa leçon.",
+    [
+     "a réussi",
+     "l’étudiant",
+     "dans",
+     "sa leçon"
+    ]
+   ],
+   [
+    "Le commerce a prospéré cette année.",
+    [
+     "a prospéré",
+     "le commerce",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Nous avons réussi dans notre travail.",
+    [
+     "nous avons réussi",
+     "dans",
+     "notre travail"
+    ]
+   ]
+  ],
+  "417": [
+   [
+    "L’homme a échoué dans son travail.",
+    [
+     "a échoué",
+     "l’homme",
+     "dans",
+     "son travail"
+    ]
+   ],
+   [
+    "Le plan a échoué.",
+    [
+     "a échoué",
+     "le plan"
+    ]
+   ],
+   [
+    "L’armée a échoué à la guerre.",
+    [
+     "a échoué",
+     "l’armée",
+     "à",
+     "la guerre"
+    ]
+   ]
+  ],
+  "418": [
+   [
+    "Son travail est achevé.",
+    [
+     "est achevé",
+     "son travail"
+    ]
+   ],
+   [
+    "L’année est révolue.",
+    [
+     "est révolue",
+     "l’année"
+    ]
+   ],
+   [
+    "La construction de la maison est achevée.",
+    [
+     "est achevée",
+     "la construction",
+     "de la maison"
+    ]
+   ]
+  ],
+  "419": [
+   [
+    "L’homme a rendu visite au médecin.",
+    [
+     "a rendu visite",
+     "l’homme",
+     "au médecin"
+    ]
+   ],
+   [
+    "Le médecin était sage.",
+    [
+     "était",
+     "le médecin",
+     "sage"
+    ]
+   ],
+   [
+    "Le médecin a aidé le malade.",
+    [
+     "a aidé",
+     "le médecin",
+     "le malade"
+    ]
+   ]
+  ],
+  "420": [
+   [
+    "L’homme a monté le cheval.",
+    [
+     "a monté",
+     "l’homme",
+     "le cheval"
+    ]
+   ],
+   [
+    "Ce cheval est rapide.",
+    [
+     "ce",
+     "cheval",
+     "rapide"
+    ]
+   ],
+   [
+    "L’homme a attaché le cheval avec la corde.",
+    [
+     "a attaché",
+     "l’homme",
+     "le cheval",
+     "avec la corde"
+    ]
+   ]
+  ],
+  "421": [
+   [
+    "L’homme portait une chemise.",
+    [
+     "portait",
+     "l’homme",
+     "une chemise"
+    ]
+   ],
+   [
+    "Cette chemise est blanche.",
+    [
+     "cette",
+     "chemise",
+     "blanche"
+    ]
+   ],
+   [
+    "La femme a lavé la chemise.",
+    [
+     "a lavé",
+     "la femme",
+     "la chemise"
+    ]
+   ]
+  ],
+  "422": [
+   [
+    "L’homme a bu dans le gobelet.",
+    [
+     "a bu",
+     "l’homme",
+     "dans",
+     "le gobelet"
+    ]
+   ],
+   [
+    "Ce gobelet est en argent.",
+    [
+     "ce",
+     "gobelet",
+     "en",
+     "argent"
+    ]
+   ],
+   [
+    "L’enfant a cassé le gobelet.",
+    [
+     "a cassé",
+     "l’enfant",
+     "le gobelet"
+    ]
+   ]
+  ],
+  "423": [
+   [
+    "La femme a posé le repas sur la table.",
+    [
+     "a posé",
+     "la femme",
+     "le repas",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "Nous étions assis autour de la table.",
+    [
+     "nous étions assis",
+     "autour de",
+     "la table"
+    ]
+   ],
+   [
+    "Cette table est grande.",
+    [
+     "cette",
+     "table",
+     "grande"
+    ]
+   ]
+  ],
+  "424": [
+   [
+    "Il a mis le repas dans l’assiette.",
+    [
+     "a mis",
+     "le repas",
+     "dans",
+     "l’assiette"
+    ]
+   ],
+   [
+    "La femme a lavé les assiettes.",
+    [
+     "a lavé",
+     "la femme",
+     "les assiettes"
+    ]
+   ],
+   [
+    "L’enfant a cassé l’assiette.",
+    [
+     "a cassé",
+     "l’enfant",
+     "l’assiette"
+    ]
+   ]
+  ],
+  "425": [
+   [
+    "La femme a mis du sel dans le repas.",
+    [
+     "a mis",
+     "la femme",
+     "le sel",
+     "dans",
+     "le repas"
+    ]
+   ],
+   [
+    "L’eau de mer est salée.",
+    [
+     "l’eau",
+     "de la mer",
+     "salée"
+    ]
+   ],
+   [
+    "Ce plat contient peu de sel.",
+    [
+     "ce",
+     "plat",
+     "a peu de",
+     "sel"
+    ]
+   ]
+  ],
+  "426": [
+   [
+    "La femme a cuisiné à l’huile.",
+    [
+     "a cuisiné",
+     "la femme",
+     "à l’huile"
+    ]
+   ],
+   [
+    "Cette huile est faite d’olives.",
+    [
+     "cette",
+     "huile",
+     "de",
+     "olives"
+    ]
+   ],
+   [
+    "L’huile est tombée sur le sol.",
+    [
+     "est tombée",
+     "l’huile",
+     "sur",
+     "le sol"
+    ]
+   ]
+  ],
+  "427": [
+   [
+    "L’enfant a mangé une pomme.",
+    [
+     "a mangé",
+     "l’enfant",
+     "une pomme"
+    ]
+   ],
+   [
+    "Cette pomme est sucrée.",
+    [
+     "cette",
+     "pomme",
+     "sucrée"
+    ]
+   ],
+   [
+    "Nous avons planté un pommier.",
+    [
+     "nous avons planté",
+     "un arbre",
+     "de pommes"
+    ]
+   ]
+  ],
+  "428": [
+   [
+    "Nous avons mangé du raisin.",
+    [
+     "nous avons mangé",
+     "du raisin"
+    ]
+   ],
+   [
+    "Ce raisin est sucré.",
+    [
+     "ce",
+     "raisin",
+     "sucré"
+    ]
+   ],
+   [
+    "L’homme a planté de la vigne.",
+    [
+     "a planté",
+     "l’homme",
+     "la vigne"
+    ]
+   ]
+  ],
+  "429": [
+   [
+    "L’homme a mangé des dattes.",
+    [
+     "a mangé",
+     "l’homme",
+     "des dattes"
+    ]
+   ],
+   [
+    "Ces dattes sont sucrées.",
+    [
+     "ces",
+     "dattes",
+     "sucrées"
+    ]
+   ],
+   [
+    "L’homme a vendu les dattes au marché.",
+    [
+     "a vendu",
+     "l’homme",
+     "les dattes",
+     "à",
+     "le marché"
+    ]
+   ]
+  ],
+  "430": [
+   [
+    "L’ingénieur a conçu la maison.",
+    [
+     "a conçu",
+     "l’ingénieur",
+     "la maison"
+    ]
+   ],
+   [
+    "L’ingénieur était sage.",
+    [
+     "était",
+     "l’ingénieur",
+     "sage"
+    ]
+   ],
+   [
+    "L’ingénieur a construit un grand pont.",
+    [
+     "a construit",
+     "l’ingénieur",
+     "un pont",
+     "grand"
+    ]
+   ]
+  ],
+  "431": [
+   [
+    "La femme a mis du sucre dans l’eau.",
+    [
+     "a mis",
+     "la femme",
+     "le sucre",
+     "dans",
+     "l’eau"
+    ]
+   ],
+   [
+    "Ce sucre est blanc.",
+    [
+     "ce",
+     "sucre",
+     "blanc"
+    ]
+   ],
+   [
+    "La femme a acheté du sucre au marché.",
+    [
+     "a acheté",
+     "la femme",
+     "le sucre",
+     "à",
+     "le marché"
+    ]
+   ]
+  ],
+  "432": [
+   [
+    "Le garçon a écrit avec le stylo.",
+    [
+     "a écrit",
+     "le garçon",
+     "avec le stylo"
+    ]
+   ],
+   [
+    "L’étudiant a perdu son stylo.",
+    [
+     "a perdu",
+     "l’étudiant",
+     "son stylo"
+    ]
+   ],
+   [
+    "Ce stylo est neuf.",
+    [
+     "ce",
+     "stylo",
+     "neuf"
+    ]
+   ]
+  ],
+  "433": [
+   [
+    "L’homme était rapide dans son travail.",
+    [
+     "était",
+     "l’homme",
+     "rapide",
+     "dans",
+     "son travail"
+    ]
+   ],
+   [
+    "Le vent est rapide aujourd’hui.",
+    [
+     "le vent",
+     "rapide",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Cet oiseau est rapide.",
+    [
+     "cet",
+     "oiseau",
+     "rapide"
+    ]
+   ]
+  ],
+  "434": [
+   [
+    "Cette chemise est bon marché.",
+    [
+     "cette",
+     "chemise",
+     "bon marché"
+    ]
+   ],
+   [
+    "Nous avons acheté de la nourriture bon marché.",
+    [
+     "nous avons acheté",
+     "de la nourriture",
+     "bon marché"
+    ]
+   ],
+   [
+    "Le prix était bas.",
+    [
+     "était",
+     "le prix",
+     "bas"
+    ]
+   ]
+  ],
+  "435": [
+   [
+    "L’homme était aimable avec ses invités.",
+    [
+     "était",
+     "l’homme",
+     "aimable",
+     "avec",
+     "ses invités"
+    ]
+   ],
+   [
+    "Sa voix est douce.",
+    [
+     "sa voix",
+     "douce"
+    ]
+   ],
+   [
+    "Allah est Bienveillant envers Ses serviteurs.",
+    [
+     "Allah",
+     "Bienveillant",
+     "envers Ses serviteurs"
+    ]
+   ]
+  ],
+  "436": [
+   [
+    "C’est une chose étonnante.",
+    [
+     "c’est",
+     "une chose",
+     "étonnante"
+    ]
+   ],
+   [
+    "Nous avons vu un spectacle étonnant.",
+    [
+     "nous avons vu",
+     "un spectacle",
+     "étonnant"
+    ]
+   ],
+   [
+    "L’histoire était étrange.",
+    [
+     "était",
+     "l’histoire",
+     "étrange"
+    ]
+   ]
+  ],
+  "437": [
+   [
+    "Un homme étranger est venu dans la ville.",
+    [
+     "est venu",
+     "un homme",
+     "étranger",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "C’est un bruit étrange.",
+    [
+     "c’est",
+     "un bruit",
+     "étrange"
+    ]
+   ],
+   [
+    "La nourriture nous était étrangère.",
+    [
+     "était",
+     "la nourriture",
+     "étrange",
+     "pour nous"
+    ]
+   ]
+  ],
+  "438": [
+   [
+    "Il est digne de confiance.",
+    [
+     "il est",
+     "digne",
+     "de la confiance"
+    ]
+   ],
+   [
+    "Cet homme est digne de respect.",
+    [
+     "cet",
+     "homme",
+     "digne",
+     "de respect"
+    ]
+   ],
+   [
+    "Elle est apte à ce travail.",
+    [
+     "elle est",
+     "apte",
+     "à ce",
+     "travail"
+    ]
+   ]
+  ],
+  "439": [
+   [
+    "L’homme était célèbre dans sa ville.",
+    [
+     "était",
+     "l’homme",
+     "célèbre",
+     "dans",
+     "sa ville"
+    ]
+   ],
+   [
+    "Ce médecin est célèbre.",
+    [
+     "ce",
+     "médecin",
+     "célèbre"
+    ]
+   ],
+   [
+    "La ville était célèbre pour son commerce.",
+    [
+     "était",
+     "la ville",
+     "célèbre",
+     "pour le commerce"
+    ]
+   ]
+  ],
+  "440": [
+   [
+    "Les étudiants étaient présents.",
+    [
+     "étaient",
+     "les étudiants",
+     "présents"
+    ]
+   ],
+   [
+    "J’étais présent à la réunion.",
+    [
+     "j’étais",
+     "présent",
+     "à",
+     "la réunion"
+    ]
+   ],
+   [
+    "Es-tu présent demain ?",
+    [
+     "est-ce que",
+     "tu",
+     "présent",
+     "demain"
+    ]
+   ]
+  ],
+  "441": [
+   [
+    "Le garçon a sauté par-dessus le mur.",
+    [
+     "a sauté",
+     "le garçon",
+     "par-dessus",
+     "le mur"
+    ]
+   ],
+   [
+    "Le cheval a sauté par-dessus la pierre.",
+    [
+     "a sauté",
+     "le cheval",
+     "par-dessus",
+     "la pierre"
+    ]
+   ],
+   [
+    "Nous avons sauté dans la rivière.",
+    [
+     "nous avons sauté",
+     "dans",
+     "la rivière"
+    ]
+   ]
+  ],
+  "442": [
+   [
+    "L’enfant a rampé sur le sol.",
+    [
+     "a rampé",
+     "l’enfant",
+     "sur",
+     "le sol"
+    ]
+   ],
+   [
+    "L’armée a avancé vers la ville.",
+    [
+     "a avancé",
+     "l’armée",
+     "vers",
+     "la ville"
+    ]
+   ],
+   [
+    "L’enfant a rampé vers sa mère.",
+    [
+     "a rampé",
+     "l’enfant",
+     "vers",
+     "sa mère"
+    ]
+   ]
+  ],
+  "443": [
+   [
+    "L’homme a crié de douleur.",
+    [
+     "a crié",
+     "l’homme",
+     "de",
+     "la douleur"
+    ]
+   ],
+   [
+    "La femme a crié de peur.",
+    [
+     "a crié",
+     "la femme",
+     "de peur"
+    ]
+   ],
+   [
+    "Les enfants criaient dans le jardin.",
+    [
+     "criaient",
+     "les enfants",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "444": [
+   [
+    "L’homme a chuchoté à l’oreille de son ami.",
+    [
+     "a chuchoté",
+     "l’homme",
+     "dans",
+     "l’oreille",
+     "de son ami"
+    ]
+   ],
+   [
+    "La mère a chuchoté à son fils.",
+    [
+     "a chuchoté",
+     "la mère",
+     "à son fils"
+    ]
+   ],
+   [
+    "Nous avons chuchoté pour que personne ne nous entende.",
+    [
+     "nous avons chuchoté",
+     "pour que",
+     "ne … pas",
+     "nous entende",
+     "personne"
+    ]
+   ]
+  ],
+  "445": [
+   [
+    "Les hommes ont dansé au mariage.",
+    [
+     "ont dansé",
+     "les hommes",
+     "à",
+     "le mariage"
+    ]
+   ],
+   [
+    "La mariée a dansé de joie.",
+    [
+     "a dansé",
+     "la mariée",
+     "de joie"
+    ]
+   ],
+   [
+    "Nous avons dansé toute la nuit.",
+    [
+     "nous avons dansé",
+     "toute",
+     "la nuit"
+    ]
+   ]
+  ],
+  "446": [
+   [
+    "L’homme a chanté une belle chanson.",
+    [
+     "a chanté",
+     "l’homme",
+     "une chanson",
+     "belle"
+    ]
+   ],
+   [
+    "Les oiseaux ont chanté le matin.",
+    [
+     "ont chanté",
+     "les oiseaux",
+     "à",
+     "le matin"
+    ]
+   ],
+   [
+    "Nous avons chanté ensemble.",
+    [
+     "nous avons chanté",
+     "ensemble"
+    ]
+   ]
+  ],
+  "447": [
+   [
+    "La femme a balayé la maison.",
+    [
+     "a balayé",
+     "la femme",
+     "la maison"
+    ]
+   ],
+   [
+    "L’homme a balayé la rue.",
+    [
+     "a balayé",
+     "l’homme",
+     "la rue"
+    ]
+   ],
+   [
+    "Nous avons balayé la pièce.",
+    [
+     "nous avons balayé",
+     "la pièce"
+    ]
+   ]
+  ],
+  "448": [
+   [
+    "L’homme a frappé à la porte.",
+    [
+     "a frappé",
+     "l’homme",
+     "à la porte"
+    ]
+   ],
+   [
+    "Quelqu’un a frappé à la porte la nuit.",
+    [
+     "a frappé",
+     "quelqu’un",
+     "à la porte",
+     "la nuit"
+    ]
+   ],
+   [
+    "Nous avons frappé à la porte du voisin.",
+    [
+     "nous avons frappé",
+     "à la porte",
+     "du voisin"
+    ]
+   ]
+  ],
+  "449": [
+   [
+    "Le nuage a couvert le ciel.",
+    [
+     "a couvert",
+     "le nuage",
+     "le ciel"
+    ]
+   ],
+   [
+    "Ce nuage est noir.",
+    [
+     "ce",
+     "nuage",
+     "noir"
+    ]
+   ],
+   [
+    "La pluie est venue après le nuage.",
+    [
+     "est venue",
+     "la pluie",
+     "après",
+     "le nuage"
+    ]
+   ]
+  ],
+  "450": [
+   [
+    "L’été est une saison chaude.",
+    [
+     "l’été",
+     "une saison",
+     "chaude"
+    ]
+   ],
+   [
+    "Quelle saison aimes-tu ?",
+    [
+     "quelle",
+     "saison",
+     "aimes-tu"
+    ]
+   ],
+   [
+    "L’année compte quatre saisons.",
+    [
+     "l’année a",
+     "quatre",
+     "saisons"
+    ]
+   ]
+  ]
+ }
+}

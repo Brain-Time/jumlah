@@ -1777,5 +1777,221 @@
 {
 "id": 400,
 "translation": "la mariée / le marié"
+},
+{
+"id": 401,
+"translation": "la peau"
+},
+{
+"id": 402,
+"translation": "la lèvre"
+},
+{
+"id": 403,
+"translation": "affamé"
+},
+{
+"id": 404,
+"translation": "assoiffé"
+},
+{
+"id": 405,
+"translation": "malade"
+},
+{
+"id": 406,
+"translation": "sain et sauf / en bonne santé"
+},
+{
+"id": 407,
+"translation": "fatigué"
+},
+{
+"id": 408,
+"translation": "sale"
+},
+{
+"id": 409,
+"translation": "acide / aigre"
+},
+{
+"id": 410,
+"translation": "actif / vif"
+},
+{
+"id": 411,
+"translation": "gagner / réaliser un profit",
+"masdar_translation": "le profit"
+},
+{
+"id": 412,
+"translation": "quitter / partir",
+"masdar_translation": "le départ"
+},
+{
+"id": 413,
+"translation": "mettre en garde",
+"masdar_translation": "la mise en garde"
+},
+{
+"id": 414,
+"translation": "faire le vœu de / vouer",
+"masdar_translation": "le vœu"
+},
+{
+"id": 415,
+"translation": "voiler / cacher",
+"masdar_translation": "le voilement"
+},
+{
+"id": 416,
+"translation": "réussir",
+"masdar_translation": "la réussite"
+},
+{
+"id": 417,
+"translation": "échouer",
+"masdar_translation": "l’échec"
+},
+{
+"id": 418,
+"translation": "être complet / parfait",
+"masdar_translation": "la perfection"
+},
+{
+"id": 419,
+"translation": "le médecin"
+},
+{
+"id": 420,
+"translation": "le cheval"
+},
+{
+"id": 421,
+"translation": "la chemise"
+},
+{
+"id": 422,
+"translation": "le gobelet"
+},
+{
+"id": 423,
+"translation": "la table"
+},
+{
+"id": 424,
+"translation": "l’assiette"
+},
+{
+"id": 425,
+"translation": "le sel"
+},
+{
+"id": 426,
+"translation": "l’huile"
+},
+{
+"id": 427,
+"translation": "la pomme"
+},
+{
+"id": 428,
+"translation": "le raisin"
+},
+{
+"id": 429,
+"translation": "la datte"
+},
+{
+"id": 430,
+"translation": "l’ingénieur"
+},
+{
+"id": 431,
+"translation": "le sucre"
+},
+{
+"id": 432,
+"translation": "le stylo / la plume"
+},
+{
+"id": 433,
+"translation": "rapide"
+},
+{
+"id": 434,
+"translation": "bon marché"
+},
+{
+"id": 435,
+"translation": "doux / aimable"
+},
+{
+"id": 436,
+"translation": "étonnant / étrange"
+},
+{
+"id": 437,
+"translation": "étranger / étrange"
+},
+{
+"id": 438,
+"translation": "digne / apte"
+},
+{
+"id": 439,
+"translation": "célèbre"
+},
+{
+"id": 440,
+"translation": "présent"
+},
+{
+"id": 441,
+"translation": "sauter",
+"masdar_translation": "le saut"
+},
+{
+"id": 442,
+"translation": "ramper",
+"masdar_translation": "le fait de ramper"
+},
+{
+"id": 443,
+"translation": "crier",
+"masdar_translation": "le cri"
+},
+{
+"id": 444,
+"translation": "chuchoter",
+"masdar_translation": "le chuchotement"
+},
+{
+"id": 445,
+"translation": "danser",
+"masdar_translation": "la danse"
+},
+{
+"id": 446,
+"translation": "chanter",
+"masdar_translation": "le chant"
+},
+{
+"id": 447,
+"translation": "balayer",
+"masdar_translation": "le balayage"
+},
+{
+"id": 448,
+"translation": "frapper (à la porte)",
+"masdar_translation": "le fait de frapper"
+},
+{
+"id": 449,
+"translation": "le nuage"
+},
+{
+"id": 450,
+"translation": "la saison"
 }
 ]
