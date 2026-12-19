@@ -1,0 +1,880 @@
+{
+ "words": {
+  "1851": [
+   "faire goûter",
+   "le fait de faire goûter"
+  ],
+  "1852": [
+   "satisfaire",
+   "la satisfaction"
+  ],
+  "1853": [
+   "gaspiller",
+   "le gaspillage"
+  ],
+  "1854": [
+   "atteindre / avoir raison",
+   "le fait d’atteindre / la blessure"
+  ],
+  "1855": [
+   "nuire",
+   "le tort"
+  ],
+  "1856": [
+   "nourrir",
+   "le fait de nourrir"
+  ],
+  "1857": [
+   "aider",
+   "l’aide"
+  ],
+  "1858": [
+   "noyer / submerger",
+   "le fait de noyer"
+  ],
+  "1859": [
+   "convaincre",
+   "la conviction"
+  ],
+  "1860": [
+   "obliger",
+   "l’obligation"
+  ],
+  "1861": [
+   "rendre possible",
+   "la possibilité"
+  ],
+  "1862": [
+   "faire mal",
+   "le fait de faire mal"
+  ],
+  "1863": [
+   "élargir",
+   "l’élargissement"
+  ],
+  "1864": [
+   "protester / argumenter",
+   "la protestation / l’argumentation"
+  ],
+  "1865": [
+   "revenir / renoncer",
+   "le retour / le renoncement"
+  ],
+  "1866": [
+   "devenir clair / se révéler",
+   "la clarté / la révélation"
+  ],
+  "1867": [
+   "préférer",
+   "la préférence"
+  ],
+  "1868": [
+   "demander conseil",
+   "la demande de conseil"
+  ],
+  "1869": [
+   "contraindre",
+   "la contrainte / la nécessité"
+  ],
+  "1870": [
+   "être occupé",
+   "l’occupation"
+  ],
+  "1871": [
+   "dériver / découler",
+   "le fait de dériver"
+  ],
+  "1872": [
+   "se limiter",
+   "la limitation"
+  ],
+  "1873": [
+   "baisser / diminuer",
+   "la baisse"
+  ],
+  "1874": [
+   "se laisser conduire / s’écouler",
+   "le fait de se laisser conduire"
+  ],
+  "1875": [
+   "se laisser mener / obéir",
+   "la docilité"
+  ]
+ },
+ "sentences": {
+  "1851": [
+   [
+    "Le père a fait goûter à son fils le lait froid.",
+    [
+     "a fait goûter",
+     "le père",
+     "à son fils",
+     "le lait",
+     "froid"
+    ]
+   ],
+   [
+    "La femme a fait goûter à ses invités le délicieux repas.",
+    [
+     "a fait goûter",
+     "la femme",
+     "à ses invités",
+     "le repas",
+     "délicieux"
+    ]
+   ],
+   [
+    "La vie lui a fait goûter beaucoup d’amertume.",
+    [
+     "lui a fait goûter",
+     "la vie",
+     "l’amertume",
+     "beaucoup"
+    ]
+   ]
+  ],
+  "1852": [
+   [
+    "Le directeur a satisfait les ouvriers avec une augmentation de salaire.",
+    [
+     "a satisfait",
+     "le directeur",
+     "les ouvriers",
+     "par l’augmentation",
+     "du salaire"
+    ]
+   ],
+   [
+    "La réponse a satisfait le professeur en classe.",
+    [
+     "a satisfait",
+     "la réponse",
+     "le professeur",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Le garçon a satisfait ses parents par son succès.",
+    [
+     "a satisfait",
+     "le garçon",
+     "ses parents",
+     "par le succès"
+    ]
+   ]
+  ],
+  "1853": [
+   [
+    "L’homme a dépensé son argent sans compter.",
+    [
+     "a gaspillé",
+     "l’homme",
+     "dans",
+     "la dépense",
+     "de l’argent"
+    ]
+   ],
+   [
+    "L’enfant a exagéré en mangeant des sucreries.",
+    [
+     "a exagéré",
+     "l’enfant",
+     "dans",
+     "le fait de manger",
+     "des sucreries"
+    ]
+   ],
+   [
+    "Les écrivains ont exagéré dans la description des scènes.",
+    [
+     "ont exagéré",
+     "les écrivains",
+     "dans",
+     "la description",
+     "des scènes"
+    ]
+   ]
+  ],
+  "1854": [
+   [
+    "L’homme a atteint la cible pendant le concours.",
+    [
+     "a atteint",
+     "l’homme",
+     "la cible",
+     "dans",
+     "le concours"
+    ]
+   ],
+   [
+    "Le médecin a posé le diagnostic avec précision.",
+    [
+     "a vu juste",
+     "le médecin",
+     "le diagnostic",
+     "avec précision"
+    ]
+   ],
+   [
+    "Le vent a frappé les arbres pendant la tempête.",
+    [
+     "a frappé",
+     "le vent",
+     "les arbres",
+     "dans",
+     "la tempête"
+    ]
+   ]
+  ],
+  "1855": [
+   [
+    "La fumée a nui à la santé des enfants.",
+    [
+     "a nui",
+     "la fumée",
+     "à la santé",
+     "des enfants"
+    ]
+   ],
+   [
+    "La pluie battante a abîmé les champs.",
+    [
+     "a nui",
+     "la pluie",
+     "battante",
+     "aux champs"
+    ]
+   ],
+   [
+    "La rumeur a nui à la réputation de l’homme.",
+    [
+     "a nui",
+     "la rumeur",
+     "à la réputation",
+     "de l’homme"
+    ]
+   ]
+  ],
+  "1856": [
+   [
+    "La mère a donné du lait à l’enfant.",
+    [
+     "a nourri",
+     "la mère",
+     "l’enfant",
+     "le lait"
+    ]
+   ],
+   [
+    "L’homme a nourri les animaux dans le parc.",
+    [
+     "a nourri",
+     "l’homme",
+     "les animaux",
+     "dans",
+     "le parc"
+    ]
+   ],
+   [
+    "Il a donné à l’invité du pain et du fromage.",
+    [
+     "a nourri",
+     "l’invité",
+     "le pain",
+     "et le fromage"
+    ]
+   ]
+  ],
+  "1857": [
+   [
+    "Le voisin a aidé sa famille à construire.",
+    [
+     "a aidé",
+     "le voisin",
+     "sa famille",
+     "dans",
+     "la construction"
+    ]
+   ],
+   [
+    "L’ami a aidé son ami dans la détresse.",
+    [
+     "a aidé",
+     "l’ami",
+     "son ami",
+     "dans",
+     "la détresse"
+    ]
+   ],
+   [
+    "L’État a aidé les pauvres avec de l’argent.",
+    [
+     "a aidé",
+     "l’État",
+     "les pauvres",
+     "avec l’argent"
+    ]
+   ]
+  ],
+  "1858": [
+   [
+    "La haute vague a englouti le navire.",
+    [
+     "a submergé",
+     "le navire",
+     "la vague",
+     "haute"
+    ]
+   ],
+   [
+    "La pluie a inondé les terres basses.",
+    [
+     "a inondé",
+     "la pluie",
+     "la terre",
+     "basse"
+    ]
+   ],
+   [
+    "Les larmes ont inondé les yeux de la femme.",
+    [
+     "ont inondé",
+     "les larmes",
+     "les yeux",
+     "de la femme"
+    ]
+   ]
+  ],
+  "1859": [
+   [
+    "Le conférencier a convaincu les élèves avec des preuves.",
+    [
+     "a convaincu",
+     "le conférencier",
+     "les élèves",
+     "par les preuves"
+    ]
+   ],
+   [
+    "La vérité a convaincu tout le monde dans la discussion.",
+    [
+     "a convaincu",
+     "la vérité",
+     "tout le monde",
+     "dans",
+     "la discussion"
+    ]
+   ],
+   [
+    "Le médecin a convaincu le malade de suivre le traitement.",
+    [
+     "a convaincu",
+     "le médecin",
+     "le malade",
+     "du traitement"
+    ]
+   ]
+  ],
+  "1860": [
+   [
+    "Le directeur a obligé les employés à être présents.",
+    [
+     "a obligé",
+     "le directeur",
+     "les employés",
+     "à la présence"
+    ]
+   ],
+   [
+    "La loi a obligé les conducteurs à respecter les règles.",
+    [
+     "a obligé",
+     "la loi",
+     "les conducteurs",
+     "aux règles"
+    ]
+   ],
+   [
+    "Le père a obligé son fils à étudier le livre.",
+    [
+     "a obligé",
+     "le père",
+     "son fils",
+     "à l’étude",
+     "du livre"
+    ]
+   ]
+  ],
+  "1861": [
+   [
+    "L’application a permis à l’ouvrier de progresser.",
+    [
+     "a permis",
+     "l’application",
+     "à l’ouvrier",
+     "de",
+     "la progression"
+    ]
+   ],
+   [
+    "La technique a permis aux gens de communiquer.",
+    [
+     "a permis",
+     "la technique",
+     "aux gens",
+     "de",
+     "la communication"
+    ]
+   ],
+   [
+    "L’argent a permis à la famille de voyager.",
+    [
+     "a permis",
+     "l’argent",
+     "à la famille",
+     "de",
+     "le voyage"
+    ]
+   ]
+  ],
+  "1862": [
+   [
+    "La pierre a fait mal au pied du marcheur.",
+    [
+     "a fait mal",
+     "la pierre",
+     "le pied",
+     "du marcheur"
+    ]
+   ],
+   [
+    "La parole a fait mal au cœur du père.",
+    [
+     "a fait mal",
+     "la parole",
+     "le cœur",
+     "du père"
+    ]
+   ],
+   [
+    "Le froid a fait mal aux mains de l’ouvrier.",
+    [
+     "a fait mal",
+     "le froid",
+     "les mains",
+     "de l’ouvrier"
+    ]
+   ]
+  ],
+  "1863": [
+   [
+    "Le directeur a agrandi le bureau d’une nouvelle pièce.",
+    [
+     "a agrandi",
+     "le directeur",
+     "le bureau",
+     "d’une pièce",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Le pays a élargi les routes pour les touristes.",
+    [
+     "a élargi",
+     "le pays",
+     "les routes",
+     "pour les touristes"
+    ]
+   ],
+   [
+    "Il a ouvert son cœur aux conseils.",
+    [
+     "a ouvert",
+     "son cœur",
+     "aux conseils"
+    ]
+   ]
+  ],
+  "1864": [
+   [
+    "L’ouvrier a protesté contre la nouvelle décision.",
+    [
+     "a protesté",
+     "l’ouvrier",
+     "contre",
+     "la décision",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Le conférencier a argumenté avec des preuves dans la discussion.",
+    [
+     "a argumenté",
+     "le conférencier",
+     "avec les preuves",
+     "dans",
+     "la discussion"
+    ]
+   ],
+   [
+    "L’association a protesté contre le rejet de la demande.",
+    [
+     "a protesté",
+     "l’association",
+     "contre",
+     "le rejet",
+     "de la demande"
+    ]
+   ]
+  ],
+  "1865": [
+   [
+    "Le voyageur est revenu du long chemin.",
+    [
+     "est revenu",
+     "le voyageur",
+     "de",
+     "le chemin",
+     "long"
+    ]
+   ],
+   [
+    "Le son a rebondi contre le mur.",
+    [
+     "a rebondi",
+     "le son",
+     "contre",
+     "le mur"
+    ]
+   ],
+   [
+    "Le jeune homme a renoncé à sa décision au dernier moment.",
+    [
+     "a renoncé",
+     "le jeune homme",
+     "à",
+     "sa décision",
+     "dans",
+     "le moment",
+     "dernier"
+    ]
+   ]
+  ],
+  "1866": [
+   [
+    "Le bon choix est apparu clairement après une longue réflexion.",
+    [
+     "est devenu clair",
+     "le bon choix",
+     "après",
+     "la réflexion",
+     "longue"
+    ]
+   ],
+   [
+    "La vérité est apparue à la fin de la réunion.",
+    [
+     "est devenue claire",
+     "la vérité",
+     "à",
+     "la fin",
+     "de la réunion"
+    ]
+   ],
+   [
+    "L’erreur est apparue à tous à la fin.",
+    [
+     "est devenue claire",
+     "l’erreur",
+     "à tous",
+     "à",
+     "la fin"
+    ]
+   ]
+  ],
+  "1867": [
+   [
+    "L’enfant a préféré jouer plutôt qu’étudier.",
+    [
+     "a préféré",
+     "l’enfant",
+     "le jeu",
+     "à",
+     "l’étude"
+    ]
+   ],
+   [
+    "L’employé a préféré le travail du matin.",
+    [
+     "a préféré",
+     "l’employé",
+     "le travail",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Le voyageur a préféré le train au bus.",
+    [
+     "a préféré",
+     "le voyageur",
+     "le train",
+     "à",
+     "le bus"
+    ]
+   ]
+  ],
+  "1868": [
+   [
+    "L’ingénieur a demandé conseil à l’expert pour le projet.",
+    [
+     "a demandé conseil",
+     "l’ingénieur",
+     "à l’expert",
+     "dans",
+     "le projet"
+    ]
+   ],
+   [
+    "L’élève a demandé conseil au professeur pour ses études.",
+    [
+     "a demandé conseil",
+     "l’élève",
+     "au professeur",
+     "dans",
+     "l’étude"
+    ]
+   ],
+   [
+    "La femme a demandé conseil aux voisins pour le voyage.",
+    [
+     "a demandé conseil",
+     "la femme",
+     "aux voisins",
+     "pour",
+     "le voyage"
+    ]
+   ]
+  ],
+  "1869": [
+   [
+    "La pluie a obligé le voyageur à rester.",
+    [
+     "a contraint",
+     "la pluie",
+     "le voyageur",
+     "à",
+     "le séjour"
+    ]
+   ],
+   [
+    "Le temps a contraint l’employé à se hâter.",
+    [
+     "a contraint",
+     "le temps",
+     "l’employé",
+     "à",
+     "la hâte"
+    ]
+   ],
+   [
+    "L’armée a été contrainte de se retirer pendant la nuit.",
+    [
+     "a été contrainte",
+     "l’armée",
+     "à",
+     "le retrait",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1870": [
+   [
+    "Le père était occupé par le travail au bureau.",
+    [
+     "était occupé",
+     "le père",
+     "par le travail",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "La mère était occupée par les affaires de la maison.",
+    [
+     "était occupée",
+     "la mère",
+     "par les affaires",
+     "de la maison"
+    ]
+   ],
+   [
+    "Les élèves étaient occupés à préparer l’examen.",
+    [
+     "étaient occupés",
+     "les élèves",
+     "par la préparation",
+     "pour l’examen"
+    ]
+   ]
+  ],
+  "1871": [
+   [
+    "La conversation a dérivé vers un autre sujet.",
+    [
+     "a dérivé",
+     "la conversation",
+     "vers",
+     "un sujet",
+     "autre"
+    ]
+   ],
+   [
+    "Les négociations ont traîné jusqu’au soir.",
+    [
+     "ont traîné",
+     "les négociations",
+     "jusqu’au",
+     "soir"
+    ]
+   ],
+   [
+    "Le danger est né de la négligence.",
+    [
+     "est né",
+     "le danger",
+     "de",
+     "la négligence"
+    ]
+   ]
+  ],
+  "1872": [
+   [
+    "L’intérêt s’est limité au sujet principal.",
+    [
+     "s’est limité",
+     "l’intérêt",
+     "à",
+     "le sujet",
+     "principal"
+    ]
+   ],
+   [
+    "La visite s’est limitée à une seule heure.",
+    [
+     "s’est limitée",
+     "la visite",
+     "à",
+     "une heure",
+     "unique"
+    ]
+   ],
+   [
+    "La discussion s’est limitée à une seule question.",
+    [
+     "s’est limitée",
+     "la discussion",
+     "à",
+     "une question",
+     "unique"
+    ]
+   ]
+  ],
+  "1873": [
+   [
+    "Le prix du blé a baissé sur le marché.",
+    [
+     "a baissé",
+     "le prix",
+     "du blé",
+     "sur",
+     "le marché"
+    ]
+   ],
+   [
+    "La température a baissé pendant la nuit.",
+    [
+     "a baissé",
+     "la température",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La voix a baissé après l’avertissement du professeur.",
+    [
+     "a baissé",
+     "la voix",
+     "après",
+     "l’avertissement",
+     "du professeur"
+    ]
+   ]
+  ],
+  "1874": [
+   [
+    "Tous se sont laissé guider par la nouvelle opinion.",
+    [
+     "se sont laissé guider",
+     "tous",
+     "derrière",
+     "l’opinion",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Le fleuve s’écoule vers la mer à l’ouest.",
+    [
+     "s’écoule",
+     "le fleuve",
+     "vers",
+     "la mer",
+     "dans",
+     "l’ouest"
+    ]
+   ],
+   [
+    "Le nuage a dérivé avec le vent.",
+    [
+     "a dérivé",
+     "le nuage",
+     "avec",
+     "le vent"
+    ]
+   ]
+  ],
+  "1875": [
+   [
+    "Le cheval a suivi son cavalier sur le terrain.",
+    [
+     "a obéi",
+     "le cheval",
+     "à son cavalier",
+     "dans",
+     "le terrain"
+    ]
+   ],
+   [
+    "L’ouvrier s’est plié aux conseils au travail.",
+    [
+     "s’est plié",
+     "l’ouvrier",
+     "aux conseils",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "L’enfant a suivi sa mère calmement.",
+    [
+     "a suivi",
+     "l’enfant",
+     "sa mère",
+     "calmement"
+    ]
+   ]
+  ]
+ }
+}
