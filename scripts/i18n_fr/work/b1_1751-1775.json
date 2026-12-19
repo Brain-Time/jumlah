@@ -1,0 +1,868 @@
+{
+ "words": {
+  "1751": [
+   "le fruit"
+  ],
+  "1752": [
+   "la branche"
+  ],
+  "1753": [
+   "la feuille / le papier"
+  ],
+  "1754": [
+   "la colline"
+  ],
+  "1755": [
+   "la terre / le sol"
+  ],
+  "1756": [
+   "la carte"
+  ],
+  "1757": [
+   "la chanson"
+  ],
+  "1758": [
+   "la mélodie"
+  ],
+  "1759": [
+   "le bruit"
+  ],
+  "1760": [
+   "le calme"
+  ],
+  "1761": [
+   "le cri"
+  ],
+  "1762": [
+   "la blessure / la chirurgie"
+  ],
+  "1763": [
+   "la tasse / le verre"
+  ],
+  "1764": [
+   "le bouton"
+  ],
+  "1765": [
+   "le fil"
+  ],
+  "1766": [
+   "les ciseaux"
+  ],
+  "1767": [
+   "le bus"
+  ],
+  "1768": [
+   "les vacances / le congé"
+  ],
+  "1769": [
+   "le congé / l’autorisation"
+  ],
+  "1770": [
+   "la saison"
+  ],
+  "1771": [
+   "la visite / le tour"
+  ],
+  "1772": [
+   "la promenade / la sortie"
+  ],
+  "1773": [
+   "la mosquée"
+  ],
+  "1774": [
+   "l’église"
+  ],
+  "1775": [
+   "le temple"
+  ]
+ },
+ "sentences": {
+  "1751": [
+   [
+    "Le fruit de la saison est abondant cette année.",
+    [
+     "le fruit",
+     "de la saison",
+     "est abondant",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Un fruit mûr est tombé de l’arbre.",
+    [
+     "un fruit",
+     "mûr",
+     "est tombé",
+     "de",
+     "l’arbre"
+    ]
+   ],
+   [
+    "Le fruit du bon travail demeure.",
+    [
+     "le fruit",
+     "du travail",
+     "bon",
+     "demeure"
+    ]
+   ]
+  ],
+  "1752": [
+   [
+    "Une nouvelle branche a poussé au printemps.",
+    [
+     "une branche",
+     "nouvelle",
+     "a poussé",
+     "au",
+     "printemps"
+    ]
+   ],
+   [
+    "La branche de l’arbre s’est cassée dans le vent.",
+    [
+     "la branche",
+     "de l’arbre",
+     "s’est cassée",
+     "dans",
+     "le vent"
+    ]
+   ],
+   [
+    "Une branche sèche a été coupée dans le jardin.",
+    [
+     "une branche",
+     "sèche",
+     "a été coupée",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "1753": [
+   [
+    "L’employé a acheté du papier blanc pour l’impression.",
+    [
+     "du papier",
+     "blanc",
+     "il l’a acheté",
+     "l’employé",
+     "pour l’impression"
+    ]
+   ],
+   [
+    "Le feuillage de l’arbre tombe en automne.",
+    [
+     "le feuillage",
+     "de l’arbre",
+     "tombe",
+     "en",
+     "automne"
+    ]
+   ],
+   [
+    "Un papier important a été posé sur le bureau.",
+    [
+     "un papier",
+     "important",
+     "a été posé",
+     "sur",
+     "le bureau"
+    ]
+   ]
+  ],
+  "1754": [
+   [
+    "Une colline verte s’élève près du village.",
+    [
+     "une colline",
+     "verte",
+     "s’élève",
+     "près de",
+     "le village"
+    ]
+   ],
+   [
+    "La dune de sable bouge dans le vent.",
+    [
+     "la dune",
+     "de sable",
+     "bouge",
+     "dans",
+     "le vent"
+    ]
+   ],
+   [
+    "Nous avons vu une haute colline depuis l’avion.",
+    [
+     "une colline",
+     "haute",
+     "nous l’avons vue",
+     "depuis",
+     "l’avion"
+    ]
+   ]
+  ],
+  "1755": [
+   [
+    "La terre du jardin est fertile pour la culture.",
+    [
+     "la terre",
+     "du jardin",
+     "est fertile",
+     "pour la culture"
+    ]
+   ],
+   [
+    "De la terre meuble a été posée autour de la fleur.",
+    [
+     "de la terre",
+     "meuble",
+     "a été posée",
+     "autour de",
+     "la fleur"
+    ]
+   ],
+   [
+    "La terre natale est chère au voyageur.",
+    [
+     "la terre",
+     "de la patrie",
+     "est chère",
+     "pour",
+     "le voyageur"
+    ]
+   ]
+  ],
+  "1756": [
+   [
+    "Une grande carte a été accrochée au mur.",
+    [
+     "une carte",
+     "grande",
+     "a été accrochée",
+     "sur",
+     "le mur"
+    ]
+   ],
+   [
+    "La carte des villes aide le voyageur.",
+    [
+     "la carte",
+     "des villes",
+     "aide",
+     "le voyageur"
+    ]
+   ],
+   [
+    "Le marin a acheté une carte précise.",
+    [
+     "une carte",
+     "précise",
+     "il l’a achetée",
+     "le marin"
+    ]
+   ]
+  ],
+  "1757": [
+   [
+    "Le chanteur a chanté une belle chanson.",
+    [
+     "une chanson",
+     "belle",
+     "il l’a chantée",
+     "le chanteur"
+    ]
+   ],
+   [
+    "La chanson de l’enfant est connue à l’école.",
+    [
+     "la chanson",
+     "de l’enfant",
+     "est connue",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "Une vieille chanson nous a rappelé le passé.",
+    [
+     "une chanson",
+     "vieille",
+     "nous a rappelé",
+     "le passé"
+    ]
+   ]
+  ],
+  "1758": [
+   [
+    "La mélodie du luth est paisible la nuit.",
+    [
+     "la mélodie",
+     "du luth",
+     "est paisible",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Une belle mélodie a retenti dans la pièce.",
+    [
+     "une mélodie",
+     "belle",
+     "a retenti",
+     "dans",
+     "la pièce"
+    ]
+   ],
+   [
+    "La mélodie du matin réjouit le cœur.",
+    [
+     "la mélodie",
+     "du matin",
+     "réjouit",
+     "le cœur"
+    ]
+   ]
+  ],
+  "1759": [
+   [
+    "Le bruit des voitures augmente en ville.",
+    [
+     "le bruit",
+     "des voitures",
+     "augmente",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Un bruit fort a empêché de dormir.",
+    [
+     "un bruit",
+     "fort",
+     "a empêché",
+     "le sommeil"
+    ]
+   ],
+   [
+    "Le bruit de la rue a inquiété les habitants.",
+    [
+     "le bruit",
+     "de la rue",
+     "a inquiété",
+     "les habitants"
+    ]
+   ]
+  ],
+  "1760": [
+   [
+    "Le calme du matin est beau dans le village.",
+    [
+     "le calme",
+     "du matin",
+     "est beau",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "Un calme complet s’est installé après la tempête.",
+    [
+     "le calme",
+     "complet",
+     "s’est installé",
+     "après",
+     "la tempête"
+    ]
+   ],
+   [
+    "Le calme de la mer a aidé les pêcheurs.",
+    [
+     "le calme",
+     "de la mer",
+     "a aidé",
+     "les pêcheurs"
+    ]
+   ]
+  ],
+  "1761": [
+   [
+    "Le cri de la femme a été entendu dans la rue.",
+    [
+     "le cri",
+     "de la femme",
+     "a été entendu",
+     "dans",
+     "la rue"
+    ]
+   ],
+   [
+    "Un grand cri a alerté la famille.",
+    [
+     "un cri",
+     "fort",
+     "a alerté",
+     "la famille"
+    ]
+   ],
+   [
+    "Le cri de joie s’est répandu dans la maison.",
+    [
+     "le cri",
+     "de la joie",
+     "s’est répandu",
+     "dans",
+     "la maison"
+    ]
+   ]
+  ],
+  "1762": [
+   [
+    "La blessure à la jambe guérit vite.",
+    [
+     "la blessure",
+     "de la jambe",
+     "guérit",
+     "rapidement"
+    ]
+   ],
+   [
+    "Le médecin a soigné une blessure légère.",
+    [
+     "une blessure",
+     "légère",
+     "il l’a soignée",
+     "le médecin"
+    ]
+   ],
+   [
+    "La chirurgie du cœur nécessite un expert.",
+    [
+     "la chirurgie",
+     "du cœur",
+     "nécessite",
+     "un",
+     "expert"
+    ]
+   ]
+  ],
+  "1763": [
+   [
+    "La tasse de lait est pleine sur la table.",
+    [
+     "la tasse",
+     "du lait",
+     "est pleine",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "Un verre en cristal s’est brisé dans la cuisine.",
+    [
+     "un verre",
+     "en verre",
+     "s’est brisé",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "La tasse de thé est chaude dans la main de l’invité.",
+    [
+     "la tasse",
+     "du thé",
+     "est chaude",
+     "dans",
+     "la main",
+     "de l’invité"
+    ]
+   ]
+  ],
+  "1764": [
+   [
+    "Le bouton du manteau est tombé du vêtement.",
+    [
+     "le bouton",
+     "du manteau",
+     "est tombé",
+     "de",
+     "le vêtement"
+    ]
+   ],
+   [
+    "Un petit bouton a été cousu à la chemise.",
+    [
+     "un bouton",
+     "petit",
+     "a été cousu",
+     "à",
+     "la chemise"
+    ]
+   ],
+   [
+    "Un nouveau bouton a été installé dans l’ascenseur.",
+    [
+     "un bouton",
+     "nouveau",
+     "a été installé",
+     "dans",
+     "l’ascenseur"
+    ]
+   ]
+  ],
+  "1765": [
+   [
+    "Un fil fin suffisait pour la couture.",
+    [
+     "un fil",
+     "fin",
+     "a été",
+     "suffisant",
+     "pour la couture"
+    ]
+   ],
+   [
+    "La couturière a acheté un fil blanc.",
+    [
+     "un fil",
+     "blanc",
+     "elle l’a acheté",
+     "la couturière"
+    ]
+   ],
+   [
+    "Le fil d’argent brille dans la lumière.",
+    [
+     "le fil",
+     "de l’argent",
+     "brille",
+     "dans",
+     "la lumière"
+    ]
+   ]
+  ],
+  "1766": [
+   [
+    "Le sécateur a coupé la branche rapidement.",
+    [
+     "le sécateur",
+     "du jardin",
+     "a coupé",
+     "la branche",
+     "rapidement"
+    ]
+   ],
+   [
+    "Des ciseaux bien aiguisés coupent le papier proprement.",
+    [
+     "des ciseaux",
+     "aiguisés",
+     "coupent",
+     "le papier",
+     "proprement"
+    ]
+   ],
+   [
+    "Les ciseaux de couture sont petits pour le travail fin.",
+    [
+     "les ciseaux",
+     "de la couture",
+     "sont petits",
+     "pour le travail",
+     "fin"
+    ]
+   ]
+  ],
+  "1767": [
+   [
+    "Le bus scolaire arrive à sept heures.",
+    [
+     "le bus",
+     "de l’école",
+     "arrive",
+     "à",
+     "sept heures"
+    ]
+   ],
+   [
+    "Un bus plein est passé dans la rue.",
+    [
+     "un bus",
+     "plein",
+     "est passé",
+     "dans",
+     "la rue"
+    ]
+   ],
+   [
+    "Le bus des touristes est arrivé au musée.",
+    [
+     "le bus",
+     "des touristes",
+     "est arrivé",
+     "à",
+     "le musée"
+    ]
+   ]
+  ],
+  "1768": [
+   [
+    "Les vacances d’été sont longues cette année.",
+    [
+     "les vacances",
+     "de l’été",
+     "sont longues",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Tous ont passé de joyeuses vacances au bord de la mer.",
+    [
+     "des vacances",
+     "joyeuses",
+     "ils les ont passées",
+     "tous",
+     "à",
+     "la mer"
+    ]
+   ],
+   [
+    "Les vacances d’hiver sont courtes pour les employés.",
+    [
+     "les vacances",
+     "de l’hiver",
+     "sont courtes",
+     "chez",
+     "les employés"
+    ]
+   ]
+  ],
+  "1769": [
+   [
+    "Le congé de travail est approuvé par le directeur.",
+    [
+     "le congé",
+     "du travail",
+     "est approuvé",
+     "par",
+     "le directeur"
+    ]
+   ],
+   [
+    "L’employé a pris un congé payé en été.",
+    [
+     "un congé",
+     "payé",
+     "il l’a pris",
+     "l’employé",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "Le permis de construire a été délivré par la commune.",
+    [
+     "l’autorisation",
+     "de construire",
+     "a été délivrée",
+     "par",
+     "la commune"
+    ]
+   ]
+  ],
+  "1770": [
+   [
+    "La saison de la moisson commence en été.",
+    [
+     "la saison",
+     "de la moisson",
+     "commence",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "La saison des pluies est abondante cette année.",
+    [
+     "la saison",
+     "des pluies",
+     "est abondante",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Les commerçants ont ouvert une nouvelle saison avec de bons prix.",
+    [
+     "une saison",
+     "nouvelle",
+     "ils l’ont ouverte",
+     "les commerçants",
+     "avec des prix",
+     "bons"
+    ]
+   ]
+  ],
+  "1771": [
+   [
+    "La visite de la ville a commencé le matin.",
+    [
+     "la visite",
+     "de la ville",
+     "a commencé",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Les élèves ont fait une visite instructive au musée.",
+    [
+     "une visite",
+     "instructive",
+     "ont fait",
+     "elle",
+     "les élèves",
+     "dans",
+     "le musée"
+    ]
+   ],
+   [
+    "La ronde à la frontière est longue en hiver.",
+    [
+     "la ronde",
+     "de la frontière",
+     "est longue",
+     "en",
+     "l’hiver"
+    ]
+   ]
+  ],
+  "1772": [
+   [
+    "La sortie en famille a eu lieu dans le parc.",
+    [
+     "la sortie",
+     "de la famille",
+     "a été",
+     "dans",
+     "le parc"
+    ]
+   ],
+   [
+    "Les amis ont prévu une belle sortie.",
+    [
+     "une sortie",
+     "belle",
+     "ont prévu",
+     "pour elle",
+     "les amis"
+    ]
+   ],
+   [
+    "La promenade du matin revigore l’âme.",
+    [
+     "la promenade",
+     "du matin",
+     "revigore",
+     "l’âme"
+    ]
+   ]
+  ],
+  "1773": [
+   [
+    "La mosquée du village est grande et belle.",
+    [
+     "la mosquée",
+     "du village",
+     "est grande",
+     "et belle"
+    ]
+   ],
+   [
+    "Une nouvelle mosquée a été construite près du marché.",
+    [
+     "une mosquée",
+     "nouvelle",
+     "a été construite",
+     "près de",
+     "le marché"
+    ]
+   ],
+   [
+    "La mosquée de la ville se remplit le vendredi.",
+    [
+     "la mosquée",
+     "de la ville",
+     "se remplit",
+     "le",
+     "vendredi"
+    ]
+   ]
+  ],
+  "1774": [
+   [
+    "L’église du quartier est ancienne et célèbre.",
+    [
+     "l’église",
+     "du quartier",
+     "est ancienne",
+     "et célèbre"
+    ]
+   ],
+   [
+    "J’ai visité une belle église avec les amis.",
+    [
+     "une église",
+     "belle",
+     "je l’ai visitée",
+     "avec",
+     "les amis"
+    ]
+   ],
+   [
+    "L’église de la ville est ouverte aux visiteurs.",
+    [
+     "l’église",
+     "de la ville",
+     "est ouverte",
+     "aux visiteurs"
+    ]
+   ]
+  ],
+  "1775": [
+   [
+    "Un ancien temple se dressait au milieu de la forêt.",
+    [
+     "un temple",
+     "ancien",
+     "se dressait",
+     "dans",
+     "le milieu",
+     "de la forêt"
+    ]
+   ],
+   [
+    "Le temple de l’art a attiré les touristes.",
+    [
+     "le temple",
+     "de l’art",
+     "a attiré",
+     "les touristes"
+    ]
+   ],
+   [
+    "Les gens respectaient un temple sacré.",
+    [
+     "un temple",
+     "sacré",
+     "ont respecté",
+     "les gens"
+    ]
+   ]
+  ]
+ }
+}

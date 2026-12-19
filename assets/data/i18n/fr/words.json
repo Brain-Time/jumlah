@@ -7657,5 +7657,105 @@
 {
 "id": 1750,
 "translation": "la forteresse"
+},
+{
+"id": 1751,
+"translation": "le fruit"
+},
+{
+"id": 1752,
+"translation": "la branche"
+},
+{
+"id": 1753,
+"translation": "la feuille / le papier"
+},
+{
+"id": 1754,
+"translation": "la colline"
+},
+{
+"id": 1755,
+"translation": "la terre / le sol"
+},
+{
+"id": 1756,
+"translation": "la carte"
+},
+{
+"id": 1757,
+"translation": "la chanson"
+},
+{
+"id": 1758,
+"translation": "la mélodie"
+},
+{
+"id": 1759,
+"translation": "le bruit"
+},
+{
+"id": 1760,
+"translation": "le calme"
+},
+{
+"id": 1761,
+"translation": "le cri"
+},
+{
+"id": 1762,
+"translation": "la blessure / la chirurgie"
+},
+{
+"id": 1763,
+"translation": "la tasse / le verre"
+},
+{
+"id": 1764,
+"translation": "le bouton"
+},
+{
+"id": 1765,
+"translation": "le fil"
+},
+{
+"id": 1766,
+"translation": "les ciseaux"
+},
+{
+"id": 1767,
+"translation": "le bus"
+},
+{
+"id": 1768,
+"translation": "les vacances / le congé"
+},
+{
+"id": 1769,
+"translation": "le congé / l’autorisation"
+},
+{
+"id": 1770,
+"translation": "la saison"
+},
+{
+"id": 1771,
+"translation": "la visite / le tour"
+},
+{
+"id": 1772,
+"translation": "la promenade / la sortie"
+},
+{
+"id": 1773,
+"translation": "la mosquée"
+},
+{
+"id": 1774,
+"translation": "l’église"
+},
+{
+"id": 1775,
+"translation": "le temple"
 }
 ]

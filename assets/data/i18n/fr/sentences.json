@@ -57685,5 +57685,892 @@
 "contre",
 "le danger"
 ]
+},
+{
+"word_id": 1751,
+"index": 0,
+"translation": "Le fruit de la saison est abondant cette année.",
+"analysis": [
+"le fruit",
+"de la saison",
+"est abondant",
+"cette",
+"année"
+]
+},
+{
+"word_id": 1751,
+"index": 1,
+"translation": "Un fruit mûr est tombé de l’arbre.",
+"analysis": [
+"un fruit",
+"mûr",
+"est tombé",
+"de",
+"l’arbre"
+]
+},
+{
+"word_id": 1751,
+"index": 2,
+"translation": "Le fruit du bon travail demeure.",
+"analysis": [
+"le fruit",
+"du travail",
+"bon",
+"demeure"
+]
+},
+{
+"word_id": 1752,
+"index": 0,
+"translation": "Une nouvelle branche a poussé au printemps.",
+"analysis": [
+"une branche",
+"nouvelle",
+"a poussé",
+"au",
+"printemps"
+]
+},
+{
+"word_id": 1752,
+"index": 1,
+"translation": "La branche de l’arbre s’est cassée dans le vent.",
+"analysis": [
+"la branche",
+"de l’arbre",
+"s’est cassée",
+"dans",
+"le vent"
+]
+},
+{
+"word_id": 1752,
+"index": 2,
+"translation": "Une branche sèche a été coupée dans le jardin.",
+"analysis": [
+"une branche",
+"sèche",
+"a été coupée",
+"dans",
+"le jardin"
+]
+},
+{
+"word_id": 1753,
+"index": 0,
+"translation": "L’employé a acheté du papier blanc pour l’impression.",
+"analysis": [
+"du papier",
+"blanc",
+"il l’a acheté",
+"l’employé",
+"pour l’impression"
+]
+},
+{
+"word_id": 1753,
+"index": 1,
+"translation": "Le feuillage de l’arbre tombe en automne.",
+"analysis": [
+"le feuillage",
+"de l’arbre",
+"tombe",
+"en",
+"automne"
+]
+},
+{
+"word_id": 1753,
+"index": 2,
+"translation": "Un papier important a été posé sur le bureau.",
+"analysis": [
+"un papier",
+"important",
+"a été posé",
+"sur",
+"le bureau"
+]
+},
+{
+"word_id": 1754,
+"index": 0,
+"translation": "Une colline verte s’élève près du village.",
+"analysis": [
+"une colline",
+"verte",
+"s’élève",
+"près de",
+"le village"
+]
+},
+{
+"word_id": 1754,
+"index": 1,
+"translation": "La dune de sable bouge dans le vent.",
+"analysis": [
+"la dune",
+"de sable",
+"bouge",
+"dans",
+"le vent"
+]
+},
+{
+"word_id": 1754,
+"index": 2,
+"translation": "Nous avons vu une haute colline depuis l’avion.",
+"analysis": [
+"une colline",
+"haute",
+"nous l’avons vue",
+"depuis",
+"l’avion"
+]
+},
+{
+"word_id": 1755,
+"index": 0,
+"translation": "La terre du jardin est fertile pour la culture.",
+"analysis": [
+"la terre",
+"du jardin",
+"est fertile",
+"pour la culture"
+]
+},
+{
+"word_id": 1755,
+"index": 1,
+"translation": "De la terre meuble a été posée autour de la fleur.",
+"analysis": [
+"de la terre",
+"meuble",
+"a été posée",
+"autour de",
+"la fleur"
+]
+},
+{
+"word_id": 1755,
+"index": 2,
+"translation": "La terre natale est chère au voyageur.",
+"analysis": [
+"la terre",
+"de la patrie",
+"est chère",
+"pour",
+"le voyageur"
+]
+},
+{
+"word_id": 1756,
+"index": 0,
+"translation": "Une grande carte a été accrochée au mur.",
+"analysis": [
+"une carte",
+"grande",
+"a été accrochée",
+"sur",
+"le mur"
+]
+},
+{
+"word_id": 1756,
+"index": 1,
+"translation": "La carte des villes aide le voyageur.",
+"analysis": [
+"la carte",
+"des villes",
+"aide",
+"le voyageur"
+]
+},
+{
+"word_id": 1756,
+"index": 2,
+"translation": "Le marin a acheté une carte précise.",
+"analysis": [
+"une carte",
+"précise",
+"il l’a achetée",
+"le marin"
+]
+},
+{
+"word_id": 1757,
+"index": 0,
+"translation": "Le chanteur a chanté une belle chanson.",
+"analysis": [
+"une chanson",
+"belle",
+"il l’a chantée",
+"le chanteur"
+]
+},
+{
+"word_id": 1757,
+"index": 1,
+"translation": "La chanson de l’enfant est connue à l’école.",
+"analysis": [
+"la chanson",
+"de l’enfant",
+"est connue",
+"dans",
+"l’école"
+]
+},
+{
+"word_id": 1757,
+"index": 2,
+"translation": "Une vieille chanson nous a rappelé le passé.",
+"analysis": [
+"une chanson",
+"vieille",
+"nous a rappelé",
+"le passé"
+]
+},
+{
+"word_id": 1758,
+"index": 0,
+"translation": "La mélodie du luth est paisible la nuit.",
+"analysis": [
+"la mélodie",
+"du luth",
+"est paisible",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1758,
+"index": 1,
+"translation": "Une belle mélodie a retenti dans la pièce.",
+"analysis": [
+"une mélodie",
+"belle",
+"a retenti",
+"dans",
+"la pièce"
+]
+},
+{
+"word_id": 1758,
+"index": 2,
+"translation": "La mélodie du matin réjouit le cœur.",
+"analysis": [
+"la mélodie",
+"du matin",
+"réjouit",
+"le cœur"
+]
+},
+{
+"word_id": 1759,
+"index": 0,
+"translation": "Le bruit des voitures augmente en ville.",
+"analysis": [
+"le bruit",
+"des voitures",
+"augmente",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1759,
+"index": 1,
+"translation": "Un bruit fort a empêché de dormir.",
+"analysis": [
+"un bruit",
+"fort",
+"a empêché",
+"le sommeil"
+]
+},
+{
+"word_id": 1759,
+"index": 2,
+"translation": "Le bruit de la rue a inquiété les habitants.",
+"analysis": [
+"le bruit",
+"de la rue",
+"a inquiété",
+"les habitants"
+]
+},
+{
+"word_id": 1760,
+"index": 0,
+"translation": "Le calme du matin est beau dans le village.",
+"analysis": [
+"le calme",
+"du matin",
+"est beau",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 1760,
+"index": 1,
+"translation": "Un calme complet s’est installé après la tempête.",
+"analysis": [
+"le calme",
+"complet",
+"s’est installé",
+"après",
+"la tempête"
+]
+},
+{
+"word_id": 1760,
+"index": 2,
+"translation": "Le calme de la mer a aidé les pêcheurs.",
+"analysis": [
+"le calme",
+"de la mer",
+"a aidé",
+"les pêcheurs"
+]
+},
+{
+"word_id": 1761,
+"index": 0,
+"translation": "Le cri de la femme a été entendu dans la rue.",
+"analysis": [
+"le cri",
+"de la femme",
+"a été entendu",
+"dans",
+"la rue"
+]
+},
+{
+"word_id": 1761,
+"index": 1,
+"translation": "Un grand cri a alerté la famille.",
+"analysis": [
+"un cri",
+"fort",
+"a alerté",
+"la famille"
+]
+},
+{
+"word_id": 1761,
+"index": 2,
+"translation": "Le cri de joie s’est répandu dans la maison.",
+"analysis": [
+"le cri",
+"de la joie",
+"s’est répandu",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 1762,
+"index": 0,
+"translation": "La blessure à la jambe guérit vite.",
+"analysis": [
+"la blessure",
+"de la jambe",
+"guérit",
+"rapidement"
+]
+},
+{
+"word_id": 1762,
+"index": 1,
+"translation": "Le médecin a soigné une blessure légère.",
+"analysis": [
+"une blessure",
+"légère",
+"il l’a soignée",
+"le médecin"
+]
+},
+{
+"word_id": 1762,
+"index": 2,
+"translation": "La chirurgie du cœur nécessite un expert.",
+"analysis": [
+"la chirurgie",
+"du cœur",
+"nécessite",
+"un",
+"expert"
+]
+},
+{
+"word_id": 1763,
+"index": 0,
+"translation": "La tasse de lait est pleine sur la table.",
+"analysis": [
+"la tasse",
+"du lait",
+"est pleine",
+"sur",
+"la table"
+]
+},
+{
+"word_id": 1763,
+"index": 1,
+"translation": "Un verre en cristal s’est brisé dans la cuisine.",
+"analysis": [
+"un verre",
+"en verre",
+"s’est brisé",
+"dans",
+"la cuisine"
+]
+},
+{
+"word_id": 1763,
+"index": 2,
+"translation": "La tasse de thé est chaude dans la main de l’invité.",
+"analysis": [
+"la tasse",
+"du thé",
+"est chaude",
+"dans",
+"la main",
+"de l’invité"
+]
+},
+{
+"word_id": 1764,
+"index": 0,
+"translation": "Le bouton du manteau est tombé du vêtement.",
+"analysis": [
+"le bouton",
+"du manteau",
+"est tombé",
+"de",
+"le vêtement"
+]
+},
+{
+"word_id": 1764,
+"index": 1,
+"translation": "Un petit bouton a été cousu à la chemise.",
+"analysis": [
+"un bouton",
+"petit",
+"a été cousu",
+"à",
+"la chemise"
+]
+},
+{
+"word_id": 1764,
+"index": 2,
+"translation": "Un nouveau bouton a été installé dans l’ascenseur.",
+"analysis": [
+"un bouton",
+"nouveau",
+"a été installé",
+"dans",
+"l’ascenseur"
+]
+},
+{
+"word_id": 1765,
+"index": 0,
+"translation": "Un fil fin suffisait pour la couture.",
+"analysis": [
+"un fil",
+"fin",
+"a été",
+"suffisant",
+"pour la couture"
+]
+},
+{
+"word_id": 1765,
+"index": 1,
+"translation": "La couturière a acheté un fil blanc.",
+"analysis": [
+"un fil",
+"blanc",
+"elle l’a acheté",
+"la couturière"
+]
+},
+{
+"word_id": 1765,
+"index": 2,
+"translation": "Le fil d’argent brille dans la lumière.",
+"analysis": [
+"le fil",
+"de l’argent",
+"brille",
+"dans",
+"la lumière"
+]
+},
+{
+"word_id": 1766,
+"index": 0,
+"translation": "Le sécateur a coupé la branche rapidement.",
+"analysis": [
+"le sécateur",
+"du jardin",
+"a coupé",
+"la branche",
+"rapidement"
+]
+},
+{
+"word_id": 1766,
+"index": 1,
+"translation": "Des ciseaux bien aiguisés coupent le papier proprement.",
+"analysis": [
+"des ciseaux",
+"aiguisés",
+"coupent",
+"le papier",
+"proprement"
+]
+},
+{
+"word_id": 1766,
+"index": 2,
+"translation": "Les ciseaux de couture sont petits pour le travail fin.",
+"analysis": [
+"les ciseaux",
+"de la couture",
+"sont petits",
+"pour le travail",
+"fin"
+]
+},
+{
+"word_id": 1767,
+"index": 0,
+"translation": "Le bus scolaire arrive à sept heures.",
+"analysis": [
+"le bus",
+"de l’école",
+"arrive",
+"à",
+"sept heures"
+]
+},
+{
+"word_id": 1767,
+"index": 1,
+"translation": "Un bus plein est passé dans la rue.",
+"analysis": [
+"un bus",
+"plein",
+"est passé",
+"dans",
+"la rue"
+]
+},
+{
+"word_id": 1767,
+"index": 2,
+"translation": "Le bus des touristes est arrivé au musée.",
+"analysis": [
+"le bus",
+"des touristes",
+"est arrivé",
+"à",
+"le musée"
+]
+},
+{
+"word_id": 1768,
+"index": 0,
+"translation": "Les vacances d’été sont longues cette année.",
+"analysis": [
+"les vacances",
+"de l’été",
+"sont longues",
+"cette",
+"année"
+]
+},
+{
+"word_id": 1768,
+"index": 1,
+"translation": "Tous ont passé de joyeuses vacances au bord de la mer.",
+"analysis": [
+"des vacances",
+"joyeuses",
+"ils les ont passées",
+"tous",
+"à",
+"la mer"
+]
+},
+{
+"word_id": 1768,
+"index": 2,
+"translation": "Les vacances d’hiver sont courtes pour les employés.",
+"analysis": [
+"les vacances",
+"de l’hiver",
+"sont courtes",
+"chez",
+"les employés"
+]
+},
+{
+"word_id": 1769,
+"index": 0,
+"translation": "Le congé de travail est approuvé par le directeur.",
+"analysis": [
+"le congé",
+"du travail",
+"est approuvé",
+"par",
+"le directeur"
+]
+},
+{
+"word_id": 1769,
+"index": 1,
+"translation": "L’employé a pris un congé payé en été.",
+"analysis": [
+"un congé",
+"payé",
+"il l’a pris",
+"l’employé",
+"en",
+"été"
+]
+},
+{
+"word_id": 1769,
+"index": 2,
+"translation": "Le permis de construire a été délivré par la commune.",
+"analysis": [
+"l’autorisation",
+"de construire",
+"a été délivrée",
+"par",
+"la commune"
+]
+},
+{
+"word_id": 1770,
+"index": 0,
+"translation": "La saison de la moisson commence en été.",
+"analysis": [
+"la saison",
+"de la moisson",
+"commence",
+"en",
+"été"
+]
+},
+{
+"word_id": 1770,
+"index": 1,
+"translation": "La saison des pluies est abondante cette année.",
+"analysis": [
+"la saison",
+"des pluies",
+"est abondante",
+"cette",
+"année"
+]
+},
+{
+"word_id": 1770,
+"index": 2,
+"translation": "Les commerçants ont ouvert une nouvelle saison avec de bons prix.",
+"analysis": [
+"une saison",
+"nouvelle",
+"ils l’ont ouverte",
+"les commerçants",
+"avec des prix",
+"bons"
+]
+},
+{
+"word_id": 1771,
+"index": 0,
+"translation": "La visite de la ville a commencé le matin.",
+"analysis": [
+"la visite",
+"de la ville",
+"a commencé",
+"le",
+"matin"
+]
+},
+{
+"word_id": 1771,
+"index": 1,
+"translation": "Les élèves ont fait une visite instructive au musée.",
+"analysis": [
+"une visite",
+"instructive",
+"ont fait",
+"elle",
+"les élèves",
+"dans",
+"le musée"
+]
+},
+{
+"word_id": 1771,
+"index": 2,
+"translation": "La ronde à la frontière est longue en hiver.",
+"analysis": [
+"la ronde",
+"de la frontière",
+"est longue",
+"en",
+"l’hiver"
+]
+},
+{
+"word_id": 1772,
+"index": 0,
+"translation": "La sortie en famille a eu lieu dans le parc.",
+"analysis": [
+"la sortie",
+"de la famille",
+"a été",
+"dans",
+"le parc"
+]
+},
+{
+"word_id": 1772,
+"index": 1,
+"translation": "Les amis ont prévu une belle sortie.",
+"analysis": [
+"une sortie",
+"belle",
+"ont prévu",
+"pour elle",
+"les amis"
+]
+},
+{
+"word_id": 1772,
+"index": 2,
+"translation": "La promenade du matin revigore l’âme.",
+"analysis": [
+"la promenade",
+"du matin",
+"revigore",
+"l’âme"
+]
+},
+{
+"word_id": 1773,
+"index": 0,
+"translation": "La mosquée du village est grande et belle.",
+"analysis": [
+"la mosquée",
+"du village",
+"est grande",
+"et belle"
+]
+},
+{
+"word_id": 1773,
+"index": 1,
+"translation": "Une nouvelle mosquée a été construite près du marché.",
+"analysis": [
+"une mosquée",
+"nouvelle",
+"a été construite",
+"près de",
+"le marché"
+]
+},
+{
+"word_id": 1773,
+"index": 2,
+"translation": "La mosquée de la ville se remplit le vendredi.",
+"analysis": [
+"la mosquée",
+"de la ville",
+"se remplit",
+"le",
+"vendredi"
+]
+},
+{
+"word_id": 1774,
+"index": 0,
+"translation": "L’église du quartier est ancienne et célèbre.",
+"analysis": [
+"l’église",
+"du quartier",
+"est ancienne",
+"et célèbre"
+]
+},
+{
+"word_id": 1774,
+"index": 1,
+"translation": "J’ai visité une belle église avec les amis.",
+"analysis": [
+"une église",
+"belle",
+"je l’ai visitée",
+"avec",
+"les amis"
+]
+},
+{
+"word_id": 1774,
+"index": 2,
+"translation": "L’église de la ville est ouverte aux visiteurs.",
+"analysis": [
+"l’église",
+"de la ville",
+"est ouverte",
+"aux visiteurs"
+]
+},
+{
+"word_id": 1775,
+"index": 0,
+"translation": "Un ancien temple se dressait au milieu de la forêt.",
+"analysis": [
+"un temple",
+"ancien",
+"se dressait",
+"dans",
+"le milieu",
+"de la forêt"
+]
+},
+{
+"word_id": 1775,
+"index": 1,
+"translation": "Le temple de l’art a attiré les touristes.",
+"analysis": [
+"le temple",
+"de l’art",
+"a attiré",
+"les touristes"
+]
+},
+{
+"word_id": 1775,
+"index": 2,
+"translation": "Les gens respectaient un temple sacré.",
+"analysis": [
+"un temple",
+"sacré",
+"ont respecté",
+"les gens"
+]
 }
 ]
