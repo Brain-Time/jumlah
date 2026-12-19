@@ -94,6 +94,7 @@ flutter:
     - assets/data/sentences.json
     - assets/data/roots.json
     - assets/data/i18n/fr/
+    - assets/data/i18n/en/
     - assets/branding/jumla_logo.png
     - assets/audio/lektion_1/
     - assets/audio/lektion_2/

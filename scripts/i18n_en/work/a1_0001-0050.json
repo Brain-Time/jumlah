@@ -1,0 +1,1545 @@
+{
+ "words": {
+  "1": [
+   "write",
+   "writing"
+  ],
+  "2": [
+   "read",
+   "reading"
+  ],
+  "3": [
+   "say",
+   "saying / speech"
+  ],
+  "4": [
+   "go",
+   "going"
+  ],
+  "5": [
+   "come",
+   "coming"
+  ],
+  "6": [
+   "know",
+   "knowledge"
+  ],
+  "7": [
+   "do",
+   "doing / action"
+  ],
+  "8": [
+   "see",
+   "seeing"
+  ],
+  "9": [
+   "hear",
+   "hearing"
+  ],
+  "10": [
+   "eat",
+   "eating"
+  ],
+  "11": [
+   "drink",
+   "drinking"
+  ],
+  "12": [
+   "create",
+   "creation"
+  ],
+  "13": [
+   "worship",
+   "worship"
+  ],
+  "14": [
+   "believe",
+   "faith"
+  ],
+  "15": [
+   "disbelieve",
+   "disbelief"
+  ],
+  "16": [
+   "have mercy",
+   "mercy"
+  ],
+  "17": [
+   "forgive",
+   "forgiveness"
+  ],
+  "18": [
+   "guide",
+   "guidance"
+  ],
+  "19": [
+   "go astray",
+   "going astray"
+  ],
+  "20": [
+   "descend",
+   "descent"
+  ],
+  "21": [
+   "ascend",
+   "ascent"
+  ],
+  "22": [
+   "enter",
+   "entering"
+  ],
+  "23": [
+   "go out",
+   "going out"
+  ],
+  "24": [
+   "sit",
+   "sitting"
+  ],
+  "25": [
+   "stand up",
+   "standing up"
+  ],
+  "26": [
+   "walk",
+   "walking"
+  ],
+  "27": [
+   "find",
+   "finding"
+  ],
+  "28": [
+   "seek / ask for",
+   "seeking / request"
+  ],
+  "29": [
+   "ask",
+   "question"
+  ],
+  "30": [
+   "answer",
+   "answer"
+  ],
+  "31": [
+   "understand",
+   "understanding"
+  ],
+  "32": [
+   "suppose",
+   "supposition"
+  ],
+  "33": [
+   "reckon / calculate",
+   "reckoning / calculation"
+  ],
+  "34": [
+   "want",
+   "will"
+  ],
+  "35": [
+   "be able to",
+   "ability"
+  ],
+  "36": [
+   "love",
+   "love"
+  ],
+  "37": [
+   "hate",
+   "hatred / dislike"
+  ],
+  "38": [
+   "fear",
+   "fear"
+  ],
+  "39": [
+   "feel safe",
+   "safety"
+  ],
+  "40": [
+   "be patient",
+   "patience"
+  ],
+  "41": [
+   "thank",
+   "thanks / gratitude"
+  ],
+  "42": [
+   "work / act",
+   "work / deed"
+  ],
+  "43": [
+   "build",
+   "construction"
+  ],
+  "44": [
+   "perish",
+   "destruction"
+  ],
+  "45": [
+   "live",
+   "life"
+  ],
+  "46": [
+   "die",
+   "death"
+  ],
+  "47": [
+   "give birth",
+   "birth"
+  ],
+  "48": [
+   "help / support",
+   "help / victory"
+  ],
+  "49": [
+   "judge / rule",
+   "judgment / rule"
+  ],
+  "50": [
+   "be just",
+   "justice"
+  ]
+ },
+ "sentences": {
+  "1": [
+   [
+    "The student wrote the lesson.",
+    [
+     "wrote",
+     "the student",
+     "the lesson"
+    ]
+   ],
+   [
+    "The woman wrote a letter.",
+    [
+     "wrote",
+     "the woman",
+     "a letter"
+    ]
+   ],
+   [
+    "The man wrote a new book.",
+    [
+     "wrote",
+     "the man",
+     "a book",
+     "new"
+    ]
+   ]
+  ],
+  "2": [
+   [
+    "The boy read the book.",
+    [
+     "read",
+     "the boy",
+     "the book"
+    ]
+   ],
+   [
+    "The believer read the Quran.",
+    [
+     "read",
+     "the believer",
+     "the Quran"
+    ]
+   ],
+   [
+    "We read a beautiful book.",
+    [
+     "we read",
+     "a book",
+     "beautiful"
+    ]
+   ]
+  ],
+  "3": [
+   [
+    "The man spoke the truth.",
+    [
+     "said",
+     "the man",
+     "the truth"
+    ]
+   ],
+   [
+    "The woman said a kind word.",
+    [
+     "said",
+     "the woman",
+     "a word",
+     "kind"
+    ]
+   ],
+   [
+    "The boy said: I am hungry.",
+    [
+     "said",
+     "the boy",
+     "I",
+     "hungry"
+    ]
+   ]
+  ],
+  "4": [
+   [
+    "The man went to the market.",
+    [
+     "went",
+     "the man",
+     "to",
+     "the market"
+    ]
+   ],
+   [
+    "The woman went home.",
+    [
+     "went",
+     "the woman",
+     "to",
+     "the house"
+    ]
+   ],
+   [
+    "We went to the mosque.",
+    [
+     "we went",
+     "to",
+     "the mosque"
+    ]
+   ]
+  ],
+  "5": [
+   [
+    "The man came from the market.",
+    [
+     "came",
+     "the man",
+     "from",
+     "the market"
+    ]
+   ],
+   [
+    "The student came to school.",
+    [
+     "came",
+     "the student",
+     "to",
+     "the school"
+    ]
+   ],
+   [
+    "The boy came with his father.",
+    [
+     "came",
+     "the boy",
+     "with",
+     "his father"
+    ]
+   ]
+  ],
+  "6": [
+   [
+    "The man knew the truth.",
+    [
+     "knew",
+     "the man",
+     "the truth"
+    ]
+   ],
+   [
+    "The teacher knew the student’s name.",
+    [
+     "knew",
+     "the teacher",
+     "the name",
+     "of the student"
+    ]
+   ],
+   [
+    "We knew the answer.",
+    [
+     "we knew",
+     "the answer"
+    ]
+   ]
+  ],
+  "7": [
+   [
+    "The boy did that.",
+    [
+     "did",
+     "the boy",
+     "that"
+    ]
+   ],
+   [
+    "I did good.",
+    [
+     "I did",
+     "good"
+    ]
+   ],
+   [
+    "The woman did a good deed.",
+    [
+     "did",
+     "the woman",
+     "a deed",
+     "good"
+    ]
+   ]
+  ],
+  "8": [
+   [
+    "The man saw the bird.",
+    [
+     "saw",
+     "the man",
+     "the bird"
+    ]
+   ],
+   [
+    "The woman saw the moon.",
+    [
+     "saw",
+     "the woman",
+     "the moon"
+    ]
+   ],
+   [
+    "We saw the sea.",
+    [
+     "we saw",
+     "the sea"
+    ]
+   ]
+  ],
+  "9": [
+   [
+    "The boy heard a voice.",
+    [
+     "heard",
+     "the boy",
+     "a voice"
+    ]
+   ],
+   [
+    "The student heard the lesson.",
+    [
+     "heard",
+     "the student",
+     "the lesson"
+    ]
+   ],
+   [
+    "We heard the call to prayer.",
+    [
+     "we heard",
+     "the call to prayer"
+    ]
+   ]
+  ],
+  "10": [
+   [
+    "The boy ate the apple.",
+    [
+     "ate",
+     "the boy",
+     "the apple"
+    ]
+   ],
+   [
+    "The woman ate the bread.",
+    [
+     "ate",
+     "the woman",
+     "the bread"
+    ]
+   ],
+   [
+    "We ate the meal together.",
+    [
+     "we ate",
+     "the food",
+     "together"
+    ]
+   ]
+  ],
+  "11": [
+   [
+    "The man drank the water.",
+    [
+     "drank",
+     "the man",
+     "the water"
+    ]
+   ],
+   [
+    "The student drank the milk.",
+    [
+     "drank",
+     "the student",
+     "the milk"
+    ]
+   ],
+   [
+    "We drank the tea.",
+    [
+     "we drank",
+     "the tea"
+    ]
+   ]
+  ],
+  "12": [
+   [
+    "Allah created the heavens and the earth.",
+    [
+     "created",
+     "Allah",
+     "the heavens",
+     "and",
+     "the earth"
+    ]
+   ],
+   [
+    "Allah created mankind.",
+    [
+     "created",
+     "Allah",
+     "mankind"
+    ]
+   ],
+   [
+    "Allah created all things.",
+    [
+     "created",
+     "Allah",
+     "all",
+     "things"
+    ]
+   ]
+  ],
+  "13": [
+   [
+    "The believer worshipped Allah.",
+    [
+     "worshipped",
+     "the believer",
+     "Allah"
+    ]
+   ],
+   [
+    "The people worshipped Allah alone.",
+    [
+     "worshipped",
+     "the people",
+     "Allah",
+     "alone"
+    ]
+   ],
+   [
+    "We worshipped Allah in the mosque.",
+    [
+     "we worshipped",
+     "Allah",
+     "in",
+     "the mosque"
+    ]
+   ]
+  ],
+  "14": [
+   [
+    "The man believed in Allah.",
+    [
+     "believed",
+     "the man",
+     "in Allah"
+    ]
+   ],
+   [
+    "The woman believed in the Last Day.",
+    [
+     "believed",
+     "the woman",
+     "in the day",
+     "the last"
+    ]
+   ],
+   [
+    "We believed in the truth.",
+    [
+     "we believed",
+     "in the truth"
+    ]
+   ]
+  ],
+  "15": [
+   [
+    "The man denied the truth.",
+    [
+     "denied",
+     "the man",
+     "the truth"
+    ]
+   ],
+   [
+    "Some people denied their Lord.",
+    [
+     "denied",
+     "some",
+     "of the people",
+     "their Lord"
+    ]
+   ],
+   [
+    "A people denied their messengers.",
+    [
+     "denied",
+     "a people",
+     "their messengers"
+    ]
+   ]
+  ],
+  "16": [
+   [
+    "Allah had mercy on the believers.",
+    [
+     "had mercy",
+     "Allah",
+     "the believers"
+    ]
+   ],
+   [
+    "The mother had mercy on her child.",
+    [
+     "had mercy",
+     "the mother",
+     "her child"
+    ]
+   ],
+   [
+    "The man had mercy on the poor man.",
+    [
+     "had mercy",
+     "the man",
+     "the poor man"
+    ]
+   ]
+  ],
+  "17": [
+   [
+    "Allah forgave the sins of the believers.",
+    [
+     "forgave",
+     "Allah",
+     "the sins",
+     "of the believers"
+    ]
+   ],
+   [
+    "The man forgave his brother.",
+    [
+     "forgave",
+     "the man",
+     "his brother"
+    ]
+   ],
+   [
+    "The mother forgave her child.",
+    [
+     "forgave",
+     "the mother",
+     "her child"
+    ]
+   ]
+  ],
+  "18": [
+   [
+    "Allah guided the believer to the truth.",
+    [
+     "guided",
+     "Allah",
+     "the believer",
+     "to",
+     "the truth"
+    ]
+   ],
+   [
+    "The teacher guided the student to the path.",
+    [
+     "guided",
+     "the teacher",
+     "the student",
+     "to",
+     "the path"
+    ]
+   ],
+   [
+    "Allah guided us to the straight path.",
+    [
+     "guided us",
+     "Allah",
+     "to",
+     "the path",
+     "the straight"
+    ]
+   ]
+  ],
+  "19": [
+   [
+    "The man lost his way.",
+    [
+     "lost",
+     "the man",
+     "the way"
+    ]
+   ],
+   [
+    "The boy got lost in the market.",
+    [
+     "got lost",
+     "the boy",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "A people strayed from the truth.",
+    [
+     "strayed",
+     "a people",
+     "from",
+     "the truth"
+    ]
+   ]
+  ],
+  "20": [
+   [
+    "The rain fell from the sky.",
+    [
+     "fell",
+     "the rain",
+     "from",
+     "the sky"
+    ]
+   ],
+   [
+    "The man came down from the mountain.",
+    [
+     "came down",
+     "the man",
+     "from",
+     "the mountain"
+    ]
+   ],
+   [
+    "The guest stayed at the house.",
+    [
+     "stayed",
+     "the guest",
+     "in",
+     "the house"
+    ]
+   ]
+  ],
+  "21": [
+   [
+    "The man climbed the mountain.",
+    [
+     "climbed",
+     "the man",
+     "the mountain"
+    ]
+   ],
+   [
+    "The boy climbed onto the roof.",
+    [
+     "climbed",
+     "the boy",
+     "to",
+     "the roof"
+    ]
+   ],
+   [
+    "The smoke rose to the sky.",
+    [
+     "rose",
+     "the smoke",
+     "to",
+     "the sky"
+    ]
+   ]
+  ],
+  "22": [
+   [
+    "The man entered the house.",
+    [
+     "entered",
+     "the man",
+     "the house"
+    ]
+   ],
+   [
+    "The student entered the school.",
+    [
+     "entered",
+     "the student",
+     "the school"
+    ]
+   ],
+   [
+    "We entered the mosque.",
+    [
+     "we entered",
+     "the mosque"
+    ]
+   ]
+  ],
+  "23": [
+   [
+    "The man left the house.",
+    [
+     "left",
+     "the man",
+     "from",
+     "the house"
+    ]
+   ],
+   [
+    "The woman left the market.",
+    [
+     "left",
+     "the woman",
+     "from",
+     "the market"
+    ]
+   ],
+   [
+    "We left the city.",
+    [
+     "we left",
+     "from",
+     "the city"
+    ]
+   ]
+  ],
+  "24": [
+   [
+    "The man sat down on the chair.",
+    [
+     "sat down",
+     "the man",
+     "on",
+     "the chair"
+    ]
+   ],
+   [
+    "The student sat in the classroom.",
+    [
+     "sat",
+     "the student",
+     "in",
+     "the classroom"
+    ]
+   ],
+   [
+    "We sat under the tree.",
+    [
+     "we sat",
+     "under",
+     "the tree"
+    ]
+   ]
+  ],
+  "25": [
+   [
+    "The man got up from sleep.",
+    [
+     "got up",
+     "the man",
+     "from",
+     "sleep"
+    ]
+   ],
+   [
+    "The student stood up for prayer.",
+    [
+     "stood up",
+     "the student",
+     "for prayer"
+    ]
+   ],
+   [
+    "We got up early.",
+    [
+     "we got up",
+     "early"
+    ]
+   ]
+  ],
+  "26": [
+   [
+    "The man walked along the street.",
+    [
+     "walked",
+     "the man",
+     "in",
+     "the street"
+    ]
+   ],
+   [
+    "The woman walked to the market.",
+    [
+     "walked",
+     "the woman",
+     "to",
+     "the market"
+    ]
+   ],
+   [
+    "We walked for a long time.",
+    [
+     "we walked",
+     "for a long time"
+    ]
+   ]
+  ],
+  "27": [
+   [
+    "The man found the book.",
+    [
+     "found",
+     "the man",
+     "the book"
+    ]
+   ],
+   [
+    "The woman found the key.",
+    [
+     "found",
+     "the woman",
+     "the key"
+    ]
+   ],
+   [
+    "We found a new road.",
+    [
+     "we found",
+     "a road",
+     "new"
+    ]
+   ]
+  ],
+  "28": [
+   [
+    "The man sought knowledge.",
+    [
+     "sought",
+     "the man",
+     "knowledge"
+    ]
+   ],
+   [
+    "The student asked for help.",
+    [
+     "asked for",
+     "the student",
+     "help"
+    ]
+   ],
+   [
+    "We asked Allah for forgiveness.",
+    [
+     "we asked",
+     "from",
+     "Allah",
+     "forgiveness"
+    ]
+   ]
+  ],
+  "29": [
+   [
+    "The boy asked the teacher a question.",
+    [
+     "asked",
+     "the boy",
+     "the teacher",
+     "a question"
+    ]
+   ],
+   [
+    "The woman asked about the way.",
+    [
+     "asked",
+     "the woman",
+     "about",
+     "the way"
+    ]
+   ],
+   [
+    "We asked about the news.",
+    [
+     "we asked",
+     "about",
+     "the news"
+    ]
+   ]
+  ],
+  "30": [
+   [
+    "The student answered the teacher.",
+    [
+     "answered",
+     "the student",
+     "the teacher"
+    ]
+   ],
+   [
+    "The woman answered the question.",
+    [
+     "answered",
+     "the woman",
+     "about",
+     "the question"
+    ]
+   ],
+   [
+    "We answered quickly.",
+    [
+     "we answered",
+     "quickly"
+    ]
+   ]
+  ],
+  "31": [
+   [
+    "The student understood the lesson.",
+    [
+     "understood",
+     "the student",
+     "the lesson"
+    ]
+   ],
+   [
+    "The woman understood the matter.",
+    [
+     "understood",
+     "the woman",
+     "the matter"
+    ]
+   ],
+   [
+    "We understood the speech.",
+    [
+     "we understood",
+     "the speech"
+    ]
+   ]
+  ],
+  "32": [
+   [
+    "The man expected good.",
+    [
+     "expected",
+     "the man",
+     "good"
+    ]
+   ],
+   [
+    "The woman thought the matter easy.",
+    [
+     "thought",
+     "the woman",
+     "the matter",
+     "easy"
+    ]
+   ],
+   [
+    "The people supposed that.",
+    [
+     "supposed",
+     "the people",
+     "that"
+    ]
+   ]
+  ],
+  "33": [
+   [
+    "The man counted the money.",
+    [
+     "counted",
+     "the man",
+     "the money"
+    ]
+   ],
+   [
+    "The woman counted the days.",
+    [
+     "counted",
+     "the woman",
+     "the days"
+    ]
+   ],
+   [
+    "We calculated the result.",
+    [
+     "we calculated",
+     "the result"
+    ]
+   ]
+  ],
+  "34": [
+   [
+    "The man wanted to travel.",
+    [
+     "wanted",
+     "the man",
+     "travelling"
+    ]
+   ],
+   [
+    "The student wanted success.",
+    [
+     "wanted",
+     "the student",
+     "success"
+    ]
+   ],
+   [
+    "We wanted what is good.",
+    [
+     "we wanted",
+     "the good"
+    ]
+   ]
+  ],
+  "35": [
+   [
+    "The man was able to carry the stone.",
+    [
+     "was able",
+     "the man",
+     "carrying",
+     "the stone"
+    ]
+   ],
+   [
+    "The student was able to solve the problem.",
+    [
+     "was able",
+     "the student",
+     "solving",
+     "the problem"
+    ]
+   ],
+   [
+    "We were not able to arrive.",
+    [
+     "not",
+     "we were able",
+     "arriving"
+    ]
+   ]
+  ],
+  "36": [
+   [
+    "The man loved his homeland.",
+    [
+     "loved",
+     "the man",
+     "his homeland"
+    ]
+   ],
+   [
+    "The mother loved her child.",
+    [
+     "loved",
+     "the mother",
+     "her child"
+    ]
+   ],
+   [
+    "The believer loved his Lord.",
+    [
+     "loved",
+     "the believer",
+     "his Lord"
+    ]
+   ]
+  ],
+  "37": [
+   [
+    "The man hated injustice.",
+    [
+     "hated",
+     "the man",
+     "injustice"
+    ]
+   ],
+   [
+    "The woman hated lying.",
+    [
+     "hated",
+     "the woman",
+     "lying"
+    ]
+   ],
+   [
+    "We hated war.",
+    [
+     "we hated",
+     "war"
+    ]
+   ]
+  ],
+  "38": [
+   [
+    "The man was afraid of the lion.",
+    [
+     "was afraid",
+     "the man",
+     "of",
+     "the lion"
+    ]
+   ],
+   [
+    "The woman was afraid of the darkness.",
+    [
+     "was afraid",
+     "the woman",
+     "of",
+     "the darkness"
+    ]
+   ],
+   [
+    "We were afraid of the storm.",
+    [
+     "we were afraid",
+     "of",
+     "the storm"
+    ]
+   ]
+  ],
+  "39": [
+   [
+    "The man felt safe in his house.",
+    [
+     "felt safe",
+     "the man",
+     "in",
+     "his house"
+    ]
+   ],
+   [
+    "The woman felt safe after the news.",
+    [
+     "felt safe",
+     "the woman",
+     "after",
+     "the news"
+    ]
+   ],
+   [
+    "We felt safe in the city.",
+    [
+     "we felt safe",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "40": [
+   [
+    "The man was patient with the pain.",
+    [
+     "was patient",
+     "the man",
+     "with",
+     "the pain"
+    ]
+   ],
+   [
+    "The woman was patient with the hardships.",
+    [
+     "was patient",
+     "the woman",
+     "with",
+     "the hardships"
+    ]
+   ],
+   [
+    "We were patient for a long time.",
+    [
+     "we were patient",
+     "for a long time"
+    ]
+   ]
+  ],
+  "41": [
+   [
+    "The man thanked Allah.",
+    [
+     "thanked",
+     "the man",
+     "Allah"
+    ]
+   ],
+   [
+    "The student thanked the teacher.",
+    [
+     "thanked",
+     "the student",
+     "the teacher"
+    ]
+   ],
+   [
+    "We thanked our friend.",
+    [
+     "we thanked",
+     "our friend"
+    ]
+   ]
+  ],
+  "42": [
+   [
+    "The man worked in the market.",
+    [
+     "worked",
+     "the man",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The woman worked at the school.",
+    [
+     "worked",
+     "the woman",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "We worked diligently.",
+    [
+     "we worked",
+     "diligently"
+    ]
+   ]
+  ],
+  "43": [
+   [
+    "The man built a house.",
+    [
+     "built",
+     "the man",
+     "a house"
+    ]
+   ],
+   [
+    "The company built a mosque.",
+    [
+     "built",
+     "the company",
+     "a mosque"
+    ]
+   ],
+   [
+    "We built a new school.",
+    [
+     "we built",
+     "a school",
+     "new"
+    ]
+   ]
+  ],
+  "44": [
+   [
+    "The wrongdoer perished.",
+    [
+     "perished",
+     "the wrongdoer"
+    ]
+   ],
+   [
+    "The earlier nations perished.",
+    [
+     "perished",
+     "the nations",
+     "earlier"
+    ]
+   ],
+   [
+    "Many villages perished.",
+    [
+     "perished",
+     "villages",
+     "many"
+    ]
+   ]
+  ],
+  "45": [
+   [
+    "The man lived in the village.",
+    [
+     "lived",
+     "the man",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The family lived happily.",
+    [
+     "lived",
+     "the family",
+     "happily"
+    ]
+   ],
+   [
+    "We lived in the city.",
+    [
+     "we lived",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "46": [
+   [
+    "The old man died.",
+    [
+     "died",
+     "the man",
+     "old"
+    ]
+   ],
+   [
+    "The tree died of thirst.",
+    [
+     "died",
+     "the tree",
+     "from",
+     "thirst"
+    ]
+   ],
+   [
+    "Many people died.",
+    [
+     "died",
+     "many",
+     "of",
+     "the people"
+    ]
+   ]
+  ],
+  "47": [
+   [
+    "The woman gave birth to a boy.",
+    [
+     "gave birth",
+     "the woman",
+     "a boy"
+    ]
+   ],
+   [
+    "The she-camel gave birth to her young.",
+    [
+     "gave birth",
+     "the she-camel",
+     "her young"
+    ]
+   ],
+   [
+    "The mother gave birth to a beautiful girl.",
+    [
+     "gave birth",
+     "the mother",
+     "a girl",
+     "beautiful"
+    ]
+   ]
+  ],
+  "48": [
+   [
+    "Allah helped the believers.",
+    [
+     "helped",
+     "Allah",
+     "the believers"
+    ]
+   ],
+   [
+    "The man helped his friend.",
+    [
+     "helped",
+     "the man",
+     "his friend"
+    ]
+   ],
+   [
+    "We supported the truth.",
+    [
+     "we supported",
+     "the truth"
+    ]
+   ]
+  ],
+  "49": [
+   [
+    "The judge ruled justly.",
+    [
+     "ruled",
+     "the judge",
+     "with justice"
+    ]
+   ],
+   [
+    "The king ruled over the land.",
+    [
+     "ruled over",
+     "the king",
+     "the land"
+    ]
+   ],
+   [
+    "We judged by the truth.",
+    [
+     "we judged",
+     "by the truth"
+    ]
+   ]
+  ],
+  "50": [
+   [
+    "The judge was just among the people.",
+    [
+     "was just",
+     "the judge",
+     "among",
+     "the people"
+    ]
+   ],
+   [
+    "The ruler was just in her judgment.",
+    [
+     "was just",
+     "the ruler",
+     "in",
+     "her judgment"
+    ]
+   ],
+   [
+    "We were just in speech.",
+    [
+     "we were just",
+     "in",
+     "speech"
+    ]
+   ]
+  ]
+ }
+}

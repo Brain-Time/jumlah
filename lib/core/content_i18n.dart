@@ -31,7 +31,7 @@ class ContentI18n {
 
   /// Sprachen, für die Überlagerungsdateien existieren dürfen. Alle anderen
   /// UI-Sprachen (z. B. Arabisch) nutzen die deutschen Inhalte.
-  static const Set<String> contentLanguages = {'fr'};
+  static const Set<String> contentLanguages = {'fr', 'en'};
 
   /// Standard-Inhaltssprache (Quellsprache der Assets).
   static const String sourceLanguage = 'de';

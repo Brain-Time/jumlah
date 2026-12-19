@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Prüft die Arbeitsdateien gegen die Quelldaten (IDs, Anzahl Analyse-Einträge, Reststücke, Typografie).
 
-    python3 scripts/i18n_fr/check.py            # alle Arbeitsdateien
+    python3 scripts/i18n_fr/check.py            # alle Arbeitsdateien (fr)
+    I18N=en python3 scripts/i18n_fr/check.py    # englisch (Arbeitsdateien in scripts/i18n_en/work)
 """
-import glob, json, re, sys
+import glob, json, os, re, sys
+L = os.environ.get('I18N', 'fr')  # Zielsprache: fr | en
 words = {w['id']: w for w in json.load(open('assets/data/words.json', encoding='utf-8'))}
 sents = {}
 for s in json.load(open('assets/data/sentences.json', encoding='utf-8')):
@@ -16,13 +18,16 @@ errs, warns, n = [], [], {'words': 0, 'sentences': 0, 'roots': 0, 'stories': 0}
 
 
 def typo(where, t):
+    if L != 'fr':
+        if t != t.strip() or '  ' in t: errs.append(f'{where}: Leerzeichen-Fehler: {t[:50]!r}')
+        return
     if re.search(r'\S[:;?!]( |$)', t) and ' ' not in t:
         warns.append(f'{where}: Satzzeichen ohne geschütztes Leerzeichen: {t[:50]}')
     if t != t.strip() or '  ' in t:
         errs.append(f'{where}: Leerzeichen-Fehler: {t[:50]!r}')
 
 
-for f in sorted(glob.glob('scripts/i18n_fr/work/*.json')):
+for f in sorted(glob.glob(f'scripts/i18n_{L}/work/*.json')):
     d = json.load(open(f, encoding='utf-8'))
     for i, v in d.get('words', {}).items():
         i = int(i); n['words'] += 1; w = words.get(i)
