@@ -7857,5 +7857,105 @@
 {
 "id": 1800,
 "translation": "culturel"
+},
+{
+"id": 1801,
+"translation": "social"
+},
+{
+"id": 1802,
+"translation": "économique"
+},
+{
+"id": 1803,
+"translation": "politique"
+},
+{
+"id": 1804,
+"translation": "exceptionnel"
+},
+{
+"id": 1805,
+"translation": "principal"
+},
+{
+"id": 1806,
+"translation": "mondial"
+},
+{
+"id": 1807,
+"translation": "historique"
+},
+{
+"id": 1808,
+"translation": "menteur"
+},
+{
+"id": 1809,
+"translation": "éclatant"
+},
+{
+"id": 1810,
+"translation": "dur"
+},
+{
+"id": 1811,
+"translation": "indemne"
+},
+{
+"id": 1812,
+"translation": "dernier"
+},
+{
+"id": 1813,
+"translation": "suivant"
+},
+{
+"id": 1814,
+"translation": "restant"
+},
+{
+"id": 1815,
+"translation": "complet"
+},
+{
+"id": 1816,
+"translation": "excitant"
+},
+{
+"id": 1817,
+"translation": "matériel"
+},
+{
+"id": 1818,
+"translation": "modéré"
+},
+{
+"id": 1819,
+"translation": "visible"
+},
+{
+"id": 1820,
+"translation": "vaste"
+},
+{
+"id": 1821,
+"translation": "semblable"
+},
+{
+"id": 1822,
+"translation": "changeant"
+},
+{
+"id": 1823,
+"translation": "indépendant"
+},
+{
+"id": 1824,
+"translation": "complet / global"
+},
+{
+"id": 1825,
+"translation": "abondant"
 }
 ]

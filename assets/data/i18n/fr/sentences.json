@@ -59452,5 +59452,852 @@
 "que",
 "nous l’avons présenté"
 ]
+},
+{
+"word_id": 1801,
+"index": 0,
+"translation": "Le travail dans l’association est social.",
+"analysis": [
+"social",
+"le travail",
+"dans",
+"l’association"
+]
+},
+{
+"word_id": 1801,
+"index": 1,
+"translation": "L’aide dans le village est sociale.",
+"analysis": [
+"sociale",
+"l’aide",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 1801,
+"index": 2,
+"translation": "L’activité à l’école est sociale.",
+"analysis": [
+"social",
+"l’activité",
+"dans",
+"l’école"
+]
+},
+{
+"word_id": 1802,
+"index": 0,
+"translation": "La croissance dans le pays est économique.",
+"analysis": [
+"économique",
+"la croissance",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1802,
+"index": 1,
+"translation": "Le nouveau projet de la ville est économique.",
+"analysis": [
+"économique",
+"le projet",
+"nouveau",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1802,
+"index": 2,
+"translation": "Les décisions de la banque sont économiques.",
+"analysis": [
+"économiques",
+"les décisions",
+"dans",
+"la banque"
+]
+},
+{
+"word_id": 1803,
+"index": 0,
+"translation": "Le discours au parlement est politique.",
+"analysis": [
+"politique",
+"le discours",
+"dans",
+"le parlement"
+]
+},
+{
+"word_id": 1803,
+"index": 1,
+"translation": "Les négociations entre les États sont politiques.",
+"analysis": [
+"politiques",
+"les négociations",
+"entre",
+"les États"
+]
+},
+{
+"word_id": 1803,
+"index": 2,
+"translation": "L’activité au sein du parti est politique.",
+"analysis": [
+"politique",
+"l’activité",
+"dans",
+"le parti"
+]
+},
+{
+"word_id": 1804,
+"index": 0,
+"translation": "Le succès dans ce concours est exceptionnel.",
+"analysis": [
+"exceptionnel",
+"le succès",
+"dans",
+"ce",
+"concours"
+]
+},
+{
+"word_id": 1804,
+"index": 1,
+"translation": "La force dans le sport est exceptionnelle.",
+"analysis": [
+"exceptionnelle",
+"la force",
+"dans",
+"le sport"
+]
+},
+{
+"word_id": 1804,
+"index": 2,
+"translation": "La générosité de l’année dernière est exceptionnelle.",
+"analysis": [
+"exceptionnelle",
+"la générosité",
+"dans",
+"l’année",
+"dernière"
+]
+},
+{
+"word_id": 1805,
+"index": 0,
+"translation": "Les bureaux du gouvernement sont principaux.",
+"analysis": [
+"principaux",
+"les bureaux",
+"dans",
+"le gouvernement"
+]
+},
+{
+"word_id": 1805,
+"index": 1,
+"translation": "Le sujet de la réunion est principal.",
+"analysis": [
+"principal",
+"le sujet",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1805,
+"index": 2,
+"translation": "La tâche principale du travail aujourd’hui.",
+"analysis": [
+"principale",
+"la tâche",
+"dans",
+"le travail",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1806,
+"index": 0,
+"translation": "La diffusion à l’avenir sera mondiale.",
+"analysis": [
+"mondiale",
+"la diffusion",
+"dans",
+"l’avenir"
+]
+},
+{
+"word_id": 1806,
+"index": 1,
+"translation": "Le problème à l’époque moderne est mondial.",
+"analysis": [
+"mondial",
+"le problème",
+"dans",
+"l’époque",
+"moderne"
+]
+},
+{
+"word_id": 1806,
+"index": 2,
+"translation": "L’intérêt pour l’environnement est mondial.",
+"analysis": [
+"mondial",
+"l’intérêt",
+"pour l’environnement"
+]
+},
+{
+"word_id": 1807,
+"index": 0,
+"translation": "La vieille maison de la ville est historique.",
+"analysis": [
+"historique",
+"la maison",
+"ancienne",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1807,
+"index": 1,
+"translation": "Les bâtiments de Sanaa sont historiques.",
+"analysis": [
+"historiques",
+"les bâtiments",
+"dans",
+"Sanaa"
+]
+},
+{
+"word_id": 1807,
+"index": 2,
+"translation": "Le palais au centre du pays est historique.",
+"analysis": [
+"historique",
+"le palais",
+"dans",
+"le centre",
+"du pays"
+]
+},
+{
+"word_id": 1808,
+"index": 0,
+"translation": "La nouvelle que nous avons entendue est mensongère.",
+"analysis": [
+"mensongère",
+"la nouvelle",
+"que",
+"nous l’avons entendue"
+]
+},
+{
+"word_id": 1808,
+"index": 1,
+"translation": "Les promesses de la campagne sont mensongères.",
+"analysis": [
+"mensongères",
+"les promesses",
+"dans",
+"la campagne"
+]
+},
+{
+"word_id": 1808,
+"index": 2,
+"translation": "L’homme est menteur dans sa réponse.",
+"analysis": [
+"menteur",
+"l’homme",
+"dans",
+"sa réponse"
+]
+},
+{
+"word_id": 1809,
+"index": 0,
+"translation": "La lumière est vive tôt le matin.",
+"analysis": [
+"vive",
+"la lumière",
+"le",
+"matin",
+"tôt"
+]
+},
+{
+"word_id": 1809,
+"index": 1,
+"translation": "Les couleurs du tableau sont éclatantes.",
+"analysis": [
+"éclatantes",
+"les couleurs",
+"dans",
+"le tableau"
+]
+},
+{
+"word_id": 1809,
+"index": 2,
+"translation": "La lumière de la nouvelle pièce est vive.",
+"analysis": [
+"vive",
+"la lumière",
+"dans",
+"la pièce",
+"nouvelle"
+]
+},
+{
+"word_id": 1810,
+"index": 0,
+"translation": "Le fer de l’ancien édifice est dur.",
+"analysis": [
+"dur",
+"le fer",
+"dans",
+"l’édifice",
+"ancien"
+]
+},
+{
+"word_id": 1810,
+"index": 1,
+"translation": "La volonté face aux difficultés est ferme.",
+"analysis": [
+"ferme",
+"la volonté",
+"face à",
+"les",
+"difficultés"
+]
+},
+{
+"word_id": 1810,
+"index": 2,
+"translation": "Le bois de ce meuble est dur.",
+"analysis": [
+"dur",
+"le bois",
+"dans",
+"ce",
+"meuble"
+]
+},
+{
+"word_id": 1811,
+"index": 0,
+"translation": "Le garçon est indemne après l’accident.",
+"analysis": [
+"indemne",
+"le garçon",
+"après",
+"l’accident"
+]
+},
+{
+"word_id": 1811,
+"index": 1,
+"translation": "Les marchandises sont intactes dans l’entrepôt.",
+"analysis": [
+"intactes",
+"les marchandises",
+"dans",
+"l’entrepôt"
+]
+},
+{
+"word_id": 1811,
+"index": 2,
+"translation": "L’endroit est exempt de dangers.",
+"analysis": [
+"exempt",
+"l’endroit",
+"de",
+"les dangers"
+]
+},
+{
+"word_id": 1812,
+"index": 0,
+"translation": "Cette leçon du livre est la dernière.",
+"analysis": [
+"dernière",
+"cette",
+"la leçon",
+"dans",
+"le livre"
+]
+},
+{
+"word_id": 1812,
+"index": 1,
+"translation": "Ce jour du mois est le dernier.",
+"analysis": [
+"dernier",
+"ce",
+"le jour",
+"dans",
+"le mois"
+]
+},
+{
+"word_id": 1812,
+"index": 2,
+"translation": "Cette nuit d’hiver est la dernière.",
+"analysis": [
+"dernière",
+"cette",
+"la nuit",
+"dans",
+"l’hiver"
+]
+},
+{
+"word_id": 1813,
+"index": 0,
+"translation": "La nouvelle après l’introduction est la suivante.",
+"analysis": [
+"suivante",
+"la nouvelle",
+"après",
+"l’introduction"
+]
+},
+{
+"word_id": 1813,
+"index": 1,
+"translation": "La porte après l’entrée est la suivante.",
+"analysis": [
+"suivante",
+"la porte",
+"après",
+"l’entrée"
+]
+},
+{
+"word_id": 1813,
+"index": 2,
+"translation": "Les jours après la fête sont les suivants.",
+"analysis": [
+"suivants",
+"les jours",
+"après",
+"la fête"
+]
+},
+{
+"word_id": 1814,
+"index": 0,
+"translation": "Il reste peu de nourriture dans le récipient.",
+"analysis": [
+"restant",
+"peu",
+"de",
+"nourriture",
+"dans",
+"le récipient"
+]
+},
+{
+"word_id": 1814,
+"index": 1,
+"translation": "L’eau restante est dans la tasse.",
+"analysis": [
+"restante",
+"l’eau",
+"dans",
+"la tasse"
+]
+},
+{
+"word_id": 1814,
+"index": 2,
+"translation": "Il reste du temps pour travailler le soir.",
+"analysis": [
+"restant",
+"le temps",
+"pour le travail",
+"le",
+"soir"
+]
+},
+{
+"word_id": 1815,
+"index": 0,
+"translation": "La présence en classe est complète.",
+"analysis": [
+"complète",
+"la présence",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1815,
+"index": 1,
+"translation": "Le décompte à la fin du mois est complet.",
+"analysis": [
+"complet",
+"le décompte",
+"à",
+"la fin",
+"du mois"
+]
+},
+{
+"word_id": 1815,
+"index": 2,
+"translation": "La santé après le traitement est complète.",
+"analysis": [
+"complète",
+"la santé",
+"après",
+"le traitement"
+]
+},
+{
+"word_id": 1816,
+"index": 0,
+"translation": "La scène en ville est passionnante.",
+"analysis": [
+"passionnante",
+"la scène",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1816,
+"index": 1,
+"translation": "L’histoire du livre est passionnante.",
+"analysis": [
+"passionnante",
+"l’histoire",
+"dans",
+"le livre"
+]
+},
+{
+"word_id": 1816,
+"index": 2,
+"translation": "La nouvelle du journal est sensationnelle.",
+"analysis": [
+"sensationnelle",
+"la nouvelle",
+"dans",
+"le journal"
+]
+},
+{
+"word_id": 1817,
+"index": 0,
+"translation": "Le soutien au projet est matériel.",
+"analysis": [
+"matériel",
+"le soutien",
+"dans",
+"le projet"
+]
+},
+{
+"word_id": 1817,
+"index": 1,
+"translation": "Les besoins de la maison sont matériels.",
+"analysis": [
+"matériels",
+"les besoins",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 1817,
+"index": 2,
+"translation": "L’intérêt pour le profit est matériel.",
+"analysis": [
+"matériel",
+"l’intérêt",
+"pour le profit"
+]
+},
+{
+"word_id": 1818,
+"index": 0,
+"translation": "Le temps au printemps est doux.",
+"analysis": [
+"doux",
+"le temps",
+"au",
+"printemps"
+]
+},
+{
+"word_id": 1818,
+"index": 1,
+"translation": "La température du soir est modérée.",
+"analysis": [
+"modérée",
+"la température",
+"le",
+"soir"
+]
+},
+{
+"word_id": 1818,
+"index": 2,
+"translation": "L’avis dans la discussion est modéré.",
+"analysis": [
+"modéré",
+"l’avis",
+"dans",
+"la discussion"
+]
+},
+{
+"word_id": 1819,
+"index": 0,
+"translation": "L’effet sur le visage est visible.",
+"analysis": [
+"visible",
+"l’effet",
+"sur",
+"le visage"
+]
+},
+{
+"word_id": 1819,
+"index": 1,
+"translation": "Les avantages au début sont visibles.",
+"analysis": [
+"visibles",
+"les avantages",
+"au",
+"début"
+]
+},
+{
+"word_id": 1819,
+"index": 2,
+"translation": "L’étoile dans le ciel est visible.",
+"analysis": [
+"visible",
+"l’étoile",
+"dans",
+"le ciel"
+]
+},
+{
+"word_id": 1820,
+"index": 0,
+"translation": "La place au centre-ville est vaste.",
+"analysis": [
+"vaste",
+"la place",
+"dans",
+"le centre",
+"de la ville"
+]
+},
+{
+"word_id": 1820,
+"index": 1,
+"translation": "Les champs autour du village sont vastes.",
+"analysis": [
+"vastes",
+"les champs",
+"autour de",
+"le village"
+]
+},
+{
+"word_id": 1820,
+"index": 2,
+"translation": "Le bureau du nouveau bâtiment est spacieux.",
+"analysis": [
+"spacieux",
+"le bureau",
+"dans",
+"le bâtiment",
+"nouveau"
+]
+},
+{
+"word_id": 1821,
+"index": 0,
+"translation": "Les deux frères se ressemblent physiquement.",
+"analysis": [
+"semblables",
+"les deux frères",
+"dans",
+"l’apparence"
+]
+},
+{
+"word_id": 1821,
+"index": 1,
+"translation": "Les histoires des livres sont semblables.",
+"analysis": [
+"semblables",
+"les histoires",
+"dans",
+"les livres"
+]
+},
+{
+"word_id": 1821,
+"index": 2,
+"translation": "Les deux avis de la réunion sont semblables.",
+"analysis": [
+"semblables",
+"les deux avis",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1822,
+"index": 0,
+"translation": "Le temps en hiver est changeant.",
+"analysis": [
+"changeant",
+"le temps",
+"en",
+"hiver"
+]
+},
+{
+"word_id": 1822,
+"index": 1,
+"translation": "Les prix sur le marché sont variables.",
+"analysis": [
+"variables",
+"les prix",
+"sur",
+"le marché"
+]
+},
+{
+"word_id": 1822,
+"index": 2,
+"translation": "L’humeur du malade est changeante.",
+"analysis": [
+"changeante",
+"l’humeur",
+"chez",
+"le malade"
+]
+},
+{
+"word_id": 1823,
+"index": 0,
+"translation": "L’avis est indépendant dans la décision.",
+"analysis": [
+"indépendant",
+"l’avis",
+"dans",
+"la décision"
+]
+},
+{
+"word_id": 1823,
+"index": 1,
+"translation": "L’autorité est indépendante dans son travail.",
+"analysis": [
+"indépendante",
+"l’autorité",
+"dans",
+"son travail"
+]
+},
+{
+"word_id": 1823,
+"index": 2,
+"translation": "La recherche à l’université est indépendante.",
+"analysis": [
+"indépendante",
+"la recherche",
+"dans",
+"l’université"
+]
+},
+{
+"word_id": 1824,
+"index": 0,
+"translation": "Le rapport de la réunion est exhaustif.",
+"analysis": [
+"exhaustif",
+"le rapport",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1824,
+"index": 1,
+"translation": "Le traitement à l’hôpital est complet.",
+"analysis": [
+"complet",
+"le traitement",
+"dans",
+"l’hôpital"
+]
+},
+{
+"word_id": 1824,
+"index": 2,
+"translation": "La réforme à l’école est globale.",
+"analysis": [
+"globale",
+"la réforme",
+"dans",
+"l’école"
+]
+},
+{
+"word_id": 1825,
+"index": 0,
+"translation": "L’argent dans la caisse de la maison est abondant.",
+"analysis": [
+"abondant",
+"l’argent",
+"dans",
+"la caisse",
+"de la maison"
+]
+},
+{
+"word_id": 1825,
+"index": 1,
+"translation": "Les occasions dans la grande ville sont nombreuses.",
+"analysis": [
+"nombreuses",
+"les occasions",
+"dans",
+"la ville",
+"grande"
+]
+},
+{
+"word_id": 1825,
+"index": 2,
+"translation": "Le temps pour lire pendant les vacances est abondant.",
+"analysis": [
+"abondant",
+"le temps",
+"pour la lecture",
+"pendant",
+"les vacances"
+]
 }
 ]

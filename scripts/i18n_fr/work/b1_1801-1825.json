@@ -1,0 +1,828 @@
+{
+ "words": {
+  "1801": [
+   "social"
+  ],
+  "1802": [
+   "économique"
+  ],
+  "1803": [
+   "politique"
+  ],
+  "1804": [
+   "exceptionnel"
+  ],
+  "1805": [
+   "principal"
+  ],
+  "1806": [
+   "mondial"
+  ],
+  "1807": [
+   "historique"
+  ],
+  "1808": [
+   "menteur"
+  ],
+  "1809": [
+   "éclatant"
+  ],
+  "1810": [
+   "dur"
+  ],
+  "1811": [
+   "indemne"
+  ],
+  "1812": [
+   "dernier"
+  ],
+  "1813": [
+   "suivant"
+  ],
+  "1814": [
+   "restant"
+  ],
+  "1815": [
+   "complet"
+  ],
+  "1816": [
+   "excitant"
+  ],
+  "1817": [
+   "matériel"
+  ],
+  "1818": [
+   "modéré"
+  ],
+  "1819": [
+   "visible"
+  ],
+  "1820": [
+   "vaste"
+  ],
+  "1821": [
+   "semblable"
+  ],
+  "1822": [
+   "changeant"
+  ],
+  "1823": [
+   "indépendant"
+  ],
+  "1824": [
+   "complet / global"
+  ],
+  "1825": [
+   "abondant"
+  ]
+ },
+ "sentences": {
+  "1801": [
+   [
+    "Le travail dans l’association est social.",
+    [
+     "social",
+     "le travail",
+     "dans",
+     "l’association"
+    ]
+   ],
+   [
+    "L’aide dans le village est sociale.",
+    [
+     "sociale",
+     "l’aide",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "L’activité à l’école est sociale.",
+    [
+     "social",
+     "l’activité",
+     "dans",
+     "l’école"
+    ]
+   ]
+  ],
+  "1802": [
+   [
+    "La croissance dans le pays est économique.",
+    [
+     "économique",
+     "la croissance",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Le nouveau projet de la ville est économique.",
+    [
+     "économique",
+     "le projet",
+     "nouveau",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Les décisions de la banque sont économiques.",
+    [
+     "économiques",
+     "les décisions",
+     "dans",
+     "la banque"
+    ]
+   ]
+  ],
+  "1803": [
+   [
+    "Le discours au parlement est politique.",
+    [
+     "politique",
+     "le discours",
+     "dans",
+     "le parlement"
+    ]
+   ],
+   [
+    "Les négociations entre les États sont politiques.",
+    [
+     "politiques",
+     "les négociations",
+     "entre",
+     "les États"
+    ]
+   ],
+   [
+    "L’activité au sein du parti est politique.",
+    [
+     "politique",
+     "l’activité",
+     "dans",
+     "le parti"
+    ]
+   ]
+  ],
+  "1804": [
+   [
+    "Le succès dans ce concours est exceptionnel.",
+    [
+     "exceptionnel",
+     "le succès",
+     "dans",
+     "ce",
+     "concours"
+    ]
+   ],
+   [
+    "La force dans le sport est exceptionnelle.",
+    [
+     "exceptionnelle",
+     "la force",
+     "dans",
+     "le sport"
+    ]
+   ],
+   [
+    "La générosité de l’année dernière est exceptionnelle.",
+    [
+     "exceptionnelle",
+     "la générosité",
+     "dans",
+     "l’année",
+     "dernière"
+    ]
+   ]
+  ],
+  "1805": [
+   [
+    "Les bureaux du gouvernement sont principaux.",
+    [
+     "principaux",
+     "les bureaux",
+     "dans",
+     "le gouvernement"
+    ]
+   ],
+   [
+    "Le sujet de la réunion est principal.",
+    [
+     "principal",
+     "le sujet",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "La tâche principale du travail aujourd’hui.",
+    [
+     "principale",
+     "la tâche",
+     "dans",
+     "le travail",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "1806": [
+   [
+    "La diffusion à l’avenir sera mondiale.",
+    [
+     "mondiale",
+     "la diffusion",
+     "dans",
+     "l’avenir"
+    ]
+   ],
+   [
+    "Le problème à l’époque moderne est mondial.",
+    [
+     "mondial",
+     "le problème",
+     "dans",
+     "l’époque",
+     "moderne"
+    ]
+   ],
+   [
+    "L’intérêt pour l’environnement est mondial.",
+    [
+     "mondial",
+     "l’intérêt",
+     "pour l’environnement"
+    ]
+   ]
+  ],
+  "1807": [
+   [
+    "La vieille maison de la ville est historique.",
+    [
+     "historique",
+     "la maison",
+     "ancienne",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Les bâtiments de Sanaa sont historiques.",
+    [
+     "historiques",
+     "les bâtiments",
+     "dans",
+     "Sanaa"
+    ]
+   ],
+   [
+    "Le palais au centre du pays est historique.",
+    [
+     "historique",
+     "le palais",
+     "dans",
+     "le centre",
+     "du pays"
+    ]
+   ]
+  ],
+  "1808": [
+   [
+    "La nouvelle que nous avons entendue est mensongère.",
+    [
+     "mensongère",
+     "la nouvelle",
+     "que",
+     "nous l’avons entendue"
+    ]
+   ],
+   [
+    "Les promesses de la campagne sont mensongères.",
+    [
+     "mensongères",
+     "les promesses",
+     "dans",
+     "la campagne"
+    ]
+   ],
+   [
+    "L’homme est menteur dans sa réponse.",
+    [
+     "menteur",
+     "l’homme",
+     "dans",
+     "sa réponse"
+    ]
+   ]
+  ],
+  "1809": [
+   [
+    "La lumière est vive tôt le matin.",
+    [
+     "vive",
+     "la lumière",
+     "le",
+     "matin",
+     "tôt"
+    ]
+   ],
+   [
+    "Les couleurs du tableau sont éclatantes.",
+    [
+     "éclatantes",
+     "les couleurs",
+     "dans",
+     "le tableau"
+    ]
+   ],
+   [
+    "La lumière de la nouvelle pièce est vive.",
+    [
+     "vive",
+     "la lumière",
+     "dans",
+     "la pièce",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "1810": [
+   [
+    "Le fer de l’ancien édifice est dur.",
+    [
+     "dur",
+     "le fer",
+     "dans",
+     "l’édifice",
+     "ancien"
+    ]
+   ],
+   [
+    "La volonté face aux difficultés est ferme.",
+    [
+     "ferme",
+     "la volonté",
+     "face à",
+     "les",
+     "difficultés"
+    ]
+   ],
+   [
+    "Le bois de ce meuble est dur.",
+    [
+     "dur",
+     "le bois",
+     "dans",
+     "ce",
+     "meuble"
+    ]
+   ]
+  ],
+  "1811": [
+   [
+    "Le garçon est indemne après l’accident.",
+    [
+     "indemne",
+     "le garçon",
+     "après",
+     "l’accident"
+    ]
+   ],
+   [
+    "Les marchandises sont intactes dans l’entrepôt.",
+    [
+     "intactes",
+     "les marchandises",
+     "dans",
+     "l’entrepôt"
+    ]
+   ],
+   [
+    "L’endroit est exempt de dangers.",
+    [
+     "exempt",
+     "l’endroit",
+     "de",
+     "les dangers"
+    ]
+   ]
+  ],
+  "1812": [
+   [
+    "Cette leçon du livre est la dernière.",
+    [
+     "dernière",
+     "cette",
+     "la leçon",
+     "dans",
+     "le livre"
+    ]
+   ],
+   [
+    "Ce jour du mois est le dernier.",
+    [
+     "dernier",
+     "ce",
+     "le jour",
+     "dans",
+     "le mois"
+    ]
+   ],
+   [
+    "Cette nuit d’hiver est la dernière.",
+    [
+     "dernière",
+     "cette",
+     "la nuit",
+     "dans",
+     "l’hiver"
+    ]
+   ]
+  ],
+  "1813": [
+   [
+    "La nouvelle après l’introduction est la suivante.",
+    [
+     "suivante",
+     "la nouvelle",
+     "après",
+     "l’introduction"
+    ]
+   ],
+   [
+    "La porte après l’entrée est la suivante.",
+    [
+     "suivante",
+     "la porte",
+     "après",
+     "l’entrée"
+    ]
+   ],
+   [
+    "Les jours après la fête sont les suivants.",
+    [
+     "suivants",
+     "les jours",
+     "après",
+     "la fête"
+    ]
+   ]
+  ],
+  "1814": [
+   [
+    "Il reste peu de nourriture dans le récipient.",
+    [
+     "restant",
+     "peu",
+     "de",
+     "nourriture",
+     "dans",
+     "le récipient"
+    ]
+   ],
+   [
+    "L’eau restante est dans la tasse.",
+    [
+     "restante",
+     "l’eau",
+     "dans",
+     "la tasse"
+    ]
+   ],
+   [
+    "Il reste du temps pour travailler le soir.",
+    [
+     "restant",
+     "le temps",
+     "pour le travail",
+     "le",
+     "soir"
+    ]
+   ]
+  ],
+  "1815": [
+   [
+    "La présence en classe est complète.",
+    [
+     "complète",
+     "la présence",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Le décompte à la fin du mois est complet.",
+    [
+     "complet",
+     "le décompte",
+     "à",
+     "la fin",
+     "du mois"
+    ]
+   ],
+   [
+    "La santé après le traitement est complète.",
+    [
+     "complète",
+     "la santé",
+     "après",
+     "le traitement"
+    ]
+   ]
+  ],
+  "1816": [
+   [
+    "La scène en ville est passionnante.",
+    [
+     "passionnante",
+     "la scène",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "L’histoire du livre est passionnante.",
+    [
+     "passionnante",
+     "l’histoire",
+     "dans",
+     "le livre"
+    ]
+   ],
+   [
+    "La nouvelle du journal est sensationnelle.",
+    [
+     "sensationnelle",
+     "la nouvelle",
+     "dans",
+     "le journal"
+    ]
+   ]
+  ],
+  "1817": [
+   [
+    "Le soutien au projet est matériel.",
+    [
+     "matériel",
+     "le soutien",
+     "dans",
+     "le projet"
+    ]
+   ],
+   [
+    "Les besoins de la maison sont matériels.",
+    [
+     "matériels",
+     "les besoins",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "L’intérêt pour le profit est matériel.",
+    [
+     "matériel",
+     "l’intérêt",
+     "pour le profit"
+    ]
+   ]
+  ],
+  "1818": [
+   [
+    "Le temps au printemps est doux.",
+    [
+     "doux",
+     "le temps",
+     "au",
+     "printemps"
+    ]
+   ],
+   [
+    "La température du soir est modérée.",
+    [
+     "modérée",
+     "la température",
+     "le",
+     "soir"
+    ]
+   ],
+   [
+    "L’avis dans la discussion est modéré.",
+    [
+     "modéré",
+     "l’avis",
+     "dans",
+     "la discussion"
+    ]
+   ]
+  ],
+  "1819": [
+   [
+    "L’effet sur le visage est visible.",
+    [
+     "visible",
+     "l’effet",
+     "sur",
+     "le visage"
+    ]
+   ],
+   [
+    "Les avantages au début sont visibles.",
+    [
+     "visibles",
+     "les avantages",
+     "au",
+     "début"
+    ]
+   ],
+   [
+    "L’étoile dans le ciel est visible.",
+    [
+     "visible",
+     "l’étoile",
+     "dans",
+     "le ciel"
+    ]
+   ]
+  ],
+  "1820": [
+   [
+    "La place au centre-ville est vaste.",
+    [
+     "vaste",
+     "la place",
+     "dans",
+     "le centre",
+     "de la ville"
+    ]
+   ],
+   [
+    "Les champs autour du village sont vastes.",
+    [
+     "vastes",
+     "les champs",
+     "autour de",
+     "le village"
+    ]
+   ],
+   [
+    "Le bureau du nouveau bâtiment est spacieux.",
+    [
+     "spacieux",
+     "le bureau",
+     "dans",
+     "le bâtiment",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1821": [
+   [
+    "Les deux frères se ressemblent physiquement.",
+    [
+     "semblables",
+     "les deux frères",
+     "dans",
+     "l’apparence"
+    ]
+   ],
+   [
+    "Les histoires des livres sont semblables.",
+    [
+     "semblables",
+     "les histoires",
+     "dans",
+     "les livres"
+    ]
+   ],
+   [
+    "Les deux avis de la réunion sont semblables.",
+    [
+     "semblables",
+     "les deux avis",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1822": [
+   [
+    "Le temps en hiver est changeant.",
+    [
+     "changeant",
+     "le temps",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "Les prix sur le marché sont variables.",
+    [
+     "variables",
+     "les prix",
+     "sur",
+     "le marché"
+    ]
+   ],
+   [
+    "L’humeur du malade est changeante.",
+    [
+     "changeante",
+     "l’humeur",
+     "chez",
+     "le malade"
+    ]
+   ]
+  ],
+  "1823": [
+   [
+    "L’avis est indépendant dans la décision.",
+    [
+     "indépendant",
+     "l’avis",
+     "dans",
+     "la décision"
+    ]
+   ],
+   [
+    "L’autorité est indépendante dans son travail.",
+    [
+     "indépendante",
+     "l’autorité",
+     "dans",
+     "son travail"
+    ]
+   ],
+   [
+    "La recherche à l’université est indépendante.",
+    [
+     "indépendante",
+     "la recherche",
+     "dans",
+     "l’université"
+    ]
+   ]
+  ],
+  "1824": [
+   [
+    "Le rapport de la réunion est exhaustif.",
+    [
+     "exhaustif",
+     "le rapport",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Le traitement à l’hôpital est complet.",
+    [
+     "complet",
+     "le traitement",
+     "dans",
+     "l’hôpital"
+    ]
+   ],
+   [
+    "La réforme à l’école est globale.",
+    [
+     "globale",
+     "la réforme",
+     "dans",
+     "l’école"
+    ]
+   ]
+  ],
+  "1825": [
+   [
+    "L’argent dans la caisse de la maison est abondant.",
+    [
+     "abondant",
+     "l’argent",
+     "dans",
+     "la caisse",
+     "de la maison"
+    ]
+   ],
+   [
+    "Les occasions dans la grande ville sont nombreuses.",
+    [
+     "nombreuses",
+     "les occasions",
+     "dans",
+     "la ville",
+     "grande"
+    ]
+   ],
+   [
+    "Le temps pour lire pendant les vacances est abondant.",
+    [
+     "abondant",
+     "le temps",
+     "pour la lecture",
+     "pendant",
+     "les vacances"
+    ]
+   ]
+  ]
+ }
+}
