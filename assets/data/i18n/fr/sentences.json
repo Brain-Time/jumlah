@@ -62977,5 +62977,921 @@
 "le cœur",
 "de la femme"
 ]
+},
+{
+"word_id": 1901,
+"index": 0,
+"translation": "L’enfant s’est nourri de lait le matin.",
+"analysis": [
+"s’est nourri",
+"l’enfant",
+"de lait",
+"le",
+"matin"
+]
+},
+{
+"word_id": 1901,
+"index": 1,
+"translation": "Le corps se nourrit de légumes frais.",
+"analysis": [
+"se nourrit",
+"le corps",
+"de légumes",
+"frais"
+]
+},
+{
+"word_id": 1901,
+"index": 2,
+"translation": "Les plantes se sont nourries de l’eau du jardin.",
+"analysis": [
+"se sont nourries",
+"les plantes",
+"de",
+"l’eau",
+"dans",
+"le jardin"
+]
+},
+{
+"word_id": 1902,
+"index": 0,
+"translation": "L’homme s’est vanté de sa richesse devant les voisins.",
+"analysis": [
+"s’est vanté",
+"l’homme",
+"de sa richesse",
+"devant",
+"les voisins"
+]
+},
+{
+"word_id": 1902,
+"index": 1,
+"translation": "Les jeunes se sont vantés de leur force au stade.",
+"analysis": [
+"se sont vantés",
+"les jeunes",
+"de leur force",
+"dans",
+"le stade"
+]
+},
+{
+"word_id": 1902,
+"index": 2,
+"translation": "La ville s’est enorgueillie de sa longue histoire.",
+"analysis": [
+"s’est enorgueillie",
+"la ville",
+"de son histoire",
+"ancienne"
+]
+},
+{
+"word_id": 1903,
+"index": 0,
+"translation": "Les prix ont varié d’un magasin à l’autre au marché.",
+"analysis": [
+"ont varié",
+"les prix",
+"entre",
+"les magasins",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1903,
+"index": 1,
+"translation": "Les efforts ont différé d’un élève à l’autre dans les études.",
+"analysis": [
+"ont différé",
+"les efforts",
+"entre",
+"les élèves",
+"dans",
+"l’étude"
+]
+},
+{
+"word_id": 1903,
+"index": 2,
+"translation": "Le niveau a différé d’un joueur à l’autre dans l’équipe.",
+"analysis": [
+"a différé",
+"le niveau",
+"entre",
+"les joueurs",
+"dans",
+"l’équipe"
+]
+},
+{
+"word_id": 1904,
+"index": 0,
+"translation": "L’erreur s’est répétée deux fois dans le calcul.",
+"analysis": [
+"s’est répétée",
+"l’erreur",
+"dans",
+"le calcul",
+"deux fois"
+]
+},
+{
+"word_id": 1904,
+"index": 1,
+"translation": "La réunion s’est répétée au même endroit.",
+"analysis": [
+"s’est répétée",
+"la réunion",
+"dans",
+"le même",
+"lieu"
+]
+},
+{
+"word_id": 1904,
+"index": 2,
+"translation": "La question du nouveau s’est répétée en classe.",
+"analysis": [
+"s’est répétée",
+"la question",
+"du nouveau",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1905,
+"index": 0,
+"translation": "La neige s’est formée sur les montagnes en hiver.",
+"analysis": [
+"s’est formée",
+"la neige",
+"sur",
+"les montagnes",
+"en",
+"hiver"
+]
+},
+{
+"word_id": 1905,
+"index": 1,
+"translation": "L’association se composait de vingt membres.",
+"analysis": [
+"se composait",
+"l’association",
+"de",
+"vingt",
+"membres"
+]
+},
+{
+"word_id": 1905,
+"index": 2,
+"translation": "La montagne s’est formée après l’ancien volcan.",
+"analysis": [
+"s’est formée",
+"la montagne",
+"après",
+"le volcan",
+"ancien"
+]
+},
+{
+"word_id": 1906,
+"index": 0,
+"translation": "L’image s’est estompée sous la lumière vive.",
+"analysis": [
+"s’est estompée",
+"l’image",
+"dans",
+"la lumière",
+"vive"
+]
+},
+{
+"word_id": 1906,
+"index": 1,
+"translation": "L’espoir s’est évanoui après les échecs répétés.",
+"analysis": [
+"s’est évanoui",
+"l’espoir",
+"après",
+"l’échec",
+"répété"
+]
+},
+{
+"word_id": 1906,
+"index": 2,
+"translation": "La fumée s’est vite dissipée dans l’air.",
+"analysis": [
+"s’est dissipée",
+"la fumée",
+"dans",
+"l’air",
+"rapidement"
+]
+},
+{
+"word_id": 1907,
+"index": 0,
+"translation": "L’employé a négligé l’exécution du travail.",
+"analysis": [
+"a négligé",
+"l’employé",
+"dans",
+"l’exécution",
+"du travail"
+]
+},
+{
+"word_id": 1907,
+"index": 1,
+"translation": "Le conducteur a négligé le code de la route.",
+"analysis": [
+"a négligé",
+"le conducteur",
+"les règles",
+"de la route"
+]
+},
+{
+"word_id": 1907,
+"index": 2,
+"translation": "Le garçon a négligé de prendre soin du livre.",
+"analysis": [
+"a négligé",
+"le garçon",
+"dans",
+"le soin",
+"de",
+"le livre"
+]
+},
+{
+"word_id": 1908,
+"index": 0,
+"translation": "Le conducteur a dépassé la voiture de devant sur la route.",
+"analysis": [
+"a dépassé",
+"le conducteur",
+"la voiture",
+"de devant",
+"sur",
+"la route"
+]
+},
+{
+"word_id": 1908,
+"index": 1,
+"translation": "L’employé a dépassé les heures de travail fixées.",
+"analysis": [
+"a dépassé",
+"l’employé",
+"les heures",
+"du travail",
+"fixées"
+]
+},
+{
+"word_id": 1908,
+"index": 2,
+"translation": "Le coureur a franchi la ligne d’arrivée pendant la course.",
+"analysis": [
+"a franchi",
+"le coureur",
+"la ligne",
+"d’arrivée",
+"dans",
+"la compétition"
+]
+},
+{
+"word_id": 1909,
+"index": 0,
+"translation": "Le vendeur a réglé les comptes avec son client à la fin du mois.",
+"analysis": [
+"a réglé les comptes",
+"le vendeur",
+"avec son client",
+"à",
+"la fin",
+"du mois"
+]
+},
+{
+"word_id": 1909,
+"index": 1,
+"translation": "Le directeur a demandé des comptes à l’employé pour son retard.",
+"analysis": [
+"a demandé des comptes",
+"le directeur",
+"l’employé",
+"pour",
+"le retard"
+]
+},
+{
+"word_id": 1909,
+"index": 2,
+"translation": "L’ouvrier s’est reproché la défaite.",
+"analysis": [
+"s’est reproché",
+"l’ouvrier",
+"lui-même",
+"pour",
+"la défaite"
+]
+},
+{
+"word_id": 1910,
+"index": 0,
+"translation": "Le voyageur a réservé une chambre dans le grand hôtel.",
+"analysis": [
+"a réservé",
+"le voyageur",
+"une chambre",
+"dans",
+"l’hôtel",
+"grand"
+]
+},
+{
+"word_id": 1910,
+"index": 1,
+"translation": "L’homme a réservé une place dans l’avion.",
+"analysis": [
+"a réservé",
+"l’homme",
+"une place",
+"dans",
+"l’avion"
+]
+},
+{
+"word_id": 1910,
+"index": 2,
+"translation": "La femme a réservé une table au restaurant.",
+"analysis": [
+"a réservé",
+"la femme",
+"une table",
+"dans",
+"le restaurant"
+]
+},
+{
+"word_id": 1911,
+"index": 0,
+"translation": "Le plongeur a sauvé le noyé de l’eau.",
+"analysis": [
+"a sauvé",
+"le plongeur",
+"le noyé",
+"de",
+"l’eau"
+]
+},
+{
+"word_id": 1911,
+"index": 1,
+"translation": "Le médecin a sauvé le malade du danger.",
+"analysis": [
+"a sauvé",
+"le médecin",
+"le malade",
+"de",
+"le danger"
+]
+},
+{
+"word_id": 1911,
+"index": 2,
+"translation": "Le sage s’est libéré du problème.",
+"analysis": [
+"s’est libéré",
+"le sage",
+"lui-même",
+"de",
+"le problème"
+]
+},
+{
+"word_id": 1912,
+"index": 0,
+"translation": "L’ouvrier a persévéré dans son travail malgré la fatigue.",
+"analysis": [
+"a persévéré",
+"l’ouvrier",
+"dans",
+"le travail",
+"malgré",
+"la fatigue"
+]
+},
+{
+"word_id": 1912,
+"index": 1,
+"translation": "L’élève a continué à étudier pendant la nuit.",
+"analysis": [
+"a continué",
+"l’élève",
+"dans",
+"l’étude",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1912,
+"index": 2,
+"translation": "Le directeur a poursuivi les réunions chaque semaine.",
+"analysis": [
+"a poursuivi",
+"le directeur",
+"dans",
+"les réunions",
+"dans",
+"chaque",
+"semaine"
+]
+},
+{
+"word_id": 1913,
+"index": 0,
+"translation": "Le directeur a géré sagement les affaires de l’entreprise.",
+"analysis": [
+"a géré",
+"le directeur",
+"les affaires",
+"de l’entreprise",
+"sagement"
+]
+},
+{
+"word_id": 1913,
+"index": 1,
+"translation": "La femme a préparé le dîner en peu de temps.",
+"analysis": [
+"a préparé",
+"la femme",
+"le dîner",
+"en",
+"temps",
+"court"
+]
+},
+{
+"word_id": 1913,
+"index": 2,
+"translation": "Le jeune homme a arrangé facilement l’affaire du voyage.",
+"analysis": [
+"a arrangé",
+"le jeune homme",
+"l’affaire",
+"du voyage",
+"facilement"
+]
+},
+{
+"word_id": 1914,
+"index": 0,
+"translation": "Le parti a désigné le candidat à la présidence.",
+"analysis": [
+"a désigné",
+"le parti",
+"le candidat",
+"pour la présidence"
+]
+},
+{
+"word_id": 1914,
+"index": 1,
+"translation": "Le professeur a proposé un élève pour le concours.",
+"analysis": [
+"a proposé",
+"le professeur",
+"un élève",
+"pour le concours"
+]
+},
+{
+"word_id": 1914,
+"index": 2,
+"translation": "Le club a proposé un nouveau joueur pour l’équipe.",
+"analysis": [
+"a proposé",
+"le club",
+"un joueur",
+"nouveau",
+"pour l’équipe"
+]
+},
+{
+"word_id": 1915,
+"index": 0,
+"translation": "Le père a appelé son fils Ali.",
+"analysis": [
+"a nommé",
+"le père",
+"son fils",
+"Ali"
+]
+},
+{
+"word_id": 1915,
+"index": 1,
+"translation": "La directrice a donné un nouveau nom au projet.",
+"analysis": [
+"a nommé",
+"la directrice",
+"le projet",
+"d’un nom",
+"nouveau"
+]
+},
+{
+"word_id": 1915,
+"index": 2,
+"translation": "Les habitants du village ont nommé la nouvelle rue.",
+"analysis": [
+"ont nommé",
+"les habitants",
+"du village",
+"la rue",
+"nouvelle"
+]
+},
+{
+"word_id": 1916,
+"index": 0,
+"translation": "Le médecin a diagnostiqué la maladie avec précision à l’hôpital.",
+"analysis": [
+"a diagnostiqué",
+"le médecin",
+"la maladie",
+"avec précision",
+"dans",
+"l’hôpital"
+]
+},
+{
+"word_id": 1916,
+"index": 1,
+"translation": "L’ingénieur a identifié la panne de l’ordinateur.",
+"analysis": [
+"a identifié",
+"l’ingénieur",
+"la panne",
+"dans",
+"l’ordinateur"
+]
+},
+{
+"word_id": 1916,
+"index": 2,
+"translation": "L’expert a diagnostiqué le problème après l’examen.",
+"analysis": [
+"a diagnostiqué",
+"l’expert",
+"le problème",
+"après",
+"l’examen"
+]
+},
+{
+"word_id": 1917,
+"index": 0,
+"translation": "Le président a honoré la fête de sa présence.",
+"analysis": [
+"a honoré",
+"le président",
+"la fête",
+"par sa présence"
+]
+},
+{
+"word_id": 1917,
+"index": 1,
+"translation": "L’invité a honoré la ville de sa visite.",
+"analysis": [
+"a honoré",
+"l’invité",
+"la ville",
+"par sa visite"
+]
+},
+{
+"word_id": 1917,
+"index": 2,
+"translation": "L’université a honoré le savant d’un prix.",
+"analysis": [
+"a honoré",
+"l’université",
+"le savant",
+"d’un prix"
+]
+},
+{
+"word_id": 1918,
+"index": 0,
+"translation": "Le porte-parole officiel a annoncé la nouvelle à la télévision.",
+"analysis": [
+"a annoncé",
+"le porte-parole",
+"officiel",
+"la nouvelle",
+"dans",
+"la télévision"
+]
+},
+{
+"word_id": 1918,
+"index": 1,
+"translation": "L’employé a déclaré son avis pendant la réunion.",
+"analysis": [
+"a déclaré",
+"l’employé",
+"son avis",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1918,
+"index": 2,
+"translation": "Le touriste a déclaré son admiration pour les monuments.",
+"analysis": [
+"a déclaré",
+"le touriste",
+"son admiration",
+"pour les monuments"
+]
+},
+{
+"word_id": 1919,
+"index": 0,
+"translation": "Le conférencier a posé une question importante aux élèves.",
+"analysis": [
+"a posé",
+"le conférencier",
+"une question",
+"importante",
+"aux",
+"élèves"
+]
+},
+{
+"word_id": 1919,
+"index": 1,
+"translation": "L’ingénieur a présenté l’idée pendant la réunion.",
+"analysis": [
+"a présenté",
+"l’ingénieur",
+"l’idée",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1919,
+"index": 2,
+"translation": "Les commerçants ont mis les nouvelles marchandises sur le marché.",
+"analysis": [
+"ont mis",
+"les commerçants",
+"les marchandises",
+"nouvelles",
+"sur",
+"le marché"
+]
+},
+{
+"word_id": 1920,
+"index": 0,
+"translation": "La mère a serré son fils dans ses bras après le long voyage.",
+"analysis": [
+"a serré dans ses bras",
+"la mère",
+"son fils",
+"après",
+"le voyage",
+"long"
+]
+},
+{
+"word_id": 1920,
+"index": 1,
+"translation": "Les deux amis se sont embrassés à la gare.",
+"analysis": [
+"se sont embrassés",
+"les deux amis",
+"l’un l’autre",
+"dans",
+"la gare"
+]
+},
+{
+"word_id": 1920,
+"index": 2,
+"translation": "Le père a serré sa fille dans ses bras à la fête.",
+"analysis": [
+"a serré dans ses bras",
+"le père",
+"sa fille",
+"à",
+"la fête"
+]
+},
+{
+"word_id": 1921,
+"index": 0,
+"translation": "L’homme s’est engagé à travailler sérieusement.",
+"analysis": [
+"s’est engagé",
+"l’homme",
+"lui-même",
+"à",
+"le travail",
+"sérieux"
+]
+},
+{
+"word_id": 1921,
+"index": 1,
+"translation": "Les deux États ont conclu la paix dans la capitale.",
+"analysis": [
+"ont convenu",
+"les deux États",
+"de",
+"la paix",
+"dans",
+"la capitale"
+]
+},
+{
+"word_id": 1921,
+"index": 2,
+"translation": "Le jeune homme a juré fidélité à son ami.",
+"analysis": [
+"a juré",
+"le jeune homme",
+"à son ami",
+"de",
+"la fidélité"
+]
+},
+{
+"word_id": 1922,
+"index": 0,
+"translation": "Le directeur a reçu les invités dans le grand bureau.",
+"analysis": [
+"a reçu",
+"le directeur",
+"les invités",
+"dans",
+"le bureau",
+"grand"
+]
+},
+{
+"word_id": 1922,
+"index": 1,
+"translation": "Le chercheur a comparé les deux résultats dans l’étude.",
+"analysis": [
+"a comparé",
+"le chercheur",
+"les deux résultats",
+"dans",
+"l’étude"
+]
+},
+{
+"word_id": 1922,
+"index": 2,
+"translation": "Le souverain a reçu la délégation au palais.",
+"analysis": [
+"a reçu",
+"le souverain",
+"la délégation",
+"dans",
+"le palais"
+]
+},
+{
+"word_id": 1923,
+"index": 0,
+"translation": "L’homme a pratiqué la natation dans la mer.",
+"analysis": [
+"a pratiqué",
+"l’homme",
+"le sport",
+"de la natation",
+"dans",
+"la mer"
+]
+},
+{
+"word_id": 1923,
+"index": 1,
+"translation": "Les médecins ont exercé leur métier avec dévouement à l’hôpital.",
+"analysis": [
+"ont exercé",
+"les médecins",
+"le métier",
+"avec dévouement",
+"dans",
+"l’hôpital"
+]
+},
+{
+"word_id": 1923,
+"index": 2,
+"translation": "Les étudiants ont poursuivi des études sérieuses à l’université.",
+"analysis": [
+"ont pratiqué",
+"les étudiants",
+"l’étude",
+"sérieuse",
+"dans",
+"l’université"
+]
+},
+{
+"word_id": 1924,
+"index": 0,
+"translation": "Le boulanger a mélangé la farine à l’eau.",
+"analysis": [
+"a mélangé",
+"le boulanger",
+"la farine",
+"avec l’eau"
+]
+},
+{
+"word_id": 1924,
+"index": 1,
+"translation": "La femme a mélangé le sucre au lait dans la tasse.",
+"analysis": [
+"a mélangé",
+"la femme",
+"le sucre",
+"avec le lait",
+"dans",
+"la tasse"
+]
+},
+{
+"word_id": 1924,
+"index": 2,
+"translation": "Le pharmacien a mélangé les médicaments avec prudence.",
+"analysis": [
+"a mélangé",
+"le pharmacien",
+"les médicaments",
+"avec prudence"
+]
+},
+{
+"word_id": 1925,
+"index": 0,
+"translation": "Le commerce a produit un grand bénéfice cette année.",
+"analysis": [
+"a produit",
+"le commerce",
+"un bénéfice",
+"grand",
+"dans",
+"l’année"
+]
+},
+{
+"word_id": 1925,
+"index": 1,
+"translation": "Une décision importante est sortie de la réunion.",
+"analysis": [
+"est résulté",
+"de",
+"la réunion",
+"une décision",
+"importante"
+]
+},
+{
+"word_id": 1925,
+"index": 2,
+"translation": "Un grand succès est né de l’effort.",
+"analysis": [
+"est résulté",
+"de",
+"l’effort",
+"un succès",
+"grand"
+]
 }
 ]

@@ -8310,5 +8310,130 @@
 "id": 1900,
 "translation": "approfondir",
 "masdar_translation": "l’approfondissement"
+},
+{
+"id": 1901,
+"translation": "se nourrir",
+"masdar_translation": "l’alimentation"
+},
+{
+"id": 1902,
+"translation": "se vanter",
+"masdar_translation": "la vantardise"
+},
+{
+"id": 1903,
+"translation": "différer",
+"masdar_translation": "la différence"
+},
+{
+"id": 1904,
+"translation": "se répéter",
+"masdar_translation": "la répétition"
+},
+{
+"id": 1905,
+"translation": "se former / se composer",
+"masdar_translation": "la formation"
+},
+{
+"id": 1906,
+"translation": "s’estomper / disparaître",
+"masdar_translation": "la disparition"
+},
+{
+"id": 1907,
+"translation": "négliger",
+"masdar_translation": "la négligence"
+},
+{
+"id": 1908,
+"translation": "dépasser",
+"masdar_translation": "le dépassement"
+},
+{
+"id": 1909,
+"translation": "régler les comptes",
+"masdar_translation": "le règlement de comptes"
+},
+{
+"id": 1910,
+"translation": "réserver",
+"masdar_translation": "la réservation"
+},
+{
+"id": 1911,
+"translation": "sauver / libérer",
+"masdar_translation": "le sauvetage / la délivrance"
+},
+{
+"id": 1912,
+"translation": "persévérer",
+"masdar_translation": "la persévérance"
+},
+{
+"id": 1913,
+"translation": "organiser / gérer",
+"masdar_translation": "l’organisation / la gestion"
+},
+{
+"id": 1914,
+"translation": "proposer comme candidat",
+"masdar_translation": "la candidature"
+},
+{
+"id": 1915,
+"translation": "nommer",
+"masdar_translation": "la dénomination"
+},
+{
+"id": 1916,
+"translation": "diagnostiquer / identifier",
+"masdar_translation": "le diagnostic / l’identification"
+},
+{
+"id": 1917,
+"translation": "honorer",
+"masdar_translation": "l’honneur rendu"
+},
+{
+"id": 1918,
+"translation": "déclarer / annoncer",
+"masdar_translation": "la déclaration / l’annonce"
+},
+{
+"id": 1919,
+"translation": "soulever / présenter",
+"masdar_translation": "la présentation"
+},
+{
+"id": 1920,
+"translation": "embrasser / serrer dans ses bras",
+"masdar_translation": "l’étreinte"
+},
+{
+"id": 1921,
+"translation": "s’engager / convenir",
+"masdar_translation": "l’accord / l’engagement"
+},
+{
+"id": 1922,
+"translation": "rencontrer / comparer",
+"masdar_translation": "la rencontre / la comparaison"
+},
+{
+"id": 1923,
+"translation": "pratiquer",
+"masdar_translation": "la pratique"
+},
+{
+"id": 1924,
+"translation": "mélanger",
+"masdar_translation": "le mélange"
+},
+{
+"id": 1925,
+"translation": "produire / résulter",
+"masdar_translation": "la production / le résultat"
 }
 ]

@@ -1,0 +1,922 @@
+{
+ "words": {
+  "1901": [
+   "se nourrir",
+   "l’alimentation"
+  ],
+  "1902": [
+   "se vanter",
+   "la vantardise"
+  ],
+  "1903": [
+   "différer",
+   "la différence"
+  ],
+  "1904": [
+   "se répéter",
+   "la répétition"
+  ],
+  "1905": [
+   "se former / se composer",
+   "la formation"
+  ],
+  "1906": [
+   "s’estomper / disparaître",
+   "la disparition"
+  ],
+  "1907": [
+   "négliger",
+   "la négligence"
+  ],
+  "1908": [
+   "dépasser",
+   "le dépassement"
+  ],
+  "1909": [
+   "régler les comptes",
+   "le règlement de comptes"
+  ],
+  "1910": [
+   "réserver",
+   "la réservation"
+  ],
+  "1911": [
+   "sauver / libérer",
+   "le sauvetage / la délivrance"
+  ],
+  "1912": [
+   "persévérer",
+   "la persévérance"
+  ],
+  "1913": [
+   "organiser / gérer",
+   "l’organisation / la gestion"
+  ],
+  "1914": [
+   "proposer comme candidat",
+   "la candidature"
+  ],
+  "1915": [
+   "nommer",
+   "la dénomination"
+  ],
+  "1916": [
+   "diagnostiquer / identifier",
+   "le diagnostic / l’identification"
+  ],
+  "1917": [
+   "honorer",
+   "l’honneur rendu"
+  ],
+  "1918": [
+   "déclarer / annoncer",
+   "la déclaration / l’annonce"
+  ],
+  "1919": [
+   "soulever / présenter",
+   "la présentation"
+  ],
+  "1920": [
+   "embrasser / serrer dans ses bras",
+   "l’étreinte"
+  ],
+  "1921": [
+   "s’engager / convenir",
+   "l’accord / l’engagement"
+  ],
+  "1922": [
+   "rencontrer / comparer",
+   "la rencontre / la comparaison"
+  ],
+  "1923": [
+   "pratiquer",
+   "la pratique"
+  ],
+  "1924": [
+   "mélanger",
+   "le mélange"
+  ],
+  "1925": [
+   "produire / résulter",
+   "la production / le résultat"
+  ]
+ },
+ "sentences": {
+  "1901": [
+   [
+    "L’enfant s’est nourri de lait le matin.",
+    [
+     "s’est nourri",
+     "l’enfant",
+     "de lait",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Le corps se nourrit de légumes frais.",
+    [
+     "se nourrit",
+     "le corps",
+     "de légumes",
+     "frais"
+    ]
+   ],
+   [
+    "Les plantes se sont nourries de l’eau du jardin.",
+    [
+     "se sont nourries",
+     "les plantes",
+     "de",
+     "l’eau",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "1902": [
+   [
+    "L’homme s’est vanté de sa richesse devant les voisins.",
+    [
+     "s’est vanté",
+     "l’homme",
+     "de sa richesse",
+     "devant",
+     "les voisins"
+    ]
+   ],
+   [
+    "Les jeunes se sont vantés de leur force au stade.",
+    [
+     "se sont vantés",
+     "les jeunes",
+     "de leur force",
+     "dans",
+     "le stade"
+    ]
+   ],
+   [
+    "La ville s’est enorgueillie de sa longue histoire.",
+    [
+     "s’est enorgueillie",
+     "la ville",
+     "de son histoire",
+     "ancienne"
+    ]
+   ]
+  ],
+  "1903": [
+   [
+    "Les prix ont varié d’un magasin à l’autre au marché.",
+    [
+     "ont varié",
+     "les prix",
+     "entre",
+     "les magasins",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Les efforts ont différé d’un élève à l’autre dans les études.",
+    [
+     "ont différé",
+     "les efforts",
+     "entre",
+     "les élèves",
+     "dans",
+     "l’étude"
+    ]
+   ],
+   [
+    "Le niveau a différé d’un joueur à l’autre dans l’équipe.",
+    [
+     "a différé",
+     "le niveau",
+     "entre",
+     "les joueurs",
+     "dans",
+     "l’équipe"
+    ]
+   ]
+  ],
+  "1904": [
+   [
+    "L’erreur s’est répétée deux fois dans le calcul.",
+    [
+     "s’est répétée",
+     "l’erreur",
+     "dans",
+     "le calcul",
+     "deux fois"
+    ]
+   ],
+   [
+    "La réunion s’est répétée au même endroit.",
+    [
+     "s’est répétée",
+     "la réunion",
+     "dans",
+     "le même",
+     "lieu"
+    ]
+   ],
+   [
+    "La question du nouveau s’est répétée en classe.",
+    [
+     "s’est répétée",
+     "la question",
+     "du nouveau",
+     "dans",
+     "la classe"
+    ]
+   ]
+  ],
+  "1905": [
+   [
+    "La neige s’est formée sur les montagnes en hiver.",
+    [
+     "s’est formée",
+     "la neige",
+     "sur",
+     "les montagnes",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "L’association se composait de vingt membres.",
+    [
+     "se composait",
+     "l’association",
+     "de",
+     "vingt",
+     "membres"
+    ]
+   ],
+   [
+    "La montagne s’est formée après l’ancien volcan.",
+    [
+     "s’est formée",
+     "la montagne",
+     "après",
+     "le volcan",
+     "ancien"
+    ]
+   ]
+  ],
+  "1906": [
+   [
+    "L’image s’est estompée sous la lumière vive.",
+    [
+     "s’est estompée",
+     "l’image",
+     "dans",
+     "la lumière",
+     "vive"
+    ]
+   ],
+   [
+    "L’espoir s’est évanoui après les échecs répétés.",
+    [
+     "s’est évanoui",
+     "l’espoir",
+     "après",
+     "l’échec",
+     "répété"
+    ]
+   ],
+   [
+    "La fumée s’est vite dissipée dans l’air.",
+    [
+     "s’est dissipée",
+     "la fumée",
+     "dans",
+     "l’air",
+     "rapidement"
+    ]
+   ]
+  ],
+  "1907": [
+   [
+    "L’employé a négligé l’exécution du travail.",
+    [
+     "a négligé",
+     "l’employé",
+     "dans",
+     "l’exécution",
+     "du travail"
+    ]
+   ],
+   [
+    "Le conducteur a négligé le code de la route.",
+    [
+     "a négligé",
+     "le conducteur",
+     "les règles",
+     "de la route"
+    ]
+   ],
+   [
+    "Le garçon a négligé de prendre soin du livre.",
+    [
+     "a négligé",
+     "le garçon",
+     "dans",
+     "le soin",
+     "de",
+     "le livre"
+    ]
+   ]
+  ],
+  "1908": [
+   [
+    "Le conducteur a dépassé la voiture de devant sur la route.",
+    [
+     "a dépassé",
+     "le conducteur",
+     "la voiture",
+     "de devant",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "L’employé a dépassé les heures de travail fixées.",
+    [
+     "a dépassé",
+     "l’employé",
+     "les heures",
+     "du travail",
+     "fixées"
+    ]
+   ],
+   [
+    "Le coureur a franchi la ligne d’arrivée pendant la course.",
+    [
+     "a franchi",
+     "le coureur",
+     "la ligne",
+     "d’arrivée",
+     "dans",
+     "la compétition"
+    ]
+   ]
+  ],
+  "1909": [
+   [
+    "Le vendeur a réglé les comptes avec son client à la fin du mois.",
+    [
+     "a réglé les comptes",
+     "le vendeur",
+     "avec son client",
+     "à",
+     "la fin",
+     "du mois"
+    ]
+   ],
+   [
+    "Le directeur a demandé des comptes à l’employé pour son retard.",
+    [
+     "a demandé des comptes",
+     "le directeur",
+     "l’employé",
+     "pour",
+     "le retard"
+    ]
+   ],
+   [
+    "L’ouvrier s’est reproché la défaite.",
+    [
+     "s’est reproché",
+     "l’ouvrier",
+     "lui-même",
+     "pour",
+     "la défaite"
+    ]
+   ]
+  ],
+  "1910": [
+   [
+    "Le voyageur a réservé une chambre dans le grand hôtel.",
+    [
+     "a réservé",
+     "le voyageur",
+     "une chambre",
+     "dans",
+     "l’hôtel",
+     "grand"
+    ]
+   ],
+   [
+    "L’homme a réservé une place dans l’avion.",
+    [
+     "a réservé",
+     "l’homme",
+     "une place",
+     "dans",
+     "l’avion"
+    ]
+   ],
+   [
+    "La femme a réservé une table au restaurant.",
+    [
+     "a réservé",
+     "la femme",
+     "une table",
+     "dans",
+     "le restaurant"
+    ]
+   ]
+  ],
+  "1911": [
+   [
+    "Le plongeur a sauvé le noyé de l’eau.",
+    [
+     "a sauvé",
+     "le plongeur",
+     "le noyé",
+     "de",
+     "l’eau"
+    ]
+   ],
+   [
+    "Le médecin a sauvé le malade du danger.",
+    [
+     "a sauvé",
+     "le médecin",
+     "le malade",
+     "de",
+     "le danger"
+    ]
+   ],
+   [
+    "Le sage s’est libéré du problème.",
+    [
+     "s’est libéré",
+     "le sage",
+     "lui-même",
+     "de",
+     "le problème"
+    ]
+   ]
+  ],
+  "1912": [
+   [
+    "L’ouvrier a persévéré dans son travail malgré la fatigue.",
+    [
+     "a persévéré",
+     "l’ouvrier",
+     "dans",
+     "le travail",
+     "malgré",
+     "la fatigue"
+    ]
+   ],
+   [
+    "L’élève a continué à étudier pendant la nuit.",
+    [
+     "a continué",
+     "l’élève",
+     "dans",
+     "l’étude",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le directeur a poursuivi les réunions chaque semaine.",
+    [
+     "a poursuivi",
+     "le directeur",
+     "dans",
+     "les réunions",
+     "dans",
+     "chaque",
+     "semaine"
+    ]
+   ]
+  ],
+  "1913": [
+   [
+    "Le directeur a géré sagement les affaires de l’entreprise.",
+    [
+     "a géré",
+     "le directeur",
+     "les affaires",
+     "de l’entreprise",
+     "sagement"
+    ]
+   ],
+   [
+    "La femme a préparé le dîner en peu de temps.",
+    [
+     "a préparé",
+     "la femme",
+     "le dîner",
+     "en",
+     "temps",
+     "court"
+    ]
+   ],
+   [
+    "Le jeune homme a arrangé facilement l’affaire du voyage.",
+    [
+     "a arrangé",
+     "le jeune homme",
+     "l’affaire",
+     "du voyage",
+     "facilement"
+    ]
+   ]
+  ],
+  "1914": [
+   [
+    "Le parti a désigné le candidat à la présidence.",
+    [
+     "a désigné",
+     "le parti",
+     "le candidat",
+     "pour la présidence"
+    ]
+   ],
+   [
+    "Le professeur a proposé un élève pour le concours.",
+    [
+     "a proposé",
+     "le professeur",
+     "un élève",
+     "pour le concours"
+    ]
+   ],
+   [
+    "Le club a proposé un nouveau joueur pour l’équipe.",
+    [
+     "a proposé",
+     "le club",
+     "un joueur",
+     "nouveau",
+     "pour l’équipe"
+    ]
+   ]
+  ],
+  "1915": [
+   [
+    "Le père a appelé son fils Ali.",
+    [
+     "a nommé",
+     "le père",
+     "son fils",
+     "Ali"
+    ]
+   ],
+   [
+    "La directrice a donné un nouveau nom au projet.",
+    [
+     "a nommé",
+     "la directrice",
+     "le projet",
+     "d’un nom",
+     "nouveau"
+    ]
+   ],
+   [
+    "Les habitants du village ont nommé la nouvelle rue.",
+    [
+     "ont nommé",
+     "les habitants",
+     "du village",
+     "la rue",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "1916": [
+   [
+    "Le médecin a diagnostiqué la maladie avec précision à l’hôpital.",
+    [
+     "a diagnostiqué",
+     "le médecin",
+     "la maladie",
+     "avec précision",
+     "dans",
+     "l’hôpital"
+    ]
+   ],
+   [
+    "L’ingénieur a identifié la panne de l’ordinateur.",
+    [
+     "a identifié",
+     "l’ingénieur",
+     "la panne",
+     "dans",
+     "l’ordinateur"
+    ]
+   ],
+   [
+    "L’expert a diagnostiqué le problème après l’examen.",
+    [
+     "a diagnostiqué",
+     "l’expert",
+     "le problème",
+     "après",
+     "l’examen"
+    ]
+   ]
+  ],
+  "1917": [
+   [
+    "Le président a honoré la fête de sa présence.",
+    [
+     "a honoré",
+     "le président",
+     "la fête",
+     "par sa présence"
+    ]
+   ],
+   [
+    "L’invité a honoré la ville de sa visite.",
+    [
+     "a honoré",
+     "l’invité",
+     "la ville",
+     "par sa visite"
+    ]
+   ],
+   [
+    "L’université a honoré le savant d’un prix.",
+    [
+     "a honoré",
+     "l’université",
+     "le savant",
+     "d’un prix"
+    ]
+   ]
+  ],
+  "1918": [
+   [
+    "Le porte-parole officiel a annoncé la nouvelle à la télévision.",
+    [
+     "a annoncé",
+     "le porte-parole",
+     "officiel",
+     "la nouvelle",
+     "dans",
+     "la télévision"
+    ]
+   ],
+   [
+    "L’employé a déclaré son avis pendant la réunion.",
+    [
+     "a déclaré",
+     "l’employé",
+     "son avis",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Le touriste a déclaré son admiration pour les monuments.",
+    [
+     "a déclaré",
+     "le touriste",
+     "son admiration",
+     "pour les monuments"
+    ]
+   ]
+  ],
+  "1919": [
+   [
+    "Le conférencier a posé une question importante aux élèves.",
+    [
+     "a posé",
+     "le conférencier",
+     "une question",
+     "importante",
+     "aux",
+     "élèves"
+    ]
+   ],
+   [
+    "L’ingénieur a présenté l’idée pendant la réunion.",
+    [
+     "a présenté",
+     "l’ingénieur",
+     "l’idée",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Les commerçants ont mis les nouvelles marchandises sur le marché.",
+    [
+     "ont mis",
+     "les commerçants",
+     "les marchandises",
+     "nouvelles",
+     "sur",
+     "le marché"
+    ]
+   ]
+  ],
+  "1920": [
+   [
+    "La mère a serré son fils dans ses bras après le long voyage.",
+    [
+     "a serré dans ses bras",
+     "la mère",
+     "son fils",
+     "après",
+     "le voyage",
+     "long"
+    ]
+   ],
+   [
+    "Les deux amis se sont embrassés à la gare.",
+    [
+     "se sont embrassés",
+     "les deux amis",
+     "l’un l’autre",
+     "dans",
+     "la gare"
+    ]
+   ],
+   [
+    "Le père a serré sa fille dans ses bras à la fête.",
+    [
+     "a serré dans ses bras",
+     "le père",
+     "sa fille",
+     "à",
+     "la fête"
+    ]
+   ]
+  ],
+  "1921": [
+   [
+    "L’homme s’est engagé à travailler sérieusement.",
+    [
+     "s’est engagé",
+     "l’homme",
+     "lui-même",
+     "à",
+     "le travail",
+     "sérieux"
+    ]
+   ],
+   [
+    "Les deux États ont conclu la paix dans la capitale.",
+    [
+     "ont convenu",
+     "les deux États",
+     "de",
+     "la paix",
+     "dans",
+     "la capitale"
+    ]
+   ],
+   [
+    "Le jeune homme a juré fidélité à son ami.",
+    [
+     "a juré",
+     "le jeune homme",
+     "à son ami",
+     "de",
+     "la fidélité"
+    ]
+   ]
+  ],
+  "1922": [
+   [
+    "Le directeur a reçu les invités dans le grand bureau.",
+    [
+     "a reçu",
+     "le directeur",
+     "les invités",
+     "dans",
+     "le bureau",
+     "grand"
+    ]
+   ],
+   [
+    "Le chercheur a comparé les deux résultats dans l’étude.",
+    [
+     "a comparé",
+     "le chercheur",
+     "les deux résultats",
+     "dans",
+     "l’étude"
+    ]
+   ],
+   [
+    "Le souverain a reçu la délégation au palais.",
+    [
+     "a reçu",
+     "le souverain",
+     "la délégation",
+     "dans",
+     "le palais"
+    ]
+   ]
+  ],
+  "1923": [
+   [
+    "L’homme a pratiqué la natation dans la mer.",
+    [
+     "a pratiqué",
+     "l’homme",
+     "le sport",
+     "de la natation",
+     "dans",
+     "la mer"
+    ]
+   ],
+   [
+    "Les médecins ont exercé leur métier avec dévouement à l’hôpital.",
+    [
+     "ont exercé",
+     "les médecins",
+     "le métier",
+     "avec dévouement",
+     "dans",
+     "l’hôpital"
+    ]
+   ],
+   [
+    "Les étudiants ont poursuivi des études sérieuses à l’université.",
+    [
+     "ont pratiqué",
+     "les étudiants",
+     "l’étude",
+     "sérieuse",
+     "dans",
+     "l’université"
+    ]
+   ]
+  ],
+  "1924": [
+   [
+    "Le boulanger a mélangé la farine à l’eau.",
+    [
+     "a mélangé",
+     "le boulanger",
+     "la farine",
+     "avec l’eau"
+    ]
+   ],
+   [
+    "La femme a mélangé le sucre au lait dans la tasse.",
+    [
+     "a mélangé",
+     "la femme",
+     "le sucre",
+     "avec le lait",
+     "dans",
+     "la tasse"
+    ]
+   ],
+   [
+    "Le pharmacien a mélangé les médicaments avec prudence.",
+    [
+     "a mélangé",
+     "le pharmacien",
+     "les médicaments",
+     "avec prudence"
+    ]
+   ]
+  ],
+  "1925": [
+   [
+    "Le commerce a produit un grand bénéfice cette année.",
+    [
+     "a produit",
+     "le commerce",
+     "un bénéfice",
+     "grand",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "Une décision importante est sortie de la réunion.",
+    [
+     "est résulté",
+     "de",
+     "la réunion",
+     "une décision",
+     "importante"
+    ]
+   ],
+   [
+    "Un grand succès est né de l’effort.",
+    [
+     "est résulté",
+     "de",
+     "l’effort",
+     "un succès",
+     "grand"
+    ]
+   ]
+  ]
+ }
+}
