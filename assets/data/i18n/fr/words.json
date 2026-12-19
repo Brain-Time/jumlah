@@ -5195,5 +5195,212 @@
 "id": 1200,
 "translation": "approuver / trouver bon",
 "masdar_translation": "l’approbation"
+},
+{
+"id": 1201,
+"translation": "s’ouvrir",
+"masdar_translation": "l’ouverture"
+},
+{
+"id": 1202,
+"translation": "compter / tenir compte de",
+"masdar_translation": "le décompte / la prise en compte"
+},
+{
+"id": 1203,
+"translation": "s’étonner",
+"masdar_translation": "l’étonnement"
+},
+{
+"id": 1204,
+"translation": "arrêter / mettre en détention",
+"masdar_translation": "l’arrestation"
+},
+{
+"id": 1205,
+"translation": "s’en aller / partir",
+"masdar_translation": "le départ"
+},
+{
+"id": 1206,
+"translation": "s’opposer / objecter",
+"masdar_translation": "l’objection"
+},
+{
+"id": 1207,
+"translation": "s’absorber dans / prendre (du temps)",
+"masdar_translation": "l’absorption"
+},
+{
+"id": 1208,
+"translation": "les habitants / la population"
+},
+{
+"id": 1209,
+"translation": "la réalité"
+},
+{
+"id": 1210,
+"translation": "la reine"
+},
+{
+"id": 1211,
+"translation": "le prince / l’émir"
+},
+{
+"id": 1212,
+"translation": "la bataille"
+},
+{
+"id": 1213,
+"translation": "la défaite"
+},
+{
+"id": 1214,
+"translation": "le danger"
+},
+{
+"id": 1215,
+"translation": "l’entreprise / la société"
+},
+{
+"id": 1216,
+"translation": "la marchandise / les biens"
+},
+{
+"id": 1217,
+"translation": "les marchandises"
+},
+{
+"id": 1218,
+"translation": "la perte"
+},
+{
+"id": 1219,
+"translation": "le loyer"
+},
+{
+"id": 1220,
+"translation": "la marchandise"
+},
+{
+"id": 1221,
+"translation": "le budget"
+},
+{
+"id": 1222,
+"translation": "l’impôt / la taxe"
+},
+{
+"id": 1223,
+"translation": "le portefeuille"
+},
+{
+"id": 1224,
+"translation": "le chapelet (de perles)"
+},
+{
+"id": 1225,
+"translation": "le domaine / le champ"
+},
+{
+"id": 1226,
+"translation": "le système / l’ordre"
+},
+{
+"id": 1227,
+"translation": "l’institution / la fondation"
+},
+{
+"id": 1228,
+"translation": "l’organisme / l’autorité"
+},
+{
+"id": 1229,
+"translation": "l’ambassade"
+},
+{
+"id": 1230,
+"translation": "l’association"
+},
+{
+"id": 1231,
+"translation": "le syndicat"
+},
+{
+"id": 1232,
+"translation": "le parti"
+},
+{
+"id": 1233,
+"translation": "les élections"
+},
+{
+"id": 1234,
+"translation": "le vote"
+},
+{
+"id": 1235,
+"translation": "le candidat"
+},
+{
+"id": 1236,
+"translation": "la politique"
+},
+{
+"id": 1237,
+"translation": "l’affaire / le procès / la cause"
+},
+{
+"id": 1238,
+"translation": "le gouvernorat / la province"
+},
+{
+"id": 1239,
+"translation": "le voisinage"
+},
+{
+"id": 1240,
+"translation": "le quartier"
+},
+{
+"id": 1241,
+"translation": "la période"
+},
+{
+"id": 1242,
+"translation": "la durée"
+},
+{
+"id": 1243,
+"translation": "la confirmation / l’attestation"
+},
+{
+"id": 1244,
+"translation": "le rôle"
+},
+{
+"id": 1245,
+"translation": "la responsabilité"
+},
+{
+"id": 1246,
+"translation": "la possibilité"
+},
+{
+"id": 1247,
+"translation": "la capacité / le pouvoir"
+},
+{
+"id": 1248,
+"translation": "l’aptitude / la capacité"
+},
+{
+"id": 1249,
+"translation": "les talents"
+},
+{
+"id": 1250,
+"translation": "le talent"
 }
 ]

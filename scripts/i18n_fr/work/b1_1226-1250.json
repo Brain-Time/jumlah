@@ -1,0 +1,797 @@
+{
+ "words": {
+  "1226": [
+   "le système / l’ordre"
+  ],
+  "1227": [
+   "l’institution / la fondation"
+  ],
+  "1228": [
+   "l’organisme / l’autorité"
+  ],
+  "1229": [
+   "l’ambassade"
+  ],
+  "1230": [
+   "l’association"
+  ],
+  "1231": [
+   "le syndicat"
+  ],
+  "1232": [
+   "le parti"
+  ],
+  "1233": [
+   "les élections"
+  ],
+  "1234": [
+   "le vote"
+  ],
+  "1235": [
+   "le candidat"
+  ],
+  "1236": [
+   "la politique"
+  ],
+  "1237": [
+   "l’affaire / le procès / la cause"
+  ],
+  "1238": [
+   "le gouvernorat / la province"
+  ],
+  "1239": [
+   "le voisinage"
+  ],
+  "1240": [
+   "le quartier"
+  ],
+  "1241": [
+   "la période"
+  ],
+  "1242": [
+   "la durée"
+  ],
+  "1243": [
+   "la confirmation / l’attestation"
+  ],
+  "1244": [
+   "le rôle"
+  ],
+  "1245": [
+   "la responsabilité"
+  ],
+  "1246": [
+   "la possibilité"
+  ],
+  "1247": [
+   "la capacité / le pouvoir"
+  ],
+  "1248": [
+   "l’aptitude / la capacité"
+  ],
+  "1249": [
+   "les talents"
+  ],
+  "1250": [
+   "le talent"
+  ]
+ },
+ "sentences": {
+  "1226": [
+   [
+    "L’ordre est clair à l’école.",
+    [
+     "l’ordre",
+     "clair",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "Le système du pays est solide.",
+    [
+     "le système",
+     "du pays",
+     "solide"
+    ]
+   ],
+   [
+    "Nous avons suivi le règlement au travail.",
+    [
+     "nous avons suivi",
+     "le règlement",
+     "dans",
+     "le travail"
+    ]
+   ]
+  ],
+  "1227": [
+   [
+    "L’institution est grande dans la ville.",
+    [
+     "l’institution",
+     "grande",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "L’institution d’enseignement est importante.",
+    [
+     "l’institution",
+     "de l’enseignement",
+     "importante"
+    ]
+   ],
+   [
+    "L’homme a fondé une fondation pour le bien.",
+    [
+     "a fondé",
+     "l’homme",
+     "une fondation",
+     "pour le bien"
+    ]
+   ]
+  ],
+  "1228": [
+   [
+    "L’autorité gère les affaires du pays.",
+    [
+     "l’autorité",
+     "gère",
+     "les affaires",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "L’établissement d’enseignement est près du marché.",
+    [
+     "l’établissement",
+     "de l’enseignement",
+     "proche",
+     "de",
+     "le marché"
+    ]
+   ],
+   [
+    "La commission s’est réunie dans la salle.",
+    [
+     "s’est réunie",
+     "la commission",
+     "dans",
+     "la salle"
+    ]
+   ]
+  ],
+  "1229": [
+   [
+    "L’ambassade est près du palais du roi.",
+    [
+     "l’ambassade",
+     "proche",
+     "de",
+     "le palais",
+     "du roi"
+    ]
+   ],
+   [
+    "L’ambassade de notre pays est nouvelle dans la ville.",
+    [
+     "l’ambassade",
+     "de notre pays",
+     "nouvelle",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "L’ambassadeur a visité l’ambassade le matin.",
+    [
+     "a visité",
+     "l’ambassadeur",
+     "l’ambassade",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1230": [
+   [
+    "L’association travaille pour les pauvres.",
+    [
+     "l’association",
+     "travaille",
+     "pour les pauvres"
+    ]
+   ],
+   [
+    "L’association de quartier est active.",
+    [
+     "l’association",
+     "du quartier",
+     "active"
+    ]
+   ],
+   [
+    "L’homme a rejoint l’association caritative.",
+    [
+     "a rejoint",
+     "l’homme",
+     "à",
+     "l’association",
+     "caritative"
+    ]
+   ]
+  ],
+  "1231": [
+   [
+    "Le syndicat prend la défense des ouvriers.",
+    [
+     "le syndicat",
+     "prend la défense",
+     "des",
+     "ouvriers"
+    ]
+   ],
+   [
+    "Le syndicat des enseignants est grand.",
+    [
+     "le syndicat",
+     "des enseignants",
+     "grand"
+    ]
+   ],
+   [
+    "L’ouvrier a adhéré au syndicat.",
+    [
+     "a adhéré",
+     "l’ouvrier",
+     "à",
+     "le syndicat"
+    ]
+   ]
+  ],
+  "1232": [
+   [
+    "Le parti gagne les élections.",
+    [
+     "le parti",
+     "gagne",
+     "dans",
+     "les élections"
+    ]
+   ],
+   [
+    "Le parti ouvrier est ancien dans le pays.",
+    [
+     "le parti",
+     "des ouvriers",
+     "ancien",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Les gens ont voté pour le nouveau parti.",
+    [
+     "ont élu",
+     "les gens",
+     "le parti",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1233": [
+   [
+    "Les élections sont proches dans le pays.",
+    [
+     "les élections",
+     "proches",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Les élections législatives sont importantes.",
+    [
+     "les élections",
+     "du parlement",
+     "importantes"
+    ]
+   ],
+   [
+    "Les élections ont eu lieu au printemps.",
+    [
+     "ont suivi",
+     "les élections",
+     "dans",
+     "le printemps"
+    ]
+   ]
+  ],
+  "1234": [
+   [
+    "Le vote est clair pendant la réunion.",
+    [
+     "le vote",
+     "clair",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Le vote du peuple est important en démocratie.",
+    [
+     "le vote",
+     "du peuple",
+     "important",
+     "dans",
+     "la démocratie"
+    ]
+   ],
+   [
+    "Le vote s’est terminé le soir.",
+    [
+     "s’est terminé",
+     "le vote",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1235": [
+   [
+    "Le candidat est bon aux élections.",
+    [
+     "le candidat",
+     "bon",
+     "dans",
+     "les élections"
+    ]
+   ],
+   [
+    "Le candidat du parti est connu.",
+    [
+     "le candidat",
+     "du parti",
+     "connu"
+    ]
+   ],
+   [
+    "On a présenté le candidat pendant la réunion.",
+    [
+     "ont présenté",
+     "le candidat",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1236": [
+   [
+    "La politique gère les affaires du pays.",
+    [
+     "la politique",
+     "gère",
+     "les affaires",
+     "du pays"
+    ]
+   ],
+   [
+    "La politique du gouvernement est claire.",
+    [
+     "la politique",
+     "du gouvernement",
+     "claire"
+    ]
+   ],
+   [
+    "Le débat sur la politique a lieu au parlement.",
+    [
+     "le débat",
+     "de la politique",
+     "dans",
+     "le parlement"
+    ]
+   ]
+  ],
+  "1237": [
+   [
+    "L’affaire est compliquée devant le tribunal.",
+    [
+     "l’affaire",
+     "compliquée",
+     "devant",
+     "le tribunal"
+    ]
+   ],
+   [
+    "La cause de l’ouvrier est claire.",
+    [
+     "la cause",
+     "de l’ouvrier",
+     "claire"
+    ]
+   ],
+   [
+    "Le juge a examiné l’affaire avec précision.",
+    [
+     "a examiné",
+     "le juge",
+     "l’affaire",
+     "avec précision"
+    ]
+   ]
+  ],
+  "1238": [
+   [
+    "Le gouvernorat est grand à l’est.",
+    [
+     "le gouvernorat",
+     "grand",
+     "dans",
+     "l’est"
+    ]
+   ],
+   [
+    "Le gouvernorat du Caire est célèbre.",
+    [
+     "le gouvernorat",
+     "du Caire",
+     "célèbre"
+    ]
+   ],
+   [
+    "Nous avons visité le gouvernorat en été.",
+    [
+     "nous avons visité",
+     "le gouvernorat",
+     "dans",
+     "l’été"
+    ]
+   ]
+  ],
+  "1239": [
+   [
+    "Le voisinage est bon entre les deux familles.",
+    [
+     "le voisinage",
+     "bon",
+     "entre",
+     "les deux familles"
+    ]
+   ],
+   [
+    "Le voisinage de la maison est calme.",
+    [
+     "le voisinage",
+     "de la maison",
+     "calme"
+    ]
+   ],
+   [
+    "Nous entretenons le voisinage avec nos voisins.",
+    [
+     "nous entretenons",
+     "le voisinage",
+     "avec",
+     "les voisins"
+    ]
+   ]
+  ],
+  "1240": [
+   [
+    "Le quartier est ancien dans la ville.",
+    [
+     "le quartier",
+     "ancien",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le quartier du marché est connu.",
+    [
+     "le quartier",
+     "du marché",
+     "connu"
+    ]
+   ],
+   [
+    "Nous habitons dans un beau quartier.",
+    [
+     "nous habitons",
+     "dans",
+     "un quartier",
+     "beau"
+    ]
+   ]
+  ],
+  "1241": [
+   [
+    "La période est courte dans l’année.",
+    [
+     "la période",
+     "courte",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "La période d’attente est longue.",
+    [
+     "la période",
+     "de l’attente",
+     "longue"
+    ]
+   ],
+   [
+    "Nous avons passé un beau moment à la montagne.",
+    [
+     "nous avons passé",
+     "une période",
+     "belle",
+     "dans",
+     "la montagne"
+    ]
+   ]
+  ],
+  "1242": [
+   [
+    "La durée est suffisante pour terminer le travail.",
+    [
+     "la durée",
+     "suffisante",
+     "pour terminer",
+     "le travail"
+    ]
+   ],
+   [
+    "La durée du voyage est de trois jours.",
+    [
+     "la durée",
+     "du voyage",
+     "trois",
+     "jours"
+    ]
+   ],
+   [
+    "Nous avons fixé la durée dans le contrat.",
+    [
+     "nous avons fixé",
+     "la durée",
+     "dans",
+     "le contrat"
+    ]
+   ]
+  ],
+  "1243": [
+   [
+    "La confirmation est fournie dans cette affaire.",
+    [
+     "la confirmation",
+     "apportée",
+     "dans",
+     "la question"
+    ]
+   ],
+   [
+    "La confirmation de ses paroles, ce sont ses actes.",
+    [
+     "la confirmation",
+     "de ses paroles",
+     "ses actes"
+    ]
+   ],
+   [
+    "Nous avons cité la confirmation dans la recherche.",
+    [
+     "nous avons cité",
+     "la confirmation",
+     "dans",
+     "la recherche"
+    ]
+   ]
+  ],
+  "1244": [
+   [
+    "Le rôle est important dans la pièce de théâtre.",
+    [
+     "le rôle",
+     "important",
+     "dans",
+     "la pièce"
+    ]
+   ],
+   [
+    "Le rôle de l’employé est clair dans l’entreprise.",
+    [
+     "le rôle",
+     "de l’employé",
+     "clair",
+     "dans",
+     "l’entreprise"
+    ]
+   ],
+   [
+    "L’acteur a joué un grand rôle.",
+    [
+     "a joué",
+     "l’acteur",
+     "un rôle",
+     "grand"
+    ]
+   ]
+  ],
+  "1245": [
+   [
+    "La responsabilité est grande pour le directeur.",
+    [
+     "la responsabilité",
+     "grande",
+     "sur",
+     "le directeur"
+    ]
+   ],
+   [
+    "La responsabilité des parents réside dans l’éducation.",
+    [
+     "la responsabilité",
+     "des parents",
+     "dans",
+     "l’éducation"
+    ]
+   ],
+   [
+    "L’homme a assumé la responsabilité avec courage.",
+    [
+     "a assumé",
+     "l’homme",
+     "la responsabilité",
+     "avec courage"
+    ]
+   ]
+  ],
+  "1246": [
+   [
+    "La possibilité d’apprendre existe.",
+    [
+     "la possibilité",
+     "existante",
+     "pour l’apprentissage"
+    ]
+   ],
+   [
+    "La possibilité de voyager est proche.",
+    [
+     "la possibilité",
+     "du voyage",
+     "proche"
+    ]
+   ],
+   [
+    "Il a mentionné la possibilité dans le discours.",
+    [
+     "a mentionné",
+     "la possibilité",
+     "dans",
+     "le discours"
+    ]
+   ]
+  ],
+  "1247": [
+   [
+    "La capacité est grande dans le travail.",
+    [
+     "la capacité",
+     "grande",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "La capacité de l’armée est forte.",
+    [
+     "la capacité",
+     "de l’armée",
+     "forte"
+    ]
+   ],
+   [
+    "La capacité a augmenté après l’entraînement.",
+    [
+     "a augmenté",
+     "la capacité",
+     "après",
+     "l’entraînement"
+    ]
+   ]
+  ],
+  "1248": [
+   [
+    "L’aptitude est large dans l’institution.",
+    [
+     "l’aptitude",
+     "vaste",
+     "dans",
+     "l’institution"
+    ]
+   ],
+   [
+    "La capacité de l’ouvrier est connue.",
+    [
+     "la capacité",
+     "de l’ouvrier",
+     "connue"
+    ]
+   ],
+   [
+    "L’aptitude s’est montrée à l’examen.",
+    [
+     "s’est montrée",
+     "l’aptitude",
+     "dans",
+     "l’examen"
+    ]
+   ]
+  ],
+  "1249": [
+   [
+    "Les talents sont nombreux chez l’enfant.",
+    [
+     "les talents",
+     "nombreux",
+     "chez",
+     "l’enfant"
+    ]
+   ],
+   [
+    "Les talents de l’artiste sont évidents.",
+    [
+     "les talents",
+     "de l’artiste",
+     "évidents"
+    ]
+   ],
+   [
+    "Nous avons développé les talents par l’entraînement.",
+    [
+     "nous avons développé",
+     "les talents",
+     "par l’entraînement"
+    ]
+   ]
+  ],
+  "1250": [
+   [
+    "Le talent est rare parmi les gens.",
+    [
+     "le talent",
+     "rare",
+     "chez",
+     "les gens"
+    ]
+   ],
+   [
+    "Le talent de lecture est évident chez lui.",
+    [
+     "le talent",
+     "de la lecture",
+     "évident",
+     "chez lui"
+    ]
+   ],
+   [
+    "Le professeur a découvert le talent chez l’enfant.",
+    [
+     "a découvert",
+     "le professeur",
+     "le talent",
+     "chez",
+     "l’enfant"
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,833 @@
+{
+ "words": {
+  "1201": [
+   "s’ouvrir",
+   "l’ouverture"
+  ],
+  "1202": [
+   "compter / tenir compte de",
+   "le décompte / la prise en compte"
+  ],
+  "1203": [
+   "s’étonner",
+   "l’étonnement"
+  ],
+  "1204": [
+   "arrêter / mettre en détention",
+   "l’arrestation"
+  ],
+  "1205": [
+   "s’en aller / partir",
+   "le départ"
+  ],
+  "1206": [
+   "s’opposer / objecter",
+   "l’objection"
+  ],
+  "1207": [
+   "s’absorber dans / prendre (du temps)",
+   "l’absorption"
+  ],
+  "1208": [
+   "les habitants / la population"
+  ],
+  "1209": [
+   "la réalité"
+  ],
+  "1210": [
+   "la reine"
+  ],
+  "1211": [
+   "le prince / l’émir"
+  ],
+  "1212": [
+   "la bataille"
+  ],
+  "1213": [
+   "la défaite"
+  ],
+  "1214": [
+   "le danger"
+  ],
+  "1215": [
+   "l’entreprise / la société"
+  ],
+  "1216": [
+   "la marchandise / les biens"
+  ],
+  "1217": [
+   "les marchandises"
+  ],
+  "1218": [
+   "la perte"
+  ],
+  "1219": [
+   "le loyer"
+  ],
+  "1220": [
+   "la marchandise"
+  ],
+  "1221": [
+   "le budget"
+  ],
+  "1222": [
+   "l’impôt / la taxe"
+  ],
+  "1223": [
+   "le portefeuille"
+  ],
+  "1224": [
+   "le chapelet (de perles)"
+  ],
+  "1225": [
+   "le domaine / le champ"
+  ]
+ },
+ "sentences": {
+  "1201": [
+   [
+    "La porte s’est ouverte le matin.",
+    [
+     "s’est ouverte",
+     "la porte",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "La fenêtre s’est ouverte à cause du vent.",
+    [
+     "s’est ouverte",
+     "la fenêtre",
+     "à cause de",
+     "le vent"
+    ]
+   ],
+   [
+    "Le nouveau magasin a ouvert au marché.",
+    [
+     "a ouvert",
+     "le magasin",
+     "nouveau",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "1202": [
+   [
+    "Le comptable a compté l’argent avec précision.",
+    [
+     "a compté",
+     "le comptable",
+     "l’argent",
+     "avec précision"
+    ]
+   ],
+   [
+    "Le directeur a tenu compte du talent de l’employé.",
+    [
+     "a tenu compte",
+     "le directeur",
+     "du talent",
+     "de l’employé"
+    ]
+   ],
+   [
+    "Le juge a tenu compte des preuves dans le jugement.",
+    [
+     "a tenu compte",
+     "le juge",
+     "des preuves",
+     "dans",
+     "le jugement"
+    ]
+   ]
+  ],
+  "1203": [
+   [
+    "L’homme s’est étonné de l’étrange nouvelle.",
+    [
+     "s’est étonné",
+     "l’homme",
+     "de",
+     "la nouvelle",
+     "étrange"
+    ]
+   ],
+   [
+    "L’enfant s’est étonné du cri de l’éléphant.",
+    [
+     "s’est étonné",
+     "l’enfant",
+     "de",
+     "le cri",
+     "de l’éléphant"
+    ]
+   ],
+   [
+    "Tout le monde s’est étonné du silence.",
+    [
+     "se sont étonnés",
+     "tous",
+     "de",
+     "le silence"
+    ]
+   ]
+  ],
+  "1204": [
+   [
+    "La police a arrêté le voleur pendant la nuit.",
+    [
+     "a arrêté",
+     "la police",
+     "le voleur",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "L’armée a arrêté l’espion.",
+    [
+     "a arrêté",
+     "l’armée",
+     "l’espion"
+    ]
+   ],
+   [
+    "Le gouvernement a arrêté les opposants.",
+    [
+     "a arrêté",
+     "le gouvernement",
+     "les opposants"
+    ]
+   ]
+  ],
+  "1205": [
+   [
+    "L’ouvrier a quitté l’usine le soir.",
+    [
+     "est parti",
+     "l’ouvrier",
+     "de",
+     "l’usine",
+     "dans",
+     "le soir"
+    ]
+   ],
+   [
+    "Les invités sont partis après le dîner.",
+    [
+     "sont partis",
+     "les invités",
+     "après",
+     "le dîner"
+    ]
+   ],
+   [
+    "Nous avons quitté la réunion le soir.",
+    [
+     "nous sommes partis",
+     "de",
+     "la réunion",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1206": [
+   [
+    "L’homme s’est opposé à la décision.",
+    [
+     "s’est opposé",
+     "l’homme",
+     "à",
+     "la décision"
+    ]
+   ],
+   [
+    "L’étudiant a contesté le résultat.",
+    [
+     "a contesté",
+     "l’étudiant",
+     "à",
+     "le résultat"
+    ]
+   ],
+   [
+    "Le touriste a protesté contre le prix élevé.",
+    [
+     "a protesté",
+     "le touriste",
+     "contre",
+     "le prix",
+     "élevé"
+    ]
+   ]
+  ],
+  "1207": [
+   [
+    "L’étudiant s’est plongé dans la lecture du livre.",
+    [
+     "s’est plongé",
+     "l’étudiant",
+     "dans",
+     "la lecture",
+     "du livre"
+    ]
+   ],
+   [
+    "Le travail a pris beaucoup de temps.",
+    [
+     "a pris",
+     "le travail",
+     "du temps",
+     "long"
+    ]
+   ],
+   [
+    "Le savant s’est absorbé dans sa réflexion.",
+    [
+     "s’est absorbé",
+     "le savant",
+     "dans",
+     "sa réflexion"
+    ]
+   ]
+  ],
+  "1208": [
+   [
+    "La population est nombreuse dans la ville.",
+    [
+     "les habitants",
+     "nombreux",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Les habitants du village sont calmes.",
+    [
+     "les habitants",
+     "du village",
+     "calmes"
+    ]
+   ],
+   [
+    "La population augmente dans le pays chaque année.",
+    [
+     "augmente",
+     "la population",
+     "dans",
+     "le pays",
+     "chaque",
+     "année"
+    ]
+   ]
+  ],
+  "1209": [
+   [
+    "La réalité diffère du rêve.",
+    [
+     "la réalité",
+     "diffère",
+     "de",
+     "le rêve"
+    ]
+   ],
+   [
+    "La réalité de la vie est parfois dure.",
+    [
+     "la réalité",
+     "de la vie",
+     "dure",
+     "parfois"
+    ]
+   ],
+   [
+    "Nous avons regardé la réalité d’un œil lucide.",
+    [
+     "nous avons regardé",
+     "vers",
+     "la réalité",
+     "avec un œil",
+     "lucide"
+    ]
+   ]
+  ],
+  "1210": [
+   [
+    "La reine gouverne avec justice.",
+    [
+     "la reine",
+     "gouverne",
+     "avec justice"
+    ]
+   ],
+   [
+    "La reine de beauté a été couronnée au concours.",
+    [
+     "la reine",
+     "de la beauté",
+     "a été couronnée",
+     "dans",
+     "le concours"
+    ]
+   ],
+   [
+    "La reine était aimée du peuple.",
+    [
+     "était",
+     "la reine",
+     "aimée",
+     "auprès de",
+     "le peuple"
+    ]
+   ]
+  ],
+  "1211": [
+   [
+    "Le prince a conduit les soldats à la guerre.",
+    [
+     "le prince",
+     "a conduit",
+     "les soldats",
+     "dans",
+     "la guerre"
+    ]
+   ],
+   [
+    "L’émir du pays est sage.",
+    [
+     "l’émir",
+     "du pays",
+     "sage"
+    ]
+   ],
+   [
+    "Le prince a reçu les invités au palais.",
+    [
+     "a reçu",
+     "le prince",
+     "les invités",
+     "dans",
+     "le palais"
+    ]
+   ]
+  ],
+  "1212": [
+   [
+    "La bataille a été violente pendant la guerre.",
+    [
+     "la bataille",
+     "a été",
+     "violente",
+     "dans",
+     "la guerre"
+    ]
+   ],
+   [
+    "La bataille des saisons est proche.",
+    [
+     "la bataille",
+     "des saisons",
+     "proche"
+    ]
+   ],
+   [
+    "La bataille s’est terminée par la victoire au matin.",
+    [
+     "s’est terminée",
+     "la bataille",
+     "par la victoire",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1213": [
+   [
+    "La défaite est triste pour l’armée.",
+    [
+     "la défaite",
+     "triste",
+     "pour l’armée"
+    ]
+   ],
+   [
+    "La défaite de l’équipe au match est nette.",
+    [
+     "la défaite",
+     "de l’équipe",
+     "dans",
+     "le match",
+     "nette"
+    ]
+   ],
+   [
+    "Les soldats ont accepté la défaite avec patience.",
+    [
+     "ont accepté",
+     "les soldats",
+     "la défaite",
+     "avec patience"
+    ]
+   ]
+  ],
+  "1214": [
+   [
+    "Le danger est grand lors du voyage en montagne.",
+    [
+     "le danger",
+     "grand",
+     "dans",
+     "le voyage",
+     "de montagne"
+    ]
+   ],
+   [
+    "Le risque d’incendie est menaçant en été.",
+    [
+     "le danger",
+     "de l’incendie",
+     "menaçant",
+     "dans",
+     "l’été"
+    ]
+   ],
+   [
+    "Nous avons évité le danger sur la route.",
+    [
+     "nous avons évité",
+     "le danger",
+     "dans",
+     "la route"
+    ]
+   ]
+  ],
+  "1215": [
+   [
+    "L’entreprise est grande dans la ville.",
+    [
+     "l’entreprise",
+     "grande",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "L’entreprise commerciale est prospère.",
+    [
+     "l’entreprise",
+     "du commerce",
+     "prospère"
+    ]
+   ],
+   [
+    "L’homme a fondé une nouvelle entreprise.",
+    [
+     "a fondé",
+     "l’homme",
+     "une entreprise",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "1216": [
+   [
+    "La marchandise est chère aujourd’hui au marché.",
+    [
+     "la marchandise",
+     "chère",
+     "dans",
+     "le marché",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Les biens de la maison sont anciens.",
+    [
+     "les biens",
+     "de la maison",
+     "anciens"
+    ]
+   ],
+   [
+    "Nous avons acheté la marchandise d’un pays lointain.",
+    [
+     "nous avons acheté",
+     "la marchandise",
+     "de",
+     "le pays",
+     "lointain"
+    ]
+   ]
+  ],
+  "1217": [
+   [
+    "Les marchandises sont arrivées au marché.",
+    [
+     "les marchandises",
+     "arrivées",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Les marchandises de l’entreprise sont nombreuses.",
+    [
+     "les marchandises",
+     "de l’entreprise",
+     "nombreuses"
+    ]
+   ],
+   [
+    "Les marchandises sont arrivées du port.",
+    [
+     "sont arrivées",
+     "les marchandises",
+     "de",
+     "le port"
+    ]
+   ]
+  ],
+  "1218": [
+   [
+    "La perte est grande dans le commerce.",
+    [
+     "la perte",
+     "grande",
+     "dans",
+     "le commerce"
+    ]
+   ],
+   [
+    "La perte de l’entreprise est évidente cette année.",
+    [
+     "la perte",
+     "de l’entreprise",
+     "évidente",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Nous avons subi une perte dans le projet.",
+    [
+     "nous avons subi",
+     "une perte",
+     "dans",
+     "le projet"
+    ]
+   ]
+  ],
+  "1219": [
+   [
+    "Le loyer est cher dans la grande ville.",
+    [
+     "le loyer",
+     "cher",
+     "dans",
+     "la ville",
+     "grande"
+    ]
+   ],
+   [
+    "Le loyer de la maison est payé chaque mois.",
+    [
+     "le loyer",
+     "de la maison",
+     "est payé",
+     "chaque",
+     "mois"
+    ]
+   ],
+   [
+    "Nous avons payé le loyer à temps.",
+    [
+     "nous avons payé",
+     "le loyer",
+     "dans",
+     "le temps"
+    ]
+   ]
+  ],
+  "1220": [
+   [
+    "La marchandise est bonne dans la boutique.",
+    [
+     "la marchandise",
+     "bonne",
+     "dans",
+     "la boutique"
+    ]
+   ],
+   [
+    "La marchandise du marché est connue pour sa qualité.",
+    [
+     "la marchandise",
+     "du marché",
+     "connue",
+     "pour sa qualité"
+    ]
+   ],
+   [
+    "L’homme a acheté une marchandise précieuse.",
+    [
+     "a acheté",
+     "l’homme",
+     "une marchandise",
+     "précieuse"
+    ]
+   ]
+  ],
+  "1221": [
+   [
+    "Le budget est équilibré au gouvernement.",
+    [
+     "le budget",
+     "équilibré",
+     "dans",
+     "le gouvernement"
+    ]
+   ],
+   [
+    "Le budget de l’État est important cette année.",
+    [
+     "le budget",
+     "de l’État",
+     "grand",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Le parlement a discuté du budget pendant la séance.",
+    [
+     "a discuté",
+     "le parlement",
+     "le budget",
+     "dans",
+     "la séance"
+    ]
+   ]
+  ],
+  "1222": [
+   [
+    "L’impôt est élevé dans le pays.",
+    [
+     "l’impôt",
+     "élevé",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "L’impôt sur le revenu est payé chaque année.",
+    [
+     "l’impôt",
+     "du revenu",
+     "est payé",
+     "annuellement"
+    ]
+   ],
+   [
+    "Le citoyen a payé l’impôt à l’État.",
+    [
+     "a payé",
+     "le citoyen",
+     "l’impôt",
+     "à",
+     "l’État"
+    ]
+   ]
+  ],
+  "1223": [
+   [
+    "Le portefeuille est plein d’argent.",
+    [
+     "le portefeuille",
+     "plein",
+     "d’argent"
+    ]
+   ],
+   [
+    "Le portefeuille de l’homme est neuf.",
+    [
+     "le portefeuille",
+     "de l’homme",
+     "neuf"
+    ]
+   ],
+   [
+    "L’homme a mis le portefeuille dans sa poche.",
+    [
+     "a mis",
+     "l’homme",
+     "le portefeuille",
+     "dans",
+     "sa poche"
+    ]
+   ]
+  ],
+  "1224": [
+   [
+    "Le chapelet est joli à la main.",
+    [
+     "le chapelet",
+     "joli",
+     "dans",
+     "la main"
+    ]
+   ],
+   [
+    "Le chapelet du grand-père est ancien et précieux.",
+    [
+     "le chapelet",
+     "du grand-père",
+     "ancien",
+     "et précieux"
+    ]
+   ],
+   [
+    "L’homme a pris le chapelet dans sa main.",
+    [
+     "a pris",
+     "l’homme",
+     "le chapelet",
+     "dans sa main"
+    ]
+   ]
+  ],
+  "1225": [
+   [
+    "Le domaine est vaste en science.",
+    [
+     "le domaine",
+     "vaste",
+     "dans",
+     "la science"
+    ]
+   ],
+   [
+    "Le champ d’activité est grand dans la ville.",
+    [
+     "le champ",
+     "du travail",
+     "grand",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Nous avons élargi le champ de la recherche.",
+    [
+     "nous avons élargi",
+     "le champ",
+     "dans",
+     "la recherche"
+    ]
+   ]
+  ]
+ }
+}

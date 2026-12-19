@@ -38083,5 +38083,1666 @@
 "la conduite",
 "de son fils"
 ]
+},
+{
+"word_id": 1201,
+"index": 0,
+"translation": "La porte s’est ouverte le matin.",
+"analysis": [
+"s’est ouverte",
+"la porte",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1201,
+"index": 1,
+"translation": "La fenêtre s’est ouverte à cause du vent.",
+"analysis": [
+"s’est ouverte",
+"la fenêtre",
+"à cause de",
+"le vent"
+]
+},
+{
+"word_id": 1201,
+"index": 2,
+"translation": "Le nouveau magasin a ouvert au marché.",
+"analysis": [
+"a ouvert",
+"le magasin",
+"nouveau",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1202,
+"index": 0,
+"translation": "Le comptable a compté l’argent avec précision.",
+"analysis": [
+"a compté",
+"le comptable",
+"l’argent",
+"avec précision"
+]
+},
+{
+"word_id": 1202,
+"index": 1,
+"translation": "Le directeur a tenu compte du talent de l’employé.",
+"analysis": [
+"a tenu compte",
+"le directeur",
+"du talent",
+"de l’employé"
+]
+},
+{
+"word_id": 1202,
+"index": 2,
+"translation": "Le juge a tenu compte des preuves dans le jugement.",
+"analysis": [
+"a tenu compte",
+"le juge",
+"des preuves",
+"dans",
+"le jugement"
+]
+},
+{
+"word_id": 1203,
+"index": 0,
+"translation": "L’homme s’est étonné de l’étrange nouvelle.",
+"analysis": [
+"s’est étonné",
+"l’homme",
+"de",
+"la nouvelle",
+"étrange"
+]
+},
+{
+"word_id": 1203,
+"index": 1,
+"translation": "L’enfant s’est étonné du cri de l’éléphant.",
+"analysis": [
+"s’est étonné",
+"l’enfant",
+"de",
+"le cri",
+"de l’éléphant"
+]
+},
+{
+"word_id": 1203,
+"index": 2,
+"translation": "Tout le monde s’est étonné du silence.",
+"analysis": [
+"se sont étonnés",
+"tous",
+"de",
+"le silence"
+]
+},
+{
+"word_id": 1204,
+"index": 0,
+"translation": "La police a arrêté le voleur pendant la nuit.",
+"analysis": [
+"a arrêté",
+"la police",
+"le voleur",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1204,
+"index": 1,
+"translation": "L’armée a arrêté l’espion.",
+"analysis": [
+"a arrêté",
+"l’armée",
+"l’espion"
+]
+},
+{
+"word_id": 1204,
+"index": 2,
+"translation": "Le gouvernement a arrêté les opposants.",
+"analysis": [
+"a arrêté",
+"le gouvernement",
+"les opposants"
+]
+},
+{
+"word_id": 1205,
+"index": 0,
+"translation": "L’ouvrier a quitté l’usine le soir.",
+"analysis": [
+"est parti",
+"l’ouvrier",
+"de",
+"l’usine",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1205,
+"index": 1,
+"translation": "Les invités sont partis après le dîner.",
+"analysis": [
+"sont partis",
+"les invités",
+"après",
+"le dîner"
+]
+},
+{
+"word_id": 1205,
+"index": 2,
+"translation": "Nous avons quitté la réunion le soir.",
+"analysis": [
+"nous sommes partis",
+"de",
+"la réunion",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1206,
+"index": 0,
+"translation": "L’homme s’est opposé à la décision.",
+"analysis": [
+"s’est opposé",
+"l’homme",
+"à",
+"la décision"
+]
+},
+{
+"word_id": 1206,
+"index": 1,
+"translation": "L’étudiant a contesté le résultat.",
+"analysis": [
+"a contesté",
+"l’étudiant",
+"à",
+"le résultat"
+]
+},
+{
+"word_id": 1206,
+"index": 2,
+"translation": "Le touriste a protesté contre le prix élevé.",
+"analysis": [
+"a protesté",
+"le touriste",
+"contre",
+"le prix",
+"élevé"
+]
+},
+{
+"word_id": 1207,
+"index": 0,
+"translation": "L’étudiant s’est plongé dans la lecture du livre.",
+"analysis": [
+"s’est plongé",
+"l’étudiant",
+"dans",
+"la lecture",
+"du livre"
+]
+},
+{
+"word_id": 1207,
+"index": 1,
+"translation": "Le travail a pris beaucoup de temps.",
+"analysis": [
+"a pris",
+"le travail",
+"du temps",
+"long"
+]
+},
+{
+"word_id": 1207,
+"index": 2,
+"translation": "Le savant s’est absorbé dans sa réflexion.",
+"analysis": [
+"s’est absorbé",
+"le savant",
+"dans",
+"sa réflexion"
+]
+},
+{
+"word_id": 1208,
+"index": 0,
+"translation": "La population est nombreuse dans la ville.",
+"analysis": [
+"les habitants",
+"nombreux",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1208,
+"index": 1,
+"translation": "Les habitants du village sont calmes.",
+"analysis": [
+"les habitants",
+"du village",
+"calmes"
+]
+},
+{
+"word_id": 1208,
+"index": 2,
+"translation": "La population augmente dans le pays chaque année.",
+"analysis": [
+"augmente",
+"la population",
+"dans",
+"le pays",
+"chaque",
+"année"
+]
+},
+{
+"word_id": 1209,
+"index": 0,
+"translation": "La réalité diffère du rêve.",
+"analysis": [
+"la réalité",
+"diffère",
+"de",
+"le rêve"
+]
+},
+{
+"word_id": 1209,
+"index": 1,
+"translation": "La réalité de la vie est parfois dure.",
+"analysis": [
+"la réalité",
+"de la vie",
+"dure",
+"parfois"
+]
+},
+{
+"word_id": 1209,
+"index": 2,
+"translation": "Nous avons regardé la réalité d’un œil lucide.",
+"analysis": [
+"nous avons regardé",
+"vers",
+"la réalité",
+"avec un œil",
+"lucide"
+]
+},
+{
+"word_id": 1210,
+"index": 0,
+"translation": "La reine gouverne avec justice.",
+"analysis": [
+"la reine",
+"gouverne",
+"avec justice"
+]
+},
+{
+"word_id": 1210,
+"index": 1,
+"translation": "La reine de beauté a été couronnée au concours.",
+"analysis": [
+"la reine",
+"de la beauté",
+"a été couronnée",
+"dans",
+"le concours"
+]
+},
+{
+"word_id": 1210,
+"index": 2,
+"translation": "La reine était aimée du peuple.",
+"analysis": [
+"était",
+"la reine",
+"aimée",
+"auprès de",
+"le peuple"
+]
+},
+{
+"word_id": 1211,
+"index": 0,
+"translation": "Le prince a conduit les soldats à la guerre.",
+"analysis": [
+"le prince",
+"a conduit",
+"les soldats",
+"dans",
+"la guerre"
+]
+},
+{
+"word_id": 1211,
+"index": 1,
+"translation": "L’émir du pays est sage.",
+"analysis": [
+"l’émir",
+"du pays",
+"sage"
+]
+},
+{
+"word_id": 1211,
+"index": 2,
+"translation": "Le prince a reçu les invités au palais.",
+"analysis": [
+"a reçu",
+"le prince",
+"les invités",
+"dans",
+"le palais"
+]
+},
+{
+"word_id": 1212,
+"index": 0,
+"translation": "La bataille a été violente pendant la guerre.",
+"analysis": [
+"la bataille",
+"a été",
+"violente",
+"dans",
+"la guerre"
+]
+},
+{
+"word_id": 1212,
+"index": 1,
+"translation": "La bataille des saisons est proche.",
+"analysis": [
+"la bataille",
+"des saisons",
+"proche"
+]
+},
+{
+"word_id": 1212,
+"index": 2,
+"translation": "La bataille s’est terminée par la victoire au matin.",
+"analysis": [
+"s’est terminée",
+"la bataille",
+"par la victoire",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1213,
+"index": 0,
+"translation": "La défaite est triste pour l’armée.",
+"analysis": [
+"la défaite",
+"triste",
+"pour l’armée"
+]
+},
+{
+"word_id": 1213,
+"index": 1,
+"translation": "La défaite de l’équipe au match est nette.",
+"analysis": [
+"la défaite",
+"de l’équipe",
+"dans",
+"le match",
+"nette"
+]
+},
+{
+"word_id": 1213,
+"index": 2,
+"translation": "Les soldats ont accepté la défaite avec patience.",
+"analysis": [
+"ont accepté",
+"les soldats",
+"la défaite",
+"avec patience"
+]
+},
+{
+"word_id": 1214,
+"index": 0,
+"translation": "Le danger est grand lors du voyage en montagne.",
+"analysis": [
+"le danger",
+"grand",
+"dans",
+"le voyage",
+"de montagne"
+]
+},
+{
+"word_id": 1214,
+"index": 1,
+"translation": "Le risque d’incendie est menaçant en été.",
+"analysis": [
+"le danger",
+"de l’incendie",
+"menaçant",
+"dans",
+"l’été"
+]
+},
+{
+"word_id": 1214,
+"index": 2,
+"translation": "Nous avons évité le danger sur la route.",
+"analysis": [
+"nous avons évité",
+"le danger",
+"dans",
+"la route"
+]
+},
+{
+"word_id": 1215,
+"index": 0,
+"translation": "L’entreprise est grande dans la ville.",
+"analysis": [
+"l’entreprise",
+"grande",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1215,
+"index": 1,
+"translation": "L’entreprise commerciale est prospère.",
+"analysis": [
+"l’entreprise",
+"du commerce",
+"prospère"
+]
+},
+{
+"word_id": 1215,
+"index": 2,
+"translation": "L’homme a fondé une nouvelle entreprise.",
+"analysis": [
+"a fondé",
+"l’homme",
+"une entreprise",
+"nouvelle"
+]
+},
+{
+"word_id": 1216,
+"index": 0,
+"translation": "La marchandise est chère aujourd’hui au marché.",
+"analysis": [
+"la marchandise",
+"chère",
+"dans",
+"le marché",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1216,
+"index": 1,
+"translation": "Les biens de la maison sont anciens.",
+"analysis": [
+"les biens",
+"de la maison",
+"anciens"
+]
+},
+{
+"word_id": 1216,
+"index": 2,
+"translation": "Nous avons acheté la marchandise d’un pays lointain.",
+"analysis": [
+"nous avons acheté",
+"la marchandise",
+"de",
+"le pays",
+"lointain"
+]
+},
+{
+"word_id": 1217,
+"index": 0,
+"translation": "Les marchandises sont arrivées au marché.",
+"analysis": [
+"les marchandises",
+"arrivées",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1217,
+"index": 1,
+"translation": "Les marchandises de l’entreprise sont nombreuses.",
+"analysis": [
+"les marchandises",
+"de l’entreprise",
+"nombreuses"
+]
+},
+{
+"word_id": 1217,
+"index": 2,
+"translation": "Les marchandises sont arrivées du port.",
+"analysis": [
+"sont arrivées",
+"les marchandises",
+"de",
+"le port"
+]
+},
+{
+"word_id": 1218,
+"index": 0,
+"translation": "La perte est grande dans le commerce.",
+"analysis": [
+"la perte",
+"grande",
+"dans",
+"le commerce"
+]
+},
+{
+"word_id": 1218,
+"index": 1,
+"translation": "La perte de l’entreprise est évidente cette année.",
+"analysis": [
+"la perte",
+"de l’entreprise",
+"évidente",
+"cette",
+"année"
+]
+},
+{
+"word_id": 1218,
+"index": 2,
+"translation": "Nous avons subi une perte dans le projet.",
+"analysis": [
+"nous avons subi",
+"une perte",
+"dans",
+"le projet"
+]
+},
+{
+"word_id": 1219,
+"index": 0,
+"translation": "Le loyer est cher dans la grande ville.",
+"analysis": [
+"le loyer",
+"cher",
+"dans",
+"la ville",
+"grande"
+]
+},
+{
+"word_id": 1219,
+"index": 1,
+"translation": "Le loyer de la maison est payé chaque mois.",
+"analysis": [
+"le loyer",
+"de la maison",
+"est payé",
+"chaque",
+"mois"
+]
+},
+{
+"word_id": 1219,
+"index": 2,
+"translation": "Nous avons payé le loyer à temps.",
+"analysis": [
+"nous avons payé",
+"le loyer",
+"dans",
+"le temps"
+]
+},
+{
+"word_id": 1220,
+"index": 0,
+"translation": "La marchandise est bonne dans la boutique.",
+"analysis": [
+"la marchandise",
+"bonne",
+"dans",
+"la boutique"
+]
+},
+{
+"word_id": 1220,
+"index": 1,
+"translation": "La marchandise du marché est connue pour sa qualité.",
+"analysis": [
+"la marchandise",
+"du marché",
+"connue",
+"pour sa qualité"
+]
+},
+{
+"word_id": 1220,
+"index": 2,
+"translation": "L’homme a acheté une marchandise précieuse.",
+"analysis": [
+"a acheté",
+"l’homme",
+"une marchandise",
+"précieuse"
+]
+},
+{
+"word_id": 1221,
+"index": 0,
+"translation": "Le budget est équilibré au gouvernement.",
+"analysis": [
+"le budget",
+"équilibré",
+"dans",
+"le gouvernement"
+]
+},
+{
+"word_id": 1221,
+"index": 1,
+"translation": "Le budget de l’État est important cette année.",
+"analysis": [
+"le budget",
+"de l’État",
+"grand",
+"cette",
+"année"
+]
+},
+{
+"word_id": 1221,
+"index": 2,
+"translation": "Le parlement a discuté du budget pendant la séance.",
+"analysis": [
+"a discuté",
+"le parlement",
+"le budget",
+"dans",
+"la séance"
+]
+},
+{
+"word_id": 1222,
+"index": 0,
+"translation": "L’impôt est élevé dans le pays.",
+"analysis": [
+"l’impôt",
+"élevé",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1222,
+"index": 1,
+"translation": "L’impôt sur le revenu est payé chaque année.",
+"analysis": [
+"l’impôt",
+"du revenu",
+"est payé",
+"annuellement"
+]
+},
+{
+"word_id": 1222,
+"index": 2,
+"translation": "Le citoyen a payé l’impôt à l’État.",
+"analysis": [
+"a payé",
+"le citoyen",
+"l’impôt",
+"à",
+"l’État"
+]
+},
+{
+"word_id": 1223,
+"index": 0,
+"translation": "Le portefeuille est plein d’argent.",
+"analysis": [
+"le portefeuille",
+"plein",
+"d’argent"
+]
+},
+{
+"word_id": 1223,
+"index": 1,
+"translation": "Le portefeuille de l’homme est neuf.",
+"analysis": [
+"le portefeuille",
+"de l’homme",
+"neuf"
+]
+},
+{
+"word_id": 1223,
+"index": 2,
+"translation": "L’homme a mis le portefeuille dans sa poche.",
+"analysis": [
+"a mis",
+"l’homme",
+"le portefeuille",
+"dans",
+"sa poche"
+]
+},
+{
+"word_id": 1224,
+"index": 0,
+"translation": "Le chapelet est joli à la main.",
+"analysis": [
+"le chapelet",
+"joli",
+"dans",
+"la main"
+]
+},
+{
+"word_id": 1224,
+"index": 1,
+"translation": "Le chapelet du grand-père est ancien et précieux.",
+"analysis": [
+"le chapelet",
+"du grand-père",
+"ancien",
+"et précieux"
+]
+},
+{
+"word_id": 1224,
+"index": 2,
+"translation": "L’homme a pris le chapelet dans sa main.",
+"analysis": [
+"a pris",
+"l’homme",
+"le chapelet",
+"dans sa main"
+]
+},
+{
+"word_id": 1225,
+"index": 0,
+"translation": "Le domaine est vaste en science.",
+"analysis": [
+"le domaine",
+"vaste",
+"dans",
+"la science"
+]
+},
+{
+"word_id": 1225,
+"index": 1,
+"translation": "Le champ d’activité est grand dans la ville.",
+"analysis": [
+"le champ",
+"du travail",
+"grand",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1225,
+"index": 2,
+"translation": "Nous avons élargi le champ de la recherche.",
+"analysis": [
+"nous avons élargi",
+"le champ",
+"dans",
+"la recherche"
+]
+},
+{
+"word_id": 1226,
+"index": 0,
+"translation": "L’ordre est clair à l’école.",
+"analysis": [
+"l’ordre",
+"clair",
+"dans",
+"l’école"
+]
+},
+{
+"word_id": 1226,
+"index": 1,
+"translation": "Le système du pays est solide.",
+"analysis": [
+"le système",
+"du pays",
+"solide"
+]
+},
+{
+"word_id": 1226,
+"index": 2,
+"translation": "Nous avons suivi le règlement au travail.",
+"analysis": [
+"nous avons suivi",
+"le règlement",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1227,
+"index": 0,
+"translation": "L’institution est grande dans la ville.",
+"analysis": [
+"l’institution",
+"grande",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1227,
+"index": 1,
+"translation": "L’institution d’enseignement est importante.",
+"analysis": [
+"l’institution",
+"de l’enseignement",
+"importante"
+]
+},
+{
+"word_id": 1227,
+"index": 2,
+"translation": "L’homme a fondé une fondation pour le bien.",
+"analysis": [
+"a fondé",
+"l’homme",
+"une fondation",
+"pour le bien"
+]
+},
+{
+"word_id": 1228,
+"index": 0,
+"translation": "L’autorité gère les affaires du pays.",
+"analysis": [
+"l’autorité",
+"gère",
+"les affaires",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1228,
+"index": 1,
+"translation": "L’établissement d’enseignement est près du marché.",
+"analysis": [
+"l’établissement",
+"de l’enseignement",
+"proche",
+"de",
+"le marché"
+]
+},
+{
+"word_id": 1228,
+"index": 2,
+"translation": "La commission s’est réunie dans la salle.",
+"analysis": [
+"s’est réunie",
+"la commission",
+"dans",
+"la salle"
+]
+},
+{
+"word_id": 1229,
+"index": 0,
+"translation": "L’ambassade est près du palais du roi.",
+"analysis": [
+"l’ambassade",
+"proche",
+"de",
+"le palais",
+"du roi"
+]
+},
+{
+"word_id": 1229,
+"index": 1,
+"translation": "L’ambassade de notre pays est nouvelle dans la ville.",
+"analysis": [
+"l’ambassade",
+"de notre pays",
+"nouvelle",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1229,
+"index": 2,
+"translation": "L’ambassadeur a visité l’ambassade le matin.",
+"analysis": [
+"a visité",
+"l’ambassadeur",
+"l’ambassade",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1230,
+"index": 0,
+"translation": "L’association travaille pour les pauvres.",
+"analysis": [
+"l’association",
+"travaille",
+"pour les pauvres"
+]
+},
+{
+"word_id": 1230,
+"index": 1,
+"translation": "L’association de quartier est active.",
+"analysis": [
+"l’association",
+"du quartier",
+"active"
+]
+},
+{
+"word_id": 1230,
+"index": 2,
+"translation": "L’homme a rejoint l’association caritative.",
+"analysis": [
+"a rejoint",
+"l’homme",
+"à",
+"l’association",
+"caritative"
+]
+},
+{
+"word_id": 1231,
+"index": 0,
+"translation": "Le syndicat prend la défense des ouvriers.",
+"analysis": [
+"le syndicat",
+"prend la défense",
+"des",
+"ouvriers"
+]
+},
+{
+"word_id": 1231,
+"index": 1,
+"translation": "Le syndicat des enseignants est grand.",
+"analysis": [
+"le syndicat",
+"des enseignants",
+"grand"
+]
+},
+{
+"word_id": 1231,
+"index": 2,
+"translation": "L’ouvrier a adhéré au syndicat.",
+"analysis": [
+"a adhéré",
+"l’ouvrier",
+"à",
+"le syndicat"
+]
+},
+{
+"word_id": 1232,
+"index": 0,
+"translation": "Le parti gagne les élections.",
+"analysis": [
+"le parti",
+"gagne",
+"dans",
+"les élections"
+]
+},
+{
+"word_id": 1232,
+"index": 1,
+"translation": "Le parti ouvrier est ancien dans le pays.",
+"analysis": [
+"le parti",
+"des ouvriers",
+"ancien",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1232,
+"index": 2,
+"translation": "Les gens ont voté pour le nouveau parti.",
+"analysis": [
+"ont élu",
+"les gens",
+"le parti",
+"nouveau"
+]
+},
+{
+"word_id": 1233,
+"index": 0,
+"translation": "Les élections sont proches dans le pays.",
+"analysis": [
+"les élections",
+"proches",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1233,
+"index": 1,
+"translation": "Les élections législatives sont importantes.",
+"analysis": [
+"les élections",
+"du parlement",
+"importantes"
+]
+},
+{
+"word_id": 1233,
+"index": 2,
+"translation": "Les élections ont eu lieu au printemps.",
+"analysis": [
+"ont suivi",
+"les élections",
+"dans",
+"le printemps"
+]
+},
+{
+"word_id": 1234,
+"index": 0,
+"translation": "Le vote est clair pendant la réunion.",
+"analysis": [
+"le vote",
+"clair",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1234,
+"index": 1,
+"translation": "Le vote du peuple est important en démocratie.",
+"analysis": [
+"le vote",
+"du peuple",
+"important",
+"dans",
+"la démocratie"
+]
+},
+{
+"word_id": 1234,
+"index": 2,
+"translation": "Le vote s’est terminé le soir.",
+"analysis": [
+"s’est terminé",
+"le vote",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1235,
+"index": 0,
+"translation": "Le candidat est bon aux élections.",
+"analysis": [
+"le candidat",
+"bon",
+"dans",
+"les élections"
+]
+},
+{
+"word_id": 1235,
+"index": 1,
+"translation": "Le candidat du parti est connu.",
+"analysis": [
+"le candidat",
+"du parti",
+"connu"
+]
+},
+{
+"word_id": 1235,
+"index": 2,
+"translation": "On a présenté le candidat pendant la réunion.",
+"analysis": [
+"ont présenté",
+"le candidat",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1236,
+"index": 0,
+"translation": "La politique gère les affaires du pays.",
+"analysis": [
+"la politique",
+"gère",
+"les affaires",
+"du pays"
+]
+},
+{
+"word_id": 1236,
+"index": 1,
+"translation": "La politique du gouvernement est claire.",
+"analysis": [
+"la politique",
+"du gouvernement",
+"claire"
+]
+},
+{
+"word_id": 1236,
+"index": 2,
+"translation": "Le débat sur la politique a lieu au parlement.",
+"analysis": [
+"le débat",
+"de la politique",
+"dans",
+"le parlement"
+]
+},
+{
+"word_id": 1237,
+"index": 0,
+"translation": "L’affaire est compliquée devant le tribunal.",
+"analysis": [
+"l’affaire",
+"compliquée",
+"devant",
+"le tribunal"
+]
+},
+{
+"word_id": 1237,
+"index": 1,
+"translation": "La cause de l’ouvrier est claire.",
+"analysis": [
+"la cause",
+"de l’ouvrier",
+"claire"
+]
+},
+{
+"word_id": 1237,
+"index": 2,
+"translation": "Le juge a examiné l’affaire avec précision.",
+"analysis": [
+"a examiné",
+"le juge",
+"l’affaire",
+"avec précision"
+]
+},
+{
+"word_id": 1238,
+"index": 0,
+"translation": "Le gouvernorat est grand à l’est.",
+"analysis": [
+"le gouvernorat",
+"grand",
+"dans",
+"l’est"
+]
+},
+{
+"word_id": 1238,
+"index": 1,
+"translation": "Le gouvernorat du Caire est célèbre.",
+"analysis": [
+"le gouvernorat",
+"du Caire",
+"célèbre"
+]
+},
+{
+"word_id": 1238,
+"index": 2,
+"translation": "Nous avons visité le gouvernorat en été.",
+"analysis": [
+"nous avons visité",
+"le gouvernorat",
+"dans",
+"l’été"
+]
+},
+{
+"word_id": 1239,
+"index": 0,
+"translation": "Le voisinage est bon entre les deux familles.",
+"analysis": [
+"le voisinage",
+"bon",
+"entre",
+"les deux familles"
+]
+},
+{
+"word_id": 1239,
+"index": 1,
+"translation": "Le voisinage de la maison est calme.",
+"analysis": [
+"le voisinage",
+"de la maison",
+"calme"
+]
+},
+{
+"word_id": 1239,
+"index": 2,
+"translation": "Nous entretenons le voisinage avec nos voisins.",
+"analysis": [
+"nous entretenons",
+"le voisinage",
+"avec",
+"les voisins"
+]
+},
+{
+"word_id": 1240,
+"index": 0,
+"translation": "Le quartier est ancien dans la ville.",
+"analysis": [
+"le quartier",
+"ancien",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1240,
+"index": 1,
+"translation": "Le quartier du marché est connu.",
+"analysis": [
+"le quartier",
+"du marché",
+"connu"
+]
+},
+{
+"word_id": 1240,
+"index": 2,
+"translation": "Nous habitons dans un beau quartier.",
+"analysis": [
+"nous habitons",
+"dans",
+"un quartier",
+"beau"
+]
+},
+{
+"word_id": 1241,
+"index": 0,
+"translation": "La période est courte dans l’année.",
+"analysis": [
+"la période",
+"courte",
+"dans",
+"l’année"
+]
+},
+{
+"word_id": 1241,
+"index": 1,
+"translation": "La période d’attente est longue.",
+"analysis": [
+"la période",
+"de l’attente",
+"longue"
+]
+},
+{
+"word_id": 1241,
+"index": 2,
+"translation": "Nous avons passé un beau moment à la montagne.",
+"analysis": [
+"nous avons passé",
+"une période",
+"belle",
+"dans",
+"la montagne"
+]
+},
+{
+"word_id": 1242,
+"index": 0,
+"translation": "La durée est suffisante pour terminer le travail.",
+"analysis": [
+"la durée",
+"suffisante",
+"pour terminer",
+"le travail"
+]
+},
+{
+"word_id": 1242,
+"index": 1,
+"translation": "La durée du voyage est de trois jours.",
+"analysis": [
+"la durée",
+"du voyage",
+"trois",
+"jours"
+]
+},
+{
+"word_id": 1242,
+"index": 2,
+"translation": "Nous avons fixé la durée dans le contrat.",
+"analysis": [
+"nous avons fixé",
+"la durée",
+"dans",
+"le contrat"
+]
+},
+{
+"word_id": 1243,
+"index": 0,
+"translation": "La confirmation est fournie dans cette affaire.",
+"analysis": [
+"la confirmation",
+"apportée",
+"dans",
+"la question"
+]
+},
+{
+"word_id": 1243,
+"index": 1,
+"translation": "La confirmation de ses paroles, ce sont ses actes.",
+"analysis": [
+"la confirmation",
+"de ses paroles",
+"ses actes"
+]
+},
+{
+"word_id": 1243,
+"index": 2,
+"translation": "Nous avons cité la confirmation dans la recherche.",
+"analysis": [
+"nous avons cité",
+"la confirmation",
+"dans",
+"la recherche"
+]
+},
+{
+"word_id": 1244,
+"index": 0,
+"translation": "Le rôle est important dans la pièce de théâtre.",
+"analysis": [
+"le rôle",
+"important",
+"dans",
+"la pièce"
+]
+},
+{
+"word_id": 1244,
+"index": 1,
+"translation": "Le rôle de l’employé est clair dans l’entreprise.",
+"analysis": [
+"le rôle",
+"de l’employé",
+"clair",
+"dans",
+"l’entreprise"
+]
+},
+{
+"word_id": 1244,
+"index": 2,
+"translation": "L’acteur a joué un grand rôle.",
+"analysis": [
+"a joué",
+"l’acteur",
+"un rôle",
+"grand"
+]
+},
+{
+"word_id": 1245,
+"index": 0,
+"translation": "La responsabilité est grande pour le directeur.",
+"analysis": [
+"la responsabilité",
+"grande",
+"sur",
+"le directeur"
+]
+},
+{
+"word_id": 1245,
+"index": 1,
+"translation": "La responsabilité des parents réside dans l’éducation.",
+"analysis": [
+"la responsabilité",
+"des parents",
+"dans",
+"l’éducation"
+]
+},
+{
+"word_id": 1245,
+"index": 2,
+"translation": "L’homme a assumé la responsabilité avec courage.",
+"analysis": [
+"a assumé",
+"l’homme",
+"la responsabilité",
+"avec courage"
+]
+},
+{
+"word_id": 1246,
+"index": 0,
+"translation": "La possibilité d’apprendre existe.",
+"analysis": [
+"la possibilité",
+"existante",
+"pour l’apprentissage"
+]
+},
+{
+"word_id": 1246,
+"index": 1,
+"translation": "La possibilité de voyager est proche.",
+"analysis": [
+"la possibilité",
+"du voyage",
+"proche"
+]
+},
+{
+"word_id": 1246,
+"index": 2,
+"translation": "Il a mentionné la possibilité dans le discours.",
+"analysis": [
+"a mentionné",
+"la possibilité",
+"dans",
+"le discours"
+]
+},
+{
+"word_id": 1247,
+"index": 0,
+"translation": "La capacité est grande dans le travail.",
+"analysis": [
+"la capacité",
+"grande",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1247,
+"index": 1,
+"translation": "La capacité de l’armée est forte.",
+"analysis": [
+"la capacité",
+"de l’armée",
+"forte"
+]
+},
+{
+"word_id": 1247,
+"index": 2,
+"translation": "La capacité a augmenté après l’entraînement.",
+"analysis": [
+"a augmenté",
+"la capacité",
+"après",
+"l’entraînement"
+]
+},
+{
+"word_id": 1248,
+"index": 0,
+"translation": "L’aptitude est large dans l’institution.",
+"analysis": [
+"l’aptitude",
+"vaste",
+"dans",
+"l’institution"
+]
+},
+{
+"word_id": 1248,
+"index": 1,
+"translation": "La capacité de l’ouvrier est connue.",
+"analysis": [
+"la capacité",
+"de l’ouvrier",
+"connue"
+]
+},
+{
+"word_id": 1248,
+"index": 2,
+"translation": "L’aptitude s’est montrée à l’examen.",
+"analysis": [
+"s’est montrée",
+"l’aptitude",
+"dans",
+"l’examen"
+]
+},
+{
+"word_id": 1249,
+"index": 0,
+"translation": "Les talents sont nombreux chez l’enfant.",
+"analysis": [
+"les talents",
+"nombreux",
+"chez",
+"l’enfant"
+]
+},
+{
+"word_id": 1249,
+"index": 1,
+"translation": "Les talents de l’artiste sont évidents.",
+"analysis": [
+"les talents",
+"de l’artiste",
+"évidents"
+]
+},
+{
+"word_id": 1249,
+"index": 2,
+"translation": "Nous avons développé les talents par l’entraînement.",
+"analysis": [
+"nous avons développé",
+"les talents",
+"par l’entraînement"
+]
+},
+{
+"word_id": 1250,
+"index": 0,
+"translation": "Le talent est rare parmi les gens.",
+"analysis": [
+"le talent",
+"rare",
+"chez",
+"les gens"
+]
+},
+{
+"word_id": 1250,
+"index": 1,
+"translation": "Le talent de lecture est évident chez lui.",
+"analysis": [
+"le talent",
+"de la lecture",
+"évident",
+"chez lui"
+]
+},
+{
+"word_id": 1250,
+"index": 2,
+"translation": "Le professeur a découvert le talent chez l’enfant.",
+"analysis": [
+"a découvert",
+"le professeur",
+"le talent",
+"chez",
+"l’enfant"
+]
 }
 ]
