@@ -1,0 +1,893 @@
+{
+ "words": {
+  "1976": [
+   "juste"
+  ],
+  "1977": [
+   "audacieux"
+  ],
+  "1978": [
+   "patient"
+  ],
+  "1979": [
+   "reconnaissant"
+  ],
+  "1980": [
+   "fertile"
+  ],
+  "1981": [
+   "content de peu"
+  ],
+  "1982": [
+   "difficile"
+  ],
+  "1983": [
+   "enthousiaste"
+  ],
+  "1984": [
+   "modeste"
+  ],
+  "1985": [
+   "envieux"
+  ],
+  "1986": [
+   "paresseux"
+  ],
+  "1987": [
+   "radieux"
+  ],
+  "1988": [
+   "spirituel / gracieux"
+  ],
+  "1989": [
+   "accueillant / spacieux"
+  ],
+  "1990": [
+   "clairvoyant"
+  ],
+  "1991": [
+   "hospitalier"
+  ],
+  "1992": [
+   "devant"
+  ],
+  "1993": [
+   "tôt"
+  ],
+  "1994": [
+   "publiquement"
+  ],
+  "1995": [
+   "en secret"
+  ],
+  "1996": [
+   "là-bas"
+  ],
+  "1997": [
+   "peut-être"
+  ],
+  "1998": [
+   "bientôt"
+  ],
+  "1999": [
+   "pendant"
+  ],
+  "2000": [
+   "malgré"
+  ]
+ },
+ "sentences": {
+  "1976": [
+   [
+    "Le juge est juste dans son jugement entre les gens.",
+    [
+     "juste",
+     "le juge",
+     "dans",
+     "le jugement",
+     "entre",
+     "les gens"
+    ]
+   ],
+   [
+    "L’administration est juste dans la répartition des ressources.",
+    [
+     "juste",
+     "l’administration",
+     "dans",
+     "la répartition",
+     "des ressources"
+    ]
+   ],
+   [
+    "Le souverain est juste dans ses décisions quotidiennes.",
+    [
+     "juste",
+     "le souverain",
+     "dans",
+     "ses décisions",
+     "quotidiennes"
+    ]
+   ]
+  ],
+  "1977": [
+   [
+    "Le soldat est audacieux dans la bataille.",
+    [
+     "audacieux",
+     "le soldat",
+     "dans",
+     "la bataille"
+    ]
+   ],
+   [
+    "La femme est audacieuse quand elle réclame son droit.",
+    [
+     "audacieuse",
+     "la femme",
+     "dans",
+     "la revendication",
+     "du droit"
+    ]
+   ],
+   [
+    "Le chercheur est audacieux dans sa nouvelle découverte.",
+    [
+     "audacieux",
+     "le chercheur",
+     "dans",
+     "la découverte",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "1978": [
+   [
+    "L’ouvrier est patient face aux difficultés.",
+    [
+     "patient",
+     "l’ouvrier",
+     "devant",
+     "les",
+     "difficultés"
+    ]
+   ],
+   [
+    "La mère est patiente dans l’éducation des enfants.",
+    [
+     "patiente",
+     "la mère",
+     "dans",
+     "l’éducation",
+     "des enfants"
+    ]
+   ],
+   [
+    "Le vieil homme est patient longtemps dans la prière.",
+    [
+     "patient",
+     "le vieil homme",
+     "dans",
+     "la prière",
+     "longtemps"
+    ]
+   ]
+  ],
+  "1979": [
+   [
+    "L’homme est reconnaissant pour la petite aide.",
+    [
+     "reconnaissant",
+     "l’homme",
+     "pour l’aide",
+     "petite"
+    ]
+   ],
+   [
+    "La famille est reconnaissante pour les bons voisins.",
+    [
+     "reconnaissante",
+     "la famille",
+     "pour les voisins",
+     "bons"
+    ]
+   ],
+   [
+    "L’employé est reconnaissant pour l’occasion d’apprendre.",
+    [
+     "reconnaissant",
+     "l’employé",
+     "pour l’occasion",
+     "de l’apprentissage"
+    ]
+   ]
+  ],
+  "1980": [
+   [
+    "Le champ est fertile en saison.",
+    [
+     "fertile",
+     "le champ",
+     "dans",
+     "la saison"
+    ]
+   ],
+   [
+    "La terre est fertile dans la vallée fertile.",
+    [
+     "fertile",
+     "la terre",
+     "dans",
+     "la vallée",
+     "fertile"
+    ]
+   ],
+   [
+    "Le climat est propice à la culture au printemps.",
+    [
+     "propice",
+     "le climat",
+     "au",
+     "printemps",
+     "pour la culture"
+    ]
+   ]
+  ],
+  "1981": [
+   [
+    "Le pauvre se contente du peu de ses moyens de subsistance.",
+    [
+     "content de peu",
+     "le pauvre",
+     "de peu",
+     "de",
+     "la subsistance"
+    ]
+   ],
+   [
+    "La femme se contente de ce qu’elle a comme argent.",
+    [
+     "contente de peu",
+     "la femme",
+     "de ce",
+     "qu’elle a",
+     "comme",
+     "argent"
+    ]
+   ],
+   [
+    "Le vieil homme se contente de la vie simple.",
+    [
+     "content de peu",
+     "le vieil homme",
+     "de la vie",
+     "simple"
+    ]
+   ]
+  ],
+  "1982": [
+   [
+    "Le chemin est difficile dans les hautes montagnes.",
+    [
+     "difficile",
+     "le chemin",
+     "dans",
+     "les montagnes",
+     "hautes"
+    ]
+   ],
+   [
+    "La tâche est difficile pour les ouvriers de l’usine.",
+    [
+     "difficile",
+     "la tâche",
+     "pour",
+     "les ouvriers",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Atteindre le village est difficile en hiver.",
+    [
+     "difficile",
+     "l’arrivée",
+     "à",
+     "le village",
+     "en",
+     "hiver"
+    ]
+   ]
+  ],
+  "1983": [
+   [
+    "Le jeune homme est enthousiaste pour le sport au club.",
+    [
+     "enthousiaste",
+     "le jeune homme",
+     "pour le sport",
+     "dans",
+     "le club"
+    ]
+   ],
+   [
+    "Les ouvriers sont enthousiastes pour le nouveau projet.",
+    [
+     "enthousiastes",
+     "les ouvriers",
+     "pour le projet",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le groupe est enthousiaste pour l’idée innovante.",
+    [
+     "enthousiaste",
+     "le groupe",
+     "pour l’idée",
+     "innovante"
+    ]
+   ]
+  ],
+  "1984": [
+   [
+    "Le savant est modeste malgré son vaste savoir.",
+    [
+     "modeste",
+     "le savant",
+     "malgré",
+     "son savoir",
+     "vaste"
+    ]
+   ],
+   [
+    "La femme est modeste dans sa tenue et dans sa parole.",
+    [
+     "modeste",
+     "la femme",
+     "dans",
+     "sa tenue",
+     "et sa parole"
+    ]
+   ],
+   [
+    "Le directeur est modeste avec les ouvriers de l’usine.",
+    [
+     "modeste",
+     "le directeur",
+     "avec",
+     "les ouvriers",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "1985": [
+   [
+    "Le voisin est envieux de son voisin qui a réussi.",
+    [
+     "envieux",
+     "le voisin",
+     "de",
+     "son voisin",
+     "réussi"
+    ]
+   ],
+   [
+    "La sœur est envieuse de la chance de sa sœur.",
+    [
+     "envieuse",
+     "la sœur",
+     "de",
+     "la chance",
+     "de sa sœur"
+    ]
+   ],
+   [
+    "L’ouvrier est envieux de la promotion de son ami.",
+    [
+     "envieux",
+     "l’ouvrier",
+     "de",
+     "la promotion",
+     "de son ami"
+    ]
+   ]
+  ],
+  "1986": [
+   [
+    "L’élève est paresseux pour accomplir ses devoirs.",
+    [
+     "paresseux",
+     "l’élève",
+     "dans",
+     "l’accomplissement",
+     "des devoirs"
+    ]
+   ],
+   [
+    "La servante est paresseuse pour nettoyer la maison.",
+    [
+     "paresseuse",
+     "la servante",
+     "dans",
+     "le nettoyage",
+     "de la maison"
+    ]
+   ],
+   [
+    "L’ouvrier est paresseux à l’atelier chaque jour.",
+    [
+     "paresseux",
+     "l’ouvrier",
+     "dans",
+     "l’atelier",
+     "chaque",
+     "jour"
+    ]
+   ]
+  ],
+  "1987": [
+   [
+    "Le visage est radieux en voyant les amis.",
+    [
+     "radieux",
+     "le visage",
+     "en",
+     "voyant",
+     "les amis"
+    ]
+   ],
+   [
+    "Le jardin est radieux au printemps avec les fleurs.",
+    [
+     "radieux",
+     "le jardin",
+     "au",
+     "printemps",
+     "avec les fleurs"
+    ]
+   ],
+   [
+    "Le jour de la fête est joyeux au sein de la famille.",
+    [
+     "joyeux",
+     "le jour",
+     "à",
+     "la fête",
+     "chez",
+     "la famille"
+    ]
+   ]
+  ],
+  "1988": [
+   [
+    "Le garçon est spirituel dans sa conversation avec les invités.",
+    [
+     "spirituel",
+     "le garçon",
+     "dans",
+     "sa conversation",
+     "avec",
+     "les invités"
+    ]
+   ],
+   [
+    "L’histoire que le grand-père a racontée est charmante.",
+    [
+     "charmante",
+     "l’histoire",
+     "que",
+     "il l’a racontée",
+     "le grand-père"
+    ]
+   ],
+   [
+    "La situation dans la comédie est drôle.",
+    [
+     "drôle",
+     "la situation",
+     "dans",
+     "la pièce",
+     "comique"
+    ]
+   ]
+  ],
+  "1989": [
+   [
+    "L’endroit est accueillant dans le nouveau club.",
+    [
+     "accueillant",
+     "l’endroit",
+     "dans",
+     "le club",
+     "nouveau"
+    ]
+   ],
+   [
+    "La salle est spacieuse avec ses larges sièges.",
+    [
+     "spacieuse",
+     "la salle",
+     "avec les sièges",
+     "larges"
+    ]
+   ],
+   [
+    "L’hôtel est spacieux avec ses nombreuses chambres.",
+    [
+     "spacieux",
+     "l’hôtel",
+     "avec les chambres",
+     "nombreuses"
+    ]
+   ]
+  ],
+  "1990": [
+   [
+    "Le père est attentif aux besoins de ses fils.",
+    [
+     "attentif",
+     "le père",
+     "aux besoins",
+     "de ses fils"
+    ]
+   ],
+   [
+    "La femme est avisée dans les affaires de la famille.",
+    [
+     "avisée",
+     "la femme",
+     "dans les affaires",
+     "de la famille"
+    ]
+   ],
+   [
+    "Le directeur est clairvoyant pour l’avenir de l’entreprise.",
+    [
+     "clairvoyant",
+     "le directeur",
+     "pour l’avenir",
+     "de l’entreprise"
+    ]
+   ]
+  ],
+  "1991": [
+   [
+    "L’homme est hospitalier, il accueille les invités avec joie.",
+    [
+     "hospitalier",
+     "l’homme",
+     "accueille",
+     "les invités",
+     "avec joie"
+    ]
+   ],
+   [
+    "La famille est hospitalière, elle honore les visiteurs dans sa maison.",
+    [
+     "hospitalière",
+     "la famille",
+     "honore",
+     "les visiteurs",
+     "dans",
+     "sa maison"
+    ]
+   ],
+   [
+    "Les gens du village sont hospitaliers envers les étrangers.",
+    [
+     "hospitaliers",
+     "les gens",
+     "du village",
+     "envers les étrangers"
+    ]
+   ]
+  ],
+  "1992": [
+   [
+    "Devant la porte se tenait le garçon, qui attendait.",
+    [
+     "devant",
+     "la porte",
+     "se tenait",
+     "le garçon",
+     "attendait"
+    ]
+   ],
+   [
+    "Devant, dans la rangée, était assis le professeur.",
+    [
+     "devant",
+     "dans la rangée",
+     "était assis",
+     "le professeur"
+    ]
+   ],
+   [
+    "Devant le bureau, on a placé les sièges.",
+    [
+     "devant",
+     "le bureau",
+     "ont été placés",
+     "les sièges"
+    ]
+   ]
+  ],
+  "1993": [
+   [
+    "Tôt, le paysan se réveille pour travailler aux champs.",
+    [
+     "tôt",
+     "se réveille",
+     "le paysan",
+     "pour le travail",
+     "dans",
+     "le champ"
+    ]
+   ],
+   [
+    "Tôt, les élèves vont à l’école.",
+    [
+     "tôt",
+     "vont",
+     "les élèves",
+     "à",
+     "l’école"
+    ]
+   ],
+   [
+    "Tôt, les marchés de la ville ouvrent.",
+    [
+     "tôt",
+     "ouvrent",
+     "les marchés",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "1994": [
+   [
+    "Le président a annoncé publiquement sa décision devant les gens.",
+    [
+     "publiquement",
+     "a annoncé",
+     "le président",
+     "sa décision",
+     "devant",
+     "les gens"
+    ]
+   ],
+   [
+    "Les marchandises ont été exposées publiquement dans la vitrine du magasin.",
+    [
+     "publiquement",
+     "ont été exposées",
+     "les marchandises",
+     "dans",
+     "la vitrine",
+     "du magasin"
+    ]
+   ],
+   [
+    "Les nouvelles ont été publiées publiquement dans le journal.",
+    [
+     "publiquement",
+     "ont été publiées",
+     "les nouvelles",
+     "dans",
+     "le journal"
+    ]
+   ]
+  ],
+  "1995": [
+   [
+    "L’employé a parlé en secret avec son ami pendant le travail.",
+    [
+     "en secret",
+     "a parlé",
+     "l’employé",
+     "avec",
+     "son ami",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "La rencontre entre les deux chefs a eu lieu en secret pendant la nuit.",
+    [
+     "en secret",
+     "a eu lieu",
+     "la rencontre",
+     "entre",
+     "les deux chefs",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le garçon a caché en secret le cadeau sous le lit.",
+    [
+     "en secret",
+     "a caché",
+     "le garçon",
+     "le cadeau",
+     "sous",
+     "le lit"
+    ]
+   ]
+  ],
+  "1996": [
+   [
+    "Là-bas se trouve une belle maison au bout de la rue.",
+    [
+     "là-bas",
+     "une maison",
+     "belle",
+     "à",
+     "le bout",
+     "de la rue"
+    ]
+   ],
+   [
+    "Là-bas, les amis se sont retrouvés après longtemps.",
+    [
+     "là-bas",
+     "se sont retrouvés",
+     "les amis",
+     "après",
+     "un temps",
+     "long"
+    ]
+   ],
+   [
+    "Là-bas se trouve le grand magasin près de la place.",
+    [
+     "là-bas",
+     "se trouve",
+     "le magasin",
+     "grand",
+     "près de",
+     "la place"
+    ]
+   ]
+  ],
+  "1997": [
+   [
+    "Peut-être que la pluie viendra ce soir.",
+    [
+     "peut-être",
+     "viendra",
+     "la pluie",
+     "dans",
+     "le soir",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Peut-être que le projet réussira après beaucoup d’efforts.",
+    [
+     "peut-être",
+     "réussira",
+     "le projet",
+     "après",
+     "la fatigue",
+     "grande"
+    ]
+   ],
+   [
+    "Peut-être que la famille partira en voyage le mois prochain.",
+    [
+     "peut-être",
+     "voyagera",
+     "la famille",
+     "dans",
+     "le mois",
+     "prochain"
+    ]
+   ]
+  ],
+  "1998": [
+   [
+    "Bientôt le directeur a donné la réponse à la question.",
+    [
+     "bientôt",
+     "a donné",
+     "le directeur",
+     "la réponse",
+     "à",
+     "la question"
+    ]
+   ],
+   [
+    "Bientôt la route sera réparée au centre-ville.",
+    [
+     "bientôt",
+     "sera réparée",
+     "la route",
+     "dans",
+     "le centre",
+     "de la ville"
+    ]
+   ],
+   [
+    "Bientôt le voyageur rentrera chez lui.",
+    [
+     "bientôt",
+     "rentre",
+     "le voyageur",
+     "dans",
+     "sa maison"
+    ]
+   ]
+  ],
+  "1999": [
+   [
+    "Pendant le travail, l’employé était assis dans son bureau.",
+    [
+     "pendant",
+     "le travail",
+     "était assis",
+     "l’employé",
+     "dans",
+     "son bureau"
+    ]
+   ],
+   [
+    "Pendant la conversation, tous ont compris l’idée.",
+    [
+     "pendant",
+     "la conversation",
+     "ont compris",
+     "tous",
+     "l’idée"
+    ]
+   ],
+   [
+    "Pendant le voyage, les touristes ont photographié les paysages.",
+    [
+     "pendant",
+     "le voyage",
+     "ont photographié",
+     "les touristes",
+     "les paysages"
+    ]
+   ]
+  ],
+  "2000": [
+   [
+    "Malgré la pluie, le garçon est allé à l’école.",
+    [
+     "malgré",
+     "la pluie",
+     "est allé",
+     "le garçon",
+     "à",
+     "l’école"
+    ]
+   ],
+   [
+    "Malgré la fatigue, l’ouvrier a terminé le travail.",
+    [
+     "malgré",
+     "la fatigue",
+     "a terminé",
+     "l’ouvrier",
+     "le travail"
+    ]
+   ],
+   [
+    "Malgré les difficultés, le voyageur est arrivé à la maison.",
+    [
+     "malgré",
+     "les difficultés",
+     "est arrivé",
+     "le voyageur",
+     "à",
+     "la maison"
+    ]
+   ]
+  ]
+ }
+}
