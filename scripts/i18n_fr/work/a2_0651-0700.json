@@ -1,0 +1,1503 @@
+{
+ "words": {
+  "651": [
+   "le lieu / l’endroit"
+  ],
+  "652": [
+   "le sujet / le thème"
+  ],
+  "653": [
+   "le restaurant"
+  ],
+  "654": [
+   "le café"
+  ],
+  "655": [
+   "l’oreiller"
+  ],
+  "656": [
+   "la chaussure"
+  ],
+  "657": [
+   "la barbe"
+  ],
+  "658": [
+   "la cuisse"
+  ],
+  "659": [
+   "la côte"
+  ],
+  "660": [
+   "le chien"
+  ],
+  "661": [
+   "le chat"
+  ],
+  "662": [
+   "le corbeau"
+  ],
+  "663": [
+   "le coq"
+  ],
+  "664": [
+   "le lièvre / le lapin"
+  ],
+  "665": [
+   "le renard"
+  ],
+  "666": [
+   "l’abeille"
+  ],
+  "667": [
+   "le singe"
+  ],
+  "668": [
+   "la gazelle"
+  ],
+  "669": [
+   "le moineau"
+  ],
+  "670": [
+   "la plage"
+  ],
+  "671": [
+   "la côte (littoral)"
+  ],
+  "672": [
+   "le golfe"
+  ],
+  "673": [
+   "l’océan"
+  ],
+  "674": [
+   "le brouillard"
+  ],
+  "675": [
+   "la tempête"
+  ],
+  "676": [
+   "la brise"
+  ],
+  "677": [
+   "le toit / la surface"
+  ],
+  "678": [
+   "l’air"
+  ],
+  "679": [
+   "le verre (matière)"
+  ],
+  "680": [
+   "le fer"
+  ],
+  "681": [
+   "le bois"
+  ],
+  "682": [
+   "la chaîne"
+  ],
+  "683": [
+   "le rempart / le mur d’enceinte"
+  ],
+  "684": [
+   "le cadenas / la serrure"
+  ],
+  "685": [
+   "la classe / le rang"
+  ],
+  "686": [
+   "l’élève"
+  ],
+  "687": [
+   "l’examen"
+  ],
+  "688": [
+   "le résultat"
+  ],
+  "689": [
+   "la matière"
+  ],
+  "690": [
+   "l’image / la photo"
+  ],
+  "691": [
+   "l’arrêt / le parking"
+  ],
+  "692": [
+   "la tour"
+  ],
+  "693": [
+   "la gare / la station"
+  ],
+  "694": [
+   "la place (de ville)"
+  ],
+  "695": [
+   "le courage"
+  ],
+  "696": [
+   "la liberté"
+  ],
+  "697": [
+   "le crime"
+  ],
+  "698": [
+   "la vérité / le fait"
+  ],
+  "699": [
+   "le métier / l’artisanat"
+  ],
+  "700": [
+   "bon / beau"
+  ]
+ },
+ "sentences": {
+  "651": [
+   [
+    "L’endroit est beau.",
+    [
+     "l’endroit",
+     "beau"
+    ]
+   ],
+   [
+    "Voici le lieu de la réunion.",
+    [
+     "voici",
+     "le lieu",
+     "de la réunion"
+    ]
+   ],
+   [
+    "Nous avons cherché un endroit calme.",
+    [
+     "nous avons cherché",
+     "un",
+     "endroit",
+     "calme"
+    ]
+   ]
+  ],
+  "652": [
+   [
+    "Le sujet est important.",
+    [
+     "le sujet",
+     "important"
+    ]
+   ],
+   [
+    "Nous avons parlé du sujet.",
+    [
+     "nous avons parlé",
+     "de",
+     "le sujet"
+    ]
+   ],
+   [
+    "L’élève a choisi un nouveau sujet.",
+    [
+     "a choisi",
+     "l’élève",
+     "un sujet",
+     "nouveau"
+    ]
+   ]
+  ],
+  "653": [
+   [
+    "Le restaurant est près de la maison.",
+    [
+     "le restaurant",
+     "proche",
+     "de",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous avons mangé dans le nouveau restaurant.",
+    [
+     "nous avons mangé",
+     "dans",
+     "le restaurant",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le restaurant est plein de monde.",
+    [
+     "le restaurant",
+     "plein",
+     "de gens"
+    ]
+   ]
+  ],
+  "654": [
+   [
+    "Le café est chaud.",
+    [
+     "le café",
+     "chaud"
+    ]
+   ],
+   [
+    "L’homme a bu du café le matin.",
+    [
+     "a bu",
+     "l’homme",
+     "du café",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Le café nous aide à rester éveillés.",
+    [
+     "le café",
+     "nous aide",
+     "à",
+     "rester éveillés"
+    ]
+   ]
+  ],
+  "655": [
+   [
+    "L’oreiller est doux.",
+    [
+     "l’oreiller",
+     "doux"
+    ]
+   ],
+   [
+    "L’homme a posé la tête sur l’oreiller.",
+    [
+     "a posé",
+     "l’homme",
+     "sa tête",
+     "sur",
+     "l’oreiller"
+    ]
+   ],
+   [
+    "L’oreiller est dans le lit.",
+    [
+     "l’oreiller",
+     "dans",
+     "le lit"
+    ]
+   ]
+  ],
+  "656": [
+   [
+    "La chaussure est neuve.",
+    [
+     "la chaussure",
+     "neuve"
+    ]
+   ],
+   [
+    "L’homme porte des chaussures en hiver.",
+    [
+     "porte",
+     "l’homme",
+     "des chaussures",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "La chaussure est en cuir.",
+    [
+     "la chaussure",
+     "en",
+     "cuir"
+    ]
+   ]
+  ],
+  "657": [
+   [
+    "La barbe de l’homme est longue.",
+    [
+     "la barbe",
+     "de l’homme",
+     "longue"
+    ]
+   ],
+   [
+    "L’homme a rasé sa barbe.",
+    [
+     "a rasé",
+     "l’homme",
+     "sa barbe"
+    ]
+   ],
+   [
+    "La barbe du grand-père est blanche.",
+    [
+     "la barbe",
+     "du grand-père",
+     "blanche"
+    ]
+   ]
+  ],
+  "658": [
+   [
+    "Sa cuisse est forte.",
+    [
+     "sa cuisse",
+     "forte"
+    ]
+   ],
+   [
+    "Il a senti une douleur à la cuisse.",
+    [
+     "il a senti",
+     "une douleur",
+     "dans",
+     "la cuisse"
+    ]
+   ],
+   [
+    "La cuisse est une partie de la jambe.",
+    [
+     "la cuisse",
+     "une partie",
+     "de",
+     "la jambe"
+    ]
+   ]
+  ],
+  "659": [
+   [
+    "Les côtes protègent le cœur.",
+    [
+     "les côtes",
+     "protègent",
+     "le cœur"
+    ]
+   ],
+   [
+    "Il a senti une douleur à la côte.",
+    [
+     "il a senti",
+     "une douleur",
+     "dans",
+     "sa côte"
+    ]
+   ],
+   [
+    "Dans le corps humain, il y a des côtes.",
+    [
+     "dans",
+     "le corps",
+     "de l’être humain",
+     "des côtes"
+    ]
+   ]
+  ],
+  "660": [
+   [
+    "Le chien est fidèle.",
+    [
+     "le chien",
+     "fidèle"
+    ]
+   ],
+   [
+    "Le chien garde la maison.",
+    [
+     "garde",
+     "le chien",
+     "la maison"
+    ]
+   ],
+   [
+    "Le chien est dans le jardin.",
+    [
+     "le chien",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "661": [
+   [
+    "Le chat est propre.",
+    [
+     "le chat",
+     "propre"
+    ]
+   ],
+   [
+    "Le chat attrape la souris.",
+    [
+     "attrape",
+     "le chat",
+     "la souris"
+    ]
+   ],
+   [
+    "Le chat dort dans la maison.",
+    [
+     "le chat",
+     "dort",
+     "dans",
+     "la maison"
+    ]
+   ]
+  ],
+  "662": [
+   [
+    "Le corbeau est noir.",
+    [
+     "le corbeau",
+     "noir"
+    ]
+   ],
+   [
+    "Le corbeau vole dans le ciel.",
+    [
+     "vole",
+     "le corbeau",
+     "dans",
+     "le ciel"
+    ]
+   ],
+   [
+    "La voix du corbeau est forte.",
+    [
+     "la voix",
+     "du corbeau",
+     "forte"
+    ]
+   ]
+  ],
+  "663": [
+   [
+    "Le coq chante le matin.",
+    [
+     "le coq",
+     "chante",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Le coq est dans la cour.",
+    [
+     "le coq",
+     "dans",
+     "la cour"
+    ]
+   ],
+   [
+    "Nous avons vu un coq à la ferme.",
+    [
+     "nous avons vu",
+     "un coq",
+     "dans",
+     "la ferme"
+    ]
+   ]
+  ],
+  "664": [
+   [
+    "Le lièvre est rapide.",
+    [
+     "le lièvre",
+     "rapide"
+    ]
+   ],
+   [
+    "Le lièvre mange des carottes.",
+    [
+     "mange",
+     "le lièvre",
+     "les carottes"
+    ]
+   ],
+   [
+    "Nous avons vu un lièvre dans le champ.",
+    [
+     "nous avons vu",
+     "un lièvre",
+     "dans",
+     "le champ"
+    ]
+   ]
+  ],
+  "665": [
+   [
+    "Le renard est un animal intelligent.",
+    [
+     "le renard",
+     "un animal",
+     "intelligent"
+    ]
+   ],
+   [
+    "Le renard vit dans la forêt.",
+    [
+     "vit",
+     "le renard",
+     "dans",
+     "la forêt"
+    ]
+   ],
+   [
+    "Le renard est rusé.",
+    [
+     "le renard",
+     "rusé"
+    ]
+   ]
+  ],
+  "666": [
+   [
+    "L’abeille fait du miel.",
+    [
+     "l’abeille",
+     "fait",
+     "le miel"
+    ]
+   ],
+   [
+    "L’abeille vole entre les fleurs.",
+    [
+     "l’abeille",
+     "vole",
+     "entre",
+     "les fleurs"
+    ]
+   ],
+   [
+    "L’abeille a piqué le garçon.",
+    [
+     "a piqué",
+     "l’abeille",
+     "le garçon"
+    ]
+   ]
+  ],
+  "667": [
+   [
+    "Le singe saute d’arbre en arbre.",
+    [
+     "le singe",
+     "saute",
+     "de",
+     "un arbre",
+     "à",
+     "un arbre"
+    ]
+   ],
+   [
+    "Le singe mange des bananes.",
+    [
+     "le singe",
+     "mange",
+     "les bananes"
+    ]
+   ],
+   [
+    "Nous avons vu un singe au zoo.",
+    [
+     "nous avons vu",
+     "un singe",
+     "dans",
+     "le jardin",
+     "des animaux (zoo)"
+    ]
+   ]
+  ],
+  "668": [
+   [
+    "La gazelle est rapide et belle.",
+    [
+     "la gazelle",
+     "rapide",
+     "et belle"
+    ]
+   ],
+   [
+    "La gazelle vit dans le désert.",
+    [
+     "vit",
+     "la gazelle",
+     "dans",
+     "le désert"
+    ]
+   ],
+   [
+    "La gazelle est l’un des animaux délicats.",
+    [
+     "la gazelle",
+     "l’un",
+     "des animaux",
+     "délicats"
+    ]
+   ]
+  ],
+  "669": [
+   [
+    "Le moineau est petit.",
+    [
+     "le moineau",
+     "petit"
+    ]
+   ],
+   [
+    "Le moineau chante le matin.",
+    [
+     "chante",
+     "le moineau",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Le moineau a construit un nid dans l’arbre.",
+    [
+     "a construit",
+     "le moineau",
+     "un nid",
+     "dans",
+     "l’arbre"
+    ]
+   ]
+  ],
+  "670": [
+   [
+    "La plage est belle.",
+    [
+     "la plage",
+     "belle"
+    ]
+   ],
+   [
+    "Nous nous asseyons sur la plage en été.",
+    [
+     "nous nous asseyons",
+     "sur",
+     "la plage",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "Le sable de la plage est blanc.",
+    [
+     "le sable",
+     "sur",
+     "la plage",
+     "blanc"
+    ]
+   ]
+  ],
+  "671": [
+   [
+    "Le littoral est proche de la ville.",
+    [
+     "le littoral",
+     "proche",
+     "de",
+     "la ville"
+    ]
+   ],
+   [
+    "Les pêcheurs travaillent sur le littoral.",
+    [
+     "travaillent",
+     "les pêcheurs",
+     "sur",
+     "le littoral"
+    ]
+   ],
+   [
+    "Le littoral est beau le soir.",
+    [
+     "le littoral",
+     "beau",
+     "le",
+     "soir"
+    ]
+   ]
+  ],
+  "672": [
+   [
+    "Le golfe est une vaste étendue d’eau.",
+    [
+     "le golfe",
+     "une eau",
+     "vaste"
+    ]
+   ],
+   [
+    "Les navires mouillent dans le golfe.",
+    [
+     "mouillent",
+     "les navires",
+     "dans",
+     "le golfe"
+    ]
+   ],
+   [
+    "Nous avons regardé le golfe depuis le château.",
+    [
+     "nous avons regardé",
+     "vers",
+     "le golfe",
+     "depuis",
+     "le château"
+    ]
+   ]
+  ],
+  "673": [
+   [
+    "L’océan est grand et profond.",
+    [
+     "l’océan",
+     "grand",
+     "et profond"
+    ]
+   ],
+   [
+    "L’océan entoure la terre.",
+    [
+     "l’océan",
+     "entoure",
+     "la terre"
+    ]
+   ],
+   [
+    "Le navire a traversé l’océan.",
+    [
+     "a traversé",
+     "le navire",
+     "l’océan"
+    ]
+   ]
+  ],
+  "674": [
+   [
+    "Le brouillard est épais le matin.",
+    [
+     "le brouillard",
+     "épais",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Nous avons vu le brouillard au-dessus de la montagne.",
+    [
+     "nous avons vu",
+     "le brouillard",
+     "au-dessus de",
+     "la montagne"
+    ]
+   ],
+   [
+    "Le brouillard cache le chemin.",
+    [
+     "le brouillard",
+     "cache",
+     "le chemin"
+    ]
+   ]
+  ],
+  "675": [
+   [
+    "La tempête est violente.",
+    [
+     "la tempête",
+     "violente"
+    ]
+   ],
+   [
+    "La tempête s’est levée la nuit.",
+    [
+     "s’est levée",
+     "la tempête",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La tempête a brisé les arbres.",
+    [
+     "la tempête",
+     "a brisé",
+     "les arbres"
+    ]
+   ]
+  ],
+  "676": [
+   [
+    "La brise est agréable.",
+    [
+     "la brise",
+     "agréable"
+    ]
+   ],
+   [
+    "La brise souffle de la mer.",
+    [
+     "souffle",
+     "la brise",
+     "de",
+     "la mer"
+    ]
+   ],
+   [
+    "La brise fraîche rafraîchit le corps.",
+    [
+     "la brise",
+     "fraîche",
+     "rafraîchit",
+     "le corps"
+    ]
+   ]
+  ],
+  "677": [
+   [
+    "Le toit est au-dessus de la maison.",
+    [
+     "le toit",
+     "au-dessus de",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous nous asseyons sur le toit la nuit.",
+    [
+     "nous nous asseyons",
+     "sur",
+     "le toit",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le toit est plat.",
+    [
+     "le toit",
+     "plat"
+    ]
+   ]
+  ],
+  "678": [
+   [
+    "L’air est pur à la montagne.",
+    [
+     "l’air",
+     "pur",
+     "dans",
+     "la montagne"
+    ]
+   ],
+   [
+    "L’être humain respire l’air.",
+    [
+     "respire",
+     "l’être humain",
+     "l’air"
+    ]
+   ],
+   [
+    "L’air est froid aujourd’hui.",
+    [
+     "l’air",
+     "froid",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "679": [
+   [
+    "Le verre est transparent.",
+    [
+     "le verre",
+     "transparent"
+    ]
+   ],
+   [
+    "Le garçon a brisé la vitre de la fenêtre.",
+    [
+     "a brisé",
+     "le garçon",
+     "le verre",
+     "de la fenêtre"
+    ]
+   ],
+   [
+    "La fenêtre est en verre.",
+    [
+     "la fenêtre",
+     "en",
+     "verre"
+    ]
+   ]
+  ],
+  "680": [
+   [
+    "Le fer est solide.",
+    [
+     "le fer",
+     "solide"
+    ]
+   ],
+   [
+    "Le forgeron fait des portes en fer.",
+    [
+     "fait",
+     "le forgeron",
+     "les portes",
+     "en",
+     "fer"
+    ]
+   ],
+   [
+    "Cet outil est en fer.",
+    [
+     "ce",
+     "outil",
+     "en",
+     "fer"
+    ]
+   ]
+  ],
+  "681": [
+   [
+    "Le bois est léger.",
+    [
+     "le bois",
+     "léger"
+    ]
+   ],
+   [
+    "Le menuisier a fabriqué la chaise en bois.",
+    [
+     "a fabriqué",
+     "le menuisier",
+     "la chaise",
+     "en",
+     "bois"
+    ]
+   ],
+   [
+    "La porte est en bois.",
+    [
+     "la porte",
+     "en",
+     "bois"
+    ]
+   ]
+  ],
+  "682": [
+   [
+    "La chaîne est longue.",
+    [
+     "la chaîne",
+     "longue"
+    ]
+   ],
+   [
+    "L’homme a attaché le chien avec une chaîne.",
+    [
+     "a attaché",
+     "l’homme",
+     "le chien",
+     "avec une chaîne"
+    ]
+   ],
+   [
+    "La chaîne est dans la maison.",
+    [
+     "la chaîne",
+     "dans",
+     "la maison"
+    ]
+   ]
+  ],
+  "683": [
+   [
+    "Le mur est haut.",
+    [
+     "le mur",
+     "haut"
+    ]
+   ],
+   [
+    "Le rempart de la ville est ancien.",
+    [
+     "le rempart",
+     "de la ville",
+     "ancien"
+    ]
+   ],
+   [
+    "Ils ont construit un mur autour du château fort.",
+    [
+     "ils ont construit",
+     "un mur",
+     "autour de",
+     "le château"
+    ]
+   ]
+  ],
+  "684": [
+   [
+    "Le cadenas est neuf.",
+    [
+     "le cadenas",
+     "neuf"
+    ]
+   ],
+   [
+    "L’homme a ouvert le cadenas avec la clé.",
+    [
+     "a ouvert",
+     "l’homme",
+     "le cadenas",
+     "avec la clé"
+    ]
+   ],
+   [
+    "Le cadenas est sur la porte.",
+    [
+     "le cadenas",
+     "sur",
+     "la porte"
+    ]
+   ]
+  ],
+  "685": [
+   [
+    "Le premier rang est dans la salle de classe.",
+    [
+     "le rang",
+     "premier",
+     "dans",
+     "la salle de classe"
+    ]
+   ],
+   [
+    "Les élèves se tiennent en une longue rangée.",
+    [
+     "se tiennent",
+     "les élèves",
+     "en",
+     "une rangée",
+     "longue"
+    ]
+   ],
+   [
+    "La rangée est pleine d’élèves.",
+    [
+     "la rangée",
+     "pleine",
+     "d’élèves"
+    ]
+   ]
+  ],
+  "686": [
+   [
+    "L’élève est intelligent.",
+    [
+     "l’élève",
+     "intelligent"
+    ]
+   ],
+   [
+    "L’élève lit la leçon.",
+    [
+     "lit",
+     "l’élève",
+     "la leçon"
+    ]
+   ],
+   [
+    "L’élève interroge le professeur.",
+    [
+     "l’élève",
+     "interroge",
+     "le professeur"
+    ]
+   ]
+  ],
+  "687": [
+   [
+    "L’examen est facile.",
+    [
+     "l’examen",
+     "facile"
+    ]
+   ],
+   [
+    "Les élèves ont passé l’examen le matin.",
+    [
+     "ont passé",
+     "les élèves",
+     "l’examen",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "L’élève a réussi l’examen.",
+    [
+     "a réussi",
+     "l’élève",
+     "dans",
+     "l’examen"
+    ]
+   ]
+  ],
+  "688": [
+   [
+    "Le résultat est important.",
+    [
+     "le résultat",
+     "important"
+    ]
+   ],
+   [
+    "Nous attendions un bon résultat.",
+    [
+     "nous attendions",
+     "un résultat",
+     "bon"
+    ]
+   ],
+   [
+    "Le résultat est arrivé après l’examen.",
+    [
+     "est arrivé",
+     "le résultat",
+     "après",
+     "l’examen"
+    ]
+   ]
+  ],
+  "689": [
+   [
+    "La matière des mathématiques est difficile.",
+    [
+     "la matière",
+     "des mathématiques",
+     "difficile"
+    ]
+   ],
+   [
+    "La matière est utile.",
+    [
+     "la matière",
+     "utile"
+    ]
+   ],
+   [
+    "Le professeur enseigne la matière de l’histoire.",
+    [
+     "enseigne",
+     "le professeur",
+     "la matière",
+     "l’histoire"
+    ]
+   ]
+  ],
+  "690": [
+   [
+    "L’image est belle.",
+    [
+     "l’image",
+     "belle"
+    ]
+   ],
+   [
+    "L’homme a pris une photo de la montagne.",
+    [
+     "a pris",
+     "l’homme",
+     "une photo",
+     "de la montagne"
+    ]
+   ],
+   [
+    "L’image est sur le mur.",
+    [
+     "l’image",
+     "sur",
+     "le mur"
+    ]
+   ]
+  ],
+  "691": [
+   [
+    "L’arrêt est près du marché.",
+    [
+     "l’arrêt",
+     "proche",
+     "du",
+     "marché"
+    ]
+   ],
+   [
+    "Les gens attendent à l’arrêt.",
+    [
+     "attendent",
+     "les gens",
+     "à",
+     "l’arrêt"
+    ]
+   ],
+   [
+    "Le parking est plein de voitures.",
+    [
+     "le parking",
+     "plein",
+     "de voitures"
+    ]
+   ]
+  ],
+  "692": [
+   [
+    "La tour est haute.",
+    [
+     "la tour",
+     "haute"
+    ]
+   ],
+   [
+    "La tour de l’horloge est au centre de la ville.",
+    [
+     "la tour",
+     "de l’horloge",
+     "au",
+     "centre",
+     "de la ville"
+    ]
+   ],
+   [
+    "Nous avons vu la tour de loin.",
+    [
+     "nous avons vu",
+     "la tour",
+     "de",
+     "loin"
+    ]
+   ]
+  ],
+  "693": [
+   [
+    "La gare est grande.",
+    [
+     "la gare",
+     "grande"
+    ]
+   ],
+   [
+    "Le train s’arrête à la gare.",
+    [
+     "s’arrête",
+     "le train",
+     "à",
+     "la gare"
+    ]
+   ],
+   [
+    "La nouvelle gare est belle.",
+    [
+     "la gare",
+     "nouvelle",
+     "belle"
+    ]
+   ]
+  ],
+  "694": [
+   [
+    "La place est vaste.",
+    [
+     "la place",
+     "vaste"
+    ]
+   ],
+   [
+    "Les garçons jouent sur la place.",
+    [
+     "jouent",
+     "les garçons",
+     "sur",
+     "la place"
+    ]
+   ],
+   [
+    "La place est au centre de la ville.",
+    [
+     "la place",
+     "au",
+     "centre",
+     "de la ville"
+    ]
+   ]
+  ],
+  "695": [
+   [
+    "Le courage est une belle qualité.",
+    [
+     "le courage",
+     "une qualité",
+     "belle"
+    ]
+   ],
+   [
+    "Le soldat a montré un grand courage.",
+    [
+     "a montré",
+     "le soldat",
+     "du courage",
+     "grand"
+    ]
+   ],
+   [
+    "Le courage aide à réussir.",
+    [
+     "le courage",
+     "aide",
+     "à",
+     "la réussite"
+    ]
+   ]
+  ],
+  "696": [
+   [
+    "La liberté est précieuse.",
+    [
+     "la liberté",
+     "précieuse"
+    ]
+   ],
+   [
+    "Les gens aiment la liberté.",
+    [
+     "aiment",
+     "les gens",
+     "la liberté"
+    ]
+   ],
+   [
+    "La liberté est un droit de l’être humain.",
+    [
+     "la liberté",
+     "un droit",
+     "de l’être humain"
+    ]
+   ]
+  ],
+  "697": [
+   [
+    "La loi punit le crime.",
+    [
+     "la loi",
+     "punit",
+     "le crime"
+    ]
+   ],
+   [
+    "Le crime est un préjudice pour la société.",
+    [
+     "le crime",
+     "un préjudice",
+     "pour la société"
+    ]
+   ],
+   [
+    "La police a découvert le crime.",
+    [
+     "a découvert",
+     "la police",
+     "le crime"
+    ]
+   ]
+  ],
+  "698": [
+   [
+    "La vérité est claire.",
+    [
+     "la vérité",
+     "claire"
+    ]
+   ],
+   [
+    "Nous disons toujours la vérité.",
+    [
+     "nous disons",
+     "la vérité",
+     "toujours"
+    ]
+   ],
+   [
+    "La vérité vaut mieux que le mensonge.",
+    [
+     "la vérité",
+     "mieux",
+     "que",
+     "le mensonge"
+    ]
+   ]
+  ],
+  "699": [
+   [
+    "L’agriculture est un métier ancien.",
+    [
+     "l’agriculture",
+     "un métier",
+     "ancien"
+    ]
+   ],
+   [
+    "L’homme a choisi son métier.",
+    [
+     "a choisi",
+     "l’homme",
+     "son métier"
+    ]
+   ],
+   [
+    "L’écriture est un beau métier.",
+    [
+     "l’écriture",
+     "un métier",
+     "beau"
+    ]
+   ]
+  ],
+  "700": [
+   [
+    "Le garçon est bon.",
+    [
+     "le garçon",
+     "bon"
+    ]
+   ],
+   [
+    "L’homme est bon envers les gens.",
+    [
+     "l’homme",
+     "bon",
+     "envers",
+     "les gens"
+    ]
+   ],
+   [
+    "Il est bon dans son travail.",
+    [
+     "il est",
+     "bon",
+     "dans",
+     "son travail"
+    ]
+   ]
+  ]
+ }
+}

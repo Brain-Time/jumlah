@@ -1,0 +1,1527 @@
+{
+ "words": {
+  "551": [
+   "un"
+  ],
+  "552": [
+   "deux"
+  ],
+  "553": [
+   "trois"
+  ],
+  "554": [
+   "quatre"
+  ],
+  "555": [
+   "cinq"
+  ],
+  "556": [
+   "six"
+  ],
+  "557": [
+   "sept"
+  ],
+  "558": [
+   "huit"
+  ],
+  "559": [
+   "neuf"
+  ],
+  "560": [
+   "dix"
+  ],
+  "561": [
+   "cent"
+  ],
+  "562": [
+   "se taire",
+   "le silence"
+  ],
+  "563": [
+   "utiliser",
+   "l’utilisation"
+  ],
+  "564": [
+   "téléphoner / entrer en contact",
+   "le contact"
+  ],
+  "565": [
+   "travailler",
+   "le travail"
+  ],
+  "566": [
+   "devenir",
+   "le devenir"
+  ],
+  "567": [
+   "transporter / transférer",
+   "le transport"
+  ],
+  "568": [
+   "compter",
+   "le comptage"
+  ],
+  "569": [
+   "changer / échanger",
+   "l’échange"
+  ],
+  "570": [
+   "mesurer",
+   "la mesure"
+  ],
+  "571": [
+   "partir / démarrer",
+   "le départ"
+  ],
+  "572": [
+   "se plaindre",
+   "la plainte"
+  ],
+  "573": [
+   "traverser / réussir (examen)",
+   "la réussite"
+  ],
+  "574": [
+   "durer / continuer",
+   "la continuation"
+  ],
+  "575": [
+   "dépenser (de l’argent)",
+   "la dépense"
+  ],
+  "576": [
+   "tester / mettre à l’épreuve",
+   "le test"
+  ],
+  "577": [
+   "la demeure / la maison d’habitation"
+  ],
+  "578": [
+   "la place / la cour"
+  ],
+  "579": [
+   "la boisson"
+  ],
+  "580": [
+   "l’œuf"
+  ],
+  "581": [
+   "le lait"
+  ],
+  "582": [
+   "le fromage"
+  ],
+  "583": [
+   "le vêtement"
+  ],
+  "584": [
+   "le corps"
+  ],
+  "585": [
+   "le pied"
+  ],
+  "586": [
+   "le genou"
+  ],
+  "587": [
+   "la dent"
+  ],
+  "588": [
+   "la maladie"
+  ],
+  "589": [
+   "la santé"
+  ],
+  "590": [
+   "le traitement / la thérapie"
+  ],
+  "591": [
+   "le matin"
+  ],
+  "592": [
+   "l’après-midi / l’époque"
+  ],
+  "593": [
+   "demain"
+  ],
+  "594": [
+   "la semaine"
+  ],
+  "595": [
+   "la minute"
+  ],
+  "596": [
+   "le moment / l’instant"
+  ],
+  "597": [
+   "la fin"
+  ],
+  "598": [
+   "le début"
+  ],
+  "599": [
+   "la fois / une fois"
+  ],
+  "600": [
+   "l’aéroport"
+  ]
+ },
+ "sentences": {
+  "551": [
+   [
+    "J’ai un fils.",
+    [
+     "j’ai",
+     "un fils",
+     "un"
+    ]
+   ],
+   [
+    "Dans la classe, il y a un élève.",
+    [
+     "dans",
+     "la classe",
+     "un élève",
+     "un"
+    ]
+   ],
+   [
+    "Un et un font deux.",
+    [
+     "un",
+     "un",
+     "deux"
+    ]
+   ]
+  ],
+  "552": [
+   [
+    "Les élèves sont deux.",
+    [
+     "les élèves",
+     "deux"
+    ]
+   ],
+   [
+    "J’ai deux des livres.",
+    [
+     "j’ai",
+     "deux",
+     "parmi les",
+     "livres"
+    ]
+   ],
+   [
+    "Deux et trois font cinq.",
+    [
+     "deux",
+     "trois",
+     "cinq"
+    ]
+   ]
+  ],
+  "553": [
+   [
+    "J’ai trois frères.",
+    [
+     "j’ai",
+     "trois",
+     "frères"
+    ]
+   ],
+   [
+    "Dans le jardin, il y a trois roses.",
+    [
+     "dans",
+     "le jardin",
+     "trois",
+     "roses"
+    ]
+   ],
+   [
+    "Trois et quatre font sept.",
+    [
+     "trois",
+     "quatre",
+     "sept"
+    ]
+   ]
+  ],
+  "554": [
+   [
+    "L’année compte quatre saisons.",
+    [
+     "dans",
+     "l’année",
+     "quatre",
+     "saisons"
+    ]
+   ],
+   [
+    "La maison a quatre portes.",
+    [
+     "la maison a",
+     "quatre",
+     "portes"
+    ]
+   ],
+   [
+    "Quatre et cinq font neuf.",
+    [
+     "quatre",
+     "cinq",
+     "neuf"
+    ]
+   ]
+  ],
+  "555": [
+   [
+    "Dans la classe, il y a cinq élèves.",
+    [
+     "dans",
+     "la classe",
+     "cinq",
+     "élèves"
+    ]
+   ],
+   [
+    "J’ai cinq dinars.",
+    [
+     "j’ai",
+     "cinq",
+     "dinars"
+    ]
+   ],
+   [
+    "Cinq et six font onze.",
+    [
+     "cinq",
+     "six",
+     "onze"
+    ]
+   ]
+  ],
+  "556": [
+   [
+    "Dans la maison, il y a six personnes.",
+    [
+     "dans",
+     "la maison",
+     "six",
+     "personnes"
+    ]
+   ],
+   [
+    "J’ai six livres.",
+    [
+     "j’ai",
+     "six",
+     "livres"
+    ]
+   ],
+   [
+    "Six et sept font treize.",
+    [
+     "six",
+     "sept",
+     "treize"
+    ]
+   ]
+  ],
+  "557": [
+   [
+    "Dans le champ, il y a sept vaches.",
+    [
+     "dans",
+     "le champ",
+     "sept",
+     "vaches"
+    ]
+   ],
+   [
+    "La semaine compte sept jours.",
+    [
+     "la semaine a",
+     "sept",
+     "jours"
+    ]
+   ],
+   [
+    "Sept et huit font quinze.",
+    [
+     "sept",
+     "huit",
+     "quinze"
+    ]
+   ]
+  ],
+  "558": [
+   [
+    "Dans le village, il y a huit maisons.",
+    [
+     "dans",
+     "le village",
+     "huit",
+     "maisons"
+    ]
+   ],
+   [
+    "L’homme a huit enfants.",
+    [
+     "a",
+     "l’homme",
+     "huit",
+     "enfants"
+    ]
+   ],
+   [
+    "Huit et neuf font dix-sept.",
+    [
+     "huit",
+     "neuf",
+     "dix-sept"
+    ]
+   ]
+  ],
+  "559": [
+   [
+    "Dans la salle de classe, il y a neuf élèves.",
+    [
+     "dans",
+     "la salle de classe",
+     "neuf",
+     "élèves"
+    ]
+   ],
+   [
+    "J’ai neuf dirhams.",
+    [
+     "j’ai",
+     "neuf",
+     "dirhams"
+    ]
+   ],
+   [
+    "Neuf et dix font dix-neuf.",
+    [
+     "neuf",
+     "dix",
+     "dix-neuf"
+    ]
+   ]
+  ],
+  "560": [
+   [
+    "Dans la classe, il y a dix élèves.",
+    [
+     "dans",
+     "la classe",
+     "dix",
+     "élèves"
+    ]
+   ],
+   [
+    "J’ai dix dinars.",
+    [
+     "j’ai",
+     "dix",
+     "dinars"
+    ]
+   ],
+   [
+    "Nous avons pris dix livres.",
+    [
+     "nous avons pris",
+     "dix",
+     "livres"
+    ]
+   ]
+  ],
+  "561": [
+   [
+    "Dans la ville, il y a cent maisons.",
+    [
+     "dans",
+     "la ville",
+     "cent",
+     "maisons"
+    ]
+   ],
+   [
+    "Le prix est de cent dirhams.",
+    [
+     "le prix",
+     "cent",
+     "dirhams"
+    ]
+   ],
+   [
+    "L’homme a vécu cent ans.",
+    [
+     "a vécu",
+     "l’homme",
+     "cent",
+     "ans"
+    ]
+   ]
+  ],
+  "562": [
+   [
+    "L’homme s’est tu pendant la réunion.",
+    [
+     "s’est tu",
+     "l’homme",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "La femme n’a rien répondu à sa question.",
+    [
+     "n’a rien dit",
+     "la femme",
+     "sur",
+     "sa question"
+    ]
+   ],
+   [
+    "Tais-toi, s’il te plaît.",
+    [
+     "tais-toi",
+     "de",
+     "ta bonté (s’il te plaît)"
+    ]
+   ]
+  ],
+  "563": [
+   [
+    "L’homme a utilisé le stylo.",
+    [
+     "a utilisé",
+     "l’homme",
+     "le stylo"
+    ]
+   ],
+   [
+    "La femme a utilisé l’eau.",
+    [
+     "a utilisé",
+     "la femme",
+     "l’eau"
+    ]
+   ],
+   [
+    "Nous avons utilisé la voiture.",
+    [
+     "nous avons utilisé",
+     "la voiture"
+    ]
+   ]
+  ],
+  "564": [
+   [
+    "L’homme a téléphoné à son ami.",
+    [
+     "a téléphoné",
+     "l’homme",
+     "à son ami"
+    ]
+   ],
+   [
+    "La femme a appelé le médecin.",
+    [
+     "a appelé",
+     "la femme",
+     "le médecin"
+    ]
+   ],
+   [
+    "Nous avons appelé le professeur.",
+    [
+     "nous avons appelé",
+     "le professeur"
+    ]
+   ]
+  ],
+  "565": [
+   [
+    "L’homme a travaillé à l’usine.",
+    [
+     "a travaillé",
+     "l’homme",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "La femme a travaillé à la maison.",
+    [
+     "a travaillé",
+     "la femme",
+     "à",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous avons travaillé jusqu’au soir.",
+    [
+     "nous avons travaillé",
+     "jusqu’à",
+     "au soir"
+    ]
+   ]
+  ],
+  "566": [
+   [
+    "Le garçon est devenu grand.",
+    [
+     "est devenu",
+     "le garçon",
+     "grand"
+    ]
+   ],
+   [
+    "La ville est devenue grande.",
+    [
+     "est devenue",
+     "la ville",
+     "grande"
+    ]
+   ],
+   [
+    "Le temps est devenu froid.",
+    [
+     "est devenu",
+     "le temps",
+     "froid"
+    ]
+   ]
+  ],
+  "567": [
+   [
+    "L’homme a transporté les meubles.",
+    [
+     "a transporté",
+     "l’homme",
+     "les meubles"
+    ]
+   ],
+   [
+    "Le navire a transporté les marchandises.",
+    [
+     "a transporté",
+     "le navire",
+     "les marchandises"
+    ]
+   ],
+   [
+    "Nous avons porté le bureau dans la chambre.",
+    [
+     "nous avons transporté",
+     "le bureau",
+     "dans",
+     "la chambre"
+    ]
+   ]
+  ],
+  "568": [
+   [
+    "Le garçon a compté les livres.",
+    [
+     "a compté",
+     "le garçon",
+     "les livres"
+    ]
+   ],
+   [
+    "L’homme a compté l’argent.",
+    [
+     "a compté",
+     "l’homme",
+     "l’argent"
+    ]
+   ],
+   [
+    "Nous avons compté les jours jusqu’à la fête.",
+    [
+     "nous avons compté",
+     "les jours",
+     "jusqu’à",
+     "la fête"
+    ]
+   ]
+  ],
+  "569": [
+   [
+    "L’homme a changé de chemise.",
+    [
+     "a changé",
+     "l’homme",
+     "sa chemise"
+    ]
+   ],
+   [
+    "L’ouvrier a changé le pneu.",
+    [
+     "a changé",
+     "l’ouvrier",
+     "le pneu"
+    ]
+   ],
+   [
+    "Nous avons changé d’endroit.",
+    [
+     "nous avons changé",
+     "l’endroit"
+    ]
+   ]
+  ],
+  "570": [
+   [
+    "L’homme a mesuré le chemin.",
+    [
+     "a mesuré",
+     "l’homme",
+     "le chemin"
+    ]
+   ],
+   [
+    "Le tailleur a mesuré le tissu.",
+    [
+     "a mesuré",
+     "le tailleur",
+     "le tissu"
+    ]
+   ],
+   [
+    "L’ouvrier a mesuré la longueur.",
+    [
+     "a mesuré",
+     "l’ouvrier",
+     "la longueur"
+    ]
+   ]
+  ],
+  "571": [
+   [
+    "Le train est parti de la gare.",
+    [
+     "est parti",
+     "le train",
+     "de",
+     "la gare"
+    ]
+   ],
+   [
+    "L’homme est parti pour le travail.",
+    [
+     "est parti",
+     "l’homme",
+     "pour",
+     "le travail"
+    ]
+   ],
+   [
+    "Nous sommes partis en voyage.",
+    [
+     "nous sommes partis",
+     "pour",
+     "le voyage"
+    ]
+   ]
+  ],
+  "572": [
+   [
+    "L’homme s’est plaint de la douleur.",
+    [
+     "s’est plaint",
+     "l’homme",
+     "de",
+     "la douleur"
+    ]
+   ],
+   [
+    "La femme s’est plainte de la fatigue.",
+    [
+     "s’est plainte",
+     "la femme",
+     "de",
+     "la fatigue"
+    ]
+   ],
+   [
+    "Le garçon s’est plaint à son professeur.",
+    [
+     "s’est plaint",
+     "le garçon",
+     "auprès de",
+     "son professeur"
+    ]
+   ]
+  ],
+  "573": [
+   [
+    "L’élève a réussi l’examen.",
+    [
+     "a réussi",
+     "l’élève",
+     "l’examen"
+    ]
+   ],
+   [
+    "Le navire a traversé la mer.",
+    [
+     "a traversé",
+     "le navire",
+     "la mer"
+    ]
+   ],
+   [
+    "Nous avons traversé le pont.",
+    [
+     "nous avons traversé",
+     "le pont"
+    ]
+   ]
+  ],
+  "574": [
+   [
+    "La pluie a duré toute la nuit.",
+    [
+     "a duré",
+     "la pluie",
+     "toute",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le travail a duré jusqu’au soir.",
+    [
+     "a duré",
+     "le travail",
+     "jusqu’à",
+     "au soir"
+    ]
+   ],
+   [
+    "Le voyage a duré trois jours.",
+    [
+     "a duré",
+     "le voyage",
+     "trois",
+     "jours"
+    ]
+   ]
+  ],
+  "575": [
+   [
+    "L’homme a dépensé l’argent.",
+    [
+     "a dépensé",
+     "l’homme",
+     "l’argent"
+    ]
+   ],
+   [
+    "La femme a dépensé pour les enfants.",
+    [
+     "a dépensé",
+     "la femme",
+     "pour",
+     "les enfants"
+    ]
+   ],
+   [
+    "Nous avons dépensé mille dinars pour la maison.",
+    [
+     "nous avons dépensé",
+     "mille",
+     "dinars",
+     "pour",
+     "la maison"
+    ]
+   ]
+  ],
+  "576": [
+   [
+    "Le professeur a testé les élèves.",
+    [
+     "a testé",
+     "le professeur",
+     "les élèves"
+    ]
+   ],
+   [
+    "L’homme a essayé la voiture.",
+    [
+     "a essayé",
+     "l’homme",
+     "la voiture"
+    ]
+   ],
+   [
+    "Nous avons goûté le nouveau plat.",
+    [
+     "nous avons goûté",
+     "le plat",
+     "nouveau"
+    ]
+   ]
+  ],
+  "577": [
+   [
+    "La maison est belle.",
+    [
+     "la maison",
+     "belle"
+    ]
+   ],
+   [
+    "Il a une grande maison.",
+    [
+     "il a",
+     "une maison",
+     "grande"
+    ]
+   ],
+   [
+    "Nous habitons dans une maison proche.",
+    [
+     "nous habitons",
+     "dans",
+     "une maison",
+     "proche"
+    ]
+   ]
+  ],
+  "578": [
+   [
+    "La place est vaste.",
+    [
+     "la place",
+     "vaste"
+    ]
+   ],
+   [
+    "Les garçons jouent sur la place.",
+    [
+     "jouent",
+     "les garçons",
+     "sur",
+     "la place"
+    ]
+   ],
+   [
+    "La place est devant la mosquée.",
+    [
+     "la place",
+     "devant",
+     "la mosquée"
+    ]
+   ]
+  ],
+  "579": [
+   [
+    "La boisson est froide.",
+    [
+     "la boisson",
+     "froide"
+    ]
+   ],
+   [
+    "Nous avons acheté une boisson à la boutique.",
+    [
+     "nous avons acheté",
+     "une boisson",
+     "à",
+     "la boutique"
+    ]
+   ],
+   [
+    "L’homme nous a donné une boisson.",
+    [
+     "nous a donné",
+     "l’homme",
+     "une boisson"
+    ]
+   ]
+  ],
+  "580": [
+   [
+    "Les œufs sont au marché.",
+    [
+     "les œufs",
+     "sur",
+     "le marché"
+    ]
+   ],
+   [
+    "Nous avons mangé des œufs le matin.",
+    [
+     "nous avons mangé",
+     "des œufs",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "La poule pond des œufs.",
+    [
+     "la poule",
+     "pond",
+     "des œufs"
+    ]
+   ]
+  ],
+  "581": [
+   [
+    "Le lait est blanc.",
+    [
+     "le lait",
+     "blanc"
+    ]
+   ],
+   [
+    "Le garçon a bu le lait.",
+    [
+     "a bu",
+     "le garçon",
+     "le lait"
+    ]
+   ],
+   [
+    "Nous obtenons le lait de la vache.",
+    [
+     "nous obtenons",
+     "le lait",
+     "de",
+     "la vache"
+    ]
+   ]
+  ],
+  "582": [
+   [
+    "Le fromage est fait de lait.",
+    [
+     "le fromage",
+     "de",
+     "lait"
+    ]
+   ],
+   [
+    "L’homme a acheté du fromage au marché.",
+    [
+     "a acheté",
+     "l’homme",
+     "du fromage",
+     "au",
+     "marché"
+    ]
+   ],
+   [
+    "Le pain et le fromage font un bon repas.",
+    [
+     "le pain",
+     "et le fromage",
+     "un repas",
+     "bon"
+    ]
+   ]
+  ],
+  "583": [
+   [
+    "Le vêtement est propre.",
+    [
+     "le vêtement",
+     "propre"
+    ]
+   ],
+   [
+    "La femme a acheté un nouveau vêtement.",
+    [
+     "a acheté",
+     "la femme",
+     "un vêtement",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le vêtement est en coton.",
+    [
+     "le vêtement",
+     "en",
+     "coton"
+    ]
+   ]
+  ],
+  "584": [
+   [
+    "Le corps est fort.",
+    [
+     "le corps",
+     "fort"
+    ]
+   ],
+   [
+    "Le corps a besoin de sommeil.",
+    [
+     "a besoin",
+     "le corps",
+     "de",
+     "sommeil"
+    ]
+   ],
+   [
+    "L’homme a pris soin de son corps.",
+    [
+     "a pris soin",
+     "l’homme",
+     "de son corps"
+    ]
+   ]
+  ],
+  "585": [
+   [
+    "Le garçon a mis son pied dans l’eau.",
+    [
+     "a mis",
+     "le garçon",
+     "son pied",
+     "dans",
+     "l’eau"
+    ]
+   ],
+   [
+    "L’homme est allé à pied.",
+    [
+     "est allé",
+     "l’homme",
+     "sur",
+     "ses pieds"
+    ]
+   ],
+   [
+    "Une douleur au pied.",
+    [
+     "une douleur",
+     "dans",
+     "son pied"
+    ]
+   ]
+  ],
+  "586": [
+   [
+    "Mon genou me fait mal.",
+    [
+     "mon genou",
+     "me fait mal"
+    ]
+   ],
+   [
+    "L’homme s’est assis sur ses genoux.",
+    [
+     "s’est assis",
+     "l’homme",
+     "sur",
+     "ses genoux"
+    ]
+   ],
+   [
+    "Le genou est proche du pied.",
+    [
+     "le genou",
+     "proche",
+     "de",
+     "le pied"
+    ]
+   ]
+  ],
+  "587": [
+   [
+    "Le garçon se brosse les dents chaque matin.",
+    [
+     "se brosse",
+     "le garçon",
+     "sa dent",
+     "chaque",
+     "matin"
+    ]
+   ],
+   [
+    "L’homme a senti une douleur à la dent.",
+    [
+     "a senti",
+     "l’homme",
+     "une douleur",
+     "dans",
+     "sa dent"
+    ]
+   ],
+   [
+    "Le garçon a une nouvelle dent.",
+    [
+     "le garçon a",
+     "une dent",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "588": [
+   [
+    "La maladie est dangereuse.",
+    [
+     "la maladie",
+     "dangereuse"
+    ]
+   ],
+   [
+    "Le médecin a soigné la maladie.",
+    [
+     "a soigné",
+     "le médecin",
+     "la maladie"
+    ]
+   ],
+   [
+    "La maladie du garçon est légère.",
+    [
+     "la maladie",
+     "du garçon",
+     "légère"
+    ]
+   ]
+  ],
+  "589": [
+   [
+    "La santé est un grand bienfait.",
+    [
+     "la santé",
+     "un bienfait",
+     "grand"
+    ]
+   ],
+   [
+    "L’homme préserve sa santé.",
+    [
+     "préserve",
+     "l’homme",
+     "sur",
+     "sa santé"
+    ]
+   ],
+   [
+    "La santé vaut mieux que l’argent.",
+    [
+     "la santé",
+     "mieux",
+     "que",
+     "l’argent"
+    ]
+   ]
+  ],
+  "590": [
+   [
+    "Le traitement est efficace.",
+    [
+     "le traitement",
+     "efficace"
+    ]
+   ],
+   [
+    "L’homme a commencé le traitement à l’hôpital.",
+    [
+     "a commencé",
+     "l’homme",
+     "le traitement",
+     "à",
+     "l’hôpital"
+    ]
+   ],
+   [
+    "Le traitement a besoin de temps.",
+    [
+     "le traitement",
+     "a besoin",
+     "de",
+     "temps"
+    ]
+   ]
+  ],
+  "591": [
+   [
+    "Le matin est beau.",
+    [
+     "le matin",
+     "beau"
+    ]
+   ],
+   [
+    "Nous nous réveillons le matin.",
+    [
+     "nous nous réveillons",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "J’ai rencontré mon ami le matin.",
+    [
+     "j’ai rencontré",
+     "mon ami",
+     "le",
+     "matin"
+    ]
+   ]
+  ],
+  "592": [
+   [
+    "L’après-midi, nous rentrons à la maison.",
+    [
+     "dans",
+     "l’après-midi",
+     "nous rentrons",
+     "à",
+     "la maison"
+    ]
+   ],
+   [
+    "L’après-midi vient après midi.",
+    [
+     "l’après-midi",
+     "après",
+     "midi"
+    ]
+   ],
+   [
+    "Nous avons passé l’après-midi dans le jardin.",
+    [
+     "nous avons passé",
+     "l’après-midi",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "593": [
+   [
+    "Demain, nous voyageons vers la ville.",
+    [
+     "demain",
+     "nous voyageons",
+     "vers",
+     "la ville"
+    ]
+   ],
+   [
+    "L’examen est demain.",
+    [
+     "l’examen",
+     "demain"
+    ]
+   ],
+   [
+    "Je te rendrai visite demain.",
+    [
+     "je te rendrai visite",
+     "demain"
+    ]
+   ]
+  ],
+  "594": [
+   [
+    "La semaine compte sept jours.",
+    [
+     "la semaine",
+     "sept",
+     "jours"
+    ]
+   ],
+   [
+    "Nous habitons ici une semaine.",
+    [
+     "nous habitons",
+     "ici",
+     "une semaine",
+     "une"
+    ]
+   ],
+   [
+    "Le travail commence au début de la semaine.",
+    [
+     "commence",
+     "le travail",
+     "au",
+     "début",
+     "de la semaine"
+    ]
+   ]
+  ],
+  "595": [
+   [
+    "La minute compte soixante secondes.",
+    [
+     "la minute",
+     "soixante",
+     "secondes"
+    ]
+   ],
+   [
+    "Nous avons attendu une minute.",
+    [
+     "nous avons attendu",
+     "une minute",
+     "une"
+    ]
+   ],
+   [
+    "Le train arrive dans deux minutes.",
+    [
+     "arrive",
+     "le train",
+     "dans",
+     "deux minutes"
+    ]
+   ]
+  ],
+  "596": [
+   [
+    "Attends un instant, s’il te plaît.",
+    [
+     "attends",
+     "un instant",
+     "s’il te plaît"
+    ]
+   ],
+   [
+    "L’homme s’est arrêté un instant.",
+    [
+     "s’est arrêté",
+     "l’homme",
+     "un instant"
+    ]
+   ],
+   [
+    "La réponse était prête en un instant.",
+    [
+     "était",
+     "la réponse",
+     "prête",
+     "en",
+     "un instant"
+    ]
+   ]
+  ],
+  "597": [
+   [
+    "La fin de l’histoire est belle.",
+    [
+     "la fin",
+     "de l’histoire",
+     "belle"
+    ]
+   ],
+   [
+    "Le week-end est un jour de repos.",
+    [
+     "la fin",
+     "de la semaine",
+     "un jour",
+     "de repos"
+    ]
+   ],
+   [
+    "Chaque début a une fin.",
+    [
+     "chaque",
+     "début",
+     "a",
+     "une fin"
+    ]
+   ]
+  ],
+  "598": [
+   [
+    "Le début du travail est le matin.",
+    [
+     "le début",
+     "du travail",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Au début du mois, nous payons le loyer.",
+    [
+     "au",
+     "début",
+     "du mois",
+     "nous payons",
+     "le loyer"
+    ]
+   ],
+   [
+    "Le début est toujours difficile.",
+    [
+     "le début",
+     "toujours",
+     "difficile"
+    ]
+   ]
+  ],
+  "599": [
+   [
+    "Nous avons visité la ville une fois.",
+    [
+     "nous avons visité",
+     "la ville",
+     "une fois",
+     "une"
+    ]
+   ],
+   [
+    "Nous nous sommes réunis une fois par mois.",
+    [
+     "nous nous sommes réunis",
+     "une fois",
+     "dans",
+     "le mois"
+    ]
+   ],
+   [
+    "J’essaierai encore une fois.",
+    [
+     "j’essaierai",
+     "une fois",
+     "encore"
+    ]
+   ]
+  ],
+  "600": [
+   [
+    "L’aéroport est grand.",
+    [
+     "l’aéroport",
+     "grand"
+    ]
+   ],
+   [
+    "Nous sommes arrivés tôt à l’aéroport.",
+    [
+     "nous sommes arrivés",
+     "à",
+     "l’aéroport",
+     "tôt"
+    ]
+   ],
+   [
+    "Nous avons vu l’avion à l’aéroport.",
+    [
+     "nous avons vu",
+     "l’avion",
+     "à",
+     "l’aéroport"
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1522 @@
+{
+ "words": {
+  "601": [
+   "le train"
+  ],
+  "602": [
+   "la voiture"
+  ],
+  "603": [
+   "le véhicule / la barque"
+  ],
+  "604": [
+   "les bagages"
+  ],
+  "605": [
+   "le sac / la valise"
+  ],
+  "606": [
+   "le voisin"
+  ],
+  "607": [
+   "l’invité"
+  ],
+  "608": [
+   "le certificat / le diplôme"
+  ],
+  "609": [
+   "la bibliothèque"
+  ],
+  "610": [
+   "le devoir / l’obligation"
+  ],
+  "611": [
+   "le sens"
+  ],
+  "612": [
+   "la traduction"
+  ],
+  "613": [
+   "le repos"
+  ],
+  "614": [
+   "le bonheur"
+  ],
+  "615": [
+   "la fatigue"
+  ],
+  "616": [
+   "l’idée"
+  ],
+  "617": [
+   "le but / la cible"
+  ],
+  "618": [
+   "l’usine"
+  ],
+  "619": [
+   "la ferme"
+  ],
+  "620": [
+   "le professeur / l’enseignant"
+  ],
+  "621": [
+   "l’écrivain / le scribe"
+  ],
+  "622": [
+   "le loup"
+  ],
+  "623": [
+   "l’éléphant"
+  ],
+  "624": [
+   "les moutons"
+  ],
+  "625": [
+   "la poule"
+  ],
+  "626": [
+   "l’âne"
+  ],
+  "627": [
+   "le poisson"
+  ],
+  "628": [
+   "le lac"
+  ],
+  "629": [
+   "calme"
+  ],
+  "630": [
+   "prêt"
+  ],
+  "631": [
+   "connu / célèbre"
+  ],
+  "632": [
+   "mou / moelleux"
+  ],
+  "633": [
+   "dur / sévère"
+  ],
+  "634": [
+   "aussi"
+  ],
+  "635": [
+   "ensemble"
+  ],
+  "636": [
+   "raconter",
+   "le récit"
+  ],
+  "637": [
+   "crier / appeler",
+   "le cri"
+  ],
+  "638": [
+   "participer",
+   "la participation"
+  ],
+  "639": [
+   "diviser / répartir",
+   "la répartition"
+  ],
+  "640": [
+   "améliorer",
+   "l’amélioration"
+  ],
+  "641": [
+   "inaugurer / ouvrir",
+   "l’ouverture"
+  ],
+  "642": [
+   "avancer / progresser",
+   "le progrès"
+  ],
+  "643": [
+   "être en retard / rester en arrière",
+   "le retard"
+  ],
+  "644": [
+   "se soucier de / s’intéresser à",
+   "l’intérêt"
+  ],
+  "645": [
+   "accorder / décerner",
+   "l’octroi"
+  ],
+  "646": [
+   "se tromper / faire une erreur",
+   "l’erreur"
+  ],
+  "647": [
+   "être bon / agréable / avoir bon goût",
+   "le fait d’être bon"
+  ],
+  "648": [
+   "être mauvais",
+   "le fait d’être mauvais"
+  ],
+  "649": [
+   "s’installer / demeurer",
+   "l’installation"
+  ],
+  "650": [
+   "déménager / passer à",
+   "le déménagement"
+  ]
+ },
+ "sentences": {
+  "601": [
+   [
+    "Le train est rapide.",
+    [
+     "le train",
+     "rapide"
+    ]
+   ],
+   [
+    "Nous avons attendu le train à la gare.",
+    [
+     "nous avons attendu",
+     "le train",
+     "à",
+     "la gare"
+    ]
+   ],
+   [
+    "Les gens attendent le train à la gare.",
+    [
+     "attendent",
+     "les gens",
+     "le train",
+     "à",
+     "la gare"
+    ]
+   ]
+  ],
+  "602": [
+   [
+    "La voiture est neuve.",
+    [
+     "la voiture",
+     "neuve"
+    ]
+   ],
+   [
+    "L’homme conduit la voiture.",
+    [
+     "conduit",
+     "l’homme",
+     "la voiture"
+    ]
+   ],
+   [
+    "Nous avons acheté une grande voiture.",
+    [
+     "nous avons acheté",
+     "une voiture",
+     "grande"
+    ]
+   ]
+  ],
+  "603": [
+   [
+    "La barque est petite.",
+    [
+     "la barque",
+     "petite"
+    ]
+   ],
+   [
+    "La barque traverse le fleuve.",
+    [
+     "traverse",
+     "la barque",
+     "le fleuve"
+    ]
+   ],
+   [
+    "Nous sommes montés ensemble dans la barque.",
+    [
+     "nous sommes montés",
+     "la barque",
+     "ensemble"
+    ]
+   ]
+  ],
+  "604": [
+   [
+    "Les bagages sont lourds.",
+    [
+     "les bagages",
+     "lourds"
+    ]
+   ],
+   [
+    "L’homme a porté les bagages.",
+    [
+     "a porté",
+     "l’homme",
+     "les bagages"
+    ]
+   ],
+   [
+    "Nous avons laissé les bagages à l’hôtel.",
+    [
+     "nous avons laissé",
+     "les bagages",
+     "à",
+     "l’hôtel"
+    ]
+   ]
+  ],
+  "605": [
+   [
+    "Le sac est petit.",
+    [
+     "le sac",
+     "petit"
+    ]
+   ],
+   [
+    "La femme a acheté un nouveau sac.",
+    [
+     "a acheté",
+     "la femme",
+     "un sac",
+     "nouveau"
+    ]
+   ],
+   [
+    "L’homme a mis les livres dans le sac.",
+    [
+     "a mis",
+     "l’homme",
+     "les livres",
+     "dans",
+     "le sac"
+    ]
+   ]
+  ],
+  "606": [
+   [
+    "Notre voisin est gentil.",
+    [
+     "notre voisin",
+     "gentil"
+    ]
+   ],
+   [
+    "Le voisin nous a rendu visite pour la fête.",
+    [
+     "nous a rendu visite",
+     "le voisin",
+     "à",
+     "la fête"
+    ]
+   ],
+   [
+    "Le voisin a aidé le voisin.",
+    [
+     "a aidé",
+     "le voisin",
+     "le voisin"
+    ]
+   ]
+  ],
+  "607": [
+   [
+    "L’invité est venu le soir.",
+    [
+     "l’invité",
+     "est venu",
+     "le",
+     "soir"
+    ]
+   ],
+   [
+    "Nous avons honoré l’invité.",
+    [
+     "nous avons honoré",
+     "l’invité"
+    ]
+   ],
+   [
+    "Nous avons eu un invité la semaine dernière.",
+    [
+     "il y a eu",
+     "nous avons",
+     "un invité",
+     "la",
+     "semaine",
+     "dernière"
+    ]
+   ]
+  ],
+  "608": [
+   [
+    "Le diplôme est important.",
+    [
+     "le diplôme",
+     "important"
+    ]
+   ],
+   [
+    "L’élève a obtenu un diplôme.",
+    [
+     "a obtenu",
+     "l’élève",
+     "un",
+     "diplôme"
+    ]
+   ],
+   [
+    "Le diplôme est une preuve du savoir.",
+    [
+     "le diplôme",
+     "une preuve",
+     "du savoir"
+    ]
+   ]
+  ],
+  "609": [
+   [
+    "La bibliothèque est grande.",
+    [
+     "la bibliothèque",
+     "grande"
+    ]
+   ],
+   [
+    "Nous lisons les livres à la bibliothèque.",
+    [
+     "nous lisons",
+     "les livres",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "La bibliothèque est proche de l’école.",
+    [
+     "la bibliothèque",
+     "proche",
+     "de",
+     "l’école"
+    ]
+   ]
+  ],
+  "610": [
+   [
+    "Le devoir est important.",
+    [
+     "le devoir",
+     "important"
+    ]
+   ],
+   [
+    "L’élève a écrit le devoir.",
+    [
+     "a écrit",
+     "l’élève",
+     "le devoir"
+    ]
+   ],
+   [
+    "L’homme a accompli son devoir.",
+    [
+     "a accompli",
+     "l’homme",
+     "son devoir"
+    ]
+   ]
+  ],
+  "611": [
+   [
+    "Le sens du mot est clair.",
+    [
+     "le sens",
+     "du mot",
+     "clair"
+    ]
+   ],
+   [
+    "Je comprends le sens de la phrase.",
+    [
+     "je comprends",
+     "le sens",
+     "de la phrase"
+    ]
+   ],
+   [
+    "Que signifie ce mot ?",
+    [
+     "que",
+     "signifie",
+     "ce",
+     "mot"
+    ]
+   ]
+  ],
+  "612": [
+   [
+    "La traduction est juste.",
+    [
+     "la traduction",
+     "juste"
+    ]
+   ],
+   [
+    "Nous avons lu la traduction du livre.",
+    [
+     "nous avons lu",
+     "la traduction",
+     "du livre"
+    ]
+   ],
+   [
+    "L’homme travaille dans la traduction.",
+    [
+     "travaille",
+     "l’homme",
+     "dans",
+     "la traduction"
+    ]
+   ]
+  ],
+  "613": [
+   [
+    "Le repos vient après le travail.",
+    [
+     "le repos",
+     "après",
+     "le travail"
+    ]
+   ],
+   [
+    "Le corps a besoin de repos.",
+    [
+     "a besoin",
+     "le corps",
+     "de",
+     "repos"
+    ]
+   ],
+   [
+    "Nous nous sommes assis dans le jardin pour nous reposer.",
+    [
+     "nous nous sommes assis",
+     "dans",
+     "le jardin",
+     "pour le repos"
+    ]
+   ]
+  ],
+  "614": [
+   [
+    "Le bonheur est un bienfait.",
+    [
+     "le bonheur",
+     "un bienfait"
+    ]
+   ],
+   [
+    "L’être humain veut le bonheur.",
+    [
+     "veut",
+     "l’être humain",
+     "le bonheur"
+    ]
+   ],
+   [
+    "Le bonheur est nécessaire à la vie.",
+    [
+     "le bonheur",
+     "nécessaire",
+     "à la vie"
+    ]
+   ]
+  ],
+  "615": [
+   [
+    "La fatigue est forte.",
+    [
+     "la fatigue",
+     "forte"
+    ]
+   ],
+   [
+    "L’homme a ressenti la fatigue.",
+    [
+     "a ressenti",
+     "l’homme",
+     "la fatigue"
+    ]
+   ],
+   [
+    "Après la fatigue vient le repos.",
+    [
+     "après",
+     "la fatigue",
+     "vient",
+     "le repos"
+    ]
+   ]
+  ],
+  "616": [
+   [
+    "L’idée est bonne.",
+    [
+     "l’idée",
+     "bonne"
+    ]
+   ],
+   [
+    "J’ai une nouvelle idée.",
+    [
+     "j’ai",
+     "une idée",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Ton idée m’a plu.",
+    [
+     "m’a plu",
+     "ton idée"
+    ]
+   ]
+  ],
+  "617": [
+   [
+    "Le but est clair.",
+    [
+     "le but",
+     "clair"
+    ]
+   ],
+   [
+    "L’homme a atteint son but.",
+    [
+     "a atteint",
+     "l’homme",
+     "vers",
+     "son but"
+    ]
+   ],
+   [
+    "Nous voulons atteindre le but.",
+    [
+     "nous voulons",
+     "que",
+     "atteindre",
+     "le but"
+    ]
+   ]
+  ],
+  "618": [
+   [
+    "L’usine est grande.",
+    [
+     "l’usine",
+     "grande"
+    ]
+   ],
+   [
+    "Les ouvriers travaillent à l’usine.",
+    [
+     "travaillent",
+     "les ouvriers",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Nous avons vu une nouvelle usine.",
+    [
+     "nous avons vu",
+     "une usine",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "619": [
+   [
+    "La ferme est vaste.",
+    [
+     "la ferme",
+     "vaste"
+    ]
+   ],
+   [
+    "Le paysan vit dans la ferme.",
+    [
+     "vit",
+     "le paysan",
+     "dans",
+     "la ferme"
+    ]
+   ],
+   [
+    "Dans la ferme, il y a beaucoup d’animaux.",
+    [
+     "dans",
+     "la ferme",
+     "des animaux",
+     "nombreux"
+    ]
+   ]
+  ],
+  "620": [
+   [
+    "Le professeur est gentil.",
+    [
+     "le professeur",
+     "gentil"
+    ]
+   ],
+   [
+    "Le professeur enseigne aux élèves.",
+    [
+     "enseigne",
+     "le professeur",
+     "les élèves"
+    ]
+   ],
+   [
+    "Le professeur lit le livre dans la salle de classe.",
+    [
+     "le professeur",
+     "lit",
+     "le livre",
+     "dans",
+     "la salle de classe"
+    ]
+   ]
+  ],
+  "621": [
+   [
+    "L’écrivain est célèbre.",
+    [
+     "l’écrivain",
+     "célèbre"
+    ]
+   ],
+   [
+    "L’écrivain écrit une nouvelle histoire.",
+    [
+     "écrit",
+     "l’écrivain",
+     "une histoire",
+     "nouvelle"
+    ]
+   ],
+   [
+    "L’écrivain est à la bibliothèque.",
+    [
+     "l’écrivain",
+     "à",
+     "la bibliothèque"
+    ]
+   ]
+  ],
+  "622": [
+   [
+    "Le loup est un animal sauvage.",
+    [
+     "le loup",
+     "un animal",
+     "sauvage"
+    ]
+   ],
+   [
+    "Le loup vit dans la forêt.",
+    [
+     "vit",
+     "le loup",
+     "dans",
+     "la forêt"
+    ]
+   ],
+   [
+    "Nous avons entendu le hurlement du loup la nuit.",
+    [
+     "nous avons entendu",
+     "le hurlement",
+     "du loup",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "623": [
+   [
+    "L’éléphant est un animal énorme.",
+    [
+     "l’éléphant",
+     "un animal",
+     "énorme"
+    ]
+   ],
+   [
+    "L’éléphant vit dans la forêt.",
+    [
+     "vit",
+     "l’éléphant",
+     "dans",
+     "la forêt"
+    ]
+   ],
+   [
+    "Nous avons vu un éléphant au zoo.",
+    [
+     "nous avons vu",
+     "un éléphant",
+     "dans",
+     "le jardin",
+     "des animaux (zoo)"
+    ]
+   ]
+  ],
+  "624": [
+   [
+    "Les moutons sont nombreux.",
+    [
+     "les moutons",
+     "nombreux"
+    ]
+   ],
+   [
+    "Le paysan garde les moutons.",
+    [
+     "garde",
+     "le paysan",
+     "les moutons"
+    ]
+   ],
+   [
+    "Les moutons sont dans le champ proche.",
+    [
+     "les moutons",
+     "dans",
+     "le champ",
+     "proche"
+    ]
+   ]
+  ],
+  "625": [
+   [
+    "Nous avons acheté une poule au marché.",
+    [
+     "nous avons acheté",
+     "une poule",
+     "au",
+     "marché"
+    ]
+   ],
+   [
+    "Le paysan a beaucoup de poules.",
+    [
+     "le paysan a",
+     "des poules",
+     "nombreuses"
+    ]
+   ],
+   [
+    "La poule est dans la cour.",
+    [
+     "la poule",
+     "dans",
+     "la cour"
+    ]
+   ]
+  ],
+  "626": [
+   [
+    "L’âne est un animal patient.",
+    [
+     "l’âne",
+     "un animal",
+     "patient"
+    ]
+   ],
+   [
+    "Le paysan monte l’âne.",
+    [
+     "monte",
+     "le paysan",
+     "l’âne"
+    ]
+   ],
+   [
+    "L’âne est dans la ferme.",
+    [
+     "l’âne",
+     "dans",
+     "la ferme"
+    ]
+   ]
+  ],
+  "627": [
+   [
+    "Le poisson est dans la mer.",
+    [
+     "le poisson",
+     "dans",
+     "la mer"
+    ]
+   ],
+   [
+    "Nous avons mangé du poisson délicieux.",
+    [
+     "nous avons mangé",
+     "du poisson",
+     "délicieux"
+    ]
+   ],
+   [
+    "Le pêcheur attrape du poisson.",
+    [
+     "attrape",
+     "le pêcheur",
+     "le poisson"
+    ]
+   ]
+  ],
+  "628": [
+   [
+    "Le lac est beau.",
+    [
+     "le lac",
+     "beau"
+    ]
+   ],
+   [
+    "Nous nageons dans le lac.",
+    [
+     "nous nageons",
+     "dans",
+     "le lac"
+    ]
+   ],
+   [
+    "Dans le lac, il y a beaucoup d’eau.",
+    [
+     "dans",
+     "le lac",
+     "de l’eau",
+     "beaucoup"
+    ]
+   ]
+  ],
+  "629": [
+   [
+    "La mer est calme.",
+    [
+     "la mer",
+     "calme"
+    ]
+   ],
+   [
+    "La nuit est calme.",
+    [
+     "la nuit",
+     "calme"
+    ]
+   ],
+   [
+    "L’endroit est calme.",
+    [
+     "l’endroit",
+     "calme"
+    ]
+   ]
+  ],
+  "630": [
+   [
+    "Le repas est prêt.",
+    [
+     "le repas",
+     "prêt"
+    ]
+   ],
+   [
+    "Les élèves sont prêts pour l’examen.",
+    [
+     "les élèves",
+     "prêts",
+     "pour l’examen"
+    ]
+   ],
+   [
+    "Je suis prêt pour le voyage.",
+    [
+     "je suis",
+     "prêt",
+     "pour le voyage"
+    ]
+   ]
+  ],
+  "631": [
+   [
+    "L’écrivain est célèbre dans le monde.",
+    [
+     "l’écrivain",
+     "célèbre",
+     "dans",
+     "le monde"
+    ]
+   ],
+   [
+    "Ce restaurant est célèbre.",
+    [
+     "ce",
+     "restaurant",
+     "célèbre"
+    ]
+   ],
+   [
+    "Le chanteur est connu des gens.",
+    [
+     "le chanteur",
+     "connu",
+     "chez",
+     "les gens"
+    ]
+   ]
+  ],
+  "632": [
+   [
+    "L’oreiller est moelleux.",
+    [
+     "l’oreiller",
+     "moelleux"
+    ]
+   ],
+   [
+    "Le pain est tendre.",
+    [
+     "le pain",
+     "tendre"
+    ]
+   ],
+   [
+    "Le tissu est doux.",
+    [
+     "le tissu",
+     "doux"
+    ]
+   ]
+  ],
+  "633": [
+   [
+    "La pierre est dure.",
+    [
+     "la pierre",
+     "dure"
+    ]
+   ],
+   [
+    "L’homme a été dur dans ses paroles.",
+    [
+     "était",
+     "l’homme",
+     "dur",
+     "dans",
+     "ses paroles"
+    ]
+   ],
+   [
+    "Le vent est violent aujourd’hui.",
+    [
+     "le vent",
+     "violent",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "634": [
+   [
+    "Elle est enseignante et aussi écrivaine.",
+    [
+     "elle est",
+     "enseignante",
+     "et aussi",
+     "écrivaine"
+    ]
+   ],
+   [
+    "Nous avons visité la ville et aussi le village.",
+    [
+     "nous avons visité",
+     "la ville",
+     "et aussi",
+     "le village"
+    ]
+   ],
+   [
+    "J’achèterai le livre et aussi le stylo.",
+    [
+     "j’achèterai",
+     "le livre",
+     "et aussi",
+     "le stylo"
+    ]
+   ]
+  ],
+  "635": [
+   [
+    "Nous mangeons ensemble au restaurant.",
+    [
+     "nous mangeons",
+     "ensemble",
+     "dans",
+     "le restaurant"
+    ]
+   ],
+   [
+    "Les élèves étudient ensemble.",
+    [
+     "étudient",
+     "les élèves",
+     "ensemble"
+    ]
+   ],
+   [
+    "Nous allons ensemble à l’école.",
+    [
+     "nous allons",
+     "ensemble",
+     "à",
+     "l’école"
+    ]
+   ]
+  ],
+  "636": [
+   [
+    "Le grand-père a raconté une belle histoire.",
+    [
+     "a raconté",
+     "le grand-père",
+     "une histoire",
+     "belle"
+    ]
+   ],
+   [
+    "La mère a raconté une histoire à son fils.",
+    [
+     "a raconté",
+     "la mère",
+     "à son fils",
+     "une histoire"
+    ]
+   ],
+   [
+    "L’homme a raconté ce qu’il avait vu.",
+    [
+     "a raconté",
+     "l’homme",
+     "ce que",
+     "il avait vu"
+    ]
+   ]
+  ],
+  "637": [
+   [
+    "L’homme a crié d’une voix forte.",
+    [
+     "a crié",
+     "l’homme",
+     "d’une voix",
+     "forte"
+    ]
+   ],
+   [
+    "Le garçon a crié au marché.",
+    [
+     "a crié",
+     "le garçon",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "La femme a crié de joie.",
+    [
+     "a crié",
+     "la femme",
+     "de",
+     "joie"
+    ]
+   ]
+  ],
+  "638": [
+   [
+    "L’homme a participé au concours.",
+    [
+     "a participé",
+     "l’homme",
+     "à",
+     "le concours"
+    ]
+   ],
+   [
+    "Les élèves ont participé au match.",
+    [
+     "ont participé",
+     "les élèves",
+     "à",
+     "le match"
+    ]
+   ],
+   [
+    "Nous avons participé à la réunion.",
+    [
+     "nous avons participé",
+     "à",
+     "la réunion"
+    ]
+   ]
+  ],
+  "639": [
+   [
+    "Le professeur a réparti les élèves en groupes.",
+    [
+     "a réparti",
+     "le professeur",
+     "les élèves",
+     "en",
+     "groupes"
+    ]
+   ],
+   [
+    "La femme a distribué le pain aux enfants.",
+    [
+     "a distribué",
+     "la femme",
+     "le pain",
+     "aux",
+     "enfants"
+    ]
+   ],
+   [
+    "Nous nous sommes partagé le travail.",
+    [
+     "nous avons réparti",
+     "le travail",
+     "entre nous"
+    ]
+   ]
+  ],
+  "640": [
+   [
+    "L’élève a amélioré son écriture.",
+    [
+     "a amélioré",
+     "l’élève",
+     "son écriture"
+    ]
+   ],
+   [
+    "L’homme a amélioré son travail.",
+    [
+     "a amélioré",
+     "l’homme",
+     "son travail"
+    ]
+   ],
+   [
+    "J’ai amélioré ma prononciation de l’arabe.",
+    [
+     "j’ai amélioré",
+     "ma prononciation",
+     "en arabe"
+    ]
+   ]
+  ],
+  "641": [
+   [
+    "Le président a inauguré l’exposition.",
+    [
+     "a inauguré",
+     "le président",
+     "l’exposition"
+    ]
+   ],
+   [
+    "Le commerçant a ouvert un nouveau magasin.",
+    [
+     "a ouvert",
+     "le commerçant",
+     "un magasin",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le professeur a ouvert la leçon par la question.",
+    [
+     "a ouvert",
+     "le professeur",
+     "la leçon",
+     "par la question"
+    ]
+   ]
+  ],
+  "642": [
+   [
+    "L’homme a progressé dans son travail.",
+    [
+     "a progressé",
+     "l’homme",
+     "dans",
+     "son travail"
+    ]
+   ],
+   [
+    "L’élève s’est présenté à l’examen.",
+    [
+     "s’est présenté",
+     "l’élève",
+     "à",
+     "l’examen"
+    ]
+   ],
+   [
+    "Nous progressons de jour en jour.",
+    [
+     "nous progressons",
+     "jour",
+     "après",
+     "jour"
+    ]
+   ]
+  ],
+  "643": [
+   [
+    "Le train a eu du retard.",
+    [
+     "a eu du retard",
+     "le train",
+     "sur",
+     "l’horaire"
+    ]
+   ],
+   [
+    "L’élève est arrivé en retard à l’école.",
+    [
+     "est arrivé en retard",
+     "l’élève",
+     "à",
+     "l’école"
+    ]
+   ],
+   [
+    "Ne sois pas en retard au travail.",
+    [
+     "ne pas",
+     "sois en retard",
+     "au",
+     "travail"
+    ]
+   ]
+  ],
+  "644": [
+   [
+    "L’homme s’est soucié de sa santé.",
+    [
+     "s’est soucié",
+     "l’homme",
+     "de sa santé"
+    ]
+   ],
+   [
+    "Le professeur s’est occupé des élèves.",
+    [
+     "s’est occupé",
+     "le professeur",
+     "des élèves"
+    ]
+   ],
+   [
+    "Nous nous intéressons au savoir.",
+    [
+     "nous",
+     "nous intéressons",
+     "au savoir"
+    ]
+   ]
+  ],
+  "645": [
+   [
+    "Le directeur a décerné un prix à l’employé.",
+    [
+     "a décerné",
+     "le directeur",
+     "à l’employé",
+     "un prix"
+    ]
+   ],
+   [
+    "L’homme a donné de l’argent à son fils.",
+    [
+     "a accordé",
+     "l’homme",
+     "à son fils",
+     "de l’argent"
+    ]
+   ],
+   [
+    "Le directeur nous a accordé un congé.",
+    [
+     "nous a accordé",
+     "le directeur",
+     "un congé"
+    ]
+   ]
+  ],
+  "646": [
+   [
+    "Le garçon s’est trompé dans le calcul.",
+    [
+     "s’est trompé",
+     "le garçon",
+     "dans",
+     "le calcul"
+    ]
+   ],
+   [
+    "Le conducteur s’est trompé de chemin.",
+    [
+     "s’est trompé",
+     "le conducteur",
+     "dans",
+     "le chemin"
+    ]
+   ],
+   [
+    "L’homme s’est trompé dans sa réponse.",
+    [
+     "s’est trompé",
+     "l’homme",
+     "dans",
+     "sa réponse"
+    ]
+   ]
+  ],
+  "647": [
+   [
+    "L’air est devenu agréable après la pluie.",
+    [
+     "est devenu agréable",
+     "l’air",
+     "après",
+     "la pluie"
+    ]
+   ],
+   [
+    "Le jus était bon.",
+    [
+     "était bon",
+     "le jus"
+    ]
+   ],
+   [
+    "L’odeur était agréable.",
+    [
+     "était agréable",
+     "l’odeur"
+    ]
+   ]
+  ],
+  "648": [
+   [
+    "Le temps était mauvais aujourd’hui.",
+    [
+     "était mauvais",
+     "le temps",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La réponse de l’élève était mauvaise à l’examen.",
+    [
+     "était mauvaise",
+     "la réponse",
+     "de l’élève",
+     "à",
+     "l’examen"
+    ]
+   ],
+   [
+    "La nouvelle nous a attristés.",
+    [
+     "nous a attristés",
+     "la nouvelle"
+    ]
+   ]
+  ],
+  "649": [
+   [
+    "L’homme s’est installé en ville.",
+    [
+     "s’est installé",
+     "l’homme",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "La famille s’est installée dans la nouvelle maison.",
+    [
+     "s’est installée",
+     "la famille",
+     "dans",
+     "la maison",
+     "nouvelle"
+    ]
+   ],
+   [
+    "L’affaire s’est calmée après la discussion.",
+    [
+     "s’est calmée",
+     "l’affaire",
+     "après",
+     "la discussion"
+    ]
+   ]
+  ],
+  "650": [
+   [
+    "L’homme a déménagé dans la grande ville.",
+    [
+     "a déménagé",
+     "l’homme",
+     "dans",
+     "la ville",
+     "grande"
+    ]
+   ],
+   [
+    "La famille a déménagé dans une nouvelle maison.",
+    [
+     "a déménagé",
+     "la famille",
+     "dans",
+     "une maison",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Nous avons déménagé du village à la ville.",
+    [
+     "nous avons déménagé",
+     "du",
+     "village",
+     "à",
+     "la ville"
+    ]
+   ]
+  ]
+ }
+}

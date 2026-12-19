@@ -1,0 +1,1502 @@
+{
+ "words": {
+  "501": [
+   "monter (à cheval, en véhicule)",
+   "l’équitation / le fait de monter"
+  ],
+  "502": [
+   "attendre",
+   "l’attente"
+  ],
+  "503": [
+   "parler",
+   "la parole"
+  ],
+  "504": [
+   "arriver",
+   "l’arrivée"
+  ],
+  "505": [
+   "payer / pousser",
+   "le paiement"
+  ],
+  "506": [
+   "être présent / assister",
+   "la présence"
+  ],
+  "507": [
+   "essayer / tester",
+   "l’essai"
+  ],
+  "508": [
+   "informer / annoncer",
+   "l’information"
+  ],
+  "509": [
+   "conduire / diriger",
+   "la direction"
+  ],
+  "510": [
+   "louer",
+   "la location"
+  ],
+  "511": [
+   "s’approcher",
+   "l’approche"
+  ],
+  "512": [
+   "être absent",
+   "l’absence"
+  ],
+  "513": [
+   "découvrir",
+   "la découverte"
+  ],
+  "514": [
+   "échouer (à un examen)",
+   "l’échec"
+  ],
+  "515": [
+   "passer (du temps)",
+   "le fait de passer"
+  ],
+  "516": [
+   "le pays"
+  ],
+  "517": [
+   "le village"
+  ],
+  "518": [
+   "la langue"
+  ],
+  "519": [
+   "la question"
+  ],
+  "520": [
+   "la réponse"
+  ],
+  "521": [
+   "la nouvelle"
+  ],
+  "522": [
+   "le rendez-vous"
+  ],
+  "523": [
+   "la famille"
+  ],
+  "524": [
+   "le fils"
+  ],
+  "525": [
+   "la fille"
+  ],
+  "526": [
+   "la couleur"
+  ],
+  "527": [
+   "la rue (grande)"
+  ],
+  "528": [
+   "l’hôtel / l’auberge"
+  ],
+  "529": [
+   "la cuisine"
+  ],
+  "530": [
+   "la salle de bain"
+  ],
+  "531": [
+   "le bureau"
+  ],
+  "532": [
+   "le navire"
+  ],
+  "533": [
+   "la barque"
+  ],
+  "534": [
+   "le chameau"
+  ],
+  "535": [
+   "la vache"
+  ],
+  "536": [
+   "le lion"
+  ],
+  "537": [
+   "le médicament"
+  ],
+  "538": [
+   "l’espoir"
+  ],
+  "539": [
+   "la lettre / le message"
+  ],
+  "540": [
+   "l’adresse / le titre"
+  ],
+  "541": [
+   "le cadeau"
+  ],
+  "542": [
+   "le billet"
+  ],
+  "543": [
+   "le journal"
+  ],
+  "544": [
+   "la paix / le salut"
+  ],
+  "545": [
+   "mille"
+  ],
+  "546": [
+   "sincère / honnête"
+  ],
+  "547": [
+   "bon / agréable"
+  ],
+  "548": [
+   "léger (poids)"
+  ],
+  "549": [
+   "laid"
+  ],
+  "550": [
+   "doux / sucré"
+  ]
+ },
+ "sentences": {
+  "501": [
+   [
+    "L’homme a monté le chameau.",
+    [
+     "a monté",
+     "l’homme",
+     "le chameau"
+    ]
+   ],
+   [
+    "Nous avons pris le train pour la ville.",
+    [
+     "nous avons pris",
+     "le train",
+     "pour",
+     "la ville"
+    ]
+   ],
+   [
+    "La femme a monté le cheval.",
+    [
+     "a monté",
+     "la femme",
+     "le cheval"
+    ]
+   ]
+  ],
+  "502": [
+   [
+    "L’homme a attendu le bus.",
+    [
+     "a attendu",
+     "l’homme",
+     "le bus"
+    ]
+   ],
+   [
+    "Nous avons attendu le médecin au cabinet.",
+    [
+     "nous avons attendu",
+     "le médecin",
+     "dans",
+     "le cabinet"
+    ]
+   ],
+   [
+    "La fille a attendu sa mère.",
+    [
+     "a attendu",
+     "la fille",
+     "sa mère"
+    ]
+   ]
+  ],
+  "503": [
+   [
+    "L’homme a parlé arabe.",
+    [
+     "a parlé",
+     "l’homme",
+     "arabe"
+    ]
+   ],
+   [
+    "La femme a parlé avec son amie.",
+    [
+     "a parlé",
+     "la femme",
+     "avec",
+     "son amie"
+    ]
+   ],
+   [
+    "Le professeur a parlé de la leçon.",
+    [
+     "a parlé",
+     "le professeur",
+     "de",
+     "la leçon"
+    ]
+   ]
+  ],
+  "504": [
+   [
+    "L’invité est arrivé à la maison.",
+    [
+     "est arrivé",
+     "l’invité",
+     "à",
+     "la maison"
+    ]
+   ],
+   [
+    "La caravane est arrivée du désert.",
+    [
+     "est arrivée",
+     "la caravane",
+     "du",
+     "désert"
+    ]
+   ],
+   [
+    "Nous sommes arrivés tôt en ville.",
+    [
+     "nous sommes arrivés",
+     "dans",
+     "la ville",
+     "tôt"
+    ]
+   ]
+  ],
+  "505": [
+   [
+    "L’homme a payé le prix.",
+    [
+     "a payé",
+     "l’homme",
+     "le prix"
+    ]
+   ],
+   [
+    "La femme a payé l’argent.",
+    [
+     "a payé",
+     "la femme",
+     "l’argent"
+    ]
+   ],
+   [
+    "Nous avons payé le loyer à l’échéance.",
+    [
+     "nous avons payé",
+     "le loyer",
+     "à",
+     "l’échéance"
+    ]
+   ]
+  ],
+  "506": [
+   [
+    "Les élèves ont assisté au cours.",
+    [
+     "ont assisté",
+     "les élèves",
+     "le cours"
+    ]
+   ],
+   [
+    "La femme a assisté à la réunion.",
+    [
+     "a assisté",
+     "la femme",
+     "à la réunion"
+    ]
+   ],
+   [
+    "Nous avons assisté ensemble à la fête.",
+    [
+     "nous avons assisté",
+     "à la fête",
+     "ensemble"
+    ]
+   ]
+  ],
+  "507": [
+   [
+    "L’homme a goûté le nouveau plat.",
+    [
+     "a goûté",
+     "l’homme",
+     "le plat",
+     "nouveau"
+    ]
+   ],
+   [
+    "La fille a essayé la chemise.",
+    [
+     "a essayé",
+     "la fille",
+     "la chemise"
+    ]
+   ],
+   [
+    "Nous avons essayé ce stylo.",
+    [
+     "nous avons essayé",
+     "ce",
+     "stylo"
+    ]
+   ]
+  ],
+  "508": [
+   [
+    "L’homme a annoncé la nouvelle à son ami.",
+    [
+     "a annoncé",
+     "l’homme",
+     "à son ami",
+     "la nouvelle"
+    ]
+   ],
+   [
+    "La femme a signalé l’erreur à sa mère.",
+    [
+     "a signalé",
+     "la femme",
+     "à sa mère",
+     "l’erreur"
+    ]
+   ],
+   [
+    "Le professeur nous a communiqué la date de l’examen.",
+    [
+     "nous a communiqué",
+     "le professeur",
+     "la date",
+     "de l’examen"
+    ]
+   ]
+  ],
+  "509": [
+   [
+    "L’homme a conduit la voiture.",
+    [
+     "a conduit",
+     "l’homme",
+     "la voiture"
+    ]
+   ],
+   [
+    "La femme a dirigé l’équipe.",
+    [
+     "a dirigé",
+     "la femme",
+     "l’équipe"
+    ]
+   ],
+   [
+    "Le guide nous a menés à la montagne.",
+    [
+     "nous a menés",
+     "le guide",
+     "à",
+     "la montagne"
+    ]
+   ]
+  ],
+  "510": [
+   [
+    "L’homme a loué un appartement.",
+    [
+     "a loué",
+     "l’homme",
+     "un appartement"
+    ]
+   ],
+   [
+    "La famille a loué une voiture.",
+    [
+     "a loué",
+     "la famille",
+     "une voiture"
+    ]
+   ],
+   [
+    "Nous avons loué une chambre à l’hôtel.",
+    [
+     "nous avons loué",
+     "une chambre",
+     "à",
+     "l’hôtel"
+    ]
+   ]
+  ],
+  "511": [
+   [
+    "Le train s’est approché de la gare.",
+    [
+     "s’est approché",
+     "le train",
+     "de",
+     "la gare"
+    ]
+   ],
+   [
+    "Le bateau s’est approché de la plage.",
+    [
+     "s’est approché",
+     "le bateau",
+     "de",
+     "la plage"
+    ]
+   ],
+   [
+    "Nous nous sommes approchés du village.",
+    [
+     "nous nous sommes approchés",
+     "du",
+     "village"
+    ]
+   ]
+  ],
+  "512": [
+   [
+    "L’élève était absent de l’école.",
+    [
+     "était absent",
+     "l’élève",
+     "de",
+     "l’école"
+    ]
+   ],
+   [
+    "Le soleil s’est couché le soir.",
+    [
+     "s’est couché",
+     "le soleil",
+     "le",
+     "soir"
+    ]
+   ],
+   [
+    "L’homme était absent du travail hier.",
+    [
+     "était absent",
+     "l’homme",
+     "du",
+     "travail",
+     "hier"
+    ]
+   ]
+  ],
+  "513": [
+   [
+    "Les scientifiques ont découvert une nouvelle voie.",
+    [
+     "ont découvert",
+     "les scientifiques",
+     "une voie",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Le garçon a découvert un secret.",
+    [
+     "a découvert",
+     "le garçon",
+     "un secret"
+    ]
+   ],
+   [
+    "Nous avons découvert un bel endroit.",
+    [
+     "nous avons découvert",
+     "un endroit",
+     "beau"
+    ]
+   ]
+  ],
+  "514": [
+   [
+    "L’élève a échoué à l’examen.",
+    [
+     "a échoué",
+     "l’élève",
+     "à",
+     "l’examen"
+    ]
+   ],
+   [
+    "Le garçon a échoué en mathématiques.",
+    [
+     "a échoué",
+     "le garçon",
+     "en",
+     "mathématiques"
+    ]
+   ],
+   [
+    "L’ouvrier a échoué au test.",
+    [
+     "a échoué",
+     "l’ouvrier",
+     "au",
+     "test"
+    ]
+   ]
+  ],
+  "515": [
+   [
+    "L’homme a passé les vacances au village.",
+    [
+     "a passé",
+     "l’homme",
+     "les vacances",
+     "au",
+     "village"
+    ]
+   ],
+   [
+    "La famille a passé la soirée à la maison.",
+    [
+     "a passé",
+     "la famille",
+     "la soirée",
+     "à",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous avons passé une heure dans le jardin.",
+    [
+     "nous avons passé",
+     "une heure",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "516": [
+   [
+    "Mon pays est grand.",
+    [
+     "mon pays",
+     "grand"
+    ]
+   ],
+   [
+    "C’est un beau pays.",
+    [
+     "ceci",
+     "un pays",
+     "beau"
+    ]
+   ],
+   [
+    "J’aime mon pays.",
+    [
+     "j’aime",
+     "mon pays"
+    ]
+   ]
+  ],
+  "517": [
+   [
+    "Le village est petit.",
+    [
+     "le village",
+     "petit"
+    ]
+   ],
+   [
+    "Nous avons vécu au village.",
+    [
+     "nous avons vécu",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "Mon village est beau.",
+    [
+     "mon village",
+     "beau"
+    ]
+   ]
+  ],
+  "518": [
+   [
+    "La langue arabe est belle.",
+    [
+     "la langue",
+     "arabe",
+     "belle"
+    ]
+   ],
+   [
+    "J’apprends une nouvelle langue.",
+    [
+     "j’apprends",
+     "une langue",
+     "nouvelle"
+    ]
+   ],
+   [
+    "La langue du Coran est l’arabe.",
+    [
+     "la langue",
+     "du Coran",
+     "arabe"
+    ]
+   ]
+  ],
+  "519": [
+   [
+    "La question est facile.",
+    [
+     "la question",
+     "facile"
+    ]
+   ],
+   [
+    "L’élève a posé une question.",
+    [
+     "a posé",
+     "l’élève",
+     "une question"
+    ]
+   ],
+   [
+    "J’ai une question.",
+    [
+     "j’ai",
+     "une question",
+     "une"
+    ]
+   ]
+  ],
+  "520": [
+   [
+    "La réponse est juste.",
+    [
+     "la réponse",
+     "juste"
+    ]
+   ],
+   [
+    "L’homme a donné une réponse claire.",
+    [
+     "a donné",
+     "l’homme",
+     "une réponse",
+     "claire"
+    ]
+   ],
+   [
+    "Les élèves ont regardé la réponse.",
+    [
+     "ont regardé",
+     "les élèves",
+     "vers",
+     "la réponse"
+    ]
+   ]
+  ],
+  "521": [
+   [
+    "La nouvelle est vraie.",
+    [
+     "la nouvelle",
+     "vraie"
+    ]
+   ],
+   [
+    "Nous avons entendu une nouvelle récente.",
+    [
+     "nous avons entendu",
+     "une nouvelle",
+     "récente"
+    ]
+   ],
+   [
+    "La bonne nouvelle nous réjouit.",
+    [
+     "la nouvelle",
+     "bonne",
+     "nous réjouit"
+    ]
+   ]
+  ],
+  "522": [
+   [
+    "Le rendez-vous est le matin.",
+    [
+     "le rendez-vous",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "J’ai rendez-vous chez le médecin.",
+    [
+     "j’ai",
+     "un rendez-vous",
+     "chez",
+     "le médecin"
+    ]
+   ],
+   [
+    "L’homme a changé son rendez-vous.",
+    [
+     "a changé",
+     "l’homme",
+     "son rendez-vous"
+    ]
+   ]
+  ],
+  "523": [
+   [
+    "Ma famille est grande.",
+    [
+     "ma famille",
+     "grande"
+    ]
+   ],
+   [
+    "La famille vit dans la maison.",
+    [
+     "vit",
+     "la famille",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "J’aime ma famille.",
+    [
+     "j’aime",
+     "ma famille"
+    ]
+   ]
+  ],
+  "524": [
+   [
+    "Le fils est petit.",
+    [
+     "le fils",
+     "petit"
+    ]
+   ],
+   [
+    "L’homme a deux fils.",
+    [
+     "a",
+     "l’homme",
+     "deux fils"
+    ]
+   ],
+   [
+    "Mon fils étudie à l’école.",
+    [
+     "mon fils",
+     "étudie",
+     "à",
+     "l’école"
+    ]
+   ]
+  ],
+  "525": [
+   [
+    "La fille est gentille.",
+    [
+     "la fille",
+     "gentille"
+    ]
+   ],
+   [
+    "L’homme a une fille.",
+    [
+     "l’homme a",
+     "une fille",
+     "une"
+    ]
+   ],
+   [
+    "Ma fille aime la lecture.",
+    [
+     "ma fille",
+     "aime",
+     "la lecture"
+    ]
+   ]
+  ],
+  "526": [
+   [
+    "Cette couleur est belle.",
+    [
+     "cette",
+     "couleur",
+     "belle"
+    ]
+   ],
+   [
+    "La couleur du ciel est bleue.",
+    [
+     "la couleur",
+     "du ciel",
+     "bleue"
+    ]
+   ],
+   [
+    "J’aime cette couleur.",
+    [
+     "j’aime",
+     "cette",
+     "couleur"
+    ]
+   ]
+  ],
+  "527": [
+   [
+    "La rue est large.",
+    [
+     "la rue",
+     "large"
+    ]
+   ],
+   [
+    "L’homme marche dans la rue.",
+    [
+     "marche",
+     "l’homme",
+     "dans",
+     "la rue"
+    ]
+   ],
+   [
+    "Il y a beaucoup de gens dans la rue.",
+    [
+     "dans",
+     "la rue",
+     "des gens",
+     "nombreux"
+    ]
+   ]
+  ],
+  "528": [
+   [
+    "L’hôtel est grand.",
+    [
+     "l’hôtel",
+     "grand"
+    ]
+   ],
+   [
+    "L’homme a dormi à l’hôtel.",
+    [
+     "a dormi",
+     "l’homme",
+     "à",
+     "l’hôtel"
+    ]
+   ],
+   [
+    "Nous avons passé la nuit dans un hôtel proche.",
+    [
+     "nous avons passé la nuit",
+     "dans",
+     "un hôtel",
+     "proche"
+    ]
+   ]
+  ],
+  "529": [
+   [
+    "La cuisine est propre.",
+    [
+     "la cuisine",
+     "propre"
+    ]
+   ],
+   [
+    "La mère fait la cuisine dans la cuisine.",
+    [
+     "cuisine",
+     "la mère",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "Notre cuisine est petite.",
+    [
+     "notre cuisine",
+     "petite"
+    ]
+   ]
+  ],
+  "530": [
+   [
+    "La salle de bain est propre.",
+    [
+     "la salle de bain",
+     "propre"
+    ]
+   ],
+   [
+    "L’homme se lave dans la salle de bain.",
+    [
+     "se lave",
+     "l’homme",
+     "dans",
+     "la salle de bain"
+    ]
+   ],
+   [
+    "La salle de bain est près de la chambre.",
+    [
+     "la salle de bain",
+     "proche",
+     "de",
+     "la chambre"
+    ]
+   ]
+  ],
+  "531": [
+   [
+    "Le bureau est neuf.",
+    [
+     "le bureau",
+     "neuf"
+    ]
+   ],
+   [
+    "L’homme travaille au bureau.",
+    [
+     "travaille",
+     "l’homme",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "Il a posé le livre sur le bureau.",
+    [
+     "a posé",
+     "le livre",
+     "sur",
+     "le bureau"
+    ]
+   ]
+  ],
+  "532": [
+   [
+    "Le navire est grand.",
+    [
+     "le navire",
+     "grand"
+    ]
+   ],
+   [
+    "Le navire traverse la mer.",
+    [
+     "traverse",
+     "le navire",
+     "la mer"
+    ]
+   ],
+   [
+    "Nous sommes montés à bord du navire.",
+    [
+     "nous sommes montés",
+     "le navire"
+    ]
+   ]
+  ],
+  "533": [
+   [
+    "La barque est petite.",
+    [
+     "la barque",
+     "petite"
+    ]
+   ],
+   [
+    "Le pêcheur monte dans la barque.",
+    [
+     "monte",
+     "le pêcheur",
+     "la barque"
+    ]
+   ],
+   [
+    "La barque est sur l’eau.",
+    [
+     "la barque",
+     "sur",
+     "l’eau"
+    ]
+   ]
+  ],
+  "534": [
+   [
+    "Le chameau marche dans le désert.",
+    [
+     "le chameau",
+     "marche",
+     "dans",
+     "le désert"
+    ]
+   ],
+   [
+    "Le chameau a porté les marchandises.",
+    [
+     "a porté",
+     "le chameau",
+     "les marchandises"
+    ]
+   ],
+   [
+    "Le chameau est un grand animal.",
+    [
+     "le chameau",
+     "un animal",
+     "grand"
+    ]
+   ]
+  ],
+  "535": [
+   [
+    "La vache donne du lait.",
+    [
+     "la vache",
+     "donne",
+     "le lait"
+    ]
+   ],
+   [
+    "Le paysan a gardé la vache.",
+    [
+     "a gardé",
+     "le paysan",
+     "la vache"
+    ]
+   ],
+   [
+    "La vache est dans le champ.",
+    [
+     "la vache",
+     "dans",
+     "le champ"
+    ]
+   ]
+  ],
+  "536": [
+   [
+    "Le lion est un animal fort.",
+    [
+     "le lion",
+     "un animal",
+     "fort"
+    ]
+   ],
+   [
+    "Le lion vit dans la forêt.",
+    [
+     "vit",
+     "le lion",
+     "dans",
+     "la forêt"
+    ]
+   ],
+   [
+    "Nous avons vu un lion dans le parc.",
+    [
+     "nous avons vu",
+     "un lion",
+     "dans",
+     "le parc"
+    ]
+   ]
+  ],
+  "537": [
+   [
+    "Le médicament est amer.",
+    [
+     "le médicament",
+     "amer"
+    ]
+   ],
+   [
+    "L’homme a pris le médicament.",
+    [
+     "a pris",
+     "l’homme",
+     "le médicament"
+    ]
+   ],
+   [
+    "La femme a acheté un médicament à la pharmacie.",
+    [
+     "a acheté",
+     "la femme",
+     "un médicament",
+     "à",
+     "la pharmacie"
+    ]
+   ]
+  ],
+  "538": [
+   [
+    "L’espoir est grand dans le cœur.",
+    [
+     "l’espoir",
+     "grand",
+     "dans",
+     "le cœur"
+    ]
+   ],
+   [
+    "Nous avons de l’espoir pour l’avenir.",
+    [
+     "nous avons",
+     "un espoir",
+     "dans",
+     "l’avenir"
+    ]
+   ],
+   [
+    "L’espoir nous aide dans la vie.",
+    [
+     "l’espoir",
+     "nous aide",
+     "dans",
+     "la vie"
+    ]
+   ]
+  ],
+  "539": [
+   [
+    "La lettre est de mon ami.",
+    [
+     "la lettre",
+     "de",
+     "mon ami"
+    ]
+   ],
+   [
+    "La femme a écrit une longue lettre.",
+    [
+     "a écrit",
+     "la femme",
+     "une lettre",
+     "longue"
+    ]
+   ],
+   [
+    "La lettre est arrivée par la poste.",
+    [
+     "est arrivée",
+     "la lettre",
+     "par la poste"
+    ]
+   ]
+  ],
+  "540": [
+   [
+    "L’adresse est sur l’enveloppe.",
+    [
+     "l’adresse",
+     "sur",
+     "l’enveloppe"
+    ]
+   ],
+   [
+    "L’homme a écrit son adresse.",
+    [
+     "a écrit",
+     "l’homme",
+     "son adresse"
+    ]
+   ],
+   [
+    "Quelle est ton adresse ?",
+    [
+     "quelle est",
+     "ton adresse"
+    ]
+   ]
+  ],
+  "541": [
+   [
+    "Le cadeau est beau.",
+    [
+     "le cadeau",
+     "beau"
+    ]
+   ],
+   [
+    "Mon ami m’a offert un cadeau.",
+    [
+     "m’a donné",
+     "mon ami",
+     "un cadeau"
+    ]
+   ],
+   [
+    "Le cadeau de la fête est grand.",
+    [
+     "le cadeau",
+     "de la fête",
+     "grand"
+    ]
+   ]
+  ],
+  "542": [
+   [
+    "Le billet est cher.",
+    [
+     "le billet",
+     "cher"
+    ]
+   ],
+   [
+    "Nous avons acheté deux billets de train.",
+    [
+     "nous avons acheté",
+     "deux billets",
+     "pour le train"
+    ]
+   ],
+   [
+    "L’homme a perdu son billet.",
+    [
+     "a perdu",
+     "l’homme",
+     "son billet"
+    ]
+   ]
+  ],
+  "543": [
+   [
+    "Le journal est récent.",
+    [
+     "le journal",
+     "récent"
+    ]
+   ],
+   [
+    "L’homme lit le journal chaque matin.",
+    [
+     "lit",
+     "l’homme",
+     "le journal",
+     "chaque",
+     "matin"
+    ]
+   ],
+   [
+    "La nouvelle a été écrite dans le journal.",
+    [
+     "a été écrite",
+     "la nouvelle",
+     "dans",
+     "le journal"
+    ]
+   ]
+  ],
+  "544": [
+   [
+    "La paix est un bien pour les gens.",
+    [
+     "la paix",
+     "un bien",
+     "pour les gens"
+    ]
+   ],
+   [
+    "Les gens veulent la paix.",
+    [
+     "veulent",
+     "les gens",
+     "la paix"
+    ]
+   ],
+   [
+    "Que la paix d’Allah soit sur vous.",
+    [
+     "la paix",
+     "d’Allah",
+     "soit sur vous"
+    ]
+   ]
+  ],
+  "545": [
+   [
+    "Le prix est de mille dinars.",
+    [
+     "le prix",
+     "mille",
+     "dinars"
+    ]
+   ],
+   [
+    "Nous avons lu mille livres.",
+    [
+     "nous avons lu",
+     "mille",
+     "livres"
+    ]
+   ],
+   [
+    "C’est une maison vieille de mille ans.",
+    [
+     "ceci",
+     "une maison",
+     "son âge",
+     "mille",
+     "ans"
+    ]
+   ]
+  ],
+  "546": [
+   [
+    "L’homme est honnête.",
+    [
+     "l’homme",
+     "honnête"
+    ]
+   ],
+   [
+    "Mon ami est sincère dans ses paroles.",
+    [
+     "mon ami",
+     "sincère",
+     "dans",
+     "ses paroles"
+    ]
+   ],
+   [
+    "Le garçon honnête est aimé.",
+    [
+     "le garçon",
+     "honnête",
+     "aimé"
+    ]
+   ]
+  ],
+  "547": [
+   [
+    "Cet homme est bon.",
+    [
+     "cet",
+     "homme",
+     "bon"
+    ]
+   ],
+   [
+    "La nourriture est bonne.",
+    [
+     "la nourriture",
+     "bonne"
+    ]
+   ],
+   [
+    "Il fait de bonnes actions.",
+    [
+     "il fait",
+     "l’action",
+     "bonne"
+    ]
+   ]
+  ],
+  "548": [
+   [
+    "Le sac est léger.",
+    [
+     "le sac",
+     "léger"
+    ]
+   ],
+   [
+    "Le garçon a porté une charge légère.",
+    [
+     "a porté",
+     "le garçon",
+     "une charge",
+     "légère"
+    ]
+   ],
+   [
+    "Ce tissu est léger.",
+    [
+     "ce",
+     "tissu",
+     "léger"
+    ]
+   ]
+  ],
+  "549": [
+   [
+    "Ce spectacle est laid.",
+    [
+     "ce",
+     "spectacle",
+     "laid"
+    ]
+   ],
+   [
+    "L’acte laid n’est pas accepté.",
+    [
+     "l’acte",
+     "laid",
+     "ne pas",
+     "est accepté"
+    ]
+   ],
+   [
+    "C’est laid de mentir.",
+    [
+     "laid",
+     "de",
+     "mentir"
+    ]
+   ]
+  ],
+  "550": [
+   [
+    "Le goût du miel est doux.",
+    [
+     "le goût",
+     "du miel",
+     "doux"
+    ]
+   ],
+   [
+    "La pomme est sucrée.",
+    [
+     "la pomme",
+     "sucrée"
+    ]
+   ],
+   [
+    "Nous avons bu du thé sucré.",
+    [
+     "nous avons bu",
+     "du thé",
+     "sucré"
+    ]
+   ]
+  ]
+ }
+}

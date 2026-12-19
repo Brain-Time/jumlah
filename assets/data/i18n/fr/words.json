@@ -2201,5 +2201,850 @@
 {
 "id": 500,
 "translation": "calme / tranquille"
+},
+{
+"id": 501,
+"translation": "monter (à cheval, en véhicule)",
+"masdar_translation": "l’équitation / le fait de monter"
+},
+{
+"id": 502,
+"translation": "attendre",
+"masdar_translation": "l’attente"
+},
+{
+"id": 503,
+"translation": "parler",
+"masdar_translation": "la parole"
+},
+{
+"id": 504,
+"translation": "arriver",
+"masdar_translation": "l’arrivée"
+},
+{
+"id": 505,
+"translation": "payer / pousser",
+"masdar_translation": "le paiement"
+},
+{
+"id": 506,
+"translation": "être présent / assister",
+"masdar_translation": "la présence"
+},
+{
+"id": 507,
+"translation": "essayer / tester",
+"masdar_translation": "l’essai"
+},
+{
+"id": 508,
+"translation": "informer / annoncer",
+"masdar_translation": "l’information"
+},
+{
+"id": 509,
+"translation": "conduire / diriger",
+"masdar_translation": "la direction"
+},
+{
+"id": 510,
+"translation": "louer",
+"masdar_translation": "la location"
+},
+{
+"id": 511,
+"translation": "s’approcher",
+"masdar_translation": "l’approche"
+},
+{
+"id": 512,
+"translation": "être absent",
+"masdar_translation": "l’absence"
+},
+{
+"id": 513,
+"translation": "découvrir",
+"masdar_translation": "la découverte"
+},
+{
+"id": 514,
+"translation": "échouer (à un examen)",
+"masdar_translation": "l’échec"
+},
+{
+"id": 515,
+"translation": "passer (du temps)",
+"masdar_translation": "le fait de passer"
+},
+{
+"id": 516,
+"translation": "le pays"
+},
+{
+"id": 517,
+"translation": "le village"
+},
+{
+"id": 518,
+"translation": "la langue"
+},
+{
+"id": 519,
+"translation": "la question"
+},
+{
+"id": 520,
+"translation": "la réponse"
+},
+{
+"id": 521,
+"translation": "la nouvelle"
+},
+{
+"id": 522,
+"translation": "le rendez-vous"
+},
+{
+"id": 523,
+"translation": "la famille"
+},
+{
+"id": 524,
+"translation": "le fils"
+},
+{
+"id": 525,
+"translation": "la fille"
+},
+{
+"id": 526,
+"translation": "la couleur"
+},
+{
+"id": 527,
+"translation": "la rue (grande)"
+},
+{
+"id": 528,
+"translation": "l’hôtel / l’auberge"
+},
+{
+"id": 529,
+"translation": "la cuisine"
+},
+{
+"id": 530,
+"translation": "la salle de bain"
+},
+{
+"id": 531,
+"translation": "le bureau"
+},
+{
+"id": 532,
+"translation": "le navire"
+},
+{
+"id": 533,
+"translation": "la barque"
+},
+{
+"id": 534,
+"translation": "le chameau"
+},
+{
+"id": 535,
+"translation": "la vache"
+},
+{
+"id": 536,
+"translation": "le lion"
+},
+{
+"id": 537,
+"translation": "le médicament"
+},
+{
+"id": 538,
+"translation": "l’espoir"
+},
+{
+"id": 539,
+"translation": "la lettre / le message"
+},
+{
+"id": 540,
+"translation": "l’adresse / le titre"
+},
+{
+"id": 541,
+"translation": "le cadeau"
+},
+{
+"id": 542,
+"translation": "le billet"
+},
+{
+"id": 543,
+"translation": "le journal"
+},
+{
+"id": 544,
+"translation": "la paix / le salut"
+},
+{
+"id": 545,
+"translation": "mille"
+},
+{
+"id": 546,
+"translation": "sincère / honnête"
+},
+{
+"id": 547,
+"translation": "bon / agréable"
+},
+{
+"id": 548,
+"translation": "léger (poids)"
+},
+{
+"id": 549,
+"translation": "laid"
+},
+{
+"id": 550,
+"translation": "doux / sucré"
+},
+{
+"id": 551,
+"translation": "un"
+},
+{
+"id": 552,
+"translation": "deux"
+},
+{
+"id": 553,
+"translation": "trois"
+},
+{
+"id": 554,
+"translation": "quatre"
+},
+{
+"id": 555,
+"translation": "cinq"
+},
+{
+"id": 556,
+"translation": "six"
+},
+{
+"id": 557,
+"translation": "sept"
+},
+{
+"id": 558,
+"translation": "huit"
+},
+{
+"id": 559,
+"translation": "neuf"
+},
+{
+"id": 560,
+"translation": "dix"
+},
+{
+"id": 561,
+"translation": "cent"
+},
+{
+"id": 562,
+"translation": "se taire",
+"masdar_translation": "le silence"
+},
+{
+"id": 563,
+"translation": "utiliser",
+"masdar_translation": "l’utilisation"
+},
+{
+"id": 564,
+"translation": "téléphoner / entrer en contact",
+"masdar_translation": "le contact"
+},
+{
+"id": 565,
+"translation": "travailler",
+"masdar_translation": "le travail"
+},
+{
+"id": 566,
+"translation": "devenir",
+"masdar_translation": "le devenir"
+},
+{
+"id": 567,
+"translation": "transporter / transférer",
+"masdar_translation": "le transport"
+},
+{
+"id": 568,
+"translation": "compter",
+"masdar_translation": "le comptage"
+},
+{
+"id": 569,
+"translation": "changer / échanger",
+"masdar_translation": "l’échange"
+},
+{
+"id": 570,
+"translation": "mesurer",
+"masdar_translation": "la mesure"
+},
+{
+"id": 571,
+"translation": "partir / démarrer",
+"masdar_translation": "le départ"
+},
+{
+"id": 572,
+"translation": "se plaindre",
+"masdar_translation": "la plainte"
+},
+{
+"id": 573,
+"translation": "traverser / réussir (examen)",
+"masdar_translation": "la réussite"
+},
+{
+"id": 574,
+"translation": "durer / continuer",
+"masdar_translation": "la continuation"
+},
+{
+"id": 575,
+"translation": "dépenser (de l’argent)",
+"masdar_translation": "la dépense"
+},
+{
+"id": 576,
+"translation": "tester / mettre à l’épreuve",
+"masdar_translation": "le test"
+},
+{
+"id": 577,
+"translation": "la demeure / la maison d’habitation"
+},
+{
+"id": 578,
+"translation": "la place / la cour"
+},
+{
+"id": 579,
+"translation": "la boisson"
+},
+{
+"id": 580,
+"translation": "l’œuf"
+},
+{
+"id": 581,
+"translation": "le lait"
+},
+{
+"id": 582,
+"translation": "le fromage"
+},
+{
+"id": 583,
+"translation": "le vêtement"
+},
+{
+"id": 584,
+"translation": "le corps"
+},
+{
+"id": 585,
+"translation": "le pied"
+},
+{
+"id": 586,
+"translation": "le genou"
+},
+{
+"id": 587,
+"translation": "la dent"
+},
+{
+"id": 588,
+"translation": "la maladie"
+},
+{
+"id": 589,
+"translation": "la santé"
+},
+{
+"id": 590,
+"translation": "le traitement / la thérapie"
+},
+{
+"id": 591,
+"translation": "le matin"
+},
+{
+"id": 592,
+"translation": "l’après-midi / l’époque"
+},
+{
+"id": 593,
+"translation": "demain"
+},
+{
+"id": 594,
+"translation": "la semaine"
+},
+{
+"id": 595,
+"translation": "la minute"
+},
+{
+"id": 596,
+"translation": "le moment / l’instant"
+},
+{
+"id": 597,
+"translation": "la fin"
+},
+{
+"id": 598,
+"translation": "le début"
+},
+{
+"id": 599,
+"translation": "la fois / une fois"
+},
+{
+"id": 600,
+"translation": "l’aéroport"
+},
+{
+"id": 601,
+"translation": "le train"
+},
+{
+"id": 602,
+"translation": "la voiture"
+},
+{
+"id": 603,
+"translation": "le véhicule / la barque"
+},
+{
+"id": 604,
+"translation": "les bagages"
+},
+{
+"id": 605,
+"translation": "le sac / la valise"
+},
+{
+"id": 606,
+"translation": "le voisin"
+},
+{
+"id": 607,
+"translation": "l’invité"
+},
+{
+"id": 608,
+"translation": "le certificat / le diplôme"
+},
+{
+"id": 609,
+"translation": "la bibliothèque"
+},
+{
+"id": 610,
+"translation": "le devoir / l’obligation"
+},
+{
+"id": 611,
+"translation": "le sens"
+},
+{
+"id": 612,
+"translation": "la traduction"
+},
+{
+"id": 613,
+"translation": "le repos"
+},
+{
+"id": 614,
+"translation": "le bonheur"
+},
+{
+"id": 615,
+"translation": "la fatigue"
+},
+{
+"id": 616,
+"translation": "l’idée"
+},
+{
+"id": 617,
+"translation": "le but / la cible"
+},
+{
+"id": 618,
+"translation": "l’usine"
+},
+{
+"id": 619,
+"translation": "la ferme"
+},
+{
+"id": 620,
+"translation": "le professeur / l’enseignant"
+},
+{
+"id": 621,
+"translation": "l’écrivain / le scribe"
+},
+{
+"id": 622,
+"translation": "le loup"
+},
+{
+"id": 623,
+"translation": "l’éléphant"
+},
+{
+"id": 624,
+"translation": "les moutons"
+},
+{
+"id": 625,
+"translation": "la poule"
+},
+{
+"id": 626,
+"translation": "l’âne"
+},
+{
+"id": 627,
+"translation": "le poisson"
+},
+{
+"id": 628,
+"translation": "le lac"
+},
+{
+"id": 629,
+"translation": "calme"
+},
+{
+"id": 630,
+"translation": "prêt"
+},
+{
+"id": 631,
+"translation": "connu / célèbre"
+},
+{
+"id": 632,
+"translation": "mou / moelleux"
+},
+{
+"id": 633,
+"translation": "dur / sévère"
+},
+{
+"id": 634,
+"translation": "aussi"
+},
+{
+"id": 635,
+"translation": "ensemble"
+},
+{
+"id": 636,
+"translation": "raconter",
+"masdar_translation": "le récit"
+},
+{
+"id": 637,
+"translation": "crier / appeler",
+"masdar_translation": "le cri"
+},
+{
+"id": 638,
+"translation": "participer",
+"masdar_translation": "la participation"
+},
+{
+"id": 639,
+"translation": "diviser / répartir",
+"masdar_translation": "la répartition"
+},
+{
+"id": 640,
+"translation": "améliorer",
+"masdar_translation": "l’amélioration"
+},
+{
+"id": 641,
+"translation": "inaugurer / ouvrir",
+"masdar_translation": "l’ouverture"
+},
+{
+"id": 642,
+"translation": "avancer / progresser",
+"masdar_translation": "le progrès"
+},
+{
+"id": 643,
+"translation": "être en retard / rester en arrière",
+"masdar_translation": "le retard"
+},
+{
+"id": 644,
+"translation": "se soucier de / s’intéresser à",
+"masdar_translation": "l’intérêt"
+},
+{
+"id": 645,
+"translation": "accorder / décerner",
+"masdar_translation": "l’octroi"
+},
+{
+"id": 646,
+"translation": "se tromper / faire une erreur",
+"masdar_translation": "l’erreur"
+},
+{
+"id": 647,
+"translation": "être bon / agréable / avoir bon goût",
+"masdar_translation": "le fait d’être bon"
+},
+{
+"id": 648,
+"translation": "être mauvais",
+"masdar_translation": "le fait d’être mauvais"
+},
+{
+"id": 649,
+"translation": "s’installer / demeurer",
+"masdar_translation": "l’installation"
+},
+{
+"id": 650,
+"translation": "déménager / passer à",
+"masdar_translation": "le déménagement"
+},
+{
+"id": 651,
+"translation": "le lieu / l’endroit"
+},
+{
+"id": 652,
+"translation": "le sujet / le thème"
+},
+{
+"id": 653,
+"translation": "le restaurant"
+},
+{
+"id": 654,
+"translation": "le café"
+},
+{
+"id": 655,
+"translation": "l’oreiller"
+},
+{
+"id": 656,
+"translation": "la chaussure"
+},
+{
+"id": 657,
+"translation": "la barbe"
+},
+{
+"id": 658,
+"translation": "la cuisse"
+},
+{
+"id": 659,
+"translation": "la côte"
+},
+{
+"id": 660,
+"translation": "le chien"
+},
+{
+"id": 661,
+"translation": "le chat"
+},
+{
+"id": 662,
+"translation": "le corbeau"
+},
+{
+"id": 663,
+"translation": "le coq"
+},
+{
+"id": 664,
+"translation": "le lièvre / le lapin"
+},
+{
+"id": 665,
+"translation": "le renard"
+},
+{
+"id": 666,
+"translation": "l’abeille"
+},
+{
+"id": 667,
+"translation": "le singe"
+},
+{
+"id": 668,
+"translation": "la gazelle"
+},
+{
+"id": 669,
+"translation": "le moineau"
+},
+{
+"id": 670,
+"translation": "la plage"
+},
+{
+"id": 671,
+"translation": "la côte (littoral)"
+},
+{
+"id": 672,
+"translation": "le golfe"
+},
+{
+"id": 673,
+"translation": "l’océan"
+},
+{
+"id": 674,
+"translation": "le brouillard"
+},
+{
+"id": 675,
+"translation": "la tempête"
+},
+{
+"id": 676,
+"translation": "la brise"
+},
+{
+"id": 677,
+"translation": "le toit / la surface"
+},
+{
+"id": 678,
+"translation": "l’air"
+},
+{
+"id": 679,
+"translation": "le verre (matière)"
+},
+{
+"id": 680,
+"translation": "le fer"
+},
+{
+"id": 681,
+"translation": "le bois"
+},
+{
+"id": 682,
+"translation": "la chaîne"
+},
+{
+"id": 683,
+"translation": "le rempart / le mur d’enceinte"
+},
+{
+"id": 684,
+"translation": "le cadenas / la serrure"
+},
+{
+"id": 685,
+"translation": "la classe / le rang"
+},
+{
+"id": 686,
+"translation": "l’élève"
+},
+{
+"id": 687,
+"translation": "l’examen"
+},
+{
+"id": 688,
+"translation": "le résultat"
+},
+{
+"id": 689,
+"translation": "la matière"
+},
+{
+"id": 690,
+"translation": "l’image / la photo"
+},
+{
+"id": 691,
+"translation": "l’arrêt / le parking"
+},
+{
+"id": 692,
+"translation": "la tour"
+},
+{
+"id": 693,
+"translation": "la gare / la station"
+},
+{
+"id": 694,
+"translation": "la place (de ville)"
+},
+{
+"id": 695,
+"translation": "le courage"
+},
+{
+"id": 696,
+"translation": "la liberté"
+},
+{
+"id": 697,
+"translation": "le crime"
+},
+{
+"id": 698,
+"translation": "la vérité / le fait"
+},
+{
+"id": 699,
+"translation": "le métier / l’artisanat"
+},
+{
+"id": 700,
+"translation": "bon / beau"
 }
 ]
