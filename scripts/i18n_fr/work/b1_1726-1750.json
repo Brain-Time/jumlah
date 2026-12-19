@@ -1,0 +1,861 @@
+{
+ "words": {
+  "1726": [
+   "le cours / le déroulement"
+  ],
+  "1727": [
+   "la tradition"
+  ],
+  "1728": [
+   "la proximité"
+  ],
+  "1729": [
+   "la profondeur"
+  ],
+  "1730": [
+   "la longueur"
+  ],
+  "1731": [
+   "le poids"
+  ],
+  "1732": [
+   "le volume"
+  ],
+  "1733": [
+   "la vitesse"
+  ],
+  "1734": [
+   "la position / l’emplacement"
+  ],
+  "1735": [
+   "le côté"
+  ],
+  "1736": [
+   "l’intérieur"
+  ],
+  "1737": [
+   "l’extérieur"
+  ],
+  "1738": [
+   "l’indépendance"
+  ],
+  "1739": [
+   "la revendication"
+  ],
+  "1740": [
+   "l’intention"
+  ],
+  "1741": [
+   "l’ordinateur"
+  ],
+  "1742": [
+   "les informations"
+  ],
+  "1743": [
+   "la sphère céleste / l’astronomie"
+  ],
+  "1744": [
+   "le service"
+  ],
+  "1745": [
+   "l’article"
+  ],
+  "1746": [
+   "l’exemple"
+  ],
+  "1747": [
+   "la collection / le groupe"
+  ],
+  "1748": [
+   "l’activité"
+  ],
+  "1749": [
+   "la région"
+  ],
+  "1750": [
+   "la forteresse"
+  ]
+ },
+ "sentences": {
+  "1726": [
+   [
+    "Le déroulement des événements était surprenant.",
+    [
+     "le déroulement",
+     "des événements",
+     "a été",
+     "surprenant"
+    ]
+   ],
+   [
+    "Le cours des fleuves changera à l’avenir.",
+    [
+     "le cours",
+     "des fleuves",
+     "change",
+     "dans",
+     "l’avenir"
+    ]
+   ],
+   [
+    "Un parcours difficile a mené au succès.",
+    [
+     "un parcours",
+     "difficile",
+     "a mené",
+     "vers",
+     "le succès"
+    ]
+   ]
+  ],
+  "1727": [
+   [
+    "La tradition des ancêtres est préservée dans le village.",
+    [
+     "la tradition",
+     "des ancêtres",
+     "est préservée",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "Une ancienne tradition se manifeste lors des fêtes.",
+    [
+     "une tradition",
+     "ancienne",
+     "se manifeste",
+     "pendant",
+     "les fêtes"
+    ]
+   ],
+   [
+    "La tradition d’hospitalité est célèbre en Orient.",
+    [
+     "la tradition",
+     "de l’hospitalité",
+     "est célèbre",
+     "en",
+     "l’Orient"
+    ]
+   ]
+  ],
+  "1728": [
+   [
+    "La proximité de la mer a rendu la ville touristique.",
+    [
+     "la proximité",
+     "de la ville",
+     "de",
+     "la mer",
+     "l’a rendue",
+     "touristique"
+    ]
+   ],
+   [
+    "La proximité de la maison et de l’école est pratique pour les enfants.",
+    [
+     "la proximité",
+     "de la maison",
+     "de",
+     "l’école",
+     "est pratique",
+     "pour les enfants"
+    ]
+   ],
+   [
+    "La proximité des amis a rendu la vie belle.",
+    [
+     "la proximité",
+     "des amis",
+     "a rendu",
+     "la vie",
+     "belle"
+    ]
+   ]
+  ],
+  "1729": [
+   [
+    "La profondeur du puits est grande dans le désert.",
+    [
+     "la profondeur",
+     "du puits",
+     "est grande",
+     "dans",
+     "le désert"
+    ]
+   ],
+   [
+    "La profondeur de la mer s’étend loin.",
+    [
+     "la profondeur",
+     "de la mer",
+     "s’étend",
+     "loin"
+    ]
+   ],
+   [
+    "Une grande profondeur a été creusée dans la terre.",
+    [
+     "une profondeur",
+     "grande",
+     "a été ouverte",
+     "dans",
+     "la terre"
+    ]
+   ]
+  ],
+  "1730": [
+   [
+    "La longueur du Nil est très grande.",
+    [
+     "la longueur",
+     "du Nil",
+     "est grande",
+     "très"
+    ]
+   ],
+   [
+    "La longueur du tissu suffit pour la robe.",
+    [
+     "la longueur",
+     "du tissu",
+     "suffit",
+     "pour la robe"
+    ]
+   ],
+   [
+    "Le maçon a choisi une longueur adaptée pour le mur.",
+    [
+     "une longueur",
+     "adaptée",
+     "il l’a choisie",
+     "le maçon",
+     "pour le mur"
+    ]
+   ]
+  ],
+  "1731": [
+   [
+    "Le poids de la valise est lourd pour le voyageur.",
+    [
+     "le poids",
+     "de la valise",
+     "est lourd",
+     "pour",
+     "le voyageur"
+    ]
+   ],
+   [
+    "Le poids de l’aliment est inscrit sur la boîte.",
+    [
+     "le poids",
+     "de l’aliment",
+     "est inscrit",
+     "sur",
+     "la boîte"
+    ]
+   ],
+   [
+    "Un excès de poids nuit à la santé.",
+    [
+     "un poids",
+     "excessif",
+     "est nuisible",
+     "à la santé"
+    ]
+   ]
+  ],
+  "1732": [
+   [
+    "Le volume de la caisse est très grand.",
+    [
+     "le volume",
+     "de la caisse",
+     "est grand",
+     "très"
+    ]
+   ],
+   [
+    "Le volume de l’eau augmente lors de la congélation.",
+    [
+     "le volume",
+     "de l’eau",
+     "augmente",
+     "lors de",
+     "la congélation"
+    ]
+   ],
+   [
+    "L’ingénieur a choisi un volume adapté pour le réservoir.",
+    [
+     "un volume",
+     "adapté",
+     "il l’a choisi",
+     "l’ingénieur",
+     "pour le réservoir"
+    ]
+   ]
+  ],
+  "1733": [
+   [
+    "La vitesse de la voiture a augmenté sur la route.",
+    [
+     "la vitesse",
+     "de la voiture",
+     "a augmenté",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "La vitesse d’internet s’est améliorée à la maison.",
+    [
+     "la vitesse",
+     "d’internet",
+     "s’est améliorée",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "Une grande vitesse a réduit le temps.",
+    [
+     "une vitesse",
+     "grande",
+     "a réduit",
+     "le temps"
+    ]
+   ]
+  ],
+  "1734": [
+   [
+    "L’emplacement de la ville est important pour le commerce.",
+    [
+     "l’emplacement",
+     "de la ville",
+     "est important",
+     "pour le commerce"
+    ]
+   ],
+   [
+    "L’emplacement de la maison au bord du fleuve est beau.",
+    [
+     "l’emplacement",
+     "de la maison",
+     "est beau",
+     "près de",
+     "le fleuve"
+    ]
+   ],
+   [
+    "Le musée occupait une position centrale.",
+    [
+     "une position",
+     "centrale",
+     "l’a occupée",
+     "le musée"
+    ]
+   ]
+  ],
+  "1735": [
+   [
+    "Le côté est de la maison est ensoleillé.",
+    [
+     "le côté",
+     "de la maison",
+     "est",
+     "ensoleillé"
+    ]
+   ],
+   [
+    "Une partie de l’histoire est restée obscure.",
+    [
+     "une partie",
+     "de",
+     "l’histoire",
+     "est restée",
+     "obscure"
+    ]
+   ],
+   [
+    "Le bord du fleuve est vert au printemps.",
+    [
+     "le côté",
+     "du fleuve",
+     "est vert",
+     "au",
+     "printemps"
+    ]
+   ]
+  ],
+  "1736": [
+   [
+    "L’intérieur de la maison est propre et rangé.",
+    [
+     "l’intérieur",
+     "de la maison",
+     "est propre",
+     "et rangé"
+    ]
+   ],
+   [
+    "L’intérieur de la caisse est plein de livres.",
+    [
+     "l’intérieur",
+     "de la caisse",
+     "est plein",
+     "de livres"
+    ]
+   ],
+   [
+    "L’intérieur de la mosquée est calme pendant la prière.",
+    [
+     "l’intérieur",
+     "de la mosquée",
+     "est calme",
+     "pendant",
+     "la prière"
+    ]
+   ]
+  ],
+  "1737": [
+   [
+    "La périphérie de la ville est calme le matin.",
+    [
+     "l’extérieur",
+     "de la ville",
+     "est calme",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Le nom est écrit sur l’extérieur de la caisse.",
+    [
+     "l’extérieur",
+     "de la caisse",
+     "est écrit",
+     "dessus",
+     "le nom"
+    ]
+   ],
+   [
+    "Un extérieur propre montre le soin.",
+    [
+     "un extérieur",
+     "propre",
+     "montre",
+     "le",
+     "soin"
+    ]
+   ]
+  ],
+  "1738": [
+   [
+    "L’indépendance du pays a été obtenue après la lutte.",
+    [
+     "l’indépendance",
+     "du pays",
+     "a été obtenue",
+     "après",
+     "la lutte"
+    ]
+   ],
+   [
+    "L’indépendance de la justice est importante pour l’équité.",
+    [
+     "l’indépendance",
+     "de la justice",
+     "est importante",
+     "pour",
+     "l’équité"
+    ]
+   ],
+   [
+    "Une indépendance totale a renforcé la puissance de l’État.",
+    [
+     "une indépendance",
+     "totale",
+     "a renforcé",
+     "la",
+     "puissance",
+     "de l’État"
+    ]
+   ]
+  ],
+  "1739": [
+   [
+    "La revendication des ouvriers pour les salaires est claire.",
+    [
+     "la revendication",
+     "des ouvriers",
+     "pour les salaires",
+     "est claire"
+    ]
+   ],
+   [
+    "Les élèves ont présenté une nouvelle revendication au directeur.",
+    [
+     "une revendication",
+     "nouvelle",
+     "ils l’ont présentée",
+     "les élèves",
+     "au directeur"
+    ]
+   ],
+   [
+    "La revendication des droits se poursuit dans la société.",
+    [
+     "la revendication",
+     "des droits",
+     "se poursuit",
+     "dans",
+     "la société"
+    ]
+   ]
+  ],
+  "1740": [
+   [
+    "L’intention de cet homme est bonne envers tous.",
+    [
+     "l’intention",
+     "de l’homme",
+     "est bonne",
+     "envers",
+     "tous"
+    ]
+   ],
+   [
+    "Une intention sincère s’est montrée dans le travail.",
+    [
+     "une intention",
+     "sincère",
+     "s’est montrée",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "L’intention de voyager a changé au dernier moment.",
+    [
+     "l’intention",
+     "du voyage",
+     "a changé",
+     "dans",
+     "le moment",
+     "dernier"
+    ]
+   ]
+  ],
+  "1741": [
+   [
+    "L’employé s’est acheté un nouvel ordinateur.",
+    [
+     "un ordinateur",
+     "nouveau",
+     "il l’a acheté",
+     "l’employé"
+    ]
+   ],
+   [
+    "L’ordinateur du bureau fonctionne vite.",
+    [
+     "l’ordinateur",
+     "du bureau",
+     "fonctionne",
+     "vite"
+    ]
+   ],
+   [
+    "Un ordinateur puissant a besoin de refroidissement.",
+    [
+     "un ordinateur",
+     "puissant",
+     "a besoin",
+     "de",
+     "refroidissement"
+    ]
+   ]
+  ],
+  "1742": [
+   [
+    "De nombreuses informations ont été rassemblées au centre.",
+    [
+     "les informations",
+     "nombreuses",
+     "ont été rassemblées",
+     "dans",
+     "le centre"
+    ]
+   ],
+   [
+    "Les informations de voyage se trouvent sur le site.",
+    [
+     "les informations",
+     "du voyage",
+     "se trouvent",
+     "sur",
+     "le site"
+    ]
+   ],
+   [
+    "L’expert a fourni des informations correctes.",
+    [
+     "les informations",
+     "correctes",
+     "il les a fournies",
+     "l’expert"
+    ]
+   ]
+  ],
+  "1743": [
+   [
+    "Une vaste sphère céleste ornait le ciel nocturne.",
+    [
+     "une sphère",
+     "vaste",
+     "a orné",
+     "le ciel",
+     "de la nuit"
+    ]
+   ],
+   [
+    "La sphère des planètes tourne régulièrement.",
+    [
+     "la sphère",
+     "des planètes",
+     "tourne",
+     "régulièrement"
+    ]
+   ],
+   [
+    "Un astronome connu a étudié les étoiles.",
+    [
+     "un astronome",
+     "connu",
+     "a étudié",
+     "les étoiles"
+    ]
+   ]
+  ],
+  "1744": [
+   [
+    "Le service aux clients est bon à l’hôtel.",
+    [
+     "le service",
+     "des invités",
+     "est bon",
+     "dans",
+     "l’hôtel"
+    ]
+   ],
+   [
+    "Servir la société est un honneur pour le jeune homme.",
+    [
+     "le service",
+     "de la société",
+     "est un honneur",
+     "pour le jeune homme"
+    ]
+   ],
+   [
+    "Le vendeur a rendu un service rapide.",
+    [
+     "un service",
+     "rapide",
+     "il l’a rendu",
+     "le vendeur"
+    ]
+   ]
+  ],
+  "1745": [
+   [
+    "L’article de l’écrivain a été publié dans le journal.",
+    [
+     "l’article",
+     "de l’écrivain",
+     "a été publié",
+     "dans",
+     "le journal"
+    ]
+   ],
+   [
+    "Le médecin a recommandé un article utile.",
+    [
+     "un article",
+     "utile",
+     "a recommandé",
+     "le",
+     "médecin"
+    ]
+   ],
+   [
+    "L’article économique a suscité l’intérêt.",
+    [
+     "l’article",
+     "de l’économie",
+     "a suscité",
+     "l’intérêt"
+    ]
+   ]
+  ],
+  "1746": [
+   [
+    "Le professeur a expliqué un exemple clair.",
+    [
+     "un exemple",
+     "clair",
+     "il l’a expliqué",
+     "le professeur"
+    ]
+   ],
+   [
+    "L’exemple du succès encourage tout le monde.",
+    [
+     "l’exemple",
+     "du succès",
+     "encourage",
+     "tout le monde"
+    ]
+   ],
+   [
+    "Le chercheur a cité un bon exemple dans le livre.",
+    [
+     "un exemple",
+     "bon",
+     "il l’a cité",
+     "le chercheur",
+     "dans",
+     "le livre"
+    ]
+   ]
+  ],
+  "1747": [
+   [
+    "La collection de livres est grande dans la bibliothèque.",
+    [
+     "la collection",
+     "des livres",
+     "est grande",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "Le groupe d’élèves s’est réuni dans la salle de classe.",
+    [
+     "le groupe",
+     "des élèves",
+     "s’est réuni",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Un nouveau groupe a été formé pour le travail.",
+    [
+     "un groupe",
+     "nouveau",
+     "a été formé",
+     "pour le travail"
+    ]
+   ]
+  ],
+  "1748": [
+   [
+    "L’activité des employés est visible à l’usine.",
+    [
+     "l’activité",
+     "des employés",
+     "est visible",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Une activité sportive est organisée au club.",
+    [
+     "une activité",
+     "sportive",
+     "est organisée",
+     "dans",
+     "le club"
+    ]
+   ],
+   [
+    "L’animation du marché a augmenté le matin.",
+    [
+     "l’animation",
+     "du marché",
+     "a augmenté",
+     "le",
+     "matin"
+    ]
+   ]
+  ],
+  "1749": [
+   [
+    "La région du sud est riche en oranges.",
+    [
+     "la région",
+     "du sud",
+     "est riche",
+     "en oranges"
+    ]
+   ],
+   [
+    "Une vaste région s’étend jusqu’à la mer.",
+    [
+     "une région",
+     "vaste",
+     "s’étend",
+     "jusqu’à",
+     "la mer"
+    ]
+   ],
+   [
+    "La région du nord est célèbre pour le tourisme.",
+    [
+     "la région",
+     "du nord",
+     "est célèbre",
+     "pour le tourisme"
+    ]
+   ]
+  ],
+  "1750": [
+   [
+    "Une ancienne forteresse se dresse au sommet de la montagne.",
+    [
+     "une forteresse",
+     "ancienne",
+     "se dresse",
+     "au sommet de",
+     "la montagne"
+    ]
+   ],
+   [
+    "La forteresse de la ville a été défendue pendant la guerre.",
+    [
+     "la forteresse",
+     "de la ville",
+     "a été défendue",
+     "pendant",
+     "la guerre"
+    ]
+   ],
+   [
+    "Une forte forteresse a protégé les habitants du danger.",
+    [
+     "une forteresse",
+     "solide",
+     "a protégé",
+     "les habitants",
+     "contre",
+     "le danger"
+    ]
+   ]
+  ]
+ }
+}

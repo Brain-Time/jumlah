@@ -7557,5 +7557,105 @@
 {
 "id": 1725,
 "translation": "le carnet"
+},
+{
+"id": 1726,
+"translation": "le cours / le déroulement"
+},
+{
+"id": 1727,
+"translation": "la tradition"
+},
+{
+"id": 1728,
+"translation": "la proximité"
+},
+{
+"id": 1729,
+"translation": "la profondeur"
+},
+{
+"id": 1730,
+"translation": "la longueur"
+},
+{
+"id": 1731,
+"translation": "le poids"
+},
+{
+"id": 1732,
+"translation": "le volume"
+},
+{
+"id": 1733,
+"translation": "la vitesse"
+},
+{
+"id": 1734,
+"translation": "la position / l’emplacement"
+},
+{
+"id": 1735,
+"translation": "le côté"
+},
+{
+"id": 1736,
+"translation": "l’intérieur"
+},
+{
+"id": 1737,
+"translation": "l’extérieur"
+},
+{
+"id": 1738,
+"translation": "l’indépendance"
+},
+{
+"id": 1739,
+"translation": "la revendication"
+},
+{
+"id": 1740,
+"translation": "l’intention"
+},
+{
+"id": 1741,
+"translation": "l’ordinateur"
+},
+{
+"id": 1742,
+"translation": "les informations"
+},
+{
+"id": 1743,
+"translation": "la sphère céleste / l’astronomie"
+},
+{
+"id": 1744,
+"translation": "le service"
+},
+{
+"id": 1745,
+"translation": "l’article"
+},
+{
+"id": 1746,
+"translation": "l’exemple"
+},
+{
+"id": 1747,
+"translation": "la collection / le groupe"
+},
+{
+"id": 1748,
+"translation": "l’activité"
+},
+{
+"id": 1749,
+"translation": "la région"
+},
+{
+"id": 1750,
+"translation": "la forteresse"
 }
 ]

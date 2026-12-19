@@ -56805,5 +56805,885 @@
 "il l’a acheté",
 "l’écrivain"
 ]
+},
+{
+"word_id": 1726,
+"index": 0,
+"translation": "Le déroulement des événements était surprenant.",
+"analysis": [
+"le déroulement",
+"des événements",
+"a été",
+"surprenant"
+]
+},
+{
+"word_id": 1726,
+"index": 1,
+"translation": "Le cours des fleuves changera à l’avenir.",
+"analysis": [
+"le cours",
+"des fleuves",
+"change",
+"dans",
+"l’avenir"
+]
+},
+{
+"word_id": 1726,
+"index": 2,
+"translation": "Un parcours difficile a mené au succès.",
+"analysis": [
+"un parcours",
+"difficile",
+"a mené",
+"vers",
+"le succès"
+]
+},
+{
+"word_id": 1727,
+"index": 0,
+"translation": "La tradition des ancêtres est préservée dans le village.",
+"analysis": [
+"la tradition",
+"des ancêtres",
+"est préservée",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 1727,
+"index": 1,
+"translation": "Une ancienne tradition se manifeste lors des fêtes.",
+"analysis": [
+"une tradition",
+"ancienne",
+"se manifeste",
+"pendant",
+"les fêtes"
+]
+},
+{
+"word_id": 1727,
+"index": 2,
+"translation": "La tradition d’hospitalité est célèbre en Orient.",
+"analysis": [
+"la tradition",
+"de l’hospitalité",
+"est célèbre",
+"en",
+"l’Orient"
+]
+},
+{
+"word_id": 1728,
+"index": 0,
+"translation": "La proximité de la mer a rendu la ville touristique.",
+"analysis": [
+"la proximité",
+"de la ville",
+"de",
+"la mer",
+"l’a rendue",
+"touristique"
+]
+},
+{
+"word_id": 1728,
+"index": 1,
+"translation": "La proximité de la maison et de l’école est pratique pour les enfants.",
+"analysis": [
+"la proximité",
+"de la maison",
+"de",
+"l’école",
+"est pratique",
+"pour les enfants"
+]
+},
+{
+"word_id": 1728,
+"index": 2,
+"translation": "La proximité des amis a rendu la vie belle.",
+"analysis": [
+"la proximité",
+"des amis",
+"a rendu",
+"la vie",
+"belle"
+]
+},
+{
+"word_id": 1729,
+"index": 0,
+"translation": "La profondeur du puits est grande dans le désert.",
+"analysis": [
+"la profondeur",
+"du puits",
+"est grande",
+"dans",
+"le désert"
+]
+},
+{
+"word_id": 1729,
+"index": 1,
+"translation": "La profondeur de la mer s’étend loin.",
+"analysis": [
+"la profondeur",
+"de la mer",
+"s’étend",
+"loin"
+]
+},
+{
+"word_id": 1729,
+"index": 2,
+"translation": "Une grande profondeur a été creusée dans la terre.",
+"analysis": [
+"une profondeur",
+"grande",
+"a été ouverte",
+"dans",
+"la terre"
+]
+},
+{
+"word_id": 1730,
+"index": 0,
+"translation": "La longueur du Nil est très grande.",
+"analysis": [
+"la longueur",
+"du Nil",
+"est grande",
+"très"
+]
+},
+{
+"word_id": 1730,
+"index": 1,
+"translation": "La longueur du tissu suffit pour la robe.",
+"analysis": [
+"la longueur",
+"du tissu",
+"suffit",
+"pour la robe"
+]
+},
+{
+"word_id": 1730,
+"index": 2,
+"translation": "Le maçon a choisi une longueur adaptée pour le mur.",
+"analysis": [
+"une longueur",
+"adaptée",
+"il l’a choisie",
+"le maçon",
+"pour le mur"
+]
+},
+{
+"word_id": 1731,
+"index": 0,
+"translation": "Le poids de la valise est lourd pour le voyageur.",
+"analysis": [
+"le poids",
+"de la valise",
+"est lourd",
+"pour",
+"le voyageur"
+]
+},
+{
+"word_id": 1731,
+"index": 1,
+"translation": "Le poids de l’aliment est inscrit sur la boîte.",
+"analysis": [
+"le poids",
+"de l’aliment",
+"est inscrit",
+"sur",
+"la boîte"
+]
+},
+{
+"word_id": 1731,
+"index": 2,
+"translation": "Un excès de poids nuit à la santé.",
+"analysis": [
+"un poids",
+"excessif",
+"est nuisible",
+"à la santé"
+]
+},
+{
+"word_id": 1732,
+"index": 0,
+"translation": "Le volume de la caisse est très grand.",
+"analysis": [
+"le volume",
+"de la caisse",
+"est grand",
+"très"
+]
+},
+{
+"word_id": 1732,
+"index": 1,
+"translation": "Le volume de l’eau augmente lors de la congélation.",
+"analysis": [
+"le volume",
+"de l’eau",
+"augmente",
+"lors de",
+"la congélation"
+]
+},
+{
+"word_id": 1732,
+"index": 2,
+"translation": "L’ingénieur a choisi un volume adapté pour le réservoir.",
+"analysis": [
+"un volume",
+"adapté",
+"il l’a choisi",
+"l’ingénieur",
+"pour le réservoir"
+]
+},
+{
+"word_id": 1733,
+"index": 0,
+"translation": "La vitesse de la voiture a augmenté sur la route.",
+"analysis": [
+"la vitesse",
+"de la voiture",
+"a augmenté",
+"sur",
+"la route"
+]
+},
+{
+"word_id": 1733,
+"index": 1,
+"translation": "La vitesse d’internet s’est améliorée à la maison.",
+"analysis": [
+"la vitesse",
+"d’internet",
+"s’est améliorée",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 1733,
+"index": 2,
+"translation": "Une grande vitesse a réduit le temps.",
+"analysis": [
+"une vitesse",
+"grande",
+"a réduit",
+"le temps"
+]
+},
+{
+"word_id": 1734,
+"index": 0,
+"translation": "L’emplacement de la ville est important pour le commerce.",
+"analysis": [
+"l’emplacement",
+"de la ville",
+"est important",
+"pour le commerce"
+]
+},
+{
+"word_id": 1734,
+"index": 1,
+"translation": "L’emplacement de la maison au bord du fleuve est beau.",
+"analysis": [
+"l’emplacement",
+"de la maison",
+"est beau",
+"près de",
+"le fleuve"
+]
+},
+{
+"word_id": 1734,
+"index": 2,
+"translation": "Le musée occupait une position centrale.",
+"analysis": [
+"une position",
+"centrale",
+"l’a occupée",
+"le musée"
+]
+},
+{
+"word_id": 1735,
+"index": 0,
+"translation": "Le côté est de la maison est ensoleillé.",
+"analysis": [
+"le côté",
+"de la maison",
+"est",
+"ensoleillé"
+]
+},
+{
+"word_id": 1735,
+"index": 1,
+"translation": "Une partie de l’histoire est restée obscure.",
+"analysis": [
+"une partie",
+"de",
+"l’histoire",
+"est restée",
+"obscure"
+]
+},
+{
+"word_id": 1735,
+"index": 2,
+"translation": "Le bord du fleuve est vert au printemps.",
+"analysis": [
+"le côté",
+"du fleuve",
+"est vert",
+"au",
+"printemps"
+]
+},
+{
+"word_id": 1736,
+"index": 0,
+"translation": "L’intérieur de la maison est propre et rangé.",
+"analysis": [
+"l’intérieur",
+"de la maison",
+"est propre",
+"et rangé"
+]
+},
+{
+"word_id": 1736,
+"index": 1,
+"translation": "L’intérieur de la caisse est plein de livres.",
+"analysis": [
+"l’intérieur",
+"de la caisse",
+"est plein",
+"de livres"
+]
+},
+{
+"word_id": 1736,
+"index": 2,
+"translation": "L’intérieur de la mosquée est calme pendant la prière.",
+"analysis": [
+"l’intérieur",
+"de la mosquée",
+"est calme",
+"pendant",
+"la prière"
+]
+},
+{
+"word_id": 1737,
+"index": 0,
+"translation": "La périphérie de la ville est calme le matin.",
+"analysis": [
+"l’extérieur",
+"de la ville",
+"est calme",
+"le",
+"matin"
+]
+},
+{
+"word_id": 1737,
+"index": 1,
+"translation": "Le nom est écrit sur l’extérieur de la caisse.",
+"analysis": [
+"l’extérieur",
+"de la caisse",
+"est écrit",
+"dessus",
+"le nom"
+]
+},
+{
+"word_id": 1737,
+"index": 2,
+"translation": "Un extérieur propre montre le soin.",
+"analysis": [
+"un extérieur",
+"propre",
+"montre",
+"le",
+"soin"
+]
+},
+{
+"word_id": 1738,
+"index": 0,
+"translation": "L’indépendance du pays a été obtenue après la lutte.",
+"analysis": [
+"l’indépendance",
+"du pays",
+"a été obtenue",
+"après",
+"la lutte"
+]
+},
+{
+"word_id": 1738,
+"index": 1,
+"translation": "L’indépendance de la justice est importante pour l’équité.",
+"analysis": [
+"l’indépendance",
+"de la justice",
+"est importante",
+"pour",
+"l’équité"
+]
+},
+{
+"word_id": 1738,
+"index": 2,
+"translation": "Une indépendance totale a renforcé la puissance de l’État.",
+"analysis": [
+"une indépendance",
+"totale",
+"a renforcé",
+"la",
+"puissance",
+"de l’État"
+]
+},
+{
+"word_id": 1739,
+"index": 0,
+"translation": "La revendication des ouvriers pour les salaires est claire.",
+"analysis": [
+"la revendication",
+"des ouvriers",
+"pour les salaires",
+"est claire"
+]
+},
+{
+"word_id": 1739,
+"index": 1,
+"translation": "Les élèves ont présenté une nouvelle revendication au directeur.",
+"analysis": [
+"une revendication",
+"nouvelle",
+"ils l’ont présentée",
+"les élèves",
+"au directeur"
+]
+},
+{
+"word_id": 1739,
+"index": 2,
+"translation": "La revendication des droits se poursuit dans la société.",
+"analysis": [
+"la revendication",
+"des droits",
+"se poursuit",
+"dans",
+"la société"
+]
+},
+{
+"word_id": 1740,
+"index": 0,
+"translation": "L’intention de cet homme est bonne envers tous.",
+"analysis": [
+"l’intention",
+"de l’homme",
+"est bonne",
+"envers",
+"tous"
+]
+},
+{
+"word_id": 1740,
+"index": 1,
+"translation": "Une intention sincère s’est montrée dans le travail.",
+"analysis": [
+"une intention",
+"sincère",
+"s’est montrée",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1740,
+"index": 2,
+"translation": "L’intention de voyager a changé au dernier moment.",
+"analysis": [
+"l’intention",
+"du voyage",
+"a changé",
+"dans",
+"le moment",
+"dernier"
+]
+},
+{
+"word_id": 1741,
+"index": 0,
+"translation": "L’employé s’est acheté un nouvel ordinateur.",
+"analysis": [
+"un ordinateur",
+"nouveau",
+"il l’a acheté",
+"l’employé"
+]
+},
+{
+"word_id": 1741,
+"index": 1,
+"translation": "L’ordinateur du bureau fonctionne vite.",
+"analysis": [
+"l’ordinateur",
+"du bureau",
+"fonctionne",
+"vite"
+]
+},
+{
+"word_id": 1741,
+"index": 2,
+"translation": "Un ordinateur puissant a besoin de refroidissement.",
+"analysis": [
+"un ordinateur",
+"puissant",
+"a besoin",
+"de",
+"refroidissement"
+]
+},
+{
+"word_id": 1742,
+"index": 0,
+"translation": "De nombreuses informations ont été rassemblées au centre.",
+"analysis": [
+"les informations",
+"nombreuses",
+"ont été rassemblées",
+"dans",
+"le centre"
+]
+},
+{
+"word_id": 1742,
+"index": 1,
+"translation": "Les informations de voyage se trouvent sur le site.",
+"analysis": [
+"les informations",
+"du voyage",
+"se trouvent",
+"sur",
+"le site"
+]
+},
+{
+"word_id": 1742,
+"index": 2,
+"translation": "L’expert a fourni des informations correctes.",
+"analysis": [
+"les informations",
+"correctes",
+"il les a fournies",
+"l’expert"
+]
+},
+{
+"word_id": 1743,
+"index": 0,
+"translation": "Une vaste sphère céleste ornait le ciel nocturne.",
+"analysis": [
+"une sphère",
+"vaste",
+"a orné",
+"le ciel",
+"de la nuit"
+]
+},
+{
+"word_id": 1743,
+"index": 1,
+"translation": "La sphère des planètes tourne régulièrement.",
+"analysis": [
+"la sphère",
+"des planètes",
+"tourne",
+"régulièrement"
+]
+},
+{
+"word_id": 1743,
+"index": 2,
+"translation": "Un astronome connu a étudié les étoiles.",
+"analysis": [
+"un astronome",
+"connu",
+"a étudié",
+"les étoiles"
+]
+},
+{
+"word_id": 1744,
+"index": 0,
+"translation": "Le service aux clients est bon à l’hôtel.",
+"analysis": [
+"le service",
+"des invités",
+"est bon",
+"dans",
+"l’hôtel"
+]
+},
+{
+"word_id": 1744,
+"index": 1,
+"translation": "Servir la société est un honneur pour le jeune homme.",
+"analysis": [
+"le service",
+"de la société",
+"est un honneur",
+"pour le jeune homme"
+]
+},
+{
+"word_id": 1744,
+"index": 2,
+"translation": "Le vendeur a rendu un service rapide.",
+"analysis": [
+"un service",
+"rapide",
+"il l’a rendu",
+"le vendeur"
+]
+},
+{
+"word_id": 1745,
+"index": 0,
+"translation": "L’article de l’écrivain a été publié dans le journal.",
+"analysis": [
+"l’article",
+"de l’écrivain",
+"a été publié",
+"dans",
+"le journal"
+]
+},
+{
+"word_id": 1745,
+"index": 1,
+"translation": "Le médecin a recommandé un article utile.",
+"analysis": [
+"un article",
+"utile",
+"a recommandé",
+"le",
+"médecin"
+]
+},
+{
+"word_id": 1745,
+"index": 2,
+"translation": "L’article économique a suscité l’intérêt.",
+"analysis": [
+"l’article",
+"de l’économie",
+"a suscité",
+"l’intérêt"
+]
+},
+{
+"word_id": 1746,
+"index": 0,
+"translation": "Le professeur a expliqué un exemple clair.",
+"analysis": [
+"un exemple",
+"clair",
+"il l’a expliqué",
+"le professeur"
+]
+},
+{
+"word_id": 1746,
+"index": 1,
+"translation": "L’exemple du succès encourage tout le monde.",
+"analysis": [
+"l’exemple",
+"du succès",
+"encourage",
+"tout le monde"
+]
+},
+{
+"word_id": 1746,
+"index": 2,
+"translation": "Le chercheur a cité un bon exemple dans le livre.",
+"analysis": [
+"un exemple",
+"bon",
+"il l’a cité",
+"le chercheur",
+"dans",
+"le livre"
+]
+},
+{
+"word_id": 1747,
+"index": 0,
+"translation": "La collection de livres est grande dans la bibliothèque.",
+"analysis": [
+"la collection",
+"des livres",
+"est grande",
+"dans",
+"la bibliothèque"
+]
+},
+{
+"word_id": 1747,
+"index": 1,
+"translation": "Le groupe d’élèves s’est réuni dans la salle de classe.",
+"analysis": [
+"le groupe",
+"des élèves",
+"s’est réuni",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1747,
+"index": 2,
+"translation": "Un nouveau groupe a été formé pour le travail.",
+"analysis": [
+"un groupe",
+"nouveau",
+"a été formé",
+"pour le travail"
+]
+},
+{
+"word_id": 1748,
+"index": 0,
+"translation": "L’activité des employés est visible à l’usine.",
+"analysis": [
+"l’activité",
+"des employés",
+"est visible",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1748,
+"index": 1,
+"translation": "Une activité sportive est organisée au club.",
+"analysis": [
+"une activité",
+"sportive",
+"est organisée",
+"dans",
+"le club"
+]
+},
+{
+"word_id": 1748,
+"index": 2,
+"translation": "L’animation du marché a augmenté le matin.",
+"analysis": [
+"l’animation",
+"du marché",
+"a augmenté",
+"le",
+"matin"
+]
+},
+{
+"word_id": 1749,
+"index": 0,
+"translation": "La région du sud est riche en oranges.",
+"analysis": [
+"la région",
+"du sud",
+"est riche",
+"en oranges"
+]
+},
+{
+"word_id": 1749,
+"index": 1,
+"translation": "Une vaste région s’étend jusqu’à la mer.",
+"analysis": [
+"une région",
+"vaste",
+"s’étend",
+"jusqu’à",
+"la mer"
+]
+},
+{
+"word_id": 1749,
+"index": 2,
+"translation": "La région du nord est célèbre pour le tourisme.",
+"analysis": [
+"la région",
+"du nord",
+"est célèbre",
+"pour le tourisme"
+]
+},
+{
+"word_id": 1750,
+"index": 0,
+"translation": "Une ancienne forteresse se dresse au sommet de la montagne.",
+"analysis": [
+"une forteresse",
+"ancienne",
+"se dresse",
+"au sommet de",
+"la montagne"
+]
+},
+{
+"word_id": 1750,
+"index": 1,
+"translation": "La forteresse de la ville a été défendue pendant la guerre.",
+"analysis": [
+"la forteresse",
+"de la ville",
+"a été défendue",
+"pendant",
+"la guerre"
+]
+},
+{
+"word_id": 1750,
+"index": 2,
+"translation": "Une forte forteresse a protégé les habitants du danger.",
+"analysis": [
+"une forteresse",
+"solide",
+"a protégé",
+"les habitants",
+"contre",
+"le danger"
+]
 }
 ]
