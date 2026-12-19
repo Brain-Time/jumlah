@@ -7757,5 +7757,105 @@
 {
 "id": 1775,
 "translation": "le temple"
+},
+{
+"id": 1776,
+"translation": "le métier / l’artisanat"
+},
+{
+"id": 1777,
+"translation": "le client"
+},
+{
+"id": 1778,
+"translation": "le propriétaire"
+},
+{
+"id": 1779,
+"translation": "le chef / le dirigeant"
+},
+{
+"id": 1780,
+"translation": "le royaume"
+},
+{
+"id": 1781,
+"translation": "le califat"
+},
+{
+"id": 1782,
+"translation": "la constitution"
+},
+{
+"id": 1783,
+"translation": "le décret"
+},
+{
+"id": 1784,
+"translation": "la prose"
+},
+{
+"id": 1785,
+"translation": "la pièce de théâtre"
+},
+{
+"id": 1786,
+"translation": "le film"
+},
+{
+"id": 1787,
+"translation": "le cours magistral / la conférence"
+},
+{
+"id": 1788,
+"translation": "le séminaire"
+},
+{
+"id": 1789,
+"translation": "la conférence"
+},
+{
+"id": 1790,
+"translation": "la rencontre"
+},
+{
+"id": 1791,
+"translation": "l’hymne"
+},
+{
+"id": 1792,
+"translation": "la fumée"
+},
+{
+"id": 1793,
+"translation": "la flamme"
+},
+{
+"id": 1794,
+"translation": "l’incendie"
+},
+{
+"id": 1795,
+"translation": "la cendre"
+},
+{
+"id": 1796,
+"translation": "la vapeur"
+},
+{
+"id": 1797,
+"translation": "le métal"
+},
+{
+"id": 1798,
+"translation": "la zone / la région"
+},
+{
+"id": 1799,
+"translation": "l’importance"
+},
+{
+"id": 1800,
+"translation": "culturel"
 }
 ]

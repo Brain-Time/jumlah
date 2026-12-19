@@ -1,0 +1,861 @@
+{
+ "words": {
+  "1776": [
+   "le métier / l’artisanat"
+  ],
+  "1777": [
+   "le client"
+  ],
+  "1778": [
+   "le propriétaire"
+  ],
+  "1779": [
+   "le chef / le dirigeant"
+  ],
+  "1780": [
+   "le royaume"
+  ],
+  "1781": [
+   "le califat"
+  ],
+  "1782": [
+   "la constitution"
+  ],
+  "1783": [
+   "le décret"
+  ],
+  "1784": [
+   "la prose"
+  ],
+  "1785": [
+   "la pièce de théâtre"
+  ],
+  "1786": [
+   "le film"
+  ],
+  "1787": [
+   "le cours magistral / la conférence"
+  ],
+  "1788": [
+   "le séminaire"
+  ],
+  "1789": [
+   "la conférence"
+  ],
+  "1790": [
+   "la rencontre"
+  ],
+  "1791": [
+   "l’hymne"
+  ],
+  "1792": [
+   "la fumée"
+  ],
+  "1793": [
+   "la flamme"
+  ],
+  "1794": [
+   "l’incendie"
+  ],
+  "1795": [
+   "la cendre"
+  ],
+  "1796": [
+   "la vapeur"
+  ],
+  "1797": [
+   "le métal"
+  ],
+  "1798": [
+   "la zone / la région"
+  ],
+  "1799": [
+   "l’importance"
+  ],
+  "1800": [
+   "culturel"
+  ]
+ },
+ "sentences": {
+  "1776": [
+   [
+    "Le métier de menuisier est ancien dans le village.",
+    [
+     "le métier",
+     "du menuisier",
+     "est ancien",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "Le jeune homme apprend un métier utile.",
+    [
+     "un métier",
+     "utile",
+     "il l’apprend",
+     "le jeune homme"
+    ]
+   ],
+   [
+    "Le métier de forgeron demande de la patience.",
+    [
+     "le métier",
+     "du fer",
+     "demande",
+     "de",
+     "la patience"
+    ]
+   ]
+  ],
+  "1777": [
+   [
+    "Le client du magasin était satisfait des marchandises.",
+    [
+     "le client",
+     "du magasin",
+     "était satisfait",
+     "de",
+     "les marchandises"
+    ]
+   ],
+   [
+    "Un nouveau client entre dans le magasin chaque jour.",
+    [
+     "un client",
+     "nouveau",
+     "entre",
+     "le magasin",
+     "chaque",
+     "jour"
+    ]
+   ],
+   [
+    "Le client du jus a commandé un grand verre froid.",
+    [
+     "le client",
+     "du jus",
+     "a commandé",
+     "un verre",
+     "froid"
+    ]
+   ]
+  ],
+  "1778": [
+   [
+    "Le propriétaire du magasin a ouvert sa porte le matin.",
+    [
+     "le propriétaire",
+     "du magasin",
+     "a ouvert",
+     "sa porte",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Un propriétaire généreux a reçu les invités.",
+    [
+     "un propriétaire",
+     "généreux",
+     "a reçu",
+     "les invités"
+    ]
+   ],
+   [
+    "Le maître de maison a réparé le toit.",
+    [
+     "le maître",
+     "de la maison",
+     "a réparé",
+     "le toit"
+    ]
+   ]
+  ],
+  "1779": [
+   [
+    "Le chef de la tribu a gouverné avec justice.",
+    [
+     "le chef",
+     "de la tribu",
+     "a gouverné",
+     "avec la justice"
+    ]
+   ],
+   [
+    "Un chef fort a conduit les gens vers la sécurité.",
+    [
+     "un chef",
+     "fort",
+     "a conduit",
+     "les gens",
+     "vers",
+     "la sécurité"
+    ]
+   ],
+   [
+    "Le chef du parti s’est adressé au public le soir.",
+    [
+     "le chef",
+     "du parti",
+     "s’est adressé à",
+     "le public",
+     "le soir"
+    ]
+   ]
+  ],
+  "1780": [
+   [
+    "Le royaume du sultan est vaste et riche.",
+    [
+     "le royaume",
+     "du sultan",
+     "est vaste",
+     "et riche"
+    ]
+   ],
+   [
+    "De nombreux rois ont gouverné un ancien royaume.",
+    [
+     "un royaume",
+     "ancien",
+     "ont gouverné",
+     "rois",
+     "nombreux"
+    ]
+   ],
+   [
+    "Le règne animal couvre toute la forêt.",
+    [
+     "le règne",
+     "des animaux",
+     "couvre",
+     "la forêt",
+     "entière"
+    ]
+   ]
+  ],
+  "1781": [
+   [
+    "Le califat des Omeyyades a duré des siècles.",
+    [
+     "le califat",
+     "des Omeyyades",
+     "a duré",
+     "des siècles"
+    ]
+   ],
+   [
+    "Le califat des Abbassides a connu la science.",
+    [
+     "le califat",
+     "des Abbassides",
+     "a connu",
+     "la science"
+    ]
+   ],
+   [
+    "Un califat fort a protégé les frontières.",
+    [
+     "un califat",
+     "fort",
+     "a protégé",
+     "les frontières"
+    ]
+   ]
+  ],
+  "1782": [
+   [
+    "La constitution du pays définit les droits.",
+    [
+     "la constitution",
+     "du pays",
+     "définit",
+     "les droits"
+    ]
+   ],
+   [
+    "Une nouvelle constitution a été adoptée au parlement.",
+    [
+     "une constitution",
+     "nouvelle",
+     "a été adoptée",
+     "sur elle",
+     "dans",
+     "le parlement"
+    ]
+   ],
+   [
+    "Les statuts de l’association protègent les membres.",
+    [
+     "les statuts",
+     "de l’association",
+     "protègent",
+     "les membres"
+    ]
+   ]
+  ],
+  "1783": [
+   [
+    "Un décret présidentiel a été publié dans le journal.",
+    [
+     "un décret",
+     "présidentiel",
+     "a été publié",
+     "dans",
+     "le journal"
+    ]
+   ],
+   [
+    "Le décret du gouvernement a réglementé le commerce.",
+    [
+     "le décret",
+     "du gouvernement",
+     "a réglementé",
+     "le commerce"
+    ]
+   ],
+   [
+    "Un nouveau décret est entré en vigueur.",
+    [
+     "un décret",
+     "nouveau",
+     "est entré",
+     "en",
+     "vigueur"
+    ]
+   ]
+  ],
+  "1784": [
+   [
+    "La prose de l’écrivain est claire et belle.",
+    [
+     "la prose",
+     "de l’écrivain",
+     "est claire",
+     "et belle"
+    ]
+   ],
+   [
+    "Tout le monde lit facilement une prose simple.",
+    [
+     "la prose",
+     "simple",
+     "la lisent",
+     "tous",
+     "facilement"
+    ]
+   ],
+   [
+    "La prose du roman se distingue par son style.",
+    [
+     "la prose",
+     "du roman",
+     "se distingue",
+     "par le style"
+    ]
+   ]
+  ],
+  "1785": [
+   [
+    "Les élèves ont joué une belle pièce au club.",
+    [
+     "une pièce",
+     "belle",
+     "l’ont jouée",
+     "les élèves",
+     "dans",
+     "le club"
+    ]
+   ],
+   [
+    "Une pièce engagée a suscité l’admiration.",
+    [
+     "une pièce",
+     "engagée",
+     "a suscité",
+     "l’admiration"
+    ]
+   ],
+   [
+    "La pièce de théâtre arabe a été jouée dans le grand théâtre.",
+    [
+     "la pièce",
+     "des Arabes",
+     "a été jouée",
+     "dans",
+     "le théâtre",
+     "grand"
+    ]
+   ]
+  ],
+  "1786": [
+   [
+    "Nous avons vu un film passionnant au cinéma.",
+    [
+     "un film",
+     "passionnant",
+     "nous l’avons vu",
+     "dans",
+     "le cinéma"
+    ]
+   ],
+   [
+    "Le film historique instruit tout le monde.",
+    [
+     "le film",
+     "de l’histoire",
+     "instruit",
+     "tout le monde"
+    ]
+   ],
+   [
+    "Un court métrage a été projeté au festival.",
+    [
+     "un film",
+     "court",
+     "a été projeté",
+     "dans",
+     "le festival"
+    ]
+   ]
+  ],
+  "1787": [
+   [
+    "Le cours à l’université a commencé à huit heures.",
+    [
+     "le cours",
+     "de l’université",
+     "a commencé",
+     "à",
+     "huit heures"
+    ]
+   ],
+   [
+    "Les ingénieurs ont assisté à une conférence utile.",
+    [
+     "une conférence",
+     "utile",
+     "y ont assisté",
+     "les ingénieurs"
+    ]
+   ],
+   [
+    "Le chargé de cours de langue a expliqué clairement les règles.",
+    [
+     "le chargé de cours",
+     "de la langue",
+     "a expliqué",
+     "les règles",
+     "clairement"
+    ]
+   ]
+  ],
+  "1788": [
+   [
+    "Le séminaire de littérature s’est tenu à la bibliothèque.",
+    [
+     "le séminaire",
+     "de la littérature",
+     "s’est tenu",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "Un séminaire important a discuté des questions de la jeunesse.",
+    [
+     "un séminaire",
+     "important",
+     "a discuté",
+     "les questions",
+     "de la jeunesse"
+    ]
+   ],
+   [
+    "Le séminaire sur la santé a invité les médecins à la réunion.",
+    [
+     "le séminaire",
+     "de la santé",
+     "a invité",
+     "les médecins",
+     "à",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1789": [
+   [
+    "La conférence de paix s’est tenue dans la capitale.",
+    [
+     "la conférence",
+     "de la paix",
+     "s’est tenue",
+     "dans",
+     "la capitale"
+    ]
+   ],
+   [
+    "Une conférence internationale a réuni les experts.",
+    [
+     "une conférence",
+     "internationale",
+     "a réuni",
+     "les experts"
+    ]
+   ],
+   [
+    "La conférence de presse s’est terminée par des résolutions.",
+    [
+     "la conférence",
+     "de la presse",
+     "s’est terminée",
+     "par des résolutions"
+    ]
+   ]
+  ],
+  "1790": [
+   [
+    "La rencontre des amis au café était joyeuse.",
+    [
+     "la rencontre",
+     "des amis",
+     "a été",
+     "joyeuse",
+     "dans",
+     "le café"
+    ]
+   ],
+   [
+    "Une rencontre importante a réuni le président et les ministres.",
+    [
+     "une rencontre",
+     "importante",
+     "a réuni",
+     "le président",
+     "avec les ministres"
+    ]
+   ],
+   [
+    "La réunion de famille se répète chaque mois.",
+    [
+     "la réunion",
+     "de la famille",
+     "se répète",
+     "chaque",
+     "mois"
+    ]
+   ]
+  ],
+  "1791": [
+   [
+    "Les élèves chantent l’hymne national à l’école.",
+    [
+     "l’hymne",
+     "de la patrie",
+     "le chantent",
+     "les élèves",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "Les enfants ont récité un bel hymne à la fête.",
+    [
+     "un hymne",
+     "beau",
+     "l’ont récité",
+     "les enfants",
+     "à",
+     "la fête"
+    ]
+   ],
+   [
+    "L’hymne de la victoire fortifie les cœurs.",
+    [
+     "l’hymne",
+     "de la victoire",
+     "fortifie",
+     "les cœurs"
+    ]
+   ]
+  ],
+  "1792": [
+   [
+    "La fumée de l’usine monte vers le ciel.",
+    [
+     "la fumée",
+     "de l’usine",
+     "monte",
+     "vers",
+     "le ciel"
+    ]
+   ],
+   [
+    "Une épaisse fumée a rempli la pièce.",
+    [
+     "de la fumée",
+     "épaisse",
+     "a rempli",
+     "la pièce"
+    ]
+   ],
+   [
+    "La fumée du feu a incommodé les voisins.",
+    [
+     "la fumée",
+     "du feu",
+     "a incommodé",
+     "les voisins"
+    ]
+   ]
+  ],
+  "1793": [
+   [
+    "La flamme du feu est haute dans la nuit.",
+    [
+     "la flamme",
+     "du feu",
+     "est haute",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Une forte flamme a éclairé l’endroit.",
+    [
+     "une flamme",
+     "forte",
+     "a éclairé",
+     "l’endroit"
+    ]
+   ],
+   [
+    "La flamme de la bougie vacille dans le vent.",
+    [
+     "la flamme",
+     "de la bougie",
+     "vacille",
+     "dans",
+     "le vent"
+    ]
+   ]
+  ],
+  "1794": [
+   [
+    "L’incendie de forêt a brûlé beaucoup d’arbres.",
+    [
+     "l’incendie",
+     "de la forêt",
+     "a brûlé",
+     "des arbres",
+     "nombreux"
+    ]
+   ],
+   [
+    "Les pompiers ont éteint un grand incendie.",
+    [
+     "un incendie",
+     "grand",
+     "l’ont éteint",
+     "les hommes",
+     "du feu"
+    ]
+   ],
+   [
+    "L’incendie de la cuisine a commencé soudainement.",
+    [
+     "l’incendie",
+     "de la cuisine",
+     "a commencé",
+     "soudainement"
+    ]
+   ]
+  ],
+  "1795": [
+   [
+    "La cendre du feu est froide le matin.",
+    [
+     "la cendre",
+     "du feu",
+     "est froide",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Une cendre légère tourbillonnait dans l’air.",
+    [
+     "de la cendre",
+     "légère",
+     "tourbillonnait",
+     "dans",
+     "l’air"
+    ]
+   ],
+   [
+    "Les cendres du volcan ont recouvert les villages.",
+    [
+     "la cendre",
+     "du volcan",
+     "a recouvert",
+     "les villages"
+    ]
+   ]
+  ],
+  "1796": [
+   [
+    "La vapeur d’eau s’élève de la marmite.",
+    [
+     "la vapeur",
+     "de l’eau",
+     "s’élève",
+     "de",
+     "la marmite"
+    ]
+   ],
+   [
+    "Une vapeur chaude a rempli la salle de bain.",
+    [
+     "de la vapeur",
+     "chaude",
+     "a rempli",
+     "la salle de bain"
+    ]
+   ],
+   [
+    "La vapeur de l’usine s’échappe du tuyau.",
+    [
+     "la vapeur",
+     "de l’usine",
+     "s’échappe",
+     "de",
+     "le tuyau"
+    ]
+   ]
+  ],
+  "1797": [
+   [
+    "Le métal qu’est l’or est cher sur le marché.",
+    [
+     "le métal",
+     "de l’or",
+     "est cher",
+     "sur",
+     "le marché"
+    ]
+   ],
+   [
+    "Un métal rare se trouve dans les montagnes.",
+    [
+     "un métal",
+     "rare",
+     "se trouve",
+     "dans",
+     "les montagnes"
+    ]
+   ],
+   [
+    "Le métal qu’est l’argent est utilisé dans l’industrie.",
+    [
+     "le métal",
+     "de l’argent",
+     "est utilisé",
+     "dans",
+     "l’industrie"
+    ]
+   ]
+  ],
+  "1798": [
+   [
+    "La région du Golfe est célèbre pour le pétrole.",
+    [
+     "la région",
+     "du Golfe",
+     "est célèbre",
+     "pour le pétrole"
+    ]
+   ],
+   [
+    "Une région montagneuse se trouve à l’est du pays.",
+    [
+     "une région",
+     "montagneuse",
+     "se trouve",
+     "à l’est",
+     "du pays"
+    ]
+   ],
+   [
+    "La zone résidentielle est calme la nuit.",
+    [
+     "la zone",
+     "des maisons",
+     "est calme",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1799": [
+   [
+    "L’importance de l’éducation est grande dans la vie.",
+    [
+     "l’importance",
+     "de l’éducation",
+     "est grande",
+     "dans",
+     "la vie"
+    ]
+   ],
+   [
+    "L’importance de la santé se voit en cas de maladie.",
+    [
+     "l’importance",
+     "de la santé",
+     "se montre",
+     "en cas de",
+     "maladie"
+    ]
+   ],
+   [
+    "Une grande importance a été accordée à la sécurité.",
+    [
+     "une importance",
+     "grande",
+     "a été accordée",
+     "à la sécurité"
+    ]
+   ]
+  ],
+  "1800": [
+   [
+    "Le festival de la ville est culturel.",
+    [
+     "culturel",
+     "le festival",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Les activités du centre sont culturelles.",
+    [
+     "culturelles",
+     "les activités",
+     "dans",
+     "le centre"
+    ]
+   ],
+   [
+    "Le programme que nous avons présenté est culturel.",
+    [
+     "culturel",
+     "le programme",
+     "que",
+     "nous l’avons présenté"
+    ]
+   ]
+  ]
+ }
+}

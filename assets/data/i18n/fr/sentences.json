@@ -58572,5 +58572,885 @@
 "ont respecté",
 "les gens"
 ]
+},
+{
+"word_id": 1776,
+"index": 0,
+"translation": "Le métier de menuisier est ancien dans le village.",
+"analysis": [
+"le métier",
+"du menuisier",
+"est ancien",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 1776,
+"index": 1,
+"translation": "Le jeune homme apprend un métier utile.",
+"analysis": [
+"un métier",
+"utile",
+"il l’apprend",
+"le jeune homme"
+]
+},
+{
+"word_id": 1776,
+"index": 2,
+"translation": "Le métier de forgeron demande de la patience.",
+"analysis": [
+"le métier",
+"du fer",
+"demande",
+"de",
+"la patience"
+]
+},
+{
+"word_id": 1777,
+"index": 0,
+"translation": "Le client du magasin était satisfait des marchandises.",
+"analysis": [
+"le client",
+"du magasin",
+"était satisfait",
+"de",
+"les marchandises"
+]
+},
+{
+"word_id": 1777,
+"index": 1,
+"translation": "Un nouveau client entre dans le magasin chaque jour.",
+"analysis": [
+"un client",
+"nouveau",
+"entre",
+"le magasin",
+"chaque",
+"jour"
+]
+},
+{
+"word_id": 1777,
+"index": 2,
+"translation": "Le client du jus a commandé un grand verre froid.",
+"analysis": [
+"le client",
+"du jus",
+"a commandé",
+"un verre",
+"froid"
+]
+},
+{
+"word_id": 1778,
+"index": 0,
+"translation": "Le propriétaire du magasin a ouvert sa porte le matin.",
+"analysis": [
+"le propriétaire",
+"du magasin",
+"a ouvert",
+"sa porte",
+"le",
+"matin"
+]
+},
+{
+"word_id": 1778,
+"index": 1,
+"translation": "Un propriétaire généreux a reçu les invités.",
+"analysis": [
+"un propriétaire",
+"généreux",
+"a reçu",
+"les invités"
+]
+},
+{
+"word_id": 1778,
+"index": 2,
+"translation": "Le maître de maison a réparé le toit.",
+"analysis": [
+"le maître",
+"de la maison",
+"a réparé",
+"le toit"
+]
+},
+{
+"word_id": 1779,
+"index": 0,
+"translation": "Le chef de la tribu a gouverné avec justice.",
+"analysis": [
+"le chef",
+"de la tribu",
+"a gouverné",
+"avec la justice"
+]
+},
+{
+"word_id": 1779,
+"index": 1,
+"translation": "Un chef fort a conduit les gens vers la sécurité.",
+"analysis": [
+"un chef",
+"fort",
+"a conduit",
+"les gens",
+"vers",
+"la sécurité"
+]
+},
+{
+"word_id": 1779,
+"index": 2,
+"translation": "Le chef du parti s’est adressé au public le soir.",
+"analysis": [
+"le chef",
+"du parti",
+"s’est adressé à",
+"le public",
+"le soir"
+]
+},
+{
+"word_id": 1780,
+"index": 0,
+"translation": "Le royaume du sultan est vaste et riche.",
+"analysis": [
+"le royaume",
+"du sultan",
+"est vaste",
+"et riche"
+]
+},
+{
+"word_id": 1780,
+"index": 1,
+"translation": "De nombreux rois ont gouverné un ancien royaume.",
+"analysis": [
+"un royaume",
+"ancien",
+"ont gouverné",
+"rois",
+"nombreux"
+]
+},
+{
+"word_id": 1780,
+"index": 2,
+"translation": "Le règne animal couvre toute la forêt.",
+"analysis": [
+"le règne",
+"des animaux",
+"couvre",
+"la forêt",
+"entière"
+]
+},
+{
+"word_id": 1781,
+"index": 0,
+"translation": "Le califat des Omeyyades a duré des siècles.",
+"analysis": [
+"le califat",
+"des Omeyyades",
+"a duré",
+"des siècles"
+]
+},
+{
+"word_id": 1781,
+"index": 1,
+"translation": "Le califat des Abbassides a connu la science.",
+"analysis": [
+"le califat",
+"des Abbassides",
+"a connu",
+"la science"
+]
+},
+{
+"word_id": 1781,
+"index": 2,
+"translation": "Un califat fort a protégé les frontières.",
+"analysis": [
+"un califat",
+"fort",
+"a protégé",
+"les frontières"
+]
+},
+{
+"word_id": 1782,
+"index": 0,
+"translation": "La constitution du pays définit les droits.",
+"analysis": [
+"la constitution",
+"du pays",
+"définit",
+"les droits"
+]
+},
+{
+"word_id": 1782,
+"index": 1,
+"translation": "Une nouvelle constitution a été adoptée au parlement.",
+"analysis": [
+"une constitution",
+"nouvelle",
+"a été adoptée",
+"sur elle",
+"dans",
+"le parlement"
+]
+},
+{
+"word_id": 1782,
+"index": 2,
+"translation": "Les statuts de l’association protègent les membres.",
+"analysis": [
+"les statuts",
+"de l’association",
+"protègent",
+"les membres"
+]
+},
+{
+"word_id": 1783,
+"index": 0,
+"translation": "Un décret présidentiel a été publié dans le journal.",
+"analysis": [
+"un décret",
+"présidentiel",
+"a été publié",
+"dans",
+"le journal"
+]
+},
+{
+"word_id": 1783,
+"index": 1,
+"translation": "Le décret du gouvernement a réglementé le commerce.",
+"analysis": [
+"le décret",
+"du gouvernement",
+"a réglementé",
+"le commerce"
+]
+},
+{
+"word_id": 1783,
+"index": 2,
+"translation": "Un nouveau décret est entré en vigueur.",
+"analysis": [
+"un décret",
+"nouveau",
+"est entré",
+"en",
+"vigueur"
+]
+},
+{
+"word_id": 1784,
+"index": 0,
+"translation": "La prose de l’écrivain est claire et belle.",
+"analysis": [
+"la prose",
+"de l’écrivain",
+"est claire",
+"et belle"
+]
+},
+{
+"word_id": 1784,
+"index": 1,
+"translation": "Tout le monde lit facilement une prose simple.",
+"analysis": [
+"la prose",
+"simple",
+"la lisent",
+"tous",
+"facilement"
+]
+},
+{
+"word_id": 1784,
+"index": 2,
+"translation": "La prose du roman se distingue par son style.",
+"analysis": [
+"la prose",
+"du roman",
+"se distingue",
+"par le style"
+]
+},
+{
+"word_id": 1785,
+"index": 0,
+"translation": "Les élèves ont joué une belle pièce au club.",
+"analysis": [
+"une pièce",
+"belle",
+"l’ont jouée",
+"les élèves",
+"dans",
+"le club"
+]
+},
+{
+"word_id": 1785,
+"index": 1,
+"translation": "Une pièce engagée a suscité l’admiration.",
+"analysis": [
+"une pièce",
+"engagée",
+"a suscité",
+"l’admiration"
+]
+},
+{
+"word_id": 1785,
+"index": 2,
+"translation": "La pièce de théâtre arabe a été jouée dans le grand théâtre.",
+"analysis": [
+"la pièce",
+"des Arabes",
+"a été jouée",
+"dans",
+"le théâtre",
+"grand"
+]
+},
+{
+"word_id": 1786,
+"index": 0,
+"translation": "Nous avons vu un film passionnant au cinéma.",
+"analysis": [
+"un film",
+"passionnant",
+"nous l’avons vu",
+"dans",
+"le cinéma"
+]
+},
+{
+"word_id": 1786,
+"index": 1,
+"translation": "Le film historique instruit tout le monde.",
+"analysis": [
+"le film",
+"de l’histoire",
+"instruit",
+"tout le monde"
+]
+},
+{
+"word_id": 1786,
+"index": 2,
+"translation": "Un court métrage a été projeté au festival.",
+"analysis": [
+"un film",
+"court",
+"a été projeté",
+"dans",
+"le festival"
+]
+},
+{
+"word_id": 1787,
+"index": 0,
+"translation": "Le cours à l’université a commencé à huit heures.",
+"analysis": [
+"le cours",
+"de l’université",
+"a commencé",
+"à",
+"huit heures"
+]
+},
+{
+"word_id": 1787,
+"index": 1,
+"translation": "Les ingénieurs ont assisté à une conférence utile.",
+"analysis": [
+"une conférence",
+"utile",
+"y ont assisté",
+"les ingénieurs"
+]
+},
+{
+"word_id": 1787,
+"index": 2,
+"translation": "Le chargé de cours de langue a expliqué clairement les règles.",
+"analysis": [
+"le chargé de cours",
+"de la langue",
+"a expliqué",
+"les règles",
+"clairement"
+]
+},
+{
+"word_id": 1788,
+"index": 0,
+"translation": "Le séminaire de littérature s’est tenu à la bibliothèque.",
+"analysis": [
+"le séminaire",
+"de la littérature",
+"s’est tenu",
+"dans",
+"la bibliothèque"
+]
+},
+{
+"word_id": 1788,
+"index": 1,
+"translation": "Un séminaire important a discuté des questions de la jeunesse.",
+"analysis": [
+"un séminaire",
+"important",
+"a discuté",
+"les questions",
+"de la jeunesse"
+]
+},
+{
+"word_id": 1788,
+"index": 2,
+"translation": "Le séminaire sur la santé a invité les médecins à la réunion.",
+"analysis": [
+"le séminaire",
+"de la santé",
+"a invité",
+"les médecins",
+"à",
+"la réunion"
+]
+},
+{
+"word_id": 1789,
+"index": 0,
+"translation": "La conférence de paix s’est tenue dans la capitale.",
+"analysis": [
+"la conférence",
+"de la paix",
+"s’est tenue",
+"dans",
+"la capitale"
+]
+},
+{
+"word_id": 1789,
+"index": 1,
+"translation": "Une conférence internationale a réuni les experts.",
+"analysis": [
+"une conférence",
+"internationale",
+"a réuni",
+"les experts"
+]
+},
+{
+"word_id": 1789,
+"index": 2,
+"translation": "La conférence de presse s’est terminée par des résolutions.",
+"analysis": [
+"la conférence",
+"de la presse",
+"s’est terminée",
+"par des résolutions"
+]
+},
+{
+"word_id": 1790,
+"index": 0,
+"translation": "La rencontre des amis au café était joyeuse.",
+"analysis": [
+"la rencontre",
+"des amis",
+"a été",
+"joyeuse",
+"dans",
+"le café"
+]
+},
+{
+"word_id": 1790,
+"index": 1,
+"translation": "Une rencontre importante a réuni le président et les ministres.",
+"analysis": [
+"une rencontre",
+"importante",
+"a réuni",
+"le président",
+"avec les ministres"
+]
+},
+{
+"word_id": 1790,
+"index": 2,
+"translation": "La réunion de famille se répète chaque mois.",
+"analysis": [
+"la réunion",
+"de la famille",
+"se répète",
+"chaque",
+"mois"
+]
+},
+{
+"word_id": 1791,
+"index": 0,
+"translation": "Les élèves chantent l’hymne national à l’école.",
+"analysis": [
+"l’hymne",
+"de la patrie",
+"le chantent",
+"les élèves",
+"dans",
+"l’école"
+]
+},
+{
+"word_id": 1791,
+"index": 1,
+"translation": "Les enfants ont récité un bel hymne à la fête.",
+"analysis": [
+"un hymne",
+"beau",
+"l’ont récité",
+"les enfants",
+"à",
+"la fête"
+]
+},
+{
+"word_id": 1791,
+"index": 2,
+"translation": "L’hymne de la victoire fortifie les cœurs.",
+"analysis": [
+"l’hymne",
+"de la victoire",
+"fortifie",
+"les cœurs"
+]
+},
+{
+"word_id": 1792,
+"index": 0,
+"translation": "La fumée de l’usine monte vers le ciel.",
+"analysis": [
+"la fumée",
+"de l’usine",
+"monte",
+"vers",
+"le ciel"
+]
+},
+{
+"word_id": 1792,
+"index": 1,
+"translation": "Une épaisse fumée a rempli la pièce.",
+"analysis": [
+"de la fumée",
+"épaisse",
+"a rempli",
+"la pièce"
+]
+},
+{
+"word_id": 1792,
+"index": 2,
+"translation": "La fumée du feu a incommodé les voisins.",
+"analysis": [
+"la fumée",
+"du feu",
+"a incommodé",
+"les voisins"
+]
+},
+{
+"word_id": 1793,
+"index": 0,
+"translation": "La flamme du feu est haute dans la nuit.",
+"analysis": [
+"la flamme",
+"du feu",
+"est haute",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1793,
+"index": 1,
+"translation": "Une forte flamme a éclairé l’endroit.",
+"analysis": [
+"une flamme",
+"forte",
+"a éclairé",
+"l’endroit"
+]
+},
+{
+"word_id": 1793,
+"index": 2,
+"translation": "La flamme de la bougie vacille dans le vent.",
+"analysis": [
+"la flamme",
+"de la bougie",
+"vacille",
+"dans",
+"le vent"
+]
+},
+{
+"word_id": 1794,
+"index": 0,
+"translation": "L’incendie de forêt a brûlé beaucoup d’arbres.",
+"analysis": [
+"l’incendie",
+"de la forêt",
+"a brûlé",
+"des arbres",
+"nombreux"
+]
+},
+{
+"word_id": 1794,
+"index": 1,
+"translation": "Les pompiers ont éteint un grand incendie.",
+"analysis": [
+"un incendie",
+"grand",
+"l’ont éteint",
+"les hommes",
+"du feu"
+]
+},
+{
+"word_id": 1794,
+"index": 2,
+"translation": "L’incendie de la cuisine a commencé soudainement.",
+"analysis": [
+"l’incendie",
+"de la cuisine",
+"a commencé",
+"soudainement"
+]
+},
+{
+"word_id": 1795,
+"index": 0,
+"translation": "La cendre du feu est froide le matin.",
+"analysis": [
+"la cendre",
+"du feu",
+"est froide",
+"le",
+"matin"
+]
+},
+{
+"word_id": 1795,
+"index": 1,
+"translation": "Une cendre légère tourbillonnait dans l’air.",
+"analysis": [
+"de la cendre",
+"légère",
+"tourbillonnait",
+"dans",
+"l’air"
+]
+},
+{
+"word_id": 1795,
+"index": 2,
+"translation": "Les cendres du volcan ont recouvert les villages.",
+"analysis": [
+"la cendre",
+"du volcan",
+"a recouvert",
+"les villages"
+]
+},
+{
+"word_id": 1796,
+"index": 0,
+"translation": "La vapeur d’eau s’élève de la marmite.",
+"analysis": [
+"la vapeur",
+"de l’eau",
+"s’élève",
+"de",
+"la marmite"
+]
+},
+{
+"word_id": 1796,
+"index": 1,
+"translation": "Une vapeur chaude a rempli la salle de bain.",
+"analysis": [
+"de la vapeur",
+"chaude",
+"a rempli",
+"la salle de bain"
+]
+},
+{
+"word_id": 1796,
+"index": 2,
+"translation": "La vapeur de l’usine s’échappe du tuyau.",
+"analysis": [
+"la vapeur",
+"de l’usine",
+"s’échappe",
+"de",
+"le tuyau"
+]
+},
+{
+"word_id": 1797,
+"index": 0,
+"translation": "Le métal qu’est l’or est cher sur le marché.",
+"analysis": [
+"le métal",
+"de l’or",
+"est cher",
+"sur",
+"le marché"
+]
+},
+{
+"word_id": 1797,
+"index": 1,
+"translation": "Un métal rare se trouve dans les montagnes.",
+"analysis": [
+"un métal",
+"rare",
+"se trouve",
+"dans",
+"les montagnes"
+]
+},
+{
+"word_id": 1797,
+"index": 2,
+"translation": "Le métal qu’est l’argent est utilisé dans l’industrie.",
+"analysis": [
+"le métal",
+"de l’argent",
+"est utilisé",
+"dans",
+"l’industrie"
+]
+},
+{
+"word_id": 1798,
+"index": 0,
+"translation": "La région du Golfe est célèbre pour le pétrole.",
+"analysis": [
+"la région",
+"du Golfe",
+"est célèbre",
+"pour le pétrole"
+]
+},
+{
+"word_id": 1798,
+"index": 1,
+"translation": "Une région montagneuse se trouve à l’est du pays.",
+"analysis": [
+"une région",
+"montagneuse",
+"se trouve",
+"à l’est",
+"du pays"
+]
+},
+{
+"word_id": 1798,
+"index": 2,
+"translation": "La zone résidentielle est calme la nuit.",
+"analysis": [
+"la zone",
+"des maisons",
+"est calme",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1799,
+"index": 0,
+"translation": "L’importance de l’éducation est grande dans la vie.",
+"analysis": [
+"l’importance",
+"de l’éducation",
+"est grande",
+"dans",
+"la vie"
+]
+},
+{
+"word_id": 1799,
+"index": 1,
+"translation": "L’importance de la santé se voit en cas de maladie.",
+"analysis": [
+"l’importance",
+"de la santé",
+"se montre",
+"en cas de",
+"maladie"
+]
+},
+{
+"word_id": 1799,
+"index": 2,
+"translation": "Une grande importance a été accordée à la sécurité.",
+"analysis": [
+"une importance",
+"grande",
+"a été accordée",
+"à la sécurité"
+]
+},
+{
+"word_id": 1800,
+"index": 0,
+"translation": "Le festival de la ville est culturel.",
+"analysis": [
+"culturel",
+"le festival",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1800,
+"index": 1,
+"translation": "Les activités du centre sont culturelles.",
+"analysis": [
+"culturelles",
+"les activités",
+"dans",
+"le centre"
+]
+},
+{
+"word_id": 1800,
+"index": 2,
+"translation": "Le programme que nous avons présenté est culturel.",
+"analysis": [
+"culturel",
+"le programme",
+"que",
+"nous l’avons présenté"
+]
 }
 ]
