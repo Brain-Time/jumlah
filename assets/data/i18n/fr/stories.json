@@ -4176,6 +4176,10 @@
 "translation": "Le commerçant a chargé un avocat de l’affaire."
 },
 {
+"word_id": 1546,
+"translation": "L’étudiant a pu résoudre le problème."
+},
+{
 "word_id": 1547,
 "translation": "Le garçon a laissé tomber la tasse par terre."
 },
@@ -4540,6 +4544,10 @@
 "translation": "L’employé a authentifié le contrat avec un sceau officiel."
 },
 {
+"word_id": 1638,
+"translation": "Le scientifique a classé les animaux en groupes."
+},
+{
 "word_id": 1639,
 "translation": "L’ingénieur a créé une machine utile."
 },
@@ -4554,6 +4562,10 @@
 {
 "word_id": 1642,
 "translation": "Le professeur a corrigé les erreurs des élèves."
+},
+{
+"word_id": 1643,
+"translation": "Le conducteur a quitté la route principale."
 },
 {
 "word_id": 1644,
@@ -4798,5 +4810,1189 @@
 {
 "word_id": 1704,
 "translation": "Le juge a rejeté l’affirmation de l’accusé."
+},
+{
+"word_id": 1705,
+"translation": "Le professeur a un grand mérite envers ses élèves."
+},
+{
+"word_id": 1706,
+"translation": "Le soleil s’est couché à l’ouest."
+},
+{
+"word_id": 1707,
+"translation": "Le soleil se lève à l’est."
+},
+{
+"word_id": 1708,
+"translation": "La tempête a soulevé une haute vague."
+},
+{
+"word_id": 1709,
+"translation": "La glace s’est formée sur la vitre."
+},
+{
+"word_id": 1710,
+"translation": "Il n’y a aucun mouvement dans la rue ce matin."
+},
+{
+"word_id": 1711,
+"translation": "Le père a acheté des vêtements neufs à ses enfants."
+},
+{
+"word_id": 1712,
+"translation": "Le grand-père ne lit pas sans lunettes."
+},
+{
+"word_id": 1713,
+"translation": "Je me suis lavé les mains avec du savon."
+},
+{
+"word_id": 1714,
+"translation": "Le président a prononcé un court discours."
+},
+{
+"word_id": 1715,
+"translation": "Un télégramme urgent est arrivé au bureau."
+},
+{
+"word_id": 1716,
+"translation": "L’élève a lu le texte attentivement."
+},
+{
+"word_id": 1717,
+"translation": "L’être humain a une dignité qui ne se viole pas."
+},
+{
+"word_id": 1718,
+"translation": "Muhammad a grandi dans un vieux quartier."
+},
+{
+"word_id": 1719,
+"translation": "Les ouvriers ont fondé un puissant syndicat."
+},
+{
+"word_id": 1720,
+"translation": "L’équipe de l’école a gagné la coupe."
+},
+{
+"word_id": 1721,
+"translation": "Saïd est devenu membre du club."
+},
+{
+"word_id": 1722,
+"translation": "Les gens ont élu un nouveau suppléant."
+},
+{
+"word_id": 1723,
+"translation": "Le paysan gagne bien sa vie grâce à la terre."
+},
+{
+"word_id": 1724,
+"translation": "La qualité est importante pour chaque client."
+},
+{
+"word_id": 1725,
+"translation": "L’élève a noté la leçon dans un petit carnet."
+},
+{
+"word_id": 1726,
+"translation": "Le chef suit le déroulement du travail."
+},
+{
+"word_id": 1727,
+"translation": "Le grand-père préserve la tradition de la famille."
+},
+{
+"word_id": 1728,
+"translation": "Mon frère habite près de la mosquée."
+},
+{
+"word_id": 1729,
+"translation": "Le puits est profond et nous ne connaissons pas sa profondeur."
+},
+{
+"word_id": 1730,
+"translation": "La longueur du fleuve est de mille kilomètres."
+},
+{
+"word_id": 1731,
+"translation": "L’ouvrier a calculé le poids de la caisse."
+},
+{
+"word_id": 1732,
+"translation": "L’ingénieur a mesuré le volume de la pièce."
+},
+{
+"word_id": 1733,
+"translation": "La vitesse de la voiture augmente sur la route."
+},
+{
+"word_id": 1734,
+"translation": "L’emplacement de l’hôtel est près de la plage."
+},
+{
+"word_id": 1735,
+"translation": "L’homme s’est assis au bord de la route."
+},
+{
+"word_id": 1736,
+"translation": "Les enfants jouent à l’intérieur de la maison."
+},
+{
+"word_id": 1737,
+"translation": "Le père a attendu à l’extérieur de la porte."
+},
+{
+"word_id": 1738,
+"translation": "Le pays a obtenu son indépendance après une lutte."
+},
+{
+"word_id": 1739,
+"translation": "Les ouvriers ont présenté une revendication pour de meilleurs salaires."
+},
+{
+"word_id": 1740,
+"translation": "L’intention de l’homme était sincère."
+},
+{
+"word_id": 1741,
+"translation": "L’ingénieur travaille toute la journée sur l’ordinateur."
+},
+{
+"word_id": 1742,
+"translation": "Nous disposions de nombreuses informations."
+},
+{
+"word_id": 1743,
+"translation": "Le chercheur a étudié l’astronomie."
+},
+{
+"word_id": 1744,
+"translation": "Le service de l’hôtel est excellent."
+},
+{
+"word_id": 1745,
+"translation": "L’auteur a publié un nouvel article."
+},
+{
+"word_id": 1746,
+"translation": "Voici un exemple clair pour les élèves."
+},
+{
+"word_id": 1747,
+"translation": "Le professeur a acheté une collection de livres."
+},
+{
+"word_id": 1748,
+"translation": "Les jeunes pratiquent une activité sportive."
+},
+{
+"word_id": 1749,
+"translation": "Le village est situé dans une région montagneuse."
+},
+{
+"word_id": 1750,
+"translation": "Les anciens ont construit une forteresse sur la montagne."
+},
+{
+"word_id": 1751,
+"translation": "Le garçon a mangé un fruit sucré."
+},
+{
+"word_id": 1752,
+"translation": "La branche de l’arbre s’étend au-dessus de la fenêtre."
+},
+{
+"word_id": 1753,
+"translation": "En automne, beaucoup de feuilles sont tombées."
+},
+{
+"word_id": 1754,
+"translation": "Nous nous tenions sur une petite colline."
+},
+{
+"word_id": 1755,
+"translation": "La terre ici est fertile et riche."
+},
+{
+"word_id": 1756,
+"translation": "Le voyageur a regardé la carte."
+},
+{
+"word_id": 1757,
+"translation": "Le paysan a chanté une vieille chanson."
+},
+{
+"word_id": 1758,
+"translation": "Nous avons entendu une belle mélodie de luth."
+},
+{
+"word_id": 1759,
+"translation": "Le bruit des voitures nous a dérangés."
+},
+{
+"word_id": 1760,
+"translation": "J’aimais le calme de la vie à la campagne."
+},
+{
+"word_id": 1761,
+"translation": "Nous avons entendu un cri dans la nuit."
+},
+{
+"word_id": 1762,
+"translation": "Il a une petite blessure à la main."
+},
+{
+"word_id": 1763,
+"translation": "L’homme a bu une tasse d’eau."
+},
+{
+"word_id": 1764,
+"translation": "Le bouton de la chemise s’est défait."
+},
+{
+"word_id": 1765,
+"translation": "La mère a pris un fil et une aiguille."
+},
+{
+"word_id": 1766,
+"translation": "La couturière a coupé le tissu avec des ciseaux."
+},
+{
+"word_id": 1767,
+"translation": "Le bus a eu du retard par rapport à l’horaire."
+},
+{
+"word_id": 1768,
+"translation": "Nous avons passé les vacances à la montagne."
+},
+{
+"word_id": 1769,
+"translation": "L’employé a demandé un congé de deux semaines."
+},
+{
+"word_id": 1770,
+"translation": "La saison de la moisson commence en été."
+},
+{
+"word_id": 1771,
+"translation": "Le touriste a fait un tour de la ville."
+},
+{
+"word_id": 1772,
+"translation": "La famille a fait une sortie à la campagne."
+},
+{
+"word_id": 1773,
+"translation": "Les gens ont prié à la mosquée."
+},
+{
+"word_id": 1774,
+"translation": "L’église est située près du parc."
+},
+{
+"word_id": 1775,
+"translation": "Les touristes ont visité un ancien temple."
+},
+{
+"word_id": 1776,
+"translation": "La poterie est un vieux métier."
+},
+{
+"word_id": 1777,
+"translation": "Le vendeur a servi le client poliment."
+},
+{
+"word_id": 1778,
+"translation": "Le propriétaire du magasin est un homme aimable."
+},
+{
+"word_id": 1779,
+"translation": "Le chef de la tribu était sage."
+},
+{
+"word_id": 1780,
+"translation": "Le royaume s’est étendu à son époque."
+},
+{
+"word_id": 1781,
+"translation": "Le califat a été autrefois un système de gouvernement."
+},
+{
+"word_id": 1782,
+"translation": "La constitution protège les droits des citoyens."
+},
+{
+"word_id": 1783,
+"translation": "Un nouveau décret a été promulgué par le gouvernement."
+},
+{
+"word_id": 1784,
+"translation": "J’ai été impressionné par la prose de l’auteur."
+},
+{
+"word_id": 1785,
+"translation": "Une belle pièce de théâtre a été jouée en ville."
+},
+{
+"word_id": 1786,
+"translation": "Nous avons vu hier un film captivant."
+},
+{
+"word_id": 1787,
+"translation": "Les étudiants ont assisté à un cours à l’université."
+},
+{
+"word_id": 1788,
+"translation": "L’association a organisé un séminaire sur la santé."
+},
+{
+"word_id": 1789,
+"translation": "Les savants ont ouvert une conférence internationale."
+},
+{
+"word_id": 1790,
+"translation": "La rencontre était amicale et brève."
+},
+{
+"word_id": 1791,
+"translation": "Les soldats ont chanté l’hymne national."
+},
+{
+"word_id": 1792,
+"translation": "La fumée s’est élevée au-dessus de la maison."
+},
+{
+"word_id": 1793,
+"translation": "La flamme était haute et forte."
+},
+{
+"word_id": 1794,
+"translation": "Les pompiers ont éteint l’incendie rapidement."
+},
+{
+"word_id": 1795,
+"translation": "La cendre s’est répandue dans l’air."
+},
+{
+"word_id": 1796,
+"translation": "La vapeur s’est élevée de la marmite."
+},
+{
+"word_id": 1797,
+"translation": "Le fer est un métal solide."
+},
+{
+"word_id": 1798,
+"translation": "Cette région est connue pour l’agriculture."
+},
+{
+"word_id": 1799,
+"translation": "L’importance du sujet joue un rôle dans la décision."
+},
+{
+"word_id": 1800,
+"translation": "Le musée est un important repère culturel."
+},
+{
+"word_id": 1801,
+"translation": "La famille a un rôle social important."
+},
+{
+"word_id": 1802,
+"translation": "Le pays a connu une grande croissance économique."
+},
+{
+"word_id": 1803,
+"translation": "L’homme a débattu de nombreuses questions politiques."
+},
+{
+"word_id": 1804,
+"translation": "Ce jour était exceptionnel."
+},
+{
+"word_id": 1805,
+"translation": "Le juge est la personne principale du tribunal."
+},
+{
+"word_id": 1806,
+"translation": "L’économie est devenue mondiale à notre époque."
+},
+{
+"word_id": 1807,
+"translation": "Les gens ont visité un ancien lieu historique."
+},
+{
+"word_id": 1808,
+"translation": "Le menteur perd la confiance des gens."
+},
+{
+"word_id": 1809,
+"translation": "La lune était éclatante la nuit."
+},
+{
+"word_id": 1810,
+"translation": "La pierre est dure et ne bouge pas."
+},
+{
+"word_id": 1811,
+"translation": "Le voyageur est rentré sain et sauf dans sa patrie."
+},
+{
+"word_id": 1812,
+"translation": "C’était la dernière leçon."
+},
+{
+"word_id": 1813,
+"translation": "Nous commençons le travail le mois suivant."
+},
+{
+"word_id": 1814,
+"translation": "L’ouvrier a mis le reste de la somme dans la caisse."
+},
+{
+"word_id": 1815,
+"translation": "Le travail est aujourd’hui complet et exhaustif."
+},
+{
+"word_id": 1816,
+"translation": "La nouvelle était passionnante pour tous."
+},
+{
+"word_id": 1817,
+"translation": "Le commerçant a réalisé un grand gain matériel."
+},
+{
+"word_id": 1818,
+"translation": "Le temps est aujourd’hui doux et agréable."
+},
+{
+"word_id": 1819,
+"translation": "La trace visible indique le chemin."
+},
+{
+"word_id": 1820,
+"translation": "La pièce est vaste et pleine de lumière."
+},
+{
+"word_id": 1821,
+"translation": "Les jumeaux se ressemblent par la forme."
+},
+{
+"word_id": 1822,
+"translation": "Le temps est changeant au printemps."
+},
+{
+"word_id": 1823,
+"translation": "La femme est devenue indépendante dans son travail."
+},
+{
+"word_id": 1824,
+"translation": "Le rapport était complet sur tous les aspects."
+},
+{
+"word_id": 1825,
+"translation": "Beaucoup d’eau est venue de la mer."
+},
+{
+"word_id": 1826,
+"translation": "La pluie abondante est tombée sur la ville."
+},
+{
+"word_id": 1827,
+"translation": "Le pont a été construit avec de la pierre solide."
+},
+{
+"word_id": 1828,
+"translation": "Un savoir bien ancré ne s’oublie pas."
+},
+{
+"word_id": 1829,
+"translation": "L’incapable a besoin d’aide."
+},
+{
+"word_id": 1830,
+"translation": "Le grand-père était inculte, mais sage."
+},
+{
+"word_id": 1831,
+"translation": "D’abord, j’apprends les nouveaux mots."
+},
+{
+"word_id": 1832,
+"translation": "Deuxièmement, je lis le texte calmement."
+},
+{
+"word_id": 1833,
+"translation": "Troisièmement, j’écris les exercices dans le cahier."
+},
+{
+"word_id": 1834,
+"translation": "Quatrièmement, je révise la leçon avec mon ami."
+},
+{
+"word_id": 1835,
+"translation": "Je travaille actuellement dans une petite entreprise."
+},
+{
+"word_id": 1836,
+"translation": "J’ai récemment visité une ville ancienne."
+},
+{
+"word_id": 1837,
+"translation": "La plage est très belle en été."
+},
+{
+"word_id": 1838,
+"translation": "Je prie le matin avant le travail."
+},
+{
+"word_id": 1839,
+"translation": "Je m’exerce à lire chaque jour."
+},
+{
+"word_id": 1840,
+"translation": "Je bois peu de café la nuit."
+},
+{
+"word_id": 1841,
+"translation": "L’élève a partiellement réussi le test."
+},
+{
+"word_id": 1842,
+"translation": "Je ne suis pas tout à fait d’accord avec lui sur son avis."
+},
+{
+"word_id": 1843,
+"translation": "L’ouvrier a effectivement exécuté le travail."
+},
+{
+"word_id": 1844,
+"translation": "La population compte au total un million de personnes."
+},
+{
+"word_id": 1845,
+"translation": "J’ai parlé au sujet du nouveau projet."
+},
+{
+"word_id": 1846,
+"translation": "Le garçon était assis en face de la porte."
+},
+{
+"word_id": 1847,
+"translation": "Les gens se tenaient au milieu de la place."
+},
+{
+"word_id": 1848,
+"translation": "Le chef a exécuté rapidement la décision."
+},
+{
+"word_id": 1849,
+"translation": "Le juge a dissous le contrat après le litige."
+},
+{
+"word_id": 1850,
+"translation": "L’homme a sorti la chaise dans le jardin."
+},
+{
+"word_id": 1851,
+"translation": "La mère a fait goûter le miel à l’enfant."
+},
+{
+"word_id": 1852,
+"translation": "L’ouvrier a satisfait son chef par son travail."
+},
+{
+"word_id": 1853,
+"translation": "Le garçon a gaspillé en mangeant."
+},
+{
+"word_id": 1854,
+"translation": "Le tireur a atteint la cible."
+},
+{
+"word_id": 1855,
+"translation": "La fumée a nui à la santé du grand-père."
+},
+{
+"word_id": 1856,
+"translation": "L’homme a nourri le chat et le chien."
+},
+{
+"word_id": 1857,
+"translation": "Le frère a aidé son frère dans ses études."
+},
+{
+"word_id": 1858,
+"translation": "La mer a englouti le petit bateau."
+},
+{
+"word_id": 1859,
+"translation": "Le professeur a convaincu l’élève de la vérité."
+},
+{
+"word_id": 1860,
+"translation": "Le père a obligé son fils à travailler."
+},
+{
+"word_id": 1861,
+"translation": "L’élève a pu résoudre le problème."
+},
+{
+"word_id": 1862,
+"translation": "Le fer a fait mal à la main de l’ouvrier."
+},
+{
+"word_id": 1863,
+"translation": "Le père a agrandi la maison pour la famille."
+},
+{
+"word_id": 1864,
+"translation": "Les ouvriers ont protesté contre les bas salaires."
+},
+{
+"word_id": 1865,
+"translation": "Le soldat est retourné à son camp."
+},
+{
+"word_id": 1866,
+"translation": "La vérité est devenue claire après l’enquête."
+},
+{
+"word_id": 1867,
+"translation": "L’imam a préféré la lecture silencieuse."
+},
+{
+"word_id": 1868,
+"translation": "L’étudiant a demandé conseil à son professeur sur cette affaire."
+},
+{
+"word_id": 1869,
+"translation": "Le voyageur a été contraint de dormir en chemin."
+},
+{
+"word_id": 1870,
+"translation": "Le chef a été occupé toute la journée par des appels téléphoniques."
+},
+{
+"word_id": 1871,
+"translation": "La dispute a dégénéré en un grand problème."
+},
+{
+"word_id": 1872,
+"translation": "Le nombre s’est limité à un petit groupe."
+},
+{
+"word_id": 1873,
+"translation": "Le prix du pétrole a baissé le mois dernier."
+},
+{
+"word_id": 1874,
+"translation": "Les gens se sont laissé guider par le chef."
+},
+{
+"word_id": 1875,
+"translation": "Les soldats se sont laissé conduire par les ordres du commandant."
+},
+{
+"word_id": 1876,
+"translation": "Le secret s’est dévoilé devant les gens."
+},
+{
+"word_id": 1877,
+"translation": "L’armée a été vaincue dans la bataille."
+},
+{
+"word_id": 1878,
+"translation": "Le voyageur a trouvé le bon chemin."
+},
+{
+"word_id": 1879,
+"translation": "Le chef a regretté l’erreur."
+},
+{
+"word_id": 1880,
+"translation": "Le grand-père a longuement réfléchi au passé."
+},
+{
+"word_id": 1881,
+"translation": "L’homme a adopté un petit enfant."
+},
+{
+"word_id": 1882,
+"translation": "Le garçon était fier de son succès."
+},
+{
+"word_id": 1883,
+"translation": "Les riches ont fait don de beaucoup d’argent."
+},
+{
+"word_id": 1884,
+"translation": "L’homme a ignoré la question du garçon."
+},
+{
+"word_id": 1885,
+"translation": "La maison s’est renouvelée après la réparation."
+},
+{
+"word_id": 1886,
+"translation": "Le rêve de l’enfant s’est réalisé."
+},
+{
+"word_id": 1887,
+"translation": "Le père a assumé la responsabilité."
+},
+{
+"word_id": 1888,
+"translation": "Le soldat a franchi les limites."
+},
+{
+"word_id": 1889,
+"translation": "L’homme s’est débarrassé de son souci."
+},
+{
+"word_id": 1890,
+"translation": "Les ministres ont débattu de l’affaire."
+},
+{
+"word_id": 1891,
+"translation": "L’homme a hésité avant la décision."
+},
+{
+"word_id": 1892,
+"translation": "Mon frère a épousé une fille bien."
+},
+{
+"word_id": 1893,
+"translation": "Les enfants ont participé ensemble au jeu."
+},
+{
+"word_id": 1894,
+"translation": "L’élève a remercié son professeur."
+},
+{
+"word_id": 1895,
+"translation": "L’homme a fait l’aumône aux pauvres."
+},
+{
+"word_id": 1896,
+"translation": "Le chef a dit franchement la vérité aux ouvriers."
+},
+{
+"word_id": 1897,
+"translation": "Le moine a prié avec dévotion dans le temple."
+},
+{
+"word_id": 1898,
+"translation": "La présence était impossible à cause de la pluie."
+},
+{
+"word_id": 1899,
+"translation": "Le garçon a voulu cacher la vérité."
+},
+{
+"word_id": 1900,
+"translation": "L’élève s’est plongé dans la science."
+},
+{
+"word_id": 1901,
+"translation": "Les enfants se sont nourris d’aliments sains."
+},
+{
+"word_id": 1902,
+"translation": "L’homme s’est vanté de son argent."
+},
+{
+"word_id": 1903,
+"translation": "Les prix ont différé entre les deux villes."
+},
+{
+"word_id": 1904,
+"translation": "L’erreur s’est répétée deux fois."
+},
+{
+"word_id": 1905,
+"translation": "Le groupe se composait de dix membres."
+},
+{
+"word_id": 1906,
+"translation": "Le brouillard s’est dissipé le matin."
+},
+{
+"word_id": 1907,
+"translation": "L’élève a négligé ses études."
+},
+{
+"word_id": 1908,
+"translation": "Le conducteur a dépassé les limites."
+},
+{
+"word_id": 1909,
+"translation": "Le chef a réglé ses comptes avec l’ouvrier à cause de l’erreur."
+},
+{
+"word_id": 1910,
+"translation": "Le voyageur a réservé une chambre à l’hôtel."
+},
+{
+"word_id": 1911,
+"translation": "Le chevalier a sauvé l’enfant de l’eau."
+},
+{
+"word_id": 1912,
+"translation": "L’élève a continué à lire."
+},
+{
+"word_id": 1913,
+"translation": "Le père a géré les affaires de la maison."
+},
+{
+"word_id": 1914,
+"translation": "Le parti a désigné un homme pour les élections."
+},
+{
+"word_id": 1915,
+"translation": "Le père a appelé son fils Saïd."
+},
+{
+"word_id": 1916,
+"translation": "Le médecin a rapidement diagnostiqué la maladie."
+},
+{
+"word_id": 1917,
+"translation": "Le roi a honoré les savants présents."
+},
+{
+"word_id": 1918,
+"translation": "Le ministère a annoncé une nouvelle décision."
+},
+{
+"word_id": 1919,
+"translation": "Le chercheur a soulevé une question délicate."
+},
+{
+"word_id": 1920,
+"translation": "Le père a serré son fils dans ses bras après un long voyage."
+},
+{
+"word_id": 1921,
+"translation": "Les amis se sont engagés à la fidélité."
+},
+{
+"word_id": 1922,
+"translation": "Le soldat a rencontré le commandant le matin."
+},
+{
+"word_id": 1923,
+"translation": "L’homme a exercé son métier avec maîtrise."
+},
+{
+"word_id": 1924,
+"translation": "Le boulanger a mélangé la farine à l’eau."
+},
+{
+"word_id": 1925,
+"translation": "Un grand succès est résulté du long travail."
+},
+{
+"word_id": 1926,
+"translation": "Le grand-père a légué la maison à son petit-fils."
+},
+{
+"word_id": 1927,
+"translation": "L’homme a désespéré du succès."
+},
+{
+"word_id": 1928,
+"translation": "Les gens du village sont venus au marché."
+},
+{
+"word_id": 1929,
+"translation": "Le médecin a progressé dans sa spécialité."
+},
+{
+"word_id": 1930,
+"translation": "L’attente des voyageurs à l’aéroport a duré longtemps."
+},
+{
+"word_id": 1931,
+"translation": "L’éducation est un droit pour chaque enfant."
+},
+{
+"word_id": 1932,
+"translation": "L’application facilite la vie des gens."
+},
+{
+"word_id": 1933,
+"translation": "L’interprète a présenté une interprétation claire."
+},
+{
+"word_id": 1934,
+"translation": "Le public a applaudi avec enthousiasme."
+},
+{
+"word_id": 1935,
+"translation": "L’étudiant a terminé des études universitaires."
+},
+{
+"word_id": 1936,
+"translation": "Le patient a besoin de soins complets."
+},
+{
+"word_id": 1937,
+"translation": "Le prix du pain a augmenté ce mois-ci."
+},
+{
+"word_id": 1938,
+"translation": "La charia règle la vie des gens."
+},
+{
+"word_id": 1939,
+"translation": "Le culte rapproche l’homme de son Seigneur."
+},
+{
+"word_id": 1940,
+"translation": "Les gens se sont plaints de la cherté des prix."
+},
+{
+"word_id": 1941,
+"translation": "La quantité d’eau augmente en été."
+},
+{
+"word_id": 1942,
+"translation": "Le succès est venu après de grands efforts."
+},
+{
+"word_id": 1943,
+"translation": "L’élève a une grande ambition dans ses études."
+},
+{
+"word_id": 1944,
+"translation": "Un long temps s’est écoulé sur ce village."
+},
+{
+"word_id": 1945,
+"translation": "Le miel a un goût sucré et particulier."
+},
+{
+"word_id": 1946,
+"translation": "L’homme a exprimé sincèrement son sentiment."
+},
+{
+"word_id": 1947,
+"translation": "Le soldat était une victime de la guerre."
+},
+{
+"word_id": 1948,
+"translation": "Les gens ont appris de la leçon du passé."
+},
+{
+"word_id": 1949,
+"translation": "La bonne parole ouvre les cœurs."
+},
+{
+"word_id": 1950,
+"translation": "Le nouveau bâtiment s’est élevé au centre de la ville."
+},
+{
+"word_id": 1951,
+"translation": "La patrie est plus précieuse que tout."
+},
+{
+"word_id": 1952,
+"translation": "Une nouvelle édition de ce livre a paru."
+},
+{
+"word_id": 1953,
+"translation": "L’économie est le fondement de la vie des gens."
+},
+{
+"word_id": 1954,
+"translation": "Le député a présenté une objection à la décision."
+},
+{
+"word_id": 1955,
+"translation": "L’utilisation de l’ordinateur augmente chaque jour."
+},
+{
+"word_id": 1956,
+"translation": "L’élection a commencé tôt le matin."
+},
+{
+"word_id": 1957,
+"translation": "Le chef a consulté un conseiller expérimenté."
+},
+{
+"word_id": 1958,
+"translation": "L’élève a écrit un court résumé."
+},
+{
+"word_id": 1959,
+"translation": "La bonne doctrine fortifie l’homme."
+},
+{
+"word_id": 1960,
+"translation": "L’homme a instauré la confiance entre les gens."
+},
+{
+"word_id": 1961,
+"translation": "L’enthousiasme du public a augmenté."
+},
+{
+"word_id": 1962,
+"translation": "L’étendue de la route était de dix kilomètres."
+},
+{
+"word_id": 1963,
+"translation": "La blessure du soldat était profonde."
+},
+{
+"word_id": 1964,
+"translation": "Le grand-père a atteint l’âge de quatre-vingt-dix ans."
+},
+{
+"word_id": 1965,
+"translation": "Le professeur a traité les élèves avec douceur."
+},
+{
+"word_id": 1966,
+"translation": "La première tentative a réussi."
+},
+{
+"word_id": 1967,
+"translation": "La certitude dans son cœur était forte."
+},
+{
+"word_id": 1968,
+"translation": "Les savants jouissent d’un grand prestige parmi les gens."
+},
+{
+"word_id": 1969,
+"translation": "Le marin a attaché la corde avec un solide nœud."
+},
+{
+"word_id": 1970,
+"translation": "Le professeur a expliqué le détail clairement."
+},
+{
+"word_id": 1971,
+"translation": "Le comportement du garçon était poli."
+},
+{
+"word_id": 1972,
+"translation": "J’aimais la récitation du Coran."
+},
+{
+"word_id": 1973,
+"translation": "Le soldat a obtenu un rang élevé."
+},
+{
+"word_id": 1974,
+"translation": "La chaleur a augmenté en été."
+},
+{
+"word_id": 1975,
+"translation": "L’optimisme remplit le cœur des jeunes."
+},
+{
+"word_id": 1976,
+"translation": "Le juge était juste dans son jugement."
+},
+{
+"word_id": 1977,
+"translation": "Le soldat audacieux n’a pas peur."
+},
+{
+"word_id": 1978,
+"translation": "La mère était patiente avec ses enfants."
+},
+{
+"word_id": 1979,
+"translation": "L’ouvrier reconnaissant aime son travail."
+},
+{
+"word_id": 1980,
+"translation": "La terre fertile donne beaucoup."
+},
+{
+"word_id": 1981,
+"translation": "Le grand-père se contentait de peu."
+},
+{
+"word_id": 1982,
+"translation": "Le chemin était difficile en hiver."
+},
+{
+"word_id": 1983,
+"translation": "Les élèves sont enthousiastes pour le voyage."
+},
+{
+"word_id": 1984,
+"translation": "Le chef était modeste avec tout le monde."
+},
+{
+"word_id": 1985,
+"translation": "L’homme envieux n’est pas heureux."
+},
+{
+"word_id": 1986,
+"translation": "L’élève paresseux perd son année."
+},
+{
+"word_id": 1987,
+"translation": "Le matin de la fête était joyeux."
+},
+{
+"word_id": 1988,
+"translation": "L’enfant était spirituel dans ses paroles."
+},
+{
+"word_id": 1989,
+"translation": "La maison était vaste et belle."
+},
+{
+"word_id": 1990,
+"translation": "Le professeur était clairvoyant dans les affaires des gens."
+},
+{
+"word_id": 1991,
+"translation": "L’hôte était hospitalier et généreux."
+},
+{
+"word_id": 1992,
+"translation": "Le gardien se tenait devant la porte."
+},
+{
+"word_id": 1993,
+"translation": "Le paysan s’est réveillé tôt le matin."
+},
+{
+"word_id": 1994,
+"translation": "Le chef a annoncé la nouvelle publiquement."
+},
+{
+"word_id": 1995,
+"translation": "Les deux hommes ont parlé en secret."
+},
+{
+"word_id": 1996,
+"translation": "Là-bas, il y a un beau jardin près de la maison."
+},
+{
+"word_id": 1997,
+"translation": "Peut-être que la pluie viendra demain."
+},
+{
+"word_id": 1998,
+"translation": "Je rentre bientôt à la maison."
+},
+{
+"word_id": 1999,
+"translation": "L’enfant s’est endormi pendant la leçon."
+},
+{
+"word_id": 2000,
+"translation": "Malgré la pluie, les gens sont sortis."
 }
 ]
