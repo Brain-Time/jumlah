@@ -1,0 +1,1552 @@
+{
+ "words": {
+  "101": [
+   "man"
+  ],
+  "102": [
+   "woman"
+  ],
+  "103": [
+   "house"
+  ],
+  "104": [
+   "water"
+  ],
+  "105": [
+   "day"
+  ],
+  "106": [
+   "heart"
+  ],
+  "107": [
+   "eye"
+  ],
+  "108": [
+   "sea"
+  ],
+  "109": [
+   "mountain"
+  ],
+  "110": [
+   "sun"
+  ],
+  "111": [
+   "moon"
+  ],
+  "112": [
+   "night"
+  ],
+  "113": [
+   "day / daytime"
+  ],
+  "114": [
+   "city"
+  ],
+  "115": [
+   "road / way"
+  ],
+  "116": [
+   "door"
+  ],
+  "117": [
+   "Lord"
+  ],
+  "118": [
+   "word"
+  ],
+  "119": [
+   "truth / right"
+  ],
+  "120": [
+   "fire"
+  ],
+  "121": [
+   "wealth / money"
+  ],
+  "122": [
+   "time"
+  ],
+  "123": [
+   "book"
+  ],
+  "124": [
+   "king"
+  ],
+  "125": [
+   "knowledge"
+  ],
+  "126": [
+   "prevent",
+   "prevention"
+  ],
+  "127": [
+   "command",
+   "command"
+  ],
+  "128": [
+   "promise",
+   "promise"
+  ],
+  "129": [
+   "call / pray",
+   "supplication / call"
+  ],
+  "130": [
+   "witness / testify",
+   "testimony"
+  ],
+  "131": [
+   "lie",
+   "lie"
+  ],
+  "132": [
+   "be truthful",
+   "truthfulness"
+  ],
+  "133": [
+   "guard",
+   "guarding"
+  ],
+  "134": [
+   "gather / collect",
+   "gathering"
+  ],
+  "135": [
+   "separate",
+   "separation / difference"
+  ],
+  "136": [
+   "sky"
+  ],
+  "137": [
+   "earth"
+  ],
+  "138": [
+   "soul / self"
+  ],
+  "139": [
+   "hand"
+  ],
+  "140": [
+   "face"
+  ],
+  "141": [
+   "head"
+  ],
+  "142": [
+   "paradise / garden"
+  ],
+  "143": [
+   "religion"
+  ],
+  "144": [
+   "month"
+  ],
+  "145": [
+   "year"
+  ],
+  "146": [
+   "from"
+  ],
+  "147": [
+   "in"
+  ],
+  "148": [
+   "on"
+  ],
+  "149": [
+   "to"
+  ],
+  "150": [
+   "about / from"
+  ]
+ },
+ "sentences": {
+  "101": [
+   [
+    "A man entered the house.",
+    [
+     "entered",
+     "a man",
+     "the house"
+    ]
+   ],
+   [
+    "We saw a tall man.",
+    [
+     "we saw",
+     "a man",
+     "tall"
+    ]
+   ],
+   [
+    "This man is a teacher.",
+    [
+     "this",
+     "the man",
+     "a teacher"
+    ]
+   ]
+  ],
+  "102": [
+   [
+    "A woman entered the school.",
+    [
+     "entered",
+     "a woman",
+     "the school"
+    ]
+   ],
+   [
+    "I saw a woman in the garden.",
+    [
+     "I saw",
+     "a woman",
+     "in",
+     "the garden"
+    ]
+   ],
+   [
+    "This woman is a doctor.",
+    [
+     "this",
+     "the woman",
+     "a doctor"
+    ]
+   ]
+  ],
+  "103": [
+   [
+    "The man bought a small house.",
+    [
+     "bought",
+     "the man",
+     "a house",
+     "small"
+    ]
+   ],
+   [
+    "This house is big.",
+    [
+     "this",
+     "the house",
+     "big"
+    ]
+   ],
+   [
+    "We returned to the house in the evening.",
+    [
+     "we returned",
+     "to",
+     "the house",
+     "in the evening"
+    ]
+   ]
+  ],
+  "104": [
+   [
+    "The boy drank cold water.",
+    [
+     "drank",
+     "the boy",
+     "water",
+     "cold"
+    ]
+   ],
+   [
+    "This water is clean.",
+    [
+     "this",
+     "the water",
+     "clean"
+    ]
+   ],
+   [
+    "The water flowed down from the mountain.",
+    [
+     "flowed",
+     "the water",
+     "from",
+     "the mountain"
+    ]
+   ]
+  ],
+  "105": [
+   [
+    "A new day came.",
+    [
+     "came",
+     "a day",
+     "new"
+    ]
+   ],
+   [
+    "We worked all day long.",
+    [
+     "we worked",
+     "all",
+     "the day"
+    ]
+   ],
+   [
+    "This day is beautiful.",
+    [
+     "this",
+     "the day",
+     "beautiful"
+    ]
+   ]
+  ],
+  "106": [
+   [
+    "The man’s heart is good.",
+    [
+     "the heart",
+     "of the man",
+     "good"
+    ]
+   ],
+   [
+    "The boy’s heart was afraid.",
+    [
+     "was afraid",
+     "the heart",
+     "of the boy"
+    ]
+   ],
+   [
+    "There is great love in his heart.",
+    [
+     "in",
+     "his heart",
+     "love",
+     "great"
+    ]
+   ]
+  ],
+  "107": [
+   [
+    "The boy’s eye is blue.",
+    [
+     "the eye",
+     "of the boy",
+     "blue"
+    ]
+   ],
+   [
+    "The woman saw with her own eye.",
+    [
+     "saw",
+     "the woman",
+     "with her eye"
+    ]
+   ],
+   [
+    "In the mountain there is a spring of water.",
+    [
+     "in",
+     "the mountain",
+     "a spring",
+     "of water"
+    ]
+   ]
+  ],
+  "108": [
+   [
+    "The boy swam in the sea.",
+    [
+     "swam",
+     "the boy",
+     "in",
+     "the sea"
+    ]
+   ],
+   [
+    "This sea is deep.",
+    [
+     "this",
+     "the sea",
+     "deep"
+    ]
+   ],
+   [
+    "We travelled across the sea.",
+    [
+     "we travelled",
+     "across",
+     "the sea"
+    ]
+   ]
+  ],
+  "109": [
+   [
+    "The snow fell on the mountain.",
+    [
+     "fell",
+     "the snow",
+     "on",
+     "the mountain"
+    ]
+   ],
+   [
+    "This mountain is very high.",
+    [
+     "this",
+     "the mountain",
+     "high",
+     "very"
+    ]
+   ],
+   [
+    "The bird flew over the mountain.",
+    [
+     "flew",
+     "the bird",
+     "over",
+     "the mountain"
+    ]
+   ]
+  ],
+  "110": [
+   [
+    "The sun rose in the morning.",
+    [
+     "rose",
+     "the sun",
+     "in the morning"
+    ]
+   ],
+   [
+    "The sun is hot today.",
+    [
+     "the sun",
+     "hot",
+     "today"
+    ]
+   ],
+   [
+    "We looked at the sun.",
+    [
+     "we looked",
+     "at",
+     "the sun"
+    ]
+   ]
+  ],
+  "111": [
+   [
+    "The moon rose at night.",
+    [
+     "rose",
+     "the moon",
+     "at night"
+    ]
+   ],
+   [
+    "The moon is beautiful tonight.",
+    [
+     "the moon",
+     "beautiful",
+     "tonight"
+    ]
+   ],
+   [
+    "The children saw the moon.",
+    [
+     "saw",
+     "the children",
+     "the moon"
+    ]
+   ]
+  ],
+  "112": [
+   [
+    "Night came after the day.",
+    [
+     "came",
+     "the night",
+     "after",
+     "the day"
+    ]
+   ],
+   [
+    "The night was long.",
+    [
+     "was",
+     "the night",
+     "long"
+    ]
+   ],
+   [
+    "We travelled at night.",
+    [
+     "we travelled",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "113": [
+   [
+    "The man worked all day long.",
+    [
+     "worked",
+     "the man",
+     "all",
+     "the day"
+    ]
+   ],
+   [
+    "The day is hot in summer.",
+    [
+     "the day",
+     "hot",
+     "in",
+     "summer"
+    ]
+   ],
+   [
+    "The children played during the day.",
+    [
+     "played",
+     "the children",
+     "in",
+     "the day"
+    ]
+   ]
+  ],
+  "114": [
+   [
+    "We travelled to a big city.",
+    [
+     "we travelled",
+     "to",
+     "a city",
+     "big"
+    ]
+   ],
+   [
+    "This city is old.",
+    [
+     "this",
+     "the city",
+     "old"
+    ]
+   ],
+   [
+    "We left the city at night.",
+    [
+     "we left",
+     "from",
+     "the city",
+     "at night"
+    ]
+   ]
+  ],
+  "115": [
+   [
+    "The man walked along the road.",
+    [
+     "walked",
+     "the man",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "This road is long.",
+    [
+     "this",
+     "the road",
+     "long"
+    ]
+   ],
+   [
+    "We left the main road.",
+    [
+     "we left",
+     "the road",
+     "main"
+    ]
+   ]
+  ],
+  "116": [
+   [
+    "The woman closed the door hard.",
+    [
+     "closed",
+     "the woman",
+     "the door",
+     "forcefully"
+    ]
+   ],
+   [
+    "This door is made of wood.",
+    [
+     "this",
+     "the door",
+     "wooden"
+    ]
+   ],
+   [
+    "The boy stood at the door.",
+    [
+     "stood",
+     "the boy",
+     "at",
+     "the door"
+    ]
+   ]
+  ],
+  "117": [
+   [
+    "The Lord is merciful to His servants.",
+    [
+     "the Lord",
+     "merciful",
+     "to His servants"
+    ]
+   ],
+   [
+    "The man called upon his Lord.",
+    [
+     "called upon",
+     "the man",
+     "his Lord"
+    ]
+   ],
+   [
+    "We thanked our Lord for the blessing.",
+    [
+     "we thanked",
+     "our Lord",
+     "for",
+     "the blessing"
+    ]
+   ]
+  ],
+  "118": [
+   [
+    "The man wrote a word on the sheet.",
+    [
+     "wrote",
+     "the man",
+     "a word",
+     "on",
+     "the sheet"
+    ]
+   ],
+   [
+    "This word is difficult.",
+    [
+     "this",
+     "the word",
+     "difficult"
+    ]
+   ],
+   [
+    "We memorised every word.",
+    [
+     "we memorised",
+     "every",
+     "word"
+    ]
+   ]
+  ],
+  "119": [
+   [
+    "We told truth from falsehood.",
+    [
+     "we recognised",
+     "the truth",
+     "from",
+     "the falsehood"
+    ]
+   ],
+   [
+    "This is a truth beyond doubt.",
+    [
+     "this is",
+     "a truth",
+     "no doubt",
+     "in it"
+    ]
+   ],
+   [
+    "We defended the right.",
+    [
+     "we defended",
+     "for",
+     "the right"
+    ]
+   ]
+  ],
+  "120": [
+   [
+    "The fire broke out in the forest.",
+    [
+     "broke out",
+     "the fire",
+     "in",
+     "the forest"
+    ]
+   ],
+   [
+    "This fire is big.",
+    [
+     "this",
+     "the fire",
+     "big"
+    ]
+   ],
+   [
+    "The children were afraid of the fire.",
+    [
+     "were afraid",
+     "the children",
+     "of",
+     "the fire"
+    ]
+   ]
+  ],
+  "121": [
+   [
+    "The man owned a lot of money.",
+    [
+     "owned",
+     "the man",
+     "money",
+     "a lot"
+    ]
+   ],
+   [
+    "The man gave money to the poor man.",
+    [
+     "gave",
+     "the man",
+     "money",
+     "to the poor man"
+    ]
+   ],
+   [
+    "This money is lawful.",
+    [
+     "this",
+     "the money",
+     "lawful"
+    ]
+   ]
+  ],
+  "122": [
+   [
+    "We have no time.",
+    [
+     "there is not",
+     "we have",
+     "time"
+    ]
+   ],
+   [
+    "The right time came.",
+    [
+     "came",
+     "the time",
+     "the right"
+    ]
+   ],
+   [
+    "The time passed quickly.",
+    [
+     "passed",
+     "the time",
+     "quickly"
+    ]
+   ]
+  ],
+  "123": [
+   [
+    "The student carried a heavy book.",
+    [
+     "carried",
+     "the student",
+     "a book",
+     "heavy"
+    ]
+   ],
+   [
+    "This book is useful.",
+    [
+     "this",
+     "the book",
+     "useful"
+    ]
+   ],
+   [
+    "The student memorised verses from the book.",
+    [
+     "memorised",
+     "the student",
+     "verses",
+     "from",
+     "the book"
+    ]
+   ]
+  ],
+  "124": [
+   [
+    "The king was just.",
+    [
+     "was",
+     "the king",
+     "just"
+    ]
+   ],
+   [
+    "The king visited the city.",
+    [
+     "visited",
+     "the king",
+     "the city"
+    ]
+   ],
+   [
+    "The people obeyed the king.",
+    [
+     "obeyed",
+     "the people",
+     "the king"
+    ]
+   ]
+  ],
+  "125": [
+   [
+    "The scholar spread knowledge.",
+    [
+     "spread",
+     "the scholar",
+     "knowledge"
+    ]
+   ],
+   [
+    "This knowledge is useful for people.",
+    [
+     "this",
+     "the knowledge",
+     "useful",
+     "for the people"
+    ]
+   ],
+   [
+    "We have sought knowledge since childhood.",
+    [
+     "we sought",
+     "knowledge",
+     "since",
+     "childhood"
+    ]
+   ]
+  ],
+  "126": [
+   [
+    "The father stopped his son from playing.",
+    [
+     "stopped",
+     "the father",
+     "his son",
+     "from",
+     "playing"
+    ]
+   ],
+   [
+    "The woman kept the boy from going out.",
+    [
+     "kept",
+     "the woman",
+     "the boy",
+     "from",
+     "going out"
+    ]
+   ],
+   [
+    "We prevented injustice in our house.",
+    [
+     "we prevented",
+     "injustice",
+     "in",
+     "our house"
+    ]
+   ]
+  ],
+  "127": [
+   [
+    "The king ordered the soldiers to travel.",
+    [
+     "ordered",
+     "the king",
+     "the soldiers",
+     "to travel"
+    ]
+   ],
+   [
+    "The teacher ordered the students to be silent.",
+    [
+     "ordered",
+     "the teacher",
+     "the students",
+     "to be silent"
+    ]
+   ],
+   [
+    "We urged the children to be patient.",
+    [
+     "we ordered",
+     "the children",
+     "to be patient"
+    ]
+   ]
+  ],
+  "128": [
+   [
+    "The man promised his friend help.",
+    [
+     "promised",
+     "the man",
+     "his friend",
+     "help"
+    ]
+   ],
+   [
+    "The mother promised her child a gift.",
+    [
+     "promised",
+     "the mother",
+     "her child",
+     "a gift"
+    ]
+   ],
+   [
+    "We promised to return soon.",
+    [
+     "we promised",
+     "to return",
+     "soon"
+    ]
+   ]
+  ],
+  "129": [
+   [
+    "The man prayed to Allah for healing.",
+    [
+     "prayed",
+     "the man",
+     "Allah",
+     "for healing"
+    ]
+   ],
+   [
+    "The woman invited her friend to the house.",
+    [
+     "invited",
+     "the woman",
+     "her friend",
+     "to",
+     "the house"
+    ]
+   ],
+   [
+    "We called upon our Lord in every prayer.",
+    [
+     "we called upon",
+     "our Lord",
+     "in",
+     "every",
+     "prayer"
+    ]
+   ]
+  ],
+  "130": [
+   [
+    "The man bore witness to the truth.",
+    [
+     "bore witness",
+     "the man",
+     "to the truth"
+    ]
+   ],
+   [
+    "The woman witnessed the incident.",
+    [
+     "witnessed",
+     "the woman",
+     "to",
+     "the incident"
+    ]
+   ],
+   [
+    "We witnessed our friend’s wedding.",
+    [
+     "we witnessed",
+     "the wedding",
+     "of our friend"
+    ]
+   ]
+  ],
+  "131": [
+   [
+    "The boy lied to his father.",
+    [
+     "lied",
+     "the boy",
+     "to",
+     "his father"
+    ]
+   ],
+   [
+    "The woman lied in her speech.",
+    [
+     "lied",
+     "the woman",
+     "in",
+     "her speech"
+    ]
+   ],
+   [
+    "We did not lie in our testimony.",
+    [
+     "not",
+     "we lied",
+     "in",
+     "our testimony"
+    ]
+   ]
+  ],
+  "132": [
+   [
+    "The man was truthful in his promise.",
+    [
+     "was truthful",
+     "the man",
+     "in",
+     "his promise"
+    ]
+   ],
+   [
+    "The student was honest in her answer.",
+    [
+     "was honest",
+     "the student",
+     "in",
+     "her answer"
+    ]
+   ],
+   [
+    "We were truthful in every word.",
+    [
+     "we were truthful",
+     "in",
+     "every",
+     "word"
+    ]
+   ]
+  ],
+  "133": [
+   [
+    "The soldier guarded the door.",
+    [
+     "guarded",
+     "the soldier",
+     "the door"
+    ]
+   ],
+   [
+    "The police guarded the city at night.",
+    [
+     "guarded",
+     "the police",
+     "the city",
+     "at night"
+    ]
+   ],
+   [
+    "We guarded the house from thieves.",
+    [
+     "we guarded",
+     "the house",
+     "from",
+     "the thieves"
+    ]
+   ]
+  ],
+  "134": [
+   [
+    "The man collected the books.",
+    [
+     "collected",
+     "the man",
+     "the books"
+    ]
+   ],
+   [
+    "The woman gathered her children.",
+    [
+     "gathered",
+     "the woman",
+     "her children"
+    ]
+   ],
+   [
+    "We collected money for the poor.",
+    [
+     "we collected",
+     "money",
+     "for the poor"
+    ]
+   ]
+  ],
+  "135": [
+   [
+    "The man distinguished between right and wrong.",
+    [
+     "distinguished",
+     "the man",
+     "between",
+     "right",
+     "and wrong"
+    ]
+   ],
+   [
+    "The war separated the friends.",
+    [
+     "separated",
+     "the war",
+     "between",
+     "the friends"
+    ]
+   ],
+   [
+    "We distinguished between truth and falsehood.",
+    [
+     "we distinguished",
+     "between",
+     "truth",
+     "and falsehood"
+    ]
+   ]
+  ],
+  "136": [
+   [
+    "Lightning flashed in the sky.",
+    [
+     "flashed",
+     "the lightning",
+     "in",
+     "the sky"
+    ]
+   ],
+   [
+    "This sky is clear.",
+    [
+     "this",
+     "the sky",
+     "clear"
+    ]
+   ],
+   [
+    "Allah raised the sky without pillars.",
+    [
+     "raised",
+     "Allah",
+     "the sky",
+     "without",
+     "pillars"
+    ]
+   ]
+  ],
+  "137": [
+   [
+    "Allah created the earth.",
+    [
+     "created",
+     "Allah",
+     "the earth"
+    ]
+   ],
+   [
+    "This land is fertile.",
+    [
+     "this",
+     "the land",
+     "fertile"
+    ]
+   ],
+   [
+    "We planted the land with wheat.",
+    [
+     "we planted",
+     "the land",
+     "with wheat"
+    ]
+   ]
+  ],
+  "138": [
+   [
+    "The man knew himself.",
+    [
+     "knew",
+     "the man",
+     "himself"
+    ]
+   ],
+   [
+    "The woman was patient with herself.",
+    [
+     "was patient",
+     "the woman",
+     "with",
+     "herself"
+    ]
+   ],
+   [
+    "Every soul will taste death.",
+    [
+     "every",
+     "soul",
+     "tasting",
+     "death"
+    ]
+   ]
+  ],
+  "139": [
+   [
+    "The man carried the book in his hand.",
+    [
+     "carried",
+     "the man",
+     "the book",
+     "in his hand"
+    ]
+   ],
+   [
+    "The girl’s hand is small.",
+    [
+     "the hand",
+     "of the girl",
+     "small"
+    ]
+   ],
+   [
+    "We shook hands.",
+    [
+     "we shook hands",
+     "with the hand"
+    ]
+   ]
+  ],
+  "140": [
+   [
+    "The man washed his face.",
+    [
+     "washed",
+     "the man",
+     "his face"
+    ]
+   ],
+   [
+    "The child’s face is beautiful.",
+    [
+     "the face",
+     "of the child",
+     "beautiful"
+    ]
+   ],
+   [
+    "We looked into his face.",
+    [
+     "we looked",
+     "at",
+     "his face"
+    ]
+   ]
+  ],
+  "141": [
+   [
+    "The man raised his head.",
+    [
+     "raised",
+     "the man",
+     "his head"
+    ]
+   ],
+   [
+    "The top of the mountain is covered with snow.",
+    [
+     "the top",
+     "of the mountain",
+     "covered",
+     "with snow"
+    ]
+   ],
+   [
+    "A pain in my head.",
+    [
+     "pain",
+     "in",
+     "my head"
+    ]
+   ]
+  ],
+  "142": [
+   [
+    "The believer entered Paradise.",
+    [
+     "entered",
+     "the believer",
+     "Paradise"
+    ]
+   ],
+   [
+    "This garden is spacious.",
+    [
+     "this",
+     "the garden",
+     "spacious"
+    ]
+   ],
+   [
+    "The man hoped for Paradise.",
+    [
+     "hoped for",
+     "the man",
+     "Paradise"
+    ]
+   ]
+  ],
+  "143": [
+   [
+    "This religion is easy.",
+    [
+     "this",
+     "the religion",
+     "easy"
+    ]
+   ],
+   [
+    "The man believed in this religion.",
+    [
+     "believed",
+     "the man",
+     "in this",
+     "religion"
+    ]
+   ],
+   [
+    "We knew the rulings of the religion.",
+    [
+     "we knew",
+     "the rulings",
+     "of the religion"
+    ]
+   ]
+  ],
+  "144": [
+   [
+    "The man travelled for a whole month.",
+    [
+     "travelled",
+     "the man",
+     "a month",
+     "whole"
+    ]
+   ],
+   [
+    "This month is hot.",
+    [
+     "this",
+     "the month",
+     "hot"
+    ]
+   ],
+   [
+    "We lived in this city for two months.",
+    [
+     "we lived",
+     "in",
+     "this",
+     "city",
+     "two months"
+    ]
+   ]
+  ],
+  "145": [
+   [
+    "A year has passed since our trip.",
+    [
+     "has passed",
+     "a year",
+     "since",
+     "our trip"
+    ]
+   ],
+   [
+    "This year is good.",
+    [
+     "this",
+     "the year",
+     "good"
+    ]
+   ],
+   [
+    "We harvested the wheat this year.",
+    [
+     "we harvested",
+     "the wheat",
+     "in",
+     "this",
+     "year"
+    ]
+   ]
+  ],
+  "146": [
+   [
+    "We drank some of the cold water.",
+    [
+     "we drank",
+     "from",
+     "the water",
+     "the cold"
+    ]
+   ],
+   [
+    "This man is from Egypt.",
+    [
+     "this",
+     "the man",
+     "from",
+     "Egypt"
+    ]
+   ],
+   [
+    "We took the book from the library.",
+    [
+     "we took",
+     "the book",
+     "from",
+     "the library"
+    ]
+   ]
+  ],
+  "147": [
+   [
+    "The man sat in the house.",
+    [
+     "sat",
+     "the man",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The book is in the bag.",
+    [
+     "the book",
+     "in",
+     "the bag"
+    ]
+   ],
+   [
+    "We thought about the future.",
+    [
+     "we thought",
+     "about",
+     "the future"
+    ]
+   ]
+  ],
+  "148": [
+   [
+    "We put the book on the table.",
+    [
+     "we put",
+     "the book",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "The cat walked along the wall.",
+    [
+     "walked",
+     "the cat",
+     "on",
+     "the wall"
+    ]
+   ],
+   [
+    "The judge ruled against the man.",
+    [
+     "ruled",
+     "the judge",
+     "against",
+     "the man"
+    ]
+   ]
+  ],
+  "149": [
+   [
+    "The woman looked at the moon.",
+    [
+     "looked",
+     "the woman",
+     "at",
+     "the moon"
+    ]
+   ],
+   [
+    "We travelled to a distant country.",
+    [
+     "we travelled",
+     "to",
+     "a country",
+     "distant"
+    ]
+   ],
+   [
+    "The boy pointed at the house.",
+    [
+     "pointed",
+     "the boy",
+     "at",
+     "the house"
+    ]
+   ]
+  ],
+  "150": [
+   [
+    "The man spoke about his journey.",
+    [
+     "spoke",
+     "the man",
+     "about",
+     "his journey"
+    ]
+   ],
+   [
+    "We asked about his health.",
+    [
+     "we asked",
+     "about",
+     "his health"
+    ]
+   ],
+   [
+    "The man defended his country.",
+    [
+     "defended",
+     "the man",
+     "for",
+     "his country"
+    ]
+   ]
+  ]
+ }
+}
