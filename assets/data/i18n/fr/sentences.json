@@ -21821,5 +21821,3154 @@
 "dans",
 "son travail"
 ]
+},
+{
+"word_id": 701,
+"index": 0,
+"translation": "Le temps est mauvais aujourd’hui.",
+"analysis": [
+"le temps",
+"mauvais",
+"aujourd’hui"
+]
+},
+{
+"word_id": 701,
+"index": 1,
+"translation": "Le mauvais comportement n’est pas accepté.",
+"analysis": [
+"le comportement",
+"mauvais",
+"n’est pas accepté"
+]
+},
+{
+"word_id": 701,
+"index": 2,
+"translation": "C’est une mauvaise nouvelle.",
+"analysis": [
+"ceci est",
+"une nouvelle",
+"mauvaise"
+]
+},
+{
+"word_id": 702,
+"index": 0,
+"translation": "L’homme est reposé après le travail.",
+"analysis": [
+"l’homme",
+"reposé",
+"après",
+"le travail"
+]
+},
+{
+"word_id": 702,
+"index": 1,
+"translation": "Je me sens bien aujourd’hui.",
+"analysis": [
+"je me sens",
+"à l’aise",
+"aujourd’hui"
+]
+},
+{
+"word_id": 702,
+"index": 2,
+"translation": "La femme se sent bien dans sa maison.",
+"analysis": [
+"la femme",
+"à l’aise",
+"dans",
+"sa maison"
+]
+},
+{
+"word_id": 703,
+"index": 0,
+"translation": "L’ouvrier est fatigué après la longue journée.",
+"analysis": [
+"l’ouvrier",
+"fatigué",
+"après",
+"la journée",
+"longue"
+]
+},
+{
+"word_id": 703,
+"index": 1,
+"translation": "Je suis fatigué du voyage.",
+"analysis": [
+"je suis",
+"fatigué",
+"du",
+"voyage"
+]
+},
+{
+"word_id": 703,
+"index": 2,
+"translation": "Le garçon était fatigué et s’est endormi.",
+"analysis": [
+"était",
+"le garçon",
+"fatigué",
+"et s’est endormi"
+]
+},
+{
+"word_id": 704,
+"index": 0,
+"translation": "L’homme est pieux.",
+"analysis": [
+"l’homme",
+"pieux"
+]
+},
+{
+"word_id": 704,
+"index": 1,
+"translation": "L’eau est potable.",
+"analysis": [
+"l’eau",
+"bonne",
+"à boire"
+]
+},
+{
+"word_id": 704,
+"index": 2,
+"translation": "L’homme était pieux dans toutes ses actions.",
+"analysis": [
+"était",
+"l’homme",
+"pieux",
+"dans",
+"toutes",
+"ses actions"
+]
+},
+{
+"word_id": 705,
+"index": 0,
+"translation": "Le travail est complet.",
+"analysis": [
+"le travail",
+"complet"
+]
+},
+{
+"word_id": 705,
+"index": 1,
+"translation": "Le nombre des élèves est complet.",
+"analysis": [
+"le nombre",
+"des élèves",
+"complet"
+]
+},
+{
+"word_id": 705,
+"index": 2,
+"translation": "Les élèves sont venus au complet.",
+"analysis": [
+"sont venus",
+"les élèves",
+"en nombre",
+"complet"
+]
+},
+{
+"word_id": 706,
+"index": 0,
+"translation": "Le garçon est beau.",
+"analysis": [
+"le garçon",
+"beau"
+]
+},
+{
+"word_id": 706,
+"index": 1,
+"translation": "Le jeune homme est beau.",
+"analysis": [
+"le jeune homme",
+"beau"
+]
+},
+{
+"word_id": 706,
+"index": 2,
+"translation": "Le professeur est beau.",
+"analysis": [
+"le professeur",
+"beau"
+]
+},
+{
+"word_id": 707,
+"index": 0,
+"translation": "L’homme est franc dans ses paroles.",
+"analysis": [
+"l’homme",
+"franc",
+"dans",
+"ses paroles"
+]
+},
+{
+"word_id": 707,
+"index": 1,
+"translation": "La réponse est claire.",
+"analysis": [
+"la réponse",
+"claire"
+]
+},
+{
+"word_id": 707,
+"index": 2,
+"translation": "Il a été franc avec son ami.",
+"analysis": [
+"il a été",
+"franc",
+"avec",
+"son ami"
+]
+},
+{
+"word_id": 708,
+"index": 0,
+"translation": "L’éléphant est énorme.",
+"analysis": [
+"l’éléphant",
+"énorme"
+]
+},
+{
+"word_id": 708,
+"index": 1,
+"translation": "La montagne est immense.",
+"analysis": [
+"la montagne",
+"immense"
+]
+},
+{
+"word_id": 708,
+"index": 2,
+"translation": "Le bâtiment est immense.",
+"analysis": [
+"le bâtiment",
+"immense"
+]
+},
+{
+"word_id": 709,
+"index": 0,
+"translation": "Le médecin est habile.",
+"analysis": [
+"le médecin",
+"habile"
+]
+},
+{
+"word_id": 709,
+"index": 1,
+"translation": "L’ouvrier est compétent dans son travail.",
+"analysis": [
+"l’ouvrier",
+"compétent",
+"dans",
+"son travail"
+]
+},
+{
+"word_id": 709,
+"index": 2,
+"translation": "Le forgeron est habile dans son métier.",
+"analysis": [
+"le forgeron",
+"habile",
+"dans",
+"son métier"
+]
+},
+{
+"word_id": 710,
+"index": 0,
+"translation": "Le médecin a décrit la maladie.",
+"analysis": [
+"a décrit",
+"le médecin",
+"la maladie"
+]
+},
+{
+"word_id": 710,
+"index": 1,
+"translation": "L’homme a décrit sa maison.",
+"analysis": [
+"a décrit",
+"l’homme",
+"sa maison"
+]
+},
+{
+"word_id": 710,
+"index": 2,
+"translation": "Nous lui avons décrit le chemin.",
+"analysis": [
+"nous avons décrit",
+"à lui",
+"le chemin"
+]
+},
+{
+"word_id": 711,
+"index": 0,
+"translation": "L’homme a fourni de grands efforts.",
+"analysis": [
+"a fourni",
+"l’homme",
+"un effort",
+"grand"
+]
+},
+{
+"word_id": 711,
+"index": 1,
+"translation": "Les ouvriers ont fourni leurs efforts.",
+"analysis": [
+"ont fourni",
+"les ouvriers",
+"leurs efforts"
+]
+},
+{
+"word_id": 711,
+"index": 2,
+"translation": "Nous avons fourni tous nos efforts dans le travail.",
+"analysis": [
+"nous avons fourni",
+"tout",
+"l’effort",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 712,
+"index": 0,
+"translation": "L’homme a rangé les livres sur l’étagère.",
+"analysis": [
+"a rangé",
+"l’homme",
+"les livres",
+"sur",
+"l’étagère"
+]
+},
+{
+"word_id": 712,
+"index": 1,
+"translation": "La femme a rangé la chambre.",
+"analysis": [
+"a rangé",
+"la femme",
+"la chambre"
+]
+},
+{
+"word_id": 712,
+"index": 2,
+"translation": "Nous avons rangé les affaires dans le sac.",
+"analysis": [
+"nous avons rangé",
+"les affaires",
+"dans",
+"le sac"
+]
+},
+{
+"word_id": 713,
+"index": 0,
+"translation": "L’homme a enlevé son manteau.",
+"analysis": [
+"a enlevé",
+"l’homme",
+"son manteau"
+]
+},
+{
+"word_id": 713,
+"index": 1,
+"translation": "La femme a enlevé ses chaussures avant d’entrer.",
+"analysis": [
+"a enlevé",
+"la femme",
+"ses chaussures",
+"avant",
+"d’entrer"
+]
+},
+{
+"word_id": 713,
+"index": 2,
+"translation": "Le garçon a enlevé sa chemise.",
+"analysis": [
+"a enlevé",
+"le garçon",
+"sa chemise"
+]
+},
+{
+"word_id": 714,
+"index": 0,
+"translation": "L’homme a mis un nouveau manteau.",
+"analysis": [
+"a mis",
+"l’homme",
+"un manteau",
+"nouveau"
+]
+},
+{
+"word_id": 714,
+"index": 1,
+"translation": "La femme a porté une robe blanche.",
+"analysis": [
+"a porté",
+"la femme",
+"une robe",
+"blanche"
+]
+},
+{
+"word_id": 714,
+"index": 2,
+"translation": "Je porte mes lunettes pour lire.",
+"analysis": [
+"je porte",
+"mes lunettes",
+"pour la lecture"
+]
+},
+{
+"word_id": 715,
+"index": 0,
+"translation": "L’homme a signé le contrat.",
+"analysis": [
+"a signé",
+"l’homme",
+"le contrat"
+]
+},
+{
+"word_id": 715,
+"index": 1,
+"translation": "Le directeur a signé le document.",
+"analysis": [
+"a signé",
+"le directeur",
+"le papier"
+]
+},
+{
+"word_id": 715,
+"index": 2,
+"translation": "Nous avons signé un accord.",
+"analysis": [
+"nous avons signé",
+"un",
+"accord"
+]
+},
+{
+"word_id": 716,
+"index": 0,
+"translation": "L’homme a reporté la réunion.",
+"analysis": [
+"a reporté",
+"l’homme",
+"la réunion"
+]
+},
+{
+"word_id": 716,
+"index": 1,
+"translation": "La femme a reporté son rendez-vous.",
+"analysis": [
+"a reporté",
+"la femme",
+"son rendez-vous"
+]
+},
+{
+"word_id": 716,
+"index": 2,
+"translation": "Nous avons reporté le voyage à demain.",
+"analysis": [
+"nous avons reporté",
+"le voyage",
+"à",
+"demain"
+]
+},
+{
+"word_id": 717,
+"index": 0,
+"translation": "Les deux hommes se sont mis d’accord sur le prix.",
+"analysis": [
+"se sont mis d’accord",
+"les deux hommes",
+"sur",
+"le prix"
+]
+},
+{
+"word_id": 717,
+"index": 1,
+"translation": "La famille s’est mise d’accord sur le voyage.",
+"analysis": [
+"s’est mise d’accord",
+"la famille",
+"sur",
+"le voyage"
+]
+},
+{
+"word_id": 717,
+"index": 2,
+"translation": "Nous avons convenu d’un rendez-vous.",
+"analysis": [
+"nous avons convenu",
+"d’",
+"un rendez-vous"
+]
+},
+{
+"word_id": 718,
+"index": 0,
+"translation": "L’homme s’est reposé après le travail.",
+"analysis": [
+"s’est reposé",
+"l’homme",
+"après",
+"le travail"
+]
+},
+{
+"word_id": 718,
+"index": 1,
+"translation": "La femme s’est reposée dans le jardin.",
+"analysis": [
+"s’est reposée",
+"la femme",
+"dans",
+"le jardin"
+]
+},
+{
+"word_id": 718,
+"index": 2,
+"translation": "Nous nous sommes reposés pendant les vacances.",
+"analysis": [
+"nous nous sommes reposés",
+"pendant",
+"les vacances"
+]
+},
+{
+"word_id": 719,
+"index": 0,
+"translation": "Le garçon a fait attention au professeur.",
+"analysis": [
+"a fait attention",
+"le garçon",
+"à",
+"le professeur"
+]
+},
+{
+"word_id": 719,
+"index": 1,
+"translation": "La fille a remarqué le danger.",
+"analysis": [
+"a remarqué",
+"la fille",
+"à",
+"le danger"
+]
+},
+{
+"word_id": 719,
+"index": 2,
+"translation": "Nous avons prêté attention au bruit.",
+"analysis": [
+"nous avons prêté attention",
+"à",
+"le bruit"
+]
+},
+{
+"word_id": 720,
+"index": 0,
+"translation": "L’homme s’est dirigé vers le marché.",
+"analysis": [
+"s’est dirigé",
+"l’homme",
+"vers",
+"le marché"
+]
+},
+{
+"word_id": 720,
+"index": 1,
+"translation": "La voiture s’est dirigée vers la ville.",
+"analysis": [
+"s’est dirigée",
+"la voiture",
+"vers",
+"la ville"
+]
+},
+{
+"word_id": 720,
+"index": 2,
+"translation": "Nous nous sommes dirigés vers la mer.",
+"analysis": [
+"nous nous sommes dirigés",
+"vers",
+"la mer"
+]
+},
+{
+"word_id": 721,
+"index": 0,
+"translation": "L’homme a gagné de l’argent.",
+"analysis": [
+"a gagné",
+"l’homme",
+"l’argent"
+]
+},
+{
+"word_id": 721,
+"index": 1,
+"translation": "La femme a acquis une nouvelle expérience.",
+"analysis": [
+"a acquis",
+"la femme",
+"une expérience",
+"nouvelle"
+]
+},
+{
+"word_id": 721,
+"index": 2,
+"translation": "Nous avons acquis la renommée par le travail.",
+"analysis": [
+"nous avons acquis",
+"la renommée",
+"par le travail"
+]
+},
+{
+"word_id": 722,
+"index": 0,
+"translation": "Le garçon a respecté son père.",
+"analysis": [
+"a respecté",
+"le garçon",
+"son père"
+]
+},
+{
+"word_id": 722,
+"index": 1,
+"translation": "La femme a respecté son voisin.",
+"analysis": [
+"a respecté",
+"la femme",
+"son voisin"
+]
+},
+{
+"word_id": 722,
+"index": 2,
+"translation": "Nous avons respecté le professeur.",
+"analysis": [
+"nous avons respecté",
+"le professeur"
+]
+},
+{
+"word_id": 723,
+"index": 0,
+"translation": "Le professeur a repris le cours.",
+"analysis": [
+"a repris",
+"le professeur",
+"le cours"
+]
+},
+{
+"word_id": 723,
+"index": 1,
+"translation": "La femme a repris son travail.",
+"analysis": [
+"a repris",
+"la femme",
+"son travail"
+]
+},
+{
+"word_id": 723,
+"index": 2,
+"translation": "Nous avons poursuivi le voyage.",
+"analysis": [
+"nous avons repris",
+"le voyage"
+]
+},
+{
+"word_id": 724,
+"index": 0,
+"translation": "Le courrier arrive le matin.",
+"analysis": [
+"le courrier",
+"arrive",
+"le",
+"matin"
+]
+},
+{
+"word_id": 724,
+"index": 1,
+"translation": "Nous avons envoyé la lettre par la poste.",
+"analysis": [
+"nous avons envoyé",
+"la lettre",
+"par la poste"
+]
+},
+{
+"word_id": 724,
+"index": 2,
+"translation": "J’ai eu du courrier aujourd’hui.",
+"analysis": [
+"il y avait",
+"chez moi",
+"du courrier",
+"aujourd’hui"
+]
+},
+{
+"word_id": 725,
+"index": 0,
+"translation": "Le Caire est la capitale de l’Égypte.",
+"analysis": [
+"Le Caire",
+"la capitale",
+"de l’Égypte"
+]
+},
+{
+"word_id": 725,
+"index": 1,
+"translation": "Nous avons visité la capitale en été.",
+"analysis": [
+"nous avons visité",
+"la capitale",
+"en",
+"été"
+]
+},
+{
+"word_id": 725,
+"index": 2,
+"translation": "La capitale est grande et belle.",
+"analysis": [
+"la capitale",
+"grande",
+"et belle"
+]
+},
+{
+"word_id": 726,
+"index": 0,
+"translation": "Le monde est grand et vaste.",
+"analysis": [
+"le monde",
+"grand",
+"vaste"
+]
+},
+{
+"word_id": 726,
+"index": 1,
+"translation": "L’homme a voyagé autour du monde.",
+"analysis": [
+"a voyagé",
+"l’homme",
+"autour de",
+"le monde"
+]
+},
+{
+"word_id": 726,
+"index": 2,
+"translation": "Nous aimons la paix dans le monde.",
+"analysis": [
+"nous aimons",
+"la paix",
+"dans",
+"le monde"
+]
+},
+{
+"word_id": 727,
+"index": 0,
+"translation": "La Terre est une planète verte.",
+"analysis": [
+"la Terre",
+"une planète",
+"verte"
+]
+},
+{
+"word_id": 727,
+"index": 1,
+"translation": "La planète tourne autour du soleil.",
+"analysis": [
+"tourne",
+"la planète",
+"autour de",
+"le soleil"
+]
+},
+{
+"word_id": 727,
+"index": 2,
+"translation": "Nous avons vu une planète dans le ciel.",
+"analysis": [
+"nous avons vu",
+"une planète",
+"dans",
+"le ciel"
+]
+},
+{
+"word_id": 728,
+"index": 0,
+"translation": "Le château fort est ancien et grand.",
+"analysis": [
+"le château fort",
+"ancien",
+"grand"
+]
+},
+{
+"word_id": 728,
+"index": 1,
+"translation": "Nous avons visité le château fort dans la ville.",
+"analysis": [
+"nous avons visité",
+"le château fort",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 728,
+"index": 2,
+"translation": "L’homme a construit un haut château fort.",
+"analysis": [
+"a construit",
+"l’homme",
+"un château fort",
+"haut"
+]
+},
+{
+"word_id": 729,
+"index": 0,
+"translation": "Le récipient est plein d’eau.",
+"analysis": [
+"le récipient",
+"plein",
+"d’eau"
+]
+},
+{
+"word_id": 729,
+"index": 1,
+"translation": "L’homme a mis la nourriture dans un récipient.",
+"analysis": [
+"a mis",
+"l’homme",
+"la nourriture",
+"dans",
+"un récipient"
+]
+},
+{
+"word_id": 729,
+"index": 2,
+"translation": "Ce récipient est vide.",
+"analysis": [
+"ce",
+"récipient",
+"est vide"
+]
+},
+{
+"word_id": 730,
+"index": 0,
+"translation": "La cuillère est sur la table.",
+"analysis": [
+"la cuillère",
+"sur",
+"la table"
+]
+},
+{
+"word_id": 730,
+"index": 1,
+"translation": "Nous avons mangé la soupe avec la cuillère.",
+"analysis": [
+"nous avons mangé",
+"la soupe",
+"avec la cuillère"
+]
+},
+{
+"word_id": 730,
+"index": 2,
+"translation": "Nous avons acheté deux cuillères neuves.",
+"analysis": [
+"nous avons acheté",
+"deux cuillères",
+"neuves"
+]
+},
+{
+"word_id": 731,
+"index": 0,
+"translation": "Le récipient est propre.",
+"analysis": [
+"le récipient",
+"est propre"
+]
+},
+{
+"word_id": 731,
+"index": 1,
+"translation": "L’homme a rempli le récipient d’eau.",
+"analysis": [
+"a rempli",
+"l’homme",
+"le récipient",
+"d’eau"
+]
+},
+{
+"word_id": 731,
+"index": 2,
+"translation": "La femme a acheté un nouveau récipient.",
+"analysis": [
+"a acheté",
+"la femme",
+"un récipient",
+"nouveau"
+]
+},
+{
+"word_id": 732,
+"index": 0,
+"translation": "Le paysan travaille dans le champ.",
+"analysis": [
+"le paysan",
+"travaille",
+"dans",
+"le champ"
+]
+},
+{
+"word_id": 732,
+"index": 1,
+"translation": "Le champ est vert au printemps.",
+"analysis": [
+"le champ",
+"vert",
+"au",
+"printemps"
+]
+},
+{
+"word_id": 732,
+"index": 2,
+"translation": "Nous avons semé du blé dans un vaste champ.",
+"analysis": [
+"nous avons semé",
+"le blé",
+"dans",
+"un champ",
+"vaste"
+]
+},
+{
+"word_id": 733,
+"index": 0,
+"translation": "Le sultan était juste.",
+"analysis": [
+"était",
+"le sultan",
+"juste"
+]
+},
+{
+"word_id": 733,
+"index": 1,
+"translation": "Le sultan a gouverné le pays.",
+"analysis": [
+"a gouverné",
+"le sultan",
+"le pays"
+]
+},
+{
+"word_id": 733,
+"index": 2,
+"translation": "Le sultan a visité la ville.",
+"analysis": [
+"a visité",
+"le sultan",
+"la ville"
+]
+},
+{
+"word_id": 734,
+"index": 0,
+"translation": "Le ministre est nouveau au gouvernement.",
+"analysis": [
+"le ministre",
+"nouveau",
+"dans",
+"le gouvernement"
+]
+},
+{
+"word_id": 734,
+"index": 1,
+"translation": "Le ministre a rencontré le président.",
+"analysis": [
+"a rencontré",
+"le ministre",
+"le président"
+]
+},
+{
+"word_id": 734,
+"index": 2,
+"translation": "Le ministre a parlé de l’avenir.",
+"analysis": [
+"a parlé",
+"le ministre",
+"de",
+"l’avenir"
+]
+},
+{
+"word_id": 735,
+"index": 0,
+"translation": "Le juge est juste.",
+"analysis": [
+"le juge",
+"juste"
+]
+},
+{
+"word_id": 735,
+"index": 1,
+"translation": "Le juge examine l’affaire.",
+"analysis": [
+"le juge",
+"examine",
+"dans",
+"l’affaire"
+]
+},
+{
+"word_id": 735,
+"index": 2,
+"translation": "L’homme a posé une question au juge.",
+"analysis": [
+"a posé",
+"l’homme",
+"au juge",
+"une question"
+]
+},
+{
+"word_id": 736,
+"index": 0,
+"translation": "Le tribunal est près de la maison.",
+"analysis": [
+"le tribunal",
+"proche",
+"de",
+"la maison"
+]
+},
+{
+"word_id": 736,
+"index": 1,
+"translation": "L’homme est allé au tribunal.",
+"analysis": [
+"est allé",
+"l’homme",
+"à",
+"le tribunal"
+]
+},
+{
+"word_id": 736,
+"index": 2,
+"translation": "Le juge travaille au tribunal.",
+"analysis": [
+"le juge",
+"travaille",
+"dans",
+"le tribunal"
+]
+},
+{
+"word_id": 737,
+"index": 0,
+"translation": "La loi est importante dans la société.",
+"analysis": [
+"la loi",
+"importante",
+"dans",
+"la société"
+]
+},
+{
+"word_id": 737,
+"index": 1,
+"translation": "Les gens ont respecté la loi.",
+"analysis": [
+"ont respecté",
+"les gens",
+"la loi"
+]
+},
+{
+"word_id": 737,
+"index": 2,
+"translation": "Le juge a rédigé une nouvelle loi.",
+"analysis": [
+"a rédigé",
+"le juge",
+"une loi",
+"nouvelle"
+]
+},
+{
+"word_id": 738,
+"index": 0,
+"translation": "La peine est sévère pour le criminel.",
+"analysis": [
+"la peine",
+"sévère",
+"pour le criminel"
+]
+},
+{
+"word_id": 738,
+"index": 1,
+"translation": "La punition a frappé le voleur.",
+"analysis": [
+"a frappé",
+"la punition",
+"le voleur"
+]
+},
+{
+"word_id": 738,
+"index": 2,
+"translation": "La peine était légère.",
+"analysis": [
+"était",
+"la peine",
+"légère"
+]
+},
+{
+"word_id": 739,
+"index": 0,
+"translation": "La prison est dans la vieille ville.",
+"analysis": [
+"la prison",
+"dans",
+"la ville",
+"ancienne"
+]
+},
+{
+"word_id": 739,
+"index": 1,
+"translation": "Ils ont mis le voleur en prison.",
+"analysis": [
+"ils ont mis",
+"le voleur",
+"dans",
+"la prison"
+]
+},
+{
+"word_id": 739,
+"index": 2,
+"translation": "L’homme est sorti de prison hier.",
+"analysis": [
+"est sorti",
+"l’homme",
+"de",
+"la prison",
+"hier"
+]
+},
+{
+"word_id": 740,
+"index": 0,
+"translation": "La frontière entre les deux pays est claire.",
+"analysis": [
+"la frontière",
+"entre",
+"les deux pays",
+"claire"
+]
+},
+{
+"word_id": 740,
+"index": 1,
+"translation": "La frontière est loin du village.",
+"analysis": [
+"la frontière",
+"loin",
+"de",
+"le village"
+]
+},
+{
+"word_id": 740,
+"index": 2,
+"translation": "L’homme a traversé la frontière entre les deux pays.",
+"analysis": [
+"a traversé",
+"l’homme",
+"la frontière",
+"entre",
+"les deux pays"
+]
+},
+{
+"word_id": 741,
+"index": 0,
+"translation": "L’histoire est une science importante.",
+"analysis": [
+"l’histoire",
+"une science",
+"importante"
+]
+},
+{
+"word_id": 741,
+"index": 1,
+"translation": "Nous étudions l’histoire à l’école.",
+"analysis": [
+"nous étudions",
+"l’histoire",
+"à",
+"l’école"
+]
+},
+{
+"word_id": 741,
+"index": 2,
+"translation": "Quelle est la date d’aujourd’hui ?",
+"analysis": [
+"quelle",
+"est",
+"la date",
+"d’aujourd’hui"
+]
+},
+{
+"word_id": 742,
+"index": 0,
+"translation": "Un accident s’est produit au marché.",
+"analysis": [
+"s’est produit",
+"un accident",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 742,
+"index": 1,
+"translation": "L’accident était grave.",
+"analysis": [
+"l’accident",
+"était",
+"grave"
+]
+},
+{
+"word_id": 742,
+"index": 2,
+"translation": "Nous avons entendu parler d’un incident dans la rue.",
+"analysis": [
+"nous avons entendu",
+"un incident",
+"dans",
+"la rue"
+]
+},
+{
+"word_id": 743,
+"index": 0,
+"translation": "La cause de l’erreur est claire.",
+"analysis": [
+"la cause",
+"de l’erreur",
+"claire"
+]
+},
+{
+"word_id": 743,
+"index": 1,
+"translation": "La raison était importante.",
+"analysis": [
+"était",
+"la raison",
+"importante"
+]
+},
+{
+"word_id": 743,
+"index": 2,
+"translation": "L’homme était absent à cause de la pluie.",
+"analysis": [
+"était absent",
+"l’homme",
+"à cause de",
+"la pluie"
+]
+},
+{
+"word_id": 744,
+"index": 0,
+"translation": "Il y a une condition pour le voyage.",
+"analysis": [
+"il y a",
+"une condition",
+"pour le voyage"
+]
+},
+{
+"word_id": 744,
+"index": 1,
+"translation": "L’homme a accepté la condition.",
+"analysis": [
+"a accepté",
+"l’homme",
+"la condition"
+]
+},
+{
+"word_id": 744,
+"index": 2,
+"translation": "La condition est simple.",
+"analysis": [
+"la condition",
+"simple"
+]
+},
+{
+"word_id": 745,
+"index": 0,
+"translation": "La lecture a une grande utilité.",
+"analysis": [
+"la lecture",
+"une utilité",
+"grande"
+]
+},
+{
+"word_id": 745,
+"index": 1,
+"translation": "L’utilité du sport est grande.",
+"analysis": [
+"l’utilité",
+"de",
+"le sport",
+"grande"
+]
+},
+{
+"word_id": 745,
+"index": 2,
+"translation": "Nous tirons profit de l’expérience.",
+"analysis": [
+"nous tirons",
+"un profit",
+"de",
+"l’expérience"
+]
+},
+{
+"word_id": 746,
+"index": 0,
+"translation": "Les dégâts causés par le feu sont grands.",
+"analysis": [
+"le dommage",
+"grand",
+"par",
+"le feu"
+]
+},
+{
+"word_id": 746,
+"index": 1,
+"translation": "L’accident a causé de grands dégâts.",
+"analysis": [
+"a causé",
+"l’accident",
+"un dommage",
+"grand"
+]
+},
+{
+"word_id": 746,
+"index": 2,
+"translation": "Le préjudice causé par le vol est évident.",
+"analysis": [
+"le préjudice",
+"par",
+"le vol",
+"évident"
+]
+},
+{
+"word_id": 747,
+"index": 0,
+"translation": "Le prix du livre est élevé.",
+"analysis": [
+"le prix",
+"du livre",
+"élevé"
+]
+},
+{
+"word_id": 747,
+"index": 1,
+"translation": "Le vendeur a annoncé le prix.",
+"analysis": [
+"le vendeur",
+"a dit",
+"le prix"
+]
+},
+{
+"word_id": 747,
+"index": 2,
+"translation": "Nous avons regardé le prix de la maison.",
+"analysis": [
+"nous avons regardé",
+"vers",
+"le prix",
+"de la maison"
+]
+},
+{
+"word_id": 748,
+"index": 0,
+"translation": "Le cou de l’homme est long.",
+"analysis": [
+"le cou",
+"de l’homme",
+"long"
+]
+},
+{
+"word_id": 748,
+"index": 1,
+"translation": "L’homme a ressenti une douleur dans la nuque.",
+"analysis": [
+"a ressenti",
+"l’homme",
+"une douleur",
+"dans",
+"sa nuque"
+]
+},
+{
+"word_id": 748,
+"index": 2,
+"translation": "L’homme a enroulé une écharpe autour de son cou.",
+"analysis": [
+"a enroulé",
+"l’homme",
+"une écharpe",
+"autour de",
+"son cou"
+]
+},
+{
+"word_id": 749,
+"index": 0,
+"translation": "Au centre de la ville, il y a une grande horloge.",
+"analysis": [
+"dans",
+"le centre",
+"de la ville",
+"une horloge",
+"grande"
+]
+},
+{
+"word_id": 749,
+"index": 1,
+"translation": "Nous nous sommes assis au milieu du jardin.",
+"analysis": [
+"nous nous sommes assis",
+"dans",
+"le milieu",
+"du jardin"
+]
+},
+{
+"word_id": 749,
+"index": 2,
+"translation": "Le milieu est le centre.",
+"analysis": [
+"le milieu",
+"est",
+"le centre"
+]
+},
+{
+"word_id": 750,
+"index": 0,
+"translation": "La chaleur est forte en été.",
+"analysis": [
+"l’intensité",
+"de la chaleur",
+"grande",
+"en",
+"été"
+]
+},
+{
+"word_id": 750,
+"index": 1,
+"translation": "Le directeur a parlé avec sévérité.",
+"analysis": [
+"a parlé",
+"le directeur",
+"avec sévérité"
+]
+},
+{
+"word_id": 750,
+"index": 2,
+"translation": "Le vent était très fort.",
+"analysis": [
+"était",
+"le vent",
+"avec une intensité",
+"grande"
+]
+},
+{
+"word_id": 751,
+"index": 0,
+"translation": "La révolution a changé le pays.",
+"analysis": [
+"la révolution",
+"a changé",
+"le pays"
+]
+},
+{
+"word_id": 751,
+"index": 1,
+"translation": "La révolution a commencé dans la ville.",
+"analysis": [
+"a commencé",
+"la révolution",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 751,
+"index": 2,
+"translation": "L’historien a écrit sur la révolution.",
+"analysis": [
+"a écrit",
+"l’historien",
+"sur",
+"la révolution"
+]
+},
+{
+"word_id": 752,
+"index": 0,
+"translation": "La société de cette ville est grande.",
+"analysis": [
+"la société",
+"grande",
+"dans",
+"cette",
+"ville"
+]
+},
+{
+"word_id": 752,
+"index": 1,
+"translation": "L’homme sert la société par son travail.",
+"analysis": [
+"sert",
+"l’homme",
+"la société",
+"par son travail"
+]
+},
+{
+"word_id": 752,
+"index": 2,
+"translation": "La loi protège la société.",
+"analysis": [
+"la loi",
+"protège",
+"sur",
+"la société"
+]
+},
+{
+"word_id": 753,
+"index": 0,
+"translation": "L’État est grand et riche.",
+"analysis": [
+"l’État",
+"grand",
+"et riche"
+]
+},
+{
+"word_id": 753,
+"index": 1,
+"translation": "Nous aimons notre État.",
+"analysis": [
+"nous aimons",
+"notre État"
+]
+},
+{
+"word_id": 753,
+"index": 2,
+"translation": "Le président s’est rendu dans un autre État.",
+"analysis": [
+"s’est rendu",
+"le président",
+"dans",
+"un État",
+"autre"
+]
+},
+{
+"word_id": 754,
+"index": 0,
+"translation": "Le gouvernement est nouveau.",
+"analysis": [
+"le gouvernement",
+"nouveau"
+]
+},
+{
+"word_id": 754,
+"index": 1,
+"translation": "L’homme a travaillé au gouvernement.",
+"analysis": [
+"a travaillé",
+"l’homme",
+"dans",
+"le gouvernement"
+]
+},
+{
+"word_id": 754,
+"index": 2,
+"translation": "Le gouvernement a construit de nouvelles écoles.",
+"analysis": [
+"a construit",
+"le gouvernement",
+"des écoles",
+"nouvelles"
+]
+},
+{
+"word_id": 755,
+"index": 0,
+"translation": "Le voyage est long et beau.",
+"analysis": [
+"le voyage",
+"long",
+"et beau"
+]
+},
+{
+"word_id": 755,
+"index": 1,
+"translation": "Nous avons commencé le voyage le matin.",
+"analysis": [
+"nous avons commencé",
+"le voyage",
+"le",
+"matin"
+]
+},
+{
+"word_id": 755,
+"index": 2,
+"translation": "Nous aimons le voyage en mer.",
+"analysis": [
+"nous aimons",
+"le voyage",
+"de la mer"
+]
+},
+{
+"word_id": 756,
+"index": 0,
+"translation": "Le voyage est long cette fois.",
+"analysis": [
+"le voyage",
+"long",
+"ce",
+"fois"
+]
+},
+{
+"word_id": 756,
+"index": 1,
+"translation": "Le voyage a duré trois jours.",
+"analysis": [
+"a duré",
+"le voyage",
+"trois",
+"jours"
+]
+},
+{
+"word_id": 756,
+"index": 2,
+"translation": "Nous aimons voyager au printemps.",
+"analysis": [
+"nous aimons",
+"le voyage",
+"au",
+"printemps"
+]
+},
+{
+"word_id": 757,
+"index": 0,
+"translation": "L’homme a voyagé en compagnie d’Ahmad.",
+"analysis": [
+"a voyagé",
+"l’homme",
+"en compagnie de",
+"Ahmad"
+]
+},
+{
+"word_id": 757,
+"index": 1,
+"translation": "Le groupe de voyageurs était nombreux pendant le voyage.",
+"analysis": [
+"était",
+"le groupe",
+"nombreux",
+"pendant",
+"le voyage"
+]
+},
+{
+"word_id": 757,
+"index": 2,
+"translation": "Le groupe est rentré à la maison.",
+"analysis": [
+"est rentré",
+"le groupe",
+"à",
+"la maison"
+]
+},
+{
+"word_id": 758,
+"index": 0,
+"translation": "La visite de la famille est agréable.",
+"analysis": [
+"la visite",
+"de la famille",
+"agréable"
+]
+},
+{
+"word_id": 758,
+"index": 1,
+"translation": "La visite a été courte.",
+"analysis": [
+"a été",
+"la visite",
+"courte"
+]
+},
+{
+"word_id": 758,
+"index": 2,
+"translation": "Nous attendons la visite des amis.",
+"analysis": [
+"nous attendons",
+"une visite",
+"de",
+"les amis"
+]
+},
+{
+"word_id": 759,
+"index": 0,
+"translation": "Le pays est vaste et beau.",
+"analysis": [
+"le pays",
+"vaste",
+"et beau"
+]
+},
+{
+"word_id": 759,
+"index": 1,
+"translation": "Les princes ont voyagé vers un pays lointain.",
+"analysis": [
+"ont voyagé",
+"les princes",
+"vers",
+"un pays",
+"lointain"
+]
+},
+{
+"word_id": 759,
+"index": 2,
+"translation": "Nous aimons beaucoup notre pays.",
+"analysis": [
+"nous aimons",
+"notre pays",
+"beaucoup"
+]
+},
+{
+"word_id": 760,
+"index": 0,
+"translation": "La communauté musulmane est une.",
+"analysis": [
+"la communauté",
+"musulmane",
+"est une"
+]
+},
+{
+"word_id": 760,
+"index": 1,
+"translation": "La nation a un chef sage.",
+"analysis": [
+"la nation",
+"un chef",
+"sage"
+]
+},
+{
+"word_id": 760,
+"index": 2,
+"translation": "La femme a servi sa nation par le savoir.",
+"analysis": [
+"a servi",
+"la femme",
+"sa nation",
+"par le savoir"
+]
+},
+{
+"word_id": 761,
+"index": 0,
+"translation": "Le peuple est venu sur la place.",
+"analysis": [
+"est venu",
+"le peuple",
+"à",
+"la place"
+]
+},
+{
+"word_id": 761,
+"index": 1,
+"translation": "Le peuple aime la paix.",
+"analysis": [
+"le peuple",
+"aime",
+"la paix"
+]
+},
+{
+"word_id": 761,
+"index": 2,
+"translation": "Le peuple a choisi un nouveau dirigeant.",
+"analysis": [
+"a choisi",
+"le peuple",
+"un dirigeant",
+"nouveau"
+]
+},
+{
+"word_id": 762,
+"index": 0,
+"translation": "Le groupe est petit.",
+"analysis": [
+"le groupe",
+"petit"
+]
+},
+{
+"word_id": 762,
+"index": 1,
+"translation": "Le groupe a travaillé ensemble.",
+"analysis": [
+"a travaillé",
+"le groupe",
+"ensemble"
+]
+},
+{
+"word_id": 762,
+"index": 2,
+"translation": "Le groupe est venu à la mosquée.",
+"analysis": [
+"est venu",
+"le groupe",
+"à",
+"la mosquée"
+]
+},
+{
+"word_id": 763,
+"index": 0,
+"translation": "Le centre de la ville est beau.",
+"analysis": [
+"le centre",
+"de la ville",
+"beau"
+]
+},
+{
+"word_id": 763,
+"index": 1,
+"translation": "Nous sommes allés au centre de la ville.",
+"analysis": [
+"nous sommes allés",
+"au",
+"centre",
+"de la ville"
+]
+},
+{
+"word_id": 763,
+"index": 2,
+"translation": "Ils ont construit un centre pour les enfants.",
+"analysis": [
+"ils ont construit",
+"un centre",
+"pour les enfants"
+]
+},
+{
+"word_id": 764,
+"index": 0,
+"translation": "C’est une bonne occasion.",
+"analysis": [
+"ceci est",
+"une occasion",
+"bonne"
+]
+},
+{
+"word_id": 764,
+"index": 1,
+"translation": "L’occasion est venue au bon moment.",
+"analysis": [
+"est venue",
+"l’occasion",
+"dans",
+"le moment"
+]
+},
+{
+"word_id": 764,
+"index": 2,
+"translation": "Nous avons saisi l’occasion pour le voyage.",
+"analysis": [
+"nous avons saisi",
+"l’occasion",
+"pour le voyage"
+]
+},
+{
+"word_id": 765,
+"index": 0,
+"translation": "La réunion est demain.",
+"analysis": [
+"la réunion",
+"demain"
+]
+},
+{
+"word_id": 765,
+"index": 1,
+"translation": "Nous avons assisté à la réunion le matin.",
+"analysis": [
+"nous avons assisté",
+"à la réunion",
+"le",
+"matin"
+]
+},
+{
+"word_id": 765,
+"index": 2,
+"translation": "La réunion a commencé à l’heure.",
+"analysis": [
+"a commencé",
+"la réunion",
+"à",
+"l’heure"
+]
+},
+{
+"word_id": 766,
+"index": 0,
+"translation": "Le match est difficile.",
+"analysis": [
+"le match",
+"difficile"
+]
+},
+{
+"word_id": 766,
+"index": 1,
+"translation": "Nous avons regardé le match au stade.",
+"analysis": [
+"nous avons regardé",
+"le match",
+"dans",
+"le stade"
+]
+},
+{
+"word_id": 766,
+"index": 2,
+"translation": "L’équipe a gagné le match.",
+"analysis": [
+"a gagné",
+"l’équipe",
+"dans",
+"le match"
+]
+},
+{
+"word_id": 767,
+"index": 0,
+"translation": "Le tourisme est important dans le pays.",
+"analysis": [
+"le tourisme",
+"important",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 767,
+"index": 1,
+"translation": "Les gens aiment voyager en été.",
+"analysis": [
+"aiment",
+"les gens",
+"le tourisme",
+"en",
+"été"
+]
+},
+{
+"word_id": 767,
+"index": 2,
+"translation": "Le tourisme a augmenté ces dernières années.",
+"analysis": [
+"a augmenté",
+"le tourisme",
+"dans",
+"les années",
+"dernières"
+]
+},
+{
+"word_id": 768,
+"index": 0,
+"translation": "Le touriste regarde le paysage.",
+"analysis": [
+"le touriste",
+"regarde",
+"vers",
+"le paysage"
+]
+},
+{
+"word_id": 768,
+"index": 1,
+"translation": "Un touriste est venu d’Amérique.",
+"analysis": [
+"est venu",
+"un touriste",
+"de",
+"l’Amérique"
+]
+},
+{
+"word_id": 768,
+"index": 2,
+"translation": "Le touriste a photographié la ville.",
+"analysis": [
+"a photographié",
+"le touriste",
+"la ville"
+]
+},
+{
+"word_id": 769,
+"index": 0,
+"translation": "L’être humain aime le bien.",
+"analysis": [
+"l’être humain",
+"aime",
+"le bien"
+]
+},
+{
+"word_id": 769,
+"index": 1,
+"translation": "Chaque être humain a droit au savoir.",
+"analysis": [
+"pour chaque",
+"être humain",
+"un droit",
+"au",
+"savoir"
+]
+},
+{
+"word_id": 769,
+"index": 2,
+"translation": "L’homme pieux est aimé.",
+"analysis": [
+"l’être humain",
+"pieux",
+"est aimé"
+]
+},
+{
+"word_id": 770,
+"index": 0,
+"translation": "Les gens mangent au restaurant.",
+"analysis": [
+"les gens",
+"mangent",
+"dans",
+"le restaurant"
+]
+},
+{
+"word_id": 770,
+"index": 1,
+"translation": "Les gens sont venus de partout.",
+"analysis": [
+"sont venus",
+"les gens",
+"de",
+"chaque",
+"endroit"
+]
+},
+{
+"word_id": 770,
+"index": 2,
+"translation": "Beaucoup de gens aiment voyager.",
+"analysis": [
+"beaucoup",
+"de",
+"les gens",
+"aiment",
+"le voyage"
+]
+},
+{
+"word_id": 771,
+"index": 0,
+"translation": "La nouvelle génération apprend vite.",
+"analysis": [
+"la génération",
+"nouvelle",
+"apprend",
+"vite"
+]
+},
+{
+"word_id": 771,
+"index": 1,
+"translation": "Cette génération est studieuse.",
+"analysis": [
+"cette",
+"génération",
+"studieuse"
+]
+},
+{
+"word_id": 771,
+"index": 2,
+"translation": "La génération a changé après la guerre.",
+"analysis": [
+"a changé",
+"la génération",
+"après",
+"la guerre"
+]
+},
+{
+"word_id": 772,
+"index": 0,
+"translation": "La philosophie recherche la vérité.",
+"analysis": [
+"la philosophie",
+"cherche",
+"la",
+"vérité"
+]
+},
+{
+"word_id": 772,
+"index": 1,
+"translation": "L’étudiant a lu un livre de philosophie.",
+"analysis": [
+"a lu",
+"l’étudiant",
+"un livre",
+"sur",
+"la philosophie"
+]
+},
+{
+"word_id": 772,
+"index": 2,
+"translation": "La philosophie est une science ancienne.",
+"analysis": [
+"la philosophie",
+"une science",
+"ancienne"
+]
+},
+{
+"word_id": 773,
+"index": 0,
+"translation": "La coutume est ancienne dans ce pays.",
+"analysis": [
+"la coutume",
+"ancienne",
+"dans",
+"ce",
+"pays"
+]
+},
+{
+"word_id": 773,
+"index": 1,
+"translation": "L’homme a l’habitude de lire.",
+"analysis": [
+"de",
+"l’habitude",
+"de l’homme",
+"de",
+"lire"
+]
+},
+{
+"word_id": 773,
+"index": 2,
+"translation": "L’habitude rend le travail facile.",
+"analysis": [
+"l’habitude",
+"rend",
+"le travail",
+"facile"
+]
+},
+{
+"word_id": 774,
+"index": 0,
+"translation": "L’industrie se développe dans le pays.",
+"analysis": [
+"l’industrie",
+"se développe",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 774,
+"index": 1,
+"translation": "Le fer est un matériau de l’industrie.",
+"analysis": [
+"le fer",
+"le matériau",
+"de l’industrie"
+]
+},
+{
+"word_id": 774,
+"index": 2,
+"translation": "Nous possédons une nouvelle industrie.",
+"analysis": [
+"nous possédons",
+"une industrie",
+"nouvelle"
+]
+},
+{
+"word_id": 775,
+"index": 0,
+"translation": "L’agriculture est importante au village.",
+"analysis": [
+"l’agriculture",
+"importante",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 775,
+"index": 1,
+"translation": "Le paysan travaille dans l’agriculture.",
+"analysis": [
+"travaille",
+"le paysan",
+"dans",
+"l’agriculture"
+]
+},
+{
+"word_id": 775,
+"index": 2,
+"translation": "L’agriculture a progressé dans notre pays.",
+"analysis": [
+"a progressé",
+"l’agriculture",
+"dans",
+"notre pays"
+]
+},
+{
+"word_id": 776,
+"index": 0,
+"translation": "L’amande est délicieuse.",
+"analysis": [
+"l’amande",
+"délicieuse"
+]
+},
+{
+"word_id": 776,
+"index": 1,
+"translation": "Nous avons mangé des amandes pour la fête.",
+"analysis": [
+"nous avons mangé",
+"des amandes",
+"à",
+"la fête"
+]
+},
+{
+"word_id": 776,
+"index": 2,
+"translation": "Nous avons vendu les amandes au marché.",
+"analysis": [
+"nous avons vendu",
+"les amandes",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 777,
+"index": 0,
+"translation": "Le siècle dernier était difficile.",
+"analysis": [
+"le siècle",
+"dernier",
+"était",
+"difficile"
+]
+},
+{
+"word_id": 777,
+"index": 1,
+"translation": "La ville a été construite au siècle dernier.",
+"analysis": [
+"a été construite",
+"la ville",
+"dans",
+"le siècle",
+"dernier"
+]
+},
+{
+"word_id": 777,
+"index": 2,
+"translation": "Nous vivons dans un nouveau siècle.",
+"analysis": [
+"nous vivons",
+"dans",
+"un siècle",
+"nouveau"
+]
+},
+{
+"word_id": 778,
+"index": 0,
+"translation": "Le clan est grand.",
+"analysis": [
+"le clan",
+"grand"
+]
+},
+{
+"word_id": 778,
+"index": 1,
+"translation": "Le clan s’est réuni dans la maison.",
+"analysis": [
+"s’est réuni",
+"le clan",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 778,
+"index": 2,
+"translation": "L’homme vivait avec son clan.",
+"analysis": [
+"vivait",
+"l’homme",
+"avec",
+"son clan"
+]
+},
+{
+"word_id": 779,
+"index": 0,
+"translation": "Le bord est tranchant.",
+"analysis": [
+"le bord",
+"tranchant"
+]
+},
+{
+"word_id": 779,
+"index": 1,
+"translation": "Nous nous sommes assis au bord du fleuve.",
+"analysis": [
+"nous nous sommes assis",
+"sur",
+"le bord",
+"du fleuve"
+]
+},
+{
+"word_id": 779,
+"index": 2,
+"translation": "Le bord du papier est propre.",
+"analysis": [
+"le bord",
+"du papier",
+"propre"
+]
+},
+{
+"word_id": 780,
+"index": 0,
+"translation": "Le concombre est vert.",
+"analysis": [
+"le concombre",
+"vert"
+]
+},
+{
+"word_id": 780,
+"index": 1,
+"translation": "La femme a coupé un concombre pour la salade.",
+"analysis": [
+"a coupé",
+"la femme",
+"un concombre",
+"pour la salade"
+]
+},
+{
+"word_id": 780,
+"index": 2,
+"translation": "Le concombre est long.",
+"analysis": [
+"le concombre",
+"long"
+]
+},
+{
+"word_id": 781,
+"index": 0,
+"translation": "Les légumes sont frais.",
+"analysis": [
+"les légumes",
+"frais"
+]
+},
+{
+"word_id": 781,
+"index": 1,
+"translation": "La femme a acheté des légumes au marché.",
+"analysis": [
+"a acheté",
+"la femme",
+"des légumes",
+"au",
+"marché"
+]
+},
+{
+"word_id": 781,
+"index": 2,
+"translation": "Nous mangeons des légumes chaque jour.",
+"analysis": [
+"nous mangeons",
+"les légumes",
+"chaque",
+"jour"
+]
+},
+{
+"word_id": 782,
+"index": 0,
+"translation": "Les fruits sont sucrés.",
+"analysis": [
+"les fruits",
+"sucrés"
+]
+},
+{
+"word_id": 782,
+"index": 1,
+"translation": "Nous avons acheté beaucoup de fruits.",
+"analysis": [
+"nous avons acheté",
+"des fruits",
+"beaucoup"
+]
+},
+{
+"word_id": 782,
+"index": 2,
+"translation": "Nous mangeons les fruits après le repas.",
+"analysis": [
+"nous mangeons",
+"les fruits",
+"après",
+"le repas"
+]
+},
+{
+"word_id": 783,
+"index": 0,
+"translation": "La sucrerie est très délicieuse.",
+"analysis": [
+"la sucrerie",
+"délicieuse",
+"très"
+]
+},
+{
+"word_id": 783,
+"index": 1,
+"translation": "Nous avons mangé un dessert après le dîner.",
+"analysis": [
+"nous avons mangé",
+"un dessert",
+"après",
+"le dîner"
+]
+},
+{
+"word_id": 783,
+"index": 2,
+"translation": "La mère a apporté les sucreries aux invités.",
+"analysis": [
+"a apporté",
+"la mère",
+"les sucreries",
+"aux invités"
+]
+},
+{
+"word_id": 784,
+"index": 0,
+"translation": "Le bouillon est chaud.",
+"analysis": [
+"le bouillon",
+"chaud"
+]
+},
+{
+"word_id": 784,
+"index": 1,
+"translation": "Nous avons mangé le bouillon avec le pain.",
+"analysis": [
+"nous avons mangé",
+"le bouillon",
+"avec",
+"le pain"
+]
+},
+{
+"word_id": 784,
+"index": 2,
+"translation": "La femme a versé le bouillon dans le bol.",
+"analysis": [
+"a versé",
+"la femme",
+"le bouillon",
+"dans",
+"le bol"
+]
+},
+{
+"word_id": 785,
+"index": 0,
+"translation": "L’oignon est blanc.",
+"analysis": [
+"l’oignon",
+"blanc"
+]
+},
+{
+"word_id": 785,
+"index": 1,
+"translation": "Nous avons coupé l’oignon pour le repas.",
+"analysis": [
+"nous avons coupé",
+"l’oignon",
+"pour le repas"
+]
+},
+{
+"word_id": 785,
+"index": 2,
+"translation": "Nous avons acheté des oignons au marché.",
+"analysis": [
+"nous avons acheté",
+"des oignons",
+"au",
+"marché"
+]
+},
+{
+"word_id": 786,
+"index": 0,
+"translation": "L’ail est bon pour la santé.",
+"analysis": [
+"l’ail",
+"bon",
+"pour la santé"
+]
+},
+{
+"word_id": 786,
+"index": 1,
+"translation": "Nous avons mis l’ail dans le plat.",
+"analysis": [
+"nous avons mis",
+"l’ail",
+"dans",
+"le plat"
+]
+},
+{
+"word_id": 786,
+"index": 2,
+"translation": "L’odeur de l’ail est forte.",
+"analysis": [
+"l’odeur",
+"de l’ail",
+"forte"
+]
+},
+{
+"word_id": 787,
+"index": 0,
+"translation": "Le boucher vend la viande.",
+"analysis": [
+"le boucher",
+"vend",
+"la viande"
+]
+},
+{
+"word_id": 787,
+"index": 1,
+"translation": "Nous avons acheté la viande chez le boucher.",
+"analysis": [
+"nous avons acheté",
+"la viande",
+"chez",
+"le boucher"
+]
+},
+{
+"word_id": 787,
+"index": 2,
+"translation": "Le boucher est actif.",
+"analysis": [
+"le boucher",
+"actif"
+]
+},
+{
+"word_id": 788,
+"index": 0,
+"translation": "Le boulanger fait le pain.",
+"analysis": [
+"le boulanger",
+"fait",
+"le pain"
+]
+},
+{
+"word_id": 788,
+"index": 1,
+"translation": "Nous avons acheté le pain chez le boulanger.",
+"analysis": [
+"nous avons acheté",
+"le pain",
+"chez",
+"le boulanger"
+]
+},
+{
+"word_id": 788,
+"index": 2,
+"translation": "Le boulanger travaille à la boulangerie.",
+"analysis": [
+"le boulanger",
+"travaille",
+"dans",
+"la boulangerie"
+]
+},
+{
+"word_id": 789,
+"index": 0,
+"translation": "Le menuisier fabrique la chaise.",
+"analysis": [
+"le menuisier",
+"fabrique",
+"la chaise"
+]
+},
+{
+"word_id": 789,
+"index": 1,
+"translation": "Le menuisier travaille le bois.",
+"analysis": [
+"le menuisier",
+"travaille",
+"avec le bois"
+]
+},
+{
+"word_id": 789,
+"index": 2,
+"translation": "Le menuisier a réparé la porte.",
+"analysis": [
+"a réparé",
+"le menuisier",
+"la porte"
+]
+},
+{
+"word_id": 790,
+"index": 0,
+"translation": "Le forgeron travaille le fer.",
+"analysis": [
+"le forgeron",
+"travaille",
+"le fer"
+]
+},
+{
+"word_id": 790,
+"index": 1,
+"translation": "Le forgeron travaille avec le feu.",
+"analysis": [
+"le forgeron",
+"travaille",
+"avec le feu"
+]
+},
+{
+"word_id": 790,
+"index": 2,
+"translation": "Le forgeron a fabriqué une nouvelle clé.",
+"analysis": [
+"a fabriqué",
+"le forgeron",
+"une clé",
+"nouvelle"
+]
+},
+{
+"word_id": 791,
+"index": 0,
+"translation": "Le tailleur coud les vêtements.",
+"analysis": [
+"le tailleur",
+"coud",
+"les vêtements"
+]
+},
+{
+"word_id": 791,
+"index": 1,
+"translation": "Nous avons donné le tissu au tailleur.",
+"analysis": [
+"nous avons donné",
+"au tailleur",
+"le tissu"
+]
+},
+{
+"word_id": 791,
+"index": 2,
+"translation": "Le tailleur travaille dans sa boutique.",
+"analysis": [
+"le tailleur",
+"travaille",
+"dans",
+"sa boutique"
+]
+},
+{
+"word_id": 792,
+"index": 0,
+"translation": "Le pêcheur attrape les poissons.",
+"analysis": [
+"le pêcheur",
+"attrape",
+"les poissons"
+]
+},
+{
+"word_id": 792,
+"index": 1,
+"translation": "Le pêcheur est en mer.",
+"analysis": [
+"le pêcheur",
+"sur",
+"la mer"
+]
+},
+{
+"word_id": 792,
+"index": 2,
+"translation": "Nous avons vu le pêcheur sur la côte.",
+"analysis": [
+"nous avons vu",
+"le pêcheur",
+"sur",
+"la côte"
+]
+},
+{
+"word_id": 793,
+"index": 0,
+"translation": "Le maçon construit les maisons.",
+"analysis": [
+"le maçon",
+"construit",
+"les maisons"
+]
+},
+{
+"word_id": 793,
+"index": 1,
+"translation": "Le maçon travaille sur le chantier.",
+"analysis": [
+"le maçon",
+"travaille",
+"sur",
+"le chantier"
+]
+},
+{
+"word_id": 793,
+"index": 2,
+"translation": "Le maçon a construit un haut mur.",
+"analysis": [
+"a construit",
+"le maçon",
+"un mur",
+"haut"
+]
+},
+{
+"word_id": 794,
+"index": 0,
+"translation": "Le poissonnier vend le poisson.",
+"analysis": [
+"le poissonnier",
+"vend",
+"le poisson"
+]
+},
+{
+"word_id": 794,
+"index": 1,
+"translation": "Nous avons acheté le poisson chez le poissonnier.",
+"analysis": [
+"nous avons acheté",
+"le poisson",
+"chez",
+"le poissonnier"
+]
+},
+{
+"word_id": 794,
+"index": 2,
+"translation": "Le poissonnier travaille au marché.",
+"analysis": [
+"le poissonnier",
+"travaille",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 795,
+"index": 0,
+"translation": "La chambre est spacieuse.",
+"analysis": [
+"la chambre",
+"spacieuse"
+]
+},
+{
+"word_id": 795,
+"index": 1,
+"translation": "La rue est large.",
+"analysis": [
+"la rue",
+"large"
+]
+},
+{
+"word_id": 795,
+"index": 2,
+"translation": "La maison était spacieuse.",
+"analysis": [
+"était",
+"la maison",
+"spacieuse"
+]
+},
+{
+"word_id": 796,
+"index": 0,
+"translation": "Le passage est étroit.",
+"analysis": [
+"le passage",
+"étroit"
+]
+},
+{
+"word_id": 796,
+"index": 1,
+"translation": "La chambre est très étroite.",
+"analysis": [
+"la chambre",
+"étroite",
+"très"
+]
+},
+{
+"word_id": 796,
+"index": 2,
+"translation": "La rue était étroite.",
+"analysis": [
+"était",
+"la rue",
+"étroite"
+]
+},
+{
+"word_id": 797,
+"index": 0,
+"translation": "L’étudiant est prêt pour l’examen.",
+"analysis": [
+"l’étudiant",
+"prêt",
+"pour l’examen"
+]
+},
+{
+"word_id": 797,
+"index": 1,
+"translation": "Nous sommes prêts pour le voyage.",
+"analysis": [
+"nous sommes",
+"prêts",
+"pour le voyage"
+]
+},
+{
+"word_id": 797,
+"index": 2,
+"translation": "Le directeur était prêt à répondre.",
+"analysis": [
+"était",
+"le directeur",
+"prêt",
+"à répondre"
+]
+},
+{
+"word_id": 798,
+"index": 0,
+"translation": "C’est une opinion personnelle.",
+"analysis": [
+"ceci est",
+"une opinion",
+"personnelle"
+]
+},
+{
+"word_id": 798,
+"index": 1,
+"translation": "La décision est personnelle.",
+"analysis": [
+"la décision",
+"personnelle"
+]
+},
+{
+"word_id": 798,
+"index": 2,
+"translation": "C’est une affaire personnelle entre nous.",
+"analysis": [
+"ceci est",
+"une affaire",
+"personnelle",
+"entre nous"
+]
+},
+{
+"word_id": 799,
+"index": 0,
+"translation": "Monsieur Ahmad est à la maison.",
+"analysis": [
+"monsieur",
+"Ahmad",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 799,
+"index": 1,
+"translation": "Le maître a parlé avec les ouvriers.",
+"analysis": [
+"a parlé",
+"le maître",
+"avec",
+"les ouvriers"
+]
+},
+{
+"word_id": 799,
+"index": 2,
+"translation": "Le seigneur du village est un homme bon.",
+"analysis": [
+"le seigneur",
+"du village",
+"un homme",
+"bon"
+]
+},
+{
+"word_id": 800,
+"index": 0,
+"translation": "Ce tableau est authentique.",
+"analysis": [
+"ce",
+"tableau",
+"authentique"
+]
+},
+{
+"word_id": 800,
+"index": 1,
+"translation": "Les marchandises sont originales.",
+"analysis": [
+"les marchandises",
+"originales"
+]
+},
+{
+"word_id": 800,
+"index": 2,
+"translation": "Cet or est authentique.",
+"analysis": [
+"cet",
+"or",
+"authentique"
+]
 }
 ]

@@ -1,0 +1,1531 @@
+{
+ "words": {
+  "751": [
+   "la révolution / le soulèvement"
+  ],
+  "752": [
+   "la société"
+  ],
+  "753": [
+   "l’État"
+  ],
+  "754": [
+   "le gouvernement"
+  ],
+  "755": [
+   "le voyage"
+  ],
+  "756": [
+   "le voyage"
+  ],
+  "757": [
+   "la compagnie / les compagnons de route"
+  ],
+  "758": [
+   "la visite"
+  ],
+  "759": [
+   "le pays (les pays)"
+  ],
+  "760": [
+   "la nation / la communauté"
+  ],
+  "761": [
+   "le peuple"
+  ],
+  "762": [
+   "le groupe / la communauté"
+  ],
+  "763": [
+   "le centre"
+  ],
+  "764": [
+   "l’occasion"
+  ],
+  "765": [
+   "la réunion / l’entretien"
+  ],
+  "766": [
+   "le match / la compétition"
+  ],
+  "767": [
+   "le tourisme"
+  ],
+  "768": [
+   "le touriste"
+  ],
+  "769": [
+   "l’être humain"
+  ],
+  "770": [
+   "les gens"
+  ],
+  "771": [
+   "la génération"
+  ],
+  "772": [
+   "la philosophie"
+  ],
+  "773": [
+   "l’habitude / la coutume"
+  ],
+  "774": [
+   "l’industrie / l’artisanat"
+  ],
+  "775": [
+   "l’agriculture"
+  ],
+  "776": [
+   "l’amande"
+  ],
+  "777": [
+   "le siècle"
+  ],
+  "778": [
+   "le clan / la tribu"
+  ],
+  "779": [
+   "le bord / l’arête"
+  ],
+  "780": [
+   "le concombre"
+  ],
+  "781": [
+   "les légumes"
+  ],
+  "782": [
+   "les fruits"
+  ],
+  "783": [
+   "la sucrerie / le dessert"
+  ],
+  "784": [
+   "le bouillon / la soupe"
+  ],
+  "785": [
+   "l’oignon"
+  ],
+  "786": [
+   "l’ail"
+  ],
+  "787": [
+   "le boucher"
+  ],
+  "788": [
+   "le boulanger"
+  ],
+  "789": [
+   "le menuisier"
+  ],
+  "790": [
+   "le forgeron"
+  ],
+  "791": [
+   "le tailleur"
+  ],
+  "792": [
+   "le pêcheur / le chasseur"
+  ],
+  "793": [
+   "le maçon / le bâtisseur"
+  ],
+  "794": [
+   "le poissonnier"
+  ],
+  "795": [
+   "vaste / large"
+  ],
+  "796": [
+   "étroit"
+  ],
+  "797": [
+   "prêt / préparé"
+  ],
+  "798": [
+   "personnel"
+  ],
+  "799": [
+   "le maître / le seigneur / monsieur"
+  ],
+  "800": [
+   "original / authentique"
+  ]
+ },
+ "sentences": {
+  "751": [
+   [
+    "La révolution a changé le pays.",
+    [
+     "la révolution",
+     "a changé",
+     "le pays"
+    ]
+   ],
+   [
+    "La révolution a commencé dans la ville.",
+    [
+     "a commencé",
+     "la révolution",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "L’historien a écrit sur la révolution.",
+    [
+     "a écrit",
+     "l’historien",
+     "sur",
+     "la révolution"
+    ]
+   ]
+  ],
+  "752": [
+   [
+    "La société de cette ville est grande.",
+    [
+     "la société",
+     "grande",
+     "dans",
+     "cette",
+     "ville"
+    ]
+   ],
+   [
+    "L’homme sert la société par son travail.",
+    [
+     "sert",
+     "l’homme",
+     "la société",
+     "par son travail"
+    ]
+   ],
+   [
+    "La loi protège la société.",
+    [
+     "la loi",
+     "protège",
+     "sur",
+     "la société"
+    ]
+   ]
+  ],
+  "753": [
+   [
+    "L’État est grand et riche.",
+    [
+     "l’État",
+     "grand",
+     "et riche"
+    ]
+   ],
+   [
+    "Nous aimons notre État.",
+    [
+     "nous aimons",
+     "notre État"
+    ]
+   ],
+   [
+    "Le président s’est rendu dans un autre État.",
+    [
+     "s’est rendu",
+     "le président",
+     "dans",
+     "un État",
+     "autre"
+    ]
+   ]
+  ],
+  "754": [
+   [
+    "Le gouvernement est nouveau.",
+    [
+     "le gouvernement",
+     "nouveau"
+    ]
+   ],
+   [
+    "L’homme a travaillé au gouvernement.",
+    [
+     "a travaillé",
+     "l’homme",
+     "dans",
+     "le gouvernement"
+    ]
+   ],
+   [
+    "Le gouvernement a construit de nouvelles écoles.",
+    [
+     "a construit",
+     "le gouvernement",
+     "des écoles",
+     "nouvelles"
+    ]
+   ]
+  ],
+  "755": [
+   [
+    "Le voyage est long et beau.",
+    [
+     "le voyage",
+     "long",
+     "et beau"
+    ]
+   ],
+   [
+    "Nous avons commencé le voyage le matin.",
+    [
+     "nous avons commencé",
+     "le voyage",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Nous aimons le voyage en mer.",
+    [
+     "nous aimons",
+     "le voyage",
+     "de la mer"
+    ]
+   ]
+  ],
+  "756": [
+   [
+    "Le voyage est long cette fois.",
+    [
+     "le voyage",
+     "long",
+     "ce",
+     "fois"
+    ]
+   ],
+   [
+    "Le voyage a duré trois jours.",
+    [
+     "a duré",
+     "le voyage",
+     "trois",
+     "jours"
+    ]
+   ],
+   [
+    "Nous aimons voyager au printemps.",
+    [
+     "nous aimons",
+     "le voyage",
+     "au",
+     "printemps"
+    ]
+   ]
+  ],
+  "757": [
+   [
+    "L’homme a voyagé en compagnie d’Ahmad.",
+    [
+     "a voyagé",
+     "l’homme",
+     "en compagnie de",
+     "Ahmad"
+    ]
+   ],
+   [
+    "Le groupe de voyageurs était nombreux pendant le voyage.",
+    [
+     "était",
+     "le groupe",
+     "nombreux",
+     "pendant",
+     "le voyage"
+    ]
+   ],
+   [
+    "Le groupe est rentré à la maison.",
+    [
+     "est rentré",
+     "le groupe",
+     "à",
+     "la maison"
+    ]
+   ]
+  ],
+  "758": [
+   [
+    "La visite de la famille est agréable.",
+    [
+     "la visite",
+     "de la famille",
+     "agréable"
+    ]
+   ],
+   [
+    "La visite a été courte.",
+    [
+     "a été",
+     "la visite",
+     "courte"
+    ]
+   ],
+   [
+    "Nous attendons la visite des amis.",
+    [
+     "nous attendons",
+     "une visite",
+     "de",
+     "les amis"
+    ]
+   ]
+  ],
+  "759": [
+   [
+    "Le pays est vaste et beau.",
+    [
+     "le pays",
+     "vaste",
+     "et beau"
+    ]
+   ],
+   [
+    "Les princes ont voyagé vers un pays lointain.",
+    [
+     "ont voyagé",
+     "les princes",
+     "vers",
+     "un pays",
+     "lointain"
+    ]
+   ],
+   [
+    "Nous aimons beaucoup notre pays.",
+    [
+     "nous aimons",
+     "notre pays",
+     "beaucoup"
+    ]
+   ]
+  ],
+  "760": [
+   [
+    "La communauté musulmane est une.",
+    [
+     "la communauté",
+     "musulmane",
+     "est une"
+    ]
+   ],
+   [
+    "La nation a un chef sage.",
+    [
+     "la nation",
+     "un chef",
+     "sage"
+    ]
+   ],
+   [
+    "La femme a servi sa nation par le savoir.",
+    [
+     "a servi",
+     "la femme",
+     "sa nation",
+     "par le savoir"
+    ]
+   ]
+  ],
+  "761": [
+   [
+    "Le peuple est venu sur la place.",
+    [
+     "est venu",
+     "le peuple",
+     "à",
+     "la place"
+    ]
+   ],
+   [
+    "Le peuple aime la paix.",
+    [
+     "le peuple",
+     "aime",
+     "la paix"
+    ]
+   ],
+   [
+    "Le peuple a choisi un nouveau dirigeant.",
+    [
+     "a choisi",
+     "le peuple",
+     "un dirigeant",
+     "nouveau"
+    ]
+   ]
+  ],
+  "762": [
+   [
+    "Le groupe est petit.",
+    [
+     "le groupe",
+     "petit"
+    ]
+   ],
+   [
+    "Le groupe a travaillé ensemble.",
+    [
+     "a travaillé",
+     "le groupe",
+     "ensemble"
+    ]
+   ],
+   [
+    "Le groupe est venu à la mosquée.",
+    [
+     "est venu",
+     "le groupe",
+     "à",
+     "la mosquée"
+    ]
+   ]
+  ],
+  "763": [
+   [
+    "Le centre de la ville est beau.",
+    [
+     "le centre",
+     "de la ville",
+     "beau"
+    ]
+   ],
+   [
+    "Nous sommes allés au centre de la ville.",
+    [
+     "nous sommes allés",
+     "au",
+     "centre",
+     "de la ville"
+    ]
+   ],
+   [
+    "Ils ont construit un centre pour les enfants.",
+    [
+     "ils ont construit",
+     "un centre",
+     "pour les enfants"
+    ]
+   ]
+  ],
+  "764": [
+   [
+    "C’est une bonne occasion.",
+    [
+     "ceci est",
+     "une occasion",
+     "bonne"
+    ]
+   ],
+   [
+    "L’occasion est venue au bon moment.",
+    [
+     "est venue",
+     "l’occasion",
+     "dans",
+     "le moment"
+    ]
+   ],
+   [
+    "Nous avons saisi l’occasion pour le voyage.",
+    [
+     "nous avons saisi",
+     "l’occasion",
+     "pour le voyage"
+    ]
+   ]
+  ],
+  "765": [
+   [
+    "La réunion est demain.",
+    [
+     "la réunion",
+     "demain"
+    ]
+   ],
+   [
+    "Nous avons assisté à la réunion le matin.",
+    [
+     "nous avons assisté",
+     "à la réunion",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "La réunion a commencé à l’heure.",
+    [
+     "a commencé",
+     "la réunion",
+     "à",
+     "l’heure"
+    ]
+   ]
+  ],
+  "766": [
+   [
+    "Le match est difficile.",
+    [
+     "le match",
+     "difficile"
+    ]
+   ],
+   [
+    "Nous avons regardé le match au stade.",
+    [
+     "nous avons regardé",
+     "le match",
+     "dans",
+     "le stade"
+    ]
+   ],
+   [
+    "L’équipe a gagné le match.",
+    [
+     "a gagné",
+     "l’équipe",
+     "dans",
+     "le match"
+    ]
+   ]
+  ],
+  "767": [
+   [
+    "Le tourisme est important dans le pays.",
+    [
+     "le tourisme",
+     "important",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Les gens aiment voyager en été.",
+    [
+     "aiment",
+     "les gens",
+     "le tourisme",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "Le tourisme a augmenté ces dernières années.",
+    [
+     "a augmenté",
+     "le tourisme",
+     "dans",
+     "les années",
+     "dernières"
+    ]
+   ]
+  ],
+  "768": [
+   [
+    "Le touriste regarde le paysage.",
+    [
+     "le touriste",
+     "regarde",
+     "vers",
+     "le paysage"
+    ]
+   ],
+   [
+    "Un touriste est venu d’Amérique.",
+    [
+     "est venu",
+     "un touriste",
+     "de",
+     "l’Amérique"
+    ]
+   ],
+   [
+    "Le touriste a photographié la ville.",
+    [
+     "a photographié",
+     "le touriste",
+     "la ville"
+    ]
+   ]
+  ],
+  "769": [
+   [
+    "L’être humain aime le bien.",
+    [
+     "l’être humain",
+     "aime",
+     "le bien"
+    ]
+   ],
+   [
+    "Chaque être humain a droit au savoir.",
+    [
+     "pour chaque",
+     "être humain",
+     "un droit",
+     "au",
+     "savoir"
+    ]
+   ],
+   [
+    "L’homme pieux est aimé.",
+    [
+     "l’être humain",
+     "pieux",
+     "est aimé"
+    ]
+   ]
+  ],
+  "770": [
+   [
+    "Les gens mangent au restaurant.",
+    [
+     "les gens",
+     "mangent",
+     "dans",
+     "le restaurant"
+    ]
+   ],
+   [
+    "Les gens sont venus de partout.",
+    [
+     "sont venus",
+     "les gens",
+     "de",
+     "chaque",
+     "endroit"
+    ]
+   ],
+   [
+    "Beaucoup de gens aiment voyager.",
+    [
+     "beaucoup",
+     "de",
+     "les gens",
+     "aiment",
+     "le voyage"
+    ]
+   ]
+  ],
+  "771": [
+   [
+    "La nouvelle génération apprend vite.",
+    [
+     "la génération",
+     "nouvelle",
+     "apprend",
+     "vite"
+    ]
+   ],
+   [
+    "Cette génération est studieuse.",
+    [
+     "cette",
+     "génération",
+     "studieuse"
+    ]
+   ],
+   [
+    "La génération a changé après la guerre.",
+    [
+     "a changé",
+     "la génération",
+     "après",
+     "la guerre"
+    ]
+   ]
+  ],
+  "772": [
+   [
+    "La philosophie recherche la vérité.",
+    [
+     "la philosophie",
+     "cherche",
+     "la",
+     "vérité"
+    ]
+   ],
+   [
+    "L’étudiant a lu un livre de philosophie.",
+    [
+     "a lu",
+     "l’étudiant",
+     "un livre",
+     "sur",
+     "la philosophie"
+    ]
+   ],
+   [
+    "La philosophie est une science ancienne.",
+    [
+     "la philosophie",
+     "une science",
+     "ancienne"
+    ]
+   ]
+  ],
+  "773": [
+   [
+    "La coutume est ancienne dans ce pays.",
+    [
+     "la coutume",
+     "ancienne",
+     "dans",
+     "ce",
+     "pays"
+    ]
+   ],
+   [
+    "L’homme a l’habitude de lire.",
+    [
+     "de",
+     "l’habitude",
+     "de l’homme",
+     "de",
+     "lire"
+    ]
+   ],
+   [
+    "L’habitude rend le travail facile.",
+    [
+     "l’habitude",
+     "rend",
+     "le travail",
+     "facile"
+    ]
+   ]
+  ],
+  "774": [
+   [
+    "L’industrie se développe dans le pays.",
+    [
+     "l’industrie",
+     "se développe",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Le fer est un matériau de l’industrie.",
+    [
+     "le fer",
+     "le matériau",
+     "de l’industrie"
+    ]
+   ],
+   [
+    "Nous possédons une nouvelle industrie.",
+    [
+     "nous possédons",
+     "une industrie",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "775": [
+   [
+    "L’agriculture est importante au village.",
+    [
+     "l’agriculture",
+     "importante",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "Le paysan travaille dans l’agriculture.",
+    [
+     "travaille",
+     "le paysan",
+     "dans",
+     "l’agriculture"
+    ]
+   ],
+   [
+    "L’agriculture a progressé dans notre pays.",
+    [
+     "a progressé",
+     "l’agriculture",
+     "dans",
+     "notre pays"
+    ]
+   ]
+  ],
+  "776": [
+   [
+    "L’amande est délicieuse.",
+    [
+     "l’amande",
+     "délicieuse"
+    ]
+   ],
+   [
+    "Nous avons mangé des amandes pour la fête.",
+    [
+     "nous avons mangé",
+     "des amandes",
+     "à",
+     "la fête"
+    ]
+   ],
+   [
+    "Nous avons vendu les amandes au marché.",
+    [
+     "nous avons vendu",
+     "les amandes",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "777": [
+   [
+    "Le siècle dernier était difficile.",
+    [
+     "le siècle",
+     "dernier",
+     "était",
+     "difficile"
+    ]
+   ],
+   [
+    "La ville a été construite au siècle dernier.",
+    [
+     "a été construite",
+     "la ville",
+     "dans",
+     "le siècle",
+     "dernier"
+    ]
+   ],
+   [
+    "Nous vivons dans un nouveau siècle.",
+    [
+     "nous vivons",
+     "dans",
+     "un siècle",
+     "nouveau"
+    ]
+   ]
+  ],
+  "778": [
+   [
+    "Le clan est grand.",
+    [
+     "le clan",
+     "grand"
+    ]
+   ],
+   [
+    "Le clan s’est réuni dans la maison.",
+    [
+     "s’est réuni",
+     "le clan",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "L’homme vivait avec son clan.",
+    [
+     "vivait",
+     "l’homme",
+     "avec",
+     "son clan"
+    ]
+   ]
+  ],
+  "779": [
+   [
+    "Le bord est tranchant.",
+    [
+     "le bord",
+     "tranchant"
+    ]
+   ],
+   [
+    "Nous nous sommes assis au bord du fleuve.",
+    [
+     "nous nous sommes assis",
+     "sur",
+     "le bord",
+     "du fleuve"
+    ]
+   ],
+   [
+    "Le bord du papier est propre.",
+    [
+     "le bord",
+     "du papier",
+     "propre"
+    ]
+   ]
+  ],
+  "780": [
+   [
+    "Le concombre est vert.",
+    [
+     "le concombre",
+     "vert"
+    ]
+   ],
+   [
+    "La femme a coupé un concombre pour la salade.",
+    [
+     "a coupé",
+     "la femme",
+     "un concombre",
+     "pour la salade"
+    ]
+   ],
+   [
+    "Le concombre est long.",
+    [
+     "le concombre",
+     "long"
+    ]
+   ]
+  ],
+  "781": [
+   [
+    "Les légumes sont frais.",
+    [
+     "les légumes",
+     "frais"
+    ]
+   ],
+   [
+    "La femme a acheté des légumes au marché.",
+    [
+     "a acheté",
+     "la femme",
+     "des légumes",
+     "au",
+     "marché"
+    ]
+   ],
+   [
+    "Nous mangeons des légumes chaque jour.",
+    [
+     "nous mangeons",
+     "les légumes",
+     "chaque",
+     "jour"
+    ]
+   ]
+  ],
+  "782": [
+   [
+    "Les fruits sont sucrés.",
+    [
+     "les fruits",
+     "sucrés"
+    ]
+   ],
+   [
+    "Nous avons acheté beaucoup de fruits.",
+    [
+     "nous avons acheté",
+     "des fruits",
+     "beaucoup"
+    ]
+   ],
+   [
+    "Nous mangeons les fruits après le repas.",
+    [
+     "nous mangeons",
+     "les fruits",
+     "après",
+     "le repas"
+    ]
+   ]
+  ],
+  "783": [
+   [
+    "La sucrerie est très délicieuse.",
+    [
+     "la sucrerie",
+     "délicieuse",
+     "très"
+    ]
+   ],
+   [
+    "Nous avons mangé un dessert après le dîner.",
+    [
+     "nous avons mangé",
+     "un dessert",
+     "après",
+     "le dîner"
+    ]
+   ],
+   [
+    "La mère a apporté les sucreries aux invités.",
+    [
+     "a apporté",
+     "la mère",
+     "les sucreries",
+     "aux invités"
+    ]
+   ]
+  ],
+  "784": [
+   [
+    "Le bouillon est chaud.",
+    [
+     "le bouillon",
+     "chaud"
+    ]
+   ],
+   [
+    "Nous avons mangé le bouillon avec le pain.",
+    [
+     "nous avons mangé",
+     "le bouillon",
+     "avec",
+     "le pain"
+    ]
+   ],
+   [
+    "La femme a versé le bouillon dans le bol.",
+    [
+     "a versé",
+     "la femme",
+     "le bouillon",
+     "dans",
+     "le bol"
+    ]
+   ]
+  ],
+  "785": [
+   [
+    "L’oignon est blanc.",
+    [
+     "l’oignon",
+     "blanc"
+    ]
+   ],
+   [
+    "Nous avons coupé l’oignon pour le repas.",
+    [
+     "nous avons coupé",
+     "l’oignon",
+     "pour le repas"
+    ]
+   ],
+   [
+    "Nous avons acheté des oignons au marché.",
+    [
+     "nous avons acheté",
+     "des oignons",
+     "au",
+     "marché"
+    ]
+   ]
+  ],
+  "786": [
+   [
+    "L’ail est bon pour la santé.",
+    [
+     "l’ail",
+     "bon",
+     "pour la santé"
+    ]
+   ],
+   [
+    "Nous avons mis l’ail dans le plat.",
+    [
+     "nous avons mis",
+     "l’ail",
+     "dans",
+     "le plat"
+    ]
+   ],
+   [
+    "L’odeur de l’ail est forte.",
+    [
+     "l’odeur",
+     "de l’ail",
+     "forte"
+    ]
+   ]
+  ],
+  "787": [
+   [
+    "Le boucher vend la viande.",
+    [
+     "le boucher",
+     "vend",
+     "la viande"
+    ]
+   ],
+   [
+    "Nous avons acheté la viande chez le boucher.",
+    [
+     "nous avons acheté",
+     "la viande",
+     "chez",
+     "le boucher"
+    ]
+   ],
+   [
+    "Le boucher est actif.",
+    [
+     "le boucher",
+     "actif"
+    ]
+   ]
+  ],
+  "788": [
+   [
+    "Le boulanger fait le pain.",
+    [
+     "le boulanger",
+     "fait",
+     "le pain"
+    ]
+   ],
+   [
+    "Nous avons acheté le pain chez le boulanger.",
+    [
+     "nous avons acheté",
+     "le pain",
+     "chez",
+     "le boulanger"
+    ]
+   ],
+   [
+    "Le boulanger travaille à la boulangerie.",
+    [
+     "le boulanger",
+     "travaille",
+     "dans",
+     "la boulangerie"
+    ]
+   ]
+  ],
+  "789": [
+   [
+    "Le menuisier fabrique la chaise.",
+    [
+     "le menuisier",
+     "fabrique",
+     "la chaise"
+    ]
+   ],
+   [
+    "Le menuisier travaille le bois.",
+    [
+     "le menuisier",
+     "travaille",
+     "avec le bois"
+    ]
+   ],
+   [
+    "Le menuisier a réparé la porte.",
+    [
+     "a réparé",
+     "le menuisier",
+     "la porte"
+    ]
+   ]
+  ],
+  "790": [
+   [
+    "Le forgeron travaille le fer.",
+    [
+     "le forgeron",
+     "travaille",
+     "le fer"
+    ]
+   ],
+   [
+    "Le forgeron travaille avec le feu.",
+    [
+     "le forgeron",
+     "travaille",
+     "avec le feu"
+    ]
+   ],
+   [
+    "Le forgeron a fabriqué une nouvelle clé.",
+    [
+     "a fabriqué",
+     "le forgeron",
+     "une clé",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "791": [
+   [
+    "Le tailleur coud les vêtements.",
+    [
+     "le tailleur",
+     "coud",
+     "les vêtements"
+    ]
+   ],
+   [
+    "Nous avons donné le tissu au tailleur.",
+    [
+     "nous avons donné",
+     "au tailleur",
+     "le tissu"
+    ]
+   ],
+   [
+    "Le tailleur travaille dans sa boutique.",
+    [
+     "le tailleur",
+     "travaille",
+     "dans",
+     "sa boutique"
+    ]
+   ]
+  ],
+  "792": [
+   [
+    "Le pêcheur attrape les poissons.",
+    [
+     "le pêcheur",
+     "attrape",
+     "les poissons"
+    ]
+   ],
+   [
+    "Le pêcheur est en mer.",
+    [
+     "le pêcheur",
+     "sur",
+     "la mer"
+    ]
+   ],
+   [
+    "Nous avons vu le pêcheur sur la côte.",
+    [
+     "nous avons vu",
+     "le pêcheur",
+     "sur",
+     "la côte"
+    ]
+   ]
+  ],
+  "793": [
+   [
+    "Le maçon construit les maisons.",
+    [
+     "le maçon",
+     "construit",
+     "les maisons"
+    ]
+   ],
+   [
+    "Le maçon travaille sur le chantier.",
+    [
+     "le maçon",
+     "travaille",
+     "sur",
+     "le chantier"
+    ]
+   ],
+   [
+    "Le maçon a construit un haut mur.",
+    [
+     "a construit",
+     "le maçon",
+     "un mur",
+     "haut"
+    ]
+   ]
+  ],
+  "794": [
+   [
+    "Le poissonnier vend le poisson.",
+    [
+     "le poissonnier",
+     "vend",
+     "le poisson"
+    ]
+   ],
+   [
+    "Nous avons acheté le poisson chez le poissonnier.",
+    [
+     "nous avons acheté",
+     "le poisson",
+     "chez",
+     "le poissonnier"
+    ]
+   ],
+   [
+    "Le poissonnier travaille au marché.",
+    [
+     "le poissonnier",
+     "travaille",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "795": [
+   [
+    "La chambre est spacieuse.",
+    [
+     "la chambre",
+     "spacieuse"
+    ]
+   ],
+   [
+    "La rue est large.",
+    [
+     "la rue",
+     "large"
+    ]
+   ],
+   [
+    "La maison était spacieuse.",
+    [
+     "était",
+     "la maison",
+     "spacieuse"
+    ]
+   ]
+  ],
+  "796": [
+   [
+    "Le passage est étroit.",
+    [
+     "le passage",
+     "étroit"
+    ]
+   ],
+   [
+    "La chambre est très étroite.",
+    [
+     "la chambre",
+     "étroite",
+     "très"
+    ]
+   ],
+   [
+    "La rue était étroite.",
+    [
+     "était",
+     "la rue",
+     "étroite"
+    ]
+   ]
+  ],
+  "797": [
+   [
+    "L’étudiant est prêt pour l’examen.",
+    [
+     "l’étudiant",
+     "prêt",
+     "pour l’examen"
+    ]
+   ],
+   [
+    "Nous sommes prêts pour le voyage.",
+    [
+     "nous sommes",
+     "prêts",
+     "pour le voyage"
+    ]
+   ],
+   [
+    "Le directeur était prêt à répondre.",
+    [
+     "était",
+     "le directeur",
+     "prêt",
+     "à répondre"
+    ]
+   ]
+  ],
+  "798": [
+   [
+    "C’est une opinion personnelle.",
+    [
+     "ceci est",
+     "une opinion",
+     "personnelle"
+    ]
+   ],
+   [
+    "La décision est personnelle.",
+    [
+     "la décision",
+     "personnelle"
+    ]
+   ],
+   [
+    "C’est une affaire personnelle entre nous.",
+    [
+     "ceci est",
+     "une affaire",
+     "personnelle",
+     "entre nous"
+    ]
+   ]
+  ],
+  "799": [
+   [
+    "Monsieur Ahmad est à la maison.",
+    [
+     "monsieur",
+     "Ahmad",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "Le maître a parlé avec les ouvriers.",
+    [
+     "a parlé",
+     "le maître",
+     "avec",
+     "les ouvriers"
+    ]
+   ],
+   [
+    "Le seigneur du village est un homme bon.",
+    [
+     "le seigneur",
+     "du village",
+     "un homme",
+     "bon"
+    ]
+   ]
+  ],
+  "800": [
+   [
+    "Ce tableau est authentique.",
+    [
+     "ce",
+     "tableau",
+     "authentique"
+    ]
+   ],
+   [
+    "Les marchandises sont originales.",
+    [
+     "les marchandises",
+     "originales"
+    ]
+   ],
+   [
+    "Cet or est authentique.",
+    [
+     "cet",
+     "or",
+     "authentique"
+    ]
+   ]
+  ]
+ }
+}

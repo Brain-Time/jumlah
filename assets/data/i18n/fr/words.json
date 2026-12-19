@@ -3046,5 +3046,419 @@
 {
 "id": 700,
 "translation": "bon / beau"
+},
+{
+"id": 701,
+"translation": "mauvais"
+},
+{
+"id": 702,
+"translation": "reposé / satisfait"
+},
+{
+"id": 703,
+"translation": "fatigué / épuisé"
+},
+{
+"id": 704,
+"translation": "pieux / apte"
+},
+{
+"id": 705,
+"translation": "complet / parfait"
+},
+{
+"id": 706,
+"translation": "beau (de visage)"
+},
+{
+"id": 707,
+"translation": "franc / clair"
+},
+{
+"id": 708,
+"translation": "énorme / gigantesque"
+},
+{
+"id": 709,
+"translation": "habile / compétent"
+},
+{
+"id": 710,
+"translation": "décrire",
+"masdar_translation": "la description"
+},
+{
+"id": 711,
+"translation": "déployer (des efforts)",
+"masdar_translation": "le fait de déployer"
+},
+{
+"id": 712,
+"translation": "ranger / mettre en ordre",
+"masdar_translation": "le rangement"
+},
+{
+"id": 713,
+"translation": "enlever (un vêtement)",
+"masdar_translation": "le fait d’enlever"
+},
+{
+"id": 714,
+"translation": "porter (un vêtement)",
+"masdar_translation": "le fait de porter"
+},
+{
+"id": 715,
+"translation": "signer",
+"masdar_translation": "la signature"
+},
+{
+"id": 716,
+"translation": "reporter / différer",
+"masdar_translation": "le report"
+},
+{
+"id": 717,
+"translation": "convenir / être d’accord",
+"masdar_translation": "l’accord"
+},
+{
+"id": 718,
+"translation": "se reposer / être soulagé",
+"masdar_translation": "le repos"
+},
+{
+"id": 719,
+"translation": "faire attention",
+"masdar_translation": "l’attention"
+},
+{
+"id": 720,
+"translation": "se diriger",
+"masdar_translation": "la direction"
+},
+{
+"id": 721,
+"translation": "acquérir / gagner",
+"masdar_translation": "l’acquisition"
+},
+{
+"id": 722,
+"translation": "respecter",
+"masdar_translation": "le respect"
+},
+{
+"id": 723,
+"translation": "reprendre",
+"masdar_translation": "la reprise"
+},
+{
+"id": 724,
+"translation": "la poste / le courrier"
+},
+{
+"id": 725,
+"translation": "la capitale"
+},
+{
+"id": 726,
+"translation": "le monde"
+},
+{
+"id": 727,
+"translation": "la planète / l’astre"
+},
+{
+"id": 728,
+"translation": "le château fort / la forteresse"
+},
+{
+"id": 729,
+"translation": "le récipient"
+},
+{
+"id": 730,
+"translation": "la cuillère"
+},
+{
+"id": 731,
+"translation": "le récipient / le vase"
+},
+{
+"id": 732,
+"translation": "le champ"
+},
+{
+"id": 733,
+"translation": "le sultan / le souverain"
+},
+{
+"id": 734,
+"translation": "le ministre"
+},
+{
+"id": 735,
+"translation": "le juge"
+},
+{
+"id": 736,
+"translation": "le tribunal"
+},
+{
+"id": 737,
+"translation": "la loi"
+},
+{
+"id": 738,
+"translation": "la peine / la punition"
+},
+{
+"id": 739,
+"translation": "la prison"
+},
+{
+"id": 740,
+"translation": "la frontière / la limite"
+},
+{
+"id": 741,
+"translation": "l’histoire / la date"
+},
+{
+"id": 742,
+"translation": "l’événement / l’accident"
+},
+{
+"id": 743,
+"translation": "la raison / la cause"
+},
+{
+"id": 744,
+"translation": "la condition"
+},
+{
+"id": 745,
+"translation": "l’utilité / l’avantage"
+},
+{
+"id": 746,
+"translation": "le dommage / le préjudice"
+},
+{
+"id": 747,
+"translation": "le prix"
+},
+{
+"id": 748,
+"translation": "la nuque / le cou"
+},
+{
+"id": 749,
+"translation": "le milieu / le centre"
+},
+{
+"id": 750,
+"translation": "la violence / l’intensité"
+},
+{
+"id": 751,
+"translation": "la révolution / le soulèvement"
+},
+{
+"id": 752,
+"translation": "la société"
+},
+{
+"id": 753,
+"translation": "l’État"
+},
+{
+"id": 754,
+"translation": "le gouvernement"
+},
+{
+"id": 755,
+"translation": "le voyage"
+},
+{
+"id": 756,
+"translation": "le voyage"
+},
+{
+"id": 757,
+"translation": "la compagnie / les compagnons de route"
+},
+{
+"id": 758,
+"translation": "la visite"
+},
+{
+"id": 759,
+"translation": "le pays (les pays)"
+},
+{
+"id": 760,
+"translation": "la nation / la communauté"
+},
+{
+"id": 761,
+"translation": "le peuple"
+},
+{
+"id": 762,
+"translation": "le groupe / la communauté"
+},
+{
+"id": 763,
+"translation": "le centre"
+},
+{
+"id": 764,
+"translation": "l’occasion"
+},
+{
+"id": 765,
+"translation": "la réunion / l’entretien"
+},
+{
+"id": 766,
+"translation": "le match / la compétition"
+},
+{
+"id": 767,
+"translation": "le tourisme"
+},
+{
+"id": 768,
+"translation": "le touriste"
+},
+{
+"id": 769,
+"translation": "l’être humain"
+},
+{
+"id": 770,
+"translation": "les gens"
+},
+{
+"id": 771,
+"translation": "la génération"
+},
+{
+"id": 772,
+"translation": "la philosophie"
+},
+{
+"id": 773,
+"translation": "l’habitude / la coutume"
+},
+{
+"id": 774,
+"translation": "l’industrie / l’artisanat"
+},
+{
+"id": 775,
+"translation": "l’agriculture"
+},
+{
+"id": 776,
+"translation": "l’amande"
+},
+{
+"id": 777,
+"translation": "le siècle"
+},
+{
+"id": 778,
+"translation": "le clan / la tribu"
+},
+{
+"id": 779,
+"translation": "le bord / l’arête"
+},
+{
+"id": 780,
+"translation": "le concombre"
+},
+{
+"id": 781,
+"translation": "les légumes"
+},
+{
+"id": 782,
+"translation": "les fruits"
+},
+{
+"id": 783,
+"translation": "la sucrerie / le dessert"
+},
+{
+"id": 784,
+"translation": "le bouillon / la soupe"
+},
+{
+"id": 785,
+"translation": "l’oignon"
+},
+{
+"id": 786,
+"translation": "l’ail"
+},
+{
+"id": 787,
+"translation": "le boucher"
+},
+{
+"id": 788,
+"translation": "le boulanger"
+},
+{
+"id": 789,
+"translation": "le menuisier"
+},
+{
+"id": 790,
+"translation": "le forgeron"
+},
+{
+"id": 791,
+"translation": "le tailleur"
+},
+{
+"id": 792,
+"translation": "le pêcheur / le chasseur"
+},
+{
+"id": 793,
+"translation": "le maçon / le bâtisseur"
+},
+{
+"id": 794,
+"translation": "le poissonnier"
+},
+{
+"id": 795,
+"translation": "vaste / large"
+},
+{
+"id": 796,
+"translation": "étroit"
+},
+{
+"id": 797,
+"translation": "prêt / préparé"
+},
+{
+"id": 798,
+"translation": "personnel"
+},
+{
+"id": 799,
+"translation": "le maître / le seigneur / monsieur"
+},
+{
+"id": 800,
+"translation": "original / authentique"
 }
 ]

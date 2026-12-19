@@ -1,0 +1,1544 @@
+{
+ "words": {
+  "701": [
+   "mauvais"
+  ],
+  "702": [
+   "reposé / satisfait"
+  ],
+  "703": [
+   "fatigué / épuisé"
+  ],
+  "704": [
+   "pieux / apte"
+  ],
+  "705": [
+   "complet / parfait"
+  ],
+  "706": [
+   "beau (de visage)"
+  ],
+  "707": [
+   "franc / clair"
+  ],
+  "708": [
+   "énorme / gigantesque"
+  ],
+  "709": [
+   "habile / compétent"
+  ],
+  "710": [
+   "décrire",
+   "la description"
+  ],
+  "711": [
+   "déployer (des efforts)",
+   "le fait de déployer"
+  ],
+  "712": [
+   "ranger / mettre en ordre",
+   "le rangement"
+  ],
+  "713": [
+   "enlever (un vêtement)",
+   "le fait d’enlever"
+  ],
+  "714": [
+   "porter (un vêtement)",
+   "le fait de porter"
+  ],
+  "715": [
+   "signer",
+   "la signature"
+  ],
+  "716": [
+   "reporter / différer",
+   "le report"
+  ],
+  "717": [
+   "convenir / être d’accord",
+   "l’accord"
+  ],
+  "718": [
+   "se reposer / être soulagé",
+   "le repos"
+  ],
+  "719": [
+   "faire attention",
+   "l’attention"
+  ],
+  "720": [
+   "se diriger",
+   "la direction"
+  ],
+  "721": [
+   "acquérir / gagner",
+   "l’acquisition"
+  ],
+  "722": [
+   "respecter",
+   "le respect"
+  ],
+  "723": [
+   "reprendre",
+   "la reprise"
+  ],
+  "724": [
+   "la poste / le courrier"
+  ],
+  "725": [
+   "la capitale"
+  ],
+  "726": [
+   "le monde"
+  ],
+  "727": [
+   "la planète / l’astre"
+  ],
+  "728": [
+   "le château fort / la forteresse"
+  ],
+  "729": [
+   "le récipient"
+  ],
+  "730": [
+   "la cuillère"
+  ],
+  "731": [
+   "le récipient / le vase"
+  ],
+  "732": [
+   "le champ"
+  ],
+  "733": [
+   "le sultan / le souverain"
+  ],
+  "734": [
+   "le ministre"
+  ],
+  "735": [
+   "le juge"
+  ],
+  "736": [
+   "le tribunal"
+  ],
+  "737": [
+   "la loi"
+  ],
+  "738": [
+   "la peine / la punition"
+  ],
+  "739": [
+   "la prison"
+  ],
+  "740": [
+   "la frontière / la limite"
+  ],
+  "741": [
+   "l’histoire / la date"
+  ],
+  "742": [
+   "l’événement / l’accident"
+  ],
+  "743": [
+   "la raison / la cause"
+  ],
+  "744": [
+   "la condition"
+  ],
+  "745": [
+   "l’utilité / l’avantage"
+  ],
+  "746": [
+   "le dommage / le préjudice"
+  ],
+  "747": [
+   "le prix"
+  ],
+  "748": [
+   "la nuque / le cou"
+  ],
+  "749": [
+   "le milieu / le centre"
+  ],
+  "750": [
+   "la violence / l’intensité"
+  ]
+ },
+ "sentences": {
+  "701": [
+   [
+    "Le temps est mauvais aujourd’hui.",
+    [
+     "le temps",
+     "mauvais",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Le mauvais comportement n’est pas accepté.",
+    [
+     "le comportement",
+     "mauvais",
+     "n’est pas accepté"
+    ]
+   ],
+   [
+    "C’est une mauvaise nouvelle.",
+    [
+     "ceci est",
+     "une nouvelle",
+     "mauvaise"
+    ]
+   ]
+  ],
+  "702": [
+   [
+    "L’homme est reposé après le travail.",
+    [
+     "l’homme",
+     "reposé",
+     "après",
+     "le travail"
+    ]
+   ],
+   [
+    "Je me sens bien aujourd’hui.",
+    [
+     "je me sens",
+     "à l’aise",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La femme se sent bien dans sa maison.",
+    [
+     "la femme",
+     "à l’aise",
+     "dans",
+     "sa maison"
+    ]
+   ]
+  ],
+  "703": [
+   [
+    "L’ouvrier est fatigué après la longue journée.",
+    [
+     "l’ouvrier",
+     "fatigué",
+     "après",
+     "la journée",
+     "longue"
+    ]
+   ],
+   [
+    "Je suis fatigué du voyage.",
+    [
+     "je suis",
+     "fatigué",
+     "du",
+     "voyage"
+    ]
+   ],
+   [
+    "Le garçon était fatigué et s’est endormi.",
+    [
+     "était",
+     "le garçon",
+     "fatigué",
+     "et s’est endormi"
+    ]
+   ]
+  ],
+  "704": [
+   [
+    "L’homme est pieux.",
+    [
+     "l’homme",
+     "pieux"
+    ]
+   ],
+   [
+    "L’eau est potable.",
+    [
+     "l’eau",
+     "bonne",
+     "à boire"
+    ]
+   ],
+   [
+    "L’homme était pieux dans toutes ses actions.",
+    [
+     "était",
+     "l’homme",
+     "pieux",
+     "dans",
+     "toutes",
+     "ses actions"
+    ]
+   ]
+  ],
+  "705": [
+   [
+    "Le travail est complet.",
+    [
+     "le travail",
+     "complet"
+    ]
+   ],
+   [
+    "Le nombre des élèves est complet.",
+    [
+     "le nombre",
+     "des élèves",
+     "complet"
+    ]
+   ],
+   [
+    "Les élèves sont venus au complet.",
+    [
+     "sont venus",
+     "les élèves",
+     "en nombre",
+     "complet"
+    ]
+   ]
+  ],
+  "706": [
+   [
+    "Le garçon est beau.",
+    [
+     "le garçon",
+     "beau"
+    ]
+   ],
+   [
+    "Le jeune homme est beau.",
+    [
+     "le jeune homme",
+     "beau"
+    ]
+   ],
+   [
+    "Le professeur est beau.",
+    [
+     "le professeur",
+     "beau"
+    ]
+   ]
+  ],
+  "707": [
+   [
+    "L’homme est franc dans ses paroles.",
+    [
+     "l’homme",
+     "franc",
+     "dans",
+     "ses paroles"
+    ]
+   ],
+   [
+    "La réponse est claire.",
+    [
+     "la réponse",
+     "claire"
+    ]
+   ],
+   [
+    "Il a été franc avec son ami.",
+    [
+     "il a été",
+     "franc",
+     "avec",
+     "son ami"
+    ]
+   ]
+  ],
+  "708": [
+   [
+    "L’éléphant est énorme.",
+    [
+     "l’éléphant",
+     "énorme"
+    ]
+   ],
+   [
+    "La montagne est immense.",
+    [
+     "la montagne",
+     "immense"
+    ]
+   ],
+   [
+    "Le bâtiment est immense.",
+    [
+     "le bâtiment",
+     "immense"
+    ]
+   ]
+  ],
+  "709": [
+   [
+    "Le médecin est habile.",
+    [
+     "le médecin",
+     "habile"
+    ]
+   ],
+   [
+    "L’ouvrier est compétent dans son travail.",
+    [
+     "l’ouvrier",
+     "compétent",
+     "dans",
+     "son travail"
+    ]
+   ],
+   [
+    "Le forgeron est habile dans son métier.",
+    [
+     "le forgeron",
+     "habile",
+     "dans",
+     "son métier"
+    ]
+   ]
+  ],
+  "710": [
+   [
+    "Le médecin a décrit la maladie.",
+    [
+     "a décrit",
+     "le médecin",
+     "la maladie"
+    ]
+   ],
+   [
+    "L’homme a décrit sa maison.",
+    [
+     "a décrit",
+     "l’homme",
+     "sa maison"
+    ]
+   ],
+   [
+    "Nous lui avons décrit le chemin.",
+    [
+     "nous avons décrit",
+     "à lui",
+     "le chemin"
+    ]
+   ]
+  ],
+  "711": [
+   [
+    "L’homme a fourni de grands efforts.",
+    [
+     "a fourni",
+     "l’homme",
+     "un effort",
+     "grand"
+    ]
+   ],
+   [
+    "Les ouvriers ont fourni leurs efforts.",
+    [
+     "ont fourni",
+     "les ouvriers",
+     "leurs efforts"
+    ]
+   ],
+   [
+    "Nous avons fourni tous nos efforts dans le travail.",
+    [
+     "nous avons fourni",
+     "tout",
+     "l’effort",
+     "dans",
+     "le travail"
+    ]
+   ]
+  ],
+  "712": [
+   [
+    "L’homme a rangé les livres sur l’étagère.",
+    [
+     "a rangé",
+     "l’homme",
+     "les livres",
+     "sur",
+     "l’étagère"
+    ]
+   ],
+   [
+    "La femme a rangé la chambre.",
+    [
+     "a rangé",
+     "la femme",
+     "la chambre"
+    ]
+   ],
+   [
+    "Nous avons rangé les affaires dans le sac.",
+    [
+     "nous avons rangé",
+     "les affaires",
+     "dans",
+     "le sac"
+    ]
+   ]
+  ],
+  "713": [
+   [
+    "L’homme a enlevé son manteau.",
+    [
+     "a enlevé",
+     "l’homme",
+     "son manteau"
+    ]
+   ],
+   [
+    "La femme a enlevé ses chaussures avant d’entrer.",
+    [
+     "a enlevé",
+     "la femme",
+     "ses chaussures",
+     "avant",
+     "d’entrer"
+    ]
+   ],
+   [
+    "Le garçon a enlevé sa chemise.",
+    [
+     "a enlevé",
+     "le garçon",
+     "sa chemise"
+    ]
+   ]
+  ],
+  "714": [
+   [
+    "L’homme a mis un nouveau manteau.",
+    [
+     "a mis",
+     "l’homme",
+     "un manteau",
+     "nouveau"
+    ]
+   ],
+   [
+    "La femme a porté une robe blanche.",
+    [
+     "a porté",
+     "la femme",
+     "une robe",
+     "blanche"
+    ]
+   ],
+   [
+    "Je porte mes lunettes pour lire.",
+    [
+     "je porte",
+     "mes lunettes",
+     "pour la lecture"
+    ]
+   ]
+  ],
+  "715": [
+   [
+    "L’homme a signé le contrat.",
+    [
+     "a signé",
+     "l’homme",
+     "le contrat"
+    ]
+   ],
+   [
+    "Le directeur a signé le document.",
+    [
+     "a signé",
+     "le directeur",
+     "le papier"
+    ]
+   ],
+   [
+    "Nous avons signé un accord.",
+    [
+     "nous avons signé",
+     "un",
+     "accord"
+    ]
+   ]
+  ],
+  "716": [
+   [
+    "L’homme a reporté la réunion.",
+    [
+     "a reporté",
+     "l’homme",
+     "la réunion"
+    ]
+   ],
+   [
+    "La femme a reporté son rendez-vous.",
+    [
+     "a reporté",
+     "la femme",
+     "son rendez-vous"
+    ]
+   ],
+   [
+    "Nous avons reporté le voyage à demain.",
+    [
+     "nous avons reporté",
+     "le voyage",
+     "à",
+     "demain"
+    ]
+   ]
+  ],
+  "717": [
+   [
+    "Les deux hommes se sont mis d’accord sur le prix.",
+    [
+     "se sont mis d’accord",
+     "les deux hommes",
+     "sur",
+     "le prix"
+    ]
+   ],
+   [
+    "La famille s’est mise d’accord sur le voyage.",
+    [
+     "s’est mise d’accord",
+     "la famille",
+     "sur",
+     "le voyage"
+    ]
+   ],
+   [
+    "Nous avons convenu d’un rendez-vous.",
+    [
+     "nous avons convenu",
+     "d’",
+     "un rendez-vous"
+    ]
+   ]
+  ],
+  "718": [
+   [
+    "L’homme s’est reposé après le travail.",
+    [
+     "s’est reposé",
+     "l’homme",
+     "après",
+     "le travail"
+    ]
+   ],
+   [
+    "La femme s’est reposée dans le jardin.",
+    [
+     "s’est reposée",
+     "la femme",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "Nous nous sommes reposés pendant les vacances.",
+    [
+     "nous nous sommes reposés",
+     "pendant",
+     "les vacances"
+    ]
+   ]
+  ],
+  "719": [
+   [
+    "Le garçon a fait attention au professeur.",
+    [
+     "a fait attention",
+     "le garçon",
+     "à",
+     "le professeur"
+    ]
+   ],
+   [
+    "La fille a remarqué le danger.",
+    [
+     "a remarqué",
+     "la fille",
+     "à",
+     "le danger"
+    ]
+   ],
+   [
+    "Nous avons prêté attention au bruit.",
+    [
+     "nous avons prêté attention",
+     "à",
+     "le bruit"
+    ]
+   ]
+  ],
+  "720": [
+   [
+    "L’homme s’est dirigé vers le marché.",
+    [
+     "s’est dirigé",
+     "l’homme",
+     "vers",
+     "le marché"
+    ]
+   ],
+   [
+    "La voiture s’est dirigée vers la ville.",
+    [
+     "s’est dirigée",
+     "la voiture",
+     "vers",
+     "la ville"
+    ]
+   ],
+   [
+    "Nous nous sommes dirigés vers la mer.",
+    [
+     "nous nous sommes dirigés",
+     "vers",
+     "la mer"
+    ]
+   ]
+  ],
+  "721": [
+   [
+    "L’homme a gagné de l’argent.",
+    [
+     "a gagné",
+     "l’homme",
+     "l’argent"
+    ]
+   ],
+   [
+    "La femme a acquis une nouvelle expérience.",
+    [
+     "a acquis",
+     "la femme",
+     "une expérience",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Nous avons acquis la renommée par le travail.",
+    [
+     "nous avons acquis",
+     "la renommée",
+     "par le travail"
+    ]
+   ]
+  ],
+  "722": [
+   [
+    "Le garçon a respecté son père.",
+    [
+     "a respecté",
+     "le garçon",
+     "son père"
+    ]
+   ],
+   [
+    "La femme a respecté son voisin.",
+    [
+     "a respecté",
+     "la femme",
+     "son voisin"
+    ]
+   ],
+   [
+    "Nous avons respecté le professeur.",
+    [
+     "nous avons respecté",
+     "le professeur"
+    ]
+   ]
+  ],
+  "723": [
+   [
+    "Le professeur a repris le cours.",
+    [
+     "a repris",
+     "le professeur",
+     "le cours"
+    ]
+   ],
+   [
+    "La femme a repris son travail.",
+    [
+     "a repris",
+     "la femme",
+     "son travail"
+    ]
+   ],
+   [
+    "Nous avons poursuivi le voyage.",
+    [
+     "nous avons repris",
+     "le voyage"
+    ]
+   ]
+  ],
+  "724": [
+   [
+    "Le courrier arrive le matin.",
+    [
+     "le courrier",
+     "arrive",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Nous avons envoyé la lettre par la poste.",
+    [
+     "nous avons envoyé",
+     "la lettre",
+     "par la poste"
+    ]
+   ],
+   [
+    "J’ai eu du courrier aujourd’hui.",
+    [
+     "il y avait",
+     "chez moi",
+     "du courrier",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "725": [
+   [
+    "Le Caire est la capitale de l’Égypte.",
+    [
+     "Le Caire",
+     "la capitale",
+     "de l’Égypte"
+    ]
+   ],
+   [
+    "Nous avons visité la capitale en été.",
+    [
+     "nous avons visité",
+     "la capitale",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "La capitale est grande et belle.",
+    [
+     "la capitale",
+     "grande",
+     "et belle"
+    ]
+   ]
+  ],
+  "726": [
+   [
+    "Le monde est grand et vaste.",
+    [
+     "le monde",
+     "grand",
+     "vaste"
+    ]
+   ],
+   [
+    "L’homme a voyagé autour du monde.",
+    [
+     "a voyagé",
+     "l’homme",
+     "autour de",
+     "le monde"
+    ]
+   ],
+   [
+    "Nous aimons la paix dans le monde.",
+    [
+     "nous aimons",
+     "la paix",
+     "dans",
+     "le monde"
+    ]
+   ]
+  ],
+  "727": [
+   [
+    "La Terre est une planète verte.",
+    [
+     "la Terre",
+     "une planète",
+     "verte"
+    ]
+   ],
+   [
+    "La planète tourne autour du soleil.",
+    [
+     "tourne",
+     "la planète",
+     "autour de",
+     "le soleil"
+    ]
+   ],
+   [
+    "Nous avons vu une planète dans le ciel.",
+    [
+     "nous avons vu",
+     "une planète",
+     "dans",
+     "le ciel"
+    ]
+   ]
+  ],
+  "728": [
+   [
+    "Le château fort est ancien et grand.",
+    [
+     "le château fort",
+     "ancien",
+     "grand"
+    ]
+   ],
+   [
+    "Nous avons visité le château fort dans la ville.",
+    [
+     "nous avons visité",
+     "le château fort",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "L’homme a construit un haut château fort.",
+    [
+     "a construit",
+     "l’homme",
+     "un château fort",
+     "haut"
+    ]
+   ]
+  ],
+  "729": [
+   [
+    "Le récipient est plein d’eau.",
+    [
+     "le récipient",
+     "plein",
+     "d’eau"
+    ]
+   ],
+   [
+    "L’homme a mis la nourriture dans un récipient.",
+    [
+     "a mis",
+     "l’homme",
+     "la nourriture",
+     "dans",
+     "un récipient"
+    ]
+   ],
+   [
+    "Ce récipient est vide.",
+    [
+     "ce",
+     "récipient",
+     "est vide"
+    ]
+   ]
+  ],
+  "730": [
+   [
+    "La cuillère est sur la table.",
+    [
+     "la cuillère",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "Nous avons mangé la soupe avec la cuillère.",
+    [
+     "nous avons mangé",
+     "la soupe",
+     "avec la cuillère"
+    ]
+   ],
+   [
+    "Nous avons acheté deux cuillères neuves.",
+    [
+     "nous avons acheté",
+     "deux cuillères",
+     "neuves"
+    ]
+   ]
+  ],
+  "731": [
+   [
+    "Le récipient est propre.",
+    [
+     "le récipient",
+     "est propre"
+    ]
+   ],
+   [
+    "L’homme a rempli le récipient d’eau.",
+    [
+     "a rempli",
+     "l’homme",
+     "le récipient",
+     "d’eau"
+    ]
+   ],
+   [
+    "La femme a acheté un nouveau récipient.",
+    [
+     "a acheté",
+     "la femme",
+     "un récipient",
+     "nouveau"
+    ]
+   ]
+  ],
+  "732": [
+   [
+    "Le paysan travaille dans le champ.",
+    [
+     "le paysan",
+     "travaille",
+     "dans",
+     "le champ"
+    ]
+   ],
+   [
+    "Le champ est vert au printemps.",
+    [
+     "le champ",
+     "vert",
+     "au",
+     "printemps"
+    ]
+   ],
+   [
+    "Nous avons semé du blé dans un vaste champ.",
+    [
+     "nous avons semé",
+     "le blé",
+     "dans",
+     "un champ",
+     "vaste"
+    ]
+   ]
+  ],
+  "733": [
+   [
+    "Le sultan était juste.",
+    [
+     "était",
+     "le sultan",
+     "juste"
+    ]
+   ],
+   [
+    "Le sultan a gouverné le pays.",
+    [
+     "a gouverné",
+     "le sultan",
+     "le pays"
+    ]
+   ],
+   [
+    "Le sultan a visité la ville.",
+    [
+     "a visité",
+     "le sultan",
+     "la ville"
+    ]
+   ]
+  ],
+  "734": [
+   [
+    "Le ministre est nouveau au gouvernement.",
+    [
+     "le ministre",
+     "nouveau",
+     "dans",
+     "le gouvernement"
+    ]
+   ],
+   [
+    "Le ministre a rencontré le président.",
+    [
+     "a rencontré",
+     "le ministre",
+     "le président"
+    ]
+   ],
+   [
+    "Le ministre a parlé de l’avenir.",
+    [
+     "a parlé",
+     "le ministre",
+     "de",
+     "l’avenir"
+    ]
+   ]
+  ],
+  "735": [
+   [
+    "Le juge est juste.",
+    [
+     "le juge",
+     "juste"
+    ]
+   ],
+   [
+    "Le juge examine l’affaire.",
+    [
+     "le juge",
+     "examine",
+     "dans",
+     "l’affaire"
+    ]
+   ],
+   [
+    "L’homme a posé une question au juge.",
+    [
+     "a posé",
+     "l’homme",
+     "au juge",
+     "une question"
+    ]
+   ]
+  ],
+  "736": [
+   [
+    "Le tribunal est près de la maison.",
+    [
+     "le tribunal",
+     "proche",
+     "de",
+     "la maison"
+    ]
+   ],
+   [
+    "L’homme est allé au tribunal.",
+    [
+     "est allé",
+     "l’homme",
+     "à",
+     "le tribunal"
+    ]
+   ],
+   [
+    "Le juge travaille au tribunal.",
+    [
+     "le juge",
+     "travaille",
+     "dans",
+     "le tribunal"
+    ]
+   ]
+  ],
+  "737": [
+   [
+    "La loi est importante dans la société.",
+    [
+     "la loi",
+     "importante",
+     "dans",
+     "la société"
+    ]
+   ],
+   [
+    "Les gens ont respecté la loi.",
+    [
+     "ont respecté",
+     "les gens",
+     "la loi"
+    ]
+   ],
+   [
+    "Le juge a rédigé une nouvelle loi.",
+    [
+     "a rédigé",
+     "le juge",
+     "une loi",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "738": [
+   [
+    "La peine est sévère pour le criminel.",
+    [
+     "la peine",
+     "sévère",
+     "pour le criminel"
+    ]
+   ],
+   [
+    "La punition a frappé le voleur.",
+    [
+     "a frappé",
+     "la punition",
+     "le voleur"
+    ]
+   ],
+   [
+    "La peine était légère.",
+    [
+     "était",
+     "la peine",
+     "légère"
+    ]
+   ]
+  ],
+  "739": [
+   [
+    "La prison est dans la vieille ville.",
+    [
+     "la prison",
+     "dans",
+     "la ville",
+     "ancienne"
+    ]
+   ],
+   [
+    "Ils ont mis le voleur en prison.",
+    [
+     "ils ont mis",
+     "le voleur",
+     "dans",
+     "la prison"
+    ]
+   ],
+   [
+    "L’homme est sorti de prison hier.",
+    [
+     "est sorti",
+     "l’homme",
+     "de",
+     "la prison",
+     "hier"
+    ]
+   ]
+  ],
+  "740": [
+   [
+    "La frontière entre les deux pays est claire.",
+    [
+     "la frontière",
+     "entre",
+     "les deux pays",
+     "claire"
+    ]
+   ],
+   [
+    "La frontière est loin du village.",
+    [
+     "la frontière",
+     "loin",
+     "de",
+     "le village"
+    ]
+   ],
+   [
+    "L’homme a traversé la frontière entre les deux pays.",
+    [
+     "a traversé",
+     "l’homme",
+     "la frontière",
+     "entre",
+     "les deux pays"
+    ]
+   ]
+  ],
+  "741": [
+   [
+    "L’histoire est une science importante.",
+    [
+     "l’histoire",
+     "une science",
+     "importante"
+    ]
+   ],
+   [
+    "Nous étudions l’histoire à l’école.",
+    [
+     "nous étudions",
+     "l’histoire",
+     "à",
+     "l’école"
+    ]
+   ],
+   [
+    "Quelle est la date d’aujourd’hui ?",
+    [
+     "quelle",
+     "est",
+     "la date",
+     "d’aujourd’hui"
+    ]
+   ]
+  ],
+  "742": [
+   [
+    "Un accident s’est produit au marché.",
+    [
+     "s’est produit",
+     "un accident",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "L’accident était grave.",
+    [
+     "l’accident",
+     "était",
+     "grave"
+    ]
+   ],
+   [
+    "Nous avons entendu parler d’un incident dans la rue.",
+    [
+     "nous avons entendu",
+     "un incident",
+     "dans",
+     "la rue"
+    ]
+   ]
+  ],
+  "743": [
+   [
+    "La cause de l’erreur est claire.",
+    [
+     "la cause",
+     "de l’erreur",
+     "claire"
+    ]
+   ],
+   [
+    "La raison était importante.",
+    [
+     "était",
+     "la raison",
+     "importante"
+    ]
+   ],
+   [
+    "L’homme était absent à cause de la pluie.",
+    [
+     "était absent",
+     "l’homme",
+     "à cause de",
+     "la pluie"
+    ]
+   ]
+  ],
+  "744": [
+   [
+    "Il y a une condition pour le voyage.",
+    [
+     "il y a",
+     "une condition",
+     "pour le voyage"
+    ]
+   ],
+   [
+    "L’homme a accepté la condition.",
+    [
+     "a accepté",
+     "l’homme",
+     "la condition"
+    ]
+   ],
+   [
+    "La condition est simple.",
+    [
+     "la condition",
+     "simple"
+    ]
+   ]
+  ],
+  "745": [
+   [
+    "La lecture a une grande utilité.",
+    [
+     "la lecture",
+     "une utilité",
+     "grande"
+    ]
+   ],
+   [
+    "L’utilité du sport est grande.",
+    [
+     "l’utilité",
+     "de",
+     "le sport",
+     "grande"
+    ]
+   ],
+   [
+    "Nous tirons profit de l’expérience.",
+    [
+     "nous tirons",
+     "un profit",
+     "de",
+     "l’expérience"
+    ]
+   ]
+  ],
+  "746": [
+   [
+    "Les dégâts causés par le feu sont grands.",
+    [
+     "le dommage",
+     "grand",
+     "par",
+     "le feu"
+    ]
+   ],
+   [
+    "L’accident a causé de grands dégâts.",
+    [
+     "a causé",
+     "l’accident",
+     "un dommage",
+     "grand"
+    ]
+   ],
+   [
+    "Le préjudice causé par le vol est évident.",
+    [
+     "le préjudice",
+     "par",
+     "le vol",
+     "évident"
+    ]
+   ]
+  ],
+  "747": [
+   [
+    "Le prix du livre est élevé.",
+    [
+     "le prix",
+     "du livre",
+     "élevé"
+    ]
+   ],
+   [
+    "Le vendeur a annoncé le prix.",
+    [
+     "le vendeur",
+     "a dit",
+     "le prix"
+    ]
+   ],
+   [
+    "Nous avons regardé le prix de la maison.",
+    [
+     "nous avons regardé",
+     "vers",
+     "le prix",
+     "de la maison"
+    ]
+   ]
+  ],
+  "748": [
+   [
+    "Le cou de l’homme est long.",
+    [
+     "le cou",
+     "de l’homme",
+     "long"
+    ]
+   ],
+   [
+    "L’homme a ressenti une douleur dans la nuque.",
+    [
+     "a ressenti",
+     "l’homme",
+     "une douleur",
+     "dans",
+     "sa nuque"
+    ]
+   ],
+   [
+    "L’homme a enroulé une écharpe autour de son cou.",
+    [
+     "a enroulé",
+     "l’homme",
+     "une écharpe",
+     "autour de",
+     "son cou"
+    ]
+   ]
+  ],
+  "749": [
+   [
+    "Au centre de la ville, il y a une grande horloge.",
+    [
+     "dans",
+     "le centre",
+     "de la ville",
+     "une horloge",
+     "grande"
+    ]
+   ],
+   [
+    "Nous nous sommes assis au milieu du jardin.",
+    [
+     "nous nous sommes assis",
+     "dans",
+     "le milieu",
+     "du jardin"
+    ]
+   ],
+   [
+    "Le milieu est le centre.",
+    [
+     "le milieu",
+     "est",
+     "le centre"
+    ]
+   ]
+  ],
+  "750": [
+   [
+    "La chaleur est forte en été.",
+    [
+     "l’intensité",
+     "de la chaleur",
+     "grande",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "Le directeur a parlé avec sévérité.",
+    [
+     "a parlé",
+     "le directeur",
+     "avec sévérité"
+    ]
+   ],
+   [
+    "Le vent était très fort.",
+    [
+     "était",
+     "le vent",
+     "avec une intensité",
+     "grande"
+    ]
+   ]
+  ]
+ }
+}
