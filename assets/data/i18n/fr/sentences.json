@@ -41387,5 +41387,1801 @@
 "dans",
 "le rapport"
 ]
+},
+{
+"word_id": 1301,
+"index": 0,
+"translation": "Ce petit appareil est mobile.",
+"analysis": [
+"mobile",
+"cet",
+"appareil",
+"petit"
+]
+},
+{
+"word_id": 1301,
+"index": 1,
+"translation": "Le chariot est mobile dans la rue.",
+"analysis": [
+"mobile",
+"le chariot",
+"dans",
+"la rue"
+]
+},
+{
+"word_id": 1301,
+"index": 2,
+"translation": "La nouvelle porte est très mobile.",
+"analysis": [
+"mobile",
+"très",
+"la porte",
+"nouvelle"
+]
+},
+{
+"word_id": 1302,
+"index": 0,
+"translation": "Le prix des marchandises est stable aujourd’hui.",
+"analysis": [
+"stable",
+"le prix",
+"des marchandises",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1302,
+"index": 1,
+"translation": "La valeur de la monnaie est stable sur le marché.",
+"analysis": [
+"stable",
+"la valeur",
+"de la monnaie",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1302,
+"index": 2,
+"translation": "L’avis de l’homme est ferme sur cette affaire.",
+"analysis": [
+"ferme",
+"l’avis",
+"de l’homme",
+"dans",
+"l’affaire"
+]
+},
+{
+"word_id": 1303,
+"index": 0,
+"translation": "L’argent de réserve est là pour les temps difficiles.",
+"analysis": [
+"de réserve",
+"l’argent",
+"pour les moments",
+"difficiles"
+]
+},
+{
+"word_id": 1303,
+"index": 1,
+"translation": "Un plan de secours existe pour tous les cas.",
+"analysis": [
+"de secours",
+"un plan",
+"pour tous",
+"les cas"
+]
+},
+{
+"word_id": 1303,
+"index": 2,
+"translation": "L’entrée de secours est celle du soir.",
+"analysis": [
+"de secours",
+"l’entrée",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1304,
+"index": 0,
+"translation": "L’eau est abondante dans le vieux puits.",
+"analysis": [
+"abondante",
+"l’eau",
+"dans",
+"le puits",
+"vieux"
+]
+},
+{
+"word_id": 1304,
+"index": 1,
+"translation": "Les fruits sont abondants cette saison.",
+"analysis": [
+"abondants",
+"les fruits",
+"dans",
+"cette",
+"saison"
+]
+},
+{
+"word_id": 1304,
+"index": 2,
+"translation": "Le revenu de la famille est abondant après le travail.",
+"analysis": [
+"abondant",
+"le revenu",
+"de la famille",
+"après",
+"le travail"
+]
+},
+{
+"word_id": 1305,
+"index": 0,
+"translation": "Ce métal est rare dans la terre.",
+"analysis": [
+"rare",
+"ce",
+"métal",
+"dans",
+"la terre"
+]
+},
+{
+"word_id": 1305,
+"index": 1,
+"translation": "Ses visites sont rares cette année.",
+"analysis": [
+"rares",
+"ses visites",
+"dans",
+"cette",
+"année"
+]
+},
+{
+"word_id": 1305,
+"index": 2,
+"translation": "Il est rare qu’il pleuve dans le désert.",
+"analysis": [
+"rare",
+"que",
+"il pleuve",
+"dans",
+"le désert"
+]
+},
+{
+"word_id": 1306,
+"index": 0,
+"translation": "Le travail est permanent dans la grande usine.",
+"analysis": [
+"permanent",
+"le travail",
+"dans",
+"l’usine",
+"grande"
+]
+},
+{
+"word_id": 1306,
+"index": 1,
+"translation": "La surveillance des ouvriers par le directeur est constante.",
+"analysis": [
+"constante",
+"la surveillance",
+"du directeur",
+"des ouvriers"
+]
+},
+{
+"word_id": 1306,
+"index": 2,
+"translation": "La présence de l’étudiant en classe est constante.",
+"analysis": [
+"constante",
+"la présence",
+"de l’étudiant",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1307,
+"index": 0,
+"translation": "Le plus souvent, le temps est beau au printemps.",
+"analysis": [
+"le plus souvent",
+"est",
+"le temps",
+"beau",
+"dans",
+"le printemps"
+]
+},
+{
+"word_id": 1307,
+"index": 1,
+"translation": "Le plus souvent, les ouvriers vont à l’usine le matin.",
+"analysis": [
+"le plus souvent",
+"vont",
+"les ouvriers",
+"à",
+"l’usine",
+"le matin"
+]
+},
+{
+"word_id": 1307,
+"index": 2,
+"translation": "Le plus souvent, je lis le journal après le petit-déjeuner.",
+"analysis": [
+"le plus souvent",
+"je lis",
+"le journal",
+"après",
+"le petit-déjeuner"
+]
+},
+{
+"word_id": 1308,
+"index": 0,
+"translation": "Enfin, le train est arrivé à la gare.",
+"analysis": [
+"enfin",
+"est arrivé",
+"le train",
+"à",
+"la gare"
+]
+},
+{
+"word_id": 1308,
+"index": 1,
+"translation": "Enfin, l’étudiant a compris la leçon difficile.",
+"analysis": [
+"enfin",
+"a compris",
+"l’étudiant",
+"la leçon",
+"difficile"
+]
+},
+{
+"word_id": 1308,
+"index": 2,
+"translation": "Enfin, nous avons terminé le travail au bureau.",
+"analysis": [
+"enfin",
+"nous avons terminé",
+"le travail",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1309,
+"index": 0,
+"translation": "Il y a environ cinquante étudiants en classe.",
+"analysis": [
+"environ",
+"cinquante",
+"étudiants",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1309,
+"index": 1,
+"translation": "Le chemin a pris environ une heure.",
+"analysis": [
+"environ",
+"une heure",
+"a pris",
+"le chemin"
+]
+},
+{
+"word_id": 1309,
+"index": 2,
+"translation": "Presque tous les ouvriers sont à la réunion.",
+"analysis": [
+"presque",
+"tous",
+"les ouvriers",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1310,
+"index": 0,
+"translation": "Aussitôt, le garçon est sorti de la maison.",
+"analysis": [
+"aussitôt",
+"est sorti",
+"le garçon",
+"de",
+"la maison"
+]
+},
+{
+"word_id": 1310,
+"index": 1,
+"translation": "Aussitôt, la femme a ouvert la porte à l’invité.",
+"analysis": [
+"aussitôt",
+"a ouvert",
+"la femme",
+"la porte",
+"à l’invité"
+]
+},
+{
+"word_id": 1310,
+"index": 2,
+"translation": "Aussitôt, l’expert a répondu à la question.",
+"analysis": [
+"aussitôt",
+"a répondu",
+"l’expert",
+"à",
+"la question"
+]
+},
+{
+"word_id": 1311,
+"index": 0,
+"translation": "Je ne connais absolument pas cet homme.",
+"analysis": [
+"absolument",
+"ne",
+"je connais",
+"cet",
+"homme"
+]
+},
+{
+"word_id": 1311,
+"index": 1,
+"translation": "La ville ne ressemble pas du tout au village.",
+"analysis": [
+"pas du tout",
+"ne",
+"ressemble",
+"la ville",
+"au village"
+]
+},
+{
+"word_id": 1311,
+"index": 2,
+"translation": "L’avis n’a pas du tout changé après la discussion.",
+"analysis": [
+"pas du tout",
+"n’",
+"a changé",
+"l’avis",
+"après",
+"la discussion"
+]
+},
+{
+"word_id": 1312,
+"index": 0,
+"translation": "Relativement parlant, la réponse est juste dans ce cas.",
+"analysis": [
+"relativement",
+"la réponse",
+"juste",
+"dans",
+"ce",
+"cas"
+]
+},
+{
+"word_id": 1312,
+"index": 1,
+"translation": "Le bonheur est relatif dans la vie de l’homme.",
+"analysis": [
+"relativement",
+"le bonheur",
+"dans",
+"la vie",
+"de l’être humain"
+]
+},
+{
+"word_id": 1312,
+"index": 2,
+"translation": "Le temps change relativement dans la région.",
+"analysis": [
+"relativement",
+"change",
+"le temps",
+"dans",
+"la région"
+]
+},
+{
+"word_id": 1313,
+"index": 0,
+"translation": "C’est pourquoi le train a eu du retard aujourd’hui.",
+"analysis": [
+"c’est pourquoi",
+"a eu du retard",
+"le train",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1313,
+"index": 1,
+"translation": "C’est pourquoi nous avons répété la leçon à la maison.",
+"analysis": [
+"c’est pourquoi",
+"nous avons répété",
+"la leçon",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 1313,
+"index": 2,
+"translation": "C’est pourquoi nous étudions la langue chaque jour.",
+"analysis": [
+"c’est pourquoi",
+"nous étudions",
+"la langue",
+"chaque",
+"jour"
+]
+},
+{
+"word_id": 1314,
+"index": 0,
+"translation": "Quand il a plu, nous avons pris le parapluie.",
+"analysis": [
+"quand",
+"a plu",
+"le ciel",
+"nous avons pris",
+"le parapluie"
+]
+},
+{
+"word_id": 1314,
+"index": 1,
+"translation": "Quand le soleil se couche, le pêcheur rentre.",
+"analysis": [
+"quand",
+"se couche",
+"le soleil",
+"rentre",
+"le pêcheur"
+]
+},
+{
+"word_id": 1314,
+"index": 2,
+"translation": "Quand le garçon a grandi, il a voyagé à l’étranger.",
+"analysis": [
+"quand",
+"a grandi",
+"le garçon",
+"il a voyagé",
+"vers",
+"l’étranger"
+]
+},
+{
+"word_id": 1315,
+"index": 0,
+"translation": "Sans eau, nous ne pouvons pas vivre dans le désert.",
+"analysis": [
+"sans",
+"eau",
+"ne",
+"nous pouvons",
+"la vie",
+"dans",
+"le désert"
+]
+},
+{
+"word_id": 1315,
+"index": 1,
+"translation": "Sans aide, l’ouvrier ne termine pas le travail.",
+"analysis": [
+"sans",
+"aide",
+"ne",
+"termine",
+"l’ouvrier",
+"le travail"
+]
+},
+{
+"word_id": 1315,
+"index": 2,
+"translation": "Sans réfléchir, l’étudiant a répondu à la question.",
+"analysis": [
+"sans",
+"réflexion",
+"a répondu",
+"l’étudiant",
+"à",
+"la question"
+]
+},
+{
+"word_id": 1316,
+"index": 0,
+"translation": "Le directeur a exprimé son avis pendant la réunion.",
+"analysis": [
+"a exprimé",
+"le directeur",
+"son avis",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1316,
+"index": 1,
+"translation": "L’invité a montré son admiration pour la maison.",
+"analysis": [
+"a montré",
+"l’invité",
+"son admiration",
+"pour la maison"
+]
+},
+{
+"word_id": 1316,
+"index": 2,
+"translation": "La femme a exprimé son désir de voyager.",
+"analysis": [
+"a exprimé",
+"la femme",
+"son désir",
+"de",
+"voyager"
+]
+},
+{
+"word_id": 1317,
+"index": 0,
+"translation": "Le juge a annulé l’ancienne décision.",
+"analysis": [
+"a annulé",
+"le juge",
+"la décision",
+"ancienne"
+]
+},
+{
+"word_id": 1317,
+"index": 1,
+"translation": "Le directeur a résilié le contrat de travail à l’usine.",
+"analysis": [
+"a résilié",
+"le directeur",
+"le contrat",
+"du travail",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1317,
+"index": 2,
+"translation": "Le gouvernement a abrogé l’ancienne loi.",
+"analysis": [
+"a abrogé",
+"le gouvernement",
+"la loi",
+"ancienne"
+]
+},
+{
+"word_id": 1318,
+"index": 0,
+"translation": "Le garçon a caché le secret à son père.",
+"analysis": [
+"a caché",
+"le garçon",
+"le secret",
+"à",
+"son père"
+]
+},
+{
+"word_id": 1318,
+"index": 1,
+"translation": "La femme a caché ses larmes devant les gens.",
+"analysis": [
+"a caché",
+"la femme",
+"ses larmes",
+"devant",
+"les gens"
+]
+},
+{
+"word_id": 1318,
+"index": 2,
+"translation": "Le soldat a caché son nom au directeur.",
+"analysis": [
+"a caché",
+"le soldat",
+"son nom",
+"à",
+"le directeur"
+]
+},
+{
+"word_id": 1319,
+"index": 0,
+"translation": "La radio a diffusé la nouvelle le matin.",
+"analysis": [
+"a diffusé",
+"la radio",
+"la nouvelle",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1319,
+"index": 1,
+"translation": "Le présentateur a diffusé le résultat du match le soir.",
+"analysis": [
+"a diffusé",
+"le présentateur",
+"le résultat",
+"du match",
+"le soir"
+]
+},
+{
+"word_id": 1319,
+"index": 2,
+"translation": "L’entreprise a diffusé une nouvelle publicité à la télévision.",
+"analysis": [
+"a diffusé",
+"l’entreprise",
+"une publicité",
+"nouvelle",
+"dans",
+"la télévision"
+]
+},
+{
+"word_id": 1320,
+"index": 0,
+"translation": "Le gouvernement a promulgué une nouvelle loi cette année.",
+"analysis": [
+"a promulgué",
+"le gouvernement",
+"une loi",
+"nouvelle",
+"dans",
+"l’année"
+]
+},
+{
+"word_id": 1320,
+"index": 1,
+"translation": "Le directeur a émis l’ordre de fermer l’usine.",
+"analysis": [
+"a émis",
+"le directeur",
+"un ordre",
+"de fermer",
+"l’usine"
+]
+},
+{
+"word_id": 1320,
+"index": 2,
+"translation": "Le journal a publié une édition spéciale pour la fête.",
+"analysis": [
+"a publié",
+"le journal",
+"une édition",
+"spéciale",
+"dans",
+"la fête"
+]
+},
+{
+"word_id": 1321,
+"index": 0,
+"translation": "L’homme a éclairé la pièce avec la lampe.",
+"analysis": [
+"a éclairé",
+"l’homme",
+"la pièce",
+"avec la lampe"
+]
+},
+{
+"word_id": 1321,
+"index": 1,
+"translation": "La lune a éclairé le ciel par la nuit claire.",
+"analysis": [
+"a éclairé",
+"la lune",
+"le ciel",
+"dans",
+"la nuit",
+"claire"
+]
+},
+{
+"word_id": 1321,
+"index": 2,
+"translation": "Le soleil a éclairé les champs tôt le matin.",
+"analysis": [
+"a éclairé",
+"le soleil",
+"les champs",
+"dans",
+"le matin",
+"tôt"
+]
+},
+{
+"word_id": 1322,
+"index": 0,
+"translation": "L’étudiant a rendu le livre à la bibliothèque.",
+"analysis": [
+"a rendu",
+"l’étudiant",
+"le livre",
+"à",
+"la bibliothèque"
+]
+},
+{
+"word_id": 1322,
+"index": 1,
+"translation": "La femme a rendu l’argent à son propriétaire.",
+"analysis": [
+"a rendu",
+"la femme",
+"l’argent",
+"à",
+"son propriétaire"
+]
+},
+{
+"word_id": 1322,
+"index": 2,
+"translation": "L’entraîneur a répété les exercices des joueurs au club.",
+"analysis": [
+"a répété",
+"l’entraîneur",
+"les exercices",
+"des joueurs",
+"dans",
+"le club"
+]
+},
+{
+"word_id": 1323,
+"index": 0,
+"translation": "L’invité s’est approché de la porte le soir.",
+"analysis": [
+"s’est approché",
+"l’invité",
+"de",
+"la porte",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1323,
+"index": 1,
+"translation": "Le bateau s’est approché du port le matin.",
+"analysis": [
+"s’est approché",
+"le bateau",
+"de",
+"le port",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1323,
+"index": 2,
+"translation": "L’hiver approchait, alors l’agriculteur s’est préparé aux semailles.",
+"analysis": [
+"est arrivé",
+"l’hiver",
+"alors s’est préparé",
+"l’agriculteur",
+"pour les semailles"
+]
+},
+{
+"word_id": 1324,
+"index": 0,
+"translation": "Le président a confirmé la nouvelle aux journalistes.",
+"analysis": [
+"a confirmé",
+"le président",
+"la nouvelle",
+"aux journalistes"
+]
+},
+{
+"word_id": 1324,
+"index": 1,
+"translation": "Le médecin a confirmé l’exactitude du rapport.",
+"analysis": [
+"a confirmé",
+"le médecin",
+"l’exactitude",
+"du rapport"
+]
+},
+{
+"word_id": 1324,
+"index": 2,
+"translation": "L’employé a confirmé sa présence à la réunion.",
+"analysis": [
+"a confirmé",
+"l’employé",
+"sa présence",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1325,
+"index": 0,
+"translation": "Le directeur a annulé la réunion au dernier moment.",
+"analysis": [
+"a annulé",
+"le directeur",
+"la réunion",
+"dans",
+"le dernier",
+"moment"
+]
+},
+{
+"word_id": 1325,
+"index": 1,
+"translation": "Le gouvernement a annulé la visite officielle.",
+"analysis": [
+"a annulé",
+"le gouvernement",
+"la visite",
+"officielle"
+]
+},
+{
+"word_id": 1325,
+"index": 2,
+"translation": "Le chef a annulé le voyage à cause de la pluie.",
+"analysis": [
+"a annulé",
+"le chef",
+"le voyage",
+"à cause de",
+"la pluie"
+]
+},
+{
+"word_id": 1326,
+"index": 0,
+"translation": "Le directeur a fondé une nouvelle entreprise en ville.",
+"analysis": [
+"a fondé",
+"le directeur",
+"une entreprise",
+"nouvelle",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1326,
+"index": 1,
+"translation": "Le gouvernement a fondé une école dans le village.",
+"analysis": [
+"a fondé",
+"le gouvernement",
+"une école",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 1326,
+"index": 2,
+"translation": "Le jeune homme a créé un site web sur Internet.",
+"analysis": [
+"a créé",
+"le jeune homme",
+"un site",
+"sur",
+"Internet"
+]
+},
+{
+"word_id": 1327,
+"index": 0,
+"translation": "Le garçon a offert une rose à sa mère.",
+"analysis": [
+"a offert",
+"le garçon",
+"une rose",
+"à sa mère"
+]
+},
+{
+"word_id": 1327,
+"index": 1,
+"translation": "La femme a offert un livre à son amie.",
+"analysis": [
+"a offert",
+"la femme",
+"un livre",
+"à son amie"
+]
+},
+{
+"word_id": 1327,
+"index": 2,
+"translation": "Le président a remis une médaille au héros.",
+"analysis": [
+"a remis",
+"le président",
+"une médaille",
+"au héros"
+]
+},
+{
+"word_id": 1328,
+"index": 0,
+"translation": "Le policier a arrêté la voiture à l’arrêt de bus.",
+"analysis": [
+"a arrêté",
+"le policier",
+"la voiture",
+"à",
+"l’arrêt",
+"des bus"
+]
+},
+{
+"word_id": 1328,
+"index": 1,
+"translation": "Le directeur a empêché les ouvriers de travailler.",
+"analysis": [
+"a arrêté",
+"le directeur",
+"les ouvriers",
+"de",
+"le travail"
+]
+},
+{
+"word_id": 1328,
+"index": 2,
+"translation": "Le gouvernement a stoppé le grand projet dans le pays.",
+"analysis": [
+"a stoppé",
+"le gouvernement",
+"le projet",
+"grand",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1329,
+"index": 0,
+"translation": "L’étudiant a suivi le conseil du professeur.",
+"analysis": [
+"a suivi",
+"l’étudiant",
+"le conseil",
+"du professeur"
+]
+},
+{
+"word_id": 1329,
+"index": 1,
+"translation": "Le conducteur a suivi le chemin le plus court.",
+"analysis": [
+"a suivi",
+"le conducteur",
+"le chemin",
+"court"
+]
+},
+{
+"word_id": 1329,
+"index": 2,
+"translation": "Nous avons suivi les ordres en cas de nécessité.",
+"analysis": [
+"nous avons suivi",
+"les ordres",
+"dans",
+"le moment",
+"du besoin"
+]
+},
+{
+"word_id": 1330,
+"index": 0,
+"translation": "Le juge a accusé le voleur de vol.",
+"analysis": [
+"a accusé",
+"le juge",
+"le voleur",
+"de vol"
+]
+},
+{
+"word_id": 1330,
+"index": 1,
+"translation": "Le directeur a accusé l’employé de paresse.",
+"analysis": [
+"a accusé",
+"le directeur",
+"l’employé",
+"de paresse"
+]
+},
+{
+"word_id": 1330,
+"index": 2,
+"translation": "La femme a accusé le voisin d’avoir cassé la porte.",
+"analysis": [
+"a accusé",
+"la femme",
+"le voisin",
+"de casser",
+"la porte"
+]
+},
+{
+"word_id": 1331,
+"index": 0,
+"translation": "L’étudiant s’est appliqué dans ses études.",
+"analysis": [
+"s’est appliqué",
+"l’étudiant",
+"dans",
+"ses études"
+]
+},
+{
+"word_id": 1331,
+"index": 1,
+"translation": "L’ouvrier s’est efforcé de terminer le travail.",
+"analysis": [
+"s’est efforcé",
+"l’ouvrier",
+"dans",
+"l’achèvement",
+"du travail"
+]
+},
+{
+"word_id": 1331,
+"index": 2,
+"translation": "L’entraîneur s’est donné de la peine pour entraîner les joueurs.",
+"analysis": [
+"s’est efforcé",
+"l’entraîneur",
+"dans",
+"l’entraînement",
+"des joueurs"
+]
+},
+{
+"word_id": 1332,
+"index": 0,
+"translation": "Le scientifique a inventé une nouvelle machine.",
+"analysis": [
+"a inventé",
+"le scientifique",
+"une machine",
+"nouvelle"
+]
+},
+{
+"word_id": 1332,
+"index": 1,
+"translation": "L’inventeur a inventé un petit téléphone.",
+"analysis": [
+"a inventé",
+"l’inventeur",
+"un téléphone",
+"petit"
+]
+},
+{
+"word_id": 1332,
+"index": 2,
+"translation": "Le technicien a imaginé un plan pour économiser l’eau.",
+"analysis": [
+"a inventé",
+"le technicien",
+"un plan",
+"pour l’économie",
+"de l’eau"
+]
+},
+{
+"word_id": 1333,
+"index": 0,
+"translation": "Les écrivains ont abrégé la longue histoire.",
+"analysis": [
+"a abrégé",
+"les écrivains",
+"l’histoire",
+"longue"
+]
+},
+{
+"word_id": 1333,
+"index": 1,
+"translation": "Le professeur a résumé brièvement la leçon en classe.",
+"analysis": [
+"a résumé",
+"le professeur",
+"la leçon",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1333,
+"index": 2,
+"translation": "Nous avons raccourci la distance par le chemin court.",
+"analysis": [
+"nous avons raccourci",
+"la distance",
+"dans",
+"le chemin",
+"court"
+]
+},
+{
+"word_id": 1334,
+"index": 0,
+"translation": "L’eau s’est mélangée à l’huile dans le récipient.",
+"analysis": [
+"s’est mélangée",
+"l’eau",
+"avec l’huile",
+"dans",
+"le récipient"
+]
+},
+{
+"word_id": 1334,
+"index": 1,
+"translation": "Les voix se sont mêlées dans le marché bondé.",
+"analysis": [
+"se sont mêlées",
+"les voix",
+"dans",
+"le marché",
+"bondé"
+]
+},
+{
+"word_id": 1334,
+"index": 2,
+"translation": "L’affaire a semé la confusion parmi les gens dans la rue.",
+"analysis": [
+"a embrouillé",
+"l’affaire",
+"sur",
+"les gens",
+"dans",
+"la rue"
+]
+},
+{
+"word_id": 1335,
+"index": 0,
+"translation": "L’homme a épargné l’argent pour le long voyage.",
+"analysis": [
+"a épargné",
+"l’homme",
+"l’argent",
+"pour le voyage",
+"lointain"
+]
+},
+{
+"word_id": 1335,
+"index": 1,
+"translation": "La famille a mis de côté de la nourriture pour l’hiver.",
+"analysis": [
+"a mis de côté",
+"la famille",
+"la nourriture",
+"pour l’hiver"
+]
+},
+{
+"word_id": 1335,
+"index": 2,
+"translation": "L’ouvrier a épargné chaque mois une partie du salaire.",
+"analysis": [
+"a épargné",
+"l’ouvrier",
+"une partie",
+"de",
+"le salaire",
+"chaque",
+"mois"
+]
+},
+{
+"word_id": 1336,
+"index": 0,
+"translation": "Le succès est lié au travail sérieux.",
+"analysis": [
+"est lié",
+"le succès",
+"au travail",
+"sérieux"
+]
+},
+{
+"word_id": 1336,
+"index": 1,
+"translation": "Le train a été relié à l’appareil à la gare.",
+"analysis": [
+"a été relié",
+"le train",
+"à l’appareil",
+"dans",
+"la gare"
+]
+},
+{
+"word_id": 1336,
+"index": 2,
+"translation": "Le garçon est lié à son ami depuis l’enfance.",
+"analysis": [
+"est lié",
+"le garçon",
+"à son ami",
+"depuis",
+"l’enfance"
+]
+},
+{
+"word_id": 1337,
+"index": 0,
+"translation": "Le voleur a commis une erreur pendant la nuit.",
+"analysis": [
+"a commis",
+"le voleur",
+"une erreur",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1337,
+"index": 1,
+"translation": "Le conducteur a commis un délit sur la route.",
+"analysis": [
+"a commis",
+"le conducteur",
+"un délit",
+"sur",
+"la route"
+]
+},
+{
+"word_id": 1337,
+"index": 2,
+"translation": "Le jeune homme a fait une erreur de calcul.",
+"analysis": [
+"a commis",
+"le jeune homme",
+"une erreur",
+"dans",
+"le calcul"
+]
+},
+{
+"word_id": 1338,
+"index": 0,
+"translation": "Le directeur a remplacé l’ancienne machine par une neuve.",
+"analysis": [
+"a remplacé",
+"le directeur",
+"la machine",
+"ancienne",
+"par une neuve"
+]
+},
+{
+"word_id": 1338,
+"index": 1,
+"translation": "Le joueur a remplacé la chaussure cassée.",
+"analysis": [
+"a remplacé",
+"le joueur",
+"la chaussure",
+"cassée"
+]
+},
+{
+"word_id": 1338,
+"index": 2,
+"translation": "Nous avons remplacé la pièce cassée au bureau.",
+"analysis": [
+"nous avons remplacé",
+"la pièce",
+"cassée",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1339,
+"index": 0,
+"translation": "Le directeur a exclu l’employé de la réunion.",
+"analysis": [
+"a exclu",
+"le directeur",
+"l’employé",
+"de",
+"la réunion"
+]
+},
+{
+"word_id": 1339,
+"index": 1,
+"translation": "Le gouvernement a exclu les enfants de la loi.",
+"analysis": [
+"a exclu",
+"le gouvernement",
+"les enfants",
+"de",
+"la loi"
+]
+},
+{
+"word_id": 1339,
+"index": 2,
+"translation": "Nous avons exclu le dernier jour des vacances.",
+"analysis": [
+"nous avons exclu",
+"le jour",
+"dernier",
+"de",
+"les vacances"
+]
+},
+{
+"word_id": 1340,
+"index": 0,
+"translation": "Le soldat s’est rendu à l’ennemi pendant la bataille.",
+"analysis": [
+"s’est rendu",
+"le soldat",
+"à l’ennemi",
+"dans",
+"la bataille"
+]
+},
+{
+"word_id": 1340,
+"index": 1,
+"translation": "Le voleur s’est finalement rendu à la police.",
+"analysis": [
+"s’est rendu",
+"le voleur",
+"à la police",
+"dans",
+"la fin"
+]
+},
+{
+"word_id": 1340,
+"index": 2,
+"translation": "L’homme s’est résigné à son destin après la défaite.",
+"analysis": [
+"s’est résigné",
+"l’homme",
+"au destin",
+"après",
+"la défaite"
+]
+},
+{
+"word_id": 1341,
+"index": 0,
+"translation": "L’étudiant s’est préparé à l’examen final.",
+"analysis": [
+"s’est préparé",
+"l’étudiant",
+"à l’examen",
+"final"
+]
+},
+{
+"word_id": 1341,
+"index": 1,
+"translation": "L’armée s’est préparée à la prochaine bataille.",
+"analysis": [
+"s’est préparée",
+"l’armée",
+"à la bataille",
+"prochaine"
+]
+},
+{
+"word_id": 1341,
+"index": 2,
+"translation": "La famille s’est préparée au voyage pendant les vacances.",
+"analysis": [
+"s’est préparée",
+"la famille",
+"au voyage",
+"dans",
+"les vacances"
+]
+},
+{
+"word_id": 1342,
+"index": 0,
+"translation": "Le gouvernement a importé le blé de l’étranger.",
+"analysis": [
+"a importé",
+"le gouvernement",
+"le blé",
+"de",
+"l’étranger"
+]
+},
+{
+"word_id": 1342,
+"index": 1,
+"translation": "Le commerçant a importé les marchandises de Chine.",
+"analysis": [
+"a importé",
+"le commerçant",
+"les marchandises",
+"de",
+"la Chine"
+]
+},
+{
+"word_id": 1342,
+"index": 2,
+"translation": "L’entreprise a importé des machines modernes pour l’usine.",
+"analysis": [
+"a importé",
+"l’entreprise",
+"des machines",
+"modernes",
+"pour l’usine"
+]
+},
+{
+"word_id": 1343,
+"index": 0,
+"translation": "L’homme a emprunté de l’argent à la banque.",
+"analysis": [
+"a emprunté",
+"l’homme",
+"de l’argent",
+"à",
+"la banque"
+]
+},
+{
+"word_id": 1343,
+"index": 1,
+"translation": "La famille a emprunté un livre à la bibliothèque.",
+"analysis": [
+"a emprunté",
+"la famille",
+"un livre",
+"à",
+"la bibliothèque"
+]
+},
+{
+"word_id": 1343,
+"index": 2,
+"translation": "Le commerçant a emprunté une somme pour agrandir son commerce.",
+"analysis": [
+"a emprunté",
+"le commerçant",
+"une somme",
+"pour l’agrandissement",
+"de l’affaire"
+]
+},
+{
+"word_id": 1344,
+"index": 0,
+"translation": "Le garçon s’est tourné vers un bruit dans la rue.",
+"analysis": [
+"s’est tourné",
+"le garçon",
+"vers",
+"un bruit",
+"dans",
+"la rue"
+]
+},
+{
+"word_id": 1344,
+"index": 1,
+"translation": "Le professeur s’est tourné vers l’étudiant en classe.",
+"analysis": [
+"s’est tourné",
+"le professeur",
+"vers",
+"l’étudiant",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1344,
+"index": 2,
+"translation": "Le conducteur s’est tourné vers la carte dans la voiture.",
+"analysis": [
+"s’est tourné",
+"le conducteur",
+"vers",
+"la carte",
+"dans",
+"la voiture"
+]
+},
+{
+"word_id": 1345,
+"index": 0,
+"translation": "Le directeur a loué l’ouvrier assidu.",
+"analysis": [
+"a loué",
+"le directeur",
+"l’ouvrier",
+"assidu"
+]
+},
+{
+"word_id": 1345,
+"index": 1,
+"translation": "Le professeur a félicité l’étudiant pour sa réponse.",
+"analysis": [
+"a loué",
+"le professeur",
+"la réponse",
+"de l’étudiant"
+]
+},
+{
+"word_id": 1345,
+"index": 2,
+"translation": "Le journal a fait l’éloge du nouveau livre.",
+"analysis": [
+"a loué",
+"le journal",
+"le livre",
+"nouveau"
+]
+},
+{
+"word_id": 1346,
+"index": 0,
+"translation": "Le soldat s’est retiré de la bataille pendant la nuit.",
+"analysis": [
+"s’est retiré",
+"le soldat",
+"de",
+"la bataille",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1346,
+"index": 1,
+"translation": "L’ambulance s’est retirée du lieu.",
+"analysis": [
+"s’est retirée",
+"la voiture",
+"de l’ambulance",
+"de",
+"le lieu"
+]
+},
+{
+"word_id": 1346,
+"index": 2,
+"translation": "Le candidat s’est retiré des élections.",
+"analysis": [
+"s’est retiré",
+"le candidat",
+"de",
+"les élections"
+]
+},
+{
+"word_id": 1347,
+"index": 0,
+"translation": "Le chemin a tourné vers la montagne à la fin.",
+"analysis": [
+"a tourné",
+"le chemin",
+"vers",
+"la montagne",
+"dans",
+"la fin"
+]
+},
+{
+"word_id": 1347,
+"index": 1,
+"translation": "L’homme a tourné dans la ruelle étroite.",
+"analysis": [
+"a tourné",
+"l’homme",
+"dans",
+"la ruelle",
+"étroite"
+]
+},
+{
+"word_id": 1347,
+"index": 2,
+"translation": "Le bateau a viré vers l’est.",
+"analysis": [
+"a viré",
+"le bateau",
+"vers",
+"l’est"
+]
+},
+{
+"word_id": 1348,
+"index": 0,
+"translation": "L’image de la montagne s’est reflétée dans l’eau.",
+"analysis": [
+"s’est reflétée",
+"l’image",
+"de la montagne",
+"dans",
+"l’eau"
+]
+},
+{
+"word_id": 1348,
+"index": 1,
+"translation": "La lumière s’est reflétée sur le verre.",
+"analysis": [
+"s’est reflétée",
+"la lumière",
+"sur",
+"le verre"
+]
+},
+{
+"word_id": 1348,
+"index": 2,
+"translation": "La nouvelle s’est répercutée le matin dans le journal.",
+"analysis": [
+"s’est reflétée",
+"la nouvelle",
+"dans",
+"le journal",
+"le matin"
+]
+},
+{
+"word_id": 1349,
+"index": 0,
+"translation": "Le train s’est détaché du quai à l’heure.",
+"analysis": [
+"s’est détaché",
+"le train",
+"de",
+"la gare",
+"à",
+"l’heure"
+]
+},
+{
+"word_id": 1349,
+"index": 1,
+"translation": "Le garçon s’est séparé de son ami au marché.",
+"analysis": [
+"s’est séparé",
+"le garçon",
+"de",
+"son ami",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1349,
+"index": 2,
+"translation": "Le parti s’est séparé du gouvernement l’année dernière.",
+"analysis": [
+"s’est séparé",
+"le parti",
+"de",
+"le gouvernement",
+"dans",
+"l’année",
+"dernière"
+]
+},
+{
+"word_id": 1350,
+"index": 0,
+"translation": "Le lieu a tremblé sous la force du séisme.",
+"analysis": [
+"a tremblé",
+"le lieu",
+"de",
+"la force",
+"du séisme"
+]
+},
+{
+"word_id": 1350,
+"index": 1,
+"translation": "Le pont a vibré au passage du train.",
+"analysis": [
+"a vibré",
+"le pont",
+"lors de",
+"le passage",
+"du train"
+]
+},
+{
+"word_id": 1350,
+"index": 2,
+"translation": "Le téléphone a soudain vibré dans la poche de l’homme.",
+"analysis": [
+"a vibré",
+"le téléphone",
+"dans",
+"la poche",
+"de l’homme",
+"soudain"
+]
 }
 ]

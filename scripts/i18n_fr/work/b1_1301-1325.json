@@ -1,0 +1,893 @@
+{
+ "words": {
+  "1301": [
+   "mobile"
+  ],
+  "1302": [
+   "stable / constant"
+  ],
+  "1303": [
+   "de réserve / de secours"
+  ],
+  "1304": [
+   "abondant"
+  ],
+  "1305": [
+   "rare"
+  ],
+  "1306": [
+   "permanent / constant"
+  ],
+  "1307": [
+   "le plus souvent"
+  ],
+  "1308": [
+   "enfin / finalement"
+  ],
+  "1309": [
+   "environ / à peu près"
+  ],
+  "1310": [
+   "aussitôt / immédiatement"
+  ],
+  "1311": [
+   "absolument / pas du tout"
+  ],
+  "1312": [
+   "relativement"
+  ],
+  "1313": [
+   "c’est pourquoi"
+  ],
+  "1314": [
+   "quand / lorsque"
+  ],
+  "1315": [
+   "sans"
+  ],
+  "1316": [
+   "manifester / exprimer",
+   "la manifestation / l’expression"
+  ],
+  "1317": [
+   "annuler / abroger",
+   "l’annulation / l’abrogation"
+  ],
+  "1318": [
+   "cacher",
+   "le fait de cacher"
+  ],
+  "1319": [
+   "diffuser",
+   "la diffusion"
+  ],
+  "1320": [
+   "publier / émettre",
+   "la publication / l’émission"
+  ],
+  "1321": [
+   "éclairer",
+   "l’éclairage"
+  ],
+  "1322": [
+   "rendre / ramener",
+   "la restitution / la répétition"
+  ],
+  "1323": [
+   "s’approcher",
+   "le fait de s’approcher"
+  ],
+  "1324": [
+   "confirmer",
+   "la confirmation"
+  ],
+  "1325": [
+   "annuler",
+   "l’annulation"
+  ]
+ },
+ "sentences": {
+  "1301": [
+   [
+    "Ce petit appareil est mobile.",
+    [
+     "mobile",
+     "cet",
+     "appareil",
+     "petit"
+    ]
+   ],
+   [
+    "Le chariot est mobile dans la rue.",
+    [
+     "mobile",
+     "le chariot",
+     "dans",
+     "la rue"
+    ]
+   ],
+   [
+    "La nouvelle porte est très mobile.",
+    [
+     "mobile",
+     "très",
+     "la porte",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "1302": [
+   [
+    "Le prix des marchandises est stable aujourd’hui.",
+    [
+     "stable",
+     "le prix",
+     "des marchandises",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La valeur de la monnaie est stable sur le marché.",
+    [
+     "stable",
+     "la valeur",
+     "de la monnaie",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "L’avis de l’homme est ferme sur cette affaire.",
+    [
+     "ferme",
+     "l’avis",
+     "de l’homme",
+     "dans",
+     "l’affaire"
+    ]
+   ]
+  ],
+  "1303": [
+   [
+    "L’argent de réserve est là pour les temps difficiles.",
+    [
+     "de réserve",
+     "l’argent",
+     "pour les moments",
+     "difficiles"
+    ]
+   ],
+   [
+    "Un plan de secours existe pour tous les cas.",
+    [
+     "de secours",
+     "un plan",
+     "pour tous",
+     "les cas"
+    ]
+   ],
+   [
+    "L’entrée de secours est celle du soir.",
+    [
+     "de secours",
+     "l’entrée",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1304": [
+   [
+    "L’eau est abondante dans le vieux puits.",
+    [
+     "abondante",
+     "l’eau",
+     "dans",
+     "le puits",
+     "vieux"
+    ]
+   ],
+   [
+    "Les fruits sont abondants cette saison.",
+    [
+     "abondants",
+     "les fruits",
+     "dans",
+     "cette",
+     "saison"
+    ]
+   ],
+   [
+    "Le revenu de la famille est abondant après le travail.",
+    [
+     "abondant",
+     "le revenu",
+     "de la famille",
+     "après",
+     "le travail"
+    ]
+   ]
+  ],
+  "1305": [
+   [
+    "Ce métal est rare dans la terre.",
+    [
+     "rare",
+     "ce",
+     "métal",
+     "dans",
+     "la terre"
+    ]
+   ],
+   [
+    "Ses visites sont rares cette année.",
+    [
+     "rares",
+     "ses visites",
+     "dans",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Il est rare qu’il pleuve dans le désert.",
+    [
+     "rare",
+     "que",
+     "il pleuve",
+     "dans",
+     "le désert"
+    ]
+   ]
+  ],
+  "1306": [
+   [
+    "Le travail est permanent dans la grande usine.",
+    [
+     "permanent",
+     "le travail",
+     "dans",
+     "l’usine",
+     "grande"
+    ]
+   ],
+   [
+    "La surveillance des ouvriers par le directeur est constante.",
+    [
+     "constante",
+     "la surveillance",
+     "du directeur",
+     "des ouvriers"
+    ]
+   ],
+   [
+    "La présence de l’étudiant en classe est constante.",
+    [
+     "constante",
+     "la présence",
+     "de l’étudiant",
+     "dans",
+     "la classe"
+    ]
+   ]
+  ],
+  "1307": [
+   [
+    "Le plus souvent, le temps est beau au printemps.",
+    [
+     "le plus souvent",
+     "est",
+     "le temps",
+     "beau",
+     "dans",
+     "le printemps"
+    ]
+   ],
+   [
+    "Le plus souvent, les ouvriers vont à l’usine le matin.",
+    [
+     "le plus souvent",
+     "vont",
+     "les ouvriers",
+     "à",
+     "l’usine",
+     "le matin"
+    ]
+   ],
+   [
+    "Le plus souvent, je lis le journal après le petit-déjeuner.",
+    [
+     "le plus souvent",
+     "je lis",
+     "le journal",
+     "après",
+     "le petit-déjeuner"
+    ]
+   ]
+  ],
+  "1308": [
+   [
+    "Enfin, le train est arrivé à la gare.",
+    [
+     "enfin",
+     "est arrivé",
+     "le train",
+     "à",
+     "la gare"
+    ]
+   ],
+   [
+    "Enfin, l’étudiant a compris la leçon difficile.",
+    [
+     "enfin",
+     "a compris",
+     "l’étudiant",
+     "la leçon",
+     "difficile"
+    ]
+   ],
+   [
+    "Enfin, nous avons terminé le travail au bureau.",
+    [
+     "enfin",
+     "nous avons terminé",
+     "le travail",
+     "dans",
+     "le bureau"
+    ]
+   ]
+  ],
+  "1309": [
+   [
+    "Il y a environ cinquante étudiants en classe.",
+    [
+     "environ",
+     "cinquante",
+     "étudiants",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Le chemin a pris environ une heure.",
+    [
+     "environ",
+     "une heure",
+     "a pris",
+     "le chemin"
+    ]
+   ],
+   [
+    "Presque tous les ouvriers sont à la réunion.",
+    [
+     "presque",
+     "tous",
+     "les ouvriers",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1310": [
+   [
+    "Aussitôt, le garçon est sorti de la maison.",
+    [
+     "aussitôt",
+     "est sorti",
+     "le garçon",
+     "de",
+     "la maison"
+    ]
+   ],
+   [
+    "Aussitôt, la femme a ouvert la porte à l’invité.",
+    [
+     "aussitôt",
+     "a ouvert",
+     "la femme",
+     "la porte",
+     "à l’invité"
+    ]
+   ],
+   [
+    "Aussitôt, l’expert a répondu à la question.",
+    [
+     "aussitôt",
+     "a répondu",
+     "l’expert",
+     "à",
+     "la question"
+    ]
+   ]
+  ],
+  "1311": [
+   [
+    "Je ne connais absolument pas cet homme.",
+    [
+     "absolument",
+     "ne",
+     "je connais",
+     "cet",
+     "homme"
+    ]
+   ],
+   [
+    "La ville ne ressemble pas du tout au village.",
+    [
+     "pas du tout",
+     "ne",
+     "ressemble",
+     "la ville",
+     "au village"
+    ]
+   ],
+   [
+    "L’avis n’a pas du tout changé après la discussion.",
+    [
+     "pas du tout",
+     "n’",
+     "a changé",
+     "l’avis",
+     "après",
+     "la discussion"
+    ]
+   ]
+  ],
+  "1312": [
+   [
+    "Relativement parlant, la réponse est juste dans ce cas.",
+    [
+     "relativement",
+     "la réponse",
+     "juste",
+     "dans",
+     "ce",
+     "cas"
+    ]
+   ],
+   [
+    "Le bonheur est relatif dans la vie de l’homme.",
+    [
+     "relativement",
+     "le bonheur",
+     "dans",
+     "la vie",
+     "de l’être humain"
+    ]
+   ],
+   [
+    "Le temps change relativement dans la région.",
+    [
+     "relativement",
+     "change",
+     "le temps",
+     "dans",
+     "la région"
+    ]
+   ]
+  ],
+  "1313": [
+   [
+    "C’est pourquoi le train a eu du retard aujourd’hui.",
+    [
+     "c’est pourquoi",
+     "a eu du retard",
+     "le train",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "C’est pourquoi nous avons répété la leçon à la maison.",
+    [
+     "c’est pourquoi",
+     "nous avons répété",
+     "la leçon",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "C’est pourquoi nous étudions la langue chaque jour.",
+    [
+     "c’est pourquoi",
+     "nous étudions",
+     "la langue",
+     "chaque",
+     "jour"
+    ]
+   ]
+  ],
+  "1314": [
+   [
+    "Quand il a plu, nous avons pris le parapluie.",
+    [
+     "quand",
+     "a plu",
+     "le ciel",
+     "nous avons pris",
+     "le parapluie"
+    ]
+   ],
+   [
+    "Quand le soleil se couche, le pêcheur rentre.",
+    [
+     "quand",
+     "se couche",
+     "le soleil",
+     "rentre",
+     "le pêcheur"
+    ]
+   ],
+   [
+    "Quand le garçon a grandi, il a voyagé à l’étranger.",
+    [
+     "quand",
+     "a grandi",
+     "le garçon",
+     "il a voyagé",
+     "vers",
+     "l’étranger"
+    ]
+   ]
+  ],
+  "1315": [
+   [
+    "Sans eau, nous ne pouvons pas vivre dans le désert.",
+    [
+     "sans",
+     "eau",
+     "ne",
+     "nous pouvons",
+     "la vie",
+     "dans",
+     "le désert"
+    ]
+   ],
+   [
+    "Sans aide, l’ouvrier ne termine pas le travail.",
+    [
+     "sans",
+     "aide",
+     "ne",
+     "termine",
+     "l’ouvrier",
+     "le travail"
+    ]
+   ],
+   [
+    "Sans réfléchir, l’étudiant a répondu à la question.",
+    [
+     "sans",
+     "réflexion",
+     "a répondu",
+     "l’étudiant",
+     "à",
+     "la question"
+    ]
+   ]
+  ],
+  "1316": [
+   [
+    "Le directeur a exprimé son avis pendant la réunion.",
+    [
+     "a exprimé",
+     "le directeur",
+     "son avis",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "L’invité a montré son admiration pour la maison.",
+    [
+     "a montré",
+     "l’invité",
+     "son admiration",
+     "pour la maison"
+    ]
+   ],
+   [
+    "La femme a exprimé son désir de voyager.",
+    [
+     "a exprimé",
+     "la femme",
+     "son désir",
+     "de",
+     "voyager"
+    ]
+   ]
+  ],
+  "1317": [
+   [
+    "Le juge a annulé l’ancienne décision.",
+    [
+     "a annulé",
+     "le juge",
+     "la décision",
+     "ancienne"
+    ]
+   ],
+   [
+    "Le directeur a résilié le contrat de travail à l’usine.",
+    [
+     "a résilié",
+     "le directeur",
+     "le contrat",
+     "du travail",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Le gouvernement a abrogé l’ancienne loi.",
+    [
+     "a abrogé",
+     "le gouvernement",
+     "la loi",
+     "ancienne"
+    ]
+   ]
+  ],
+  "1318": [
+   [
+    "Le garçon a caché le secret à son père.",
+    [
+     "a caché",
+     "le garçon",
+     "le secret",
+     "à",
+     "son père"
+    ]
+   ],
+   [
+    "La femme a caché ses larmes devant les gens.",
+    [
+     "a caché",
+     "la femme",
+     "ses larmes",
+     "devant",
+     "les gens"
+    ]
+   ],
+   [
+    "Le soldat a caché son nom au directeur.",
+    [
+     "a caché",
+     "le soldat",
+     "son nom",
+     "à",
+     "le directeur"
+    ]
+   ]
+  ],
+  "1319": [
+   [
+    "La radio a diffusé la nouvelle le matin.",
+    [
+     "a diffusé",
+     "la radio",
+     "la nouvelle",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "Le présentateur a diffusé le résultat du match le soir.",
+    [
+     "a diffusé",
+     "le présentateur",
+     "le résultat",
+     "du match",
+     "le soir"
+    ]
+   ],
+   [
+    "L’entreprise a diffusé une nouvelle publicité à la télévision.",
+    [
+     "a diffusé",
+     "l’entreprise",
+     "une publicité",
+     "nouvelle",
+     "dans",
+     "la télévision"
+    ]
+   ]
+  ],
+  "1320": [
+   [
+    "Le gouvernement a promulgué une nouvelle loi cette année.",
+    [
+     "a promulgué",
+     "le gouvernement",
+     "une loi",
+     "nouvelle",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "Le directeur a émis l’ordre de fermer l’usine.",
+    [
+     "a émis",
+     "le directeur",
+     "un ordre",
+     "de fermer",
+     "l’usine"
+    ]
+   ],
+   [
+    "Le journal a publié une édition spéciale pour la fête.",
+    [
+     "a publié",
+     "le journal",
+     "une édition",
+     "spéciale",
+     "dans",
+     "la fête"
+    ]
+   ]
+  ],
+  "1321": [
+   [
+    "L’homme a éclairé la pièce avec la lampe.",
+    [
+     "a éclairé",
+     "l’homme",
+     "la pièce",
+     "avec la lampe"
+    ]
+   ],
+   [
+    "La lune a éclairé le ciel par la nuit claire.",
+    [
+     "a éclairé",
+     "la lune",
+     "le ciel",
+     "dans",
+     "la nuit",
+     "claire"
+    ]
+   ],
+   [
+    "Le soleil a éclairé les champs tôt le matin.",
+    [
+     "a éclairé",
+     "le soleil",
+     "les champs",
+     "dans",
+     "le matin",
+     "tôt"
+    ]
+   ]
+  ],
+  "1322": [
+   [
+    "L’étudiant a rendu le livre à la bibliothèque.",
+    [
+     "a rendu",
+     "l’étudiant",
+     "le livre",
+     "à",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "La femme a rendu l’argent à son propriétaire.",
+    [
+     "a rendu",
+     "la femme",
+     "l’argent",
+     "à",
+     "son propriétaire"
+    ]
+   ],
+   [
+    "L’entraîneur a répété les exercices des joueurs au club.",
+    [
+     "a répété",
+     "l’entraîneur",
+     "les exercices",
+     "des joueurs",
+     "dans",
+     "le club"
+    ]
+   ]
+  ],
+  "1323": [
+   [
+    "L’invité s’est approché de la porte le soir.",
+    [
+     "s’est approché",
+     "l’invité",
+     "de",
+     "la porte",
+     "dans",
+     "le soir"
+    ]
+   ],
+   [
+    "Le bateau s’est approché du port le matin.",
+    [
+     "s’est approché",
+     "le bateau",
+     "de",
+     "le port",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "L’hiver approchait, alors l’agriculteur s’est préparé aux semailles.",
+    [
+     "est arrivé",
+     "l’hiver",
+     "alors s’est préparé",
+     "l’agriculteur",
+     "pour les semailles"
+    ]
+   ]
+  ],
+  "1324": [
+   [
+    "Le président a confirmé la nouvelle aux journalistes.",
+    [
+     "a confirmé",
+     "le président",
+     "la nouvelle",
+     "aux journalistes"
+    ]
+   ],
+   [
+    "Le médecin a confirmé l’exactitude du rapport.",
+    [
+     "a confirmé",
+     "le médecin",
+     "l’exactitude",
+     "du rapport"
+    ]
+   ],
+   [
+    "L’employé a confirmé sa présence à la réunion.",
+    [
+     "a confirmé",
+     "l’employé",
+     "sa présence",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1325": [
+   [
+    "Le directeur a annulé la réunion au dernier moment.",
+    [
+     "a annulé",
+     "le directeur",
+     "la réunion",
+     "dans",
+     "le dernier",
+     "moment"
+    ]
+   ],
+   [
+    "Le gouvernement a annulé la visite officielle.",
+    [
+     "a annulé",
+     "le gouvernement",
+     "la visite",
+     "officielle"
+    ]
+   ],
+   [
+    "Le chef a annulé le voyage à cause de la pluie.",
+    [
+     "a annulé",
+     "le chef",
+     "le voyage",
+     "à cause de",
+     "la pluie"
+    ]
+   ]
+  ]
+ }
+}

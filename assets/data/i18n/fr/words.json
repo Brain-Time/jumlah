@@ -5602,5 +5602,240 @@
 {
 "id": 1300,
 "translation": "éminent / remarquable"
+},
+{
+"id": 1301,
+"translation": "mobile"
+},
+{
+"id": 1302,
+"translation": "stable / constant"
+},
+{
+"id": 1303,
+"translation": "de réserve / de secours"
+},
+{
+"id": 1304,
+"translation": "abondant"
+},
+{
+"id": 1305,
+"translation": "rare"
+},
+{
+"id": 1306,
+"translation": "permanent / constant"
+},
+{
+"id": 1307,
+"translation": "le plus souvent"
+},
+{
+"id": 1308,
+"translation": "enfin / finalement"
+},
+{
+"id": 1309,
+"translation": "environ / à peu près"
+},
+{
+"id": 1310,
+"translation": "aussitôt / immédiatement"
+},
+{
+"id": 1311,
+"translation": "absolument / pas du tout"
+},
+{
+"id": 1312,
+"translation": "relativement"
+},
+{
+"id": 1313,
+"translation": "c’est pourquoi"
+},
+{
+"id": 1314,
+"translation": "quand / lorsque"
+},
+{
+"id": 1315,
+"translation": "sans"
+},
+{
+"id": 1316,
+"translation": "manifester / exprimer",
+"masdar_translation": "la manifestation / l’expression"
+},
+{
+"id": 1317,
+"translation": "annuler / abroger",
+"masdar_translation": "l’annulation / l’abrogation"
+},
+{
+"id": 1318,
+"translation": "cacher",
+"masdar_translation": "le fait de cacher"
+},
+{
+"id": 1319,
+"translation": "diffuser",
+"masdar_translation": "la diffusion"
+},
+{
+"id": 1320,
+"translation": "publier / émettre",
+"masdar_translation": "la publication / l’émission"
+},
+{
+"id": 1321,
+"translation": "éclairer",
+"masdar_translation": "l’éclairage"
+},
+{
+"id": 1322,
+"translation": "rendre / ramener",
+"masdar_translation": "la restitution / la répétition"
+},
+{
+"id": 1323,
+"translation": "s’approcher",
+"masdar_translation": "le fait de s’approcher"
+},
+{
+"id": 1324,
+"translation": "confirmer",
+"masdar_translation": "la confirmation"
+},
+{
+"id": 1325,
+"translation": "annuler",
+"masdar_translation": "l’annulation"
+},
+{
+"id": 1326,
+"translation": "fonder / créer",
+"masdar_translation": "la fondation / la création"
+},
+{
+"id": 1327,
+"translation": "offrir (un cadeau)",
+"masdar_translation": "le fait d’offrir"
+},
+{
+"id": 1328,
+"translation": "arrêter / immobiliser",
+"masdar_translation": "l’arrêt"
+},
+{
+"id": 1329,
+"translation": "suivre",
+"masdar_translation": "le fait de suivre / l’observation"
+},
+{
+"id": 1330,
+"translation": "accuser",
+"masdar_translation": "l’accusation"
+},
+{
+"id": 1331,
+"translation": "s’efforcer / être appliqué",
+"masdar_translation": "l’effort / l’application"
+},
+{
+"id": 1332,
+"translation": "inventer",
+"masdar_translation": "l’invention"
+},
+{
+"id": 1333,
+"translation": "abréger / raccourcir",
+"masdar_translation": "l’abréviation / le raccourcissement"
+},
+{
+"id": 1334,
+"translation": "se mélanger",
+"masdar_translation": "le mélange"
+},
+{
+"id": 1335,
+"translation": "épargner / mettre de côté",
+"masdar_translation": "l’épargne / la mise de côté"
+},
+{
+"id": 1336,
+"translation": "être lié",
+"masdar_translation": "le lien"
+},
+{
+"id": 1337,
+"translation": "commettre (une faute)",
+"masdar_translation": "le fait de commettre"
+},
+{
+"id": 1338,
+"translation": "remplacer",
+"masdar_translation": "le remplacement / l’échange"
+},
+{
+"id": 1339,
+"translation": "excepter / exclure",
+"masdar_translation": "l’exception"
+},
+{
+"id": 1340,
+"translation": "se rendre / capituler",
+"masdar_translation": "la capitulation / la reddition"
+},
+{
+"id": 1341,
+"translation": "se préparer",
+"masdar_translation": "la préparation / la disposition"
+},
+{
+"id": 1342,
+"translation": "importer",
+"masdar_translation": "l’importation"
+},
+{
+"id": 1343,
+"translation": "emprunter",
+"masdar_translation": "l’emprunt"
+},
+{
+"id": 1344,
+"translation": "se retourner / prêter attention",
+"masdar_translation": "l’attention"
+},
+{
+"id": 1345,
+"translation": "louer / faire l’éloge",
+"masdar_translation": "l’éloge"
+},
+{
+"id": 1346,
+"translation": "se retirer",
+"masdar_translation": "le retrait"
+},
+{
+"id": 1347,
+"translation": "tourner / bifurquer",
+"masdar_translation": "le virage"
+},
+{
+"id": 1348,
+"translation": "se refléter",
+"masdar_translation": "le reflet / l’inversion"
+},
+{
+"id": 1349,
+"translation": "se séparer",
+"masdar_translation": "la séparation"
+},
+{
+"id": 1350,
+"translation": "vibrer / trembler",
+"masdar_translation": "la vibration / la secousse"
 }
 ]

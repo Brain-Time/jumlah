@@ -1,0 +1,900 @@
+{
+ "words": {
+  "1326": [
+   "fonder / créer",
+   "la fondation / la création"
+  ],
+  "1327": [
+   "offrir (un cadeau)",
+   "le fait d’offrir"
+  ],
+  "1328": [
+   "arrêter / immobiliser",
+   "l’arrêt"
+  ],
+  "1329": [
+   "suivre",
+   "le fait de suivre / l’observation"
+  ],
+  "1330": [
+   "accuser",
+   "l’accusation"
+  ],
+  "1331": [
+   "s’efforcer / être appliqué",
+   "l’effort / l’application"
+  ],
+  "1332": [
+   "inventer",
+   "l’invention"
+  ],
+  "1333": [
+   "abréger / raccourcir",
+   "l’abréviation / le raccourcissement"
+  ],
+  "1334": [
+   "se mélanger",
+   "le mélange"
+  ],
+  "1335": [
+   "épargner / mettre de côté",
+   "l’épargne / la mise de côté"
+  ],
+  "1336": [
+   "être lié",
+   "le lien"
+  ],
+  "1337": [
+   "commettre (une faute)",
+   "le fait de commettre"
+  ],
+  "1338": [
+   "remplacer",
+   "le remplacement / l’échange"
+  ],
+  "1339": [
+   "excepter / exclure",
+   "l’exception"
+  ],
+  "1340": [
+   "se rendre / capituler",
+   "la capitulation / la reddition"
+  ],
+  "1341": [
+   "se préparer",
+   "la préparation / la disposition"
+  ],
+  "1342": [
+   "importer",
+   "l’importation"
+  ],
+  "1343": [
+   "emprunter",
+   "l’emprunt"
+  ],
+  "1344": [
+   "se retourner / prêter attention",
+   "l’attention"
+  ],
+  "1345": [
+   "louer / faire l’éloge",
+   "l’éloge"
+  ],
+  "1346": [
+   "se retirer",
+   "le retrait"
+  ],
+  "1347": [
+   "tourner / bifurquer",
+   "le virage"
+  ],
+  "1348": [
+   "se refléter",
+   "le reflet / l’inversion"
+  ],
+  "1349": [
+   "se séparer",
+   "la séparation"
+  ],
+  "1350": [
+   "vibrer / trembler",
+   "la vibration / la secousse"
+  ]
+ },
+ "sentences": {
+  "1326": [
+   [
+    "Le directeur a fondé une nouvelle entreprise en ville.",
+    [
+     "a fondé",
+     "le directeur",
+     "une entreprise",
+     "nouvelle",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le gouvernement a fondé une école dans le village.",
+    [
+     "a fondé",
+     "le gouvernement",
+     "une école",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "Le jeune homme a créé un site web sur Internet.",
+    [
+     "a créé",
+     "le jeune homme",
+     "un site",
+     "sur",
+     "Internet"
+    ]
+   ]
+  ],
+  "1327": [
+   [
+    "Le garçon a offert une rose à sa mère.",
+    [
+     "a offert",
+     "le garçon",
+     "une rose",
+     "à sa mère"
+    ]
+   ],
+   [
+    "La femme a offert un livre à son amie.",
+    [
+     "a offert",
+     "la femme",
+     "un livre",
+     "à son amie"
+    ]
+   ],
+   [
+    "Le président a remis une médaille au héros.",
+    [
+     "a remis",
+     "le président",
+     "une médaille",
+     "au héros"
+    ]
+   ]
+  ],
+  "1328": [
+   [
+    "Le policier a arrêté la voiture à l’arrêt de bus.",
+    [
+     "a arrêté",
+     "le policier",
+     "la voiture",
+     "à",
+     "l’arrêt",
+     "des bus"
+    ]
+   ],
+   [
+    "Le directeur a empêché les ouvriers de travailler.",
+    [
+     "a arrêté",
+     "le directeur",
+     "les ouvriers",
+     "de",
+     "le travail"
+    ]
+   ],
+   [
+    "Le gouvernement a stoppé le grand projet dans le pays.",
+    [
+     "a stoppé",
+     "le gouvernement",
+     "le projet",
+     "grand",
+     "dans",
+     "le pays"
+    ]
+   ]
+  ],
+  "1329": [
+   [
+    "L’étudiant a suivi le conseil du professeur.",
+    [
+     "a suivi",
+     "l’étudiant",
+     "le conseil",
+     "du professeur"
+    ]
+   ],
+   [
+    "Le conducteur a suivi le chemin le plus court.",
+    [
+     "a suivi",
+     "le conducteur",
+     "le chemin",
+     "court"
+    ]
+   ],
+   [
+    "Nous avons suivi les ordres en cas de nécessité.",
+    [
+     "nous avons suivi",
+     "les ordres",
+     "dans",
+     "le moment",
+     "du besoin"
+    ]
+   ]
+  ],
+  "1330": [
+   [
+    "Le juge a accusé le voleur de vol.",
+    [
+     "a accusé",
+     "le juge",
+     "le voleur",
+     "de vol"
+    ]
+   ],
+   [
+    "Le directeur a accusé l’employé de paresse.",
+    [
+     "a accusé",
+     "le directeur",
+     "l’employé",
+     "de paresse"
+    ]
+   ],
+   [
+    "La femme a accusé le voisin d’avoir cassé la porte.",
+    [
+     "a accusé",
+     "la femme",
+     "le voisin",
+     "de casser",
+     "la porte"
+    ]
+   ]
+  ],
+  "1331": [
+   [
+    "L’étudiant s’est appliqué dans ses études.",
+    [
+     "s’est appliqué",
+     "l’étudiant",
+     "dans",
+     "ses études"
+    ]
+   ],
+   [
+    "L’ouvrier s’est efforcé de terminer le travail.",
+    [
+     "s’est efforcé",
+     "l’ouvrier",
+     "dans",
+     "l’achèvement",
+     "du travail"
+    ]
+   ],
+   [
+    "L’entraîneur s’est donné de la peine pour entraîner les joueurs.",
+    [
+     "s’est efforcé",
+     "l’entraîneur",
+     "dans",
+     "l’entraînement",
+     "des joueurs"
+    ]
+   ]
+  ],
+  "1332": [
+   [
+    "Le scientifique a inventé une nouvelle machine.",
+    [
+     "a inventé",
+     "le scientifique",
+     "une machine",
+     "nouvelle"
+    ]
+   ],
+   [
+    "L’inventeur a inventé un petit téléphone.",
+    [
+     "a inventé",
+     "l’inventeur",
+     "un téléphone",
+     "petit"
+    ]
+   ],
+   [
+    "Le technicien a imaginé un plan pour économiser l’eau.",
+    [
+     "a inventé",
+     "le technicien",
+     "un plan",
+     "pour l’économie",
+     "de l’eau"
+    ]
+   ]
+  ],
+  "1333": [
+   [
+    "Les écrivains ont abrégé la longue histoire.",
+    [
+     "a abrégé",
+     "les écrivains",
+     "l’histoire",
+     "longue"
+    ]
+   ],
+   [
+    "Le professeur a résumé brièvement la leçon en classe.",
+    [
+     "a résumé",
+     "le professeur",
+     "la leçon",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Nous avons raccourci la distance par le chemin court.",
+    [
+     "nous avons raccourci",
+     "la distance",
+     "dans",
+     "le chemin",
+     "court"
+    ]
+   ]
+  ],
+  "1334": [
+   [
+    "L’eau s’est mélangée à l’huile dans le récipient.",
+    [
+     "s’est mélangée",
+     "l’eau",
+     "avec l’huile",
+     "dans",
+     "le récipient"
+    ]
+   ],
+   [
+    "Les voix se sont mêlées dans le marché bondé.",
+    [
+     "se sont mêlées",
+     "les voix",
+     "dans",
+     "le marché",
+     "bondé"
+    ]
+   ],
+   [
+    "L’affaire a semé la confusion parmi les gens dans la rue.",
+    [
+     "a embrouillé",
+     "l’affaire",
+     "sur",
+     "les gens",
+     "dans",
+     "la rue"
+    ]
+   ]
+  ],
+  "1335": [
+   [
+    "L’homme a épargné l’argent pour le long voyage.",
+    [
+     "a épargné",
+     "l’homme",
+     "l’argent",
+     "pour le voyage",
+     "lointain"
+    ]
+   ],
+   [
+    "La famille a mis de côté de la nourriture pour l’hiver.",
+    [
+     "a mis de côté",
+     "la famille",
+     "la nourriture",
+     "pour l’hiver"
+    ]
+   ],
+   [
+    "L’ouvrier a épargné chaque mois une partie du salaire.",
+    [
+     "a épargné",
+     "l’ouvrier",
+     "une partie",
+     "de",
+     "le salaire",
+     "chaque",
+     "mois"
+    ]
+   ]
+  ],
+  "1336": [
+   [
+    "Le succès est lié au travail sérieux.",
+    [
+     "est lié",
+     "le succès",
+     "au travail",
+     "sérieux"
+    ]
+   ],
+   [
+    "Le train a été relié à l’appareil à la gare.",
+    [
+     "a été relié",
+     "le train",
+     "à l’appareil",
+     "dans",
+     "la gare"
+    ]
+   ],
+   [
+    "Le garçon est lié à son ami depuis l’enfance.",
+    [
+     "est lié",
+     "le garçon",
+     "à son ami",
+     "depuis",
+     "l’enfance"
+    ]
+   ]
+  ],
+  "1337": [
+   [
+    "Le voleur a commis une erreur pendant la nuit.",
+    [
+     "a commis",
+     "le voleur",
+     "une erreur",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le conducteur a commis un délit sur la route.",
+    [
+     "a commis",
+     "le conducteur",
+     "un délit",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "Le jeune homme a fait une erreur de calcul.",
+    [
+     "a commis",
+     "le jeune homme",
+     "une erreur",
+     "dans",
+     "le calcul"
+    ]
+   ]
+  ],
+  "1338": [
+   [
+    "Le directeur a remplacé l’ancienne machine par une neuve.",
+    [
+     "a remplacé",
+     "le directeur",
+     "la machine",
+     "ancienne",
+     "par une neuve"
+    ]
+   ],
+   [
+    "Le joueur a remplacé la chaussure cassée.",
+    [
+     "a remplacé",
+     "le joueur",
+     "la chaussure",
+     "cassée"
+    ]
+   ],
+   [
+    "Nous avons remplacé la pièce cassée au bureau.",
+    [
+     "nous avons remplacé",
+     "la pièce",
+     "cassée",
+     "dans",
+     "le bureau"
+    ]
+   ]
+  ],
+  "1339": [
+   [
+    "Le directeur a exclu l’employé de la réunion.",
+    [
+     "a exclu",
+     "le directeur",
+     "l’employé",
+     "de",
+     "la réunion"
+    ]
+   ],
+   [
+    "Le gouvernement a exclu les enfants de la loi.",
+    [
+     "a exclu",
+     "le gouvernement",
+     "les enfants",
+     "de",
+     "la loi"
+    ]
+   ],
+   [
+    "Nous avons exclu le dernier jour des vacances.",
+    [
+     "nous avons exclu",
+     "le jour",
+     "dernier",
+     "de",
+     "les vacances"
+    ]
+   ]
+  ],
+  "1340": [
+   [
+    "Le soldat s’est rendu à l’ennemi pendant la bataille.",
+    [
+     "s’est rendu",
+     "le soldat",
+     "à l’ennemi",
+     "dans",
+     "la bataille"
+    ]
+   ],
+   [
+    "Le voleur s’est finalement rendu à la police.",
+    [
+     "s’est rendu",
+     "le voleur",
+     "à la police",
+     "dans",
+     "la fin"
+    ]
+   ],
+   [
+    "L’homme s’est résigné à son destin après la défaite.",
+    [
+     "s’est résigné",
+     "l’homme",
+     "au destin",
+     "après",
+     "la défaite"
+    ]
+   ]
+  ],
+  "1341": [
+   [
+    "L’étudiant s’est préparé à l’examen final.",
+    [
+     "s’est préparé",
+     "l’étudiant",
+     "à l’examen",
+     "final"
+    ]
+   ],
+   [
+    "L’armée s’est préparée à la prochaine bataille.",
+    [
+     "s’est préparée",
+     "l’armée",
+     "à la bataille",
+     "prochaine"
+    ]
+   ],
+   [
+    "La famille s’est préparée au voyage pendant les vacances.",
+    [
+     "s’est préparée",
+     "la famille",
+     "au voyage",
+     "dans",
+     "les vacances"
+    ]
+   ]
+  ],
+  "1342": [
+   [
+    "Le gouvernement a importé le blé de l’étranger.",
+    [
+     "a importé",
+     "le gouvernement",
+     "le blé",
+     "de",
+     "l’étranger"
+    ]
+   ],
+   [
+    "Le commerçant a importé les marchandises de Chine.",
+    [
+     "a importé",
+     "le commerçant",
+     "les marchandises",
+     "de",
+     "la Chine"
+    ]
+   ],
+   [
+    "L’entreprise a importé des machines modernes pour l’usine.",
+    [
+     "a importé",
+     "l’entreprise",
+     "des machines",
+     "modernes",
+     "pour l’usine"
+    ]
+   ]
+  ],
+  "1343": [
+   [
+    "L’homme a emprunté de l’argent à la banque.",
+    [
+     "a emprunté",
+     "l’homme",
+     "de l’argent",
+     "à",
+     "la banque"
+    ]
+   ],
+   [
+    "La famille a emprunté un livre à la bibliothèque.",
+    [
+     "a emprunté",
+     "la famille",
+     "un livre",
+     "à",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "Le commerçant a emprunté une somme pour agrandir son commerce.",
+    [
+     "a emprunté",
+     "le commerçant",
+     "une somme",
+     "pour l’agrandissement",
+     "de l’affaire"
+    ]
+   ]
+  ],
+  "1344": [
+   [
+    "Le garçon s’est tourné vers un bruit dans la rue.",
+    [
+     "s’est tourné",
+     "le garçon",
+     "vers",
+     "un bruit",
+     "dans",
+     "la rue"
+    ]
+   ],
+   [
+    "Le professeur s’est tourné vers l’étudiant en classe.",
+    [
+     "s’est tourné",
+     "le professeur",
+     "vers",
+     "l’étudiant",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Le conducteur s’est tourné vers la carte dans la voiture.",
+    [
+     "s’est tourné",
+     "le conducteur",
+     "vers",
+     "la carte",
+     "dans",
+     "la voiture"
+    ]
+   ]
+  ],
+  "1345": [
+   [
+    "Le directeur a loué l’ouvrier assidu.",
+    [
+     "a loué",
+     "le directeur",
+     "l’ouvrier",
+     "assidu"
+    ]
+   ],
+   [
+    "Le professeur a félicité l’étudiant pour sa réponse.",
+    [
+     "a loué",
+     "le professeur",
+     "la réponse",
+     "de l’étudiant"
+    ]
+   ],
+   [
+    "Le journal a fait l’éloge du nouveau livre.",
+    [
+     "a loué",
+     "le journal",
+     "le livre",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1346": [
+   [
+    "Le soldat s’est retiré de la bataille pendant la nuit.",
+    [
+     "s’est retiré",
+     "le soldat",
+     "de",
+     "la bataille",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "L’ambulance s’est retirée du lieu.",
+    [
+     "s’est retirée",
+     "la voiture",
+     "de l’ambulance",
+     "de",
+     "le lieu"
+    ]
+   ],
+   [
+    "Le candidat s’est retiré des élections.",
+    [
+     "s’est retiré",
+     "le candidat",
+     "de",
+     "les élections"
+    ]
+   ]
+  ],
+  "1347": [
+   [
+    "Le chemin a tourné vers la montagne à la fin.",
+    [
+     "a tourné",
+     "le chemin",
+     "vers",
+     "la montagne",
+     "dans",
+     "la fin"
+    ]
+   ],
+   [
+    "L’homme a tourné dans la ruelle étroite.",
+    [
+     "a tourné",
+     "l’homme",
+     "dans",
+     "la ruelle",
+     "étroite"
+    ]
+   ],
+   [
+    "Le bateau a viré vers l’est.",
+    [
+     "a viré",
+     "le bateau",
+     "vers",
+     "l’est"
+    ]
+   ]
+  ],
+  "1348": [
+   [
+    "L’image de la montagne s’est reflétée dans l’eau.",
+    [
+     "s’est reflétée",
+     "l’image",
+     "de la montagne",
+     "dans",
+     "l’eau"
+    ]
+   ],
+   [
+    "La lumière s’est reflétée sur le verre.",
+    [
+     "s’est reflétée",
+     "la lumière",
+     "sur",
+     "le verre"
+    ]
+   ],
+   [
+    "La nouvelle s’est répercutée le matin dans le journal.",
+    [
+     "s’est reflétée",
+     "la nouvelle",
+     "dans",
+     "le journal",
+     "le matin"
+    ]
+   ]
+  ],
+  "1349": [
+   [
+    "Le train s’est détaché du quai à l’heure.",
+    [
+     "s’est détaché",
+     "le train",
+     "de",
+     "la gare",
+     "à",
+     "l’heure"
+    ]
+   ],
+   [
+    "Le garçon s’est séparé de son ami au marché.",
+    [
+     "s’est séparé",
+     "le garçon",
+     "de",
+     "son ami",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Le parti s’est séparé du gouvernement l’année dernière.",
+    [
+     "s’est séparé",
+     "le parti",
+     "de",
+     "le gouvernement",
+     "dans",
+     "l’année",
+     "dernière"
+    ]
+   ]
+  ],
+  "1350": [
+   [
+    "Le lieu a tremblé sous la force du séisme.",
+    [
+     "a tremblé",
+     "le lieu",
+     "de",
+     "la force",
+     "du séisme"
+    ]
+   ],
+   [
+    "Le pont a vibré au passage du train.",
+    [
+     "a vibré",
+     "le pont",
+     "lors de",
+     "le passage",
+     "du train"
+    ]
+   ],
+   [
+    "Le téléphone a soudain vibré dans la poche de l’homme.",
+    [
+     "a vibré",
+     "le téléphone",
+     "dans",
+     "la poche",
+     "de l’homme",
+     "soudain"
+    ]
+   ]
+  ]
+ }
+}
