@@ -1,0 +1,1579 @@
+{
+ "words": {
+  "51": [
+   "remember / mention",
+   "remembrance / mention"
+  ],
+  "52": [
+   "look / observe",
+   "look / gaze"
+  ],
+  "53": [
+   "open",
+   "opening"
+  ],
+  "54": [
+   "close",
+   "closing"
+  ],
+  "55": [
+   "break",
+   "breaking"
+  ],
+  "56": [
+   "carry",
+   "carrying"
+  ],
+  "57": [
+   "throw",
+   "throwing"
+  ],
+  "58": [
+   "take",
+   "taking"
+  ],
+  "59": [
+   "give",
+   "giving"
+  ],
+  "60": [
+   "sell",
+   "sale"
+  ],
+  "61": [
+   "buy",
+   "purchase"
+  ],
+  "62": [
+   "strike",
+   "blow"
+  ],
+  "63": [
+   "kill",
+   "killing"
+  ],
+  "64": [
+   "preserve / memorise",
+   "preservation"
+  ],
+  "65": [
+   "forget",
+   "forgetting"
+  ],
+  "66": [
+   "conceal",
+   "concealing"
+  ],
+  "67": [
+   "wear / put on",
+   "wearing"
+  ],
+  "68": [
+   "sleep",
+   "sleep"
+  ],
+  "69": [
+   "wake up",
+   "waking up"
+  ],
+  "70": [
+   "laugh",
+   "laughter"
+  ],
+  "71": [
+   "cry",
+   "crying"
+  ],
+  "72": [
+   "play",
+   "playing"
+  ],
+  "73": [
+   "teach",
+   "teaching"
+  ],
+  "74": [
+   "return",
+   "return"
+  ],
+  "75": [
+   "leave",
+   "leaving"
+  ],
+  "76": [
+   "begin",
+   "beginning"
+  ],
+  "77": [
+   "end",
+   "ending"
+  ],
+  "78": [
+   "win",
+   "victory"
+  ],
+  "79": [
+   "lose",
+   "loss"
+  ],
+  "80": [
+   "meet",
+   "meeting"
+  ],
+  "81": [
+   "know / recognise",
+   "knowing / knowledge"
+  ],
+  "82": [
+   "need",
+   "need"
+  ],
+  "83": [
+   "own / rule",
+   "rule / possession"
+  ],
+  "84": [
+   "be angry",
+   "anger"
+  ],
+  "85": [
+   "be pleased",
+   "contentment"
+  ],
+  "86": [
+   "strive / struggle",
+   "struggle / striving"
+  ],
+  "87": [
+   "make / manufacture",
+   "manufacture"
+  ],
+  "88": [
+   "plant",
+   "planting"
+  ],
+  "89": [
+   "harvest",
+   "harvest"
+  ],
+  "90": [
+   "cook",
+   "cooking"
+  ],
+  "91": [
+   "wash",
+   "washing"
+  ],
+  "92": [
+   "stay / linger",
+   "staying"
+  ],
+  "93": [
+   "travel",
+   "journey"
+  ],
+  "94": [
+   "hope",
+   "hope"
+  ],
+  "95": [
+   "fly",
+   "flight"
+  ],
+  "96": [
+   "swim",
+   "swimming"
+  ],
+  "97": [
+   "run / flow",
+   "running / flowing"
+  ],
+  "98": [
+   "burn",
+   "burning"
+  ],
+  "99": [
+   "cut",
+   "cutting"
+  ],
+  "100": [
+   "be good / right",
+   "righteousness"
+  ]
+ },
+ "sentences": {
+  "51": [
+   [
+    "The man mentioned his friend’s name.",
+    [
+     "mentioned",
+     "the man",
+     "the name",
+     "of his friend"
+    ]
+   ],
+   [
+    "The woman mentioned an old story.",
+    [
+     "mentioned",
+     "the woman",
+     "a story",
+     "old"
+    ]
+   ],
+   [
+    "We remembered Allah at all times.",
+    [
+     "we remembered",
+     "Allah",
+     "in",
+     "every",
+     "time"
+    ]
+   ]
+  ],
+  "52": [
+   [
+    "The boy looked at the sky.",
+    [
+     "looked",
+     "the boy",
+     "at",
+     "the sky"
+    ]
+   ],
+   [
+    "The student looked into the book.",
+    [
+     "looked",
+     "the student",
+     "in",
+     "the book"
+    ]
+   ],
+   [
+    "We looked at the high mountain.",
+    [
+     "we looked",
+     "at",
+     "the mountain",
+     "the high"
+    ]
+   ]
+  ],
+  "53": [
+   [
+    "The man opened the door.",
+    [
+     "opened",
+     "the man",
+     "the door"
+    ]
+   ],
+   [
+    "The woman opened the window.",
+    [
+     "opened",
+     "the woman",
+     "the window"
+    ]
+   ],
+   [
+    "We opened the book together.",
+    [
+     "we opened",
+     "the book",
+     "together"
+    ]
+   ]
+  ],
+  "54": [
+   [
+    "The man closed the door.",
+    [
+     "closed",
+     "the man",
+     "the door"
+    ]
+   ],
+   [
+    "The student closed the book.",
+    [
+     "closed",
+     "the student",
+     "the book"
+    ]
+   ],
+   [
+    "We closed the shop early.",
+    [
+     "we closed",
+     "the shop",
+     "early"
+    ]
+   ]
+  ],
+  "55": [
+   [
+    "The boy broke the glass.",
+    [
+     "broke",
+     "the boy",
+     "the glass"
+    ]
+   ],
+   [
+    "The woman broke the pen.",
+    [
+     "broke",
+     "the woman",
+     "the pen"
+    ]
+   ],
+   [
+    "We broke the old door.",
+    [
+     "we broke",
+     "the door",
+     "the old"
+    ]
+   ]
+  ],
+  "56": [
+   [
+    "The man carried the bag.",
+    [
+     "carried",
+     "the man",
+     "the bag"
+    ]
+   ],
+   [
+    "The woman carried her child.",
+    [
+     "carried",
+     "the woman",
+     "her child"
+    ]
+   ],
+   [
+    "We carried the books to school.",
+    [
+     "we carried",
+     "the books",
+     "to",
+     "the school"
+    ]
+   ]
+  ],
+  "57": [
+   [
+    "The boy threw the ball.",
+    [
+     "threw",
+     "the boy",
+     "the ball"
+    ]
+   ],
+   [
+    "The woman threw the stone into the sea.",
+    [
+     "threw",
+     "the woman",
+     "the stone",
+     "into",
+     "the sea"
+    ]
+   ],
+   [
+    "We cast the net into the river.",
+    [
+     "we cast",
+     "the net",
+     "into",
+     "the river"
+    ]
+   ]
+  ],
+  "58": [
+   [
+    "The man took the key.",
+    [
+     "took",
+     "the man",
+     "the key"
+    ]
+   ],
+   [
+    "The student took the pen.",
+    [
+     "took",
+     "the student",
+     "the pen"
+    ]
+   ],
+   [
+    "We took another road.",
+    [
+     "we took",
+     "a road",
+     "another"
+    ]
+   ]
+  ],
+  "59": [
+   [
+    "The man gave food to the poor man.",
+    [
+     "gave",
+     "the man",
+     "the poor man",
+     "food"
+    ]
+   ],
+   [
+    "The teacher gave the student a book.",
+    [
+     "gave",
+     "the teacher",
+     "the student",
+     "a book"
+    ]
+   ],
+   [
+    "We gave money to the needy man.",
+    [
+     "we gave",
+     "the needy man",
+     "money"
+    ]
+   ]
+  ],
+  "60": [
+   [
+    "The man sold his house.",
+    [
+     "sold",
+     "the man",
+     "his house"
+    ]
+   ],
+   [
+    "The woman sold her jewellery.",
+    [
+     "sold",
+     "the woman",
+     "her jewellery"
+    ]
+   ],
+   [
+    "We sold the harvest at the market.",
+    [
+     "we sold",
+     "the harvest",
+     "at",
+     "the market"
+    ]
+   ]
+  ],
+  "61": [
+   [
+    "The man bought a new car.",
+    [
+     "bought",
+     "the man",
+     "a car",
+     "new"
+    ]
+   ],
+   [
+    "The woman bought a dress.",
+    [
+     "bought",
+     "the woman",
+     "a dress"
+    ]
+   ],
+   [
+    "We bought bread from the market.",
+    [
+     "we bought",
+     "bread",
+     "from",
+     "the market"
+    ]
+   ]
+  ],
+  "62": [
+   [
+    "The man beat the drum.",
+    [
+     "beat",
+     "the man",
+     "the drum"
+    ]
+   ],
+   [
+    "The wind lashed the trees.",
+    [
+     "lashed",
+     "the wind",
+     "the trees"
+    ]
+   ],
+   [
+    "We gave the students an example.",
+    [
+     "we gave (an example)",
+     "an example",
+     "to the students"
+    ]
+   ]
+  ],
+  "63": [
+   [
+    "The hunter killed the lion.",
+    [
+     "killed",
+     "the hunter",
+     "the lion"
+    ]
+   ],
+   [
+    "The war killed many people.",
+    [
+     "killed",
+     "the war",
+     "many",
+     "of",
+     "the people"
+    ]
+   ],
+   [
+    "We killed time with conversation.",
+    [
+     "we killed",
+     "the time",
+     "with conversation"
+    ]
+   ]
+  ],
+  "64": [
+   [
+    "The student memorised the lesson.",
+    [
+     "memorised",
+     "the student",
+     "the lesson"
+    ]
+   ],
+   [
+    "The student memorised the Quran.",
+    [
+     "memorised",
+     "the student",
+     "the Quran"
+    ]
+   ],
+   [
+    "We kept the secrets.",
+    [
+     "we kept",
+     "the secrets"
+    ]
+   ]
+  ],
+  "65": [
+   [
+    "The man forgot her name.",
+    [
+     "forgot",
+     "the man",
+     "her name"
+    ]
+   ],
+   [
+    "The woman forgot her key.",
+    [
+     "forgot",
+     "the woman",
+     "her key"
+    ]
+   ],
+   [
+    "We forgot the appointment.",
+    [
+     "we forgot",
+     "the appointment"
+    ]
+   ]
+  ],
+  "66": [
+   [
+    "The man hid his secret.",
+    [
+     "hid",
+     "the man",
+     "his secret"
+    ]
+   ],
+   [
+    "The woman hid her anger.",
+    [
+     "hid",
+     "the woman",
+     "her anger"
+    ]
+   ],
+   [
+    "We kept the news from them.",
+    [
+     "we concealed",
+     "the news",
+     "from them"
+    ]
+   ]
+  ],
+  "67": [
+   [
+    "The man put on new clothes.",
+    [
+     "put on",
+     "the man",
+     "a garment",
+     "new"
+    ]
+   ],
+   [
+    "The student put on a coat.",
+    [
+     "put on",
+     "the student",
+     "a coat"
+    ]
+   ],
+   [
+    "We put on winter clothes.",
+    [
+     "we put on",
+     "clothes",
+     "of winter"
+    ]
+   ]
+  ],
+  "68": [
+   [
+    "The boy fell asleep early.",
+    [
+     "slept",
+     "the boy",
+     "early"
+    ]
+   ],
+   [
+    "The girl slept in her mother’s arms.",
+    [
+     "slept",
+     "the girl",
+     "in",
+     "the arms",
+     "of her mother"
+    ]
+   ],
+   [
+    "We slept under the stars.",
+    [
+     "we slept",
+     "under",
+     "the stars"
+    ]
+   ]
+  ],
+  "69": [
+   [
+    "The man woke up from sleep.",
+    [
+     "woke up",
+     "the man",
+     "from",
+     "sleep"
+    ]
+   ],
+   [
+    "The student woke up to the sound of the alarm.",
+    [
+     "woke up",
+     "the student",
+     "to",
+     "the sound",
+     "the alarm"
+    ]
+   ],
+   [
+    "We woke up before dawn.",
+    [
+     "we woke up",
+     "before",
+     "dawn"
+    ]
+   ]
+  ],
+  "70": [
+   [
+    "The boy laughed a lot.",
+    [
+     "laughed",
+     "the boy",
+     "a lot"
+    ]
+   ],
+   [
+    "The student laughed at the joke.",
+    [
+     "laughed",
+     "the student",
+     "at",
+     "the joke"
+    ]
+   ],
+   [
+    "We laughed together at the party.",
+    [
+     "we laughed",
+     "together",
+     "at",
+     "the party"
+    ]
+   ]
+  ],
+  "71": [
+   [
+    "The boy cried from pain.",
+    [
+     "cried",
+     "the boy",
+     "from",
+     "the pain"
+    ]
+   ],
+   [
+    "The woman wept for her child.",
+    [
+     "wept",
+     "the woman",
+     "for",
+     "her child"
+    ]
+   ],
+   [
+    "We wept with joy at the success.",
+    [
+     "we wept",
+     "with joy",
+     "at the success"
+    ]
+   ]
+  ],
+  "72": [
+   [
+    "The boy played with the ball.",
+    [
+     "played",
+     "the boy",
+     "with the ball"
+    ]
+   ],
+   [
+    "The girl played in the garden.",
+    [
+     "played",
+     "the girl",
+     "in",
+     "the garden"
+    ]
+   ],
+   [
+    "We played with our friends.",
+    [
+     "we played",
+     "with",
+     "the friends"
+    ]
+   ]
+  ],
+  "73": [
+   [
+    "The man taught the Arabic language.",
+    [
+     "taught",
+     "the man",
+     "the language",
+     "the Arabic"
+    ]
+   ],
+   [
+    "The teacher taught history.",
+    [
+     "taught",
+     "the teacher",
+     "history"
+    ]
+   ],
+   [
+    "We taught the children reading.",
+    [
+     "we taught",
+     "the children",
+     "reading"
+    ]
+   ]
+  ],
+  "74": [
+   [
+    "The man returned to his house.",
+    [
+     "returned",
+     "the man",
+     "to",
+     "his house"
+    ]
+   ],
+   [
+    "The student came back from school.",
+    [
+     "came back",
+     "the student",
+     "from",
+     "the school"
+    ]
+   ],
+   [
+    "We returned after the trip.",
+    [
+     "we returned",
+     "after",
+     "the trip"
+    ]
+   ]
+  ],
+  "75": [
+   [
+    "The man left the city.",
+    [
+     "left",
+     "the man",
+     "the city"
+    ]
+   ],
+   [
+    "The woman left her job.",
+    [
+     "left",
+     "the woman",
+     "her job"
+    ]
+   ],
+   [
+    "We left the house early.",
+    [
+     "we left",
+     "the house",
+     "early"
+    ]
+   ]
+  ],
+  "76": [
+   [
+    "The man began the work.",
+    [
+     "began",
+     "the man",
+     "the work"
+    ]
+   ],
+   [
+    "The student began the lesson.",
+    [
+     "began",
+     "the student",
+     "the lesson"
+    ]
+   ],
+   [
+    "We began the journey at dawn.",
+    [
+     "we began",
+     "the journey",
+     "at",
+     "dawn"
+    ]
+   ]
+  ],
+  "77": [
+   [
+    "The lesson ended at noon.",
+    [
+     "ended",
+     "the lesson",
+     "at",
+     "noon"
+    ]
+   ],
+   [
+    "The journey ended peacefully.",
+    [
+     "ended",
+     "the journey",
+     "in peace"
+    ]
+   ],
+   [
+    "We finished the work in the evening.",
+    [
+     "we finished",
+     "with",
+     "the work",
+     "in the evening"
+    ]
+   ]
+  ],
+  "78": [
+   [
+    "The man won the race.",
+    [
+     "won",
+     "the man",
+     "in",
+     "the race"
+    ]
+   ],
+   [
+    "The student won the prize.",
+    [
+     "won",
+     "the student",
+     "the prize"
+    ]
+   ],
+   [
+    "We won the match.",
+    [
+     "we won",
+     "in",
+     "the match"
+    ]
+   ]
+  ],
+  "79": [
+   [
+    "The man lost his money.",
+    [
+     "lost",
+     "the man",
+     "his money"
+    ]
+   ],
+   [
+    "The company lost a lot.",
+    [
+     "lost",
+     "the company",
+     "a lot"
+    ]
+   ],
+   [
+    "We lost the match.",
+    [
+     "we lost",
+     "the match"
+    ]
+   ]
+  ],
+  "80": [
+   [
+    "The man met his friend at the market.",
+    [
+     "met",
+     "the man",
+     "his friend",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The woman met her neighbour.",
+    [
+     "met",
+     "the woman",
+     "her neighbour"
+    ]
+   ],
+   [
+    "We met our old teacher.",
+    [
+     "we met",
+     "our teacher",
+     "the old"
+    ]
+   ]
+  ],
+  "81": [
+   [
+    "The man knew the way.",
+    [
+     "knew",
+     "the man",
+     "the way"
+    ]
+   ],
+   [
+    "The woman recognised the truth.",
+    [
+     "recognised",
+     "the woman",
+     "the truth"
+    ]
+   ],
+   [
+    "We had known the man for years.",
+    [
+     "we knew",
+     "the man",
+     "for",
+     "years"
+    ]
+   ]
+  ],
+  "82": [
+   [
+    "The man needed money.",
+    [
+     "needed",
+     "the man",
+     "of",
+     "money"
+    ]
+   ],
+   [
+    "The student needed help.",
+    [
+     "needed",
+     "the student",
+     "of",
+     "help"
+    ]
+   ],
+   [
+    "We needed a lot of time.",
+    [
+     "we needed",
+     "of",
+     "time",
+     "long"
+    ]
+   ]
+  ],
+  "83": [
+   [
+    "The man owned vast land.",
+    [
+     "owned",
+     "the man",
+     "land",
+     "vast"
+    ]
+   ],
+   [
+    "The queen ruled the land.",
+    [
+     "ruled",
+     "the queen",
+     "the land"
+    ]
+   ],
+   [
+    "We owned a small house.",
+    [
+     "we owned",
+     "a house",
+     "small"
+    ]
+   ]
+  ],
+  "84": [
+   [
+    "The man was angry with his friend.",
+    [
+     "was angry",
+     "the man",
+     "with",
+     "his friend"
+    ]
+   ],
+   [
+    "The teacher was angry with the student.",
+    [
+     "was angry",
+     "the teacher",
+     "with",
+     "the student"
+    ]
+   ],
+   [
+    "We were angry about the injustice.",
+    [
+     "we were angry",
+     "about",
+     "the injustice"
+    ]
+   ]
+  ],
+  "85": [
+   [
+    "The man was pleased with the result.",
+    [
+     "was pleased",
+     "the man",
+     "with the result"
+    ]
+   ],
+   [
+    "The woman was pleased with her son.",
+    [
+     "was pleased",
+     "the woman",
+     "with",
+     "her son"
+    ]
+   ],
+   [
+    "We were content with what we had.",
+    [
+     "we were content",
+     "with what",
+     "we had"
+    ]
+   ]
+  ],
+  "86": [
+   [
+    "The man struggled for the truth.",
+    [
+     "struggled",
+     "the man",
+     "for the sake of",
+     "the truth"
+    ]
+   ],
+   [
+    "The student strove hard to pass.",
+    [
+     "strove",
+     "the student",
+     "to succeed"
+    ]
+   ],
+   [
+    "We worked for peace.",
+    [
+     "we strove",
+     "for the sake of",
+     "peace"
+    ]
+   ]
+  ],
+  "87": [
+   [
+    "The man made a table out of wood.",
+    [
+     "made",
+     "the man",
+     "a table",
+     "from",
+     "wood"
+    ]
+   ],
+   [
+    "The woman made a beautiful dress.",
+    [
+     "made",
+     "the woman",
+     "a dress",
+     "beautiful"
+    ]
+   ],
+   [
+    "We made bread at home.",
+    [
+     "we made",
+     "bread",
+     "at",
+     "home"
+    ]
+   ]
+  ],
+  "88": [
+   [
+    "The man planted a tree in the garden.",
+    [
+     "planted",
+     "the man",
+     "a tree",
+     "in",
+     "the garden"
+    ]
+   ],
+   [
+    "The woman sowed wheat.",
+    [
+     "sowed",
+     "the woman",
+     "wheat"
+    ]
+   ],
+   [
+    "We planted the vegetables in spring.",
+    [
+     "we planted",
+     "the vegetables",
+     "in",
+     "spring"
+    ]
+   ]
+  ],
+  "89": [
+   [
+    "The man harvested the wheat.",
+    [
+     "harvested",
+     "the man",
+     "the wheat"
+    ]
+   ],
+   [
+    "The woman harvested the vegetables.",
+    [
+     "harvested",
+     "the woman",
+     "the vegetables"
+    ]
+   ],
+   [
+    "We brought in the harvest in summer.",
+    [
+     "we harvested",
+     "the harvest",
+     "in",
+     "summer"
+    ]
+   ]
+  ],
+  "90": [
+   [
+    "The man cooked the meal.",
+    [
+     "cooked",
+     "the man",
+     "the food"
+    ]
+   ],
+   [
+    "The woman cooked the rice.",
+    [
+     "cooked",
+     "the woman",
+     "the rice"
+    ]
+   ],
+   [
+    "We cooked dinner together.",
+    [
+     "we cooked",
+     "the dinner",
+     "together"
+    ]
+   ]
+  ],
+  "91": [
+   [
+    "The man washed his car.",
+    [
+     "washed",
+     "the man",
+     "his car"
+    ]
+   ],
+   [
+    "The woman washed the clothes.",
+    [
+     "washed",
+     "the woman",
+     "the clothes"
+    ]
+   ],
+   [
+    "We washed the dishes after the meal.",
+    [
+     "we washed",
+     "the dishes",
+     "after",
+     "the meal"
+    ]
+   ]
+  ],
+  "92": [
+   [
+    "The man stayed in the city for a year.",
+    [
+     "stayed",
+     "the man",
+     "in",
+     "the city",
+     "a year"
+    ]
+   ],
+   [
+    "The woman stayed briefly and then left.",
+    [
+     "stayed",
+     "the woman",
+     "briefly",
+     "then",
+     "left"
+    ]
+   ],
+   [
+    "We waited for him for a long time.",
+    [
+     "we stayed",
+     "waiting for him",
+     "a long time"
+    ]
+   ]
+  ],
+  "93": [
+   [
+    "The man travelled to Egypt.",
+    [
+     "travelled",
+     "the man",
+     "to",
+     "Egypt"
+    ]
+   ],
+   [
+    "The family travelled in summer.",
+    [
+     "travelled",
+     "the family",
+     "in",
+     "summer"
+    ]
+   ],
+   [
+    "We travelled by plane.",
+    [
+     "we travelled",
+     "by plane"
+    ]
+   ]
+  ],
+  "94": [
+   [
+    "The man hoped for Allah’s mercy.",
+    [
+     "hoped for",
+     "the man",
+     "the mercy",
+     "of Allah"
+    ]
+   ],
+   [
+    "The woman hoped for healing for her child.",
+    [
+     "hoped for",
+     "the woman",
+     "the healing",
+     "for her child"
+    ]
+   ],
+   [
+    "We hoped for good in the future.",
+    [
+     "we hoped",
+     "for good",
+     "in",
+     "the future"
+    ]
+   ]
+  ],
+  "95": [
+   [
+    "The bird flew up to the sky.",
+    [
+     "flew",
+     "the bird",
+     "to",
+     "the sky"
+    ]
+   ],
+   [
+    "The plane flew over the sea.",
+    [
+     "flew",
+     "the plane",
+     "over",
+     "the sea"
+    ]
+   ],
+   [
+    "We flew over the mountains.",
+    [
+     "we flew",
+     "over",
+     "the mountains"
+    ]
+   ]
+  ],
+  "96": [
+   [
+    "The boy swam in the river.",
+    [
+     "swam",
+     "the boy",
+     "in",
+     "the river"
+    ]
+   ],
+   [
+    "The girl swam in the sea.",
+    [
+     "swam",
+     "the girl",
+     "in",
+     "the sea"
+    ]
+   ],
+   [
+    "We swam every day in summer.",
+    [
+     "we swam",
+     "in",
+     "summer",
+     "every",
+     "day"
+    ]
+   ]
+  ],
+  "97": [
+   [
+    "The water flowed in the river.",
+    [
+     "flowed",
+     "the water",
+     "in",
+     "the river"
+    ]
+   ],
+   [
+    "The mare ran fast.",
+    [
+     "ran",
+     "the mare",
+     "quickly"
+    ]
+   ],
+   [
+    "We ran toward the house.",
+    [
+     "we ran",
+     "toward",
+     "the house"
+    ]
+   ]
+  ],
+  "98": [
+   [
+    "The man burned the papers.",
+    [
+     "burned",
+     "the man",
+     "the papers"
+    ]
+   ],
+   [
+    "The fire burned down the house.",
+    [
+     "burned",
+     "the fire",
+     "the house"
+    ]
+   ],
+   [
+    "We burned the rubbish in the garden.",
+    [
+     "we burned",
+     "the rubbish",
+     "in",
+     "the garden"
+    ]
+   ]
+  ],
+  "99": [
+   [
+    "The man cut the rope.",
+    [
+     "cut through",
+     "the man",
+     "the rope"
+    ]
+   ],
+   [
+    "The woman cut the bread.",
+    [
+     "cut",
+     "the woman",
+     "the bread"
+    ]
+   ],
+   [
+    "We covered the distance in one hour.",
+    [
+     "we covered",
+     "the road",
+     "in",
+     "an hour"
+    ]
+   ]
+  ],
+  "100": [
+   [
+    "The man’s condition improved after the trip.",
+    [
+     "improved",
+     "the condition",
+     "of the man",
+     "after",
+     "the trip"
+    ]
+   ],
+   [
+    "The woman’s intention was righteous.",
+    [
+     "was righteous",
+     "the intention",
+     "of the woman"
+    ]
+   ],
+   [
+    "We made peace after a long dispute.",
+    [
+     "we made peace",
+     "after",
+     "a dispute",
+     "long"
+    ]
+   ]
+  ]
+ }
+}
