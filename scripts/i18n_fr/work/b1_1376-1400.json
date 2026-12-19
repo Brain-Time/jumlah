@@ -1,0 +1,927 @@
+{
+ "words": {
+  "1376": [
+   "réviser / vérifier",
+   "la révision / la vérification"
+  ],
+  "1377": [
+   "enregistrer",
+   "l’enregistrement / l’inscription"
+  ],
+  "1378": [
+   "dérober / voler",
+   "le vol"
+  ],
+  "1379": [
+   "encourager",
+   "l’encouragement"
+  ],
+  "1380": [
+   "plier",
+   "le pliage"
+  ],
+  "1381": [
+   "punir",
+   "la punition"
+  ],
+  "1382": [
+   "destituer / renvoyer",
+   "la destitution / le renvoi"
+  ],
+  "1383": [
+   "dédommager",
+   "le dédommagement"
+  ],
+  "1384": [
+   "expliquer / interpréter",
+   "l’explication / l’interprétation"
+  ],
+  "1385": [
+   "défaire / détacher",
+   "le fait de défaire"
+  ],
+  "1386": [
+   "comparer",
+   "la comparaison"
+  ],
+  "1387": [
+   "estimer / apprécier",
+   "l’estimation"
+  ],
+  "1388": [
+   "récompenser",
+   "la récompense"
+  ],
+  "1389": [
+   "rattraper",
+   "le fait de rattraper"
+  ],
+  "1390": [
+   "envelopper",
+   "le fait d’envelopper"
+  ],
+  "1391": [
+   "briller",
+   "l’éclat"
+  ],
+  "1392": [
+   "obtenir",
+   "l’obtention"
+  ],
+  "1393": [
+   "regretter",
+   "le regret"
+  ],
+  "1394": [
+   "vaincre / battre",
+   "la défaite / le fait de vaincre"
+  ],
+  "1395": [
+   "secouer",
+   "le secouement"
+  ],
+  "1396": [
+   "féliciter",
+   "les félicitations"
+  ],
+  "1397": [
+   "peser / mettre en balance",
+   "la mise en balance"
+  ],
+  "1398": [
+   "approuver / être d’accord",
+   "l’approbation / l’accord"
+  ],
+  "1399": [
+   "économiser / épargner",
+   "l’économie / l’épargne"
+  ],
+  "1400": [
+   "l’outil / l’instrument"
+  ]
+ },
+ "sentences": {
+  "1376": [
+   [
+    "L’étudiant a révisé la leçon avant l’examen.",
+    [
+     "a révisé",
+     "l’étudiant",
+     "la leçon",
+     "avant",
+     "l’examen"
+    ]
+   ],
+   [
+    "Le comptable a vérifié les calculs au bureau.",
+    [
+     "a vérifié",
+     "le comptable",
+     "les calculs",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "L’auteur a relu le livre avant la publication.",
+    [
+     "a révisé",
+     "l’auteur",
+     "le livre",
+     "avant",
+     "la publication"
+    ]
+   ]
+  ],
+  "1377": [
+   [
+    "Le présentateur a enregistré la nouvelle sur l’appareil.",
+    [
+     "a enregistré",
+     "le présentateur",
+     "la nouvelle",
+     "sur",
+     "l’appareil"
+    ]
+   ],
+   [
+    "L’étudiant a noté son absence dans le cahier.",
+    [
+     "a noté",
+     "l’étudiant",
+     "son absence",
+     "dans",
+     "le cahier"
+    ]
+   ],
+   [
+    "L’entreprise a consigné l’accord dans l’acte.",
+    [
+     "a consigné",
+     "l’entreprise",
+     "l’accord",
+     "dans",
+     "l’acte"
+    ]
+   ]
+  ],
+  "1378": [
+   [
+    "Le voleur a dérobé l’argent du commerçant pendant la nuit.",
+    [
+     "a dérobé",
+     "le voleur",
+     "l’argent",
+     "du commerçant",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "L’avocat a ôté aux gens leur confiance.",
+    [
+     "a ôté",
+     "l’avocat",
+     "la confiance",
+     "à",
+     "les gens"
+    ]
+   ],
+   [
+    "La guerre a ôté la liberté au peuple.",
+    [
+     "a ôté",
+     "la guerre",
+     "la liberté",
+     "à",
+     "le peuple"
+    ]
+   ]
+  ],
+  "1379": [
+   [
+    "L’entraîneur a encouragé les joueurs avant le match.",
+    [
+     "a encouragé",
+     "l’entraîneur",
+     "les joueurs",
+     "avant",
+     "le match"
+    ]
+   ],
+   [
+    "Le professeur a encouragé l’étudiant à continuer.",
+    [
+     "a encouragé",
+     "le professeur",
+     "l’étudiant",
+     "à",
+     "la poursuite"
+    ]
+   ],
+   [
+    "Le public a encouragé l’équipe par des applaudissements.",
+    [
+     "a encouragé",
+     "le public",
+     "l’équipe",
+     "par les applaudissements"
+    ]
+   ]
+  ],
+  "1380": [
+   [
+    "L’homme a plié les vêtements dans la valise.",
+    [
+     "a plié",
+     "l’homme",
+     "les vêtements",
+     "dans",
+     "la valise"
+    ]
+   ],
+   [
+    "La femme a plié le papier et l’a mis dans sa poche.",
+    [
+     "a plié",
+     "la femme",
+     "le papier",
+     "et l’a mis",
+     "dans",
+     "la poche"
+    ]
+   ],
+   [
+    "Le voyageur a replié la carte routière après son arrivée.",
+    [
+     "a replié",
+     "le voyageur",
+     "la carte",
+     "de la route",
+     "après",
+     "l’arrivée"
+    ]
+   ]
+  ],
+  "1381": [
+   [
+    "Le professeur a puni l’étudiant pour son retard.",
+    [
+     "a puni",
+     "le professeur",
+     "l’étudiant",
+     "pour",
+     "le retard"
+    ]
+   ],
+   [
+    "Le juge a puni le voleur d’une amende.",
+    [
+     "a puni",
+     "le juge",
+     "le voleur",
+     "par l’amende"
+    ]
+   ],
+   [
+    "Le père a puni son fils pour sa paresse.",
+    [
+     "a puni",
+     "le père",
+     "son fils",
+     "pour",
+     "la paresse"
+    ]
+   ]
+  ],
+  "1382": [
+   [
+    "Le directeur a destitué l’ouvrier de son poste.",
+    [
+     "a destitué",
+     "le directeur",
+     "l’ouvrier",
+     "de",
+     "son poste"
+    ]
+   ],
+   [
+    "Le gouvernement a destitué le fonctionnaire corrompu.",
+    [
+     "a destitué",
+     "le gouvernement",
+     "le fonctionnaire",
+     "corrompu"
+    ]
+   ],
+   [
+    "Le club a écarté l’arbitre du jeu pendant le match.",
+    [
+     "a écarté",
+     "le club",
+     "l’arbitre",
+     "de",
+     "le jeu",
+     "dans",
+     "le match"
+    ]
+   ]
+  ],
+  "1383": [
+   [
+    "Le directeur a dédommagé l’ouvrier de son absence avec de l’argent.",
+    [
+     "a dédommagé",
+     "le directeur",
+     "l’ouvrier",
+     "pour",
+     "l’absence",
+     "avec de l’argent"
+    ]
+   ],
+   [
+    "L’entreprise a dédommagé le client du préjudice.",
+    [
+     "a dédommagé",
+     "l’entreprise",
+     "le client",
+     "pour",
+     "le préjudice"
+    ]
+   ],
+   [
+    "Le temps a compensé la perte par le succès à la fin.",
+    [
+     "a compensé",
+     "le temps",
+     "la perte",
+     "par le succès",
+     "dans",
+     "la fin"
+    ]
+   ]
+  ],
+  "1384": [
+   [
+    "Le professeur a expliqué le problème aux élèves.",
+    [
+     "a expliqué",
+     "le professeur",
+     "le problème",
+     "aux élèves"
+    ]
+   ],
+   [
+    "Le médecin a interprété simplement le résultat de l’examen.",
+    [
+     "a interprété",
+     "le médecin",
+     "le résultat",
+     "de l’examen",
+     "simplement"
+    ]
+   ],
+   [
+    "Le scientifique a expliqué le phénomène dans le rapport.",
+    [
+     "a expliqué",
+     "le scientifique",
+     "le phénomène",
+     "dans",
+     "le rapport"
+    ]
+   ]
+  ],
+  "1385": [
+   [
+    "L’ingénieur a dévissé la vis de la machine.",
+    [
+     "a dévissé",
+     "l’ingénieur",
+     "la vis",
+     "dans",
+     "la machine"
+    ]
+   ],
+   [
+    "Le garçon a défait lentement le nœud de la corde.",
+    [
+     "a défait",
+     "le garçon",
+     "le nœud",
+     "de la corde",
+     "avec lenteur"
+    ]
+   ],
+   [
+    "Le roi a ôté les chaînes du prisonnier après la paix.",
+    [
+     "a ôté",
+     "le roi",
+     "les chaînes",
+     "du prisonnier",
+     "après",
+     "la paix"
+    ]
+   ]
+  ],
+  "1386": [
+   [
+    "Le chercheur a comparé les deux résultats dans l’étude.",
+    [
+     "a comparé",
+     "le chercheur",
+     "les deux résultats",
+     "dans",
+     "l’étude"
+    ]
+   ],
+   [
+    "Le professeur a comparé les prix au marché.",
+    [
+     "a comparé",
+     "le professeur",
+     "les prix",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "L’expert a comparé avec précision les deux plans de travail.",
+    [
+     "a comparé",
+     "l’expert",
+     "les deux plans",
+     "du travail",
+     "avec précision"
+    ]
+   ]
+  ],
+  "1387": [
+   [
+    "L’ingénieur a estimé approximativement le coût de la construction.",
+    [
+     "a estimé",
+     "l’ingénieur",
+     "le coût",
+     "de la construction",
+     "approximativement"
+    ]
+   ],
+   [
+    "Le directeur a apprécié l’effort des ouvriers à l’usine.",
+    [
+     "a apprécié",
+     "le directeur",
+     "l’effort",
+     "des ouvriers",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Le peuple a mesuré la valeur de la liberté après l’expérience.",
+    [
+     "a estimé",
+     "le peuple",
+     "la valeur",
+     "de la liberté",
+     "après",
+     "l’expérience"
+    ]
+   ]
+  ],
+  "1388": [
+   [
+    "Le directeur a récompensé l’ouvrier assidu par un prix.",
+    [
+     "a récompensé",
+     "le directeur",
+     "l’ouvrier",
+     "assidu",
+     "par un prix"
+    ]
+   ],
+   [
+    "L’entreprise a récompensé les employés pour leur succès.",
+    [
+     "a récompensé",
+     "l’entreprise",
+     "les employés",
+     "pour",
+     "le succès"
+    ]
+   ],
+   [
+    "Le père a récompensé son fils pour son bon travail.",
+    [
+     "a récompensé",
+     "le père",
+     "son fils",
+     "pour",
+     "le travail",
+     "bon"
+    ]
+   ]
+  ],
+  "1389": [
+   [
+    "L’invité a rattrapé le train avant le départ.",
+    [
+     "a rattrapé",
+     "l’invité",
+     "le train",
+     "avant",
+     "le départ"
+    ]
+   ],
+   [
+    "Le chasseur a rattrapé l’oiseau dans le ciel.",
+    [
+     "a rattrapé",
+     "le chasseur",
+     "l’oiseau",
+     "dans",
+     "le ciel"
+    ]
+   ],
+   [
+    "Le garçon a rattrapé ses compagnons au bout d’une heure.",
+    [
+     "a rattrapé",
+     "le garçon",
+     "ses compagnons",
+     "après",
+     "une heure"
+    ]
+   ]
+  ],
+  "1390": [
+   [
+    "L’homme a enveloppé l’appareil photo dans du papier.",
+    [
+     "a enveloppé",
+     "l’homme",
+     "le papier",
+     "autour de",
+     "l’appareil photo"
+    ]
+   ],
+   [
+    "La mère a enveloppé le garçon dans la couverture chaude.",
+    [
+     "a enveloppé",
+     "la mère",
+     "le garçon",
+     "dans la couverture",
+     "chaude"
+    ]
+   ],
+   [
+    "Le vendeur a enveloppé le pain dans du papier.",
+    [
+     "a enveloppé",
+     "le vendeur",
+     "le pain",
+     "dans",
+     "le papier"
+    ]
+   ]
+  ],
+  "1391": [
+   [
+    "La lune brillait dans le ciel clair.",
+    [
+     "a brillé",
+     "la lune",
+     "dans",
+     "le ciel",
+     "clair"
+    ]
+   ],
+   [
+    "L’or brillait au soleil.",
+    [
+     "a brillé",
+     "l’or",
+     "dans",
+     "le soleil"
+    ]
+   ],
+   [
+    "L’idée a soudain jailli dans l’esprit de l’ingénieur.",
+    [
+     "a brillé",
+     "l’idée",
+     "dans",
+     "l’esprit",
+     "de l’ingénieur",
+     "soudain"
+    ]
+   ]
+  ],
+  "1392": [
+   [
+    "L’étudiant a obtenu le premier prix au concours.",
+    [
+     "a obtenu",
+     "l’étudiant",
+     "le prix",
+     "premier",
+     "dans",
+     "le concours"
+    ]
+   ],
+   [
+    "L’ouvrier a gagné la satisfaction du directeur par un travail constant.",
+    [
+     "a obtenu",
+     "l’ouvrier",
+     "la satisfaction",
+     "du directeur",
+     "par le travail",
+     "constant"
+    ]
+   ],
+   [
+    "Le citoyen a obtenu son droit à la fin.",
+    [
+     "a obtenu",
+     "le citoyen",
+     "son droit",
+     "dans",
+     "la fin"
+    ]
+   ]
+  ],
+  "1393": [
+   [
+    "Le conducteur a regretté sa vitesse sur la route.",
+    [
+     "a regretté",
+     "le conducteur",
+     "la",
+     "vitesse",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "Le commerçant a regretté la vente des marchandises à bas prix.",
+    [
+     "a regretté",
+     "le commerçant",
+     "la",
+     "vente",
+     "des marchandises",
+     "à un prix",
+     "bas"
+    ]
+   ],
+   [
+    "Le jeune homme a regretté ses paroles colériques.",
+    [
+     "a regretté",
+     "le jeune homme",
+     "ses",
+     "paroles",
+     "colériques"
+    ]
+   ]
+  ],
+  "1394": [
+   [
+    "L’équipe a battu son adversaire en finale.",
+    [
+     "a battu",
+     "l’équipe",
+     "son adversaire",
+     "dans",
+     "le match",
+     "de finale"
+    ]
+   ],
+   [
+    "L’armée a vaincu l’ennemi dans la bataille.",
+    [
+     "a vaincu",
+     "l’armée",
+     "l’ennemi",
+     "dans",
+     "la bataille"
+    ]
+   ],
+   [
+    "Le joueur a battu ses amis aux échecs.",
+    [
+     "a battu",
+     "le joueur",
+     "ses amis",
+     "dans",
+     "le jeu",
+     "des échecs"
+    ]
+   ]
+  ],
+  "1395": [
+   [
+    "L’homme a secoué l’arbre pour faire tomber les fruits.",
+    [
+     "a secoué",
+     "l’homme",
+     "l’arbre",
+     "pour faire tomber",
+     "les fruits"
+    ]
+   ],
+   [
+    "Le garçon a secoué la tête d’étonnement.",
+    [
+     "a secoué",
+     "le garçon",
+     "sa tête",
+     "à cause de",
+     "l’étonnement"
+    ]
+   ],
+   [
+    "Le vent a secoué les portes de la maison pendant la nuit.",
+    [
+     "a secoué",
+     "le vent",
+     "les portes",
+     "de la maison",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1396": [
+   [
+    "Le directeur a félicité l’ouvrier pour son grand succès.",
+    [
+     "a félicité",
+     "le directeur",
+     "l’ouvrier",
+     "pour",
+     "le succès",
+     "grand"
+    ]
+   ],
+   [
+    "Les amis ont félicité les deux mariés le jour du mariage.",
+    [
+     "ont félicité",
+     "les amis",
+     "les deux mariés",
+     "dans",
+     "le jour",
+     "du mariage"
+    ]
+   ],
+   [
+    "Notre voisin nous a félicités le jour de la fête avec de bons vœux.",
+    [
+     "nous a félicités",
+     "le voisin",
+     "dans",
+     "le jour",
+     "de la fête",
+     "avec des vœux",
+     "bons"
+    ]
+   ]
+  ],
+  "1397": [
+   [
+    "Le comptable a mis en balance les dépenses et le revenu.",
+    [
+     "a mis en balance",
+     "le comptable",
+     "les dépenses",
+     "avec",
+     "le revenu"
+    ]
+   ],
+   [
+    "Le médecin a soigneusement comparé les deux résultats.",
+    [
+     "a pesé",
+     "le médecin",
+     "entre",
+     "les deux résultats",
+     "avec soin"
+    ]
+   ],
+   [
+    "Le directeur a pesé les avantages et les inconvénients.",
+    [
+     "a pesé",
+     "le directeur",
+     "entre",
+     "les avantages",
+     "et les inconvénients"
+    ]
+   ]
+  ],
+  "1398": [
+   [
+    "Le directeur a approuvé le nouveau projet.",
+    [
+     "a approuvé",
+     "le directeur",
+     "à",
+     "le projet",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le père a consenti au voyage de son fils à l’étranger.",
+    [
+     "a consenti",
+     "le père",
+     "à",
+     "le voyage",
+     "de son fils",
+     "vers",
+     "l’étranger"
+    ]
+   ],
+   [
+    "Les ouvriers ont approuvé la proposition pendant la réunion.",
+    [
+     "ont approuvé",
+     "les ouvriers",
+     "à",
+     "la proposition",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1399": [
+   [
+    "Le directeur a économisé de l’argent dans le projet.",
+    [
+     "a économisé",
+     "le directeur",
+     "l’argent",
+     "dans",
+     "le projet"
+    ]
+   ],
+   [
+    "La famille a économisé l’énergie à la maison.",
+    [
+     "a économisé",
+     "la famille",
+     "l’énergie",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "Le commerçant a mis de côté chaque année une partie du bénéfice.",
+    [
+     "a économisé",
+     "le commerçant",
+     "une partie",
+     "de",
+     "le bénéfice",
+     "chaque",
+     "année"
+    ]
+   ]
+  ],
+  "1400": [
+   [
+    "Un nouvel outil est dans la boîte à outils.",
+    [
+     "un outil",
+     "nouveau",
+     "dans",
+     "la boîte",
+     "des outils"
+    ]
+   ],
+   [
+    "L’outil du forgeron est très tranchant.",
+    [
+     "l’outil",
+     "de la forge",
+     "tranchant",
+     "très"
+    ]
+   ],
+   [
+    "L’instrument d’écriture est sur la table.",
+    [
+     "l’instrument",
+     "de l’écriture",
+     "sur",
+     "la table"
+    ]
+   ]
+  ]
+ }
+}

@@ -43183,5 +43183,1849 @@
 "de l’homme",
 "soudain"
 ]
+},
+{
+"word_id": 1351,
+"index": 0,
+"translation": "Le directeur a félicité l’ouvrier pour son succès.",
+"analysis": [
+"a félicité",
+"le directeur",
+"l’ouvrier",
+"pour",
+"son succès"
+]
+},
+{
+"word_id": 1351,
+"index": 1,
+"translation": "Le père a béni son fils le jour de la fête.",
+"analysis": [
+"a béni",
+"le père",
+"son fils",
+"dans",
+"le jour",
+"de la fête"
+]
+},
+{
+"word_id": 1351,
+"index": 2,
+"translation": "Tout le monde a béni le nouveau mariage.",
+"analysis": [
+"ont béni",
+"tous",
+"le mariage",
+"nouveau"
+]
+},
+{
+"word_id": 1352,
+"index": 0,
+"translation": "Le patient souffrait de douleurs au ventre.",
+"analysis": [
+"a souffert",
+"le patient",
+"de",
+"les douleurs",
+"dans",
+"son ventre"
+]
+},
+{
+"word_id": 1352,
+"index": 1,
+"translation": "L’homme a souffert de la perte de son vieil ami.",
+"analysis": [
+"a souffert",
+"l’homme",
+"de la perte",
+"de son ami",
+"ancien"
+]
+},
+{
+"word_id": 1352,
+"index": 2,
+"translation": "La mère a souffert de l’absence de son fils.",
+"analysis": [
+"a souffert",
+"la mère",
+"de",
+"l’absence",
+"de son fils"
+]
+},
+{
+"word_id": 1353,
+"index": 0,
+"translation": "Le garçon a suivi l’émission à la télévision.",
+"analysis": [
+"a suivi",
+"le garçon",
+"l’émission",
+"à",
+"la télévision"
+]
+},
+{
+"word_id": 1353,
+"index": 1,
+"translation": "L’ouvrier a poursuivi son travail à l’usine avec soin.",
+"analysis": [
+"a poursuivi",
+"l’ouvrier",
+"son travail",
+"dans",
+"l’usine",
+"avec précision"
+]
+},
+{
+"word_id": 1353,
+"index": 2,
+"translation": "L’enquêteur a poursuivi le voleur dans la rue.",
+"analysis": [
+"a poursuivi",
+"l’enquêteur",
+"le voleur",
+"dans",
+"la rue"
+]
+},
+{
+"word_id": 1354,
+"index": 0,
+"translation": "Les deux amis ont échangé des cadeaux pendant la fête.",
+"analysis": [
+"ont échangé",
+"les deux amis",
+"les cadeaux",
+"dans",
+"la fête"
+]
+},
+{
+"word_id": 1354,
+"index": 1,
+"translation": "Les deux entreprises ont échangé leurs expériences pendant la réunion.",
+"analysis": [
+"ont échangé",
+"les deux entreprises",
+"les expériences",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1354,
+"index": 2,
+"translation": "Les deux hommes ont échangé leurs adresses au marché.",
+"analysis": [
+"ont échangé",
+"les deux hommes",
+"les adresses",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1355,
+"index": 0,
+"translation": "Le joueur a défié son adversaire dans le stade.",
+"analysis": [
+"a défié",
+"le joueur",
+"son adversaire",
+"dans",
+"le stade"
+]
+},
+{
+"word_id": 1355,
+"index": 1,
+"translation": "L’étudiant s’est défié d’étudier davantage.",
+"analysis": [
+"a défié",
+"l’étudiant",
+"lui-même",
+"pour l’étude",
+"davantage"
+]
+},
+{
+"word_id": 1355,
+"index": 2,
+"translation": "L’ingénieur a défié les difficultés de la construction.",
+"analysis": [
+"a défié",
+"l’ingénieur",
+"les difficultés",
+"dans",
+"la construction"
+]
+},
+{
+"word_id": 1356,
+"index": 0,
+"translation": "Le directeur a maîtrisé la situation calmement.",
+"analysis": [
+"a maîtrisé",
+"le directeur",
+"la",
+"situation",
+"avec calme"
+]
+},
+{
+"word_id": 1356,
+"index": 1,
+"translation": "Le conducteur maîtrisait la voiture sur la route.",
+"analysis": [
+"a maîtrisé",
+"le conducteur",
+"la",
+"voiture",
+"sur",
+"la route"
+]
+},
+{
+"word_id": 1356,
+"index": 2,
+"translation": "Le professeur a gardé le contrôle de la classe pleine.",
+"analysis": [
+"a maîtrisé",
+"le professeur",
+"la",
+"classe",
+"pleine"
+]
+},
+{
+"word_id": 1357,
+"index": 0,
+"translation": "Le garçon est resté en arrière de ses compagnons pendant le voyage.",
+"analysis": [
+"est resté en arrière",
+"le garçon",
+"de",
+"ses compagnons",
+"dans",
+"le voyage"
+]
+},
+{
+"word_id": 1357,
+"index": 1,
+"translation": "Le pays est resté en retard sur le monde dans l’industrie.",
+"analysis": [
+"est resté en retard",
+"le pays",
+"par rapport à",
+"le monde",
+"dans",
+"l’industrie"
+]
+},
+{
+"word_id": 1357,
+"index": 2,
+"translation": "L’oiseau blessé est resté en arrière de la volée.",
+"analysis": [
+"est resté en arrière",
+"l’oiseau",
+"blessé",
+"de",
+"la volée"
+]
+},
+{
+"word_id": 1358,
+"index": 0,
+"translation": "L’invité a goûté le plat à la maison.",
+"analysis": [
+"a goûté",
+"l’invité",
+"le plat",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 1358,
+"index": 1,
+"translation": "Le garçon a goûté le lait frais le matin.",
+"analysis": [
+"a goûté",
+"le garçon",
+"le lait",
+"frais",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1358,
+"index": 2,
+"translation": "Le cuisinier a goûté le sel dans la soupe.",
+"analysis": [
+"a goûté",
+"le cuisinier",
+"le sel",
+"dans",
+"la soupe"
+]
+},
+{
+"word_id": 1359,
+"index": 0,
+"translation": "Le patient a guéri de la maladie après une semaine.",
+"analysis": [
+"a guéri",
+"le patient",
+"de",
+"la maladie",
+"après",
+"une semaine"
+]
+},
+{
+"word_id": 1359,
+"index": 1,
+"translation": "La blessure à la main a guéri vite.",
+"analysis": [
+"a guéri",
+"la blessure",
+"dans",
+"la main",
+"rapidement"
+]
+},
+{
+"word_id": 1359,
+"index": 2,
+"translation": "L’économie s’est remise de la crise cette année.",
+"analysis": [
+"s’est remise",
+"l’économie",
+"de",
+"la crise",
+"dans",
+"l’année"
+]
+},
+{
+"word_id": 1360,
+"index": 0,
+"translation": "L’employé s’est montré aimable envers le client.",
+"analysis": [
+"a traité",
+"l’employé",
+"avec",
+"le client",
+"avec amabilité"
+]
+},
+{
+"word_id": 1360,
+"index": 1,
+"translation": "Le professeur a traité avec sagesse l’étudiant difficile.",
+"analysis": [
+"a traité",
+"le professeur",
+"avec",
+"l’étudiant",
+"difficile",
+"avec sagesse"
+]
+},
+{
+"word_id": 1360,
+"index": 2,
+"translation": "L’entreprise travaillait avec le fournisseur depuis des années.",
+"analysis": [
+"a travaillé",
+"l’entreprise",
+"avec",
+"le fournisseur",
+"depuis",
+"des années"
+]
+},
+{
+"word_id": 1361,
+"index": 0,
+"translation": "Le garçon s’est habitué à se réveiller tôt.",
+"analysis": [
+"s’est habitué",
+"le garçon",
+"à",
+"le réveil",
+"tôt"
+]
+},
+{
+"word_id": 1361,
+"index": 1,
+"translation": "La femme s’est habituée au travail à l’usine.",
+"analysis": [
+"s’est habituée",
+"la femme",
+"à",
+"le travail",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1361,
+"index": 2,
+"translation": "Le peuple s’est habitué à la liberté après les guerres.",
+"analysis": [
+"s’est habitué",
+"le peuple",
+"à",
+"la liberté",
+"après",
+"les guerres"
+]
+},
+{
+"word_id": 1362,
+"index": 0,
+"translation": "L’étudiant a souhaité réussir l’examen.",
+"analysis": [
+"a souhaité",
+"l’étudiant",
+"la réussite",
+"dans",
+"l’examen"
+]
+},
+{
+"word_id": 1362,
+"index": 1,
+"translation": "La mère souhaitait chaque jour du bien à ses enfants.",
+"analysis": [
+"a souhaité",
+"la mère",
+"le bien",
+"à ses enfants",
+"chaque",
+"jour"
+]
+},
+{
+"word_id": 1362,
+"index": 2,
+"translation": "Nous avons souhaité la paix à nos voisins pendant la fête.",
+"analysis": [
+"nous avons souhaité",
+"la paix",
+"à nos voisins",
+"dans",
+"la fête"
+]
+},
+{
+"word_id": 1363,
+"index": 0,
+"translation": "Les deux hommes ont rivalisé pour le premier prix.",
+"analysis": [
+"ont rivalisé",
+"les deux hommes",
+"pour",
+"le prix",
+"premier"
+]
+},
+{
+"word_id": 1363,
+"index": 1,
+"translation": "Les entreprises ont rivalisé dans la nouvelle industrie.",
+"analysis": [
+"ont rivalisé",
+"les entreprises",
+"dans",
+"l’industrie",
+"nouvelle"
+]
+},
+{
+"word_id": 1363,
+"index": 2,
+"translation": "Les joueurs ont rivalisé dans le grand stade.",
+"analysis": [
+"ont rivalisé",
+"les joueurs",
+"dans",
+"le stade",
+"grand"
+]
+},
+{
+"word_id": 1364,
+"index": 0,
+"translation": "L’enquêteur a traité le sujet dans le rapport.",
+"analysis": [
+"a traité",
+"l’enquêteur",
+"le sujet",
+"dans",
+"le rapport"
+]
+},
+{
+"word_id": 1364,
+"index": 1,
+"translation": "L’ouvrier a pris le déjeuner pendant la pause.",
+"analysis": [
+"a pris",
+"l’ouvrier",
+"le déjeuner",
+"dans",
+"la pause"
+]
+},
+{
+"word_id": 1364,
+"index": 2,
+"translation": "Le journal a traité l’actualité du jour en détail.",
+"analysis": [
+"a traité",
+"le journal",
+"les nouvelles",
+"du jour",
+"en détail"
+]
+},
+{
+"word_id": 1365,
+"index": 0,
+"translation": "L’invité s’est préparé tôt le matin pour le voyage.",
+"analysis": [
+"s’est préparé",
+"l’invité",
+"pour le voyage",
+"dans",
+"le matin",
+"tôt"
+]
+},
+{
+"word_id": 1365,
+"index": 1,
+"translation": "Le soldat s’est préparé au combat sur le front.",
+"analysis": [
+"s’est préparé",
+"le soldat",
+"au combat",
+"sur",
+"le front"
+]
+},
+{
+"word_id": 1365,
+"index": 2,
+"translation": "Je me suis préparé à l’entretien avec des vêtements élégants.",
+"analysis": [
+"je me suis préparé",
+"à l’entretien",
+"avec des vêtements",
+"élégants"
+]
+},
+{
+"word_id": 1366,
+"index": 0,
+"translation": "La réponse correspondait à la question à l’examen.",
+"analysis": [
+"a concordé",
+"la réponse",
+"avec",
+"la question",
+"dans",
+"l’examen"
+]
+},
+{
+"word_id": 1366,
+"index": 1,
+"translation": "Les deux avis ont fini par concorder pendant la réunion.",
+"analysis": [
+"ont concordé",
+"les deux avis",
+"dans",
+"la réunion",
+"enfin"
+]
+},
+{
+"word_id": 1366,
+"index": 2,
+"translation": "Les horloges concordaient dans toutes les pièces.",
+"analysis": [
+"ont concordé",
+"les horloges",
+"dans",
+"toutes",
+"les pièces"
+]
+},
+{
+"word_id": 1367,
+"index": 0,
+"translation": "L’homme s’est rendu au marché le matin.",
+"analysis": [
+"s’est dirigé",
+"l’homme",
+"vers",
+"le marché",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1367,
+"index": 1,
+"translation": "La voiture s’est dirigée vers la ville.",
+"analysis": [
+"s’est dirigée",
+"la voiture",
+"vers",
+"la ville"
+]
+},
+{
+"word_id": 1367,
+"index": 2,
+"translation": "L’étudiant s’est rendu à la bibliothèque après le cours.",
+"analysis": [
+"s’est dirigé",
+"l’étudiant",
+"vers",
+"la bibliothèque",
+"après",
+"le cours"
+]
+},
+{
+"word_id": 1368,
+"index": 0,
+"translation": "Le nouveau directeur a pris la direction de l’entreprise.",
+"analysis": [
+"a pris en charge",
+"le directeur",
+"nouveau",
+"la direction",
+"de l’entreprise"
+]
+},
+{
+"word_id": 1368,
+"index": 1,
+"translation": "Le comptable a pris en charge les comptes de l’usine.",
+"analysis": [
+"a pris en charge",
+"le comptable",
+"les comptes",
+"de l’usine"
+]
+},
+{
+"word_id": 1368,
+"index": 2,
+"translation": "La femme a assumé la responsabilité de la grande maison.",
+"analysis": [
+"a assumé",
+"la femme",
+"la responsabilité",
+"de la maison",
+"grande"
+]
+},
+{
+"word_id": 1369,
+"index": 0,
+"translation": "Le professeur a fixé la date de l’examen en classe.",
+"analysis": [
+"a fixé",
+"le professeur",
+"la date",
+"de l’examen",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1369,
+"index": 1,
+"translation": "Le médecin a déterminé précisément la cause de la maladie.",
+"analysis": [
+"a déterminé",
+"le médecin",
+"la cause",
+"de la maladie",
+"avec précision"
+]
+},
+{
+"word_id": 1369,
+"index": 2,
+"translation": "La loi a fixé les droits des ouvriers dans l’usine.",
+"analysis": [
+"a fixé",
+"la loi",
+"les droits",
+"des ouvriers",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1370,
+"index": 0,
+"translation": "L’écrivain a rédigé un nouveau livre sur la civilisation.",
+"analysis": [
+"a rédigé",
+"l’écrivain",
+"un livre",
+"nouveau",
+"sur",
+"la civilisation"
+]
+},
+{
+"word_id": 1370,
+"index": 1,
+"translation": "L’avocat a libéré l’accusé de l’accusation.",
+"analysis": [
+"a libéré",
+"l’avocat",
+"l’accusé",
+"de",
+"l’accusation"
+]
+},
+{
+"word_id": 1370,
+"index": 2,
+"translation": "Le journaliste a rédigé l’article au bureau.",
+"analysis": [
+"a rédigé",
+"le journaliste",
+"l’article",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1371,
+"index": 0,
+"translation": "L’équipe a réussi au concours.",
+"analysis": [
+"a réalisé",
+"l’équipe",
+"le succès",
+"dans",
+"le concours"
+]
+},
+{
+"word_id": 1371,
+"index": 1,
+"translation": "L’étudiant a réalisé son rêve avec sérieux et application.",
+"analysis": [
+"a réalisé",
+"l’étudiant",
+"son rêve",
+"avec le sérieux",
+"et l’application"
+]
+},
+{
+"word_id": 1371,
+"index": 2,
+"translation": "L’enquêteur a instruit l’affaire au tribunal.",
+"analysis": [
+"a enquêté",
+"l’enquêteur",
+"sur",
+"l’affaire",
+"dans",
+"le tribunal"
+]
+},
+{
+"word_id": 1372,
+"index": 0,
+"translation": "Le voleur a trompé les gens avec de belles paroles.",
+"analysis": [
+"a trompé",
+"le voleur",
+"les gens",
+"par des paroles",
+"belles"
+]
+},
+{
+"word_id": 1372,
+"index": 1,
+"translation": "Le commerçant a trompé les clients avec un prix élevé.",
+"analysis": [
+"a trompé",
+"le commerçant",
+"les clients",
+"par le prix",
+"élevé"
+]
+},
+{
+"word_id": 1372,
+"index": 2,
+"translation": "La femme a trompé son voisin par une fausse promesse.",
+"analysis": [
+"a trompé",
+"la femme",
+"son voisin",
+"par la promesse",
+"fausse"
+]
+},
+{
+"word_id": 1373,
+"index": 0,
+"translation": "La lune a tourné autour de la terre pendant la nuit.",
+"analysis": [
+"a tourné",
+"la lune",
+"autour de",
+"la terre",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1373,
+"index": 1,
+"translation": "Le garçon a tourné vite autour de la maison.",
+"analysis": [
+"a tourné",
+"le garçon",
+"autour de",
+"la maison",
+"rapidement"
+]
+},
+{
+"word_id": 1373,
+"index": 2,
+"translation": "La conversation a tourné autour du nouveau projet.",
+"analysis": [
+"a tourné",
+"la conversation",
+"autour de",
+"le projet",
+"nouveau"
+]
+},
+{
+"word_id": 1374,
+"index": 0,
+"translation": "La neige a fondu vite au soleil.",
+"analysis": [
+"a fondu",
+"la neige",
+"dans",
+"le soleil",
+"rapidement"
+]
+},
+{
+"word_id": 1374,
+"index": 1,
+"translation": "Le beurre a fondu sur le pain chaud.",
+"analysis": [
+"a fondu",
+"le beurre",
+"sur",
+"le pain",
+"chaud"
+]
+},
+{
+"word_id": 1374,
+"index": 2,
+"translation": "Le cœur du père a fondu quand il a vu son fils.",
+"analysis": [
+"a fondu",
+"le cœur",
+"du père",
+"quand",
+"il a vu",
+"son fils"
+]
+},
+{
+"word_id": 1375,
+"index": 0,
+"translation": "Le directeur a blâmé l’ouvrier paresseux devant tous.",
+"analysis": [
+"a blâmé",
+"le directeur",
+"l’ouvrier",
+"paresseux",
+"devant",
+"tous"
+]
+},
+{
+"word_id": 1375,
+"index": 1,
+"translation": "Le professeur a blâmé les erreurs du cahier.",
+"analysis": [
+"a blâmé",
+"le professeur",
+"les erreurs",
+"dans",
+"le cahier"
+]
+},
+{
+"word_id": 1375,
+"index": 2,
+"translation": "Les gens ont désapprouvé ce comportement dans la société.",
+"analysis": [
+"ont blâmé",
+"les gens",
+"ce",
+"comportement",
+"dans",
+"la société"
+]
+},
+{
+"word_id": 1376,
+"index": 0,
+"translation": "L’étudiant a révisé la leçon avant l’examen.",
+"analysis": [
+"a révisé",
+"l’étudiant",
+"la leçon",
+"avant",
+"l’examen"
+]
+},
+{
+"word_id": 1376,
+"index": 1,
+"translation": "Le comptable a vérifié les calculs au bureau.",
+"analysis": [
+"a vérifié",
+"le comptable",
+"les calculs",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1376,
+"index": 2,
+"translation": "L’auteur a relu le livre avant la publication.",
+"analysis": [
+"a révisé",
+"l’auteur",
+"le livre",
+"avant",
+"la publication"
+]
+},
+{
+"word_id": 1377,
+"index": 0,
+"translation": "Le présentateur a enregistré la nouvelle sur l’appareil.",
+"analysis": [
+"a enregistré",
+"le présentateur",
+"la nouvelle",
+"sur",
+"l’appareil"
+]
+},
+{
+"word_id": 1377,
+"index": 1,
+"translation": "L’étudiant a noté son absence dans le cahier.",
+"analysis": [
+"a noté",
+"l’étudiant",
+"son absence",
+"dans",
+"le cahier"
+]
+},
+{
+"word_id": 1377,
+"index": 2,
+"translation": "L’entreprise a consigné l’accord dans l’acte.",
+"analysis": [
+"a consigné",
+"l’entreprise",
+"l’accord",
+"dans",
+"l’acte"
+]
+},
+{
+"word_id": 1378,
+"index": 0,
+"translation": "Le voleur a dérobé l’argent du commerçant pendant la nuit.",
+"analysis": [
+"a dérobé",
+"le voleur",
+"l’argent",
+"du commerçant",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1378,
+"index": 1,
+"translation": "L’avocat a ôté aux gens leur confiance.",
+"analysis": [
+"a ôté",
+"l’avocat",
+"la confiance",
+"à",
+"les gens"
+]
+},
+{
+"word_id": 1378,
+"index": 2,
+"translation": "La guerre a ôté la liberté au peuple.",
+"analysis": [
+"a ôté",
+"la guerre",
+"la liberté",
+"à",
+"le peuple"
+]
+},
+{
+"word_id": 1379,
+"index": 0,
+"translation": "L’entraîneur a encouragé les joueurs avant le match.",
+"analysis": [
+"a encouragé",
+"l’entraîneur",
+"les joueurs",
+"avant",
+"le match"
+]
+},
+{
+"word_id": 1379,
+"index": 1,
+"translation": "Le professeur a encouragé l’étudiant à continuer.",
+"analysis": [
+"a encouragé",
+"le professeur",
+"l’étudiant",
+"à",
+"la poursuite"
+]
+},
+{
+"word_id": 1379,
+"index": 2,
+"translation": "Le public a encouragé l’équipe par des applaudissements.",
+"analysis": [
+"a encouragé",
+"le public",
+"l’équipe",
+"par les applaudissements"
+]
+},
+{
+"word_id": 1380,
+"index": 0,
+"translation": "L’homme a plié les vêtements dans la valise.",
+"analysis": [
+"a plié",
+"l’homme",
+"les vêtements",
+"dans",
+"la valise"
+]
+},
+{
+"word_id": 1380,
+"index": 1,
+"translation": "La femme a plié le papier et l’a mis dans sa poche.",
+"analysis": [
+"a plié",
+"la femme",
+"le papier",
+"et l’a mis",
+"dans",
+"la poche"
+]
+},
+{
+"word_id": 1380,
+"index": 2,
+"translation": "Le voyageur a replié la carte routière après son arrivée.",
+"analysis": [
+"a replié",
+"le voyageur",
+"la carte",
+"de la route",
+"après",
+"l’arrivée"
+]
+},
+{
+"word_id": 1381,
+"index": 0,
+"translation": "Le professeur a puni l’étudiant pour son retard.",
+"analysis": [
+"a puni",
+"le professeur",
+"l’étudiant",
+"pour",
+"le retard"
+]
+},
+{
+"word_id": 1381,
+"index": 1,
+"translation": "Le juge a puni le voleur d’une amende.",
+"analysis": [
+"a puni",
+"le juge",
+"le voleur",
+"par l’amende"
+]
+},
+{
+"word_id": 1381,
+"index": 2,
+"translation": "Le père a puni son fils pour sa paresse.",
+"analysis": [
+"a puni",
+"le père",
+"son fils",
+"pour",
+"la paresse"
+]
+},
+{
+"word_id": 1382,
+"index": 0,
+"translation": "Le directeur a destitué l’ouvrier de son poste.",
+"analysis": [
+"a destitué",
+"le directeur",
+"l’ouvrier",
+"de",
+"son poste"
+]
+},
+{
+"word_id": 1382,
+"index": 1,
+"translation": "Le gouvernement a destitué le fonctionnaire corrompu.",
+"analysis": [
+"a destitué",
+"le gouvernement",
+"le fonctionnaire",
+"corrompu"
+]
+},
+{
+"word_id": 1382,
+"index": 2,
+"translation": "Le club a écarté l’arbitre du jeu pendant le match.",
+"analysis": [
+"a écarté",
+"le club",
+"l’arbitre",
+"de",
+"le jeu",
+"dans",
+"le match"
+]
+},
+{
+"word_id": 1383,
+"index": 0,
+"translation": "Le directeur a dédommagé l’ouvrier de son absence avec de l’argent.",
+"analysis": [
+"a dédommagé",
+"le directeur",
+"l’ouvrier",
+"pour",
+"l’absence",
+"avec de l’argent"
+]
+},
+{
+"word_id": 1383,
+"index": 1,
+"translation": "L’entreprise a dédommagé le client du préjudice.",
+"analysis": [
+"a dédommagé",
+"l’entreprise",
+"le client",
+"pour",
+"le préjudice"
+]
+},
+{
+"word_id": 1383,
+"index": 2,
+"translation": "Le temps a compensé la perte par le succès à la fin.",
+"analysis": [
+"a compensé",
+"le temps",
+"la perte",
+"par le succès",
+"dans",
+"la fin"
+]
+},
+{
+"word_id": 1384,
+"index": 0,
+"translation": "Le professeur a expliqué le problème aux élèves.",
+"analysis": [
+"a expliqué",
+"le professeur",
+"le problème",
+"aux élèves"
+]
+},
+{
+"word_id": 1384,
+"index": 1,
+"translation": "Le médecin a interprété simplement le résultat de l’examen.",
+"analysis": [
+"a interprété",
+"le médecin",
+"le résultat",
+"de l’examen",
+"simplement"
+]
+},
+{
+"word_id": 1384,
+"index": 2,
+"translation": "Le scientifique a expliqué le phénomène dans le rapport.",
+"analysis": [
+"a expliqué",
+"le scientifique",
+"le phénomène",
+"dans",
+"le rapport"
+]
+},
+{
+"word_id": 1385,
+"index": 0,
+"translation": "L’ingénieur a dévissé la vis de la machine.",
+"analysis": [
+"a dévissé",
+"l’ingénieur",
+"la vis",
+"dans",
+"la machine"
+]
+},
+{
+"word_id": 1385,
+"index": 1,
+"translation": "Le garçon a défait lentement le nœud de la corde.",
+"analysis": [
+"a défait",
+"le garçon",
+"le nœud",
+"de la corde",
+"avec lenteur"
+]
+},
+{
+"word_id": 1385,
+"index": 2,
+"translation": "Le roi a ôté les chaînes du prisonnier après la paix.",
+"analysis": [
+"a ôté",
+"le roi",
+"les chaînes",
+"du prisonnier",
+"après",
+"la paix"
+]
+},
+{
+"word_id": 1386,
+"index": 0,
+"translation": "Le chercheur a comparé les deux résultats dans l’étude.",
+"analysis": [
+"a comparé",
+"le chercheur",
+"les deux résultats",
+"dans",
+"l’étude"
+]
+},
+{
+"word_id": 1386,
+"index": 1,
+"translation": "Le professeur a comparé les prix au marché.",
+"analysis": [
+"a comparé",
+"le professeur",
+"les prix",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1386,
+"index": 2,
+"translation": "L’expert a comparé avec précision les deux plans de travail.",
+"analysis": [
+"a comparé",
+"l’expert",
+"les deux plans",
+"du travail",
+"avec précision"
+]
+},
+{
+"word_id": 1387,
+"index": 0,
+"translation": "L’ingénieur a estimé approximativement le coût de la construction.",
+"analysis": [
+"a estimé",
+"l’ingénieur",
+"le coût",
+"de la construction",
+"approximativement"
+]
+},
+{
+"word_id": 1387,
+"index": 1,
+"translation": "Le directeur a apprécié l’effort des ouvriers à l’usine.",
+"analysis": [
+"a apprécié",
+"le directeur",
+"l’effort",
+"des ouvriers",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1387,
+"index": 2,
+"translation": "Le peuple a mesuré la valeur de la liberté après l’expérience.",
+"analysis": [
+"a estimé",
+"le peuple",
+"la valeur",
+"de la liberté",
+"après",
+"l’expérience"
+]
+},
+{
+"word_id": 1388,
+"index": 0,
+"translation": "Le directeur a récompensé l’ouvrier assidu par un prix.",
+"analysis": [
+"a récompensé",
+"le directeur",
+"l’ouvrier",
+"assidu",
+"par un prix"
+]
+},
+{
+"word_id": 1388,
+"index": 1,
+"translation": "L’entreprise a récompensé les employés pour leur succès.",
+"analysis": [
+"a récompensé",
+"l’entreprise",
+"les employés",
+"pour",
+"le succès"
+]
+},
+{
+"word_id": 1388,
+"index": 2,
+"translation": "Le père a récompensé son fils pour son bon travail.",
+"analysis": [
+"a récompensé",
+"le père",
+"son fils",
+"pour",
+"le travail",
+"bon"
+]
+},
+{
+"word_id": 1389,
+"index": 0,
+"translation": "L’invité a rattrapé le train avant le départ.",
+"analysis": [
+"a rattrapé",
+"l’invité",
+"le train",
+"avant",
+"le départ"
+]
+},
+{
+"word_id": 1389,
+"index": 1,
+"translation": "Le chasseur a rattrapé l’oiseau dans le ciel.",
+"analysis": [
+"a rattrapé",
+"le chasseur",
+"l’oiseau",
+"dans",
+"le ciel"
+]
+},
+{
+"word_id": 1389,
+"index": 2,
+"translation": "Le garçon a rattrapé ses compagnons au bout d’une heure.",
+"analysis": [
+"a rattrapé",
+"le garçon",
+"ses compagnons",
+"après",
+"une heure"
+]
+},
+{
+"word_id": 1390,
+"index": 0,
+"translation": "L’homme a enveloppé l’appareil photo dans du papier.",
+"analysis": [
+"a enveloppé",
+"l’homme",
+"le papier",
+"autour de",
+"l’appareil photo"
+]
+},
+{
+"word_id": 1390,
+"index": 1,
+"translation": "La mère a enveloppé le garçon dans la couverture chaude.",
+"analysis": [
+"a enveloppé",
+"la mère",
+"le garçon",
+"dans la couverture",
+"chaude"
+]
+},
+{
+"word_id": 1390,
+"index": 2,
+"translation": "Le vendeur a enveloppé le pain dans du papier.",
+"analysis": [
+"a enveloppé",
+"le vendeur",
+"le pain",
+"dans",
+"le papier"
+]
+},
+{
+"word_id": 1391,
+"index": 0,
+"translation": "La lune brillait dans le ciel clair.",
+"analysis": [
+"a brillé",
+"la lune",
+"dans",
+"le ciel",
+"clair"
+]
+},
+{
+"word_id": 1391,
+"index": 1,
+"translation": "L’or brillait au soleil.",
+"analysis": [
+"a brillé",
+"l’or",
+"dans",
+"le soleil"
+]
+},
+{
+"word_id": 1391,
+"index": 2,
+"translation": "L’idée a soudain jailli dans l’esprit de l’ingénieur.",
+"analysis": [
+"a brillé",
+"l’idée",
+"dans",
+"l’esprit",
+"de l’ingénieur",
+"soudain"
+]
+},
+{
+"word_id": 1392,
+"index": 0,
+"translation": "L’étudiant a obtenu le premier prix au concours.",
+"analysis": [
+"a obtenu",
+"l’étudiant",
+"le prix",
+"premier",
+"dans",
+"le concours"
+]
+},
+{
+"word_id": 1392,
+"index": 1,
+"translation": "L’ouvrier a gagné la satisfaction du directeur par un travail constant.",
+"analysis": [
+"a obtenu",
+"l’ouvrier",
+"la satisfaction",
+"du directeur",
+"par le travail",
+"constant"
+]
+},
+{
+"word_id": 1392,
+"index": 2,
+"translation": "Le citoyen a obtenu son droit à la fin.",
+"analysis": [
+"a obtenu",
+"le citoyen",
+"son droit",
+"dans",
+"la fin"
+]
+},
+{
+"word_id": 1393,
+"index": 0,
+"translation": "Le conducteur a regretté sa vitesse sur la route.",
+"analysis": [
+"a regretté",
+"le conducteur",
+"la",
+"vitesse",
+"sur",
+"la route"
+]
+},
+{
+"word_id": 1393,
+"index": 1,
+"translation": "Le commerçant a regretté la vente des marchandises à bas prix.",
+"analysis": [
+"a regretté",
+"le commerçant",
+"la",
+"vente",
+"des marchandises",
+"à un prix",
+"bas"
+]
+},
+{
+"word_id": 1393,
+"index": 2,
+"translation": "Le jeune homme a regretté ses paroles colériques.",
+"analysis": [
+"a regretté",
+"le jeune homme",
+"ses",
+"paroles",
+"colériques"
+]
+},
+{
+"word_id": 1394,
+"index": 0,
+"translation": "L’équipe a battu son adversaire en finale.",
+"analysis": [
+"a battu",
+"l’équipe",
+"son adversaire",
+"dans",
+"le match",
+"de finale"
+]
+},
+{
+"word_id": 1394,
+"index": 1,
+"translation": "L’armée a vaincu l’ennemi dans la bataille.",
+"analysis": [
+"a vaincu",
+"l’armée",
+"l’ennemi",
+"dans",
+"la bataille"
+]
+},
+{
+"word_id": 1394,
+"index": 2,
+"translation": "Le joueur a battu ses amis aux échecs.",
+"analysis": [
+"a battu",
+"le joueur",
+"ses amis",
+"dans",
+"le jeu",
+"des échecs"
+]
+},
+{
+"word_id": 1395,
+"index": 0,
+"translation": "L’homme a secoué l’arbre pour faire tomber les fruits.",
+"analysis": [
+"a secoué",
+"l’homme",
+"l’arbre",
+"pour faire tomber",
+"les fruits"
+]
+},
+{
+"word_id": 1395,
+"index": 1,
+"translation": "Le garçon a secoué la tête d’étonnement.",
+"analysis": [
+"a secoué",
+"le garçon",
+"sa tête",
+"à cause de",
+"l’étonnement"
+]
+},
+{
+"word_id": 1395,
+"index": 2,
+"translation": "Le vent a secoué les portes de la maison pendant la nuit.",
+"analysis": [
+"a secoué",
+"le vent",
+"les portes",
+"de la maison",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1396,
+"index": 0,
+"translation": "Le directeur a félicité l’ouvrier pour son grand succès.",
+"analysis": [
+"a félicité",
+"le directeur",
+"l’ouvrier",
+"pour",
+"le succès",
+"grand"
+]
+},
+{
+"word_id": 1396,
+"index": 1,
+"translation": "Les amis ont félicité les deux mariés le jour du mariage.",
+"analysis": [
+"ont félicité",
+"les amis",
+"les deux mariés",
+"dans",
+"le jour",
+"du mariage"
+]
+},
+{
+"word_id": 1396,
+"index": 2,
+"translation": "Notre voisin nous a félicités le jour de la fête avec de bons vœux.",
+"analysis": [
+"nous a félicités",
+"le voisin",
+"dans",
+"le jour",
+"de la fête",
+"avec des vœux",
+"bons"
+]
+},
+{
+"word_id": 1397,
+"index": 0,
+"translation": "Le comptable a mis en balance les dépenses et le revenu.",
+"analysis": [
+"a mis en balance",
+"le comptable",
+"les dépenses",
+"avec",
+"le revenu"
+]
+},
+{
+"word_id": 1397,
+"index": 1,
+"translation": "Le médecin a soigneusement comparé les deux résultats.",
+"analysis": [
+"a pesé",
+"le médecin",
+"entre",
+"les deux résultats",
+"avec soin"
+]
+},
+{
+"word_id": 1397,
+"index": 2,
+"translation": "Le directeur a pesé les avantages et les inconvénients.",
+"analysis": [
+"a pesé",
+"le directeur",
+"entre",
+"les avantages",
+"et les inconvénients"
+]
+},
+{
+"word_id": 1398,
+"index": 0,
+"translation": "Le directeur a approuvé le nouveau projet.",
+"analysis": [
+"a approuvé",
+"le directeur",
+"à",
+"le projet",
+"nouveau"
+]
+},
+{
+"word_id": 1398,
+"index": 1,
+"translation": "Le père a consenti au voyage de son fils à l’étranger.",
+"analysis": [
+"a consenti",
+"le père",
+"à",
+"le voyage",
+"de son fils",
+"vers",
+"l’étranger"
+]
+},
+{
+"word_id": 1398,
+"index": 2,
+"translation": "Les ouvriers ont approuvé la proposition pendant la réunion.",
+"analysis": [
+"ont approuvé",
+"les ouvriers",
+"à",
+"la proposition",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1399,
+"index": 0,
+"translation": "Le directeur a économisé de l’argent dans le projet.",
+"analysis": [
+"a économisé",
+"le directeur",
+"l’argent",
+"dans",
+"le projet"
+]
+},
+{
+"word_id": 1399,
+"index": 1,
+"translation": "La famille a économisé l’énergie à la maison.",
+"analysis": [
+"a économisé",
+"la famille",
+"l’énergie",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 1399,
+"index": 2,
+"translation": "Le commerçant a mis de côté chaque année une partie du bénéfice.",
+"analysis": [
+"a économisé",
+"le commerçant",
+"une partie",
+"de",
+"le bénéfice",
+"chaque",
+"année"
+]
+},
+{
+"word_id": 1400,
+"index": 0,
+"translation": "Un nouvel outil est dans la boîte à outils.",
+"analysis": [
+"un outil",
+"nouveau",
+"dans",
+"la boîte",
+"des outils"
+]
+},
+{
+"word_id": 1400,
+"index": 1,
+"translation": "L’outil du forgeron est très tranchant.",
+"analysis": [
+"l’outil",
+"de la forge",
+"tranchant",
+"très"
+]
+},
+{
+"word_id": 1400,
+"index": 2,
+"translation": "L’instrument d’écriture est sur la table.",
+"analysis": [
+"l’instrument",
+"de l’écriture",
+"sur",
+"la table"
+]
 }
 ]

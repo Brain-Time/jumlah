@@ -1,0 +1,928 @@
+{
+ "words": {
+  "1351": [
+   "féliciter / bénir",
+   "la bénédiction / les félicitations"
+  ],
+  "1352": [
+   "souffrir (de douleurs)",
+   "la souffrance"
+  ],
+  "1353": [
+   "suivre / poursuivre",
+   "la poursuite / le suivi"
+  ],
+  "1354": [
+   "échanger",
+   "l’échange"
+  ],
+  "1355": [
+   "défier / relever un défi",
+   "le défi"
+  ],
+  "1356": [
+   "contrôler / maîtriser",
+   "le contrôle / la maîtrise"
+  ],
+  "1357": [
+   "rester en arrière",
+   "le fait de rester en arrière"
+  ],
+  "1358": [
+   "goûter",
+   "la dégustation"
+  ],
+  "1359": [
+   "guérir",
+   "la guérison"
+  ],
+  "1360": [
+   "traiter avec / avoir affaire à",
+   "les relations / le traitement"
+  ],
+  "1361": [
+   "s’habituer",
+   "l’habitude"
+  ],
+  "1362": [
+   "souhaiter",
+   "le souhait"
+  ],
+  "1363": [
+   "rivaliser",
+   "la concurrence"
+  ],
+  "1364": [
+   "traiter (un sujet) / prendre",
+   "le traitement / la prise"
+  ],
+  "1365": [
+   "se préparer / s’apprêter",
+   "la préparation"
+  ],
+  "1366": [
+   "concorder / s’accorder",
+   "l’accord / la concordance"
+  ],
+  "1367": [
+   "se diriger vers",
+   "la direction"
+  ],
+  "1368": [
+   "prendre en charge / assumer",
+   "la prise en charge"
+  ],
+  "1369": [
+   "fixer / déterminer",
+   "la fixation / la détermination"
+  ],
+  "1370": [
+   "rédiger / libérer",
+   "la rédaction / la libération"
+  ],
+  "1371": [
+   "réaliser / atteindre",
+   "la réalisation"
+  ],
+  "1372": [
+   "tromper",
+   "la tromperie"
+  ],
+  "1373": [
+   "tourner",
+   "le fait de tourner"
+  ],
+  "1374": [
+   "fondre",
+   "la fonte"
+  ],
+  "1375": [
+   "blâmer",
+   "le blâme"
+  ]
+ },
+ "sentences": {
+  "1351": [
+   [
+    "Le directeur a félicité l’ouvrier pour son succès.",
+    [
+     "a félicité",
+     "le directeur",
+     "l’ouvrier",
+     "pour",
+     "son succès"
+    ]
+   ],
+   [
+    "Le père a béni son fils le jour de la fête.",
+    [
+     "a béni",
+     "le père",
+     "son fils",
+     "dans",
+     "le jour",
+     "de la fête"
+    ]
+   ],
+   [
+    "Tout le monde a béni le nouveau mariage.",
+    [
+     "ont béni",
+     "tous",
+     "le mariage",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1352": [
+   [
+    "Le patient souffrait de douleurs au ventre.",
+    [
+     "a souffert",
+     "le patient",
+     "de",
+     "les douleurs",
+     "dans",
+     "son ventre"
+    ]
+   ],
+   [
+    "L’homme a souffert de la perte de son vieil ami.",
+    [
+     "a souffert",
+     "l’homme",
+     "de la perte",
+     "de son ami",
+     "ancien"
+    ]
+   ],
+   [
+    "La mère a souffert de l’absence de son fils.",
+    [
+     "a souffert",
+     "la mère",
+     "de",
+     "l’absence",
+     "de son fils"
+    ]
+   ]
+  ],
+  "1353": [
+   [
+    "Le garçon a suivi l’émission à la télévision.",
+    [
+     "a suivi",
+     "le garçon",
+     "l’émission",
+     "à",
+     "la télévision"
+    ]
+   ],
+   [
+    "L’ouvrier a poursuivi son travail à l’usine avec soin.",
+    [
+     "a poursuivi",
+     "l’ouvrier",
+     "son travail",
+     "dans",
+     "l’usine",
+     "avec précision"
+    ]
+   ],
+   [
+    "L’enquêteur a poursuivi le voleur dans la rue.",
+    [
+     "a poursuivi",
+     "l’enquêteur",
+     "le voleur",
+     "dans",
+     "la rue"
+    ]
+   ]
+  ],
+  "1354": [
+   [
+    "Les deux amis ont échangé des cadeaux pendant la fête.",
+    [
+     "ont échangé",
+     "les deux amis",
+     "les cadeaux",
+     "dans",
+     "la fête"
+    ]
+   ],
+   [
+    "Les deux entreprises ont échangé leurs expériences pendant la réunion.",
+    [
+     "ont échangé",
+     "les deux entreprises",
+     "les expériences",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Les deux hommes ont échangé leurs adresses au marché.",
+    [
+     "ont échangé",
+     "les deux hommes",
+     "les adresses",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "1355": [
+   [
+    "Le joueur a défié son adversaire dans le stade.",
+    [
+     "a défié",
+     "le joueur",
+     "son adversaire",
+     "dans",
+     "le stade"
+    ]
+   ],
+   [
+    "L’étudiant s’est défié d’étudier davantage.",
+    [
+     "a défié",
+     "l’étudiant",
+     "lui-même",
+     "pour l’étude",
+     "davantage"
+    ]
+   ],
+   [
+    "L’ingénieur a défié les difficultés de la construction.",
+    [
+     "a défié",
+     "l’ingénieur",
+     "les difficultés",
+     "dans",
+     "la construction"
+    ]
+   ]
+  ],
+  "1356": [
+   [
+    "Le directeur a maîtrisé la situation calmement.",
+    [
+     "a maîtrisé",
+     "le directeur",
+     "la",
+     "situation",
+     "avec calme"
+    ]
+   ],
+   [
+    "Le conducteur maîtrisait la voiture sur la route.",
+    [
+     "a maîtrisé",
+     "le conducteur",
+     "la",
+     "voiture",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "Le professeur a gardé le contrôle de la classe pleine.",
+    [
+     "a maîtrisé",
+     "le professeur",
+     "la",
+     "classe",
+     "pleine"
+    ]
+   ]
+  ],
+  "1357": [
+   [
+    "Le garçon est resté en arrière de ses compagnons pendant le voyage.",
+    [
+     "est resté en arrière",
+     "le garçon",
+     "de",
+     "ses compagnons",
+     "dans",
+     "le voyage"
+    ]
+   ],
+   [
+    "Le pays est resté en retard sur le monde dans l’industrie.",
+    [
+     "est resté en retard",
+     "le pays",
+     "par rapport à",
+     "le monde",
+     "dans",
+     "l’industrie"
+    ]
+   ],
+   [
+    "L’oiseau blessé est resté en arrière de la volée.",
+    [
+     "est resté en arrière",
+     "l’oiseau",
+     "blessé",
+     "de",
+     "la volée"
+    ]
+   ]
+  ],
+  "1358": [
+   [
+    "L’invité a goûté le plat à la maison.",
+    [
+     "a goûté",
+     "l’invité",
+     "le plat",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "Le garçon a goûté le lait frais le matin.",
+    [
+     "a goûté",
+     "le garçon",
+     "le lait",
+     "frais",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "Le cuisinier a goûté le sel dans la soupe.",
+    [
+     "a goûté",
+     "le cuisinier",
+     "le sel",
+     "dans",
+     "la soupe"
+    ]
+   ]
+  ],
+  "1359": [
+   [
+    "Le patient a guéri de la maladie après une semaine.",
+    [
+     "a guéri",
+     "le patient",
+     "de",
+     "la maladie",
+     "après",
+     "une semaine"
+    ]
+   ],
+   [
+    "La blessure à la main a guéri vite.",
+    [
+     "a guéri",
+     "la blessure",
+     "dans",
+     "la main",
+     "rapidement"
+    ]
+   ],
+   [
+    "L’économie s’est remise de la crise cette année.",
+    [
+     "s’est remise",
+     "l’économie",
+     "de",
+     "la crise",
+     "dans",
+     "l’année"
+    ]
+   ]
+  ],
+  "1360": [
+   [
+    "L’employé s’est montré aimable envers le client.",
+    [
+     "a traité",
+     "l’employé",
+     "avec",
+     "le client",
+     "avec amabilité"
+    ]
+   ],
+   [
+    "Le professeur a traité avec sagesse l’étudiant difficile.",
+    [
+     "a traité",
+     "le professeur",
+     "avec",
+     "l’étudiant",
+     "difficile",
+     "avec sagesse"
+    ]
+   ],
+   [
+    "L’entreprise travaillait avec le fournisseur depuis des années.",
+    [
+     "a travaillé",
+     "l’entreprise",
+     "avec",
+     "le fournisseur",
+     "depuis",
+     "des années"
+    ]
+   ]
+  ],
+  "1361": [
+   [
+    "Le garçon s’est habitué à se réveiller tôt.",
+    [
+     "s’est habitué",
+     "le garçon",
+     "à",
+     "le réveil",
+     "tôt"
+    ]
+   ],
+   [
+    "La femme s’est habituée au travail à l’usine.",
+    [
+     "s’est habituée",
+     "la femme",
+     "à",
+     "le travail",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Le peuple s’est habitué à la liberté après les guerres.",
+    [
+     "s’est habitué",
+     "le peuple",
+     "à",
+     "la liberté",
+     "après",
+     "les guerres"
+    ]
+   ]
+  ],
+  "1362": [
+   [
+    "L’étudiant a souhaité réussir l’examen.",
+    [
+     "a souhaité",
+     "l’étudiant",
+     "la réussite",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "La mère souhaitait chaque jour du bien à ses enfants.",
+    [
+     "a souhaité",
+     "la mère",
+     "le bien",
+     "à ses enfants",
+     "chaque",
+     "jour"
+    ]
+   ],
+   [
+    "Nous avons souhaité la paix à nos voisins pendant la fête.",
+    [
+     "nous avons souhaité",
+     "la paix",
+     "à nos voisins",
+     "dans",
+     "la fête"
+    ]
+   ]
+  ],
+  "1363": [
+   [
+    "Les deux hommes ont rivalisé pour le premier prix.",
+    [
+     "ont rivalisé",
+     "les deux hommes",
+     "pour",
+     "le prix",
+     "premier"
+    ]
+   ],
+   [
+    "Les entreprises ont rivalisé dans la nouvelle industrie.",
+    [
+     "ont rivalisé",
+     "les entreprises",
+     "dans",
+     "l’industrie",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Les joueurs ont rivalisé dans le grand stade.",
+    [
+     "ont rivalisé",
+     "les joueurs",
+     "dans",
+     "le stade",
+     "grand"
+    ]
+   ]
+  ],
+  "1364": [
+   [
+    "L’enquêteur a traité le sujet dans le rapport.",
+    [
+     "a traité",
+     "l’enquêteur",
+     "le sujet",
+     "dans",
+     "le rapport"
+    ]
+   ],
+   [
+    "L’ouvrier a pris le déjeuner pendant la pause.",
+    [
+     "a pris",
+     "l’ouvrier",
+     "le déjeuner",
+     "dans",
+     "la pause"
+    ]
+   ],
+   [
+    "Le journal a traité l’actualité du jour en détail.",
+    [
+     "a traité",
+     "le journal",
+     "les nouvelles",
+     "du jour",
+     "en détail"
+    ]
+   ]
+  ],
+  "1365": [
+   [
+    "L’invité s’est préparé tôt le matin pour le voyage.",
+    [
+     "s’est préparé",
+     "l’invité",
+     "pour le voyage",
+     "dans",
+     "le matin",
+     "tôt"
+    ]
+   ],
+   [
+    "Le soldat s’est préparé au combat sur le front.",
+    [
+     "s’est préparé",
+     "le soldat",
+     "au combat",
+     "sur",
+     "le front"
+    ]
+   ],
+   [
+    "Je me suis préparé à l’entretien avec des vêtements élégants.",
+    [
+     "je me suis préparé",
+     "à l’entretien",
+     "avec des vêtements",
+     "élégants"
+    ]
+   ]
+  ],
+  "1366": [
+   [
+    "La réponse correspondait à la question à l’examen.",
+    [
+     "a concordé",
+     "la réponse",
+     "avec",
+     "la question",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "Les deux avis ont fini par concorder pendant la réunion.",
+    [
+     "ont concordé",
+     "les deux avis",
+     "dans",
+     "la réunion",
+     "enfin"
+    ]
+   ],
+   [
+    "Les horloges concordaient dans toutes les pièces.",
+    [
+     "ont concordé",
+     "les horloges",
+     "dans",
+     "toutes",
+     "les pièces"
+    ]
+   ]
+  ],
+  "1367": [
+   [
+    "L’homme s’est rendu au marché le matin.",
+    [
+     "s’est dirigé",
+     "l’homme",
+     "vers",
+     "le marché",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "La voiture s’est dirigée vers la ville.",
+    [
+     "s’est dirigée",
+     "la voiture",
+     "vers",
+     "la ville"
+    ]
+   ],
+   [
+    "L’étudiant s’est rendu à la bibliothèque après le cours.",
+    [
+     "s’est dirigé",
+     "l’étudiant",
+     "vers",
+     "la bibliothèque",
+     "après",
+     "le cours"
+    ]
+   ]
+  ],
+  "1368": [
+   [
+    "Le nouveau directeur a pris la direction de l’entreprise.",
+    [
+     "a pris en charge",
+     "le directeur",
+     "nouveau",
+     "la direction",
+     "de l’entreprise"
+    ]
+   ],
+   [
+    "Le comptable a pris en charge les comptes de l’usine.",
+    [
+     "a pris en charge",
+     "le comptable",
+     "les comptes",
+     "de l’usine"
+    ]
+   ],
+   [
+    "La femme a assumé la responsabilité de la grande maison.",
+    [
+     "a assumé",
+     "la femme",
+     "la responsabilité",
+     "de la maison",
+     "grande"
+    ]
+   ]
+  ],
+  "1369": [
+   [
+    "Le professeur a fixé la date de l’examen en classe.",
+    [
+     "a fixé",
+     "le professeur",
+     "la date",
+     "de l’examen",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Le médecin a déterminé précisément la cause de la maladie.",
+    [
+     "a déterminé",
+     "le médecin",
+     "la cause",
+     "de la maladie",
+     "avec précision"
+    ]
+   ],
+   [
+    "La loi a fixé les droits des ouvriers dans l’usine.",
+    [
+     "a fixé",
+     "la loi",
+     "les droits",
+     "des ouvriers",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "1370": [
+   [
+    "L’écrivain a rédigé un nouveau livre sur la civilisation.",
+    [
+     "a rédigé",
+     "l’écrivain",
+     "un livre",
+     "nouveau",
+     "sur",
+     "la civilisation"
+    ]
+   ],
+   [
+    "L’avocat a libéré l’accusé de l’accusation.",
+    [
+     "a libéré",
+     "l’avocat",
+     "l’accusé",
+     "de",
+     "l’accusation"
+    ]
+   ],
+   [
+    "Le journaliste a rédigé l’article au bureau.",
+    [
+     "a rédigé",
+     "le journaliste",
+     "l’article",
+     "dans",
+     "le bureau"
+    ]
+   ]
+  ],
+  "1371": [
+   [
+    "L’équipe a réussi au concours.",
+    [
+     "a réalisé",
+     "l’équipe",
+     "le succès",
+     "dans",
+     "le concours"
+    ]
+   ],
+   [
+    "L’étudiant a réalisé son rêve avec sérieux et application.",
+    [
+     "a réalisé",
+     "l’étudiant",
+     "son rêve",
+     "avec le sérieux",
+     "et l’application"
+    ]
+   ],
+   [
+    "L’enquêteur a instruit l’affaire au tribunal.",
+    [
+     "a enquêté",
+     "l’enquêteur",
+     "sur",
+     "l’affaire",
+     "dans",
+     "le tribunal"
+    ]
+   ]
+  ],
+  "1372": [
+   [
+    "Le voleur a trompé les gens avec de belles paroles.",
+    [
+     "a trompé",
+     "le voleur",
+     "les gens",
+     "par des paroles",
+     "belles"
+    ]
+   ],
+   [
+    "Le commerçant a trompé les clients avec un prix élevé.",
+    [
+     "a trompé",
+     "le commerçant",
+     "les clients",
+     "par le prix",
+     "élevé"
+    ]
+   ],
+   [
+    "La femme a trompé son voisin par une fausse promesse.",
+    [
+     "a trompé",
+     "la femme",
+     "son voisin",
+     "par la promesse",
+     "fausse"
+    ]
+   ]
+  ],
+  "1373": [
+   [
+    "La lune a tourné autour de la terre pendant la nuit.",
+    [
+     "a tourné",
+     "la lune",
+     "autour de",
+     "la terre",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le garçon a tourné vite autour de la maison.",
+    [
+     "a tourné",
+     "le garçon",
+     "autour de",
+     "la maison",
+     "rapidement"
+    ]
+   ],
+   [
+    "La conversation a tourné autour du nouveau projet.",
+    [
+     "a tourné",
+     "la conversation",
+     "autour de",
+     "le projet",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1374": [
+   [
+    "La neige a fondu vite au soleil.",
+    [
+     "a fondu",
+     "la neige",
+     "dans",
+     "le soleil",
+     "rapidement"
+    ]
+   ],
+   [
+    "Le beurre a fondu sur le pain chaud.",
+    [
+     "a fondu",
+     "le beurre",
+     "sur",
+     "le pain",
+     "chaud"
+    ]
+   ],
+   [
+    "Le cœur du père a fondu quand il a vu son fils.",
+    [
+     "a fondu",
+     "le cœur",
+     "du père",
+     "quand",
+     "il a vu",
+     "son fils"
+    ]
+   ]
+  ],
+  "1375": [
+   [
+    "Le directeur a blâmé l’ouvrier paresseux devant tous.",
+    [
+     "a blâmé",
+     "le directeur",
+     "l’ouvrier",
+     "paresseux",
+     "devant",
+     "tous"
+    ]
+   ],
+   [
+    "Le professeur a blâmé les erreurs du cahier.",
+    [
+     "a blâmé",
+     "le professeur",
+     "les erreurs",
+     "dans",
+     "le cahier"
+    ]
+   ],
+   [
+    "Les gens ont désapprouvé ce comportement dans la société.",
+    [
+     "ont blâmé",
+     "les gens",
+     "ce",
+     "comportement",
+     "dans",
+     "la société"
+    ]
+   ]
+  ]
+ }
+}
