@@ -54102,5 +54102,913 @@
 "les coutumes",
 "nouvelles"
 ]
+},
+{
+"word_id": 1651,
+"index": 0,
+"translation": "Le comptable a minutieusement vérifié les chiffres du rapport.",
+"analysis": [
+"a vérifié",
+"le comptable",
+"les",
+"chiffres",
+"dans",
+"le rapport"
+]
+},
+{
+"word_id": 1651,
+"index": 1,
+"translation": "Le rédacteur a relu l’article avec soin avant l’impression.",
+"analysis": [
+"a relu",
+"le rédacteur",
+"avec soin",
+"l’article",
+"avant",
+"l’impression"
+]
+},
+{
+"word_id": 1651,
+"index": 2,
+"translation": "L’ingénieure a vérifié avec précision le tracé de la carte.",
+"analysis": [
+"a vérifié",
+"l’ingénieure",
+"avec précision",
+"le tracé",
+"de la carte"
+]
+},
+{
+"word_id": 1652,
+"index": 0,
+"translation": "Le médecin a examiné le malade au cabinet.",
+"analysis": [
+"a examiné",
+"le médecin",
+"le malade",
+"dans",
+"le cabinet"
+]
+},
+{
+"word_id": 1652,
+"index": 1,
+"translation": "L’enquêteur a examiné les traces sur le lieu de l’incident.",
+"analysis": [
+"a examiné",
+"l’enquêteur",
+"les traces",
+"sur",
+"le lieu",
+"de l’incident"
+]
+},
+{
+"word_id": 1652,
+"index": 2,
+"translation": "L’ingénieur a contrôlé la machine avant son utilisation.",
+"analysis": [
+"a contrôlé",
+"l’ingénieur",
+"la machine",
+"avant",
+"son utilisation"
+]
+},
+{
+"word_id": 1653,
+"index": 0,
+"translation": "L’homme a revendiqué la propriété de la terre devant le juge.",
+"analysis": [
+"a revendiqué",
+"l’homme",
+"la propriété",
+"de la terre",
+"devant",
+"le juge"
+]
+},
+{
+"word_id": 1653,
+"index": 1,
+"translation": "Le commerçant a prétendu que le prix est juste.",
+"analysis": [
+"a prétendu",
+"le commerçant",
+"que",
+"le prix",
+"juste"
+]
+},
+{
+"word_id": 1653,
+"index": 2,
+"translation": "Le joueur a prétendu qu’il n’avait pas perdu.",
+"analysis": [
+"a prétendu",
+"le joueur",
+"qu’il",
+"ne pas",
+"a perdu"
+]
+},
+{
+"word_id": 1654,
+"index": 0,
+"translation": "Le soldat a juré fidélité devant le chef.",
+"analysis": [
+"a juré",
+"le soldat",
+"devant",
+"le chef",
+"par la fidélité"
+]
+},
+{
+"word_id": 1654,
+"index": 1,
+"translation": "Le témoin a juré de dire la vérité.",
+"analysis": [
+"a juré",
+"le témoin",
+"de",
+"dire",
+"la vérité"
+]
+},
+{
+"word_id": 1654,
+"index": 2,
+"translation": "Les deux amis se sont juré fidélité l’un à l’autre.",
+"analysis": [
+"ont juré",
+"les deux amis",
+"sur",
+"la fidélité",
+"l’un",
+"à l’autre"
+]
+},
+{
+"word_id": 1655,
+"index": 0,
+"translation": "L’employé a juré d’être honnête dans son travail.",
+"analysis": [
+"a juré",
+"l’employé",
+"d’",
+"être",
+"honnête",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1655,
+"index": 1,
+"translation": "L’accusé a juré qu’il est innocent.",
+"analysis": [
+"a juré",
+"l’accusé",
+"que",
+"il",
+"innocent"
+]
+},
+{
+"word_id": 1655,
+"index": 2,
+"translation": "L’homme a prêté serment devant le juge.",
+"analysis": [
+"a prêté",
+"l’homme",
+"un serment",
+"devant",
+"le juge"
+]
+},
+{
+"word_id": 1656,
+"index": 0,
+"translation": "Le directeur a mis en œuvre le plan au moment fixé.",
+"analysis": [
+"a mis en œuvre",
+"le directeur",
+"le plan",
+"dans",
+"le moment",
+"fixé"
+]
+},
+{
+"word_id": 1656,
+"index": 1,
+"translation": "Le soldat a exécuté les ordres avec précision.",
+"analysis": [
+"a exécuté",
+"le soldat",
+"les ordres",
+"avec précision"
+]
+},
+{
+"word_id": 1656,
+"index": 2,
+"translation": "L’entreprise a finalement réalisé son projet.",
+"analysis": [
+"a réalisé",
+"l’entreprise",
+"son projet",
+"dans",
+"la fin"
+]
+},
+{
+"word_id": 1657,
+"index": 0,
+"translation": "Le commerçant a exagéré dans la description des marchandises.",
+"analysis": [
+"a exagéré",
+"le commerçant",
+"dans",
+"la description",
+"des marchandises"
+]
+},
+{
+"word_id": 1657,
+"index": 1,
+"translation": "Le garçon a exagéré en racontant le voyage.",
+"analysis": [
+"a exagéré",
+"le garçon",
+"en",
+"racontant",
+"sur",
+"le voyage"
+]
+},
+{
+"word_id": 1657,
+"index": 2,
+"translation": "Le prix a atteint un niveau exagéré sur le marché cette année.",
+"analysis": [
+"a été exagéré",
+"le prix",
+"sur",
+"le marché",
+"dans",
+"l’année"
+]
+},
+{
+"word_id": 1658,
+"index": 0,
+"translation": "Le soldat a salué son officier au camp.",
+"analysis": [
+"a salué",
+"le soldat",
+"son officier",
+"dans",
+"le camp"
+]
+},
+{
+"word_id": 1658,
+"index": 1,
+"translation": "L’invité a salué l’hôte à l’entrée.",
+"analysis": [
+"a salué",
+"l’invité",
+"l’hôte",
+"à",
+"l’entrée"
+]
+},
+{
+"word_id": 1658,
+"index": 2,
+"translation": "Le président a salué le peuple depuis le balcon.",
+"analysis": [
+"a salué",
+"le président",
+"le peuple",
+"depuis",
+"le balcon"
+]
+},
+{
+"word_id": 1659,
+"index": 0,
+"translation": "Le directeur a accueilli les invités à l’entrée.",
+"analysis": [
+"a accueilli",
+"le directeur",
+"les invités",
+"à",
+"l’entrée"
+]
+},
+{
+"word_id": 1659,
+"index": 1,
+"translation": "Le village a accueilli les visiteurs en été.",
+"analysis": [
+"a accueilli",
+"le village",
+"les visiteurs",
+"en",
+"l’été"
+]
+},
+{
+"word_id": 1659,
+"index": 2,
+"translation": "Le professeur a bien accueilli la question en classe.",
+"analysis": [
+"a bien accueilli",
+"le professeur",
+"la question",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1660,
+"index": 0,
+"translation": "L’ouvrier a appuyé sur le bouton de la machine.",
+"analysis": [
+"a appuyé",
+"l’ouvrier",
+"sur",
+"le bouton",
+"de",
+"la machine"
+]
+},
+{
+"word_id": 1660,
+"index": 1,
+"translation": "Le médecin a pressé la plaie avec force.",
+"analysis": [
+"a pressé",
+"le médecin",
+"sur",
+"la plaie",
+"avec force"
+]
+},
+{
+"word_id": 1660,
+"index": 2,
+"translation": "Le prix a pesé sur le pauvre au marché.",
+"analysis": [
+"a pesé",
+"le prix",
+"sur",
+"le pauvre",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1661,
+"index": 0,
+"translation": "Le poisson est resté pris dans le filet du pêcheur.",
+"analysis": [
+"est resté pris",
+"le poisson",
+"dans",
+"le filet",
+"du pêcheur"
+]
+},
+{
+"word_id": 1661,
+"index": 1,
+"translation": "Le vêtement s’est accroché au clou qui dépassait.",
+"analysis": [
+"s’est accroché",
+"le vêtement",
+"à",
+"le clou",
+"saillant"
+]
+},
+{
+"word_id": 1661,
+"index": 2,
+"translation": "L’étudiant est resté bloqué sur la question difficile.",
+"analysis": [
+"est resté bloqué",
+"l’étudiant",
+"sur",
+"la question",
+"difficile"
+]
+},
+{
+"word_id": 1662,
+"index": 0,
+"translation": "Le garçon a caché le jouet sous le lit.",
+"analysis": [
+"a caché",
+"le garçon",
+"le jouet",
+"sous",
+"le lit"
+]
+},
+{
+"word_id": 1662,
+"index": 1,
+"translation": "La femme a caché l’argent dans le tiroir.",
+"analysis": [
+"a caché",
+"la femme",
+"l’argent",
+"dans",
+"le tiroir"
+]
+},
+{
+"word_id": 1662,
+"index": 2,
+"translation": "Le voleur a caché le butin dans la cave.",
+"analysis": [
+"a caché",
+"le voleur",
+"le butin",
+"dans",
+"la cave"
+]
+},
+{
+"word_id": 1663,
+"index": 0,
+"translation": "Le garçon a versé l’eau sur le sol.",
+"analysis": [
+"a versé",
+"le garçon",
+"l’eau",
+"sur",
+"le sol"
+]
+},
+{
+"word_id": 1663,
+"index": 1,
+"translation": "La femme a versé le lait dans la tasse.",
+"analysis": [
+"a versé",
+"la femme",
+"le lait",
+"dans",
+"la tasse"
+]
+},
+{
+"word_id": 1663,
+"index": 2,
+"translation": "Le cuisinier a versé l’huile dans la marmite.",
+"analysis": [
+"a versé",
+"le cuisinier",
+"l’huile",
+"dans",
+"la marmite"
+]
+},
+{
+"word_id": 1664,
+"index": 0,
+"translation": "L’ouvrier a versé l’eau dans le bassin.",
+"analysis": [
+"a versé",
+"l’ouvrier",
+"l’eau",
+"dans",
+"le bassin"
+]
+},
+{
+"word_id": 1664,
+"index": 1,
+"translation": "Il a versé le thé dans les tasses pour les invités.",
+"analysis": [
+"a versé",
+"le thé",
+"dans",
+"les tasses",
+"pour les invités"
+]
+},
+{
+"word_id": 1664,
+"index": 2,
+"translation": "La pluie battante s’est déversée sur le champ.",
+"analysis": [
+"s’est déversée",
+"la pluie",
+"battante",
+"sur",
+"le champ"
+]
+},
+{
+"word_id": 1665,
+"index": 0,
+"translation": "Le directeur a consulté les experts sur le projet.",
+"analysis": [
+"a consulté",
+"le directeur",
+"les experts",
+"sur",
+"le projet"
+]
+},
+{
+"word_id": 1665,
+"index": 1,
+"translation": "Le médecin a consulté ses collègues sur le cas.",
+"analysis": [
+"a consulté",
+"le médecin",
+"ses collègues",
+"sur",
+"le cas"
+]
+},
+{
+"word_id": 1665,
+"index": 2,
+"translation": "Le père a consulté son fils sur l’achat de la maison.",
+"analysis": [
+"a consulté",
+"le père",
+"son fils",
+"sur",
+"l’achat",
+"de la maison"
+]
+},
+{
+"word_id": 1666,
+"index": 0,
+"translation": "Le garçon a avalé le médicament avec de l’eau.",
+"analysis": [
+"a avalé",
+"le garçon",
+"le médicament",
+"avec de l’eau"
+]
+},
+{
+"word_id": 1666,
+"index": 1,
+"translation": "La gazelle a avalé l’herbe du champ.",
+"analysis": [
+"a avalé",
+"la gazelle",
+"l’herbe",
+"dans",
+"le champ"
+]
+},
+{
+"word_id": 1666,
+"index": 2,
+"translation": "L’homme a avalé sa salive en apprenant la nouvelle.",
+"analysis": [
+"a avalé",
+"l’homme",
+"un nœud",
+"à",
+"l’écoute",
+"de la nouvelle"
+]
+},
+{
+"word_id": 1667,
+"index": 0,
+"translation": "Le comptable a compté l’argent de la caisse.",
+"analysis": [
+"a compté",
+"le comptable",
+"l’argent",
+"dans",
+"la caisse"
+]
+},
+{
+"word_id": 1667,
+"index": 1,
+"translation": "Le gouvernement a recensé les habitants cette année.",
+"analysis": [
+"a recensé",
+"le gouvernement",
+"les habitants",
+"dans",
+"l’année"
+]
+},
+{
+"word_id": 1667,
+"index": 2,
+"translation": "Le scientifique a recensé les espèces de la région.",
+"analysis": [
+"a recensé",
+"le scientifique",
+"les espèces",
+"dans",
+"la région"
+]
+},
+{
+"word_id": 1668,
+"index": 0,
+"translation": "Le chef a équipé les soldats pour la bataille.",
+"analysis": [
+"a équipé",
+"le chef",
+"les soldats",
+"pour la bataille"
+]
+},
+{
+"word_id": 1668,
+"index": 1,
+"translation": "La mère a préparé la table pour les invités.",
+"analysis": [
+"a préparé",
+"la mère",
+"la table",
+"pour les invités"
+]
+},
+{
+"word_id": 1668,
+"index": 2,
+"translation": "Le voyageur a préparé la valise avant le voyage.",
+"analysis": [
+"a préparé",
+"le voyageur",
+"la valise",
+"avant",
+"le voyage"
+]
+},
+{
+"word_id": 1669,
+"index": 0,
+"translation": "Le conducteur a évité la route encombrée.",
+"analysis": [
+"a évité",
+"le conducteur",
+"la route",
+"encombrée"
+]
+},
+{
+"word_id": 1669,
+"index": 1,
+"translation": "Le malade a évité les aliments gras.",
+"analysis": [
+"a évité",
+"le malade",
+"les aliments",
+"gras"
+]
+},
+{
+"word_id": 1669,
+"index": 2,
+"translation": "Le jeune homme a évité les paroles colériques dans la discussion.",
+"analysis": [
+"a évité",
+"le jeune homme",
+"les paroles",
+"colériques",
+"dans",
+"la discussion"
+]
+},
+{
+"word_id": 1670,
+"index": 0,
+"translation": "L’homme s’est gardé du danger sur la route.",
+"analysis": [
+"s’est gardé de",
+"l’homme",
+"le danger",
+"sur",
+"la route"
+]
+},
+{
+"word_id": 1670,
+"index": 1,
+"translation": "Le médecin a prévenu la maladie par la vaccination.",
+"analysis": [
+"a prévenu",
+"le médecin",
+"la maladie",
+"par la vaccination"
+]
+},
+{
+"word_id": 1670,
+"index": 2,
+"translation": "Le directeur a évité le problème grâce à l’organisation.",
+"analysis": [
+"a évité",
+"le directeur",
+"le problème",
+"par l’organisation"
+]
+},
+{
+"word_id": 1671,
+"index": 0,
+"translation": "L’homme s’est protégé du soleil à midi.",
+"analysis": [
+"s’est protégé de",
+"l’homme",
+"le soleil",
+"dans",
+"le midi"
+]
+},
+{
+"word_id": 1671,
+"index": 1,
+"translation": "Le croyant s’est gardé des péchés dans son œuvre.",
+"analysis": [
+"s’est gardé de",
+"le croyant",
+"les péchés",
+"dans",
+"son œuvre"
+]
+},
+{
+"word_id": 1671,
+"index": 2,
+"translation": "L’ouvrier a évité la sanction grâce au règlement.",
+"analysis": [
+"a évité",
+"l’ouvrier",
+"la sanction",
+"par le règlement"
+]
+},
+{
+"word_id": 1672,
+"index": 0,
+"translation": "Le professeur a rappelé l’examen aux élèves.",
+"analysis": [
+"a rappelé",
+"le professeur",
+"les élèves",
+"sur",
+"l’examen"
+]
+},
+{
+"word_id": 1672,
+"index": 1,
+"translation": "Le policier a averti le conducteur à cause de la vitesse.",
+"analysis": [
+"a averti",
+"le policier",
+"le conducteur",
+"sur",
+"la vitesse"
+]
+},
+{
+"word_id": 1672,
+"index": 2,
+"translation": "Le médecin a rappelé au malade le nouveau médicament.",
+"analysis": [
+"a rappelé",
+"le médecin",
+"le malade",
+"sur",
+"le médicament",
+"nouveau"
+]
+},
+{
+"word_id": 1673,
+"index": 0,
+"translation": "Le directeur a averti l’ouvrier contre le retard.",
+"analysis": [
+"a averti",
+"le directeur",
+"l’ouvrier",
+"de",
+"le retard"
+]
+},
+{
+"word_id": 1673,
+"index": 1,
+"translation": "Le gouvernement a averti l’entreprise contre la pollution.",
+"analysis": [
+"a averti",
+"le gouvernement",
+"l’entreprise",
+"de",
+"la pollution"
+]
+},
+{
+"word_id": 1673,
+"index": 2,
+"translation": "La montagne a averti ceux qui venaient du risque d’éboulement.",
+"analysis": [
+"a averti",
+"la montagne",
+"ceux qui viennent",
+"de",
+"l’éboulement"
+]
+},
+{
+"word_id": 1674,
+"index": 0,
+"translation": "L’ingénieur a risqué sa vie au travail.",
+"analysis": [
+"a risqué",
+"l’ingénieur",
+"sa vie",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1674,
+"index": 1,
+"translation": "Le commerçant a risqué son argent dans le commerce.",
+"analysis": [
+"a risqué",
+"le commerçant",
+"son argent",
+"dans",
+"le commerce"
+]
+},
+{
+"word_id": 1674,
+"index": 2,
+"translation": "Le garçon a risqué de descendre dans le fleuve.",
+"analysis": [
+"a risqué",
+"le garçon",
+"la descente",
+"dans",
+"le fleuve"
+]
+},
+{
+"word_id": 1675,
+"index": 0,
+"translation": "Le chasseur a tiré en l’air.",
+"analysis": [
+"a tiré",
+"le chasseur",
+"le feu",
+"dans",
+"l’air"
+]
+},
+{
+"word_id": 1675,
+"index": 1,
+"translation": "Le gardien a libéré le prisonnier de la prison.",
+"analysis": [
+"a libéré",
+"le gardien",
+"le prisonnier",
+"de",
+"la prison"
+]
+},
+{
+"word_id": 1675,
+"index": 2,
+"translation": "Le professeur a renvoyé les élèves après le cours.",
+"analysis": [
+"a libéré",
+"le professeur",
+"le renvoi",
+"des élèves",
+"après",
+"le cours"
+]
 }
 ]

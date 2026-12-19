@@ -1,0 +1,914 @@
+{
+ "words": {
+  "1651": [
+   "vérifier minutieusement",
+   "la vérification"
+  ],
+  "1652": [
+   "examiner",
+   "l’examen"
+  ],
+  "1653": [
+   "prétendre / revendiquer",
+   "la prétention"
+  ],
+  "1654": [
+   "jurer",
+   "le serment"
+  ],
+  "1655": [
+   "jurer",
+   "le fait de jurer"
+  ],
+  "1656": [
+   "mettre en œuvre / exécuter",
+   "la mise en œuvre / l’exécution"
+  ],
+  "1657": [
+   "exagérer",
+   "l’exagération"
+  ],
+  "1658": [
+   "saluer",
+   "le salut"
+  ],
+  "1659": [
+   "souhaiter la bienvenue",
+   "l’accueil"
+  ],
+  "1660": [
+   "appuyer / presser",
+   "la pression"
+  ],
+  "1661": [
+   "rester accroché",
+   "le fait de s’accrocher / l’attachement"
+  ],
+  "1662": [
+   "cacher",
+   "le fait de cacher"
+  ],
+  "1663": [
+   "verser",
+   "le fait de verser"
+  ],
+  "1664": [
+   "verser",
+   "le fait de verser"
+  ],
+  "1665": [
+   "consulter",
+   "la consultation"
+  ],
+  "1666": [
+   "avaler",
+   "le fait d’avaler"
+  ],
+  "1667": [
+   "compter / recenser",
+   "le comptage / le recensement"
+  ],
+  "1668": [
+   "équiper",
+   "l’équipement / la préparation"
+  ],
+  "1669": [
+   "éviter",
+   "l’évitement"
+  ],
+  "1670": [
+   "prévenir / se prémunir contre",
+   "la prévention / la précaution"
+  ],
+  "1671": [
+   "se garder de",
+   "le fait de se garder"
+  ],
+  "1672": [
+   "avertir / rappeler",
+   "l’avertissement / le rappel"
+  ],
+  "1673": [
+   "avertir",
+   "l’avertissement"
+  ],
+  "1674": [
+   "risquer",
+   "le risque"
+  ],
+  "1675": [
+   "tirer / lâcher",
+   "le lâcher / le tir"
+  ]
+ },
+ "sentences": {
+  "1651": [
+   [
+    "Le comptable a minutieusement vérifié les chiffres du rapport.",
+    [
+     "a vérifié",
+     "le comptable",
+     "les",
+     "chiffres",
+     "dans",
+     "le rapport"
+    ]
+   ],
+   [
+    "Le rédacteur a relu l’article avec soin avant l’impression.",
+    [
+     "a relu",
+     "le rédacteur",
+     "avec soin",
+     "l’article",
+     "avant",
+     "l’impression"
+    ]
+   ],
+   [
+    "L’ingénieure a vérifié avec précision le tracé de la carte.",
+    [
+     "a vérifié",
+     "l’ingénieure",
+     "avec précision",
+     "le tracé",
+     "de la carte"
+    ]
+   ]
+  ],
+  "1652": [
+   [
+    "Le médecin a examiné le malade au cabinet.",
+    [
+     "a examiné",
+     "le médecin",
+     "le malade",
+     "dans",
+     "le cabinet"
+    ]
+   ],
+   [
+    "L’enquêteur a examiné les traces sur le lieu de l’incident.",
+    [
+     "a examiné",
+     "l’enquêteur",
+     "les traces",
+     "sur",
+     "le lieu",
+     "de l’incident"
+    ]
+   ],
+   [
+    "L’ingénieur a contrôlé la machine avant son utilisation.",
+    [
+     "a contrôlé",
+     "l’ingénieur",
+     "la machine",
+     "avant",
+     "son utilisation"
+    ]
+   ]
+  ],
+  "1653": [
+   [
+    "L’homme a revendiqué la propriété de la terre devant le juge.",
+    [
+     "a revendiqué",
+     "l’homme",
+     "la propriété",
+     "de la terre",
+     "devant",
+     "le juge"
+    ]
+   ],
+   [
+    "Le commerçant a prétendu que le prix est juste.",
+    [
+     "a prétendu",
+     "le commerçant",
+     "que",
+     "le prix",
+     "juste"
+    ]
+   ],
+   [
+    "Le joueur a prétendu qu’il n’avait pas perdu.",
+    [
+     "a prétendu",
+     "le joueur",
+     "qu’il",
+     "ne pas",
+     "a perdu"
+    ]
+   ]
+  ],
+  "1654": [
+   [
+    "Le soldat a juré fidélité devant le chef.",
+    [
+     "a juré",
+     "le soldat",
+     "devant",
+     "le chef",
+     "par la fidélité"
+    ]
+   ],
+   [
+    "Le témoin a juré de dire la vérité.",
+    [
+     "a juré",
+     "le témoin",
+     "de",
+     "dire",
+     "la vérité"
+    ]
+   ],
+   [
+    "Les deux amis se sont juré fidélité l’un à l’autre.",
+    [
+     "ont juré",
+     "les deux amis",
+     "sur",
+     "la fidélité",
+     "l’un",
+     "à l’autre"
+    ]
+   ]
+  ],
+  "1655": [
+   [
+    "L’employé a juré d’être honnête dans son travail.",
+    [
+     "a juré",
+     "l’employé",
+     "d’",
+     "être",
+     "honnête",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "L’accusé a juré qu’il est innocent.",
+    [
+     "a juré",
+     "l’accusé",
+     "que",
+     "il",
+     "innocent"
+    ]
+   ],
+   [
+    "L’homme a prêté serment devant le juge.",
+    [
+     "a prêté",
+     "l’homme",
+     "un serment",
+     "devant",
+     "le juge"
+    ]
+   ]
+  ],
+  "1656": [
+   [
+    "Le directeur a mis en œuvre le plan au moment fixé.",
+    [
+     "a mis en œuvre",
+     "le directeur",
+     "le plan",
+     "dans",
+     "le moment",
+     "fixé"
+    ]
+   ],
+   [
+    "Le soldat a exécuté les ordres avec précision.",
+    [
+     "a exécuté",
+     "le soldat",
+     "les ordres",
+     "avec précision"
+    ]
+   ],
+   [
+    "L’entreprise a finalement réalisé son projet.",
+    [
+     "a réalisé",
+     "l’entreprise",
+     "son projet",
+     "dans",
+     "la fin"
+    ]
+   ]
+  ],
+  "1657": [
+   [
+    "Le commerçant a exagéré dans la description des marchandises.",
+    [
+     "a exagéré",
+     "le commerçant",
+     "dans",
+     "la description",
+     "des marchandises"
+    ]
+   ],
+   [
+    "Le garçon a exagéré en racontant le voyage.",
+    [
+     "a exagéré",
+     "le garçon",
+     "en",
+     "racontant",
+     "sur",
+     "le voyage"
+    ]
+   ],
+   [
+    "Le prix a atteint un niveau exagéré sur le marché cette année.",
+    [
+     "a été exagéré",
+     "le prix",
+     "sur",
+     "le marché",
+     "dans",
+     "l’année"
+    ]
+   ]
+  ],
+  "1658": [
+   [
+    "Le soldat a salué son officier au camp.",
+    [
+     "a salué",
+     "le soldat",
+     "son officier",
+     "dans",
+     "le camp"
+    ]
+   ],
+   [
+    "L’invité a salué l’hôte à l’entrée.",
+    [
+     "a salué",
+     "l’invité",
+     "l’hôte",
+     "à",
+     "l’entrée"
+    ]
+   ],
+   [
+    "Le président a salué le peuple depuis le balcon.",
+    [
+     "a salué",
+     "le président",
+     "le peuple",
+     "depuis",
+     "le balcon"
+    ]
+   ]
+  ],
+  "1659": [
+   [
+    "Le directeur a accueilli les invités à l’entrée.",
+    [
+     "a accueilli",
+     "le directeur",
+     "les invités",
+     "à",
+     "l’entrée"
+    ]
+   ],
+   [
+    "Le village a accueilli les visiteurs en été.",
+    [
+     "a accueilli",
+     "le village",
+     "les visiteurs",
+     "en",
+     "l’été"
+    ]
+   ],
+   [
+    "Le professeur a bien accueilli la question en classe.",
+    [
+     "a bien accueilli",
+     "le professeur",
+     "la question",
+     "dans",
+     "la classe"
+    ]
+   ]
+  ],
+  "1660": [
+   [
+    "L’ouvrier a appuyé sur le bouton de la machine.",
+    [
+     "a appuyé",
+     "l’ouvrier",
+     "sur",
+     "le bouton",
+     "de",
+     "la machine"
+    ]
+   ],
+   [
+    "Le médecin a pressé la plaie avec force.",
+    [
+     "a pressé",
+     "le médecin",
+     "sur",
+     "la plaie",
+     "avec force"
+    ]
+   ],
+   [
+    "Le prix a pesé sur le pauvre au marché.",
+    [
+     "a pesé",
+     "le prix",
+     "sur",
+     "le pauvre",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "1661": [
+   [
+    "Le poisson est resté pris dans le filet du pêcheur.",
+    [
+     "est resté pris",
+     "le poisson",
+     "dans",
+     "le filet",
+     "du pêcheur"
+    ]
+   ],
+   [
+    "Le vêtement s’est accroché au clou qui dépassait.",
+    [
+     "s’est accroché",
+     "le vêtement",
+     "à",
+     "le clou",
+     "saillant"
+    ]
+   ],
+   [
+    "L’étudiant est resté bloqué sur la question difficile.",
+    [
+     "est resté bloqué",
+     "l’étudiant",
+     "sur",
+     "la question",
+     "difficile"
+    ]
+   ]
+  ],
+  "1662": [
+   [
+    "Le garçon a caché le jouet sous le lit.",
+    [
+     "a caché",
+     "le garçon",
+     "le jouet",
+     "sous",
+     "le lit"
+    ]
+   ],
+   [
+    "La femme a caché l’argent dans le tiroir.",
+    [
+     "a caché",
+     "la femme",
+     "l’argent",
+     "dans",
+     "le tiroir"
+    ]
+   ],
+   [
+    "Le voleur a caché le butin dans la cave.",
+    [
+     "a caché",
+     "le voleur",
+     "le butin",
+     "dans",
+     "la cave"
+    ]
+   ]
+  ],
+  "1663": [
+   [
+    "Le garçon a versé l’eau sur le sol.",
+    [
+     "a versé",
+     "le garçon",
+     "l’eau",
+     "sur",
+     "le sol"
+    ]
+   ],
+   [
+    "La femme a versé le lait dans la tasse.",
+    [
+     "a versé",
+     "la femme",
+     "le lait",
+     "dans",
+     "la tasse"
+    ]
+   ],
+   [
+    "Le cuisinier a versé l’huile dans la marmite.",
+    [
+     "a versé",
+     "le cuisinier",
+     "l’huile",
+     "dans",
+     "la marmite"
+    ]
+   ]
+  ],
+  "1664": [
+   [
+    "L’ouvrier a versé l’eau dans le bassin.",
+    [
+     "a versé",
+     "l’ouvrier",
+     "l’eau",
+     "dans",
+     "le bassin"
+    ]
+   ],
+   [
+    "Il a versé le thé dans les tasses pour les invités.",
+    [
+     "a versé",
+     "le thé",
+     "dans",
+     "les tasses",
+     "pour les invités"
+    ]
+   ],
+   [
+    "La pluie battante s’est déversée sur le champ.",
+    [
+     "s’est déversée",
+     "la pluie",
+     "battante",
+     "sur",
+     "le champ"
+    ]
+   ]
+  ],
+  "1665": [
+   [
+    "Le directeur a consulté les experts sur le projet.",
+    [
+     "a consulté",
+     "le directeur",
+     "les experts",
+     "sur",
+     "le projet"
+    ]
+   ],
+   [
+    "Le médecin a consulté ses collègues sur le cas.",
+    [
+     "a consulté",
+     "le médecin",
+     "ses collègues",
+     "sur",
+     "le cas"
+    ]
+   ],
+   [
+    "Le père a consulté son fils sur l’achat de la maison.",
+    [
+     "a consulté",
+     "le père",
+     "son fils",
+     "sur",
+     "l’achat",
+     "de la maison"
+    ]
+   ]
+  ],
+  "1666": [
+   [
+    "Le garçon a avalé le médicament avec de l’eau.",
+    [
+     "a avalé",
+     "le garçon",
+     "le médicament",
+     "avec de l’eau"
+    ]
+   ],
+   [
+    "La gazelle a avalé l’herbe du champ.",
+    [
+     "a avalé",
+     "la gazelle",
+     "l’herbe",
+     "dans",
+     "le champ"
+    ]
+   ],
+   [
+    "L’homme a avalé sa salive en apprenant la nouvelle.",
+    [
+     "a avalé",
+     "l’homme",
+     "un nœud",
+     "à",
+     "l’écoute",
+     "de la nouvelle"
+    ]
+   ]
+  ],
+  "1667": [
+   [
+    "Le comptable a compté l’argent de la caisse.",
+    [
+     "a compté",
+     "le comptable",
+     "l’argent",
+     "dans",
+     "la caisse"
+    ]
+   ],
+   [
+    "Le gouvernement a recensé les habitants cette année.",
+    [
+     "a recensé",
+     "le gouvernement",
+     "les habitants",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "Le scientifique a recensé les espèces de la région.",
+    [
+     "a recensé",
+     "le scientifique",
+     "les espèces",
+     "dans",
+     "la région"
+    ]
+   ]
+  ],
+  "1668": [
+   [
+    "Le chef a équipé les soldats pour la bataille.",
+    [
+     "a équipé",
+     "le chef",
+     "les soldats",
+     "pour la bataille"
+    ]
+   ],
+   [
+    "La mère a préparé la table pour les invités.",
+    [
+     "a préparé",
+     "la mère",
+     "la table",
+     "pour les invités"
+    ]
+   ],
+   [
+    "Le voyageur a préparé la valise avant le voyage.",
+    [
+     "a préparé",
+     "le voyageur",
+     "la valise",
+     "avant",
+     "le voyage"
+    ]
+   ]
+  ],
+  "1669": [
+   [
+    "Le conducteur a évité la route encombrée.",
+    [
+     "a évité",
+     "le conducteur",
+     "la route",
+     "encombrée"
+    ]
+   ],
+   [
+    "Le malade a évité les aliments gras.",
+    [
+     "a évité",
+     "le malade",
+     "les aliments",
+     "gras"
+    ]
+   ],
+   [
+    "Le jeune homme a évité les paroles colériques dans la discussion.",
+    [
+     "a évité",
+     "le jeune homme",
+     "les paroles",
+     "colériques",
+     "dans",
+     "la discussion"
+    ]
+   ]
+  ],
+  "1670": [
+   [
+    "L’homme s’est gardé du danger sur la route.",
+    [
+     "s’est gardé de",
+     "l’homme",
+     "le danger",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "Le médecin a prévenu la maladie par la vaccination.",
+    [
+     "a prévenu",
+     "le médecin",
+     "la maladie",
+     "par la vaccination"
+    ]
+   ],
+   [
+    "Le directeur a évité le problème grâce à l’organisation.",
+    [
+     "a évité",
+     "le directeur",
+     "le problème",
+     "par l’organisation"
+    ]
+   ]
+  ],
+  "1671": [
+   [
+    "L’homme s’est protégé du soleil à midi.",
+    [
+     "s’est protégé de",
+     "l’homme",
+     "le soleil",
+     "dans",
+     "le midi"
+    ]
+   ],
+   [
+    "Le croyant s’est gardé des péchés dans son œuvre.",
+    [
+     "s’est gardé de",
+     "le croyant",
+     "les péchés",
+     "dans",
+     "son œuvre"
+    ]
+   ],
+   [
+    "L’ouvrier a évité la sanction grâce au règlement.",
+    [
+     "a évité",
+     "l’ouvrier",
+     "la sanction",
+     "par le règlement"
+    ]
+   ]
+  ],
+  "1672": [
+   [
+    "Le professeur a rappelé l’examen aux élèves.",
+    [
+     "a rappelé",
+     "le professeur",
+     "les élèves",
+     "sur",
+     "l’examen"
+    ]
+   ],
+   [
+    "Le policier a averti le conducteur à cause de la vitesse.",
+    [
+     "a averti",
+     "le policier",
+     "le conducteur",
+     "sur",
+     "la vitesse"
+    ]
+   ],
+   [
+    "Le médecin a rappelé au malade le nouveau médicament.",
+    [
+     "a rappelé",
+     "le médecin",
+     "le malade",
+     "sur",
+     "le médicament",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1673": [
+   [
+    "Le directeur a averti l’ouvrier contre le retard.",
+    [
+     "a averti",
+     "le directeur",
+     "l’ouvrier",
+     "de",
+     "le retard"
+    ]
+   ],
+   [
+    "Le gouvernement a averti l’entreprise contre la pollution.",
+    [
+     "a averti",
+     "le gouvernement",
+     "l’entreprise",
+     "de",
+     "la pollution"
+    ]
+   ],
+   [
+    "La montagne a averti ceux qui venaient du risque d’éboulement.",
+    [
+     "a averti",
+     "la montagne",
+     "ceux qui viennent",
+     "de",
+     "l’éboulement"
+    ]
+   ]
+  ],
+  "1674": [
+   [
+    "L’ingénieur a risqué sa vie au travail.",
+    [
+     "a risqué",
+     "l’ingénieur",
+     "sa vie",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "Le commerçant a risqué son argent dans le commerce.",
+    [
+     "a risqué",
+     "le commerçant",
+     "son argent",
+     "dans",
+     "le commerce"
+    ]
+   ],
+   [
+    "Le garçon a risqué de descendre dans le fleuve.",
+    [
+     "a risqué",
+     "le garçon",
+     "la descente",
+     "dans",
+     "le fleuve"
+    ]
+   ]
+  ],
+  "1675": [
+   [
+    "Le chasseur a tiré en l’air.",
+    [
+     "a tiré",
+     "le chasseur",
+     "le feu",
+     "dans",
+     "l’air"
+    ]
+   ],
+   [
+    "Le gardien a libéré le prisonnier de la prison.",
+    [
+     "a libéré",
+     "le gardien",
+     "le prisonnier",
+     "de",
+     "la prison"
+    ]
+   ],
+   [
+    "Le professeur a renvoyé les élèves après le cours.",
+    [
+     "a libéré",
+     "le professeur",
+     "le renvoi",
+     "des élèves",
+     "après",
+     "le cours"
+    ]
+   ]
+  ]
+ }
+}
