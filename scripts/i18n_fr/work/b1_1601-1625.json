@@ -1,0 +1,926 @@
+{
+ "words": {
+  "1601": [
+   "marchander",
+   "le marchandage"
+  ],
+  "1602": [
+   "se succéder",
+   "la succession"
+  ],
+  "1603": [
+   "fendre",
+   "le fait de fendre"
+  ],
+  "1604": [
+   "renforcer",
+   "le renforcement"
+  ],
+  "1605": [
+   "élargir",
+   "l’élargissement"
+  ],
+  "1606": [
+   "renoncer à",
+   "le renoncement"
+  ],
+  "1607": [
+   "viser / avoir pour objectif",
+   "le fait de viser / l’objectif"
+  ],
+  "1608": [
+   "se poursuivre / rester en contact",
+   "la continuité / la communication"
+  ],
+  "1609": [
+   "continuer / poursuivre",
+   "la poursuite"
+  ],
+  "1610": [
+   "cesser / s’abstenir",
+   "la cessation / l’abstention"
+  ],
+  "1611": [
+   "pouvoir se passer de",
+   "le fait de pouvoir se passer de"
+  ],
+  "1612": [
+   "passer en revue / présenter",
+   "l’examen / la présentation"
+  ],
+  "1613": [
+   "employer / embaucher",
+   "l’embauche"
+  ],
+  "1614": [
+   "inciter / pousser",
+   "l’incitation"
+  ],
+  "1615": [
+   "inciter / exhorter",
+   "l’incitation"
+  ],
+  "1616": [
+   "ériger / bâtir",
+   "l’érection"
+  ],
+  "1617": [
+   "solliciter",
+   "la sollicitation"
+  ],
+  "1618": [
+   "demander la permission",
+   "la demande de permission"
+  ],
+  "1619": [
+   "autoriser / accorder",
+   "l’autorisation"
+  ],
+  "1620": [
+   "accorder une licence",
+   "l’octroi d’une licence"
+  ],
+  "1621": [
+   "permettre / rendre licite",
+   "la permission"
+  ],
+  "1622": [
+   "rendre obligatoire",
+   "le fait de rendre obligatoire"
+  ],
+  "1623": [
+   "être nécessaire",
+   "la nécessité"
+  ],
+  "1624": [
+   "mériter / exiger",
+   "le fait de mériter"
+  ],
+  "1625": [
+   "écarter / juger improbable",
+   "l’exclusion / l’éloignement"
+  ]
+ },
+ "sentences": {
+  "1601": [
+   [
+    "Le commerçant a marchandé avec le client le prix des marchandises.",
+    [
+     "a marchandé",
+     "le commerçant",
+     "avec le client",
+     "sur",
+     "le prix",
+     "des marchandises"
+    ]
+   ],
+   [
+    "La femme a marchandé le prix de la sucrerie.",
+    [
+     "a marchandé",
+     "la femme",
+     "sur",
+     "le prix",
+     "de la sucrerie"
+    ]
+   ],
+   [
+    "L’acheteur a obtenu par marchandage de nouvelles marchandises du magasin.",
+    [
+     "a marchandé",
+     "l’acheteur",
+     "des marchandises",
+     "nouvelles",
+     "de",
+     "le magasin"
+    ]
+   ]
+  ],
+  "1602": [
+   [
+    "La pluie s’est succédé toute la semaine au village.",
+    [
+     "s’est succédé",
+     "la pluie",
+     "dans",
+     "le village",
+     "pendant",
+     "la semaine"
+    ]
+   ],
+   [
+    "Les nouvelles de l’événement se sont succédé dans le journal.",
+    [
+     "se sont succédé",
+     "les nouvelles",
+     "sur",
+     "l’événement",
+     "dans",
+     "le journal"
+    ]
+   ],
+   [
+    "Les soldats sont entrés l’un après l’autre dans le camp.",
+    [
+     "se sont succédé",
+     "les soldats",
+     "à l’entrée",
+     "dans",
+     "le camp"
+    ]
+   ]
+  ],
+  "1603": [
+   [
+    "Le bûcheron a fendu le bois avec la hache.",
+    [
+     "a fendu",
+     "le bûcheron",
+     "le bois",
+     "avec la hache"
+    ]
+   ],
+   [
+    "L’ingénieur a percé le sol pour le tuyau.",
+    [
+     "a percé",
+     "l’ingénieur",
+     "le sol",
+     "pour le tuyau"
+    ]
+   ],
+   [
+    "La nouvelle a divisé les cœurs dans la ville.",
+    [
+     "a divisé",
+     "la nouvelle",
+     "les cœurs",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "1604": [
+   [
+    "Le directeur a renforcé la position des ouvriers dans l’usine.",
+    [
+     "a renforcé",
+     "le directeur",
+     "la position",
+     "des ouvriers",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "L’équipe a consolidé sa victoire par un nouvel entraînement.",
+    [
+     "a renforcé",
+     "l’équipe",
+     "sa victoire",
+     "par un entraînement",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le succès a renforcé la confiance dans l’esprit des étudiants.",
+    [
+     "a renforcé",
+     "le succès",
+     "la confiance",
+     "dans",
+     "les âmes",
+     "des étudiants"
+    ]
+   ]
+  ],
+  "1605": [
+   [
+    "L’ingénieur a élargi la route dans la ville.",
+    [
+     "a élargi",
+     "l’ingénieur",
+     "la route",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "L’entreprise a agrandi son usine cette année.",
+    [
+     "a agrandi",
+     "l’entreprise",
+     "son usine",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "Le directeur a agrandi la salle pour accueillir les invités.",
+    [
+     "a agrandi",
+     "le directeur",
+     "la salle",
+     "pour l’accueil",
+     "des invités"
+    ]
+   ]
+  ],
+  "1606": [
+   [
+    "Le directeur a renoncé à l’ancien projet.",
+    [
+     "a renoncé",
+     "le directeur",
+     "à",
+     "le projet",
+     "ancien"
+    ]
+   ],
+   [
+    "L’ouvrier a renoncé à son droit aux congés.",
+    [
+     "a renoncé",
+     "l’ouvrier",
+     "à",
+     "son droit",
+     "à",
+     "les congés"
+    ]
+   ],
+   [
+    "Le soldat a finalement abandonné sa position.",
+    [
+     "a abandonné",
+     "le soldat",
+     "sa",
+     "position",
+     "dans",
+     "la fin"
+    ]
+   ]
+  ],
+  "1607": [
+   [
+    "Le tireur a visé la cible au centre.",
+    [
+     "a visé",
+     "le tireur",
+     "la cible",
+     "dans",
+     "le centre"
+    ]
+   ],
+   [
+    "Le législateur a visé l’amélioration des conditions.",
+    [
+     "a visé",
+     "le législateur",
+     "l’amélioration",
+     "des conditions"
+    ]
+   ],
+   [
+    "L’attaque de l’ennemi a visé la forteresse.",
+    [
+     "a visé",
+     "l’attaque",
+     "de l’ennemi",
+     "la forteresse"
+    ]
+   ]
+  ],
+  "1608": [
+   [
+    "La pluie a continué de tomber toute la nuit.",
+    [
+     "a continué",
+     "la pluie",
+     "dans",
+     "la chute",
+     "pendant",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le travail sur le projet s’est poursuivi sans interruption.",
+    [
+     "s’est poursuivi",
+     "le travail",
+     "sur",
+     "le projet",
+     "sans",
+     "interruption"
+    ]
+   ],
+   [
+    "Les voisins sont restés en contact par des visites après le déménagement.",
+    [
+     "sont restés en contact",
+     "les voisins",
+     "par les visites",
+     "après",
+     "le déménagement"
+    ]
+   ]
+  ],
+  "1609": [
+   [
+    "L’ouvrier a continué le travail à l’usine.",
+    [
+     "a continué",
+     "l’ouvrier",
+     "le travail",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "L’oiseau a poursuivi son vol au-dessus des montagnes.",
+    [
+     "a poursuivi",
+     "l’oiseau",
+     "le vol",
+     "au-dessus de",
+     "les montagnes"
+    ]
+   ],
+   [
+    "L’étudiant a continué à lire jusque tard dans la nuit.",
+    [
+     "a continué",
+     "l’étudiant",
+     "la lecture",
+     "jusqu’à",
+     "tard",
+     "dans la nuit"
+    ]
+   ]
+  ],
+  "1610": [
+   [
+    "L’homme a cessé de fumer cette année.",
+    [
+     "a cessé",
+     "l’homme",
+     "de",
+     "le tabagisme",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "L’enfant a cessé de pleurer après le lait.",
+    [
+     "a cessé",
+     "l’enfant",
+     "de",
+     "les pleurs",
+     "après",
+     "le lait"
+    ]
+   ],
+   [
+    "Le policier a fait taire le contrevenant.",
+    [
+     "a fait cesser",
+     "le policier",
+     "le contrevenant",
+     "de",
+     "sa parole"
+    ]
+   ]
+  ],
+  "1611": [
+   [
+    "Le directeur a pu se passer de l’assistant au bureau.",
+    [
+     "a pu se passer",
+     "le directeur",
+     "de",
+     "l’assistant",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "Le pays a pu se passer du blé étranger.",
+    [
+     "a pu se passer",
+     "le pays",
+     "de",
+     "le blé",
+     "étranger"
+    ]
+   ],
+   [
+    "La femme n’avait plus besoin du balai dans la maison.",
+    [
+     "n’a plus eu besoin",
+     "la femme",
+     "de",
+     "le balai",
+     "dans",
+     "la maison"
+    ]
+   ]
+  ],
+  "1612": [
+   [
+    "L’ingénieur a présenté le projet devant le directeur.",
+    [
+     "a présenté",
+     "l’ingénieur",
+     "le projet",
+     "devant",
+     "le directeur"
+    ]
+   ],
+   [
+    "Le soldat a exhibé les armes lors du défilé.",
+    [
+     "a exhibé",
+     "le soldat",
+     "les armes",
+     "dans",
+     "le défilé"
+    ]
+   ],
+   [
+    "Le chercheur a présenté les résultats pendant la réunion.",
+    [
+     "a présenté",
+     "le chercheur",
+     "les résultats",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1613": [
+   [
+    "Le directeur a embauché une personne qualifiée à l’usine.",
+    [
+     "a embauché",
+     "le directeur",
+     "le qualifié",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "L’entreprise a recruté de nouveaux ingénieurs au bureau.",
+    [
+     "a recruté",
+     "l’entreprise",
+     "des ingénieurs",
+     "nouveaux",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "L’entrepreneur a employé les ouvriers sur le projet.",
+    [
+     "a employé",
+     "l’entrepreneur",
+     "les ouvriers",
+     "dans",
+     "le projet"
+    ]
+   ]
+  ],
+  "1614": [
+   [
+    "L’entraîneur a poussé les joueurs à la victoire.",
+    [
+     "a incité",
+     "l’entraîneur",
+     "les joueurs",
+     "à",
+     "la victoire"
+    ]
+   ],
+   [
+    "Le professeur a incité les élèves à l’application.",
+    [
+     "a incité",
+     "le professeur",
+     "les élèves",
+     "à",
+     "l’application"
+    ]
+   ],
+   [
+    "L’orateur a exhorté le public à la patience.",
+    [
+     "a incité",
+     "l’orateur",
+     "le public",
+     "à",
+     "la patience"
+    ]
+   ]
+  ],
+  "1615": [
+   [
+    "L’auteur a incité les lecteurs à lire.",
+    [
+     "a exhorté",
+     "l’auteur",
+     "les lecteurs",
+     "à",
+     "la lecture"
+    ]
+   ],
+   [
+    "Le directeur a poussé les ouvriers à la production.",
+    [
+     "a exhorté",
+     "le directeur",
+     "les ouvriers",
+     "à",
+     "la production"
+    ]
+   ],
+   [
+    "L’homme s’est exhorté à continuer le travail.",
+    [
+     "a exhorté",
+     "l’homme",
+     "lui-même",
+     "à",
+     "la poursuite",
+     "dans",
+     "le travail"
+    ]
+   ]
+  ],
+  "1616": [
+   [
+    "L’entrepreneur a érigé un haut bâtiment dans la ville.",
+    [
+     "a érigé",
+     "l’entrepreneur",
+     "un bâtiment",
+     "haut",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le soldat a bâti le mur autour de la ville.",
+    [
+     "a bâti",
+     "le soldat",
+     "le mur",
+     "autour de",
+     "la ville"
+    ]
+   ],
+   [
+    "Les gens ont érigé une tour au milieu du marché.",
+    [
+     "ont érigé",
+     "les gens",
+     "une tour",
+     "dans",
+     "le milieu",
+     "du marché"
+    ]
+   ]
+  ],
+  "1617": [
+   [
+    "Le pauvre a sollicité l’aide des riches.",
+    [
+     "a sollicité",
+     "le pauvre",
+     "l’aide",
+     "des riches"
+    ]
+   ],
+   [
+    "Le candidat a sollicité les voix des électeurs.",
+    [
+     "a sollicité",
+     "le candidat",
+     "les voix",
+     "des électeurs"
+    ]
+   ],
+   [
+    "L’étudiant a demandé l’indulgence au professeur.",
+    [
+     "a sollicité",
+     "l’étudiant",
+     "l’excuse",
+     "de",
+     "le professeur"
+    ]
+   ]
+  ],
+  "1618": [
+   [
+    "Le garçon a demandé la permission à son père pour sortir.",
+    [
+     "a demandé la permission",
+     "le garçon",
+     "à son père",
+     "pour",
+     "la sortie"
+    ]
+   ],
+   [
+    "L’employé a demandé au directeur la permission de partir.",
+    [
+     "a demandé la permission",
+     "l’employé",
+     "au directeur",
+     "pour",
+     "le départ"
+    ]
+   ],
+   [
+    "L’invité a demandé la permission d’entrer dans la maison.",
+    [
+     "a demandé la permission",
+     "l’invité",
+     "pour",
+     "l’entrée",
+     "dans la maison"
+    ]
+   ]
+  ],
+  "1619": [
+   [
+    "Le directeur a accordé à l’employé un jour d’absence.",
+    [
+     "a autorisé",
+     "le directeur",
+     "à l’employé",
+     "pour l’absence",
+     "un jour"
+    ]
+   ],
+   [
+    "Le médecin a autorisé le malade à sortir de l’hôpital.",
+    [
+     "a autorisé",
+     "le médecin",
+     "le malade",
+     "pour la sortie",
+     "de",
+     "l’hôpital"
+    ]
+   ],
+   [
+    "Le professeur a admis l’étudiant à l’examen exceptionnel.",
+    [
+     "a autorisé",
+     "le professeur",
+     "l’étudiant",
+     "dans",
+     "l’examen",
+     "exceptionnel"
+    ]
+   ]
+  ],
+  "1620": [
+   [
+    "L’autorité a accordé au commerçant la licence de vente du médicament.",
+    [
+     "a accordé une licence",
+     "l’autorité",
+     "au commerçant",
+     "pour",
+     "la vente",
+     "du médicament"
+    ]
+   ],
+   [
+    "La commune a autorisé le café à ouvrir.",
+    [
+     "a accordé une licence",
+     "la commune",
+     "au café",
+     "pour l’ouverture"
+    ]
+   ],
+   [
+    "Le directeur a autorisé le citoyen à construire sa maison.",
+    [
+     "a autorisé",
+     "le directeur",
+     "le citoyen",
+     "pour",
+     "la construction",
+     "de sa maison"
+    ]
+   ]
+  ],
+  "1621": [
+   [
+    "Le directeur a permis l’entrée à l’heure fixée.",
+    [
+     "a permis",
+     "le directeur",
+     "l’entrée",
+     "dans",
+     "l’heure",
+     "fixée"
+    ]
+   ],
+   [
+    "La loi a autorisé certains travaux au marché.",
+    [
+     "a autorisé",
+     "la loi",
+     "certains",
+     "les travaux",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Le gouvernement a autorisé les promenades dans les parcs.",
+    [
+     "a autorisé",
+     "le gouvernement",
+     "les promenades",
+     "dans",
+     "les parcs"
+    ]
+   ]
+  ],
+  "1622": [
+   [
+    "La loi a rendu les impôts obligatoires pour les citoyens.",
+    [
+     "a rendu obligatoire",
+     "la loi",
+     "pour",
+     "les citoyens",
+     "les impôts"
+    ]
+   ],
+   [
+    "Le médecin a imposé au malade un repos complet.",
+    [
+     "a rendu obligatoire",
+     "le médecin",
+     "à",
+     "le malade",
+     "le repos",
+     "complet"
+    ]
+   ],
+   [
+    "Le directeur a imposé aux ouvriers l’ordre dans l’usine.",
+    [
+     "a rendu obligatoire",
+     "le directeur",
+     "à",
+     "les ouvriers",
+     "l’ordre",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "1623": [
+   [
+    "La présence à la réunion officielle est nécessaire.",
+    [
+     "est nécessaire",
+     "la présence",
+     "dans",
+     "la réunion",
+     "officielle"
+    ]
+   ],
+   [
+    "La lecture est nécessaire pour réussir l’examen.",
+    [
+     "est nécessaire",
+     "la lecture",
+     "pour la réussite",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "L’argent est nécessaire pour achever le grand projet.",
+    [
+     "est nécessaire",
+     "l’argent",
+     "pour l’achèvement",
+     "du projet",
+     "grand"
+    ]
+   ]
+  ],
+  "1624": [
+   [
+    "Son travail méritait le succès au concours.",
+    [
+     "a mérité",
+     "son travail",
+     "le succès",
+     "dans",
+     "le concours"
+    ]
+   ],
+   [
+    "La victoire méritait la gratitude de tous.",
+    [
+     "a mérité",
+     "la victoire",
+     "la gratitude",
+     "de tous"
+    ]
+   ],
+   [
+    "La négligence a exigé l’avertissement du directeur.",
+    [
+     "a exigé",
+     "la négligence",
+     "l’avertissement",
+     "du directeur"
+    ]
+   ]
+  ],
+  "1625": [
+   [
+    "Le directeur a écarté l’idée lors de la discussion.",
+    [
+     "a écarté",
+     "le directeur",
+     "l’idée",
+     "dans",
+     "la discussion"
+    ]
+   ],
+   [
+    "Le scientifique a jugé improbable l’ancienne théorie.",
+    [
+     "a jugé improbable",
+     "le scientifique",
+     "la théorie",
+     "ancienne"
+    ]
+   ],
+   [
+    "Le médecin a d’abord écarté le traitement moderne.",
+    [
+     "a écarté",
+     "le médecin",
+     "le traitement",
+     "moderne",
+     "dans",
+     "le début"
+    ]
+   ]
+  ]
+ }
+}

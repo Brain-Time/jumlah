@@ -6955,5 +6955,255 @@
 "id": 1600,
 "translation": "dégringoler / s’écrouler",
 "masdar_translation": "la chute"
+},
+{
+"id": 1601,
+"translation": "marchander",
+"masdar_translation": "le marchandage"
+},
+{
+"id": 1602,
+"translation": "se succéder",
+"masdar_translation": "la succession"
+},
+{
+"id": 1603,
+"translation": "fendre",
+"masdar_translation": "le fait de fendre"
+},
+{
+"id": 1604,
+"translation": "renforcer",
+"masdar_translation": "le renforcement"
+},
+{
+"id": 1605,
+"translation": "élargir",
+"masdar_translation": "l’élargissement"
+},
+{
+"id": 1606,
+"translation": "renoncer à",
+"masdar_translation": "le renoncement"
+},
+{
+"id": 1607,
+"translation": "viser / avoir pour objectif",
+"masdar_translation": "le fait de viser / l’objectif"
+},
+{
+"id": 1608,
+"translation": "se poursuivre / rester en contact",
+"masdar_translation": "la continuité / la communication"
+},
+{
+"id": 1609,
+"translation": "continuer / poursuivre",
+"masdar_translation": "la poursuite"
+},
+{
+"id": 1610,
+"translation": "cesser / s’abstenir",
+"masdar_translation": "la cessation / l’abstention"
+},
+{
+"id": 1611,
+"translation": "pouvoir se passer de",
+"masdar_translation": "le fait de pouvoir se passer de"
+},
+{
+"id": 1612,
+"translation": "passer en revue / présenter",
+"masdar_translation": "l’examen / la présentation"
+},
+{
+"id": 1613,
+"translation": "employer / embaucher",
+"masdar_translation": "l’embauche"
+},
+{
+"id": 1614,
+"translation": "inciter / pousser",
+"masdar_translation": "l’incitation"
+},
+{
+"id": 1615,
+"translation": "inciter / exhorter",
+"masdar_translation": "l’incitation"
+},
+{
+"id": 1616,
+"translation": "ériger / bâtir",
+"masdar_translation": "l’érection"
+},
+{
+"id": 1617,
+"translation": "solliciter",
+"masdar_translation": "la sollicitation"
+},
+{
+"id": 1618,
+"translation": "demander la permission",
+"masdar_translation": "la demande de permission"
+},
+{
+"id": 1619,
+"translation": "autoriser / accorder",
+"masdar_translation": "l’autorisation"
+},
+{
+"id": 1620,
+"translation": "accorder une licence",
+"masdar_translation": "l’octroi d’une licence"
+},
+{
+"id": 1621,
+"translation": "permettre / rendre licite",
+"masdar_translation": "la permission"
+},
+{
+"id": 1622,
+"translation": "rendre obligatoire",
+"masdar_translation": "le fait de rendre obligatoire"
+},
+{
+"id": 1623,
+"translation": "être nécessaire",
+"masdar_translation": "la nécessité"
+},
+{
+"id": 1624,
+"translation": "mériter / exiger",
+"masdar_translation": "le fait de mériter"
+},
+{
+"id": 1625,
+"translation": "écarter / juger improbable",
+"masdar_translation": "l’exclusion / l’éloignement"
+},
+{
+"id": 1626,
+"translation": "nier / contester",
+"masdar_translation": "le déni"
+},
+{
+"id": 1627,
+"translation": "dénier / renier",
+"masdar_translation": "le déni"
+},
+{
+"id": 1628,
+"translation": "justifier",
+"masdar_translation": "la justification"
+},
+{
+"id": 1629,
+"translation": "excuser",
+"masdar_translation": "l’excuse"
+},
+{
+"id": 1630,
+"translation": "pardonner",
+"masdar_translation": "le pardon"
+},
+{
+"id": 1631,
+"translation": "se réconcilier",
+"masdar_translation": "la réconciliation"
+},
+{
+"id": 1632,
+"translation": "déposer (en dépôt)",
+"masdar_translation": "le dépôt"
+},
+{
+"id": 1633,
+"translation": "devenir indépendant",
+"masdar_translation": "l’indépendance"
+},
+{
+"id": 1634,
+"translation": "fonder",
+"masdar_translation": "la fondation"
+},
+{
+"id": 1635,
+"translation": "fixer / consolider",
+"masdar_translation": "la fixation"
+},
+{
+"id": 1636,
+"translation": "approuver / reconnaître",
+"masdar_translation": "l’approbation / l’aveu"
+},
+{
+"id": 1637,
+"translation": "authentifier / documenter",
+"masdar_translation": "l’authentification / la documentation"
+},
+{
+"id": 1638,
+"translation": "classer / classifier",
+"masdar_translation": "la classification"
+},
+{
+"id": 1639,
+"translation": "innover / créer",
+"masdar_translation": "l’innovation"
+},
+{
+"id": 1640,
+"translation": "développer",
+"masdar_translation": "le développement"
+},
+{
+"id": 1641,
+"translation": "régler / maîtriser",
+"masdar_translation": "le réglage / le contrôle"
+},
+{
+"id": 1642,
+"translation": "corriger",
+"masdar_translation": "la correction"
+},
+{
+"id": 1643,
+"translation": "dévier / s’écarter",
+"masdar_translation": "la déviation"
+},
+{
+"id": 1644,
+"translation": "raconter / transmettre",
+"masdar_translation": "la transmission / le récit"
+},
+{
+"id": 1645,
+"translation": "dialoguer",
+"masdar_translation": "le dialogue"
+},
+{
+"id": 1646,
+"translation": "négocier",
+"masdar_translation": "la négociation"
+},
+{
+"id": 1647,
+"translation": "échanger / troquer",
+"masdar_translation": "l’échange"
+},
+{
+"id": 1648,
+"translation": "se rencontrer",
+"masdar_translation": "la rencontre"
+},
+{
+"id": 1649,
+"translation": "faire connaissance",
+"masdar_translation": "la connaissance mutuelle"
+},
+{
+"id": 1650,
+"translation": "faire la connaissance de / se familiariser avec",
+"masdar_translation": "la prise de connaissance"
 }
 ]

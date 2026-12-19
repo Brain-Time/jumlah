@@ -1,0 +1,906 @@
+{
+ "words": {
+  "1626": [
+   "nier / contester",
+   "le déni"
+  ],
+  "1627": [
+   "dénier / renier",
+   "le déni"
+  ],
+  "1628": [
+   "justifier",
+   "la justification"
+  ],
+  "1629": [
+   "excuser",
+   "l’excuse"
+  ],
+  "1630": [
+   "pardonner",
+   "le pardon"
+  ],
+  "1631": [
+   "se réconcilier",
+   "la réconciliation"
+  ],
+  "1632": [
+   "déposer (en dépôt)",
+   "le dépôt"
+  ],
+  "1633": [
+   "devenir indépendant",
+   "l’indépendance"
+  ],
+  "1634": [
+   "fonder",
+   "la fondation"
+  ],
+  "1635": [
+   "fixer / consolider",
+   "la fixation"
+  ],
+  "1636": [
+   "approuver / reconnaître",
+   "l’approbation / l’aveu"
+  ],
+  "1637": [
+   "authentifier / documenter",
+   "l’authentification / la documentation"
+  ],
+  "1638": [
+   "classer / classifier",
+   "la classification"
+  ],
+  "1639": [
+   "innover / créer",
+   "l’innovation"
+  ],
+  "1640": [
+   "développer",
+   "le développement"
+  ],
+  "1641": [
+   "régler / maîtriser",
+   "le réglage / le contrôle"
+  ],
+  "1642": [
+   "corriger",
+   "la correction"
+  ],
+  "1643": [
+   "dévier / s’écarter",
+   "la déviation"
+  ],
+  "1644": [
+   "raconter / transmettre",
+   "la transmission / le récit"
+  ],
+  "1645": [
+   "dialoguer",
+   "le dialogue"
+  ],
+  "1646": [
+   "négocier",
+   "la négociation"
+  ],
+  "1647": [
+   "échanger / troquer",
+   "l’échange"
+  ],
+  "1648": [
+   "se rencontrer",
+   "la rencontre"
+  ],
+  "1649": [
+   "faire connaissance",
+   "la connaissance mutuelle"
+  ],
+  "1650": [
+   "faire la connaissance de / se familiariser avec",
+   "la prise de connaissance"
+  ]
+ },
+ "sentences": {
+  "1626": [
+   [
+    "Le voleur a nié le vol devant le juge.",
+    [
+     "a nié",
+     "le voleur",
+     "le vol",
+     "devant",
+     "le juge"
+    ]
+   ],
+   [
+    "Le directeur a démenti la nouvelle dans le journal.",
+    [
+     "a démenti",
+     "le directeur",
+     "la nouvelle",
+     "dans",
+     "le journal"
+    ]
+   ],
+   [
+    "L’étudiant a nié connaître la réponse.",
+    [
+     "a nié",
+     "l’étudiant",
+     "la connaissance",
+     "de la réponse"
+    ]
+   ]
+  ],
+  "1627": [
+   [
+    "L’employé a nié avoir pris l’argent du bureau.",
+    [
+     "a nié",
+     "l’employé",
+     "la prise",
+     "de l’argent",
+     "de",
+     "le bureau"
+    ]
+   ],
+   [
+    "L’homme a renié la dette envers son créancier.",
+    [
+     "a renié",
+     "l’homme",
+     "la dette",
+     "envers son créancier"
+    ]
+   ],
+   [
+    "Le témoin a nié avoir vu l’événement.",
+    [
+     "a nié",
+     "le témoin",
+     "la vue",
+     "de l’événement"
+    ]
+   ]
+  ],
+  "1628": [
+   [
+    "L’employé a justifié son retard par l’affluence.",
+    [
+     "a justifié",
+     "l’employé",
+     "son retard",
+     "par l’affluence"
+    ]
+   ],
+   [
+    "Le directeur a justifié sa décision par l’intérêt général.",
+    [
+     "a justifié",
+     "le directeur",
+     "sa décision",
+     "par l’intérêt",
+     "général"
+    ]
+   ],
+   [
+    "Le commerçant a justifié la hausse du prix par l’augmentation.",
+    [
+     "a justifié",
+     "le commerçant",
+     "la hausse",
+     "du prix",
+     "par l’augmentation"
+    ]
+   ]
+  ],
+  "1629": [
+   [
+    "Le professeur a excusé l’étudiant pour son retard.",
+    [
+     "a excusé",
+     "le professeur",
+     "l’étudiant",
+     "pour",
+     "son retard"
+    ]
+   ],
+   [
+    "Le directeur a excusé l’ouvrier pour sa première erreur.",
+    [
+     "a excusé",
+     "le directeur",
+     "l’ouvrier",
+     "pour",
+     "son erreur",
+     "première"
+    ]
+   ],
+   [
+    "L’amie a fini par excuser son amie.",
+    [
+     "a excusé",
+     "l’amie",
+     "son amie",
+     "dans",
+     "la fin"
+    ]
+   ]
+  ],
+  "1630": [
+   [
+    "Le père a pardonné à son fils son erreur.",
+    [
+     "a pardonné",
+     "le père",
+     "à son fils",
+     "pour",
+     "l’erreur"
+    ]
+   ],
+   [
+    "La femme a pardonné à son voisin le dérangement.",
+    [
+     "a pardonné",
+     "la femme",
+     "à son voisin",
+     "pour",
+     "le dérangement"
+    ]
+   ],
+   [
+    "Le directeur a pardonné à l’employé la dernière fois.",
+    [
+     "a pardonné",
+     "le directeur",
+     "à l’employé",
+     "dans",
+     "la fois",
+     "dernière"
+    ]
+   ]
+  ],
+  "1631": [
+   [
+    "Les deux amis se sont réconciliés après la longue dispute.",
+    [
+     "se sont réconciliés",
+     "les deux amis",
+     "après",
+     "la dispute",
+     "longue"
+    ]
+   ],
+   [
+    "Les deux voisins se sont réconciliés à la fin de la semaine.",
+    [
+     "se sont réconciliés",
+     "les deux voisins",
+     "dans",
+     "la fin",
+     "de la semaine"
+    ]
+   ],
+   [
+    "Les ouvriers et le directeur se sont réconciliés par un nouveau contrat.",
+    [
+     "se sont réconciliés",
+     "les ouvriers",
+     "et le directeur",
+     "par un contrat",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1632": [
+   [
+    "L’homme a déposé son argent à la banque.",
+    [
+     "a déposé",
+     "l’homme",
+     "son argent",
+     "dans",
+     "la banque"
+    ]
+   ],
+   [
+    "La femme a laissé son sac en dépôt chez la voisine.",
+    [
+     "a déposé",
+     "la femme",
+     "son sac",
+     "chez",
+     "la voisine"
+    ]
+   ],
+   [
+    "Le savant a déposé ses livres à la bibliothèque.",
+    [
+     "a déposé",
+     "le savant",
+     "ses livres",
+     "dans",
+     "la bibliothèque"
+    ]
+   ]
+  ],
+  "1633": [
+   [
+    "La colonie s’est affranchie de la domination coloniale.",
+    [
+     "est devenue indépendante",
+     "la colonie",
+     "de",
+     "la colonisation"
+    ]
+   ],
+   [
+    "L’employé a défendu son propre avis pendant la réunion.",
+    [
+     "s’est rendu indépendant",
+     "l’employé",
+     "par son avis",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Le pays est devenu autonome dans son agriculture cette année.",
+    [
+     "est devenu autonome",
+     "le pays",
+     "par son agriculture",
+     "après",
+     "l’année"
+    ]
+   ]
+  ],
+  "1634": [
+   [
+    "Le directeur a fondé une institution pour les œuvres de bienfaisance.",
+    [
+     "a fondé",
+     "le directeur",
+     "une institution",
+     "pour les œuvres",
+     "caritatives"
+    ]
+   ],
+   [
+    "Le savant a fondé un institut de recherche.",
+    [
+     "a fondé",
+     "le savant",
+     "un institut",
+     "pour les recherches"
+    ]
+   ],
+   [
+    "L’entreprise a fondé une usine en banlieue.",
+    [
+     "a fondé",
+     "l’entreprise",
+     "une usine",
+     "dans",
+     "la banlieue"
+    ]
+   ]
+  ],
+  "1635": [
+   [
+    "L’ingénieur a fixé le panneau au mur.",
+    [
+     "a fixé",
+     "l’ingénieur",
+     "le panneau",
+     "sur",
+     "le mur"
+    ]
+   ],
+   [
+    "Le scientifique a confirmé les résultats dans le rapport.",
+    [
+     "a confirmé",
+     "le scientifique",
+     "les résultats",
+     "dans",
+     "le rapport"
+    ]
+   ],
+   [
+    "Le joueur a ancré ses pieds dans le sol.",
+    [
+     "a ancré",
+     "le joueur",
+     "ses pieds",
+     "dans",
+     "le sol"
+    ]
+   ]
+  ],
+  "1636": [
+   [
+    "Le directeur a approuvé le nouveau plan pendant la réunion.",
+    [
+     "a approuvé",
+     "le directeur",
+     "le plan",
+     "nouveau",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Le juge a enfin confirmé le jugement du tribunal.",
+    [
+     "a confirmé",
+     "le juge",
+     "le jugement",
+     "du tribunal",
+     "enfin"
+    ]
+   ],
+   [
+    "L’accusé a reconnu sa faute devant tous.",
+    [
+     "a reconnu",
+     "l’accusé",
+     "sa faute",
+     "devant",
+     "tous"
+    ]
+   ]
+  ],
+  "1637": [
+   [
+    "L’avocat a authentifié le contrat dans son bureau.",
+    [
+     "a authentifié",
+     "l’avocat",
+     "le contrat",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "Le chercheur a documenté les informations à partir de plusieurs sources.",
+    [
+     "a documenté",
+     "le chercheur",
+     "les informations",
+     "de",
+     "sources",
+     "multiples"
+    ]
+   ],
+   [
+    "Le médecin a documenté le rapport avec les examens.",
+    [
+     "a documenté",
+     "le médecin",
+     "le rapport",
+     "avec les examens"
+    ]
+   ]
+  ],
+  "1638": [
+   [
+    "Le bibliothécaire a classé les livres par sujet.",
+    [
+     "a classé",
+     "le gardien",
+     "de la bibliothèque",
+     "les livres",
+     "selon",
+     "le sujet"
+    ]
+   ],
+   [
+    "Le scientifique a classé les animaux en groupes.",
+    [
+     "a classé",
+     "le scientifique",
+     "les animaux",
+     "en",
+     "groupes"
+    ]
+   ],
+   [
+    "Le directeur a classé les employés selon l’expérience.",
+    [
+     "a classé",
+     "le directeur",
+     "les employés",
+     "selon",
+     "l’expérience"
+    ]
+   ]
+  ],
+  "1639": [
+   [
+    "L’ingénieur a imaginé une nouvelle idée pour l’usine.",
+    [
+     "a innové",
+     "l’ingénieur",
+     "une idée",
+     "nouvelle",
+     "pour l’usine"
+    ]
+   ],
+   [
+    "Le poète a innové un style dans le poème.",
+    [
+     "a innové",
+     "le poète",
+     "un style",
+     "dans",
+     "le poème"
+    ]
+   ],
+   [
+    "L’expert a mis au point une méthode pour économiser l’énergie.",
+    [
+     "a innové",
+     "l’expert",
+     "une méthode",
+     "pour l’économie",
+     "de l’énergie"
+    ]
+   ]
+  ],
+  "1640": [
+   [
+    "L’ingénieur a perfectionné la machine de l’usine.",
+    [
+     "a développé",
+     "l’ingénieur",
+     "la machine",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "La ville a développé ses marchés cette année.",
+    [
+     "a développé",
+     "la ville",
+     "ses marchés",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "Le chercheur a mis au point un nouveau médicament contre la maladie.",
+    [
+     "a développé",
+     "le chercheur",
+     "un médicament",
+     "nouveau",
+     "contre la maladie"
+    ]
+   ]
+  ],
+  "1641": [
+   [
+    "L’ingénieur a réglé précisément la machine à l’usine.",
+    [
+     "a réglé",
+     "l’ingénieur",
+     "la machine",
+     "avec précision",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Le policier a maintenu la sécurité dans la ville.",
+    [
+     "a maîtrisé",
+     "le policier",
+     "la sécurité",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le comptable a vérifié les calculs au bureau.",
+    [
+     "a vérifié",
+     "le comptable",
+     "les calculs",
+     "dans",
+     "le bureau"
+    ]
+   ]
+  ],
+  "1642": [
+   [
+    "Le professeur a corrigé les erreurs dans les cahiers.",
+    [
+     "a corrigé",
+     "le professeur",
+     "les erreurs",
+     "dans",
+     "les cahiers"
+    ]
+   ],
+   [
+    "Le physicien a corrigé les mesures au laboratoire.",
+    [
+     "a corrigé",
+     "le physicien",
+     "les mesures",
+     "dans",
+     "le laboratoire"
+    ]
+   ],
+   [
+    "Le rédacteur a corrigé l’article avant la publication.",
+    [
+     "a corrigé",
+     "le rédacteur",
+     "l’article",
+     "avant",
+     "la publication"
+    ]
+   ]
+  ],
+  "1643": [
+   [
+    "Le conducteur a quitté la route principale.",
+    [
+     "a dévié",
+     "le conducteur",
+     "de",
+     "la route",
+     "principale"
+    ]
+   ],
+   [
+    "L’avis s’est écarté de la vérité pendant la discussion.",
+    [
+     "a dévié",
+     "l’avis",
+     "de",
+     "la vérité",
+     "dans",
+     "la discussion"
+    ]
+   ],
+   [
+    "Le train a déraillé pendant la nuit.",
+    [
+     "a dévié",
+     "le train",
+     "de",
+     "la voie",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1644": [
+   [
+    "Le journaliste a raconté l’événement en détail.",
+    [
+     "a raconté",
+     "le journaliste",
+     "l’événement",
+     "en détail"
+    ]
+   ],
+   [
+    "Le grand-père a raconté l’histoire aux petits-enfants.",
+    [
+     "a raconté",
+     "le grand-père",
+     "l’histoire",
+     "aux petits-enfants"
+    ]
+   ],
+   [
+    "Le savant a rapporté la nouvelle de sources apparentées.",
+    [
+     "a rapporté",
+     "le savant",
+     "la nouvelle",
+     "de",
+     "sources",
+     "apparentées"
+    ]
+   ]
+  ],
+  "1645": [
+   [
+    "Le professeur a discuté du sujet avec les élèves.",
+    [
+     "a dialogué",
+     "le professeur",
+     "avec les élèves",
+     "sur",
+     "le sujet"
+    ]
+   ],
+   [
+    "L’enquêteur a parlé au témoin au tribunal.",
+    [
+     "a dialogué",
+     "l’enquêteur",
+     "avec le témoin",
+     "dans",
+     "le tribunal"
+    ]
+   ],
+   [
+    "Le directeur a discuté avec l’employé de l’affaire de travail.",
+    [
+     "a dialogué",
+     "le directeur",
+     "avec l’employé",
+     "sur",
+     "l’affaire",
+     "du travail"
+    ]
+   ]
+  ],
+  "1646": [
+   [
+    "Le commerçant a négocié le prix avec le fournisseur.",
+    [
+     "a négocié",
+     "le commerçant",
+     "avec le fournisseur",
+     "sur",
+     "le prix"
+    ]
+   ],
+   [
+    "Les ouvriers ont négocié le salaire avec le directeur.",
+    [
+     "ont négocié",
+     "les ouvriers",
+     "avec le directeur",
+     "sur",
+     "le salaire"
+    ]
+   ],
+   [
+    "Les deux États ont négocié sur les frontières.",
+    [
+     "ont négocié",
+     "les deux États",
+     "sur",
+     "les frontières"
+    ]
+   ]
+  ],
+  "1647": [
+   [
+    "Les deux hommes ont échangé des marchandises au marché.",
+    [
+     "ont échangé",
+     "les deux hommes",
+     "les marchandises",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "L’étudiant a échangé les livres avec son ami.",
+    [
+     "a échangé",
+     "l’étudiant",
+     "les livres",
+     "avec",
+     "son ami"
+    ]
+   ],
+   [
+    "Les deux entreprises ont échangé leurs expériences lors de la conférence.",
+    [
+     "ont échangé",
+     "les deux entreprises",
+     "les expériences",
+     "dans",
+     "la conférence"
+    ]
+   ]
+  ],
+  "1648": [
+   [
+    "Les deux amis se sont retrouvés au café le soir.",
+    [
+     "se sont rencontrés",
+     "les deux amis",
+     "dans",
+     "le café",
+     "le soir"
+    ]
+   ],
+   [
+    "Les deux présidents se sont rencontrés dans la capitale.",
+    [
+     "se sont rencontrés",
+     "les deux présidents",
+     "dans",
+     "la capitale"
+    ]
+   ],
+   [
+    "Le garçon a retrouvé son ami dans le jardin.",
+    [
+     "a rencontré",
+     "le garçon",
+     "son ami",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "1649": [
+   [
+    "Les voisins ont fait connaissance la première année.",
+    [
+     "ont fait connaissance",
+     "les voisins",
+     "dans",
+     "l’année",
+     "première"
+    ]
+   ],
+   [
+    "Les étudiants ont fait connaissance au camp d’été.",
+    [
+     "ont fait connaissance",
+     "les étudiants",
+     "dans",
+     "le camp",
+     "d’été"
+    ]
+   ],
+   [
+    "Les ouvriers ont vite fait connaissance à l’usine.",
+    [
+     "ont fait connaissance",
+     "les ouvriers",
+     "dans",
+     "l’usine",
+     "rapidement"
+    ]
+   ]
+  ],
+  "1650": [
+   [
+    "L’invité a fait la connaissance des gens de la maison.",
+    [
+     "a fait connaissance",
+     "l’invité",
+     "avec",
+     "les gens",
+     "de la maison"
+    ]
+   ],
+   [
+    "Le garçon s’est familiarisé avec le chemin de l’école.",
+    [
+     "s’est familiarisé",
+     "le garçon",
+     "avec",
+     "le chemin",
+     "de l’école"
+    ]
+   ],
+   [
+    "La femme a découvert les nouvelles coutumes.",
+    [
+     "a découvert",
+     "la femme",
+     "sur",
+     "les coutumes",
+     "nouvelles"
+    ]
+   ]
+  ]
+ }
+}
