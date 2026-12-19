@@ -1,0 +1,1548 @@
+{
+ "words": {
+  "201": [
+   "be / become",
+   "being / existence"
+  ],
+  "202": [
+   "make / set",
+   "making"
+  ],
+  "203": [
+   "appear",
+   "appearance"
+  ],
+  "204": [
+   "stand / stop",
+   "standing / stopping"
+  ],
+  "205": [
+   "precede / surpass",
+   "preceding"
+  ],
+  "206": [
+   "be saved / escape",
+   "salvation"
+  ],
+  "207": [
+   "flee",
+   "flight"
+  ],
+  "208": [
+   "dwell / calm down",
+   "dwelling / calm"
+  ],
+  "209": [
+   "pass by",
+   "passing"
+  ],
+  "210": [
+   "life"
+  ],
+  "211": [
+   "light"
+  ],
+  "212": [
+   "good"
+  ],
+  "213": [
+   "intellect / reason"
+  ],
+  "214": [
+   "soul / spirit"
+  ],
+  "215": [
+   "tongue / language"
+  ],
+  "216": [
+   "blood"
+  ],
+  "217": [
+   "stone"
+  ],
+  "218": [
+   "wind"
+  ],
+  "219": [
+   "rain"
+  ],
+  "220": [
+   "star"
+  ],
+  "221": [
+   "food / meal"
+  ],
+  "222": [
+   "great / mighty"
+  ],
+  "223": [
+   "strong"
+  ],
+  "224": [
+   "weak"
+  ],
+  "225": [
+   "rich"
+  ],
+  "226": [
+   "poor"
+  ],
+  "227": [
+   "easy"
+  ],
+  "228": [
+   "far"
+  ],
+  "229": [
+   "near"
+  ],
+  "230": [
+   "yes"
+  ],
+  "231": [
+   "be obligatory",
+   "obligation"
+  ],
+  "232": [
+   "happen",
+   "happening"
+  ],
+  "233": [
+   "remain / stay",
+   "remaining"
+  ],
+  "234": [
+   "follow",
+   "following"
+  ],
+  "235": [
+   "send",
+   "sending"
+  ],
+  "236": [
+   "call out",
+   "call"
+  ],
+  "237": [
+   "increase",
+   "increase"
+  ],
+  "238": [
+   "uncover / reveal",
+   "uncovering"
+  ],
+  "239": [
+   "enemy"
+  ],
+  "240": [
+   "voice"
+  ],
+  "241": [
+   "messenger"
+  ],
+  "242": [
+   "war"
+  ],
+  "243": [
+   "peace"
+  ],
+  "244": [
+   "meat"
+  ],
+  "245": [
+   "bread"
+  ],
+  "246": [
+   "honey"
+  ],
+  "247": [
+   "gold"
+  ],
+  "248": [
+   "bird"
+  ],
+  "249": [
+   "correct / healthy"
+  ],
+  "250": [
+   "happy"
+  ]
+ },
+ "sentences": {
+  "201": [
+   [
+    "The man was a doctor.",
+    [
+     "was",
+     "the man",
+     "a doctor"
+    ]
+   ],
+   [
+    "The city was big.",
+    [
+     "was",
+     "the city",
+     "big"
+    ]
+   ],
+   [
+    "We were in the house.",
+    [
+     "we were",
+     "in",
+     "the house"
+    ]
+   ]
+  ],
+  "202": [
+   [
+    "Allah made the night a place of rest.",
+    [
+     "made",
+     "Allah",
+     "the night",
+     "a place of rest"
+    ]
+   ],
+   [
+    "We made the house clean.",
+    [
+     "we made",
+     "the house",
+     "clean"
+    ]
+   ],
+   [
+    "The teacher made the lesson easy.",
+    [
+     "made",
+     "the teacher",
+     "the lesson",
+     "easy"
+    ]
+   ]
+  ],
+  "203": [
+   [
+    "The moon appeared in the night.",
+    [
+     "appeared",
+     "the moon",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The city appeared from afar.",
+    [
+     "appeared",
+     "the city",
+     "from",
+     "afar"
+    ]
+   ],
+   [
+    "The truth became clear to the people.",
+    [
+     "became clear",
+     "the truth",
+     "to the people"
+    ]
+   ]
+  ],
+  "204": [
+   [
+    "The man stood at the door.",
+    [
+     "stood",
+     "the man",
+     "at",
+     "the door"
+    ]
+   ],
+   [
+    "We stood for a long time on the road.",
+    [
+     "we stood",
+     "for a long time",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The boy stood in front of the teacher.",
+    [
+     "stood",
+     "the boy",
+     "in front of",
+     "the teacher"
+    ]
+   ]
+  ],
+  "205": [
+   [
+    "The boy outdid his friends.",
+    [
+     "outdid",
+     "the boy",
+     "his friends"
+    ]
+   ],
+   [
+    "The man reached the door before us.",
+    [
+     "got ahead of us",
+     "the man",
+     "to",
+     "the door"
+    ]
+   ],
+   [
+    "Knowledge comes before action.",
+    [
+     "precedes",
+     "knowledge",
+     "action"
+    ]
+   ]
+  ],
+  "206": [
+   [
+    "The man escaped the danger.",
+    [
+     "escaped",
+     "the man",
+     "from",
+     "the danger"
+    ]
+   ],
+   [
+    "We escaped the fire.",
+    [
+     "we escaped",
+     "from",
+     "the fire"
+    ]
+   ],
+   [
+    "The boy was rescued from the sea.",
+    [
+     "was rescued",
+     "the boy",
+     "from",
+     "the sea"
+    ]
+   ]
+  ],
+  "207": [
+   [
+    "The man fled from the war.",
+    [
+     "fled",
+     "the man",
+     "from",
+     "the war"
+    ]
+   ],
+   [
+    "We ran away from the rain.",
+    [
+     "we fled",
+     "from",
+     "the rain"
+    ]
+   ],
+   [
+    "The child ran to his mother.",
+    [
+     "fled",
+     "the child",
+     "to",
+     "his mother"
+    ]
+   ]
+  ],
+  "208": [
+   [
+    "The man lived in the city.",
+    [
+     "lived",
+     "the man",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "We lived in a small house.",
+    [
+     "we lived",
+     "in a house",
+     "small"
+    ]
+   ],
+   [
+    "His heart grew calm after the fear.",
+    [
+     "grew calm",
+     "his heart",
+     "after",
+     "the fear"
+    ]
+   ]
+  ],
+  "209": [
+   [
+    "The man passed by the house.",
+    [
+     "passed by",
+     "the man",
+     "by the house"
+    ]
+   ],
+   [
+    "We passed the market in the morning.",
+    [
+     "we passed by",
+     "the market",
+     "in the morning"
+    ]
+   ],
+   [
+    "The year passed quickly.",
+    [
+     "passed",
+     "the year",
+     "quickly"
+    ]
+   ]
+  ],
+  "210": [
+   [
+    "This life is short.",
+    [
+     "this",
+     "the life",
+     "short"
+    ]
+   ],
+   [
+    "The man lived a long life.",
+    [
+     "lived",
+     "the man",
+     "a life",
+     "long"
+    ]
+   ],
+   [
+    "The woman loved life.",
+    [
+     "loved",
+     "the woman",
+     "life"
+    ]
+   ]
+  ],
+  "211": [
+   [
+    "We saw a light in the darkness.",
+    [
+     "we saw",
+     "a light",
+     "in",
+     "the darkness"
+    ]
+   ],
+   [
+    "This light is strong.",
+    [
+     "this",
+     "the light",
+     "strong"
+    ]
+   ],
+   [
+    "The light came from the house.",
+    [
+     "came out",
+     "the light",
+     "from",
+     "the house"
+    ]
+   ]
+  ],
+  "212": [
+   [
+    "The man did good.",
+    [
+     "did",
+     "the man",
+     "good"
+    ]
+   ],
+   [
+    "This is good for us.",
+    [
+     "this",
+     "good",
+     "for us"
+    ]
+   ],
+   [
+    "The teacher wanted what is good for the students.",
+    [
+     "wanted",
+     "the teacher",
+     "the good",
+     "for the students"
+    ]
+   ]
+  ],
+  "213": [
+   [
+    "The man has a strong mind.",
+    [
+     "the man has",
+     "a mind",
+     "strong"
+    ]
+   ],
+   [
+    "The boy understood with his mind.",
+    [
+     "understood",
+     "the boy",
+     "with his mind"
+    ]
+   ],
+   [
+    "This mind is wise.",
+    [
+     "this",
+     "the mind",
+     "wise"
+    ]
+   ]
+  ],
+  "214": [
+   [
+    "A human being has a soul and a body.",
+    [
+     "a human being has",
+     "a soul",
+     "and a body"
+    ]
+   ],
+   [
+    "This soul is calm.",
+    [
+     "this",
+     "the soul",
+     "calm"
+    ]
+   ],
+   [
+    "The soul left the body.",
+    [
+     "left",
+     "the soul",
+     "from",
+     "the body"
+    ]
+   ]
+  ],
+  "215": [
+   [
+    "This language is Arabic.",
+    [
+     "this",
+     "the language",
+     "Arabic"
+    ]
+   ],
+   [
+    "The man spoke with an eloquent tongue.",
+    [
+     "spoke",
+     "the man",
+     "with a tongue",
+     "eloquent"
+    ]
+   ],
+   [
+    "The teacher taught us the Arabic language.",
+    [
+     "taught us",
+     "the teacher",
+     "the language",
+     "the Arabic"
+    ]
+   ]
+  ],
+  "216": [
+   [
+    "Blood flowed from the wound.",
+    [
+     "flowed",
+     "the blood",
+     "from",
+     "the wound"
+    ]
+   ],
+   [
+    "This blood is red.",
+    [
+     "this",
+     "the blood",
+     "red"
+    ]
+   ],
+   [
+    "We saw blood on the stone.",
+    [
+     "we saw",
+     "blood",
+     "on",
+     "the stone"
+    ]
+   ]
+  ],
+  "217": [
+   [
+    "The boy threw a stone.",
+    [
+     "threw",
+     "the boy",
+     "a stone"
+    ]
+   ],
+   [
+    "This stone is heavy.",
+    [
+     "this",
+     "the stone",
+     "heavy"
+    ]
+   ],
+   [
+    "The man built the house out of stones.",
+    [
+     "built",
+     "the man",
+     "the house",
+     "from",
+     "stones"
+    ]
+   ]
+  ],
+  "218": [
+   [
+    "The wind blew strongly.",
+    [
+     "blew",
+     "the wind",
+     "strongly"
+    ]
+   ],
+   [
+    "This wind is cold.",
+    [
+     "this",
+     "the wind",
+     "cold"
+    ]
+   ],
+   [
+    "The wind carried the leaves away.",
+    [
+     "carried",
+     "the wind",
+     "the leaves"
+    ]
+   ]
+  ],
+  "219": [
+   [
+    "The rain fell on the city.",
+    [
+     "fell",
+     "the rain",
+     "on",
+     "the city"
+    ]
+   ],
+   [
+    "This rain is heavy.",
+    [
+     "this",
+     "the rain",
+     "heavy"
+    ]
+   ],
+   [
+    "The rain came after the sun.",
+    [
+     "came",
+     "the rain",
+     "after",
+     "the sun"
+    ]
+   ]
+  ],
+  "220": [
+   [
+    "We saw a star in the sky.",
+    [
+     "we saw",
+     "a star",
+     "in",
+     "the sky"
+    ]
+   ],
+   [
+    "This star is very far away.",
+    [
+     "this",
+     "the star",
+     "far away",
+     "very"
+    ]
+   ],
+   [
+    "The stars appeared at night.",
+    [
+     "appeared",
+     "the stars",
+     "at night"
+    ]
+   ]
+  ],
+  "221": [
+   [
+    "The man ate a delicious meal.",
+    [
+     "ate",
+     "the man",
+     "a meal",
+     "delicious"
+    ]
+   ],
+   [
+    "This food is hot.",
+    [
+     "this",
+     "the food",
+     "hot"
+    ]
+   ],
+   [
+    "The woman cooked the meal.",
+    [
+     "cooked",
+     "the woman",
+     "the food"
+    ]
+   ]
+  ],
+  "222": [
+   [
+    "This is a great man.",
+    [
+     "this is",
+     "a man",
+     "great"
+    ]
+   ],
+   [
+    "The sea is mighty.",
+    [
+     "the sea",
+     "mighty"
+    ]
+   ],
+   [
+    "The king was great.",
+    [
+     "was",
+     "the king",
+     "great"
+    ]
+   ]
+  ],
+  "223": [
+   [
+    "This man is strong.",
+    [
+     "this",
+     "the man",
+     "strong"
+    ]
+   ],
+   [
+    "The wind is strong today.",
+    [
+     "the wind",
+     "strong",
+     "today"
+    ]
+   ],
+   [
+    "His army was strong.",
+    [
+     "was",
+     "his army",
+     "strong"
+    ]
+   ]
+  ],
+  "224": [
+   [
+    "This boy is weak.",
+    [
+     "this",
+     "the boy",
+     "weak"
+    ]
+   ],
+   [
+    "His heart was weak.",
+    [
+     "was",
+     "his heart",
+     "weak"
+    ]
+   ],
+   [
+    "The light is weak in this house.",
+    [
+     "the light",
+     "weak",
+     "in",
+     "this",
+     "house"
+    ]
+   ]
+  ],
+  "225": [
+   [
+    "This man is rich.",
+    [
+     "this",
+     "the man",
+     "rich"
+    ]
+   ],
+   [
+    "The king was very rich.",
+    [
+     "was",
+     "the king",
+     "rich",
+     "very"
+    ]
+   ],
+   [
+    "This city is rich.",
+    [
+     "this",
+     "the city",
+     "rich"
+    ]
+   ]
+  ],
+  "226": [
+   [
+    "This man is poor.",
+    [
+     "this",
+     "the man",
+     "poor"
+    ]
+   ],
+   [
+    "We gave the poor man food.",
+    [
+     "we gave",
+     "the poor man",
+     "food"
+    ]
+   ],
+   [
+    "The woman was poor.",
+    [
+     "was",
+     "the woman",
+     "poor"
+    ]
+   ]
+  ],
+  "227": [
+   [
+    "This lesson is easy.",
+    [
+     "this",
+     "the lesson",
+     "easy"
+    ]
+   ],
+   [
+    "The question was easy.",
+    [
+     "was",
+     "the question",
+     "easy"
+    ]
+   ],
+   [
+    "This road is easy.",
+    [
+     "this",
+     "the road",
+     "easy"
+    ]
+   ]
+  ],
+  "228": [
+   [
+    "This house is far away.",
+    [
+     "this",
+     "the house",
+     "far away"
+    ]
+   ],
+   [
+    "This country is far from us.",
+    [
+     "this",
+     "the country",
+     "far",
+     "from us"
+    ]
+   ],
+   [
+    "The star is far from the earth.",
+    [
+     "the star",
+     "far",
+     "from",
+     "the earth"
+    ]
+   ]
+  ],
+  "229": [
+   [
+    "Our house is near the school.",
+    [
+     "our house",
+     "near",
+     "to",
+     "the school"
+    ]
+   ],
+   [
+    "The way was near.",
+    [
+     "was",
+     "the road",
+     "near"
+    ]
+   ],
+   [
+    "The market is near here.",
+    [
+     "the market",
+     "near",
+     "from",
+     "here"
+    ]
+   ]
+  ],
+  "230": [
+   [
+    "The man said: Yes.",
+    [
+     "said",
+     "the man",
+     "yes"
+    ]
+   ],
+   [
+    "Yes, that is correct.",
+    [
+     "yes",
+     "this is",
+     "correct"
+    ]
+   ],
+   [
+    "The boy answered: Yes, I understand.",
+    [
+     "answered",
+     "the boy",
+     "yes",
+     "I understand"
+    ]
+   ]
+  ],
+  "231": [
+   [
+    "It was the man’s duty to work.",
+    [
+     "it was obligatory",
+     "upon",
+     "the man",
+     "that",
+     "he work"
+    ]
+   ],
+   [
+    "Obedience became our duty.",
+    [
+     "became obligatory",
+     "the obedience",
+     "upon us"
+    ]
+   ],
+   [
+    "Gratitude is already your duty.",
+    [
+     "already",
+     "is obligatory",
+     "upon you",
+     "the gratitude"
+    ]
+   ]
+  ],
+  "232": [
+   [
+    "A great thing happened.",
+    [
+     "happened",
+     "a thing",
+     "great"
+    ]
+   ],
+   [
+    "A war broke out in the city.",
+    [
+     "happened",
+     "a war",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "What happened here?",
+    [
+     "what",
+     "happened",
+     "here"
+    ]
+   ]
+  ],
+  "233": [
+   [
+    "The man stayed in the house.",
+    [
+     "stayed",
+     "the man",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The woman remained silent.",
+    [
+     "remained",
+     "the woman",
+     "silent"
+    ]
+   ],
+   [
+    "We stayed there for three days.",
+    [
+     "we stayed",
+     "there",
+     "three",
+     "days"
+    ]
+   ]
+  ],
+  "234": [
+   [
+    "The boy followed his father.",
+    [
+     "followed",
+     "the boy",
+     "his father"
+    ]
+   ],
+   [
+    "The mother followed her son.",
+    [
+     "followed",
+     "the mother",
+     "her son"
+    ]
+   ],
+   [
+    "We followed the long road.",
+    [
+     "we followed",
+     "the road",
+     "the long"
+    ]
+   ]
+  ],
+  "235": [
+   [
+    "The king sent a messenger.",
+    [
+     "sent",
+     "the king",
+     "a messenger"
+    ]
+   ],
+   [
+    "We sent a letter to our friend.",
+    [
+     "we sent",
+     "a letter",
+     "to",
+     "the friend"
+    ]
+   ],
+   [
+    "Allah sent the messengers to the people.",
+    [
+     "sent",
+     "Allah",
+     "the messengers",
+     "to the people"
+    ]
+   ]
+  ],
+  "236": [
+   [
+    "The man called his friend.",
+    [
+     "called",
+     "the man",
+     "his friend"
+    ]
+   ],
+   [
+    "The mother called her son.",
+    [
+     "called",
+     "the mother",
+     "her son"
+    ]
+   ],
+   [
+    "We called out to him from afar.",
+    [
+     "we called",
+     "to him",
+     "from",
+     "afar"
+    ]
+   ]
+  ],
+  "237": [
+   [
+    "The water in the river rose.",
+    [
+     "rose",
+     "the water",
+     "in",
+     "the river"
+    ]
+   ],
+   [
+    "His self-confidence grew.",
+    [
+     "grew",
+     "his confidence",
+     "in himself"
+    ]
+   ],
+   [
+    "The number of people in the city increased.",
+    [
+     "increased",
+     "the number",
+     "of the people",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "238": [
+   [
+    "The doctor diagnosed the illness.",
+    [
+     "diagnosed",
+     "the doctor",
+     "about",
+     "the illness"
+    ]
+   ],
+   [
+    "The woman uncovered her face.",
+    [
+     "uncovered",
+     "the woman",
+     "her face"
+    ]
+   ],
+   [
+    "We finally uncovered the truth.",
+    [
+     "we uncovered",
+     "the truth",
+     "finally"
+    ]
+   ]
+  ],
+  "239": [
+   [
+    "This man is an enemy to us.",
+    [
+     "this",
+     "man",
+     "an enemy",
+     "to us"
+    ]
+   ],
+   [
+    "We fought the enemy bravely.",
+    [
+     "we fought",
+     "the enemy",
+     "bravely"
+    ]
+   ],
+   [
+    "The enemy knew our weakness.",
+    [
+     "knew",
+     "the enemy",
+     "our weakness"
+    ]
+   ]
+  ],
+  "240": [
+   [
+    "We heard a voice from afar.",
+    [
+     "we heard",
+     "a voice",
+     "from",
+     "the distance"
+    ]
+   ],
+   [
+    "The man’s voice was loud.",
+    [
+     "the voice",
+     "of the man",
+     "was",
+     "loud"
+    ]
+   ],
+   [
+    "She has a beautiful voice.",
+    [
+     "she has",
+     "a voice",
+     "beautiful"
+    ]
+   ]
+  ],
+  "241": [
+   [
+    "The messenger was truthful.",
+    [
+     "was",
+     "the messenger",
+     "truthful"
+    ]
+   ],
+   [
+    "The people believed in the messenger.",
+    [
+     "believed",
+     "the people",
+     "in the messenger"
+    ]
+   ],
+   [
+    "Allah sent a messenger to every nation.",
+    [
+     "sent",
+     "Allah",
+     "a messenger",
+     "to",
+     "every",
+     "nation"
+    ]
+   ]
+  ],
+  "242": [
+   [
+    "The war began in that year.",
+    [
+     "began",
+     "the war",
+     "in",
+     "that",
+     "year"
+    ]
+   ],
+   [
+    "War is a terrible evil.",
+    [
+     "war",
+     "an evil",
+     "terrible"
+    ]
+   ],
+   [
+    "The people fled from the war.",
+    [
+     "fled",
+     "the people",
+     "from",
+     "the war"
+    ]
+   ]
+  ],
+  "243": [
+   [
+    "The king wanted peace, not war.",
+    [
+     "wanted",
+     "the king",
+     "peace",
+     "not",
+     "war"
+    ]
+   ],
+   [
+    "We lived in long peace.",
+    [
+     "we lived",
+     "in",
+     "peace",
+     "long"
+    ]
+   ],
+   [
+    "Peace is better than war.",
+    [
+     "peace",
+     "better",
+     "than",
+     "war"
+    ]
+   ]
+  ],
+  "244": [
+   [
+    "We ate meat and bread.",
+    [
+     "we ate",
+     "meat",
+     "and bread"
+    ]
+   ],
+   [
+    "The woman cooked the meat.",
+    [
+     "cooked",
+     "the woman",
+     "the meat"
+    ]
+   ],
+   [
+    "The man bought meat from the market.",
+    [
+     "bought",
+     "the man",
+     "meat",
+     "from",
+     "the market"
+    ]
+   ]
+  ],
+  "245": [
+   [
+    "The child ate the bread.",
+    [
+     "ate",
+     "the child",
+     "the bread"
+    ]
+   ],
+   [
+    "Bread is a staple food.",
+    [
+     "bread",
+     "food",
+     "staple"
+    ]
+   ],
+   [
+    "There is no bread in the house.",
+    [
+     "there is not",
+     "in",
+     "the house",
+     "bread"
+    ]
+   ]
+  ],
+  "246": [
+   [
+    "This honey is sweet.",
+    [
+     "this",
+     "honey",
+     "sweet"
+    ]
+   ],
+   [
+    "We drank water with honey.",
+    [
+     "we drank",
+     "water",
+     "with honey"
+    ]
+   ],
+   [
+    "In honey there is healing for people.",
+    [
+     "in",
+     "honey",
+     "healing",
+     "for the people"
+    ]
+   ]
+  ],
+  "247": [
+   [
+    "The woman bought gold.",
+    [
+     "bought",
+     "the woman",
+     "gold"
+    ]
+   ],
+   [
+    "This ring is made of gold.",
+    [
+     "this",
+     "the ring",
+     "of",
+     "gold"
+    ]
+   ],
+   [
+    "Gold is a precious metal.",
+    [
+     "gold",
+     "a metal",
+     "precious"
+    ]
+   ]
+  ],
+  "248": [
+   [
+    "We saw a beautiful bird.",
+    [
+     "we saw",
+     "a bird",
+     "beautiful"
+    ]
+   ],
+   [
+    "The bird flew over the mountain.",
+    [
+     "flew",
+     "the bird",
+     "over",
+     "the mountain"
+    ]
+   ],
+   [
+    "The bird built its nest in the tree.",
+    [
+     "built",
+     "the bird",
+     "its nest",
+     "in",
+     "the tree"
+    ]
+   ]
+  ],
+  "249": [
+   [
+    "This answer is correct.",
+    [
+     "this",
+     "answer",
+     "correct"
+    ]
+   ],
+   [
+    "His speech was correct.",
+    [
+     "was",
+     "his speech",
+     "correct"
+    ]
+   ],
+   [
+    "His body is healthy; there is no illness in him.",
+    [
+     "his body",
+     "healthy",
+     "no",
+     "illness",
+     "in him"
+    ]
+   ]
+  ],
+  "250": [
+   [
+    "The boy is happy with his gift.",
+    [
+     "the boy",
+     "happy",
+     "with his gift"
+    ]
+   ],
+   [
+    "We were happy on that day.",
+    [
+     "we were",
+     "happy",
+     "on",
+     "that",
+     "day"
+    ]
+   ],
+   [
+    "She is happy with her success.",
+    [
+     "she",
+     "happy",
+     "with her success"
+    ]
+   ]
+  ]
+ }
+}
