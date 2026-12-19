@@ -1,0 +1,905 @@
+{
+ "words": {
+  "1526": [
+   "en face de / à l’égard de"
+  ],
+  "1527": [
+   "environ / à peu près"
+  ],
+  "1528": [
+   "pendant / au cours de"
+  ],
+  "1529": [
+   "contre"
+  ],
+  "1530": [
+   "chez / auprès de"
+  ],
+  "1531": [
+   "vers / en direction de"
+  ],
+  "1532": [
+   "entourer",
+   "l’entourage / le fait d’entourer"
+  ],
+  "1533": [
+   "prendre connaissance de",
+   "la consultation"
+  ],
+  "1534": [
+   "combattre",
+   "la lutte"
+  ],
+  "1535": [
+   "diriger / gérer",
+   "la gestion / la direction"
+  ],
+  "1536": [
+   "fouiller / examiner",
+   "la fouille"
+  ],
+  "1537": [
+   "contrôler / inspecter",
+   "le contrôle / l’inspection"
+  ],
+  "1538": [
+   "surveiller / observer",
+   "la surveillance"
+  ],
+  "1539": [
+   "décider / passer (du temps)",
+   "la décision"
+  ],
+  "1540": [
+   "vaincre / surmonter",
+   "la victoire / le fait de vaincre"
+  ],
+  "1541": [
+   "franchir / traverser",
+   "le franchissement / la traversée"
+  ],
+  "1542": [
+   "accompagner",
+   "l’accompagnement"
+  ],
+  "1543": [
+   "se concerter",
+   "la concertation"
+  ],
+  "1544": [
+   "garder / laisser",
+   "le fait de garder"
+  ],
+  "1545": [
+   "charger / mandater",
+   "le mandat"
+  ],
+  "1546": [
+   "être capable de / réussir à",
+   "la capacité / le pouvoir"
+  ],
+  "1547": [
+   "laisser tomber / supprimer",
+   "le fait de laisser tomber"
+  ],
+  "1548": [
+   "prouver",
+   "la preuve / l’établissement"
+  ],
+  "1549": [
+   "effectuer / mener",
+   "la réalisation"
+  ],
+  "1550": [
+   "être droit / se redresser",
+   "la rectitude / l’intégrité"
+  ]
+ },
+ "sentences": {
+  "1526": [
+   [
+    "En face de la maison se dresse une école importante.",
+    [
+     "en face de",
+     "la maison",
+     "se dresse",
+     "une école",
+     "importante"
+    ]
+   ],
+   [
+    "Face à cette affaire, la solution doit venir à temps.",
+    [
+     "face à",
+     "l’affaire",
+     "il faut",
+     "la solution",
+     "dans",
+     "le temps"
+    ]
+   ],
+   [
+    "Face à cette position, tout le monde s’est tu.",
+    [
+     "face à",
+     "cette",
+     "la position",
+     "s’est tu",
+     "tous"
+    ]
+   ]
+  ],
+  "1527": [
+   [
+    "Environ cent invités sont venus au mariage.",
+    [
+     "environ",
+     "cent",
+     "de",
+     "les invités",
+     "sont venus",
+     "le mariage"
+    ]
+   ],
+   [
+    "Nous sommes restés environ une semaine en ville.",
+    [
+     "environ",
+     "une semaine",
+     "nous sommes restés",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Vers dix heures, le train arrive.",
+    [
+     "vers",
+     "l’heure",
+     "dixième",
+     "arrive",
+     "le train"
+    ]
+   ]
+  ],
+  "1528": [
+   [
+    "Au cours de la semaine, nous terminerons le projet.",
+    [
+     "pendant",
+     "la semaine",
+     "nous terminerons",
+     "le projet"
+    ]
+   ],
+   [
+    "Pendant le voyage, nous avons fait de nouveaux amis.",
+    [
+     "pendant",
+     "le voyage",
+     "nous avons fait connaissance",
+     "avec",
+     "des amis",
+     "nouveaux"
+    ]
+   ],
+   [
+    "Pendant la nuit, la neige est tombée sur les montagnes.",
+    [
+     "au cours de",
+     "la nuit",
+     "est tombée",
+     "la neige",
+     "sur",
+     "les montagnes"
+    ]
+   ]
+  ],
+  "1529": [
+   [
+    "Contre la loi, l’homme a voyagé sans visa.",
+    [
+     "contre",
+     "la loi",
+     "a voyagé",
+     "l’homme",
+     "sans",
+     "visa"
+    ]
+   ],
+   [
+    "Contre le vent, le pêcheur a marché vers la côte.",
+    [
+     "contre",
+     "le vent",
+     "a marché",
+     "le pêcheur",
+     "vers",
+     "la côte"
+    ]
+   ],
+   [
+    "Contre le conseil, le jeune homme a mené l’expérience.",
+    [
+     "contre",
+     "le conseil",
+     "a mené à terme",
+     "le jeune homme",
+     "l’expérience"
+    ]
+   ]
+  ],
+  "1530": [
+   [
+    "Le directeur a beaucoup de preuves dans cette affaire.",
+    [
+     "chez",
+     "le directeur",
+     "des preuves",
+     "nombreuses",
+     "dans",
+     "l’affaire"
+    ]
+   ],
+   [
+    "La famille a une grande maison en banlieue.",
+    [
+     "chez",
+     "la famille",
+     "une maison",
+     "grande",
+     "dans",
+     "la banlieue"
+    ]
+   ],
+   [
+    "L’enfant a un talent pour le dessin.",
+    [
+     "chez",
+     "l’enfant",
+     "un talent",
+     "dans",
+     "le dessin"
+    ]
+   ]
+  ],
+  "1531": [
+   [
+    "Le dernier train est parti en direction de la campagne.",
+    [
+     "en direction de",
+     "la campagne",
+     "est parti",
+     "le train",
+     "dernier"
+    ]
+   ],
+   [
+    "L’étudiant assidu tend vers la réussite.",
+    [
+     "vers",
+     "la réussite",
+     "aspire",
+     "l’étudiant",
+     "assidu"
+    ]
+   ],
+   [
+    "Les plantes se tournent vers le soleil le matin.",
+    [
+     "vers",
+     "le soleil",
+     "se tournent",
+     "les plantes",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1532": [
+   [
+    "Un vaste jardin entoure la maison.",
+    [
+     "entoure",
+     "la maison",
+     "un jardin",
+     "vaste"
+    ]
+   ],
+   [
+    "Le policier a encerclé l’endroit rapidement.",
+    [
+     "a encerclé",
+     "le policier",
+     "l’endroit",
+     "rapidement"
+    ]
+   ],
+   [
+    "Le directeur a pris connaissance des nouvelles informations.",
+    [
+     "a pris",
+     "le directeur",
+     "connaissance",
+     "des informations",
+     "nouvelles"
+    ]
+   ]
+  ],
+  "1533": [
+   [
+    "Le juge a pris connaissance des documents.",
+    [
+     "a pris connaissance",
+     "le juge",
+     "de",
+     "les documents"
+    ]
+   ],
+   [
+    "L’étudiant a jeté un œil sur le résultat au tableau d’affichage.",
+    [
+     "a pris connaissance",
+     "l’étudiant",
+     "de",
+     "le résultat",
+     "dans",
+     "le tableau"
+    ]
+   ],
+   [
+    "L’ingénieur a consulté la carte avant la construction.",
+    [
+     "a pris connaissance",
+     "l’ingénieur",
+     "de",
+     "la carte",
+     "avant",
+     "la construction"
+    ]
+   ]
+  ],
+  "1534": [
+   [
+    "L’armée a combattu l’ennemi toute la nuit.",
+    [
+     "a combattu",
+     "l’armée",
+     "l’ennemi",
+     "pendant",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le médecin a combattu la maladie avec des médicaments.",
+    [
+     "a combattu",
+     "le médecin",
+     "la maladie",
+     "avec les médicaments"
+    ]
+   ],
+   [
+    "Les gens ont combattu l’ignorance par l’éducation.",
+    [
+     "ont combattu",
+     "les gens",
+     "l’ignorance",
+     "par l’éducation"
+    ]
+   ]
+  ],
+  "1535": [
+   [
+    "Le directeur a dirigé l’entreprise avec sagesse.",
+    [
+     "a dirigé",
+     "le directeur",
+     "l’entreprise",
+     "avec sagesse"
+    ]
+   ],
+   [
+    "Le professeur a mené la discussion en classe.",
+    [
+     "a mené",
+     "le professeur",
+     "la discussion",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Le conducteur a tourné le volant de la voiture avec prudence.",
+    [
+     "a tourné",
+     "le conducteur",
+     "le volant",
+     "de la voiture",
+     "avec prudence"
+    ]
+   ]
+  ],
+  "1536": [
+   [
+    "Le policier a fouillé la maison hier.",
+    [
+     "a fouillé",
+     "le policier",
+     "la maison",
+     "hier"
+    ]
+   ],
+   [
+    "Le médecin a examiné précisément le corps du malade.",
+    [
+     "a examiné",
+     "le médecin",
+     "le corps",
+     "du malade",
+     "avec précision"
+    ]
+   ],
+   [
+    "L’enquêteur a fouillé les documents dans le bureau.",
+    [
+     "a fouillé",
+     "l’enquêteur",
+     "les documents",
+     "dans",
+     "le bureau"
+    ]
+   ]
+  ],
+  "1537": [
+   [
+    "Le directeur a vérifié la situation des employés.",
+    [
+     "a vérifié",
+     "le directeur",
+     "la situation",
+     "des employés"
+    ]
+   ],
+   [
+    "L’ingénieur a inspecté le pont avant l’ouverture.",
+    [
+     "a inspecté",
+     "l’ingénieur",
+     "le pont",
+     "avant",
+     "l’ouverture"
+    ]
+   ],
+   [
+    "Le médecin a rendu visite au malade à l’hôpital pour un contrôle.",
+    [
+     "a contrôlé",
+     "le médecin",
+     "le malade",
+     "dans",
+     "l’hôpital"
+    ]
+   ]
+  ],
+  "1538": [
+   [
+    "Le gardien a surveillé l’entrée toute la nuit.",
+    [
+     "a surveillé",
+     "le gardien",
+     "l’entrée",
+     "pendant",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le professeur a surveillé les étudiants pendant l’examen.",
+    [
+     "a surveillé",
+     "le professeur",
+     "les étudiants",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "Le médecin a observé attentivement les mouvements du malade.",
+    [
+     "a observé",
+     "le médecin",
+     "le mouvement",
+     "du malade",
+     "avec attention"
+    ]
+   ]
+  ],
+  "1539": [
+   [
+    "Le juge a tranché équitablement dans cette affaire.",
+    [
+     "a décidé",
+     "le juge",
+     "dans",
+     "l’affaire",
+     "avec justice"
+    ]
+   ],
+   [
+    "La famille a passé les vacances à la montagne.",
+    [
+     "a passé",
+     "la famille",
+     "les vacances",
+     "dans",
+     "les montagnes"
+    ]
+   ],
+   [
+    "L’ingénieur a passé la plupart de son temps à l’usine.",
+    [
+     "a passé",
+     "l’ingénieur",
+     "la majeure partie",
+     "du temps",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "1540": [
+   [
+    "L’armée a vaincu l’ennemi lors de la bataille décisive.",
+    [
+     "a vaincu",
+     "l’armée",
+     "l’ennemi",
+     "dans",
+     "la bataille",
+     "décisive"
+    ]
+   ],
+   [
+    "La femme a surmonté la peur pendant la nuit.",
+    [
+     "a surmonté",
+     "la femme",
+     "la peur",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le médecin a dissipé le doute par une preuve solide.",
+    [
+     "a surmonté",
+     "le médecin",
+     "le doute",
+     "par la preuve",
+     "solide"
+    ]
+   ]
+  ],
+  "1541": [
+   [
+    "Le voyageur a franchi la frontière le matin.",
+    [
+     "a franchi",
+     "le voyageur",
+     "la frontière",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "L’oiseau a survolé les montagnes pendant son voyage.",
+    [
+     "a survolé",
+     "l’oiseau",
+     "les montagnes",
+     "dans",
+     "son voyage"
+    ]
+   ],
+   [
+    "Le temps est passé vite et beaucoup de choses ont changé.",
+    [
+     "est passé",
+     "le temps",
+     "rapidement",
+     "et a changé",
+     "beaucoup"
+    ]
+   ]
+  ],
+  "1542": [
+   [
+    "Le garçon a accompagné son père au marché.",
+    [
+     "a accompagné",
+     "le garçon",
+     "son père",
+     "à",
+     "le marché"
+    ]
+   ],
+   [
+    "Le professeur a accompagné les élèves pendant le voyage.",
+    [
+     "a accompagné",
+     "le professeur",
+     "les élèves",
+     "dans",
+     "le voyage"
+    ]
+   ],
+   [
+    "La femme a accompagné son amie en voyage.",
+    [
+     "a accompagné",
+     "la femme",
+     "son amie",
+     "dans",
+     "le voyage"
+    ]
+   ]
+  ],
+  "1543": [
+   [
+    "Les deux directeurs se sont concertés avant la décision.",
+    [
+     "se sont concertés",
+     "les deux directeurs",
+     "avant",
+     "la décision"
+    ]
+   ],
+   [
+    "Les étudiants se sont concertés sur le nouveau plan.",
+    [
+     "se sont concertés",
+     "les étudiants",
+     "sur",
+     "le plan",
+     "nouveau"
+    ]
+   ],
+   [
+    "Les médecins se sont concertés sur l’état du malade.",
+    [
+     "se sont concertés",
+     "les médecins",
+     "sur",
+     "l’état",
+     "du malade"
+    ]
+   ]
+  ],
+  "1544": [
+   [
+    "Le directeur a maintenu l’employé à son poste.",
+    [
+     "a gardé",
+     "le directeur",
+     "l’employé",
+     "dans",
+     "son poste"
+    ]
+   ],
+   [
+    "La maîtresse a gardé les élèves en classe après le cours.",
+    [
+     "a gardé",
+     "la maîtresse",
+     "les élèves",
+     "dans",
+     "la classe",
+     "après",
+     "le cours"
+    ]
+   ],
+   [
+    "L’agriculteur a gardé une partie du blé pour l’hiver.",
+    [
+     "a laissé",
+     "l’agriculteur",
+     "une partie",
+     "de",
+     "le blé",
+     "pour l’hiver"
+    ]
+   ]
+  ],
+  "1545": [
+   [
+    "Le directeur a chargé l’employé de la tâche difficile.",
+    [
+     "a chargé",
+     "le directeur",
+     "l’employé",
+     "de la tâche",
+     "difficile"
+    ]
+   ],
+   [
+    "Le père a chargé son fils d’acheter le pain.",
+    [
+     "a chargé",
+     "le père",
+     "son fils",
+     "de l’achat",
+     "du pain"
+    ]
+   ],
+   [
+    "L’homme a mandaté l’avocat pour son affaire.",
+    [
+     "a mandaté",
+     "l’homme",
+     "l’avocat",
+     "pour son affaire"
+    ]
+   ]
+  ],
+  "1546": [
+   [
+    "L’étudiant a pu résoudre le problème.",
+    [
+     "a pu",
+     "l’étudiant",
+     "de",
+     "la résolution",
+     "du problème"
+    ]
+   ],
+   [
+    "Le voleur a réussi à s’enfuir dans l’obscurité.",
+    [
+     "a réussi",
+     "le voleur",
+     "à",
+     "la fuite",
+     "dans",
+     "l’obscurité"
+    ]
+   ],
+   [
+    "Le scientifique a pu prouver la théorie.",
+    [
+     "a pu",
+     "le scientifique",
+     "de",
+     "la preuve",
+     "de la théorie"
+    ]
+   ]
+  ],
+  "1547": [
+   [
+    "Le garçon a laissé tomber le livre par terre.",
+    [
+     "a laissé tomber",
+     "le garçon",
+     "le livre",
+     "sur",
+     "le sol"
+    ]
+   ],
+   [
+    "Le gouvernement a abrogé quelques anciennes lois.",
+    [
+     "a abrogé",
+     "le gouvernement",
+     "quelques",
+     "les lois",
+     "anciennes"
+    ]
+   ],
+   [
+    "Le commerçant a baissé le prix pour attirer les clients.",
+    [
+     "a baissé",
+     "le commerçant",
+     "le prix",
+     "pour attirer",
+     "les clients"
+    ]
+   ]
+  ],
+  "1548": [
+   [
+    "Le scientifique a prouvé la théorie par l’expérience.",
+    [
+     "a prouvé",
+     "le scientifique",
+     "la théorie",
+     "par l’expérience"
+    ]
+   ],
+   [
+    "L’enquêteur a prouvé la culpabilité du voleur par la preuve.",
+    [
+     "a prouvé",
+     "l’enquêteur",
+     "la culpabilité",
+     "du voleur",
+     "par la preuve"
+    ]
+   ],
+   [
+    "L’étudiant a confirmé sa présence à l’école.",
+    [
+     "a confirmé",
+     "l’étudiant",
+     "sa présence",
+     "dans",
+     "l’école"
+    ]
+   ]
+  ],
+  "1549": [
+   [
+    "Le médecin a effectué l’examen à l’hôpital.",
+    [
+     "a effectué",
+     "le médecin",
+     "l’examen",
+     "dans",
+     "l’hôpital"
+    ]
+   ],
+   [
+    "L’entreprise a mené la discussion pendant la réunion.",
+    [
+     "a mené",
+     "l’entreprise",
+     "la discussion",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Le chercheur a mené les expériences au laboratoire.",
+    [
+     "a mené",
+     "le chercheur",
+     "les expériences",
+     "dans",
+     "le laboratoire"
+    ]
+   ]
+  ],
+  "1550": [
+   [
+    "Le chemin est devenu droit après le pont.",
+    [
+     "est devenu droit",
+     "le chemin",
+     "après",
+     "le pont"
+    ]
+   ],
+   [
+    "La situation de l’entreprise s’est redressée après la réforme.",
+    [
+     "s’est redressée",
+     "la situation",
+     "de l’entreprise",
+     "après",
+     "la réforme"
+    ]
+   ],
+   [
+    "L’ouvrier est devenu correct dans son travail après le conseil.",
+    [
+     "est devenu correct",
+     "l’ouvrier",
+     "dans",
+     "son travail",
+     "après",
+     "le conseil"
+    ]
+   ]
+  ]
+ }
+}

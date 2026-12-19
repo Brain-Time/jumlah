@@ -6486,5 +6486,224 @@
 {
 "id": 1500,
 "translation": "optimiste"
+},
+{
+"id": 1501,
+"translation": "triangulaire"
+},
+{
+"id": 1502,
+"translation": "coupable"
+},
+{
+"id": 1503,
+"translation": "carré"
+},
+{
+"id": 1504,
+"translation": "confortable"
+},
+{
+"id": 1505,
+"translation": "bondé"
+},
+{
+"id": 1506,
+"translation": "rond"
+},
+{
+"id": 1507,
+"translation": "plat / uni"
+},
+{
+"id": 1508,
+"translation": "compliqué"
+},
+{
+"id": 1509,
+"translation": "inquiétant"
+},
+{
+"id": 1510,
+"translation": "mûr"
+},
+{
+"id": 1511,
+"translation": "utile / bénéfique"
+},
+{
+"id": 1512,
+"translation": "facile / simple"
+},
+{
+"id": 1513,
+"translation": "du tout / absolument"
+},
+{
+"id": 1514,
+"translation": "tandis que / pendant que"
+},
+{
+"id": 1515,
+"translation": "par conséquent"
+},
+{
+"id": 1516,
+"translation": "tout à fait / exactement"
+},
+{
+"id": 1517,
+"translation": "où"
+},
+{
+"id": 1518,
+"translation": "surtout / en particulier"
+},
+{
+"id": 1519,
+"translation": "très / fortement"
+},
+{
+"id": 1520,
+"translation": "à l’inverse / contrairement à"
+},
+{
+"id": 1521,
+"translation": "en pratique"
+},
+{
+"id": 1522,
+"translation": "en général"
+},
+{
+"id": 1523,
+"translation": "provisoirement / temporairement"
+},
+{
+"id": 1524,
+"translation": "directement"
+},
+{
+"id": 1525,
+"translation": "définitivement"
+},
+{
+"id": 1526,
+"translation": "en face de / à l’égard de"
+},
+{
+"id": 1527,
+"translation": "environ / à peu près"
+},
+{
+"id": 1528,
+"translation": "pendant / au cours de"
+},
+{
+"id": 1529,
+"translation": "contre"
+},
+{
+"id": 1530,
+"translation": "chez / auprès de"
+},
+{
+"id": 1531,
+"translation": "vers / en direction de"
+},
+{
+"id": 1532,
+"translation": "entourer",
+"masdar_translation": "l’entourage / le fait d’entourer"
+},
+{
+"id": 1533,
+"translation": "prendre connaissance de",
+"masdar_translation": "la consultation"
+},
+{
+"id": 1534,
+"translation": "combattre",
+"masdar_translation": "la lutte"
+},
+{
+"id": 1535,
+"translation": "diriger / gérer",
+"masdar_translation": "la gestion / la direction"
+},
+{
+"id": 1536,
+"translation": "fouiller / examiner",
+"masdar_translation": "la fouille"
+},
+{
+"id": 1537,
+"translation": "contrôler / inspecter",
+"masdar_translation": "le contrôle / l’inspection"
+},
+{
+"id": 1538,
+"translation": "surveiller / observer",
+"masdar_translation": "la surveillance"
+},
+{
+"id": 1539,
+"translation": "décider / passer (du temps)",
+"masdar_translation": "la décision"
+},
+{
+"id": 1540,
+"translation": "vaincre / surmonter",
+"masdar_translation": "la victoire / le fait de vaincre"
+},
+{
+"id": 1541,
+"translation": "franchir / traverser",
+"masdar_translation": "le franchissement / la traversée"
+},
+{
+"id": 1542,
+"translation": "accompagner",
+"masdar_translation": "l’accompagnement"
+},
+{
+"id": 1543,
+"translation": "se concerter",
+"masdar_translation": "la concertation"
+},
+{
+"id": 1544,
+"translation": "garder / laisser",
+"masdar_translation": "le fait de garder"
+},
+{
+"id": 1545,
+"translation": "charger / mandater",
+"masdar_translation": "le mandat"
+},
+{
+"id": 1546,
+"translation": "être capable de / réussir à",
+"masdar_translation": "la capacité / le pouvoir"
+},
+{
+"id": 1547,
+"translation": "laisser tomber / supprimer",
+"masdar_translation": "le fait de laisser tomber"
+},
+{
+"id": 1548,
+"translation": "prouver",
+"masdar_translation": "la preuve / l’établissement"
+},
+{
+"id": 1549,
+"translation": "effectuer / mener",
+"masdar_translation": "la réalisation"
+},
+{
+"id": 1550,
+"translation": "être droit / se redresser",
+"masdar_translation": "la rectitude / l’intégrité"
 }
 ]

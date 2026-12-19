@@ -1,0 +1,898 @@
+{
+ "words": {
+  "1501": [
+   "triangulaire"
+  ],
+  "1502": [
+   "coupable"
+  ],
+  "1503": [
+   "carré"
+  ],
+  "1504": [
+   "confortable"
+  ],
+  "1505": [
+   "bondé"
+  ],
+  "1506": [
+   "rond"
+  ],
+  "1507": [
+   "plat / uni"
+  ],
+  "1508": [
+   "compliqué"
+  ],
+  "1509": [
+   "inquiétant"
+  ],
+  "1510": [
+   "mûr"
+  ],
+  "1511": [
+   "utile / bénéfique"
+  ],
+  "1512": [
+   "facile / simple"
+  ],
+  "1513": [
+   "du tout / absolument"
+  ],
+  "1514": [
+   "tandis que / pendant que"
+  ],
+  "1515": [
+   "par conséquent"
+  ],
+  "1516": [
+   "tout à fait / exactement"
+  ],
+  "1517": [
+   "où"
+  ],
+  "1518": [
+   "surtout / en particulier"
+  ],
+  "1519": [
+   "très / fortement"
+  ],
+  "1520": [
+   "à l’inverse / contrairement à"
+  ],
+  "1521": [
+   "en pratique"
+  ],
+  "1522": [
+   "en général"
+  ],
+  "1523": [
+   "provisoirement / temporairement"
+  ],
+  "1524": [
+   "directement"
+  ],
+  "1525": [
+   "définitivement"
+  ]
+ },
+ "sentences": {
+  "1501": [
+   [
+    "La forme est triangulaire dans le dessin.",
+    [
+     "triangulaire",
+     "la forme",
+     "dans",
+     "le dessin"
+    ]
+   ],
+   [
+    "La pièce est triangulaire dans la boîte.",
+    [
+     "triangulaire",
+     "la pièce",
+     "dans",
+     "la boîte"
+    ]
+   ],
+   [
+    "Le panneau est triangulaire sur la carte routière.",
+    [
+     "triangulaire",
+     "le panneau",
+     "sur",
+     "la carte",
+     "de la route"
+    ]
+   ]
+  ],
+  "1502": [
+   [
+    "Le conducteur est coupable de l’accident de la route.",
+    [
+     "coupable",
+     "le conducteur",
+     "dans",
+     "l’accident",
+     "de la route"
+    ]
+   ],
+   [
+    "L’accusé est coupable devant le tribunal.",
+    [
+     "coupable",
+     "l’accusé",
+     "dans",
+     "le tribunal"
+    ]
+   ],
+   [
+    "Est coupable celui qui rompt sa promesse devant les gens.",
+    [
+     "coupable",
+     "celui qui",
+     "rompt",
+     "la promesse",
+     "devant",
+     "les gens"
+    ]
+   ]
+  ],
+  "1503": [
+   [
+    "Le cadre est carré dans l’image.",
+    [
+     "carré",
+     "le cadre",
+     "dans",
+     "l’image"
+    ]
+   ],
+   [
+    "La pièce est carrée au deuxième étage.",
+    [
+     "carrée",
+     "la pièce",
+     "dans",
+     "l’étage",
+     "deuxième"
+    ]
+   ],
+   [
+    "Le bassin est carré au milieu du jardin.",
+    [
+     "carré",
+     "le bassin",
+     "dans",
+     "le milieu",
+     "du jardin"
+    ]
+   ]
+  ],
+  "1504": [
+   [
+    "Le nouveau lit est confortable dans la chambre.",
+    [
+     "confortable",
+     "le lit",
+     "nouveau",
+     "dans",
+     "la chambre"
+    ]
+   ],
+   [
+    "La chaise est confortable au bureau.",
+    [
+     "confortable",
+     "la chaise",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "La réponse du directeur à la question est rassurante.",
+    [
+     "rassurante",
+     "la réponse",
+     "de",
+     "le directeur",
+     "à",
+     "la question"
+    ]
+   ]
+  ],
+  "1505": [
+   [
+    "Le marché est bondé le matin de la fête.",
+    [
+     "bondé",
+     "le marché",
+     "dans",
+     "le matin",
+     "de la fête"
+    ]
+   ],
+   [
+    "La voiture est bondée sur la grand-route.",
+    [
+     "bondée",
+     "la voiture",
+     "dans",
+     "la route",
+     "principale"
+    ]
+   ],
+   [
+    "Le restaurant est bondé chaque soir.",
+    [
+     "bondé",
+     "le restaurant",
+     "dans",
+     "le soir",
+     "chaque",
+     "jour"
+    ]
+   ]
+  ],
+  "1506": [
+   [
+    "Le plat est rond dans la cuisine.",
+    [
+     "rond",
+     "le plat",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "L’horloge est ronde sur le mur.",
+    [
+     "ronde",
+     "l’horloge",
+     "sur",
+     "le mur"
+    ]
+   ],
+   [
+    "L’entrée de la vieille maison est ronde.",
+    [
+     "ronde",
+     "l’entrée",
+     "de la maison",
+     "ancienne"
+    ]
+   ]
+  ],
+  "1507": [
+   [
+    "Le toit est plat dans le nouveau bâtiment.",
+    [
+     "plat",
+     "le toit",
+     "dans",
+     "le bâtiment",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le terrain est plat pour la culture au village.",
+    [
+     "plat",
+     "le terrain",
+     "pour la culture",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "La route est plate dans cette région.",
+    [
+     "plate",
+     "la route",
+     "dans",
+     "cette",
+     "région"
+    ]
+   ]
+  ],
+  "1508": [
+   [
+    "La question est compliquée à l’examen.",
+    [
+     "compliquée",
+     "la question",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "L’affaire est compliquée pendant la réunion.",
+    [
+     "compliquée",
+     "l’affaire",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "La relation entre les deux voisins est compliquée aujourd’hui.",
+    [
+     "compliquée",
+     "la relation",
+     "entre",
+     "les deux voisins",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "1509": [
+   [
+    "La nouvelle est inquiétante pour les gens de la ville.",
+    [
+     "inquiétante",
+     "la nouvelle",
+     "pour les gens",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le résultat est inquiétant à l’examen final.",
+    [
+     "inquiétant",
+     "le résultat",
+     "dans",
+     "l’examen",
+     "final"
+    ]
+   ],
+   [
+    "La situation est inquiétante à la frontière ouest.",
+    [
+     "inquiétante",
+     "la situation",
+     "dans",
+     "la frontière",
+     "occidentale"
+    ]
+   ]
+  ],
+  "1510": [
+   [
+    "Les fruits sont mûrs au marché aujourd’hui.",
+    [
+     "mûrs",
+     "les fruits",
+     "dans",
+     "le marché",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "L’idée est mûrie après la longue discussion.",
+    [
+     "mûrie",
+     "l’idée",
+     "après",
+     "la discussion",
+     "longue"
+    ]
+   ],
+   [
+    "Le jeune homme est mûr dans son comportement aujourd’hui.",
+    [
+     "mûr",
+     "le jeune homme",
+     "dans",
+     "son comportement",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "1511": [
+   [
+    "Ce médicament est utile aux malades.",
+    [
+     "utile",
+     "ce",
+     "médicament",
+     "aux malades"
+    ]
+   ],
+   [
+    "La lecture est utile aux petits élèves.",
+    [
+     "utile",
+     "la lecture",
+     "pour les élèves",
+     "petits"
+    ]
+   ],
+   [
+    "Le conseil de l’expert est bénéfique dans cette affaire.",
+    [
+     "bénéfique",
+     "le conseil",
+     "de",
+     "l’expert",
+     "dans",
+     "l’affaire"
+    ]
+   ]
+  ],
+  "1512": [
+   [
+    "Cette question est facile à l’examen.",
+    [
+     "facile",
+     "cette",
+     "question",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "Le problème est simple pour l’étudiant assidu.",
+    [
+     "simple",
+     "le problème",
+     "pour",
+     "l’étudiant",
+     "assidu"
+    ]
+   ],
+   [
+    "Le chemin du village est facile en été.",
+    [
+     "facile",
+     "le chemin",
+     "vers",
+     "le village",
+     "dans",
+     "l’été"
+    ]
+   ]
+  ],
+  "1513": [
+   [
+    "Je ne connais pas du tout cet endroit.",
+    [
+     "du tout",
+     "ne",
+     "je connais",
+     "cet",
+     "endroit"
+    ]
+   ],
+   [
+    "Je n’ai pas du tout vu le nouveau voisin jusqu’à maintenant.",
+    [
+     "du tout",
+     "n’",
+     "j’ai vu",
+     "le voisin",
+     "nouveau",
+     "jusqu’à",
+     "maintenant"
+    ]
+   ],
+   [
+    "Ce comportement n’est pas du tout acceptable au bureau.",
+    [
+     "du tout",
+     "n’",
+     "est accepté",
+     "ce",
+     "comportement",
+     "dans",
+     "le bureau"
+    ]
+   ]
+  ],
+  "1514": [
+   [
+    "Pendant qu’il lisait, le téléphone a sonné.",
+    [
+     "pendant que",
+     "il était",
+     "lisait",
+     "a sonné",
+     "le téléphone"
+    ]
+   ],
+   [
+    "Pendant que nous mangions, l’invité est entré.",
+    [
+     "pendant que",
+     "nous",
+     "mangeons",
+     "est entré",
+     "l’invité"
+    ]
+   ],
+   [
+    "Pendant qu’il marchait dans la rue, la pluie est tombée.",
+    [
+     "pendant que",
+     "il marche",
+     "dans",
+     "la rue",
+     "est tombée",
+     "la pluie"
+    ]
+   ]
+  ],
+  "1515": [
+   [
+    "Par conséquent, le train a du retard sur l’horaire.",
+    [
+     "par conséquent",
+     "a du retard",
+     "le train",
+     "sur",
+     "l’horaire"
+    ]
+   ],
+   [
+    "Par conséquent, l’étudiant assidu réussit l’examen.",
+    [
+     "par conséquent",
+     "réussit",
+     "l’étudiant",
+     "assidu",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "Par conséquent, le projet a besoin de beaucoup d’argent.",
+    [
+     "par conséquent",
+     "a besoin",
+     "le projet",
+     "de",
+     "argent",
+     "beaucoup"
+    ]
+   ]
+  ],
+  "1516": [
+   [
+    "J’ai parfaitement compris le sens de la phrase.",
+    [
+     "parfaitement",
+     "j’ai compris",
+     "le sens",
+     "de la phrase"
+    ]
+   ],
+   [
+    "Nous sommes arrivés au rendez-vous pile à l’heure.",
+    [
+     "pile",
+     "nous sommes arrivés",
+     "à",
+     "le rendez-vous",
+     "dans",
+     "l’heure"
+    ]
+   ],
+   [
+    "La réponse était tout à fait juste à l’examen.",
+    [
+     "tout à fait",
+     "était",
+     "la réponse",
+     "juste",
+     "dans",
+     "l’examen"
+    ]
+   ]
+  ],
+  "1517": [
+   [
+    "Là où vit le pêcheur, habitent les gens de la mer.",
+    [
+     "là où",
+     "vit",
+     "le pêcheur",
+     "habitent",
+     "les gens",
+     "de la mer"
+    ]
+   ],
+   [
+    "Là où les arbres se multiplient, l’oiseau trouve refuge.",
+    [
+     "là où",
+     "se multiplient",
+     "les arbres",
+     "trouve refuge",
+     "l’oiseau"
+    ]
+   ],
+   [
+    "Là où les gens affluent, les marchés naissent.",
+    [
+     "là où",
+     "affluent",
+     "les gens",
+     "naissent",
+     "les marchés"
+    ]
+   ]
+  ],
+  "1518": [
+   [
+    "Surtout en hiver, le climat est froid.",
+    [
+     "surtout",
+     "dans",
+     "l’hiver",
+     "est",
+     "le climat",
+     "froid"
+    ]
+   ],
+   [
+    "Surtout avant l’examen, les étudiants s’appliquent.",
+    [
+     "surtout",
+     "s’appliquent",
+     "les étudiants",
+     "avant",
+     "l’examen"
+    ]
+   ],
+   [
+    "Surtout le soir, le restaurant se remplit de monde.",
+    [
+     "surtout",
+     "dans",
+     "le soir",
+     "se remplit",
+     "le restaurant",
+     "de gens"
+    ]
+   ]
+  ],
+  "1519": [
+   [
+    "Les gens ont été très touchés par la triste nouvelle.",
+    [
+     "très",
+     "ont été touchés",
+     "les gens",
+     "par la nouvelle",
+     "triste"
+    ]
+   ],
+   [
+    "Tous ont vivement remercié le directeur pour son travail.",
+    [
+     "vivement",
+     "ont remercié",
+     "tous",
+     "le directeur",
+     "pour",
+     "le travail"
+    ]
+   ],
+   [
+    "La critique a vivement critiqué le journal dans l’article.",
+    [
+     "vivement",
+     "a critiqué",
+     "la critique",
+     "le journal",
+     "dans",
+     "l’article"
+    ]
+   ]
+  ],
+  "1520": [
+   [
+    "Contre toute attente, la petite équipe a gagné.",
+    [
+     "à l’inverse",
+     "de l’attente",
+     "a gagné",
+     "l’équipe",
+     "petite"
+    ]
+   ],
+   [
+    "Au contraire, la réponse était fausse à l’examen.",
+    [
+     "au contraire",
+     "était",
+     "la réponse",
+     "fausse",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "Contrairement à son habitude, le garçon s’est réveillé tôt.",
+    [
+     "à l’inverse",
+     "de l’habitude",
+     "s’est réveillé",
+     "le garçon",
+     "tôt"
+    ]
+   ]
+  ],
+  "1521": [
+   [
+    "En pratique, le projet réussit sur le marché.",
+    [
+     "en pratique",
+     "le projet",
+     "réussi",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "En pratique, la solution est plus simple que les gens ne le croient.",
+    [
+     "en pratique",
+     "la solution",
+     "plus simple",
+     "que",
+     "croient",
+     "les gens"
+    ]
+   ],
+   [
+    "En pratique, la voiture a besoin d’un entretien chaque année.",
+    [
+     "en pratique",
+     "a besoin",
+     "la voiture",
+     "de",
+     "un entretien",
+     "chaque",
+     "année"
+    ]
+   ]
+  ],
+  "1522": [
+   [
+    "En général, le temps est tempéré dans ce pays.",
+    [
+     "en général",
+     "le temps",
+     "tempéré",
+     "dans",
+     "ce",
+     "pays"
+    ]
+   ],
+   [
+    "En général, les gens de cette ville sont aimables.",
+    [
+     "en général",
+     "les gens",
+     "aimables",
+     "dans",
+     "cette",
+     "ville"
+    ]
+   ],
+   [
+    "En général, le succès vient après un travail constant.",
+    [
+     "en général",
+     "vient",
+     "le succès",
+     "après",
+     "le travail",
+     "constant"
+    ]
+   ]
+  ],
+  "1523": [
+   [
+    "L’employé est provisoirement au bureau jusqu’à l’été.",
+    [
+     "provisoirement",
+     "l’employé",
+     "dans",
+     "le bureau",
+     "jusqu’à",
+     "l’été"
+    ]
+   ],
+   [
+    "La route a été temporairement fermée à cause des travaux.",
+    [
+     "temporairement",
+     "a été fermée",
+     "la route",
+     "à cause de",
+     "les travaux"
+    ]
+   ],
+   [
+    "La pluie s’est arrêtée momentanément le soir.",
+    [
+     "momentanément",
+     "s’est arrêtée",
+     "la pluie",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1524": [
+   [
+    "Le directeur s’est rendu directement à l’usine.",
+    [
+     "directement",
+     "s’est rendu",
+     "le directeur",
+     "à",
+     "l’usine"
+    ]
+   ],
+   [
+    "Directement après le cours, l’étudiant est rentré à la maison.",
+    [
+     "directement",
+     "après",
+     "le cours",
+     "est allé",
+     "l’étudiant",
+     "à",
+     "la maison"
+    ]
+   ],
+   [
+    "Les ouvriers ont commencé le travail aussitôt le matin.",
+    [
+     "aussitôt",
+     "ont commencé",
+     "les ouvriers",
+     "le travail",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1525": [
+   [
+    "Le juge a tranché définitivement dans cette affaire.",
+    [
+     "définitivement",
+     "a décidé",
+     "le juge",
+     "dans",
+     "l’affaire"
+    ]
+   ],
+   [
+    "Le contrat a été signé définitivement entre les deux entreprises.",
+    [
+     "définitivement",
+     "a été signé",
+     "le contrat",
+     "entre",
+     "les deux entreprises"
+    ]
+   ],
+   [
+    "Nous avons définitivement terminé le long voyage.",
+    [
+     "définitivement",
+     "nous avons terminé",
+     "de",
+     "le voyage",
+     "long"
+    ]
+   ]
+  ]
+ }
+}
