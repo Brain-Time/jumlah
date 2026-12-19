@@ -1,0 +1,1534 @@
+{
+ "words": {
+  "401": [
+   "skin"
+  ],
+  "402": [
+   "lip"
+  ],
+  "403": [
+   "hungry"
+  ],
+  "404": [
+   "thirsty"
+  ],
+  "405": [
+   "sick"
+  ],
+  "406": [
+   "unharmed / healthy"
+  ],
+  "407": [
+   "tired"
+  ],
+  "408": [
+   "dirty"
+  ],
+  "409": [
+   "sour"
+  ],
+  "410": [
+   "active / lively"
+  ],
+  "411": [
+   "profit / gain",
+   "profit"
+  ],
+  "412": [
+   "leave / depart",
+   "departure"
+  ],
+  "413": [
+   "warn",
+   "warning"
+  ],
+  "414": [
+   "vow",
+   "vow"
+  ],
+  "415": [
+   "cover / conceal",
+   "covering"
+  ],
+  "416": [
+   "succeed",
+   "success"
+  ],
+  "417": [
+   "fail",
+   "failure"
+  ],
+  "418": [
+   "be complete",
+   "completeness"
+  ],
+  "419": [
+   "doctor"
+  ],
+  "420": [
+   "horse"
+  ],
+  "421": [
+   "shirt"
+  ],
+  "422": [
+   "cup"
+  ],
+  "423": [
+   "table"
+  ],
+  "424": [
+   "plate"
+  ],
+  "425": [
+   "salt"
+  ],
+  "426": [
+   "oil"
+  ],
+  "427": [
+   "apple"
+  ],
+  "428": [
+   "grape"
+  ],
+  "429": [
+   "date (fruit)"
+  ],
+  "430": [
+   "engineer"
+  ],
+  "431": [
+   "sugar"
+  ],
+  "432": [
+   "pen"
+  ],
+  "433": [
+   "fast"
+  ],
+  "434": [
+   "cheap"
+  ],
+  "435": [
+   "gentle / kind"
+  ],
+  "436": [
+   "amazing / strange"
+  ],
+  "437": [
+   "strange / foreign"
+  ],
+  "438": [
+   "worthy / suitable"
+  ],
+  "439": [
+   "famous"
+  ],
+  "440": [
+   "present"
+  ],
+  "441": [
+   "jump",
+   "jumping"
+  ],
+  "442": [
+   "crawl",
+   "crawling"
+  ],
+  "443": [
+   "scream",
+   "screaming"
+  ],
+  "444": [
+   "whisper",
+   "whispering"
+  ],
+  "445": [
+   "dance",
+   "dancing"
+  ],
+  "446": [
+   "sing",
+   "singing"
+  ],
+  "447": [
+   "sweep",
+   "sweeping"
+  ],
+  "448": [
+   "knock",
+   "knocking"
+  ],
+  "449": [
+   "cloud"
+  ],
+  "450": [
+   "season"
+  ]
+ },
+ "sentences": {
+  "401": [
+   [
+    "His skin is rough.",
+    [
+     "his skin",
+     "rough"
+    ]
+   ],
+   [
+    "The man made a shoe out of leather.",
+    [
+     "made",
+     "the man",
+     "a shoe",
+     "from",
+     "leather"
+    ]
+   ],
+   [
+    "The child’s skin is soft.",
+    [
+     "the skin",
+     "of the child",
+     "soft"
+    ]
+   ]
+  ],
+  "402": [
+   [
+    "His lip is dry.",
+    [
+     "his lip",
+     "dry"
+    ]
+   ],
+   [
+    "He touched his lip with his hand.",
+    [
+     "touched",
+     "his lip",
+     "with his hand"
+    ]
+   ],
+   [
+    "There is a smile on his lip.",
+    [
+     "on",
+     "his lip",
+     "a smile"
+    ]
+   ]
+  ],
+  "403": [
+   [
+    "The boy was hungry.",
+    [
+     "was",
+     "the boy",
+     "hungry"
+    ]
+   ],
+   [
+    "The hungry children are crying.",
+    [
+     "the children",
+     "the hungry",
+     "cry"
+    ]
+   ],
+   [
+    "We gave food to the hungry man.",
+    [
+     "we gave",
+     "the man",
+     "the hungry",
+     "food"
+    ]
+   ]
+  ],
+  "404": [
+   [
+    "The man was thirsty.",
+    [
+     "was",
+     "the man",
+     "thirsty"
+    ]
+   ],
+   [
+    "The thirsty child is crying.",
+    [
+     "the child",
+     "the thirsty",
+     "cries"
+    ]
+   ],
+   [
+    "The thirsty man drank a lot of water.",
+    [
+     "drank",
+     "the man",
+     "the thirsty",
+     "water",
+     "a lot"
+    ]
+   ]
+  ],
+  "405": [
+   [
+    "The man was sick.",
+    [
+     "was",
+     "the man",
+     "sick"
+    ]
+   ],
+   [
+    "We visited the sick friend.",
+    [
+     "we visited",
+     "the friend",
+     "the sick"
+    ]
+   ],
+   [
+    "She has been sick for two days.",
+    [
+     "she",
+     "sick",
+     "for",
+     "two days"
+    ]
+   ]
+  ],
+  "406": [
+   [
+    "The soldier returned unharmed.",
+    [
+     "returned",
+     "the soldier",
+     "unharmed"
+    ]
+   ],
+   [
+    "His body is healthy.",
+    [
+     "his body",
+     "healthy"
+    ]
+   ],
+   [
+    "The ship arrived safely.",
+    [
+     "arrived",
+     "the ship",
+     "unharmed"
+    ]
+   ]
+  ],
+  "407": [
+   [
+    "The man was tired.",
+    [
+     "was",
+     "the man",
+     "tired"
+    ]
+   ],
+   [
+    "The mother came back tired from work.",
+    [
+     "returned",
+     "the mother",
+     "tired",
+     "from",
+     "the work"
+    ]
+   ],
+   [
+    "We are tired after the trip.",
+    [
+     "we",
+     "tired",
+     "after",
+     "the trip"
+    ]
+   ]
+  ],
+  "408": [
+   [
+    "This garment is dirty.",
+    [
+     "this",
+     "garment",
+     "dirty"
+    ]
+   ],
+   [
+    "His hand was dirty.",
+    [
+     "was",
+     "his hand",
+     "dirty"
+    ]
+   ],
+   [
+    "We washed the dirty garment.",
+    [
+     "we washed",
+     "the garment",
+     "the dirty"
+    ]
+   ]
+  ],
+  "409": [
+   [
+    "This food is sour.",
+    [
+     "this",
+     "food",
+     "sour"
+    ]
+   ],
+   [
+    "This milk is sour.",
+    [
+     "this",
+     "milk",
+     "sour"
+    ]
+   ],
+   [
+    "Its taste is sour.",
+    [
+     "its taste",
+     "sour"
+    ]
+   ]
+  ],
+  "410": [
+   [
+    "The boy was active.",
+    [
+     "was",
+     "the boy",
+     "active"
+    ]
+   ],
+   [
+    "She is active in her work.",
+    [
+     "she",
+     "active",
+     "in",
+     "her work"
+    ]
+   ],
+   [
+    "The students were active in class.",
+    [
+     "were",
+     "the students",
+     "active",
+     "in",
+     "the lesson"
+    ]
+   ]
+  ],
+  "411": [
+   [
+    "The man made a profit in trade.",
+    [
+     "profited",
+     "the man",
+     "in",
+     "trade"
+    ]
+   ],
+   [
+    "The merchant made a lot of money.",
+    [
+     "profited",
+     "the merchant",
+     "money",
+     "a lot"
+    ]
+   ],
+   [
+    "We profited from this work.",
+    [
+     "we profited",
+     "in",
+     "this",
+     "work"
+    ]
+   ]
+  ],
+  "412": [
+   [
+    "The man left the city.",
+    [
+     "left",
+     "the man",
+     "the city"
+    ]
+   ],
+   [
+    "We left the house in the morning.",
+    [
+     "we left",
+     "the house",
+     "in the morning"
+    ]
+   ],
+   [
+    "The birds left the tree.",
+    [
+     "left",
+     "the birds",
+     "the tree"
+    ]
+   ]
+  ],
+  "413": [
+   [
+    "The father warned his son of the danger.",
+    [
+     "warned",
+     "the father",
+     "his son",
+     "against",
+     "the danger"
+    ]
+   ],
+   [
+    "The teacher warned us against laziness.",
+    [
+     "warned us",
+     "the teacher",
+     "against",
+     "laziness"
+    ]
+   ],
+   [
+    "The mother warned her children about the fire.",
+    [
+     "warned",
+     "the mother",
+     "her children",
+     "against",
+     "the fire"
+    ]
+   ]
+  ],
+  "414": [
+   [
+    "The man vowed to fast.",
+    [
+     "vowed",
+     "the man",
+     "that",
+     "he fast"
+    ]
+   ],
+   [
+    "The woman vowed to give alms.",
+    [
+     "vowed",
+     "the woman",
+     "charity"
+    ]
+   ],
+   [
+    "We made a vow to Allah.",
+    [
+     "we vowed",
+     "to Allah",
+     "a vow"
+    ]
+   ]
+  ],
+  "415": [
+   [
+    "The woman covered her face.",
+    [
+     "covered",
+     "the woman",
+     "her face"
+    ]
+   ],
+   [
+    "Allah concealed our faults.",
+    [
+     "concealed",
+     "Allah",
+     "our faults"
+    ]
+   ],
+   [
+    "We covered the window with a cloth.",
+    [
+     "we covered",
+     "the window",
+     "with a cloth"
+    ]
+   ]
+  ],
+  "416": [
+   [
+    "The student succeeded in his lesson.",
+    [
+     "succeeded",
+     "the student",
+     "in",
+     "his lesson"
+    ]
+   ],
+   [
+    "The business was successful this year.",
+    [
+     "succeeded",
+     "the trade",
+     "this",
+     "year"
+    ]
+   ],
+   [
+    "We succeeded in our work.",
+    [
+     "we succeeded",
+     "in",
+     "our work"
+    ]
+   ]
+  ],
+  "417": [
+   [
+    "The man failed at his work.",
+    [
+     "failed",
+     "the man",
+     "in",
+     "his work"
+    ]
+   ],
+   [
+    "The plan failed.",
+    [
+     "failed",
+     "the plan"
+    ]
+   ],
+   [
+    "The army failed in the war.",
+    [
+     "failed",
+     "the army",
+     "in",
+     "the war"
+    ]
+   ]
+  ],
+  "418": [
+   [
+    "His work was completed.",
+    [
+     "was completed",
+     "his work"
+    ]
+   ],
+   [
+    "The year was completed.",
+    [
+     "was completed",
+     "the year"
+    ]
+   ],
+   [
+    "The construction of the house was completed.",
+    [
+     "was completed",
+     "the construction",
+     "of the house"
+    ]
+   ]
+  ],
+  "419": [
+   [
+    "The man visited the doctor.",
+    [
+     "visited",
+     "the man",
+     "the doctor"
+    ]
+   ],
+   [
+    "The doctor was wise.",
+    [
+     "was",
+     "the doctor",
+     "wise"
+    ]
+   ],
+   [
+    "The doctor helped the patient.",
+    [
+     "helped",
+     "the doctor",
+     "the sick man"
+    ]
+   ]
+  ],
+  "420": [
+   [
+    "The man rode the horse.",
+    [
+     "rode",
+     "the man",
+     "the horse"
+    ]
+   ],
+   [
+    "This horse is fast.",
+    [
+     "this",
+     "horse",
+     "fast"
+    ]
+   ],
+   [
+    "The man tied the horse with the rope.",
+    [
+     "tied up",
+     "the man",
+     "the horse",
+     "with the rope"
+    ]
+   ]
+  ],
+  "421": [
+   [
+    "The man wore a shirt.",
+    [
+     "wore",
+     "the man",
+     "a shirt"
+    ]
+   ],
+   [
+    "This shirt is white.",
+    [
+     "this",
+     "shirt",
+     "white"
+    ]
+   ],
+   [
+    "The woman washed the shirt.",
+    [
+     "washed",
+     "the woman",
+     "the shirt"
+    ]
+   ]
+  ],
+  "422": [
+   [
+    "The man drank from the cup.",
+    [
+     "drank",
+     "the man",
+     "from",
+     "the cup"
+    ]
+   ],
+   [
+    "This cup is made of silver.",
+    [
+     "this",
+     "cup",
+     "of",
+     "silver"
+    ]
+   ],
+   [
+    "The child broke the cup.",
+    [
+     "broke",
+     "the child",
+     "the cup"
+    ]
+   ]
+  ],
+  "423": [
+   [
+    "The woman put the food on the table.",
+    [
+     "put",
+     "the woman",
+     "the food",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "We sat around the table.",
+    [
+     "we sat",
+     "around",
+     "the table"
+    ]
+   ],
+   [
+    "This table is big.",
+    [
+     "this",
+     "table",
+     "big"
+    ]
+   ]
+  ],
+  "424": [
+   [
+    "He put the food on the plate.",
+    [
+     "he put",
+     "the food",
+     "on",
+     "the plate"
+    ]
+   ],
+   [
+    "The woman washed the plates.",
+    [
+     "washed",
+     "the woman",
+     "the plates"
+    ]
+   ],
+   [
+    "The child broke the plate.",
+    [
+     "broke",
+     "the child",
+     "the plate"
+    ]
+   ]
+  ],
+  "425": [
+   [
+    "The woman put salt in the food.",
+    [
+     "put",
+     "the woman",
+     "the salt",
+     "in",
+     "the food"
+    ]
+   ],
+   [
+    "Seawater is salty.",
+    [
+     "the water",
+     "of the sea",
+     "salty"
+    ]
+   ],
+   [
+    "This food has little salt.",
+    [
+     "this",
+     "food",
+     "little",
+     "salt"
+    ]
+   ]
+  ],
+  "426": [
+   [
+    "The woman cooked with oil.",
+    [
+     "cooked",
+     "the woman",
+     "with oil"
+    ]
+   ],
+   [
+    "This oil is made from olives.",
+    [
+     "this",
+     "oil",
+     "from",
+     "olives"
+    ]
+   ],
+   [
+    "The oil fell on the floor.",
+    [
+     "fell",
+     "the oil",
+     "on",
+     "the ground"
+    ]
+   ]
+  ],
+  "427": [
+   [
+    "The child ate an apple.",
+    [
+     "ate",
+     "the child",
+     "an apple"
+    ]
+   ],
+   [
+    "This apple is sweet.",
+    [
+     "this",
+     "apple",
+     "sweet"
+    ]
+   ],
+   [
+    "We planted an apple tree.",
+    [
+     "we planted",
+     "a tree",
+     "apple"
+    ]
+   ]
+  ],
+  "428": [
+   [
+    "We ate grapes.",
+    [
+     "we ate",
+     "grapes"
+    ]
+   ],
+   [
+    "These grapes are sweet.",
+    [
+     "these",
+     "grapes",
+     "sweet"
+    ]
+   ],
+   [
+    "The man planted the grapevines.",
+    [
+     "planted",
+     "the man",
+     "the grapes"
+    ]
+   ]
+  ],
+  "429": [
+   [
+    "The man ate dates.",
+    [
+     "ate",
+     "the man",
+     "dates"
+    ]
+   ],
+   [
+    "These dates are sweet.",
+    [
+     "these",
+     "dates",
+     "sweet"
+    ]
+   ],
+   [
+    "The man sold the dates at the market.",
+    [
+     "sold",
+     "the man",
+     "the dates",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "430": [
+   [
+    "The engineer designed the house.",
+    [
+     "designed",
+     "the engineer",
+     "the house"
+    ]
+   ],
+   [
+    "The engineer was wise.",
+    [
+     "was",
+     "the engineer",
+     "wise"
+    ]
+   ],
+   [
+    "The engineer built a big bridge.",
+    [
+     "built",
+     "the engineer",
+     "a bridge",
+     "big"
+    ]
+   ]
+  ],
+  "431": [
+   [
+    "The woman put sugar in the water.",
+    [
+     "put",
+     "the woman",
+     "the sugar",
+     "in",
+     "the water"
+    ]
+   ],
+   [
+    "This sugar is white.",
+    [
+     "this",
+     "sugar",
+     "white"
+    ]
+   ],
+   [
+    "The woman bought sugar at the market.",
+    [
+     "bought",
+     "the woman",
+     "the sugar",
+     "from",
+     "the market"
+    ]
+   ]
+  ],
+  "432": [
+   [
+    "The boy wrote with the pen.",
+    [
+     "wrote",
+     "the boy",
+     "with the pen"
+    ]
+   ],
+   [
+    "The student lost his pen.",
+    [
+     "lost",
+     "the student",
+     "his pen"
+    ]
+   ],
+   [
+    "This pen is new.",
+    [
+     "this",
+     "pen",
+     "new"
+    ]
+   ]
+  ],
+  "433": [
+   [
+    "The man was fast at his work.",
+    [
+     "was",
+     "the man",
+     "fast",
+     "in",
+     "his work"
+    ]
+   ],
+   [
+    "The wind is fast today.",
+    [
+     "the wind",
+     "fast",
+     "today"
+    ]
+   ],
+   [
+    "This bird is fast.",
+    [
+     "this",
+     "bird",
+     "fast"
+    ]
+   ]
+  ],
+  "434": [
+   [
+    "This shirt is cheap.",
+    [
+     "this",
+     "shirt",
+     "cheap"
+    ]
+   ],
+   [
+    "We bought cheap food.",
+    [
+     "we bought",
+     "food",
+     "cheap"
+    ]
+   ],
+   [
+    "The price was cheap.",
+    [
+     "was",
+     "the price",
+     "cheap"
+    ]
+   ]
+  ],
+  "435": [
+   [
+    "The man was kind to his guests.",
+    [
+     "was",
+     "the man",
+     "kind",
+     "to",
+     "his guests"
+    ]
+   ],
+   [
+    "Her voice is gentle.",
+    [
+     "her voice",
+     "gentle"
+    ]
+   ],
+   [
+    "Allah is Subtle and Kind to His servants.",
+    [
+     "Allah",
+     "Subtle",
+     "to His servants"
+    ]
+   ]
+  ],
+  "436": [
+   [
+    "This is an amazing thing.",
+    [
+     "this is",
+     "a thing",
+     "amazing"
+    ]
+   ],
+   [
+    "We saw an amazing sight.",
+    [
+     "we saw",
+     "a sight",
+     "amazing"
+    ]
+   ],
+   [
+    "The story was strange.",
+    [
+     "was",
+     "the story",
+     "strange"
+    ]
+   ]
+  ],
+  "437": [
+   [
+    "A stranger came to the city.",
+    [
+     "came",
+     "a man",
+     "strange",
+     "to",
+     "the city"
+    ]
+   ],
+   [
+    "This is a strange sound.",
+    [
+     "this is",
+     "a sound",
+     "strange"
+    ]
+   ],
+   [
+    "The food was unfamiliar to us.",
+    [
+     "was",
+     "the food",
+     "strange",
+     "to us"
+    ]
+   ]
+  ],
+  "438": [
+   [
+    "He is worthy of trust.",
+    [
+     "he is",
+     "worthy",
+     "of trust"
+    ]
+   ],
+   [
+    "This man deserves respect.",
+    [
+     "this",
+     "man",
+     "worthy",
+     "of respect"
+    ]
+   ],
+   [
+    "She is suited to this work.",
+    [
+     "she is",
+     "suited",
+     "for this",
+     "work"
+    ]
+   ]
+  ],
+  "439": [
+   [
+    "The man was famous in his city.",
+    [
+     "was",
+     "the man",
+     "famous",
+     "in",
+     "his city"
+    ]
+   ],
+   [
+    "This doctor is famous.",
+    [
+     "this",
+     "doctor",
+     "famous"
+    ]
+   ],
+   [
+    "The city was famous for its trade.",
+    [
+     "was",
+     "the city",
+     "famous",
+     "for trade"
+    ]
+   ]
+  ],
+  "440": [
+   [
+    "The students were present.",
+    [
+     "were",
+     "the students",
+     "present"
+    ]
+   ],
+   [
+    "I was present at the meeting.",
+    [
+     "I was",
+     "present",
+     "at",
+     "the meeting"
+    ]
+   ],
+   [
+    "Will you be present tomorrow?",
+    [
+     "(question particle)",
+     "you",
+     "present",
+     "tomorrow"
+    ]
+   ]
+  ],
+  "441": [
+   [
+    "The boy jumped over the wall.",
+    [
+     "jumped",
+     "the boy",
+     "over",
+     "the wall"
+    ]
+   ],
+   [
+    "The horse jumped over the stone.",
+    [
+     "jumped",
+     "the horse",
+     "over",
+     "the stone"
+    ]
+   ],
+   [
+    "We jumped into the river.",
+    [
+     "we jumped",
+     "into",
+     "the river"
+    ]
+   ]
+  ],
+  "442": [
+   [
+    "The child crawled on the floor.",
+    [
+     "crawled",
+     "the child",
+     "on",
+     "the ground"
+    ]
+   ],
+   [
+    "The army advanced on the city.",
+    [
+     "advanced",
+     "the army",
+     "toward",
+     "the city"
+    ]
+   ],
+   [
+    "The child crawled to his mother.",
+    [
+     "crawled",
+     "the child",
+     "to",
+     "his mother"
+    ]
+   ]
+  ],
+  "443": [
+   [
+    "The man screamed in pain.",
+    [
+     "screamed",
+     "the man",
+     "from",
+     "pain"
+    ]
+   ],
+   [
+    "The woman screamed in fear.",
+    [
+     "screamed",
+     "the woman",
+     "in fear"
+    ]
+   ],
+   [
+    "The children screamed in the garden.",
+    [
+     "screamed",
+     "the children",
+     "in",
+     "the garden"
+    ]
+   ]
+  ],
+  "444": [
+   [
+    "The man whispered in his friend’s ear.",
+    [
+     "whispered",
+     "the man",
+     "in",
+     "the ear",
+     "of his friend"
+    ]
+   ],
+   [
+    "The mother whispered to her son.",
+    [
+     "whispered",
+     "the mother",
+     "to her son"
+    ]
+   ],
+   [
+    "We whispered so that no one would hear us.",
+    [
+     "we whispered",
+     "so that",
+     "not",
+     "would hear us",
+     "anyone"
+    ]
+   ]
+  ],
+  "445": [
+   [
+    "The men danced at the wedding.",
+    [
+     "danced",
+     "the men",
+     "at",
+     "the wedding"
+    ]
+   ],
+   [
+    "The bride danced with joy.",
+    [
+     "danced",
+     "the bride",
+     "with joy"
+    ]
+   ],
+   [
+    "We danced all night long.",
+    [
+     "we danced",
+     "throughout",
+     "the night"
+    ]
+   ]
+  ],
+  "446": [
+   [
+    "The man sang a beautiful song.",
+    [
+     "sang",
+     "the man",
+     "a song",
+     "beautiful"
+    ]
+   ],
+   [
+    "The birds sang in the morning.",
+    [
+     "sang",
+     "the birds",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "We sang together.",
+    [
+     "we sang",
+     "together"
+    ]
+   ]
+  ],
+  "447": [
+   [
+    "The woman swept the house.",
+    [
+     "swept",
+     "the woman",
+     "the house"
+    ]
+   ],
+   [
+    "The man swept the street.",
+    [
+     "swept",
+     "the man",
+     "the street"
+    ]
+   ],
+   [
+    "We swept the room.",
+    [
+     "we swept",
+     "the room"
+    ]
+   ]
+  ],
+  "448": [
+   [
+    "The man knocked on the door.",
+    [
+     "knocked on",
+     "the man",
+     "the door"
+    ]
+   ],
+   [
+    "Someone knocked on the door at night.",
+    [
+     "knocked on",
+     "someone",
+     "the door",
+     "at night"
+    ]
+   ],
+   [
+    "We knocked on the neighbour’s door.",
+    [
+     "we knocked on",
+     "the door",
+     "of the neighbour"
+    ]
+   ]
+  ],
+  "449": [
+   [
+    "The cloud covered the sky.",
+    [
+     "covered",
+     "the cloud",
+     "the sky"
+    ]
+   ],
+   [
+    "This cloud is black.",
+    [
+     "this",
+     "cloud",
+     "black"
+    ]
+   ],
+   [
+    "The rain came after the cloud.",
+    [
+     "came",
+     "the rain",
+     "after",
+     "the cloud"
+    ]
+   ]
+  ],
+  "450": [
+   [
+    "Summer is a hot season.",
+    [
+     "summer",
+     "a season",
+     "hot"
+    ]
+   ],
+   [
+    "Which season do you like?",
+    [
+     "which",
+     "season",
+     "do you like"
+    ]
+   ],
+   [
+    "The year has four seasons.",
+    [
+     "the year has",
+     "four",
+     "seasons"
+    ]
+   ]
+  ]
+ }
+}
