@@ -5402,5 +5402,205 @@
 {
 "id": 1250,
 "translation": "le talent"
+},
+{
+"id": 1251,
+"translation": "le savoir-faire / la compétence"
+},
+{
+"id": 1252,
+"translation": "le savoir / la connaissance"
+},
+{
+"id": 1253,
+"translation": "la discussion"
+},
+{
+"id": 1254,
+"translation": "le dialogue"
+},
+{
+"id": 1255,
+"translation": "la décision"
+},
+{
+"id": 1256,
+"translation": "la proposition"
+},
+{
+"id": 1257,
+"translation": "le projet / la proposition"
+},
+{
+"id": 1258,
+"translation": "l’exécution / la mise en œuvre"
+},
+{
+"id": 1259,
+"translation": "l’organisation"
+},
+{
+"id": 1260,
+"translation": "l’administration / la direction"
+},
+{
+"id": 1261,
+"translation": "le directeur"
+},
+{
+"id": 1262,
+"translation": "la présidence / la direction"
+},
+{
+"id": 1263,
+"translation": "la fonction / le poste"
+},
+{
+"id": 1264,
+"translation": "le point"
+},
+{
+"id": 1265,
+"translation": "la base / le fondement"
+},
+{
+"id": 1266,
+"translation": "le rapport / le pourcentage"
+},
+{
+"id": 1267,
+"translation": "le développement"
+},
+{
+"id": 1268,
+"translation": "l’amélioration"
+},
+{
+"id": 1269,
+"translation": "la nécessité"
+},
+{
+"id": 1270,
+"translation": "l’intérêt / l’utilité"
+},
+{
+"id": 1271,
+"translation": "le but / l’intention"
+},
+{
+"id": 1272,
+"translation": "le désir / l’envie"
+},
+{
+"id": 1273,
+"translation": "le besoin"
+},
+{
+"id": 1274,
+"translation": "l’utilité / l’avantage"
+},
+{
+"id": 1275,
+"translation": "le dommage / l’inconvénient"
+},
+{
+"id": 1276,
+"translation": "la circonstance / la condition"
+},
+{
+"id": 1277,
+"translation": "le pacte / le traité"
+},
+{
+"id": 1278,
+"translation": "le compagnon / le camarade"
+},
+{
+"id": 1279,
+"translation": "l’élite"
+},
+{
+"id": 1280,
+"translation": "la couche / la classe"
+},
+{
+"id": 1281,
+"translation": "le stock / la réserve"
+},
+{
+"id": 1282,
+"translation": "l’entrepôt / le magasin de stockage"
+},
+{
+"id": 1283,
+"translation": "debout / existant"
+},
+{
+"id": 1284,
+"translation": "uni"
+},
+{
+"id": 1285,
+"translation": "isolé / seul"
+},
+{
+"id": 1286,
+"translation": "précédent / ancien"
+},
+{
+"id": 1287,
+"translation": "suivant"
+},
+{
+"id": 1288,
+"translation": "prochain / à venir"
+},
+{
+"id": 1289,
+"translation": "arrivant / à venir"
+},
+{
+"id": 1290,
+"translation": "absent"
+},
+{
+"id": 1291,
+"translation": "habituel"
+},
+{
+"id": 1292,
+"translation": "ordinaire"
+},
+{
+"id": 1293,
+"translation": "secondaire"
+},
+{
+"id": 1294,
+"translation": "universitaire"
+},
+{
+"id": 1295,
+"translation": "gouvernemental"
+},
+{
+"id": 1296,
+"translation": "local"
+},
+{
+"id": 1297,
+"translation": "international"
+},
+{
+"id": 1298,
+"translation": "intérieur / interne"
+},
+{
+"id": 1299,
+"translation": "contemporain / moderne"
+},
+{
+"id": 1300,
+"translation": "éminent / remarquable"
 }
 ]

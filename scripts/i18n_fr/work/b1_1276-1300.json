@@ -1,0 +1,816 @@
+{
+ "words": {
+  "1276": [
+   "la circonstance / la condition"
+  ],
+  "1277": [
+   "le pacte / le traité"
+  ],
+  "1278": [
+   "le compagnon / le camarade"
+  ],
+  "1279": [
+   "l’élite"
+  ],
+  "1280": [
+   "la couche / la classe"
+  ],
+  "1281": [
+   "le stock / la réserve"
+  ],
+  "1282": [
+   "l’entrepôt / le magasin de stockage"
+  ],
+  "1283": [
+   "debout / existant"
+  ],
+  "1284": [
+   "uni"
+  ],
+  "1285": [
+   "isolé / seul"
+  ],
+  "1286": [
+   "précédent / ancien"
+  ],
+  "1287": [
+   "suivant"
+  ],
+  "1288": [
+   "prochain / à venir"
+  ],
+  "1289": [
+   "arrivant / à venir"
+  ],
+  "1290": [
+   "absent"
+  ],
+  "1291": [
+   "habituel"
+  ],
+  "1292": [
+   "ordinaire"
+  ],
+  "1293": [
+   "secondaire"
+  ],
+  "1294": [
+   "universitaire"
+  ],
+  "1295": [
+   "gouvernemental"
+  ],
+  "1296": [
+   "local"
+  ],
+  "1297": [
+   "international"
+  ],
+  "1298": [
+   "intérieur / interne"
+  ],
+  "1299": [
+   "contemporain / moderne"
+  ],
+  "1300": [
+   "éminent / remarquable"
+  ]
+ },
+ "sentences": {
+  "1276": [
+   [
+    "La circonstance est importante dans la décision.",
+    [
+     "la circonstance",
+     "importante",
+     "dans",
+     "la décision"
+    ]
+   ],
+   [
+    "La situation de l’ouvrier est difficile.",
+    [
+     "la situation",
+     "de l’ouvrier",
+     "difficile"
+    ]
+   ],
+   [
+    "Nous avons pris en compte la circonstance dans le jugement.",
+    [
+     "nous avons regardé",
+     "vers",
+     "la circonstance",
+     "dans",
+     "le jugement"
+    ]
+   ]
+  ],
+  "1277": [
+   [
+    "Le traité est important entre les deux pays.",
+    [
+     "le traité",
+     "important",
+     "entre",
+     "les deux pays"
+    ]
+   ],
+   [
+    "La charte des nations est ancienne.",
+    [
+     "la charte",
+     "des nations",
+     "ancienne"
+    ]
+   ],
+   [
+    "Ils ont signé le traité lors de la conférence.",
+    [
+     "ont signé",
+     "le traité",
+     "dans",
+     "la conférence"
+    ]
+   ]
+  ],
+  "1278": [
+   [
+    "Le compagnon est fidèle en voyage.",
+    [
+     "le compagnon",
+     "fidèle",
+     "dans",
+     "le voyage"
+    ]
+   ],
+   [
+    "Le collègue de travail de l’homme est assidu.",
+    [
+     "le compagnon",
+     "de l’homme",
+     "dans",
+     "le travail",
+     "assidu"
+    ]
+   ],
+   [
+    "Le compagnon a accompagné le voyageur en ville.",
+    [
+     "a accompagné",
+     "le compagnon",
+     "le voyageur",
+     "vers",
+     "la ville"
+    ]
+   ]
+  ],
+  "1279": [
+   [
+    "L’élite est petite dans la société.",
+    [
+     "l’élite",
+     "petite",
+     "dans",
+     "la société"
+    ]
+   ],
+   [
+    "L’élite des écrivains est connue.",
+    [
+     "l’élite",
+     "des écrivains",
+     "connue"
+    ]
+   ],
+   [
+    "On a choisi l’élite pour la mission.",
+    [
+     "ont choisi",
+     "l’élite",
+     "pour la mission"
+    ]
+   ]
+  ],
+  "1280": [
+   [
+    "La classe moderne est importante dans le pays.",
+    [
+     "la classe",
+     "moderne",
+     "importante",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "La classe ouvrière est nombreuse.",
+    [
+     "la classe",
+     "des ouvriers",
+     "grande"
+    ]
+   ],
+   [
+    "Nous avons étudié la classe sociale dans la société.",
+    [
+     "nous avons étudié",
+     "la classe",
+     "dans",
+     "la société"
+    ]
+   ]
+  ],
+  "1281": [
+   [
+    "Le stock est grand dans l’entrepôt.",
+    [
+     "le stock",
+     "grand",
+     "dans",
+     "l’entrepôt"
+    ]
+   ],
+   [
+    "Le stock de blé est bon cette année.",
+    [
+     "le stock",
+     "du blé",
+     "bon",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Nous avons conservé le stock dans l’entrepôt.",
+    [
+     "nous avons conservé",
+     "le stock",
+     "dans",
+     "l’entrepôt"
+    ]
+   ]
+  ],
+  "1282": [
+   [
+    "L’entrepôt est vaste dans l’usine.",
+    [
+     "l’entrepôt",
+     "vaste",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "L’entrepôt des marchandises est plein.",
+    [
+     "l’entrepôt",
+     "des marchandises",
+     "plein"
+    ]
+   ],
+   [
+    "Nous avons fermé l’entrepôt le soir.",
+    [
+     "nous avons fermé",
+     "l’entrepôt",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1283": [
+   [
+    "Celui qui est debout est ferme à sa place.",
+    [
+     "celui qui est debout",
+     "ferme",
+     "dans",
+     "la place"
+    ]
+   ],
+   [
+    "Le travail en cours est clair.",
+    [
+     "l’existant",
+     "du travail",
+     "clair"
+    ]
+   ],
+   [
+    "Celui qui était debout se tenait devant la porte.",
+    [
+     "s’est tenu",
+     "celui qui est debout",
+     "devant",
+     "la porte"
+    ]
+   ]
+  ],
+  "1284": [
+   [
+    "L’équipe est unie dans le travail.",
+    [
+     "l’équipe",
+     "unie",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "L’homme uni travaille pour le bien de tous.",
+    [
+     "l’uni",
+     "travaille",
+     "pour le bien",
+     "de tous"
+    ]
+   ],
+   [
+    "Les unis se sont réunis lors de la conférence.",
+    [
+     "se sont réunis",
+     "les unis",
+     "dans",
+     "la conférence"
+    ]
+   ]
+  ],
+  "1285": [
+   [
+    "La maison est isolée dans le village.",
+    [
+     "la maison",
+     "isolée",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "Un savant est seul dans sa recherche.",
+    [
+     "un savant",
+     "seul",
+     "dans",
+     "sa recherche"
+    ]
+   ],
+   [
+    "L’homme a vécu seul dans les montagnes.",
+    [
+     "a vécu",
+     "l’homme",
+     "seul",
+     "dans",
+     "les montagnes"
+    ]
+   ]
+  ],
+  "1286": [
+   [
+    "Le journal est paru plus tôt.",
+    [
+     "le journal",
+     "précédent",
+     "dans",
+     "la parution"
+    ]
+   ],
+   [
+    "La décision était antérieure au conseil.",
+    [
+     "était",
+     "la décision",
+     "antérieure",
+     "dans",
+     "le conseil"
+    ]
+   ],
+   [
+    "Nous avons appris le passé par la nouvelle.",
+    [
+     "nous avons appris",
+     "le précédent",
+     "par",
+     "la nouvelle"
+    ]
+   ]
+  ],
+  "1287": [
+   [
+    "Le jour suit la fête.",
+    [
+     "le jour",
+     "suivant",
+     "à la fête"
+    ]
+   ],
+   [
+    "La saison suivait l’été.",
+    [
+     "était",
+     "la saison",
+     "suivante",
+     "à l’été"
+    ]
+   ],
+   [
+    "Le suivant est venu parmi les élèves.",
+    [
+     "est venu",
+     "le suivant",
+     "parmi",
+     "les élèves"
+    ]
+   ]
+  ],
+  "1288": [
+   [
+    "Le prochain semestre est important.",
+    [
+     "le semestre",
+     "prochain",
+     "important"
+    ]
+   ],
+   [
+    "L’année suivante était remplie de travaux.",
+    [
+     "était",
+     "l’année",
+     "prochaine",
+     "occupée",
+     "par les travaux"
+    ]
+   ],
+   [
+    "Nous attendons ce qui vient dans l’avenir.",
+    [
+     "nous attendons",
+     "ce qui vient",
+     "dans",
+     "l’avenir"
+    ]
+   ]
+  ],
+  "1289": [
+   [
+    "Le nouvel arrivant est nouveau à l’école.",
+    [
+     "le nouvel arrivant",
+     "nouveau",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "Le voyage à venir était long.",
+    [
+     "était",
+     "le voyage",
+     "à venir",
+     "long"
+    ]
+   ],
+   [
+    "Celui qui arrivait se tenait à la porte.",
+    [
+     "s’est tenu",
+     "l’arrivant",
+     "à",
+     "la porte"
+    ]
+   ]
+  ],
+  "1290": [
+   [
+    "Le directeur est absent aujourd’hui.",
+    [
+     "le directeur",
+     "absent",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "L’étudiant était absent de la leçon.",
+    [
+     "était",
+     "l’étudiant",
+     "absent",
+     "de",
+     "la leçon"
+    ]
+   ],
+   [
+    "L’absent est venu le soir.",
+    [
+     "est venu",
+     "l’absent",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1291": [
+   [
+    "Le travail est habituel à l’usine.",
+    [
+     "le travail",
+     "habituel",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Le voyage habituel avait lieu en hiver.",
+    [
+     "était",
+     "le voyage",
+     "habituel",
+     "dans",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Il a avec lui les outils habituels.",
+    [
+     "avec lui",
+     "l’habituel",
+     "de",
+     "les outils"
+    ]
+   ]
+  ],
+  "1292": [
+   [
+    "La chose est ordinaire dans la vie.",
+    [
+     "la chose",
+     "ordinaire",
+     "dans",
+     "la vie"
+    ]
+   ],
+   [
+    "La journée était ordinaire au travail.",
+    [
+     "était",
+     "le jour",
+     "ordinaire",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "Nous faisons l’ordinaire chaque matin.",
+    [
+     "nous faisons",
+     "l’ordinaire",
+     "dans",
+     "chaque",
+     "matin"
+    ]
+   ]
+  ],
+  "1293": [
+   [
+    "La vie est secondaire dans la leçon.",
+    [
+     "la vie",
+     "secondaire",
+     "dans",
+     "la leçon"
+    ]
+   ],
+   [
+    "La chose était secondaire pendant la réunion.",
+    [
+     "était",
+     "la chose",
+     "secondaire",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Nous avons mentionné le secondaire dans la recherche.",
+    [
+     "nous avons mentionné",
+     "le secondaire",
+     "dans",
+     "la recherche"
+    ]
+   ]
+  ],
+  "1294": [
+   [
+    "L’enseignement est universitaire dans la ville.",
+    [
+     "l’enseignement",
+     "universitaire",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "La leçon était universitaire en classe.",
+    [
+     "était",
+     "la leçon",
+     "universitaire",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Nous avons étudié l’universitaire dans les livres.",
+    [
+     "nous avons étudié",
+     "l’universitaire",
+     "dans",
+     "les livres"
+    ]
+   ]
+  ],
+  "1295": [
+   [
+    "La décision est gouvernementale dans le pays.",
+    [
+     "la décision",
+     "gouvernementale",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Le projet était gouvernemental dans la ville.",
+    [
+     "était",
+     "le projet",
+     "gouvernemental",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Il a mentionné le gouvernemental dans le discours.",
+    [
+     "a mentionné",
+     "le gouvernemental",
+     "dans",
+     "le discours"
+    ]
+   ]
+  ],
+  "1296": [
+   [
+    "La nouvelle est locale dans le journal.",
+    [
+     "la nouvelle",
+     "locale",
+     "dans",
+     "le journal"
+    ]
+   ],
+   [
+    "L’employé était local au café.",
+    [
+     "était",
+     "l’employé",
+     "local",
+     "dans",
+     "le café"
+    ]
+   ],
+   [
+    "Nous aimons le local dans la cuisine.",
+    [
+     "nous aimons",
+     "le local",
+     "de",
+     "la nourriture"
+    ]
+   ]
+  ],
+  "1297": [
+   [
+    "L’accord est international entre les pays.",
+    [
+     "l’accord",
+     "international",
+     "entre",
+     "les pays"
+    ]
+   ],
+   [
+    "La conférence était internationale dans la capitale.",
+    [
+     "était",
+     "la conférence",
+     "internationale",
+     "dans",
+     "la capitale"
+    ]
+   ],
+   [
+    "Il a mentionné l’international dans le rapport.",
+    [
+     "a mentionné",
+     "l’international",
+     "dans",
+     "le rapport"
+    ]
+   ]
+  ],
+  "1298": [
+   [
+    "L’affaire est interne à l’entreprise.",
+    [
+     "l’affaire",
+     "interne",
+     "dans",
+     "l’entreprise"
+    ]
+   ],
+   [
+    "La porte était à l’intérieur du bâtiment.",
+    [
+     "était",
+     "la porte",
+     "intérieure",
+     "dans",
+     "le bâtiment"
+    ]
+   ],
+   [
+    "Nous avons discuté de l’interne pendant la réunion.",
+    [
+     "nous avons discuté",
+     "l’interne",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1299": [
+   [
+    "L’art est contemporain au musée.",
+    [
+     "l’art",
+     "contemporain",
+     "dans",
+     "le musée"
+    ]
+   ],
+   [
+    "La poésie était contemporaine dans la revue.",
+    [
+     "était",
+     "la poésie",
+     "contemporaine",
+     "dans",
+     "la revue"
+    ]
+   ],
+   [
+    "Nous apprécions le contemporain en art.",
+    [
+     "nous apprécions",
+     "le contemporain",
+     "de",
+     "l’art"
+    ]
+   ]
+  ],
+  "1300": [
+   [
+    "L’étudiant est remarquable dans la classe.",
+    [
+     "l’étudiant",
+     "remarquable",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Le savant était éminent en science.",
+    [
+     "était",
+     "le savant",
+     "éminent",
+     "dans",
+     "la science"
+    ]
+   ],
+   [
+    "Il a mentionné le remarquable dans le rapport.",
+    [
+     "a mentionné",
+     "le remarquable",
+     "dans",
+     "le rapport"
+    ]
+   ]
+  ]
+ }
+}

@@ -39744,5 +39744,1648 @@
 "chez",
 "l’enfant"
 ]
+},
+{
+"word_id": 1251,
+"index": 0,
+"translation": "La compétence est importante dans le travail.",
+"analysis": [
+"la compétence",
+"importante",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1251,
+"index": 1,
+"translation": "La compétence d’écriture est évidente.",
+"analysis": [
+"la compétence",
+"de l’écriture",
+"évidente"
+]
+},
+{
+"word_id": 1251,
+"index": 2,
+"translation": "Il a acquis la compétence par un entraînement constant.",
+"analysis": [
+"a acquis",
+"la compétence",
+"par l’entraînement",
+"constant"
+]
+},
+{
+"word_id": 1252,
+"index": 0,
+"translation": "Le savoir est grand chez le savant.",
+"analysis": [
+"le savoir",
+"grand",
+"chez",
+"le savant"
+]
+},
+{
+"word_id": 1252,
+"index": 1,
+"translation": "La connaissance de la langue facilite les échanges.",
+"analysis": [
+"la connaissance",
+"de la langue",
+"facilite",
+"les échanges"
+]
+},
+{
+"word_id": 1252,
+"index": 2,
+"translation": "Nous avons accru notre savoir par la lecture.",
+"analysis": [
+"nous avons accru",
+"le savoir",
+"par la lecture"
+]
+},
+{
+"word_id": 1253,
+"index": 0,
+"translation": "La discussion est utile pendant la leçon.",
+"analysis": [
+"la discussion",
+"utile",
+"dans",
+"la leçon"
+]
+},
+{
+"word_id": 1253,
+"index": 1,
+"translation": "La discussion du sujet est claire.",
+"analysis": [
+"la discussion",
+"du sujet",
+"claire"
+]
+},
+{
+"word_id": 1253,
+"index": 2,
+"translation": "Nous avons mené la discussion pendant la réunion.",
+"analysis": [
+"nous avons mené",
+"la discussion",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1254,
+"index": 0,
+"translation": "Le dialogue entre les deux groupes est calme.",
+"analysis": [
+"le dialogue",
+"entre",
+"les deux groupes",
+"calme"
+]
+},
+{
+"word_id": 1254,
+"index": 1,
+"translation": "Le dialogue familial renforce les liens.",
+"analysis": [
+"le dialogue",
+"de la famille",
+"renforce",
+"la relation"
+]
+},
+{
+"word_id": 1254,
+"index": 2,
+"translation": "Nous avons aimé le dialogue en classe.",
+"analysis": [
+"nous avons aimé",
+"le dialogue",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1255,
+"index": 0,
+"translation": "La décision est importante au conseil.",
+"analysis": [
+"la décision",
+"importante",
+"dans",
+"le conseil"
+]
+},
+{
+"word_id": 1255,
+"index": 1,
+"translation": "La décision du juge est définitive.",
+"analysis": [
+"la décision",
+"du juge",
+"définitive"
+]
+},
+{
+"word_id": 1255,
+"index": 2,
+"translation": "Le conseil a pris la décision le matin.",
+"analysis": [
+"a pris",
+"le conseil",
+"la décision",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1256,
+"index": 0,
+"translation": "La proposition convient au travail.",
+"analysis": [
+"la proposition",
+"convenable",
+"pour le travail"
+]
+},
+{
+"word_id": 1256,
+"index": 1,
+"translation": "La proposition de l’ouvrier est bonne.",
+"analysis": [
+"la proposition",
+"de l’ouvrier",
+"bonne"
+]
+},
+{
+"word_id": 1256,
+"index": 2,
+"translation": "Le directeur a accepté la proposition.",
+"analysis": [
+"a accepté",
+"le directeur",
+"la proposition"
+]
+},
+{
+"word_id": 1257,
+"index": 0,
+"translation": "Le projet est écrit sur la feuille.",
+"analysis": [
+"le projet",
+"écrit",
+"sur",
+"la feuille"
+]
+},
+{
+"word_id": 1257,
+"index": 1,
+"translation": "Le projet de loi est nouveau.",
+"analysis": [
+"le projet",
+"de la loi",
+"nouveau"
+]
+},
+{
+"word_id": 1257,
+"index": 2,
+"translation": "Nous avons discuté du projet pendant la réunion.",
+"analysis": [
+"nous avons discuté",
+"le projet",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1258,
+"index": 0,
+"translation": "L’exécution est précise dans le projet.",
+"analysis": [
+"l’exécution",
+"précise",
+"dans",
+"le projet"
+]
+},
+{
+"word_id": 1258,
+"index": 1,
+"translation": "L’exécution de la décision est rapide.",
+"analysis": [
+"l’exécution",
+"de la décision",
+"rapide"
+]
+},
+{
+"word_id": 1258,
+"index": 2,
+"translation": "Nous avons commencé la mise en œuvre le matin.",
+"analysis": [
+"nous avons commencé",
+"la mise en œuvre",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1259,
+"index": 0,
+"translation": "L’organisation est bonne lors de la fête.",
+"analysis": [
+"l’organisation",
+"bonne",
+"dans",
+"la fête"
+]
+},
+{
+"word_id": 1259,
+"index": 1,
+"translation": "L’organisation du temps est importante.",
+"analysis": [
+"l’organisation",
+"du temps",
+"importante"
+]
+},
+{
+"word_id": 1259,
+"index": 2,
+"translation": "Nous avons terminé l’organisation dans la journée.",
+"analysis": [
+"nous avons terminé",
+"l’organisation",
+"dans",
+"le jour"
+]
+},
+{
+"word_id": 1260,
+"index": 0,
+"translation": "L’administration est forte dans l’entreprise.",
+"analysis": [
+"l’administration",
+"forte",
+"dans",
+"l’entreprise"
+]
+},
+{
+"word_id": 1260,
+"index": 1,
+"translation": "L’administration de la commune est connue.",
+"analysis": [
+"l’administration",
+"de la commune",
+"connue"
+]
+},
+{
+"word_id": 1260,
+"index": 2,
+"translation": "Nous avons suivi l’administration de près.",
+"analysis": [
+"nous avons suivi",
+"l’administration",
+"avec précision"
+]
+},
+{
+"word_id": 1261,
+"index": 0,
+"translation": "Le directeur est nouveau dans l’entreprise.",
+"analysis": [
+"le directeur",
+"nouveau",
+"dans",
+"l’entreprise"
+]
+},
+{
+"word_id": 1261,
+"index": 1,
+"translation": "Le directeur de l’usine est assidu.",
+"analysis": [
+"le directeur",
+"de l’usine",
+"assidu"
+]
+},
+{
+"word_id": 1261,
+"index": 2,
+"translation": "Le directeur a rencontré les ouvriers.",
+"analysis": [
+"a rencontré",
+"le directeur",
+"les ouvriers"
+]
+},
+{
+"word_id": 1262,
+"index": 0,
+"translation": "La présidence est importante au conseil.",
+"analysis": [
+"la présidence",
+"importante",
+"dans",
+"le conseil"
+]
+},
+{
+"word_id": 1262,
+"index": 1,
+"translation": "La direction du parti est forte.",
+"analysis": [
+"la direction",
+"du parti",
+"forte"
+]
+},
+{
+"word_id": 1262,
+"index": 2,
+"translation": "Il a assuré la présidence pendant la réunion.",
+"analysis": [
+"a assuré",
+"la présidence",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1263,
+"index": 0,
+"translation": "La fonction est importante dans l’État.",
+"analysis": [
+"la fonction",
+"importante",
+"dans",
+"l’État"
+]
+},
+{
+"word_id": 1263,
+"index": 1,
+"translation": "Le poste de directeur est élevé.",
+"analysis": [
+"le poste",
+"du directeur",
+"élevé"
+]
+},
+{
+"word_id": 1263,
+"index": 2,
+"translation": "L’homme a occupé le poste pendant des années.",
+"analysis": [
+"a occupé",
+"l’homme",
+"le poste",
+"des années"
+]
+},
+{
+"word_id": 1264,
+"index": 0,
+"translation": "Le point est visible sur la carte.",
+"analysis": [
+"le point",
+"visible",
+"sur",
+"la carte"
+]
+},
+{
+"word_id": 1264,
+"index": 1,
+"translation": "Le point de départ est connu.",
+"analysis": [
+"le point",
+"du départ",
+"connu"
+]
+},
+{
+"word_id": 1264,
+"index": 2,
+"translation": "Il a mentionné le point dans le discours.",
+"analysis": [
+"a mentionné",
+"le point",
+"dans",
+"le discours"
+]
+},
+{
+"word_id": 1265,
+"index": 0,
+"translation": "Les fondations sont solides dans le bâtiment.",
+"analysis": [
+"la fondation",
+"solide",
+"dans",
+"le bâtiment"
+]
+},
+{
+"word_id": 1265,
+"index": 1,
+"translation": "Le fondement de la décision est clair.",
+"analysis": [
+"le fondement",
+"de la décision",
+"clair"
+]
+},
+{
+"word_id": 1265,
+"index": 2,
+"translation": "L’ouvrier a posé la base du projet.",
+"analysis": [
+"a posé",
+"l’ouvrier",
+"la base",
+"pour le projet"
+]
+},
+{
+"word_id": 1266,
+"index": 0,
+"translation": "Le pourcentage est clair dans la statistique.",
+"analysis": [
+"le pourcentage",
+"clair",
+"dans",
+"la statistique"
+]
+},
+{
+"word_id": 1266,
+"index": 1,
+"translation": "Le taux de réussite est élevé.",
+"analysis": [
+"le taux",
+"de la réussite",
+"élevé"
+]
+},
+{
+"word_id": 1266,
+"index": 2,
+"translation": "Nous avons calculé le pourcentage avec précision.",
+"analysis": [
+"nous avons calculé",
+"le pourcentage",
+"avec précision"
+]
+},
+{
+"word_id": 1267,
+"index": 0,
+"translation": "Le développement est rapide dans la ville.",
+"analysis": [
+"le développement",
+"rapide",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1267,
+"index": 1,
+"translation": "Le développement du projet est continu.",
+"analysis": [
+"le développement",
+"du projet",
+"continu"
+]
+},
+{
+"word_id": 1267,
+"index": 2,
+"translation": "Nous avons commencé le développement du programme en été.",
+"analysis": [
+"nous avons commencé",
+"le développement",
+"du programme",
+"dans",
+"l’été"
+]
+},
+{
+"word_id": 1268,
+"index": 0,
+"translation": "L’amélioration est visible dans le résultat.",
+"analysis": [
+"l’amélioration",
+"visible",
+"dans",
+"le résultat"
+]
+},
+{
+"word_id": 1268,
+"index": 1,
+"translation": "L’amélioration du travail est importante.",
+"analysis": [
+"l’amélioration",
+"du travail",
+"importante"
+]
+},
+{
+"word_id": 1268,
+"index": 2,
+"translation": "Nous avons obtenu l’amélioration dans l’année.",
+"analysis": [
+"nous avons réalisé",
+"l’amélioration",
+"dans",
+"l’année"
+]
+},
+{
+"word_id": 1269,
+"index": 0,
+"translation": "La nécessité nous a poussés au travail.",
+"analysis": [
+"la nécessité",
+"nous a poussés",
+"vers",
+"le travail"
+]
+},
+{
+"word_id": 1269,
+"index": 1,
+"translation": "La nécessité de l’eau est évidente dans la vie.",
+"analysis": [
+"la nécessité",
+"de l’eau",
+"évidente",
+"dans",
+"la vie"
+]
+},
+{
+"word_id": 1269,
+"index": 2,
+"translation": "Nous avons compris la nécessité dès le début.",
+"analysis": [
+"nous avons compris",
+"la nécessité",
+"dans",
+"le début"
+]
+},
+{
+"word_id": 1270,
+"index": 0,
+"translation": "L’intérêt est important dans la décision.",
+"analysis": [
+"l’intérêt",
+"important",
+"dans",
+"la décision"
+]
+},
+{
+"word_id": 1270,
+"index": 1,
+"translation": "L’intérêt du pays passe avant tout.",
+"analysis": [
+"l’intérêt",
+"du pays",
+"au-dessus de",
+"tout",
+"chose"
+]
+},
+{
+"word_id": 1270,
+"index": 2,
+"translation": "Nous avons regardé l’intérêt général.",
+"analysis": [
+"nous avons regardé",
+"vers",
+"l’intérêt",
+"général"
+]
+},
+{
+"word_id": 1271,
+"index": 0,
+"translation": "Le but est clair dans le discours.",
+"analysis": [
+"le but",
+"clair",
+"dans",
+"le discours"
+]
+},
+{
+"word_id": 1271,
+"index": 1,
+"translation": "Le but du voyage est connu.",
+"analysis": [
+"le but",
+"du voyage",
+"connu"
+]
+},
+{
+"word_id": 1271,
+"index": 2,
+"translation": "Nous avons compris l’intention du discours.",
+"analysis": [
+"nous avons compris",
+"l’intention",
+"de",
+"le discours"
+]
+},
+{
+"word_id": 1272,
+"index": 0,
+"translation": "Le désir est grand d’apprendre.",
+"analysis": [
+"le désir",
+"grand",
+"dans",
+"l’apprentissage"
+]
+},
+{
+"word_id": 1272,
+"index": 1,
+"translation": "Le désir du garçon de jouer est évident.",
+"analysis": [
+"le désir",
+"du garçon",
+"de",
+"jouer",
+"évident"
+]
+},
+{
+"word_id": 1272,
+"index": 2,
+"translation": "L’homme a exprimé son souhait d’habiter en ville.",
+"analysis": [
+"a exprimé",
+"l’homme",
+"son désir",
+"de",
+"habiter",
+"en ville"
+]
+},
+{
+"word_id": 1273,
+"index": 0,
+"translation": "Le besoin est important dans la vie.",
+"analysis": [
+"le besoin",
+"important",
+"dans",
+"la vie"
+]
+},
+{
+"word_id": 1273,
+"index": 1,
+"translation": "Le besoin du malade d’avoir un médecin est évident.",
+"analysis": [
+"le besoin",
+"du malade",
+"de",
+"le médecin",
+"évident"
+]
+},
+{
+"word_id": 1273,
+"index": 2,
+"translation": "Il nous a informés à temps du besoin.",
+"analysis": [
+"il nous a informés",
+"du besoin",
+"dans",
+"le temps"
+]
+},
+{
+"word_id": 1274,
+"index": 0,
+"translation": "L’utilité est grande dans le projet.",
+"analysis": [
+"l’utilité",
+"grande",
+"dans",
+"le projet"
+]
+},
+{
+"word_id": 1274,
+"index": 1,
+"translation": "L’utilité du médicament est connue.",
+"analysis": [
+"l’utilité",
+"du médicament",
+"connue"
+]
+},
+{
+"word_id": 1274,
+"index": 2,
+"translation": "Il a mentionné l’avantage dans le discours.",
+"analysis": [
+"a mentionné",
+"l’avantage",
+"dans",
+"le discours"
+]
+},
+{
+"word_id": 1275,
+"index": 0,
+"translation": "Le dommage est évident dans la décision.",
+"analysis": [
+"le dommage",
+"évident",
+"dans",
+"la décision"
+]
+},
+{
+"word_id": 1275,
+"index": 1,
+"translation": "Le tort du tabagisme est connu.",
+"analysis": [
+"le tort",
+"du tabagisme",
+"connu"
+]
+},
+{
+"word_id": 1275,
+"index": 2,
+"translation": "Nous avons évité le dommage dans le projet.",
+"analysis": [
+"nous avons évité",
+"le dommage",
+"dans",
+"le projet"
+]
+},
+{
+"word_id": 1276,
+"index": 0,
+"translation": "La circonstance est importante dans la décision.",
+"analysis": [
+"la circonstance",
+"importante",
+"dans",
+"la décision"
+]
+},
+{
+"word_id": 1276,
+"index": 1,
+"translation": "La situation de l’ouvrier est difficile.",
+"analysis": [
+"la situation",
+"de l’ouvrier",
+"difficile"
+]
+},
+{
+"word_id": 1276,
+"index": 2,
+"translation": "Nous avons pris en compte la circonstance dans le jugement.",
+"analysis": [
+"nous avons regardé",
+"vers",
+"la circonstance",
+"dans",
+"le jugement"
+]
+},
+{
+"word_id": 1277,
+"index": 0,
+"translation": "Le traité est important entre les deux pays.",
+"analysis": [
+"le traité",
+"important",
+"entre",
+"les deux pays"
+]
+},
+{
+"word_id": 1277,
+"index": 1,
+"translation": "La charte des nations est ancienne.",
+"analysis": [
+"la charte",
+"des nations",
+"ancienne"
+]
+},
+{
+"word_id": 1277,
+"index": 2,
+"translation": "Ils ont signé le traité lors de la conférence.",
+"analysis": [
+"ont signé",
+"le traité",
+"dans",
+"la conférence"
+]
+},
+{
+"word_id": 1278,
+"index": 0,
+"translation": "Le compagnon est fidèle en voyage.",
+"analysis": [
+"le compagnon",
+"fidèle",
+"dans",
+"le voyage"
+]
+},
+{
+"word_id": 1278,
+"index": 1,
+"translation": "Le collègue de travail de l’homme est assidu.",
+"analysis": [
+"le compagnon",
+"de l’homme",
+"dans",
+"le travail",
+"assidu"
+]
+},
+{
+"word_id": 1278,
+"index": 2,
+"translation": "Le compagnon a accompagné le voyageur en ville.",
+"analysis": [
+"a accompagné",
+"le compagnon",
+"le voyageur",
+"vers",
+"la ville"
+]
+},
+{
+"word_id": 1279,
+"index": 0,
+"translation": "L’élite est petite dans la société.",
+"analysis": [
+"l’élite",
+"petite",
+"dans",
+"la société"
+]
+},
+{
+"word_id": 1279,
+"index": 1,
+"translation": "L’élite des écrivains est connue.",
+"analysis": [
+"l’élite",
+"des écrivains",
+"connue"
+]
+},
+{
+"word_id": 1279,
+"index": 2,
+"translation": "On a choisi l’élite pour la mission.",
+"analysis": [
+"ont choisi",
+"l’élite",
+"pour la mission"
+]
+},
+{
+"word_id": 1280,
+"index": 0,
+"translation": "La classe moderne est importante dans le pays.",
+"analysis": [
+"la classe",
+"moderne",
+"importante",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1280,
+"index": 1,
+"translation": "La classe ouvrière est nombreuse.",
+"analysis": [
+"la classe",
+"des ouvriers",
+"grande"
+]
+},
+{
+"word_id": 1280,
+"index": 2,
+"translation": "Nous avons étudié la classe sociale dans la société.",
+"analysis": [
+"nous avons étudié",
+"la classe",
+"dans",
+"la société"
+]
+},
+{
+"word_id": 1281,
+"index": 0,
+"translation": "Le stock est grand dans l’entrepôt.",
+"analysis": [
+"le stock",
+"grand",
+"dans",
+"l’entrepôt"
+]
+},
+{
+"word_id": 1281,
+"index": 1,
+"translation": "Le stock de blé est bon cette année.",
+"analysis": [
+"le stock",
+"du blé",
+"bon",
+"cette",
+"année"
+]
+},
+{
+"word_id": 1281,
+"index": 2,
+"translation": "Nous avons conservé le stock dans l’entrepôt.",
+"analysis": [
+"nous avons conservé",
+"le stock",
+"dans",
+"l’entrepôt"
+]
+},
+{
+"word_id": 1282,
+"index": 0,
+"translation": "L’entrepôt est vaste dans l’usine.",
+"analysis": [
+"l’entrepôt",
+"vaste",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1282,
+"index": 1,
+"translation": "L’entrepôt des marchandises est plein.",
+"analysis": [
+"l’entrepôt",
+"des marchandises",
+"plein"
+]
+},
+{
+"word_id": 1282,
+"index": 2,
+"translation": "Nous avons fermé l’entrepôt le soir.",
+"analysis": [
+"nous avons fermé",
+"l’entrepôt",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1283,
+"index": 0,
+"translation": "Celui qui est debout est ferme à sa place.",
+"analysis": [
+"celui qui est debout",
+"ferme",
+"dans",
+"la place"
+]
+},
+{
+"word_id": 1283,
+"index": 1,
+"translation": "Le travail en cours est clair.",
+"analysis": [
+"l’existant",
+"du travail",
+"clair"
+]
+},
+{
+"word_id": 1283,
+"index": 2,
+"translation": "Celui qui était debout se tenait devant la porte.",
+"analysis": [
+"s’est tenu",
+"celui qui est debout",
+"devant",
+"la porte"
+]
+},
+{
+"word_id": 1284,
+"index": 0,
+"translation": "L’équipe est unie dans le travail.",
+"analysis": [
+"l’équipe",
+"unie",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1284,
+"index": 1,
+"translation": "L’homme uni travaille pour le bien de tous.",
+"analysis": [
+"l’uni",
+"travaille",
+"pour le bien",
+"de tous"
+]
+},
+{
+"word_id": 1284,
+"index": 2,
+"translation": "Les unis se sont réunis lors de la conférence.",
+"analysis": [
+"se sont réunis",
+"les unis",
+"dans",
+"la conférence"
+]
+},
+{
+"word_id": 1285,
+"index": 0,
+"translation": "La maison est isolée dans le village.",
+"analysis": [
+"la maison",
+"isolée",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 1285,
+"index": 1,
+"translation": "Un savant est seul dans sa recherche.",
+"analysis": [
+"un savant",
+"seul",
+"dans",
+"sa recherche"
+]
+},
+{
+"word_id": 1285,
+"index": 2,
+"translation": "L’homme a vécu seul dans les montagnes.",
+"analysis": [
+"a vécu",
+"l’homme",
+"seul",
+"dans",
+"les montagnes"
+]
+},
+{
+"word_id": 1286,
+"index": 0,
+"translation": "Le journal est paru plus tôt.",
+"analysis": [
+"le journal",
+"précédent",
+"dans",
+"la parution"
+]
+},
+{
+"word_id": 1286,
+"index": 1,
+"translation": "La décision était antérieure au conseil.",
+"analysis": [
+"était",
+"la décision",
+"antérieure",
+"dans",
+"le conseil"
+]
+},
+{
+"word_id": 1286,
+"index": 2,
+"translation": "Nous avons appris le passé par la nouvelle.",
+"analysis": [
+"nous avons appris",
+"le précédent",
+"par",
+"la nouvelle"
+]
+},
+{
+"word_id": 1287,
+"index": 0,
+"translation": "Le jour suit la fête.",
+"analysis": [
+"le jour",
+"suivant",
+"à la fête"
+]
+},
+{
+"word_id": 1287,
+"index": 1,
+"translation": "La saison suivait l’été.",
+"analysis": [
+"était",
+"la saison",
+"suivante",
+"à l’été"
+]
+},
+{
+"word_id": 1287,
+"index": 2,
+"translation": "Le suivant est venu parmi les élèves.",
+"analysis": [
+"est venu",
+"le suivant",
+"parmi",
+"les élèves"
+]
+},
+{
+"word_id": 1288,
+"index": 0,
+"translation": "Le prochain semestre est important.",
+"analysis": [
+"le semestre",
+"prochain",
+"important"
+]
+},
+{
+"word_id": 1288,
+"index": 1,
+"translation": "L’année suivante était remplie de travaux.",
+"analysis": [
+"était",
+"l’année",
+"prochaine",
+"occupée",
+"par les travaux"
+]
+},
+{
+"word_id": 1288,
+"index": 2,
+"translation": "Nous attendons ce qui vient dans l’avenir.",
+"analysis": [
+"nous attendons",
+"ce qui vient",
+"dans",
+"l’avenir"
+]
+},
+{
+"word_id": 1289,
+"index": 0,
+"translation": "Le nouvel arrivant est nouveau à l’école.",
+"analysis": [
+"le nouvel arrivant",
+"nouveau",
+"dans",
+"l’école"
+]
+},
+{
+"word_id": 1289,
+"index": 1,
+"translation": "Le voyage à venir était long.",
+"analysis": [
+"était",
+"le voyage",
+"à venir",
+"long"
+]
+},
+{
+"word_id": 1289,
+"index": 2,
+"translation": "Celui qui arrivait se tenait à la porte.",
+"analysis": [
+"s’est tenu",
+"l’arrivant",
+"à",
+"la porte"
+]
+},
+{
+"word_id": 1290,
+"index": 0,
+"translation": "Le directeur est absent aujourd’hui.",
+"analysis": [
+"le directeur",
+"absent",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1290,
+"index": 1,
+"translation": "L’étudiant était absent de la leçon.",
+"analysis": [
+"était",
+"l’étudiant",
+"absent",
+"de",
+"la leçon"
+]
+},
+{
+"word_id": 1290,
+"index": 2,
+"translation": "L’absent est venu le soir.",
+"analysis": [
+"est venu",
+"l’absent",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1291,
+"index": 0,
+"translation": "Le travail est habituel à l’usine.",
+"analysis": [
+"le travail",
+"habituel",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1291,
+"index": 1,
+"translation": "Le voyage habituel avait lieu en hiver.",
+"analysis": [
+"était",
+"le voyage",
+"habituel",
+"dans",
+"l’hiver"
+]
+},
+{
+"word_id": 1291,
+"index": 2,
+"translation": "Il a avec lui les outils habituels.",
+"analysis": [
+"avec lui",
+"l’habituel",
+"de",
+"les outils"
+]
+},
+{
+"word_id": 1292,
+"index": 0,
+"translation": "La chose est ordinaire dans la vie.",
+"analysis": [
+"la chose",
+"ordinaire",
+"dans",
+"la vie"
+]
+},
+{
+"word_id": 1292,
+"index": 1,
+"translation": "La journée était ordinaire au travail.",
+"analysis": [
+"était",
+"le jour",
+"ordinaire",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1292,
+"index": 2,
+"translation": "Nous faisons l’ordinaire chaque matin.",
+"analysis": [
+"nous faisons",
+"l’ordinaire",
+"dans",
+"chaque",
+"matin"
+]
+},
+{
+"word_id": 1293,
+"index": 0,
+"translation": "La vie est secondaire dans la leçon.",
+"analysis": [
+"la vie",
+"secondaire",
+"dans",
+"la leçon"
+]
+},
+{
+"word_id": 1293,
+"index": 1,
+"translation": "La chose était secondaire pendant la réunion.",
+"analysis": [
+"était",
+"la chose",
+"secondaire",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1293,
+"index": 2,
+"translation": "Nous avons mentionné le secondaire dans la recherche.",
+"analysis": [
+"nous avons mentionné",
+"le secondaire",
+"dans",
+"la recherche"
+]
+},
+{
+"word_id": 1294,
+"index": 0,
+"translation": "L’enseignement est universitaire dans la ville.",
+"analysis": [
+"l’enseignement",
+"universitaire",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1294,
+"index": 1,
+"translation": "La leçon était universitaire en classe.",
+"analysis": [
+"était",
+"la leçon",
+"universitaire",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1294,
+"index": 2,
+"translation": "Nous avons étudié l’universitaire dans les livres.",
+"analysis": [
+"nous avons étudié",
+"l’universitaire",
+"dans",
+"les livres"
+]
+},
+{
+"word_id": 1295,
+"index": 0,
+"translation": "La décision est gouvernementale dans le pays.",
+"analysis": [
+"la décision",
+"gouvernementale",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1295,
+"index": 1,
+"translation": "Le projet était gouvernemental dans la ville.",
+"analysis": [
+"était",
+"le projet",
+"gouvernemental",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1295,
+"index": 2,
+"translation": "Il a mentionné le gouvernemental dans le discours.",
+"analysis": [
+"a mentionné",
+"le gouvernemental",
+"dans",
+"le discours"
+]
+},
+{
+"word_id": 1296,
+"index": 0,
+"translation": "La nouvelle est locale dans le journal.",
+"analysis": [
+"la nouvelle",
+"locale",
+"dans",
+"le journal"
+]
+},
+{
+"word_id": 1296,
+"index": 1,
+"translation": "L’employé était local au café.",
+"analysis": [
+"était",
+"l’employé",
+"local",
+"dans",
+"le café"
+]
+},
+{
+"word_id": 1296,
+"index": 2,
+"translation": "Nous aimons le local dans la cuisine.",
+"analysis": [
+"nous aimons",
+"le local",
+"de",
+"la nourriture"
+]
+},
+{
+"word_id": 1297,
+"index": 0,
+"translation": "L’accord est international entre les pays.",
+"analysis": [
+"l’accord",
+"international",
+"entre",
+"les pays"
+]
+},
+{
+"word_id": 1297,
+"index": 1,
+"translation": "La conférence était internationale dans la capitale.",
+"analysis": [
+"était",
+"la conférence",
+"internationale",
+"dans",
+"la capitale"
+]
+},
+{
+"word_id": 1297,
+"index": 2,
+"translation": "Il a mentionné l’international dans le rapport.",
+"analysis": [
+"a mentionné",
+"l’international",
+"dans",
+"le rapport"
+]
+},
+{
+"word_id": 1298,
+"index": 0,
+"translation": "L’affaire est interne à l’entreprise.",
+"analysis": [
+"l’affaire",
+"interne",
+"dans",
+"l’entreprise"
+]
+},
+{
+"word_id": 1298,
+"index": 1,
+"translation": "La porte était à l’intérieur du bâtiment.",
+"analysis": [
+"était",
+"la porte",
+"intérieure",
+"dans",
+"le bâtiment"
+]
+},
+{
+"word_id": 1298,
+"index": 2,
+"translation": "Nous avons discuté de l’interne pendant la réunion.",
+"analysis": [
+"nous avons discuté",
+"l’interne",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1299,
+"index": 0,
+"translation": "L’art est contemporain au musée.",
+"analysis": [
+"l’art",
+"contemporain",
+"dans",
+"le musée"
+]
+},
+{
+"word_id": 1299,
+"index": 1,
+"translation": "La poésie était contemporaine dans la revue.",
+"analysis": [
+"était",
+"la poésie",
+"contemporaine",
+"dans",
+"la revue"
+]
+},
+{
+"word_id": 1299,
+"index": 2,
+"translation": "Nous apprécions le contemporain en art.",
+"analysis": [
+"nous apprécions",
+"le contemporain",
+"de",
+"l’art"
+]
+},
+{
+"word_id": 1300,
+"index": 0,
+"translation": "L’étudiant est remarquable dans la classe.",
+"analysis": [
+"l’étudiant",
+"remarquable",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1300,
+"index": 1,
+"translation": "Le savant était éminent en science.",
+"analysis": [
+"était",
+"le savant",
+"éminent",
+"dans",
+"la science"
+]
+},
+{
+"word_id": 1300,
+"index": 2,
+"translation": "Il a mentionné le remarquable dans le rapport.",
+"analysis": [
+"a mentionné",
+"le remarquable",
+"dans",
+"le rapport"
+]
 }
 ]

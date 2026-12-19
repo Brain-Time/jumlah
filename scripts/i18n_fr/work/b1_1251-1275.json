@@ -1,0 +1,789 @@
+{
+ "words": {
+  "1251": [
+   "le savoir-faire / la compétence"
+  ],
+  "1252": [
+   "le savoir / la connaissance"
+  ],
+  "1253": [
+   "la discussion"
+  ],
+  "1254": [
+   "le dialogue"
+  ],
+  "1255": [
+   "la décision"
+  ],
+  "1256": [
+   "la proposition"
+  ],
+  "1257": [
+   "le projet / la proposition"
+  ],
+  "1258": [
+   "l’exécution / la mise en œuvre"
+  ],
+  "1259": [
+   "l’organisation"
+  ],
+  "1260": [
+   "l’administration / la direction"
+  ],
+  "1261": [
+   "le directeur"
+  ],
+  "1262": [
+   "la présidence / la direction"
+  ],
+  "1263": [
+   "la fonction / le poste"
+  ],
+  "1264": [
+   "le point"
+  ],
+  "1265": [
+   "la base / le fondement"
+  ],
+  "1266": [
+   "le rapport / le pourcentage"
+  ],
+  "1267": [
+   "le développement"
+  ],
+  "1268": [
+   "l’amélioration"
+  ],
+  "1269": [
+   "la nécessité"
+  ],
+  "1270": [
+   "l’intérêt / l’utilité"
+  ],
+  "1271": [
+   "le but / l’intention"
+  ],
+  "1272": [
+   "le désir / l’envie"
+  ],
+  "1273": [
+   "le besoin"
+  ],
+  "1274": [
+   "l’utilité / l’avantage"
+  ],
+  "1275": [
+   "le dommage / l’inconvénient"
+  ]
+ },
+ "sentences": {
+  "1251": [
+   [
+    "La compétence est importante dans le travail.",
+    [
+     "la compétence",
+     "importante",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "La compétence d’écriture est évidente.",
+    [
+     "la compétence",
+     "de l’écriture",
+     "évidente"
+    ]
+   ],
+   [
+    "Il a acquis la compétence par un entraînement constant.",
+    [
+     "a acquis",
+     "la compétence",
+     "par l’entraînement",
+     "constant"
+    ]
+   ]
+  ],
+  "1252": [
+   [
+    "Le savoir est grand chez le savant.",
+    [
+     "le savoir",
+     "grand",
+     "chez",
+     "le savant"
+    ]
+   ],
+   [
+    "La connaissance de la langue facilite les échanges.",
+    [
+     "la connaissance",
+     "de la langue",
+     "facilite",
+     "les échanges"
+    ]
+   ],
+   [
+    "Nous avons accru notre savoir par la lecture.",
+    [
+     "nous avons accru",
+     "le savoir",
+     "par la lecture"
+    ]
+   ]
+  ],
+  "1253": [
+   [
+    "La discussion est utile pendant la leçon.",
+    [
+     "la discussion",
+     "utile",
+     "dans",
+     "la leçon"
+    ]
+   ],
+   [
+    "La discussion du sujet est claire.",
+    [
+     "la discussion",
+     "du sujet",
+     "claire"
+    ]
+   ],
+   [
+    "Nous avons mené la discussion pendant la réunion.",
+    [
+     "nous avons mené",
+     "la discussion",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1254": [
+   [
+    "Le dialogue entre les deux groupes est calme.",
+    [
+     "le dialogue",
+     "entre",
+     "les deux groupes",
+     "calme"
+    ]
+   ],
+   [
+    "Le dialogue familial renforce les liens.",
+    [
+     "le dialogue",
+     "de la famille",
+     "renforce",
+     "la relation"
+    ]
+   ],
+   [
+    "Nous avons aimé le dialogue en classe.",
+    [
+     "nous avons aimé",
+     "le dialogue",
+     "dans",
+     "la classe"
+    ]
+   ]
+  ],
+  "1255": [
+   [
+    "La décision est importante au conseil.",
+    [
+     "la décision",
+     "importante",
+     "dans",
+     "le conseil"
+    ]
+   ],
+   [
+    "La décision du juge est définitive.",
+    [
+     "la décision",
+     "du juge",
+     "définitive"
+    ]
+   ],
+   [
+    "Le conseil a pris la décision le matin.",
+    [
+     "a pris",
+     "le conseil",
+     "la décision",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1256": [
+   [
+    "La proposition convient au travail.",
+    [
+     "la proposition",
+     "convenable",
+     "pour le travail"
+    ]
+   ],
+   [
+    "La proposition de l’ouvrier est bonne.",
+    [
+     "la proposition",
+     "de l’ouvrier",
+     "bonne"
+    ]
+   ],
+   [
+    "Le directeur a accepté la proposition.",
+    [
+     "a accepté",
+     "le directeur",
+     "la proposition"
+    ]
+   ]
+  ],
+  "1257": [
+   [
+    "Le projet est écrit sur la feuille.",
+    [
+     "le projet",
+     "écrit",
+     "sur",
+     "la feuille"
+    ]
+   ],
+   [
+    "Le projet de loi est nouveau.",
+    [
+     "le projet",
+     "de la loi",
+     "nouveau"
+    ]
+   ],
+   [
+    "Nous avons discuté du projet pendant la réunion.",
+    [
+     "nous avons discuté",
+     "le projet",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1258": [
+   [
+    "L’exécution est précise dans le projet.",
+    [
+     "l’exécution",
+     "précise",
+     "dans",
+     "le projet"
+    ]
+   ],
+   [
+    "L’exécution de la décision est rapide.",
+    [
+     "l’exécution",
+     "de la décision",
+     "rapide"
+    ]
+   ],
+   [
+    "Nous avons commencé la mise en œuvre le matin.",
+    [
+     "nous avons commencé",
+     "la mise en œuvre",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1259": [
+   [
+    "L’organisation est bonne lors de la fête.",
+    [
+     "l’organisation",
+     "bonne",
+     "dans",
+     "la fête"
+    ]
+   ],
+   [
+    "L’organisation du temps est importante.",
+    [
+     "l’organisation",
+     "du temps",
+     "importante"
+    ]
+   ],
+   [
+    "Nous avons terminé l’organisation dans la journée.",
+    [
+     "nous avons terminé",
+     "l’organisation",
+     "dans",
+     "le jour"
+    ]
+   ]
+  ],
+  "1260": [
+   [
+    "L’administration est forte dans l’entreprise.",
+    [
+     "l’administration",
+     "forte",
+     "dans",
+     "l’entreprise"
+    ]
+   ],
+   [
+    "L’administration de la commune est connue.",
+    [
+     "l’administration",
+     "de la commune",
+     "connue"
+    ]
+   ],
+   [
+    "Nous avons suivi l’administration de près.",
+    [
+     "nous avons suivi",
+     "l’administration",
+     "avec précision"
+    ]
+   ]
+  ],
+  "1261": [
+   [
+    "Le directeur est nouveau dans l’entreprise.",
+    [
+     "le directeur",
+     "nouveau",
+     "dans",
+     "l’entreprise"
+    ]
+   ],
+   [
+    "Le directeur de l’usine est assidu.",
+    [
+     "le directeur",
+     "de l’usine",
+     "assidu"
+    ]
+   ],
+   [
+    "Le directeur a rencontré les ouvriers.",
+    [
+     "a rencontré",
+     "le directeur",
+     "les ouvriers"
+    ]
+   ]
+  ],
+  "1262": [
+   [
+    "La présidence est importante au conseil.",
+    [
+     "la présidence",
+     "importante",
+     "dans",
+     "le conseil"
+    ]
+   ],
+   [
+    "La direction du parti est forte.",
+    [
+     "la direction",
+     "du parti",
+     "forte"
+    ]
+   ],
+   [
+    "Il a assuré la présidence pendant la réunion.",
+    [
+     "a assuré",
+     "la présidence",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1263": [
+   [
+    "La fonction est importante dans l’État.",
+    [
+     "la fonction",
+     "importante",
+     "dans",
+     "l’État"
+    ]
+   ],
+   [
+    "Le poste de directeur est élevé.",
+    [
+     "le poste",
+     "du directeur",
+     "élevé"
+    ]
+   ],
+   [
+    "L’homme a occupé le poste pendant des années.",
+    [
+     "a occupé",
+     "l’homme",
+     "le poste",
+     "des années"
+    ]
+   ]
+  ],
+  "1264": [
+   [
+    "Le point est visible sur la carte.",
+    [
+     "le point",
+     "visible",
+     "sur",
+     "la carte"
+    ]
+   ],
+   [
+    "Le point de départ est connu.",
+    [
+     "le point",
+     "du départ",
+     "connu"
+    ]
+   ],
+   [
+    "Il a mentionné le point dans le discours.",
+    [
+     "a mentionné",
+     "le point",
+     "dans",
+     "le discours"
+    ]
+   ]
+  ],
+  "1265": [
+   [
+    "Les fondations sont solides dans le bâtiment.",
+    [
+     "la fondation",
+     "solide",
+     "dans",
+     "le bâtiment"
+    ]
+   ],
+   [
+    "Le fondement de la décision est clair.",
+    [
+     "le fondement",
+     "de la décision",
+     "clair"
+    ]
+   ],
+   [
+    "L’ouvrier a posé la base du projet.",
+    [
+     "a posé",
+     "l’ouvrier",
+     "la base",
+     "pour le projet"
+    ]
+   ]
+  ],
+  "1266": [
+   [
+    "Le pourcentage est clair dans la statistique.",
+    [
+     "le pourcentage",
+     "clair",
+     "dans",
+     "la statistique"
+    ]
+   ],
+   [
+    "Le taux de réussite est élevé.",
+    [
+     "le taux",
+     "de la réussite",
+     "élevé"
+    ]
+   ],
+   [
+    "Nous avons calculé le pourcentage avec précision.",
+    [
+     "nous avons calculé",
+     "le pourcentage",
+     "avec précision"
+    ]
+   ]
+  ],
+  "1267": [
+   [
+    "Le développement est rapide dans la ville.",
+    [
+     "le développement",
+     "rapide",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le développement du projet est continu.",
+    [
+     "le développement",
+     "du projet",
+     "continu"
+    ]
+   ],
+   [
+    "Nous avons commencé le développement du programme en été.",
+    [
+     "nous avons commencé",
+     "le développement",
+     "du programme",
+     "dans",
+     "l’été"
+    ]
+   ]
+  ],
+  "1268": [
+   [
+    "L’amélioration est visible dans le résultat.",
+    [
+     "l’amélioration",
+     "visible",
+     "dans",
+     "le résultat"
+    ]
+   ],
+   [
+    "L’amélioration du travail est importante.",
+    [
+     "l’amélioration",
+     "du travail",
+     "importante"
+    ]
+   ],
+   [
+    "Nous avons obtenu l’amélioration dans l’année.",
+    [
+     "nous avons réalisé",
+     "l’amélioration",
+     "dans",
+     "l’année"
+    ]
+   ]
+  ],
+  "1269": [
+   [
+    "La nécessité nous a poussés au travail.",
+    [
+     "la nécessité",
+     "nous a poussés",
+     "vers",
+     "le travail"
+    ]
+   ],
+   [
+    "La nécessité de l’eau est évidente dans la vie.",
+    [
+     "la nécessité",
+     "de l’eau",
+     "évidente",
+     "dans",
+     "la vie"
+    ]
+   ],
+   [
+    "Nous avons compris la nécessité dès le début.",
+    [
+     "nous avons compris",
+     "la nécessité",
+     "dans",
+     "le début"
+    ]
+   ]
+  ],
+  "1270": [
+   [
+    "L’intérêt est important dans la décision.",
+    [
+     "l’intérêt",
+     "important",
+     "dans",
+     "la décision"
+    ]
+   ],
+   [
+    "L’intérêt du pays passe avant tout.",
+    [
+     "l’intérêt",
+     "du pays",
+     "au-dessus de",
+     "tout",
+     "chose"
+    ]
+   ],
+   [
+    "Nous avons regardé l’intérêt général.",
+    [
+     "nous avons regardé",
+     "vers",
+     "l’intérêt",
+     "général"
+    ]
+   ]
+  ],
+  "1271": [
+   [
+    "Le but est clair dans le discours.",
+    [
+     "le but",
+     "clair",
+     "dans",
+     "le discours"
+    ]
+   ],
+   [
+    "Le but du voyage est connu.",
+    [
+     "le but",
+     "du voyage",
+     "connu"
+    ]
+   ],
+   [
+    "Nous avons compris l’intention du discours.",
+    [
+     "nous avons compris",
+     "l’intention",
+     "de",
+     "le discours"
+    ]
+   ]
+  ],
+  "1272": [
+   [
+    "Le désir est grand d’apprendre.",
+    [
+     "le désir",
+     "grand",
+     "dans",
+     "l’apprentissage"
+    ]
+   ],
+   [
+    "Le désir du garçon de jouer est évident.",
+    [
+     "le désir",
+     "du garçon",
+     "de",
+     "jouer",
+     "évident"
+    ]
+   ],
+   [
+    "L’homme a exprimé son souhait d’habiter en ville.",
+    [
+     "a exprimé",
+     "l’homme",
+     "son désir",
+     "de",
+     "habiter",
+     "en ville"
+    ]
+   ]
+  ],
+  "1273": [
+   [
+    "Le besoin est important dans la vie.",
+    [
+     "le besoin",
+     "important",
+     "dans",
+     "la vie"
+    ]
+   ],
+   [
+    "Le besoin du malade d’avoir un médecin est évident.",
+    [
+     "le besoin",
+     "du malade",
+     "de",
+     "le médecin",
+     "évident"
+    ]
+   ],
+   [
+    "Il nous a informés à temps du besoin.",
+    [
+     "il nous a informés",
+     "du besoin",
+     "dans",
+     "le temps"
+    ]
+   ]
+  ],
+  "1274": [
+   [
+    "L’utilité est grande dans le projet.",
+    [
+     "l’utilité",
+     "grande",
+     "dans",
+     "le projet"
+    ]
+   ],
+   [
+    "L’utilité du médicament est connue.",
+    [
+     "l’utilité",
+     "du médicament",
+     "connue"
+    ]
+   ],
+   [
+    "Il a mentionné l’avantage dans le discours.",
+    [
+     "a mentionné",
+     "l’avantage",
+     "dans",
+     "le discours"
+    ]
+   ]
+  ],
+  "1275": [
+   [
+    "Le dommage est évident dans la décision.",
+    [
+     "le dommage",
+     "évident",
+     "dans",
+     "la décision"
+    ]
+   ],
+   [
+    "Le tort du tabagisme est connu.",
+    [
+     "le tort",
+     "du tabagisme",
+     "connu"
+    ]
+   ],
+   [
+    "Nous avons évité le dommage dans le projet.",
+    [
+     "nous avons évité",
+     "le dommage",
+     "dans",
+     "le projet"
+    ]
+   ]
+  ]
+ }
+}
