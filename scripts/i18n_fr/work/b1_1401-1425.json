@@ -1,0 +1,879 @@
+{
+ "words": {
+  "1401": [
+   "le salaire / les frais"
+  ],
+  "1402": [
+   "le style"
+  ],
+  "1403": [
+   "le sentiment / la sensation"
+  ],
+  "1404": [
+   "l’annonce / la publicité"
+  ],
+  "1405": [
+   "le privilège / l’avantage"
+  ],
+  "1406": [
+   "l’attention"
+  ],
+  "1407": [
+   "l’intérêt"
+  ],
+  "1408": [
+   "l’effet / l’influence"
+  ],
+  "1409": [
+   "l’assurance"
+  ],
+  "1410": [
+   "l’entraînement / la formation"
+  ],
+  "1411": [
+   "l’expression"
+  ],
+  "1412": [
+   "le jumeau"
+  ],
+  "1413": [
+   "le patrimoine"
+  ],
+  "1414": [
+   "le réfrigérateur"
+  ],
+  "1415": [
+   "la peine / la rétribution"
+  ],
+  "1416": [
+   "l’ignorance"
+  ],
+  "1417": [
+   "le petit jardin"
+  ],
+  "1418": [
+   "l’appareil"
+  ],
+  "1419": [
+   "le côté / la direction"
+  ],
+  "1420": [
+   "la civilisation"
+  ],
+  "1421": [
+   "le bassin"
+  ],
+  "1422": [
+   "la part / la portion"
+  ],
+  "1423": [
+   "la sagesse"
+  ],
+  "1424": [
+   "l’agneau / le mouton"
+  ],
+  "1425": [
+   "le résumé"
+  ]
+ },
+ "sentences": {
+  "1401": [
+   [
+    "Le salaire de l’ouvrier est payé à la fin du mois.",
+    [
+     "le salaire",
+     "de l’ouvrier",
+     "est payé",
+     "dans",
+     "la fin",
+     "du mois"
+    ]
+   ],
+   [
+    "Le tarif de la voiture est cher en ville.",
+    [
+     "le tarif",
+     "de la voiture",
+     "cher",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le tarif des cours particuliers est modéré.",
+    [
+     "le tarif",
+     "du cours",
+     "particulier",
+     "modéré"
+    ]
+   ]
+  ],
+  "1402": [
+   [
+    "Le style du livre est clair et simple.",
+    [
+     "le style",
+     "du livre",
+     "clair",
+     "et simple"
+    ]
+   ],
+   [
+    "Le mode de vie au village est calme.",
+    [
+     "le style",
+     "de la vie",
+     "dans",
+     "le village",
+     "calme"
+    ]
+   ],
+   [
+    "La manière d’expliquer du professeur est utile.",
+    [
+     "la manière",
+     "du professeur",
+     "dans",
+     "l’explication",
+     "utile"
+    ]
+   ]
+  ],
+  "1403": [
+   [
+    "Un sentiment étrange est dans mon cœur aujourd’hui.",
+    [
+     "un sentiment",
+     "étrange",
+     "dans",
+     "mon cœur",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La sensation de fatigue est apparue après le long travail.",
+    [
+     "la sensation",
+     "de la fatigue",
+     "est apparue",
+     "après",
+     "le travail",
+     "long"
+    ]
+   ],
+   [
+    "Le sentiment de bonheur remplit la famille pendant la fête.",
+    [
+     "le sentiment",
+     "du bonheur",
+     "remplit",
+     "la famille",
+     "dans",
+     "la fête"
+    ]
+   ]
+  ],
+  "1404": [
+   [
+    "Une grande affiche est sur le mur de la ville.",
+    [
+     "une annonce",
+     "grande",
+     "sur",
+     "le mur",
+     "de la ville"
+    ]
+   ],
+   [
+    "L’annonce du magasin est dans le journal quotidien.",
+    [
+     "l’annonce",
+     "du magasin",
+     "dans",
+     "le journal",
+     "quotidien"
+    ]
+   ],
+   [
+    "L’offre d’emploi a attiré l’attention des gens.",
+    [
+     "l’annonce",
+     "du travail",
+     "a attiré",
+     "l’attention",
+     "des gens"
+    ]
+   ]
+  ],
+  "1405": [
+   [
+    "Il y a un grand avantage dans cette école.",
+    [
+     "un avantage",
+     "grand",
+     "dans",
+     "cette",
+     "école"
+    ]
+   ],
+   [
+    "L’avantage de l’employé dans le travail est évident.",
+    [
+     "l’avantage",
+     "de l’employé",
+     "dans",
+     "le travail",
+     "évident"
+    ]
+   ],
+   [
+    "L’avantage de cette voiture est dans la vitesse.",
+    [
+     "l’avantage",
+     "de cette",
+     "voiture",
+     "dans",
+     "la vitesse"
+    ]
+   ]
+  ],
+  "1406": [
+   [
+    "Une attention totale est attendue des élèves en cours.",
+    [
+     "l’attention",
+     "totale",
+     "de",
+     "les élèves",
+     "dans",
+     "le cours"
+    ]
+   ],
+   [
+    "L’attention du conducteur est importante sur la route.",
+    [
+     "l’attention",
+     "du conducteur",
+     "importante",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "L’attention du lecteur aux détails est nécessaire.",
+    [
+     "l’attention",
+     "du lecteur",
+     "à",
+     "les détails",
+     "nécessaire"
+    ]
+   ]
+  ],
+  "1407": [
+   [
+    "Il y a un grand intérêt pour la science dans ce pays.",
+    [
+     "l’intérêt",
+     "grand",
+     "pour la science",
+     "dans",
+     "ce",
+     "pays"
+    ]
+   ],
+   [
+    "L’intérêt des gens pour la santé augmente.",
+    [
+     "l’intérêt",
+     "des gens",
+     "pour la santé",
+     "augmente"
+    ]
+   ],
+   [
+    "L’intérêt du directeur pour les ouvriers est évident.",
+    [
+     "l’intérêt",
+     "du directeur",
+     "pour les ouvriers",
+     "évident"
+    ]
+   ]
+  ],
+  "1408": [
+   [
+    "L’effet de la lune sur la marée est clair.",
+    [
+     "l’effet",
+     "de la lune",
+     "sur",
+     "la marée",
+     "clair"
+    ]
+   ],
+   [
+    "L’influence du professeur sur les élèves est grande.",
+    [
+     "l’influence",
+     "du professeur",
+     "sur",
+     "les élèves",
+     "grande"
+    ]
+   ],
+   [
+    "L’effet du médicament est apparu le troisième jour.",
+    [
+     "l’effet",
+     "du médicament",
+     "est apparu",
+     "dans",
+     "le jour",
+     "troisième"
+    ]
+   ]
+  ],
+  "1409": [
+   [
+    "L’assurance de la voiture est obligatoire dans le pays.",
+    [
+     "l’assurance",
+     "de la voiture",
+     "obligatoire",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "L’assurance de la maison est payée chaque année.",
+    [
+     "l’assurance",
+     "de la maison",
+     "est payée",
+     "annuellement"
+    ]
+   ],
+   [
+    "L’assurance maladie aide les malades.",
+    [
+     "l’assurance",
+     "de la santé",
+     "aide",
+     "les malades"
+    ]
+   ]
+  ],
+  "1410": [
+   [
+    "L’entraînement du soldat au camp est dur.",
+    [
+     "l’entraînement",
+     "du soldat",
+     "dans",
+     "le camp",
+     "dur"
+    ]
+   ],
+   [
+    "L’entraînement des joueurs au club est quotidien.",
+    [
+     "l’entraînement",
+     "des joueurs",
+     "dans",
+     "le club",
+     "quotidien"
+    ]
+   ],
+   [
+    "La formation des ouvriers sur les machines est nécessaire.",
+    [
+     "la formation",
+     "des ouvriers",
+     "sur",
+     "les machines",
+     "nécessaire"
+    ]
+   ]
+  ],
+  "1411": [
+   [
+    "L’expression du visage pour la joie est claire.",
+    [
+     "l’expression",
+     "du visage",
+     "de",
+     "la joie",
+     "claire"
+    ]
+   ],
+   [
+    "L’expression des écrivains sur leur opinion est libre.",
+    [
+     "l’expression",
+     "des écrivains",
+     "de",
+     "l’opinion",
+     "libre"
+    ]
+   ],
+   [
+    "Il y a une belle expression dans le nouveau poème.",
+    [
+     "une expression",
+     "belle",
+     "dans",
+     "le poème",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1412": [
+   [
+    "Deux jumeaux jouent dans le jardin.",
+    [
+     "deux jumeaux",
+     "jouent",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "Le frère jumeau habite en ville.",
+    [
+     "le jumeau",
+     "du frère",
+     "habite",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Un nouveau jumeau est dans la famille des voisins.",
+    [
+     "un jumeau",
+     "nouveau",
+     "dans",
+     "la famille",
+     "des voisins"
+    ]
+   ]
+  ],
+  "1413": [
+   [
+    "Le patrimoine du peuple arabe est très riche.",
+    [
+     "le patrimoine",
+     "du peuple",
+     "arabe",
+     "riche",
+     "très"
+    ]
+   ],
+   [
+    "Le patrimoine du village est conservé au musée.",
+    [
+     "le patrimoine",
+     "du village",
+     "est conservé",
+     "dans",
+     "le musée"
+    ]
+   ],
+   [
+    "L’héritage des ancêtres est un dépôt confié aux descendants.",
+    [
+     "l’héritage",
+     "des ancêtres",
+     "un dépôt",
+     "chez",
+     "les descendants"
+    ]
+   ]
+  ],
+  "1414": [
+   [
+    "Un nouveau réfrigérateur est dans la cuisine.",
+    [
+     "un réfrigérateur",
+     "neuf",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "Le réfrigérateur de la maison est plein de nourriture.",
+    [
+     "le réfrigérateur",
+     "de la maison",
+     "plein",
+     "de nourriture"
+    ]
+   ],
+   [
+    "Le réfrigérateur du magasin est vendu à un bon prix.",
+    [
+     "le réfrigérateur",
+     "du magasin",
+     "est vendu",
+     "à un prix",
+     "bon"
+    ]
+   ]
+  ],
+  "1415": [
+   [
+    "La peine pour le vol est sévère dans la loi.",
+    [
+     "la peine",
+     "du vol",
+     "dans",
+     "la loi",
+     "sévère"
+    ]
+   ],
+   [
+    "La rétribution de l’ouvrier assidu est une récompense.",
+    [
+     "la rétribution",
+     "de l’ouvrier",
+     "assidu",
+     "une récompense"
+    ]
+   ],
+   [
+    "Une peine juste vient du juge au tribunal.",
+    [
+     "une peine",
+     "juste",
+     "de",
+     "le juge",
+     "dans",
+     "le tribunal"
+    ]
+   ]
+  ],
+  "1416": [
+   [
+    "Il y a une grande ignorance des causes de la maladie parmi les gens.",
+    [
+     "l’ignorance",
+     "grande",
+     "des causes",
+     "de la maladie",
+     "parmi",
+     "les gens"
+    ]
+   ],
+   [
+    "L’ignorance de l’enfant face au danger cause des problèmes.",
+    [
+     "l’ignorance",
+     "de l’enfant",
+     "du danger",
+     "cause",
+     "les problèmes"
+    ]
+   ],
+   [
+    "Ne pas connaître la langue étrangère ne nuit pas au travail.",
+    [
+     "l’ignorance",
+     "de la langue",
+     "étrangère",
+     "ne",
+     "nuit",
+     "dans",
+     "le travail"
+    ]
+   ]
+  ],
+  "1417": [
+   [
+    "Un petit jardin est derrière la maison.",
+    [
+     "un petit jardin",
+     "petit",
+     "derrière",
+     "la maison"
+    ]
+   ],
+   [
+    "Le petit jardin de la grand-mère est plein de roses au printemps.",
+    [
+     "le petit jardin",
+     "de la grand-mère",
+     "est plein",
+     "de roses",
+     "dans",
+     "le printemps"
+    ]
+   ],
+   [
+    "Le petit jardin de fèves appartient à l’agriculteur.",
+    [
+     "le petit jardin",
+     "des fèves",
+     "dans",
+     "la propriété",
+     "de l’agriculteur"
+    ]
+   ]
+  ],
+  "1418": [
+   [
+    "Le téléviseur est dans le salon.",
+    [
+     "l’appareil",
+     "de la télévision",
+     "dans",
+     "le salon"
+    ]
+   ],
+   [
+    "L’ordinateur est moderne au bureau.",
+    [
+     "l’appareil",
+     "de l’ordinateur",
+     "moderne",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "La machine de l’usine fonctionne à l’électricité.",
+    [
+     "la machine",
+     "de l’usine",
+     "fonctionne",
+     "avec l’électricité"
+    ]
+   ]
+  ],
+  "1419": [
+   [
+    "La direction du village est par ici.",
+    [
+     "la direction",
+     "du village",
+     "de",
+     "ici"
+    ]
+   ],
+   [
+    "La direction du vent change le soir.",
+    [
+     "la direction",
+     "du vent",
+     "change",
+     "dans",
+     "le soir"
+    ]
+   ],
+   [
+    "Le côté du gouvernement a approuvé le projet.",
+    [
+     "le côté",
+     "du gouvernement",
+     "a approuvé",
+     "à",
+     "le projet"
+    ]
+   ]
+  ],
+  "1420": [
+   [
+    "La civilisation des Arabes est ancienne et grandiose.",
+    [
+     "la civilisation",
+     "des Arabes",
+     "ancienne",
+     "et grandiose"
+    ]
+   ],
+   [
+    "La civilisation de la ville se développe rapidement.",
+    [
+     "la civilisation",
+     "de la ville",
+     "se développe",
+     "rapidement"
+    ]
+   ],
+   [
+    "Il y a une haute civilisation dans ce pays lointain.",
+    [
+     "une civilisation",
+     "haute",
+     "dans",
+     "ce",
+     "pays",
+     "lointain"
+    ]
+   ]
+  ],
+  "1421": [
+   [
+    "Un grand bassin pour les poissons est dans le jardin.",
+    [
+     "un bassin",
+     "grand",
+     "pour les poissons",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "La baignoire est pleine d’eau chaude.",
+    [
+     "le bassin",
+     "du bain",
+     "plein",
+     "d’eau",
+     "chaude"
+    ]
+   ],
+   [
+    "Le bassin d’irrigation est à l’est du village.",
+    [
+     "le bassin",
+     "de la culture",
+     "dans",
+     "l’est",
+     "du village"
+    ]
+   ]
+  ],
+  "1422": [
+   [
+    "La part du garçon dans les sucreries est grande.",
+    [
+     "la part",
+     "du garçon",
+     "dans",
+     "les sucreries",
+     "grande"
+    ]
+   ],
+   [
+    "La part de l’ouvrier dans le bénéfice est calculée chaque mois.",
+    [
+     "la part",
+     "de l’ouvrier",
+     "dans",
+     "le bénéfice",
+     "est calculée",
+     "mensuellement"
+    ]
+   ],
+   [
+    "Une portion abondante de nourriture est prévue pour les invités.",
+    [
+     "une portion",
+     "abondante",
+     "de",
+     "la nourriture",
+     "pour les invités"
+    ]
+   ]
+  ],
+  "1423": [
+   [
+    "La sagesse du vieux cheikh est connue dans le village.",
+    [
+     "la sagesse",
+     "du cheikh",
+     "vieux",
+     "connue",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "La sagesse du directeur dans la résolution du problème est évidente.",
+    [
+     "la sagesse",
+     "du directeur",
+     "dans",
+     "la résolution",
+     "du problème",
+     "évidente"
+    ]
+   ],
+   [
+    "Il y a une sagesse profonde dans les paroles du sage.",
+    [
+     "une sagesse",
+     "profonde",
+     "dans",
+     "les paroles",
+     "du sage"
+    ]
+   ]
+  ],
+  "1424": [
+   [
+    "Un petit agneau joue dans le champ.",
+    [
+     "un agneau",
+     "petit",
+     "joue",
+     "dans",
+     "le champ"
+    ]
+   ],
+   [
+    "Le mouton du voisin est connu pour son bon lait.",
+    [
+     "le mouton",
+     "du voisin",
+     "connu",
+     "pour le lait",
+     "bon"
+    ]
+   ],
+   [
+    "L’agriculteur a acheté un agneau au marché.",
+    [
+     "un agneau",
+     "a acheté",
+     "l’agriculteur",
+     "de",
+     "le marché"
+    ]
+   ]
+  ],
+  "1425": [
+   [
+    "Le résumé du livre est sur la dernière page.",
+    [
+     "le résumé",
+     "du livre",
+     "sur",
+     "la page",
+     "dernière"
+    ]
+   ],
+   [
+    "Le résumé de la réunion a été écrit dans le rapport.",
+    [
+     "le résumé",
+     "de la réunion",
+     "a été écrit",
+     "dans",
+     "le rapport"
+    ]
+   ],
+   [
+    "Le résumé de l’histoire est simple et clair.",
+    [
+     "le résumé",
+     "de l’histoire",
+     "simple",
+     "et clair"
+    ]
+   ]
+  ]
+ }
+}

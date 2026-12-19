@@ -45027,5 +45027,1811 @@
 "sur",
 "la table"
 ]
+},
+{
+"word_id": 1401,
+"index": 0,
+"translation": "Le salaire de l’ouvrier est payé à la fin du mois.",
+"analysis": [
+"le salaire",
+"de l’ouvrier",
+"est payé",
+"dans",
+"la fin",
+"du mois"
+]
+},
+{
+"word_id": 1401,
+"index": 1,
+"translation": "Le tarif de la voiture est cher en ville.",
+"analysis": [
+"le tarif",
+"de la voiture",
+"cher",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1401,
+"index": 2,
+"translation": "Le tarif des cours particuliers est modéré.",
+"analysis": [
+"le tarif",
+"du cours",
+"particulier",
+"modéré"
+]
+},
+{
+"word_id": 1402,
+"index": 0,
+"translation": "Le style du livre est clair et simple.",
+"analysis": [
+"le style",
+"du livre",
+"clair",
+"et simple"
+]
+},
+{
+"word_id": 1402,
+"index": 1,
+"translation": "Le mode de vie au village est calme.",
+"analysis": [
+"le style",
+"de la vie",
+"dans",
+"le village",
+"calme"
+]
+},
+{
+"word_id": 1402,
+"index": 2,
+"translation": "La manière d’expliquer du professeur est utile.",
+"analysis": [
+"la manière",
+"du professeur",
+"dans",
+"l’explication",
+"utile"
+]
+},
+{
+"word_id": 1403,
+"index": 0,
+"translation": "Un sentiment étrange est dans mon cœur aujourd’hui.",
+"analysis": [
+"un sentiment",
+"étrange",
+"dans",
+"mon cœur",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1403,
+"index": 1,
+"translation": "La sensation de fatigue est apparue après le long travail.",
+"analysis": [
+"la sensation",
+"de la fatigue",
+"est apparue",
+"après",
+"le travail",
+"long"
+]
+},
+{
+"word_id": 1403,
+"index": 2,
+"translation": "Le sentiment de bonheur remplit la famille pendant la fête.",
+"analysis": [
+"le sentiment",
+"du bonheur",
+"remplit",
+"la famille",
+"dans",
+"la fête"
+]
+},
+{
+"word_id": 1404,
+"index": 0,
+"translation": "Une grande affiche est sur le mur de la ville.",
+"analysis": [
+"une annonce",
+"grande",
+"sur",
+"le mur",
+"de la ville"
+]
+},
+{
+"word_id": 1404,
+"index": 1,
+"translation": "L’annonce du magasin est dans le journal quotidien.",
+"analysis": [
+"l’annonce",
+"du magasin",
+"dans",
+"le journal",
+"quotidien"
+]
+},
+{
+"word_id": 1404,
+"index": 2,
+"translation": "L’offre d’emploi a attiré l’attention des gens.",
+"analysis": [
+"l’annonce",
+"du travail",
+"a attiré",
+"l’attention",
+"des gens"
+]
+},
+{
+"word_id": 1405,
+"index": 0,
+"translation": "Il y a un grand avantage dans cette école.",
+"analysis": [
+"un avantage",
+"grand",
+"dans",
+"cette",
+"école"
+]
+},
+{
+"word_id": 1405,
+"index": 1,
+"translation": "L’avantage de l’employé dans le travail est évident.",
+"analysis": [
+"l’avantage",
+"de l’employé",
+"dans",
+"le travail",
+"évident"
+]
+},
+{
+"word_id": 1405,
+"index": 2,
+"translation": "L’avantage de cette voiture est dans la vitesse.",
+"analysis": [
+"l’avantage",
+"de cette",
+"voiture",
+"dans",
+"la vitesse"
+]
+},
+{
+"word_id": 1406,
+"index": 0,
+"translation": "Une attention totale est attendue des élèves en cours.",
+"analysis": [
+"l’attention",
+"totale",
+"de",
+"les élèves",
+"dans",
+"le cours"
+]
+},
+{
+"word_id": 1406,
+"index": 1,
+"translation": "L’attention du conducteur est importante sur la route.",
+"analysis": [
+"l’attention",
+"du conducteur",
+"importante",
+"sur",
+"la route"
+]
+},
+{
+"word_id": 1406,
+"index": 2,
+"translation": "L’attention du lecteur aux détails est nécessaire.",
+"analysis": [
+"l’attention",
+"du lecteur",
+"à",
+"les détails",
+"nécessaire"
+]
+},
+{
+"word_id": 1407,
+"index": 0,
+"translation": "Il y a un grand intérêt pour la science dans ce pays.",
+"analysis": [
+"l’intérêt",
+"grand",
+"pour la science",
+"dans",
+"ce",
+"pays"
+]
+},
+{
+"word_id": 1407,
+"index": 1,
+"translation": "L’intérêt des gens pour la santé augmente.",
+"analysis": [
+"l’intérêt",
+"des gens",
+"pour la santé",
+"augmente"
+]
+},
+{
+"word_id": 1407,
+"index": 2,
+"translation": "L’intérêt du directeur pour les ouvriers est évident.",
+"analysis": [
+"l’intérêt",
+"du directeur",
+"pour les ouvriers",
+"évident"
+]
+},
+{
+"word_id": 1408,
+"index": 0,
+"translation": "L’effet de la lune sur la marée est clair.",
+"analysis": [
+"l’effet",
+"de la lune",
+"sur",
+"la marée",
+"clair"
+]
+},
+{
+"word_id": 1408,
+"index": 1,
+"translation": "L’influence du professeur sur les élèves est grande.",
+"analysis": [
+"l’influence",
+"du professeur",
+"sur",
+"les élèves",
+"grande"
+]
+},
+{
+"word_id": 1408,
+"index": 2,
+"translation": "L’effet du médicament est apparu le troisième jour.",
+"analysis": [
+"l’effet",
+"du médicament",
+"est apparu",
+"dans",
+"le jour",
+"troisième"
+]
+},
+{
+"word_id": 1409,
+"index": 0,
+"translation": "L’assurance de la voiture est obligatoire dans le pays.",
+"analysis": [
+"l’assurance",
+"de la voiture",
+"obligatoire",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1409,
+"index": 1,
+"translation": "L’assurance de la maison est payée chaque année.",
+"analysis": [
+"l’assurance",
+"de la maison",
+"est payée",
+"annuellement"
+]
+},
+{
+"word_id": 1409,
+"index": 2,
+"translation": "L’assurance maladie aide les malades.",
+"analysis": [
+"l’assurance",
+"de la santé",
+"aide",
+"les malades"
+]
+},
+{
+"word_id": 1410,
+"index": 0,
+"translation": "L’entraînement du soldat au camp est dur.",
+"analysis": [
+"l’entraînement",
+"du soldat",
+"dans",
+"le camp",
+"dur"
+]
+},
+{
+"word_id": 1410,
+"index": 1,
+"translation": "L’entraînement des joueurs au club est quotidien.",
+"analysis": [
+"l’entraînement",
+"des joueurs",
+"dans",
+"le club",
+"quotidien"
+]
+},
+{
+"word_id": 1410,
+"index": 2,
+"translation": "La formation des ouvriers sur les machines est nécessaire.",
+"analysis": [
+"la formation",
+"des ouvriers",
+"sur",
+"les machines",
+"nécessaire"
+]
+},
+{
+"word_id": 1411,
+"index": 0,
+"translation": "L’expression du visage pour la joie est claire.",
+"analysis": [
+"l’expression",
+"du visage",
+"de",
+"la joie",
+"claire"
+]
+},
+{
+"word_id": 1411,
+"index": 1,
+"translation": "L’expression des écrivains sur leur opinion est libre.",
+"analysis": [
+"l’expression",
+"des écrivains",
+"de",
+"l’opinion",
+"libre"
+]
+},
+{
+"word_id": 1411,
+"index": 2,
+"translation": "Il y a une belle expression dans le nouveau poème.",
+"analysis": [
+"une expression",
+"belle",
+"dans",
+"le poème",
+"nouveau"
+]
+},
+{
+"word_id": 1412,
+"index": 0,
+"translation": "Deux jumeaux jouent dans le jardin.",
+"analysis": [
+"deux jumeaux",
+"jouent",
+"dans",
+"le jardin"
+]
+},
+{
+"word_id": 1412,
+"index": 1,
+"translation": "Le frère jumeau habite en ville.",
+"analysis": [
+"le jumeau",
+"du frère",
+"habite",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1412,
+"index": 2,
+"translation": "Un nouveau jumeau est dans la famille des voisins.",
+"analysis": [
+"un jumeau",
+"nouveau",
+"dans",
+"la famille",
+"des voisins"
+]
+},
+{
+"word_id": 1413,
+"index": 0,
+"translation": "Le patrimoine du peuple arabe est très riche.",
+"analysis": [
+"le patrimoine",
+"du peuple",
+"arabe",
+"riche",
+"très"
+]
+},
+{
+"word_id": 1413,
+"index": 1,
+"translation": "Le patrimoine du village est conservé au musée.",
+"analysis": [
+"le patrimoine",
+"du village",
+"est conservé",
+"dans",
+"le musée"
+]
+},
+{
+"word_id": 1413,
+"index": 2,
+"translation": "L’héritage des ancêtres est un dépôt confié aux descendants.",
+"analysis": [
+"l’héritage",
+"des ancêtres",
+"un dépôt",
+"chez",
+"les descendants"
+]
+},
+{
+"word_id": 1414,
+"index": 0,
+"translation": "Un nouveau réfrigérateur est dans la cuisine.",
+"analysis": [
+"un réfrigérateur",
+"neuf",
+"dans",
+"la cuisine"
+]
+},
+{
+"word_id": 1414,
+"index": 1,
+"translation": "Le réfrigérateur de la maison est plein de nourriture.",
+"analysis": [
+"le réfrigérateur",
+"de la maison",
+"plein",
+"de nourriture"
+]
+},
+{
+"word_id": 1414,
+"index": 2,
+"translation": "Le réfrigérateur du magasin est vendu à un bon prix.",
+"analysis": [
+"le réfrigérateur",
+"du magasin",
+"est vendu",
+"à un prix",
+"bon"
+]
+},
+{
+"word_id": 1415,
+"index": 0,
+"translation": "La peine pour le vol est sévère dans la loi.",
+"analysis": [
+"la peine",
+"du vol",
+"dans",
+"la loi",
+"sévère"
+]
+},
+{
+"word_id": 1415,
+"index": 1,
+"translation": "La rétribution de l’ouvrier assidu est une récompense.",
+"analysis": [
+"la rétribution",
+"de l’ouvrier",
+"assidu",
+"une récompense"
+]
+},
+{
+"word_id": 1415,
+"index": 2,
+"translation": "Une peine juste vient du juge au tribunal.",
+"analysis": [
+"une peine",
+"juste",
+"de",
+"le juge",
+"dans",
+"le tribunal"
+]
+},
+{
+"word_id": 1416,
+"index": 0,
+"translation": "Il y a une grande ignorance des causes de la maladie parmi les gens.",
+"analysis": [
+"l’ignorance",
+"grande",
+"des causes",
+"de la maladie",
+"parmi",
+"les gens"
+]
+},
+{
+"word_id": 1416,
+"index": 1,
+"translation": "L’ignorance de l’enfant face au danger cause des problèmes.",
+"analysis": [
+"l’ignorance",
+"de l’enfant",
+"du danger",
+"cause",
+"les problèmes"
+]
+},
+{
+"word_id": 1416,
+"index": 2,
+"translation": "Ne pas connaître la langue étrangère ne nuit pas au travail.",
+"analysis": [
+"l’ignorance",
+"de la langue",
+"étrangère",
+"ne",
+"nuit",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1417,
+"index": 0,
+"translation": "Un petit jardin est derrière la maison.",
+"analysis": [
+"un petit jardin",
+"petit",
+"derrière",
+"la maison"
+]
+},
+{
+"word_id": 1417,
+"index": 1,
+"translation": "Le petit jardin de la grand-mère est plein de roses au printemps.",
+"analysis": [
+"le petit jardin",
+"de la grand-mère",
+"est plein",
+"de roses",
+"dans",
+"le printemps"
+]
+},
+{
+"word_id": 1417,
+"index": 2,
+"translation": "Le petit jardin de fèves appartient à l’agriculteur.",
+"analysis": [
+"le petit jardin",
+"des fèves",
+"dans",
+"la propriété",
+"de l’agriculteur"
+]
+},
+{
+"word_id": 1418,
+"index": 0,
+"translation": "Le téléviseur est dans le salon.",
+"analysis": [
+"l’appareil",
+"de la télévision",
+"dans",
+"le salon"
+]
+},
+{
+"word_id": 1418,
+"index": 1,
+"translation": "L’ordinateur est moderne au bureau.",
+"analysis": [
+"l’appareil",
+"de l’ordinateur",
+"moderne",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1418,
+"index": 2,
+"translation": "La machine de l’usine fonctionne à l’électricité.",
+"analysis": [
+"la machine",
+"de l’usine",
+"fonctionne",
+"avec l’électricité"
+]
+},
+{
+"word_id": 1419,
+"index": 0,
+"translation": "La direction du village est par ici.",
+"analysis": [
+"la direction",
+"du village",
+"de",
+"ici"
+]
+},
+{
+"word_id": 1419,
+"index": 1,
+"translation": "La direction du vent change le soir.",
+"analysis": [
+"la direction",
+"du vent",
+"change",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1419,
+"index": 2,
+"translation": "Le côté du gouvernement a approuvé le projet.",
+"analysis": [
+"le côté",
+"du gouvernement",
+"a approuvé",
+"à",
+"le projet"
+]
+},
+{
+"word_id": 1420,
+"index": 0,
+"translation": "La civilisation des Arabes est ancienne et grandiose.",
+"analysis": [
+"la civilisation",
+"des Arabes",
+"ancienne",
+"et grandiose"
+]
+},
+{
+"word_id": 1420,
+"index": 1,
+"translation": "La civilisation de la ville se développe rapidement.",
+"analysis": [
+"la civilisation",
+"de la ville",
+"se développe",
+"rapidement"
+]
+},
+{
+"word_id": 1420,
+"index": 2,
+"translation": "Il y a une haute civilisation dans ce pays lointain.",
+"analysis": [
+"une civilisation",
+"haute",
+"dans",
+"ce",
+"pays",
+"lointain"
+]
+},
+{
+"word_id": 1421,
+"index": 0,
+"translation": "Un grand bassin pour les poissons est dans le jardin.",
+"analysis": [
+"un bassin",
+"grand",
+"pour les poissons",
+"dans",
+"le jardin"
+]
+},
+{
+"word_id": 1421,
+"index": 1,
+"translation": "La baignoire est pleine d’eau chaude.",
+"analysis": [
+"le bassin",
+"du bain",
+"plein",
+"d’eau",
+"chaude"
+]
+},
+{
+"word_id": 1421,
+"index": 2,
+"translation": "Le bassin d’irrigation est à l’est du village.",
+"analysis": [
+"le bassin",
+"de la culture",
+"dans",
+"l’est",
+"du village"
+]
+},
+{
+"word_id": 1422,
+"index": 0,
+"translation": "La part du garçon dans les sucreries est grande.",
+"analysis": [
+"la part",
+"du garçon",
+"dans",
+"les sucreries",
+"grande"
+]
+},
+{
+"word_id": 1422,
+"index": 1,
+"translation": "La part de l’ouvrier dans le bénéfice est calculée chaque mois.",
+"analysis": [
+"la part",
+"de l’ouvrier",
+"dans",
+"le bénéfice",
+"est calculée",
+"mensuellement"
+]
+},
+{
+"word_id": 1422,
+"index": 2,
+"translation": "Une portion abondante de nourriture est prévue pour les invités.",
+"analysis": [
+"une portion",
+"abondante",
+"de",
+"la nourriture",
+"pour les invités"
+]
+},
+{
+"word_id": 1423,
+"index": 0,
+"translation": "La sagesse du vieux cheikh est connue dans le village.",
+"analysis": [
+"la sagesse",
+"du cheikh",
+"vieux",
+"connue",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 1423,
+"index": 1,
+"translation": "La sagesse du directeur dans la résolution du problème est évidente.",
+"analysis": [
+"la sagesse",
+"du directeur",
+"dans",
+"la résolution",
+"du problème",
+"évidente"
+]
+},
+{
+"word_id": 1423,
+"index": 2,
+"translation": "Il y a une sagesse profonde dans les paroles du sage.",
+"analysis": [
+"une sagesse",
+"profonde",
+"dans",
+"les paroles",
+"du sage"
+]
+},
+{
+"word_id": 1424,
+"index": 0,
+"translation": "Un petit agneau joue dans le champ.",
+"analysis": [
+"un agneau",
+"petit",
+"joue",
+"dans",
+"le champ"
+]
+},
+{
+"word_id": 1424,
+"index": 1,
+"translation": "Le mouton du voisin est connu pour son bon lait.",
+"analysis": [
+"le mouton",
+"du voisin",
+"connu",
+"pour le lait",
+"bon"
+]
+},
+{
+"word_id": 1424,
+"index": 2,
+"translation": "L’agriculteur a acheté un agneau au marché.",
+"analysis": [
+"un agneau",
+"a acheté",
+"l’agriculteur",
+"de",
+"le marché"
+]
+},
+{
+"word_id": 1425,
+"index": 0,
+"translation": "Le résumé du livre est sur la dernière page.",
+"analysis": [
+"le résumé",
+"du livre",
+"sur",
+"la page",
+"dernière"
+]
+},
+{
+"word_id": 1425,
+"index": 1,
+"translation": "Le résumé de la réunion a été écrit dans le rapport.",
+"analysis": [
+"le résumé",
+"de la réunion",
+"a été écrit",
+"dans",
+"le rapport"
+]
+},
+{
+"word_id": 1425,
+"index": 2,
+"translation": "Le résumé de l’histoire est simple et clair.",
+"analysis": [
+"le résumé",
+"de l’histoire",
+"simple",
+"et clair"
+]
+},
+{
+"word_id": 1426,
+"index": 0,
+"translation": "Le plan de travail est prêt au bureau.",
+"analysis": [
+"le plan",
+"du travail",
+"prêt",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1426,
+"index": 1,
+"translation": "Le plan d’études de la nouvelle année est clair.",
+"analysis": [
+"le plan",
+"des études",
+"dans",
+"l’année",
+"nouvelle",
+"clair"
+]
+},
+{
+"word_id": 1426,
+"index": 2,
+"translation": "Un nouveau plan pour le voyage d’été.",
+"analysis": [
+"un plan",
+"nouveau",
+"pour le voyage",
+"dans",
+"l’été"
+]
+},
+{
+"word_id": 1427,
+"index": 0,
+"translation": "Le vélo du garçon est neuf dans la rue.",
+"analysis": [
+"le vélo",
+"du garçon",
+"neuf",
+"dans",
+"la rue"
+]
+},
+{
+"word_id": 1427,
+"index": 1,
+"translation": "Un vélo rapide est dans le marché bondé.",
+"analysis": [
+"un vélo",
+"rapide",
+"dans",
+"le marché",
+"bondé"
+]
+},
+{
+"word_id": 1427,
+"index": 2,
+"translation": "Le vélo du facteur arrive chaque jour.",
+"analysis": [
+"le vélo",
+"de la poste",
+"arrive",
+"chaque",
+"jour"
+]
+},
+{
+"word_id": 1428,
+"index": 0,
+"translation": "Un grand ours vit dans la forêt.",
+"analysis": [
+"un ours",
+"grand",
+"vit",
+"dans",
+"la forêt"
+]
+},
+{
+"word_id": 1428,
+"index": 1,
+"translation": "L’ours polaire est de couleur blanche.",
+"analysis": [
+"l’ours",
+"du pôle",
+"blanc",
+"de la couleur"
+]
+},
+{
+"word_id": 1428,
+"index": 2,
+"translation": "Un ours en peluche est sur le lit de l’enfant.",
+"analysis": [
+"un ours",
+"rembourré",
+"sur",
+"le lit",
+"de l’enfant"
+]
+},
+{
+"word_id": 1429,
+"index": 0,
+"translation": "L’intelligence de l’enfant surprend les professeurs.",
+"analysis": [
+"l’intelligence",
+"de l’enfant",
+"surprend",
+"les professeurs"
+]
+},
+{
+"word_id": 1429,
+"index": 1,
+"translation": "Ce savant a une intelligence rare.",
+"analysis": [
+"une intelligence",
+"rare",
+"chez",
+"ce",
+"savant"
+]
+},
+{
+"word_id": 1429,
+"index": 2,
+"translation": "L’intelligence du directeur pour résoudre les problèmes est connue.",
+"analysis": [
+"l’intelligence",
+"du directeur",
+"dans",
+"la résolution",
+"des problèmes",
+"connue"
+]
+},
+{
+"word_id": 1430,
+"index": 0,
+"translation": "Le salaire de l’ouvrier est versé le premier du mois.",
+"analysis": [
+"le salaire",
+"de l’ouvrier",
+"est versé",
+"dans",
+"le premier",
+"de",
+"le mois"
+]
+},
+{
+"word_id": 1430,
+"index": 1,
+"translation": "Le salaire de l’employé a augmenté la nouvelle année.",
+"analysis": [
+"le salaire",
+"de l’employé",
+"a augmenté",
+"dans",
+"l’année",
+"nouvelle"
+]
+},
+{
+"word_id": 1430,
+"index": 2,
+"translation": "Un bon salaire est prévu pour le travail à l’usine.",
+"analysis": [
+"un salaire",
+"bon",
+"pour le travail",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1431,
+"index": 0,
+"translation": "Un beau nourrisson est dans les bras de sa mère.",
+"analysis": [
+"un nourrisson",
+"beau",
+"dans",
+"les bras",
+"de sa mère"
+]
+},
+{
+"word_id": 1431,
+"index": 1,
+"translation": "Le nourrisson de la voisine pleure beaucoup la nuit.",
+"analysis": [
+"le nourrisson",
+"de la voisine",
+"pleure",
+"dans",
+"la nuit",
+"beaucoup"
+]
+},
+{
+"word_id": 1431,
+"index": 2,
+"translation": "Un nourrisson a besoin de lait toutes les deux heures.",
+"analysis": [
+"un nourrisson",
+"a besoin",
+"de",
+"le lait",
+"toutes",
+"deux heures"
+]
+},
+{
+"word_id": 1432,
+"index": 0,
+"translation": "Une grande étagère pour les livres est dans la bibliothèque.",
+"analysis": [
+"une étagère",
+"grande",
+"pour les livres",
+"dans",
+"la bibliothèque"
+]
+},
+{
+"word_id": 1432,
+"index": 1,
+"translation": "L’étagère de la cuisine est pleine de récipients.",
+"analysis": [
+"l’étagère",
+"de la cuisine",
+"pleine",
+"de récipients"
+]
+},
+{
+"word_id": 1432,
+"index": 2,
+"translation": "Une petite étagère en bois est dans la boutique.",
+"analysis": [
+"une étagère",
+"en bois",
+"petite",
+"dans",
+"la boutique"
+]
+},
+{
+"word_id": 1433,
+"index": 0,
+"translation": "Les ressources du pauvre sont maigres en hiver.",
+"analysis": [
+"la subsistance",
+"du pauvre",
+"maigre",
+"dans",
+"l’hiver"
+]
+},
+{
+"word_id": 1433,
+"index": 1,
+"translation": "Le gagne-pain de l’ouvrier vient d’un travail pénible.",
+"analysis": [
+"le gagne-pain",
+"de l’ouvrier",
+"vient de",
+"le travail",
+"pénible"
+]
+},
+{
+"word_id": 1433,
+"index": 2,
+"translation": "Une subsistance vient d’où l’on ne l’attend pas.",
+"analysis": [
+"une subsistance",
+"vient",
+"de",
+"d’où",
+"ne",
+"on l’attend"
+]
+},
+{
+"word_id": 1434,
+"index": 0,
+"translation": "Une ruelle étroite passe entre les vieilles maisons.",
+"analysis": [
+"une ruelle",
+"étroite",
+"entre",
+"les maisons",
+"anciennes"
+]
+},
+{
+"word_id": 1434,
+"index": 1,
+"translation": "La ruelle du marché est pleine de monde le matin.",
+"analysis": [
+"la ruelle",
+"du marché",
+"pleine",
+"de gens",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1434,
+"index": 2,
+"translation": "Une ruelle abandonnée est au bout du quartier.",
+"analysis": [
+"une ruelle",
+"abandonnée",
+"dans",
+"le bout",
+"du quartier"
+]
+},
+{
+"word_id": 1435,
+"index": 0,
+"translation": "Le vol de la banque a eu lieu la nuit.",
+"analysis": [
+"le vol",
+"de la banque",
+"a eu lieu",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1435,
+"index": 1,
+"translation": "Un grand vol a été découvert par le policier.",
+"analysis": [
+"un vol",
+"grand",
+"l’a dévoilé",
+"le policier"
+]
+},
+{
+"word_id": 1435,
+"index": 2,
+"translation": "Le vol du sac a eu lieu dans le train.",
+"analysis": [
+"le vol",
+"du sac",
+"dans",
+"le train"
+]
+},
+{
+"word_id": 1436,
+"index": 0,
+"translation": "Une bougie allumée est sur la table.",
+"analysis": [
+"une bougie",
+"allumée",
+"sur",
+"la table"
+]
+},
+{
+"word_id": 1436,
+"index": 1,
+"translation": "La bougie de fête est allumée le soir des célébrations.",
+"analysis": [
+"la bougie",
+"de la fête",
+"est allumée",
+"dans",
+"le soir",
+"des fêtes"
+]
+},
+{
+"word_id": 1436,
+"index": 2,
+"translation": "Une petite bougie est sur le gâteau aujourd’hui.",
+"analysis": [
+"une bougie",
+"petite",
+"sur",
+"le gâteau",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1437,
+"index": 0,
+"translation": "Le balcon de la maison donne sur le jardin.",
+"analysis": [
+"le balcon",
+"de la maison",
+"donne",
+"sur",
+"le jardin"
+]
+},
+{
+"word_id": 1437,
+"index": 1,
+"translation": "Un large balcon est au deuxième étage.",
+"analysis": [
+"un balcon",
+"large",
+"dans",
+"l’étage",
+"deuxième"
+]
+},
+{
+"word_id": 1437,
+"index": 2,
+"translation": "Le balcon de l’hôtel voit la mer de loin.",
+"analysis": [
+"le balcon",
+"de l’hôtel",
+"voit",
+"la mer",
+"de",
+"loin"
+]
+},
+{
+"word_id": 1438,
+"index": 0,
+"translation": "Le rayon de lecture est dans la bibliothèque publique.",
+"analysis": [
+"la section",
+"de la lecture",
+"dans",
+"la bibliothèque",
+"publique"
+]
+},
+{
+"word_id": 1438,
+"index": 1,
+"translation": "L’agence de la banque est au centre-ville.",
+"analysis": [
+"l’agence",
+"de la banque",
+"dans",
+"le centre",
+"de la ville"
+]
+},
+{
+"word_id": 1438,
+"index": 2,
+"translation": "Un nouveau service a été ouvert dans l’institution.",
+"analysis": [
+"un service",
+"nouveau",
+"a été ouvert",
+"dans",
+"l’institution"
+]
+},
+{
+"word_id": 1439,
+"index": 0,
+"translation": "La garantie de la voiture couvre les pannes.",
+"analysis": [
+"la garantie",
+"de la voiture",
+"couvre",
+"les pannes"
+]
+},
+{
+"word_id": 1439,
+"index": 1,
+"translation": "Une garantie pour les marchandises achetées au magasin.",
+"analysis": [
+"une garantie",
+"pour les marchandises",
+"achetées",
+"de",
+"le magasin"
+]
+},
+{
+"word_id": 1439,
+"index": 2,
+"translation": "La caution du voisin a aidé le pauvre à obtenir le prêt.",
+"analysis": [
+"la caution",
+"du voisin",
+"a aidé",
+"le pauvre",
+"dans",
+"le prêt"
+]
+},
+{
+"word_id": 1440,
+"index": 0,
+"translation": "La conscience de l’homme sincère est pure.",
+"analysis": [
+"la conscience",
+"de l’homme",
+"sincère",
+"pure"
+]
+},
+{
+"word_id": 1440,
+"index": 1,
+"translation": "Une conscience éveillée empêche l’homme de mentir.",
+"analysis": [
+"une conscience",
+"éveillée",
+"empêche",
+"l’homme",
+"de",
+"le mensonge"
+]
+},
+{
+"word_id": 1440,
+"index": 2,
+"translation": "Sa conscience est apaisée après la bonne action.",
+"analysis": [
+"sa conscience",
+"apaisée",
+"après",
+"l’action",
+"bonne"
+]
+},
+{
+"word_id": 1441,
+"index": 0,
+"translation": "Le bout du fil est accroché à la porte.",
+"analysis": [
+"le bout",
+"du fil",
+"accroché",
+"à",
+"la porte"
+]
+},
+{
+"word_id": 1441,
+"index": 1,
+"translation": "Au bord de la ville se trouvent des champs verts.",
+"analysis": [
+"le bord",
+"de la ville",
+"il y a dedans",
+"des champs",
+"verts"
+]
+},
+{
+"word_id": 1441,
+"index": 2,
+"translation": "Une partie des prix a augmenté au marché.",
+"analysis": [
+"une partie",
+"de",
+"les prix",
+"a augmenté",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1442,
+"index": 0,
+"translation": "L’affection de la mère pour ses enfants est forte.",
+"analysis": [
+"l’affection",
+"de la mère",
+"envers",
+"ses enfants",
+"forte"
+]
+},
+{
+"word_id": 1442,
+"index": 1,
+"translation": "Un beau sentiment unit les frères et sœurs dans la famille.",
+"analysis": [
+"un sentiment",
+"beau",
+"entre",
+"les frères",
+"dans",
+"la famille"
+]
+},
+{
+"word_id": 1442,
+"index": 2,
+"translation": "Le sentiment du cœur se montre dans les moments difficiles.",
+"analysis": [
+"le sentiment",
+"du cœur",
+"se montre",
+"dans",
+"le moment",
+"difficile"
+]
+},
+{
+"word_id": 1443,
+"index": 0,
+"translation": "La conséquence du voyage fatigant a été bonne.",
+"analysis": [
+"la conséquence",
+"du voyage",
+"fatigant",
+"a été",
+"bonne"
+]
+},
+{
+"word_id": 1443,
+"index": 1,
+"translation": "La conséquence de la paresse dans les études est l’échec.",
+"analysis": [
+"la conséquence",
+"de la paresse",
+"dans",
+"les études",
+"l’échec"
+]
+},
+{
+"word_id": 1443,
+"index": 2,
+"translation": "Une mauvaise conséquence attend celui qui néglige le danger.",
+"analysis": [
+"une conséquence",
+"mauvaise",
+"pour celui qui",
+"néglige",
+"le danger"
+]
+},
+{
+"word_id": 1444,
+"index": 0,
+"translation": "Une courte phrase résume l’idée.",
+"analysis": [
+"une phrase",
+"courte",
+"résume",
+"l’idée"
+]
+},
+{
+"word_id": 1444,
+"index": 1,
+"translation": "La formulation du livre est claire pour le lecteur.",
+"analysis": [
+"la formulation",
+"du livre",
+"claire",
+"pour le lecteur"
+]
+},
+{
+"word_id": 1444,
+"index": 2,
+"translation": "Il y a une belle expression dans le discours officiel.",
+"analysis": [
+"une expression",
+"belle",
+"dans",
+"le discours",
+"officiel"
+]
+},
+{
+"word_id": 1445,
+"index": 0,
+"translation": "Un haut immeuble est au centre de la ville.",
+"analysis": [
+"un immeuble",
+"haut",
+"dans",
+"le centre",
+"de la ville"
+]
+},
+{
+"word_id": 1445,
+"index": 1,
+"translation": "L’immeuble d’habitation compte cent appartements.",
+"analysis": [
+"l’immeuble",
+"de l’habitation",
+"dedans",
+"cent",
+"appartements"
+]
+},
+{
+"word_id": 1445,
+"index": 2,
+"translation": "La commune démolit un vieil immeuble.",
+"analysis": [
+"un immeuble",
+"ancien",
+"la démolit",
+"la commune"
+]
+},
+{
+"word_id": 1446,
+"index": 0,
+"translation": "La bêtise du joueur dans l’observation est évidente.",
+"analysis": [
+"la bêtise",
+"du joueur",
+"dans",
+"l’observation",
+"évidente"
+]
+},
+{
+"word_id": 1446,
+"index": 1,
+"translation": "Il y a une bêtise impardonnable dans cette affaire.",
+"analysis": [
+"une bêtise",
+"ne",
+"est pardonnée",
+"dans",
+"cette",
+"affaire"
+]
+},
+{
+"word_id": 1446,
+"index": 2,
+"translation": "La bêtise dans le calcul a causé la perte dans le commerce.",
+"analysis": [
+"la bêtise",
+"du calcul",
+"a causé",
+"la perte",
+"dans",
+"le commerce"
+]
+},
+{
+"word_id": 1447,
+"index": 0,
+"translation": "L’amende pour excès de vitesse est élevée dans ce pays.",
+"analysis": [
+"l’amende",
+"de la vitesse",
+"élevée",
+"dans",
+"ce",
+"pays"
+]
+},
+{
+"word_id": 1447,
+"index": 1,
+"translation": "Une amende financière pour celui qui salit la rue.",
+"analysis": [
+"une amende",
+"financière",
+"pour",
+"celui qui",
+"salit",
+"la rue"
+]
+},
+{
+"word_id": 1447,
+"index": 2,
+"translation": "L’amende pour retard dans le paiement du loyer.",
+"analysis": [
+"l’amende",
+"du retard",
+"dans",
+"le paiement",
+"du loyer"
+]
+},
+{
+"word_id": 1448,
+"index": 0,
+"translation": "Un nouveau lave-linge est dans la buanderie.",
+"analysis": [
+"un lave-linge",
+"neuf",
+"dans",
+"la buanderie"
+]
+},
+{
+"word_id": 1448,
+"index": 1,
+"translation": "Le lave-linge consomme peu d’électricité.",
+"analysis": [
+"le lave-linge",
+"des vêtements",
+"fonctionne",
+"avec l’électricité",
+"peu"
+]
+},
+{
+"word_id": 1448,
+"index": 2,
+"translation": "Le lave-vaisselle est dans la nouvelle cuisine.",
+"analysis": [
+"le lave-vaisselle",
+"de la vaisselle",
+"dans",
+"la cuisine",
+"nouvelle"
+]
+},
+{
+"word_id": 1449,
+"index": 0,
+"translation": "La succursale de l’entreprise est dans la grande ville.",
+"analysis": [
+"la succursale",
+"de l’entreprise",
+"dans",
+"la ville",
+"grande"
+]
+},
+{
+"word_id": 1449,
+"index": 1,
+"translation": "La branche de l’arbre se casse dans le vent.",
+"analysis": [
+"la branche",
+"de l’arbre",
+"se casse",
+"dans",
+"le vent"
+]
+},
+{
+"word_id": 1449,
+"index": 2,
+"translation": "La nouvelle branche de la science se développe vite.",
+"analysis": [
+"la branche",
+"de la science",
+"nouvelle",
+"se développe",
+"rapidement"
+]
+},
+{
+"word_id": 1450,
+"index": 0,
+"translation": "La vertu de la sincérité est connue dans la société.",
+"analysis": [
+"la vertu",
+"de la sincérité",
+"connue",
+"dans",
+"la société"
+]
+},
+{
+"word_id": 1450,
+"index": 1,
+"translation": "Notre ami juste possède une vertu rare.",
+"analysis": [
+"une vertu",
+"rare",
+"chez",
+"notre ami",
+"juste"
+]
+},
+{
+"word_id": 1450,
+"index": 2,
+"translation": "La vertu du père influence les enfants.",
+"analysis": [
+"la vertu",
+"du père",
+"influence",
+"sur",
+"les enfants"
+]
 }
 ]

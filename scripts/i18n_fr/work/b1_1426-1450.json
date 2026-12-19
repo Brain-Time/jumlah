@@ -1,0 +1,889 @@
+{
+ "words": {
+  "1426": [
+   "le plan"
+  ],
+  "1427": [
+   "le vélo / la bicyclette"
+  ],
+  "1428": [
+   "l’ours"
+  ],
+  "1429": [
+   "l’intelligence"
+  ],
+  "1430": [
+   "le salaire"
+  ],
+  "1431": [
+   "le nourrisson"
+  ],
+  "1432": [
+   "l’étagère"
+  ],
+  "1433": [
+   "la subsistance / le gagne-pain"
+  ],
+  "1434": [
+   "la ruelle"
+  ],
+  "1435": [
+   "le vol"
+  ],
+  "1436": [
+   "la bougie"
+  ],
+  "1437": [
+   "le balcon"
+  ],
+  "1438": [
+   "le service / la section"
+  ],
+  "1439": [
+   "la garantie"
+  ],
+  "1440": [
+   "la conscience"
+  ],
+  "1441": [
+   "le bout / le côté"
+  ],
+  "1442": [
+   "l’affection / le sentiment"
+  ],
+  "1443": [
+   "la conséquence"
+  ],
+  "1444": [
+   "l’expression / la formule"
+  ],
+  "1445": [
+   "l’immeuble / le bâtiment"
+  ],
+  "1446": [
+   "la bêtise / la stupidité"
+  ],
+  "1447": [
+   "l’amende"
+  ],
+  "1448": [
+   "le lave-linge"
+  ],
+  "1449": [
+   "la succursale / la branche"
+  ],
+  "1450": [
+   "la vertu"
+  ]
+ },
+ "sentences": {
+  "1426": [
+   [
+    "Le plan de travail est prêt au bureau.",
+    [
+     "le plan",
+     "du travail",
+     "prêt",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "Le plan d’études de la nouvelle année est clair.",
+    [
+     "le plan",
+     "des études",
+     "dans",
+     "l’année",
+     "nouvelle",
+     "clair"
+    ]
+   ],
+   [
+    "Un nouveau plan pour le voyage d’été.",
+    [
+     "un plan",
+     "nouveau",
+     "pour le voyage",
+     "dans",
+     "l’été"
+    ]
+   ]
+  ],
+  "1427": [
+   [
+    "Le vélo du garçon est neuf dans la rue.",
+    [
+     "le vélo",
+     "du garçon",
+     "neuf",
+     "dans",
+     "la rue"
+    ]
+   ],
+   [
+    "Un vélo rapide est dans le marché bondé.",
+    [
+     "un vélo",
+     "rapide",
+     "dans",
+     "le marché",
+     "bondé"
+    ]
+   ],
+   [
+    "Le vélo du facteur arrive chaque jour.",
+    [
+     "le vélo",
+     "de la poste",
+     "arrive",
+     "chaque",
+     "jour"
+    ]
+   ]
+  ],
+  "1428": [
+   [
+    "Un grand ours vit dans la forêt.",
+    [
+     "un ours",
+     "grand",
+     "vit",
+     "dans",
+     "la forêt"
+    ]
+   ],
+   [
+    "L’ours polaire est de couleur blanche.",
+    [
+     "l’ours",
+     "du pôle",
+     "blanc",
+     "de la couleur"
+    ]
+   ],
+   [
+    "Un ours en peluche est sur le lit de l’enfant.",
+    [
+     "un ours",
+     "rembourré",
+     "sur",
+     "le lit",
+     "de l’enfant"
+    ]
+   ]
+  ],
+  "1429": [
+   [
+    "L’intelligence de l’enfant surprend les professeurs.",
+    [
+     "l’intelligence",
+     "de l’enfant",
+     "surprend",
+     "les professeurs"
+    ]
+   ],
+   [
+    "Ce savant a une intelligence rare.",
+    [
+     "une intelligence",
+     "rare",
+     "chez",
+     "ce",
+     "savant"
+    ]
+   ],
+   [
+    "L’intelligence du directeur pour résoudre les problèmes est connue.",
+    [
+     "l’intelligence",
+     "du directeur",
+     "dans",
+     "la résolution",
+     "des problèmes",
+     "connue"
+    ]
+   ]
+  ],
+  "1430": [
+   [
+    "Le salaire de l’ouvrier est versé le premier du mois.",
+    [
+     "le salaire",
+     "de l’ouvrier",
+     "est versé",
+     "dans",
+     "le premier",
+     "de",
+     "le mois"
+    ]
+   ],
+   [
+    "Le salaire de l’employé a augmenté la nouvelle année.",
+    [
+     "le salaire",
+     "de l’employé",
+     "a augmenté",
+     "dans",
+     "l’année",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Un bon salaire est prévu pour le travail à l’usine.",
+    [
+     "un salaire",
+     "bon",
+     "pour le travail",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "1431": [
+   [
+    "Un beau nourrisson est dans les bras de sa mère.",
+    [
+     "un nourrisson",
+     "beau",
+     "dans",
+     "les bras",
+     "de sa mère"
+    ]
+   ],
+   [
+    "Le nourrisson de la voisine pleure beaucoup la nuit.",
+    [
+     "le nourrisson",
+     "de la voisine",
+     "pleure",
+     "dans",
+     "la nuit",
+     "beaucoup"
+    ]
+   ],
+   [
+    "Un nourrisson a besoin de lait toutes les deux heures.",
+    [
+     "un nourrisson",
+     "a besoin",
+     "de",
+     "le lait",
+     "toutes",
+     "deux heures"
+    ]
+   ]
+  ],
+  "1432": [
+   [
+    "Une grande étagère pour les livres est dans la bibliothèque.",
+    [
+     "une étagère",
+     "grande",
+     "pour les livres",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "L’étagère de la cuisine est pleine de récipients.",
+    [
+     "l’étagère",
+     "de la cuisine",
+     "pleine",
+     "de récipients"
+    ]
+   ],
+   [
+    "Une petite étagère en bois est dans la boutique.",
+    [
+     "une étagère",
+     "en bois",
+     "petite",
+     "dans",
+     "la boutique"
+    ]
+   ]
+  ],
+  "1433": [
+   [
+    "Les ressources du pauvre sont maigres en hiver.",
+    [
+     "la subsistance",
+     "du pauvre",
+     "maigre",
+     "dans",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Le gagne-pain de l’ouvrier vient d’un travail pénible.",
+    [
+     "le gagne-pain",
+     "de l’ouvrier",
+     "vient de",
+     "le travail",
+     "pénible"
+    ]
+   ],
+   [
+    "Une subsistance vient d’où l’on ne l’attend pas.",
+    [
+     "une subsistance",
+     "vient",
+     "de",
+     "d’où",
+     "ne",
+     "on l’attend"
+    ]
+   ]
+  ],
+  "1434": [
+   [
+    "Une ruelle étroite passe entre les vieilles maisons.",
+    [
+     "une ruelle",
+     "étroite",
+     "entre",
+     "les maisons",
+     "anciennes"
+    ]
+   ],
+   [
+    "La ruelle du marché est pleine de monde le matin.",
+    [
+     "la ruelle",
+     "du marché",
+     "pleine",
+     "de gens",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "Une ruelle abandonnée est au bout du quartier.",
+    [
+     "une ruelle",
+     "abandonnée",
+     "dans",
+     "le bout",
+     "du quartier"
+    ]
+   ]
+  ],
+  "1435": [
+   [
+    "Le vol de la banque a eu lieu la nuit.",
+    [
+     "le vol",
+     "de la banque",
+     "a eu lieu",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Un grand vol a été découvert par le policier.",
+    [
+     "un vol",
+     "grand",
+     "l’a dévoilé",
+     "le policier"
+    ]
+   ],
+   [
+    "Le vol du sac a eu lieu dans le train.",
+    [
+     "le vol",
+     "du sac",
+     "dans",
+     "le train"
+    ]
+   ]
+  ],
+  "1436": [
+   [
+    "Une bougie allumée est sur la table.",
+    [
+     "une bougie",
+     "allumée",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "La bougie de fête est allumée le soir des célébrations.",
+    [
+     "la bougie",
+     "de la fête",
+     "est allumée",
+     "dans",
+     "le soir",
+     "des fêtes"
+    ]
+   ],
+   [
+    "Une petite bougie est sur le gâteau aujourd’hui.",
+    [
+     "une bougie",
+     "petite",
+     "sur",
+     "le gâteau",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "1437": [
+   [
+    "Le balcon de la maison donne sur le jardin.",
+    [
+     "le balcon",
+     "de la maison",
+     "donne",
+     "sur",
+     "le jardin"
+    ]
+   ],
+   [
+    "Un large balcon est au deuxième étage.",
+    [
+     "un balcon",
+     "large",
+     "dans",
+     "l’étage",
+     "deuxième"
+    ]
+   ],
+   [
+    "Le balcon de l’hôtel voit la mer de loin.",
+    [
+     "le balcon",
+     "de l’hôtel",
+     "voit",
+     "la mer",
+     "de",
+     "loin"
+    ]
+   ]
+  ],
+  "1438": [
+   [
+    "Le rayon de lecture est dans la bibliothèque publique.",
+    [
+     "la section",
+     "de la lecture",
+     "dans",
+     "la bibliothèque",
+     "publique"
+    ]
+   ],
+   [
+    "L’agence de la banque est au centre-ville.",
+    [
+     "l’agence",
+     "de la banque",
+     "dans",
+     "le centre",
+     "de la ville"
+    ]
+   ],
+   [
+    "Un nouveau service a été ouvert dans l’institution.",
+    [
+     "un service",
+     "nouveau",
+     "a été ouvert",
+     "dans",
+     "l’institution"
+    ]
+   ]
+  ],
+  "1439": [
+   [
+    "La garantie de la voiture couvre les pannes.",
+    [
+     "la garantie",
+     "de la voiture",
+     "couvre",
+     "les pannes"
+    ]
+   ],
+   [
+    "Une garantie pour les marchandises achetées au magasin.",
+    [
+     "une garantie",
+     "pour les marchandises",
+     "achetées",
+     "de",
+     "le magasin"
+    ]
+   ],
+   [
+    "La caution du voisin a aidé le pauvre à obtenir le prêt.",
+    [
+     "la caution",
+     "du voisin",
+     "a aidé",
+     "le pauvre",
+     "dans",
+     "le prêt"
+    ]
+   ]
+  ],
+  "1440": [
+   [
+    "La conscience de l’homme sincère est pure.",
+    [
+     "la conscience",
+     "de l’homme",
+     "sincère",
+     "pure"
+    ]
+   ],
+   [
+    "Une conscience éveillée empêche l’homme de mentir.",
+    [
+     "une conscience",
+     "éveillée",
+     "empêche",
+     "l’homme",
+     "de",
+     "le mensonge"
+    ]
+   ],
+   [
+    "Sa conscience est apaisée après la bonne action.",
+    [
+     "sa conscience",
+     "apaisée",
+     "après",
+     "l’action",
+     "bonne"
+    ]
+   ]
+  ],
+  "1441": [
+   [
+    "Le bout du fil est accroché à la porte.",
+    [
+     "le bout",
+     "du fil",
+     "accroché",
+     "à",
+     "la porte"
+    ]
+   ],
+   [
+    "Au bord de la ville se trouvent des champs verts.",
+    [
+     "le bord",
+     "de la ville",
+     "il y a dedans",
+     "des champs",
+     "verts"
+    ]
+   ],
+   [
+    "Une partie des prix a augmenté au marché.",
+    [
+     "une partie",
+     "de",
+     "les prix",
+     "a augmenté",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "1442": [
+   [
+    "L’affection de la mère pour ses enfants est forte.",
+    [
+     "l’affection",
+     "de la mère",
+     "envers",
+     "ses enfants",
+     "forte"
+    ]
+   ],
+   [
+    "Un beau sentiment unit les frères et sœurs dans la famille.",
+    [
+     "un sentiment",
+     "beau",
+     "entre",
+     "les frères",
+     "dans",
+     "la famille"
+    ]
+   ],
+   [
+    "Le sentiment du cœur se montre dans les moments difficiles.",
+    [
+     "le sentiment",
+     "du cœur",
+     "se montre",
+     "dans",
+     "le moment",
+     "difficile"
+    ]
+   ]
+  ],
+  "1443": [
+   [
+    "La conséquence du voyage fatigant a été bonne.",
+    [
+     "la conséquence",
+     "du voyage",
+     "fatigant",
+     "a été",
+     "bonne"
+    ]
+   ],
+   [
+    "La conséquence de la paresse dans les études est l’échec.",
+    [
+     "la conséquence",
+     "de la paresse",
+     "dans",
+     "les études",
+     "l’échec"
+    ]
+   ],
+   [
+    "Une mauvaise conséquence attend celui qui néglige le danger.",
+    [
+     "une conséquence",
+     "mauvaise",
+     "pour celui qui",
+     "néglige",
+     "le danger"
+    ]
+   ]
+  ],
+  "1444": [
+   [
+    "Une courte phrase résume l’idée.",
+    [
+     "une phrase",
+     "courte",
+     "résume",
+     "l’idée"
+    ]
+   ],
+   [
+    "La formulation du livre est claire pour le lecteur.",
+    [
+     "la formulation",
+     "du livre",
+     "claire",
+     "pour le lecteur"
+    ]
+   ],
+   [
+    "Il y a une belle expression dans le discours officiel.",
+    [
+     "une expression",
+     "belle",
+     "dans",
+     "le discours",
+     "officiel"
+    ]
+   ]
+  ],
+  "1445": [
+   [
+    "Un haut immeuble est au centre de la ville.",
+    [
+     "un immeuble",
+     "haut",
+     "dans",
+     "le centre",
+     "de la ville"
+    ]
+   ],
+   [
+    "L’immeuble d’habitation compte cent appartements.",
+    [
+     "l’immeuble",
+     "de l’habitation",
+     "dedans",
+     "cent",
+     "appartements"
+    ]
+   ],
+   [
+    "La commune démolit un vieil immeuble.",
+    [
+     "un immeuble",
+     "ancien",
+     "la démolit",
+     "la commune"
+    ]
+   ]
+  ],
+  "1446": [
+   [
+    "La bêtise du joueur dans l’observation est évidente.",
+    [
+     "la bêtise",
+     "du joueur",
+     "dans",
+     "l’observation",
+     "évidente"
+    ]
+   ],
+   [
+    "Il y a une bêtise impardonnable dans cette affaire.",
+    [
+     "une bêtise",
+     "ne",
+     "est pardonnée",
+     "dans",
+     "cette",
+     "affaire"
+    ]
+   ],
+   [
+    "La bêtise dans le calcul a causé la perte dans le commerce.",
+    [
+     "la bêtise",
+     "du calcul",
+     "a causé",
+     "la perte",
+     "dans",
+     "le commerce"
+    ]
+   ]
+  ],
+  "1447": [
+   [
+    "L’amende pour excès de vitesse est élevée dans ce pays.",
+    [
+     "l’amende",
+     "de la vitesse",
+     "élevée",
+     "dans",
+     "ce",
+     "pays"
+    ]
+   ],
+   [
+    "Une amende financière pour celui qui salit la rue.",
+    [
+     "une amende",
+     "financière",
+     "pour",
+     "celui qui",
+     "salit",
+     "la rue"
+    ]
+   ],
+   [
+    "L’amende pour retard dans le paiement du loyer.",
+    [
+     "l’amende",
+     "du retard",
+     "dans",
+     "le paiement",
+     "du loyer"
+    ]
+   ]
+  ],
+  "1448": [
+   [
+    "Un nouveau lave-linge est dans la buanderie.",
+    [
+     "un lave-linge",
+     "neuf",
+     "dans",
+     "la buanderie"
+    ]
+   ],
+   [
+    "Le lave-linge consomme peu d’électricité.",
+    [
+     "le lave-linge",
+     "des vêtements",
+     "fonctionne",
+     "avec l’électricité",
+     "peu"
+    ]
+   ],
+   [
+    "Le lave-vaisselle est dans la nouvelle cuisine.",
+    [
+     "le lave-vaisselle",
+     "de la vaisselle",
+     "dans",
+     "la cuisine",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "1449": [
+   [
+    "La succursale de l’entreprise est dans la grande ville.",
+    [
+     "la succursale",
+     "de l’entreprise",
+     "dans",
+     "la ville",
+     "grande"
+    ]
+   ],
+   [
+    "La branche de l’arbre se casse dans le vent.",
+    [
+     "la branche",
+     "de l’arbre",
+     "se casse",
+     "dans",
+     "le vent"
+    ]
+   ],
+   [
+    "La nouvelle branche de la science se développe vite.",
+    [
+     "la branche",
+     "de la science",
+     "nouvelle",
+     "se développe",
+     "rapidement"
+    ]
+   ]
+  ],
+  "1450": [
+   [
+    "La vertu de la sincérité est connue dans la société.",
+    [
+     "la vertu",
+     "de la sincérité",
+     "connue",
+     "dans",
+     "la société"
+    ]
+   ],
+   [
+    "Notre ami juste possède une vertu rare.",
+    [
+     "une vertu",
+     "rare",
+     "chez",
+     "notre ami",
+     "juste"
+    ]
+   ],
+   [
+    "La vertu du père influence les enfants.",
+    [
+     "la vertu",
+     "du père",
+     "influence",
+     "sur",
+     "les enfants"
+    ]
+   ]
+  ]
+ }
+}
