@@ -3198,5 +3198,805 @@
 {
 "word_id": 1301,
 "translation": "Un appareil mobile apporte l’électricité au village."
+},
+{
+"word_id": 1302,
+"translation": "La maison du chef du village reste fermement au même endroit."
+},
+{
+"word_id": 1303,
+"translation": "L’ingénieur garde une batterie de réserve dans la caisse."
+},
+{
+"word_id": 1304,
+"translation": "Après la pluie, l’eau était abondante dans le réservoir."
+},
+{
+"word_id": 1305,
+"translation": "Mais la pluie est rare dans cette région."
+},
+{
+"word_id": 1306,
+"translation": "C’est pourquoi les gens ont besoin d’une source d’électricité durable."
+},
+{
+"word_id": 1307,
+"translation": "La plupart du temps, le temps est ensoleillé en été."
+},
+{
+"word_id": 1308,
+"translation": "Enfin, la grande caisse est arrivée au village."
+},
+{
+"word_id": 1309,
+"translation": "L’appareil fonctionne environ dix heures par jour."
+},
+{
+"word_id": 1310,
+"translation": "Aussitôt, les lampes se sont allumées dans toutes les maisons."
+},
+{
+"word_id": 1311,
+"translation": "La nouvelle n’était pas du tout exacte."
+},
+{
+"word_id": 1312,
+"translation": "Le problème était relativement simple."
+},
+{
+"word_id": 1313,
+"translation": "C’est pourquoi le chef a décidé de tout expliquer."
+},
+{
+"word_id": 1314,
+"translation": "Quand l’employé est entré dans le bureau, il a demandé le journal."
+},
+{
+"word_id": 1315,
+"translation": "Le chef a parlé sans crainte devant les gens."
+},
+{
+"word_id": 1316,
+"translation": "Tous les présents ont exprimé ouvertement leur avis."
+},
+{
+"word_id": 1317,
+"translation": "Le chef a annulé l’ancienne décision."
+},
+{
+"word_id": 1318,
+"translation": "L’employé n’a pas caché la vérité à tous."
+},
+{
+"word_id": 1319,
+"translation": "La radio a diffusé la nouvelle dans toute la ville."
+},
+{
+"word_id": 1320,
+"translation": "Le chef a publié un nouveau livre sur le projet."
+},
+{
+"word_id": 1321,
+"translation": "Les lampes ont éclairé la place le soir."
+},
+{
+"word_id": 1322,
+"translation": "Le professeur a rendu les livres à la bibliothèque."
+},
+{
+"word_id": 1323,
+"translation": "Les élèves se sont approchés joyeusement de l’école."
+},
+{
+"word_id": 1324,
+"translation": "Le chef a confirmé que la fête aurait lieu aujourd’hui."
+},
+{
+"word_id": 1325,
+"translation": "Mais il a annulé la réunion importante."
+},
+{
+"word_id": 1326,
+"translation": "Les gens ont fondé un nouveau club près de l’école."
+},
+{
+"word_id": 1327,
+"translation": "Le garçon a offert une fleur à son professeur."
+},
+{
+"word_id": 1328,
+"translation": "La police a arrêté la voiture devant le portail."
+},
+{
+"word_id": 1329,
+"translation": "Les gens ont suivi calmement les instructions de la police."
+},
+{
+"word_id": 1330,
+"translation": "Le juge n’a accusé personne de la faute."
+},
+{
+"word_id": 1331,
+"translation": "Le jeune homme s’est donné de la peine dans son travail toute l’année."
+},
+{
+"word_id": 1332,
+"translation": "Il a inventé un petit appareil pour la cuisine."
+},
+{
+"word_id": 1333,
+"translation": "Il a raccourci le temps de travail dans la cuisine."
+},
+{
+"word_id": 1334,
+"translation": "Le sucre s’est mélangé à l’eau dans la marmite."
+},
+{
+"word_id": 1335,
+"translation": "L’ingénieur a économisé l’argent pour acheter la machine."
+},
+{
+"word_id": 1336,
+"translation": "Le succès était lié à l’application du jeune homme."
+},
+{
+"word_id": 1337,
+"translation": "Le jeune homme n’a pas fait d’erreur pendant l’expérience."
+},
+{
+"word_id": 1338,
+"translation": "Il a remplacé l’ancienne pièce par une nouvelle."
+},
+{
+"word_id": 1339,
+"translation": "Le chef a retiré le vendredi du planning de travail."
+},
+{
+"word_id": 1340,
+"translation": "Le jeune homme n’a pas renoncé quand il a échoué au début."
+},
+{
+"word_id": 1341,
+"translation": "Le voyageur s’est préparé pour le long voyage."
+},
+{
+"word_id": 1342,
+"translation": "Le pays a importé les marchandises de l’étranger."
+},
+{
+"word_id": 1343,
+"translation": "Le voyageur a emprunté l’argent à son ami."
+},
+{
+"word_id": 1344,
+"translation": "Le gardien s’est tourné vers le bruit dans la gare."
+},
+{
+"word_id": 1345,
+"translation": "Le chef a loué le bon travail du gardien."
+},
+{
+"word_id": 1346,
+"translation": "Le gardien s’est retiré calmement de la porte."
+},
+{
+"word_id": 1347,
+"translation": "La voiture a tourné vers le nord."
+},
+{
+"word_id": 1348,
+"translation": "La lumière de la lune s’est reflétée dans l’eau."
+},
+{
+"word_id": 1349,
+"translation": "Les deux routes se sont séparées derrière la montagne."
+},
+{
+"word_id": 1350,
+"translation": "Le sol a vibré au passage du train."
+},
+{
+"word_id": 1351,
+"translation": "Les amis du conducteur l’ont félicité de son succès."
+},
+{
+"word_id": 1352,
+"translation": "Le conducteur a souffert de la jambe après la course."
+},
+{
+"word_id": 1353,
+"translation": "Le médecin a suivi son état chaque jour."
+},
+{
+"word_id": 1354,
+"translation": "Le sportif a échangé des idées avec l’entraîneur."
+},
+{
+"word_id": 1355,
+"translation": "Le conducteur s’est lancé un défi pendant la compétition."
+},
+{
+"word_id": 1356,
+"translation": "Il a maîtrisé la voiture avec une grande habileté."
+},
+{
+"word_id": 1357,
+"translation": "Le conducteur n’est pas resté derrière le peloton."
+},
+{
+"word_id": 1358,
+"translation": "Après la compétition, il a goûté un repas léger."
+},
+{
+"word_id": 1359,
+"translation": "Le conducteur s’est vite remis de sa blessure."
+},
+{
+"word_id": 1360,
+"translation": "Il a géré sa nervosité avec beaucoup de patience."
+},
+{
+"word_id": 1361,
+"translation": "L’employé s’est habitué au travail matinal."
+},
+{
+"word_id": 1362,
+"translation": "Il a souhaité obtenir rapidement une promotion."
+},
+{
+"word_id": 1363,
+"translation": "Les employés se sont disputé le nouveau poste."
+},
+{
+"word_id": 1364,
+"translation": "Le nouveau chef a mené la conversation avec amabilité."
+},
+{
+"word_id": 1365,
+"translation": "L’équipe s’est préparée pour la réunion importante."
+},
+{
+"word_id": 1366,
+"translation": "Les couleurs du bureau allaient bien avec les murs."
+},
+{
+"word_id": 1367,
+"translation": "Le chef s’est rendu à la grande bibliothèque."
+},
+{
+"word_id": 1368,
+"translation": "Il a assumé la tâche de diriger l’établissement."
+},
+{
+"word_id": 1369,
+"translation": "Il a fixé l’heure de la réunion au matin."
+},
+{
+"word_id": 1370,
+"translation": "Il a rédigé un rapport sur les travaux de l’équipe."
+},
+{
+"word_id": 1371,
+"translation": "Le vendeur a réalisé son rêve d’ouvrir un magasin."
+},
+{
+"word_id": 1372,
+"translation": "Mais un homme l’a trompé et lui a pris son argent."
+},
+{
+"word_id": 1373,
+"translation": "Le vendeur s’est retourné dans la pièce, furieux."
+},
+{
+"word_id": 1374,
+"translation": "La glace a fondu dans le magasin du vendeur."
+},
+{
+"word_id": 1375,
+"translation": "Les gens ont blâmé l’homme trompeur."
+},
+{
+"word_id": 1376,
+"translation": "Le vendeur a vérifié les papiers avec soin."
+},
+{
+"word_id": 1377,
+"translation": "Le policier a consigné l’incident dans le dossier."
+},
+{
+"word_id": 1378,
+"translation": "Le voleur a pris hier l’argent du magasin."
+},
+{
+"word_id": 1379,
+"translation": "Les voisins ont encouragé le vendeur à continuer."
+},
+{
+"word_id": 1380,
+"translation": "Le vendeur a plié le document et l’a mis dans sa poche."
+},
+{
+"word_id": 1381,
+"translation": "Le chef a puni l’employé pour son retard."
+},
+{
+"word_id": 1382,
+"translation": "Il l’a ensuite renvoyé de son poste."
+},
+{
+"word_id": 1383,
+"translation": "Le chef a indemnisé l’employé pour sa perte."
+},
+{
+"word_id": 1384,
+"translation": "L’expert a clairement expliqué la cause du problème."
+},
+{
+"word_id": 1385,
+"translation": "L’ingénieur a ouvert la serrure avec la clé."
+},
+{
+"word_id": 1386,
+"translation": "L’expert a comparé les deux projets."
+},
+{
+"word_id": 1387,
+"translation": "Le chef a estimé précisément le coût de la construction."
+},
+{
+"word_id": 1388,
+"translation": "Le chef a récompensé l’équipe par un grand prix."
+},
+{
+"word_id": 1389,
+"translation": "L’employé a rattrapé ses collègues avant le soir."
+},
+{
+"word_id": 1390,
+"translation": "Les gens ont enveloppé le cadeau dans un beau papier."
+},
+{
+"word_id": 1391,
+"translation": "Le prix en argent a brillé à l’exposition d’artisanat."
+},
+{
+"word_id": 1392,
+"translation": "L’artisan a obtenu le prix pour un excellent travail."
+},
+{
+"word_id": 1393,
+"translation": "Mais il a regretté de ne pas avoir apporté les outils."
+},
+{
+"word_id": 1394,
+"translation": "Son magasin a vaincu les autres magasins lors de la compétition."
+},
+{
+"word_id": 1395,
+"translation": "L’artisan a secoué la tête avec fierté."
+},
+{
+"word_id": 1396,
+"translation": "Le chef a félicité l’artisan pour sa victoire."
+},
+{
+"word_id": 1397,
+"translation": "L’artisan a pesé entre la qualité et le prix."
+},
+{
+"word_id": 1398,
+"translation": "Le client a accepté le prix avec joie."
+},
+{
+"word_id": 1399,
+"translation": "L’artisan a économisé l’argent pour de nouveaux outils."
+},
+{
+"word_id": 1400,
+"translation": "L’outil de coupe a rendu le travail plus facile."
+},
+{
+"word_id": 1401,
+"translation": "Le salaire de l’ouvrier de l’usine est convenable."
+},
+{
+"word_id": 1402,
+"translation": "Le style du chef quand il parle est calme."
+},
+{
+"word_id": 1403,
+"translation": "Sara a ressenti une belle sensation en lisant la nouvelle."
+},
+{
+"word_id": 1404,
+"translation": "Youssef a lu dans le journal une annonce pour un nouveau poste."
+},
+{
+"word_id": 1405,
+"translation": "L’anglais est un atout pour le candidat."
+},
+{
+"word_id": 1406,
+"translation": "L’attention du jeune homme pendant l’entretien était évidente."
+},
+{
+"word_id": 1407,
+"translation": "Le jeune homme a montré un grand intérêt pour le travail."
+},
+{
+"word_id": 1408,
+"translation": "L’entretien a une grande influence sur la décision du chef."
+},
+{
+"word_id": 1409,
+"translation": "L’entreprise paie une assurance maladie à chaque employé."
+},
+{
+"word_id": 1410,
+"translation": "La formation a commencé la première semaine du mois."
+},
+{
+"word_id": 1411,
+"translation": "Cette expression est belle dans la poésie arabe."
+},
+{
+"word_id": 1412,
+"translation": "Mon petit frère est le jumeau de ma sœur."
+},
+{
+"word_id": 1413,
+"translation": "Le grand-père raconte le patrimoine culturel du village."
+},
+{
+"word_id": 1414,
+"translation": "La mère a mis le lait au réfrigérateur."
+},
+{
+"word_id": 1415,
+"translation": "La punition pour le mensonge à l’école est sévère."
+},
+{
+"word_id": 1416,
+"translation": "L’ignorance de la loi ne protège pas les gens."
+},
+{
+"word_id": 1417,
+"translation": "La fille a planté des roses dans le petit jardin de la maison."
+},
+{
+"word_id": 1418,
+"translation": "Mon père a acheté un nouvel appareil pour la cuisine."
+},
+{
+"word_id": 1419,
+"translation": "De quelle direction vient le vent ?"
+},
+{
+"word_id": 1420,
+"translation": "Nous avons étudié à l’université la civilisation de l’Égypte ancienne."
+},
+{
+"word_id": 1421,
+"translation": "Le berger a rempli le bassin d’eau froide."
+},
+{
+"word_id": 1422,
+"translation": "Chaque enfant a pris sa part du pain."
+},
+{
+"word_id": 1423,
+"translation": "Il y a une grande sagesse dans les paroles du vieillard."
+},
+{
+"word_id": 1424,
+"translation": "Le petit agneau broute l’herbe près du fleuve."
+},
+{
+"word_id": 1425,
+"translation": "Le professeur a écrit le résumé de l’histoire au tableau."
+},
+{
+"word_id": 1426,
+"translation": "Le berger a un plan pour protéger le troupeau."
+},
+{
+"word_id": 1427,
+"translation": "Le garçon est allé au champ à vélo."
+},
+{
+"word_id": 1428,
+"translation": "Le chasseur a vu un grand ours dans la forêt."
+},
+{
+"word_id": 1429,
+"translation": "L’agneau s’est échappé grâce à son intelligence."
+},
+{
+"word_id": 1430,
+"translation": "Le berger reçoit son salaire à la fin du mois."
+},
+{
+"word_id": 1431,
+"translation": "Le nourrisson a pleuré pendant la nuit et sa mère s’est levée."
+},
+{
+"word_id": 1432,
+"translation": "J’ai posé les livres sur l’étagère haute."
+},
+{
+"word_id": 1433,
+"translation": "L’homme cherche sa subsistance chaque jour par son travail."
+},
+{
+"word_id": 1434,
+"translation": "Nous avons marché dans une ruelle étroite entre les maisons."
+},
+{
+"word_id": 1435,
+"translation": "La police a entendu parler du vol dans la ruelle."
+},
+{
+"word_id": 1436,
+"translation": "La grand-mère a allumé une bougie pendant la coupure d’électricité."
+},
+{
+"word_id": 1437,
+"translation": "Le voisin était assis sur le balcon et buvait du thé."
+},
+{
+"word_id": 1438,
+"translation": "Mon frère travaille au service de comptabilité."
+},
+{
+"word_id": 1439,
+"translation": "Cette montre a deux ans de garantie."
+},
+{
+"word_id": 1440,
+"translation": "La conscience du témoin ne lui permettait pas de mentir."
+},
+{
+"word_id": 1441,
+"translation": "Le garçon se tenait au bord de la route."
+},
+{
+"word_id": 1442,
+"translation": "Le poète a écrit un poème plein de sentiment."
+},
+{
+"word_id": 1443,
+"translation": "L’homme a réfléchi à la conséquence de sa décision."
+},
+{
+"word_id": 1444,
+"translation": "J’ai entendu une nouvelle expression dans le film."
+},
+{
+"word_id": 1445,
+"translation": "Nous habitons dans un immeuble élevé au centre de la ville."
+},
+{
+"word_id": 1446,
+"translation": "Laisser la porte ouverte n’était que de la bêtise."
+},
+{
+"word_id": 1447,
+"translation": "Le conducteur a payé une amende parce qu’il roulait trop vite."
+},
+{
+"word_id": 1448,
+"translation": "La machine à laver est tombée en panne et la salle de bain s’est remplie d’eau."
+},
+{
+"word_id": 1449,
+"translation": "La banque a ouvert une nouvelle succursale dans notre quartier."
+},
+{
+"word_id": 1450,
+"translation": "L’honnêteté est une vertu que les gens aiment."
+},
+{
+"word_id": 1451,
+"translation": "L’ouvrier a nettoyé le sol avec une vieille brosse."
+},
+{
+"word_id": 1452,
+"translation": "Ce film est destiné à la catégorie des enfants."
+},
+{
+"word_id": 1453,
+"translation": "Le juge a interrogé le témoin sur la nuit."
+},
+{
+"word_id": 1454,
+"translation": "Le chat a dormi sur la chaise après midi."
+},
+{
+"word_id": 1455,
+"translation": "Le boulanger m’a donné un morceau de gâteau."
+},
+{
+"word_id": 1456,
+"translation": "Le frère s’est porté garant pour que son ami sorte de prison."
+},
+{
+"word_id": 1457,
+"translation": "L’affamé a mangé une seule bouchée et a remercié le boulanger."
+},
+{
+"word_id": 1458,
+"translation": "Un voleur s’est introduit dans la boulangerie pendant la nuit."
+},
+{
+"word_id": 1459,
+"translation": "Nous avons visité le musée national vendredi."
+},
+{
+"word_id": 1460,
+"translation": "La boulangerie ouvre chaque matin avant l’aube."
+},
+{
+"word_id": 1461,
+"translation": "Le nouvel appartement a un avantage : il est près du travail."
+},
+{
+"word_id": 1462,
+"translation": "L’ingénieur a lancé un projet de construction d’une petite maison."
+},
+{
+"word_id": 1463,
+"translation": "L’accusé a dit qu’il n’était pas dans la maison."
+},
+{
+"word_id": 1464,
+"translation": "Le bruit du moteur est très fort le matin."
+},
+{
+"word_id": 1465,
+"translation": "L’employé a besoin d’un document officiel pour le voyage."
+},
+{
+"word_id": 1466,
+"translation": "La fille a oublié le peigne dans le sac de voyage."
+},
+{
+"word_id": 1467,
+"translation": "Le garçon s’est essuyé le visage avec une serviette propre."
+},
+{
+"word_id": 1468,
+"translation": "Nous avons allumé le chauffage parce qu’il fait froid."
+},
+{
+"word_id": 1469,
+"translation": "L’humeur de mon père est bonne après les vacances."
+},
+{
+"word_id": 1470,
+"translation": "L’élève a emprunté une règle à son ami."
+},
+{
+"word_id": 1471,
+"translation": "La terre du village est la propriété privée de la famille."
+},
+{
+"word_id": 1472,
+"translation": "Le grand-père a laissé un grand héritage à ses enfants."
+},
+{
+"word_id": 1473,
+"translation": "La famille attend la naissance de l’enfant au printemps."
+},
+{
+"word_id": 1474,
+"translation": "Personne n’habite dans cette zone de la montagne."
+},
+{
+"word_id": 1475,
+"translation": "La fille a pris sa part de l’argent."
+},
+{
+"word_id": 1476,
+"translation": "Le juge a demandé une copie du contrat."
+},
+{
+"word_id": 1477,
+"translation": "Le grand-père a écrit son testament avant sa mort."
+},
+{
+"word_id": 1478,
+"translation": "Les gens ont une grande conscience de leurs droits."
+},
+{
+"word_id": 1479,
+"translation": "Le représentant de la famille s’est présenté devant le tribunal."
+},
+{
+"word_id": 1480,
+"translation": "L’avocat a gardé le document dans une armoire sûre."
+},
+{
+"word_id": 1481,
+"translation": "L’oncle a élevé un orphelin après la mort de ses parents."
+},
+{
+"word_id": 1482,
+"translation": "Il est apparu que l’accusé est innocent."
+},
+{
+"word_id": 1483,
+"translation": "La circulation dans la ruelle est lente le matin."
+},
+{
+"word_id": 1484,
+"translation": "Fais attention, le couteau est très tranchant."
+},
+{
+"word_id": 1485,
+"translation": "Nous avons bu du lait chaud le matin."
+},
+{
+"word_id": 1486,
+"translation": "L’homme portait un manteau bleu foncé."
+},
+{
+"word_id": 1487,
+"translation": "Ma mère a acheté un tapis épais pour l’hiver."
+},
+{
+"word_id": 1488,
+"translation": "Trop de sucre est nocif pour la santé."
+},
+{
+"word_id": 1489,
+"translation": "Le pain frais a meilleur goût que le vieux."
+},
+{
+"word_id": 1490,
+"translation": "Ne sois pas pressé, le temps suffit."
+},
+{
+"word_id": 1491,
+"translation": "L’examen était difficile pour les étudiants."
+},
+{
+"word_id": 1492,
+"translation": "L’âne est têtu et ne quitte pas sa place."
+},
+{
+"word_id": 1493,
+"translation": "Le père a quitté la pièce en colère."
+},
+{
+"word_id": 1494,
+"translation": "La fille a choisi une couleur claire pour le mur."
+},
+{
+"word_id": 1495,
+"translation": "Nous avons jeté la viande avariée à la poubelle."
+},
+{
+"word_id": 1496,
+"translation": "L’eau de l’étang était sale."
+},
+{
+"word_id": 1497,
+"translation": "Il faut que nous commencions le travail tôt."
+},
+{
+"word_id": 1498,
+"translation": "La soupe est salée, alors nous avons ajouté de l’eau."
+},
+{
+"word_id": 1499,
+"translation": "L’homme pessimiste ne voit que des problèmes."
+},
+{
+"word_id": 1500,
+"translation": "Je suis optimiste pour l’avenir malgré les difficultés."
+},
+{
+"word_id": 1501,
+"translation": "La forme du toit est triangulaire."
 }
 ]
