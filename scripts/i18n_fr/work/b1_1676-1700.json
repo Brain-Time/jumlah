@@ -1,0 +1,923 @@
+{
+ "words": {
+  "1676": [
+   "prêter",
+   "le prêt"
+  ],
+  "1677": [
+   "emprunter de l’argent",
+   "l’emprunt"
+  ],
+  "1678": [
+   "tenir / honorer",
+   "l’accomplissement"
+  ],
+  "1679": [
+   "s’acquitter de / tenir",
+   "l’accomplissement / l’exécution"
+  ],
+  "1680": [
+   "se précipiter",
+   "l’élan"
+  ],
+  "1681": [
+   "veiller (la nuit)",
+   "la veille"
+  ],
+  "1682": [
+   "se fermer",
+   "la fermeture"
+  ],
+  "1683": [
+   "fermer à clé",
+   "la fermeture à clé"
+  ],
+  "1684": [
+   "trouver refuge",
+   "le refuge"
+  ],
+  "1685": [
+   "doubler",
+   "le doublement"
+  ],
+  "1686": [
+   "s’affaiblir",
+   "la faiblesse"
+  ],
+  "1687": [
+   "s’éteindre",
+   "l’extinction"
+  ],
+  "1688": [
+   "éteindre",
+   "l’extinction"
+  ],
+  "1689": [
+   "allumer",
+   "l’allumage"
+  ],
+  "1690": [
+   "brûler / s’enflammer",
+   "l’incendie"
+  ],
+  "1691": [
+   "se réchauffer",
+   "le fait de se réchauffer"
+  ],
+  "1692": [
+   "chercher l’ombre",
+   "le fait de chercher l’ombre"
+  ],
+  "1693": [
+   "glisser",
+   "la glissade"
+  ],
+  "1694": [
+   "glisser",
+   "la glissade"
+  ],
+  "1695": [
+   "trébucher / tomber sur",
+   "le trébuchement"
+  ],
+  "1696": [
+   "devenir clair",
+   "la clarté"
+  ],
+  "1697": [
+   "photographier / représenter",
+   "la photographie"
+  ],
+  "1698": [
+   "être optimiste",
+   "l’optimisme"
+  ],
+  "1699": [
+   "être pessimiste",
+   "le pessimisme"
+  ],
+  "1700": [
+   "avoir la nostalgie / languir",
+   "la nostalgie"
+  ]
+ },
+ "sentences": {
+  "1676": [
+   [
+    "La banque a prêté une grosse somme au commerçant.",
+    [
+     "a prêté",
+     "la banque",
+     "au commerçant",
+     "une somme",
+     "grosse"
+    ]
+   ],
+   [
+    "L’ami a prêté à son ami un livre précieux.",
+    [
+     "a prêté",
+     "l’ami",
+     "à son ami",
+     "un livre",
+     "précieux"
+    ]
+   ],
+   [
+    "Le gouvernement a prêté de l’argent aux paysans pour les cultures.",
+    [
+     "a prêté",
+     "le gouvernement",
+     "aux paysans",
+     "de l’argent",
+     "pour la culture"
+    ]
+   ]
+  ],
+  "1677": [
+   [
+    "Le commerçant a emprunté de l’argent à la banque pour le commerce.",
+    [
+     "a emprunté",
+     "le commerçant",
+     "à",
+     "la banque",
+     "pour le commerce"
+    ]
+   ],
+   [
+    "Le jeune homme a emprunté de l’argent pour acheter la maison.",
+    [
+     "a emprunté de l’argent",
+     "le jeune homme",
+     "pour l’achat",
+     "de la maison"
+    ]
+   ],
+   [
+    "L’entreprise a emprunté de l’argent pour agrandir l’usine.",
+    [
+     "a emprunté de l’argent",
+     "l’entreprise",
+     "pour l’agrandissement",
+     "de l’usine"
+    ]
+   ]
+  ],
+  "1678": [
+   [
+    "Le directeur a tenu sa promesse envers les ouvriers.",
+    [
+     "a tenu",
+     "le directeur",
+     "sa promesse",
+     "envers les ouvriers"
+    ]
+   ],
+   [
+    "L’employé a accompli la tâche à temps.",
+    [
+     "a accompli",
+     "l’employé",
+     "la tâche",
+     "dans",
+     "le temps"
+    ]
+   ],
+   [
+    "Il a réglé la dette à son créancier à la date convenue.",
+    [
+     "a réglé",
+     "la dette",
+     "à son créancier",
+     "à",
+     "son moment",
+     "fixé"
+    ]
+   ]
+  ],
+  "1679": [
+   [
+    "La banque a versé l’échéance à la fin du mois.",
+    [
+     "a versé",
+     "la banque",
+     "l’échéance",
+     "à",
+     "la fin",
+     "du mois"
+    ]
+   ],
+   [
+    "Le soldat a tenu son serment devant le chef.",
+    [
+     "a tenu",
+     "le soldat",
+     "le serment",
+     "devant",
+     "le chef"
+    ]
+   ],
+   [
+    "L’entreprise a pleinement respecté les conditions du contrat.",
+    [
+     "a respecté",
+     "l’entreprise",
+     "les conditions",
+     "du contrat",
+     "pleinement"
+    ]
+   ]
+  ],
+  "1680": [
+   [
+    "Le soldat s’est précipité courageusement sur l’ennemi.",
+    [
+     "s’est précipité",
+     "le soldat",
+     "vers",
+     "l’ennemi",
+     "courageusement"
+    ]
+   ],
+   [
+    "L’eau a jailli du barrage avec force.",
+    [
+     "a jailli",
+     "l’eau",
+     "de",
+     "le barrage",
+     "avec force"
+    ]
+   ],
+   [
+    "Le garçon s’est précipité dans le jardin pour jouer.",
+    [
+     "s’est précipité",
+     "le garçon",
+     "pour",
+     "le jeu",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "1681": [
+   [
+    "L’ouvrier a veillé pour préparer l’examen.",
+    [
+     "a veillé",
+     "l’ouvrier",
+     "dans",
+     "la préparation",
+     "pour l’examen"
+    ]
+   ],
+   [
+    "Le médecin a veillé le malade toute la nuit.",
+    [
+     "a veillé",
+     "le médecin",
+     "sur",
+     "le malade",
+     "pendant toute",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le gardien a veillé au camp jusqu’au matin.",
+    [
+     "a veillé",
+     "le gardien",
+     "dans",
+     "le camp",
+     "jusqu’au",
+     "matin"
+    ]
+   ]
+  ],
+  "1682": [
+   [
+    "La porte s’est fermée violemment dans la nuit.",
+    [
+     "s’est fermée",
+     "la porte",
+     "avec violence",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La fenêtre s’est fermée à cause du vent.",
+    [
+     "s’est fermée",
+     "la fenêtre",
+     "à cause",
+     "du vent"
+    ]
+   ],
+   [
+    "Le sujet s’est clos sans résultat.",
+    [
+     "s’est clos",
+     "le sujet",
+     "sans",
+     "résultat"
+    ]
+   ]
+  ],
+  "1683": [
+   [
+    "Le propriétaire du magasin a fermé la porte à clé le soir.",
+    [
+     "a fermé à clé",
+     "le propriétaire",
+     "du magasin",
+     "la porte",
+     "le",
+     "soir"
+    ]
+   ],
+   [
+    "L’employé a fermé le tiroir avec une petite clé.",
+    [
+     "a fermé à clé",
+     "l’employé",
+     "le tiroir",
+     "avec une clé",
+     "petite"
+    ]
+   ],
+   [
+    "La femme a fermé à clé le coffre contenant les bijoux.",
+    [
+     "a fermé à clé",
+     "la femme",
+     "le coffre",
+     "sur",
+     "les bijoux"
+    ]
+   ]
+  ],
+  "1684": [
+   [
+    "Le voyageur a trouvé refuge à l’hôtel pour la nuit.",
+    [
+     "a trouvé refuge",
+     "le voyageur",
+     "à",
+     "l’hôtel",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "L’oiseau est rentré à son nid le soir.",
+    [
+     "est rentré",
+     "l’oiseau",
+     "à",
+     "son nid",
+     "le",
+     "soir"
+    ]
+   ],
+   [
+    "Les réfugiés ont trouvé asile dans un abri sûr.",
+    [
+     "ont trouvé refuge",
+     "les réfugiés",
+     "dans un",
+     "abri",
+     "sûr"
+    ]
+   ]
+  ],
+  "1685": [
+   [
+    "Le directeur a doublé le salaire de l’ouvrier appliqué.",
+    [
+     "a doublé",
+     "le directeur",
+     "le salaire",
+     "de l’ouvrier",
+     "appliqué"
+    ]
+   ],
+   [
+    "L’entreprise a doublé sa production cette année.",
+    [
+     "a doublé",
+     "l’entreprise",
+     "sa production",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "L’effort a doublé la peine dans la tâche.",
+    [
+     "a doublé",
+     "l’effort",
+     "la peine",
+     "dans",
+     "la tâche"
+    ]
+   ]
+  ],
+  "1686": [
+   [
+    "L’ouvrier s’est affaibli après la longue maladie.",
+    [
+     "s’est affaibli",
+     "l’ouvrier",
+     "après",
+     "la maladie",
+     "longue"
+    ]
+   ],
+   [
+    "La voix s’est affaiblie à la fin du discours.",
+    [
+     "s’est affaiblie",
+     "la voix",
+     "à",
+     "la fin",
+     "du discours"
+    ]
+   ],
+   [
+    "L’économie s’est affaiblie ces dernières années.",
+    [
+     "s’est affaiblie",
+     "l’économie",
+     "dans",
+     "les années",
+     "dernières"
+    ]
+   ]
+  ],
+  "1687": [
+   [
+    "La lampe s’est soudain éteinte dans la chambre.",
+    [
+     "s’est éteinte",
+     "la lampe",
+     "dans",
+     "la chambre",
+     "soudain"
+    ]
+   ],
+   [
+    "Le feu s’est éteint dans le foyer à cause de la pluie.",
+    [
+     "s’est éteint",
+     "le feu",
+     "dans",
+     "le foyer",
+     "par la pluie"
+    ]
+   ],
+   [
+    "L’espoir s’est éteint dans le cœur du pauvre.",
+    [
+     "s’est éteint",
+     "l’espoir",
+     "dans",
+     "le cœur",
+     "du pauvre"
+    ]
+   ]
+  ],
+  "1688": [
+   [
+    "Le garçon a éteint la lampe avant de dormir.",
+    [
+     "a éteint",
+     "le garçon",
+     "la lampe",
+     "avant",
+     "le sommeil"
+    ]
+   ],
+   [
+    "Le soldat a éteint le feu du camp.",
+    [
+     "a éteint",
+     "le soldat",
+     "le feu",
+     "dans",
+     "le camp"
+    ]
+   ],
+   [
+    "Il a éteint l’étincelle avant qu’elle n’atteigne le champ.",
+    [
+     "a éteint",
+     "l’étincelle",
+     "avant",
+     "son arrivée",
+     "au",
+     "champ"
+    ]
+   ]
+  ],
+  "1689": [
+   [
+    "Le garçon a allumé la bougie à la fête.",
+    [
+     "a allumé",
+     "le garçon",
+     "la bougie",
+     "à",
+     "la fête"
+    ]
+   ],
+   [
+    "L’ouvrier a allumé le feu dans le foyer.",
+    [
+     "a allumé",
+     "l’ouvrier",
+     "le feu",
+     "dans",
+     "le foyer"
+    ]
+   ],
+   [
+    "La nouvelle a attisé la colère chez les gens.",
+    [
+     "a attisé",
+     "la nouvelle",
+     "la colère",
+     "chez",
+     "les gens"
+    ]
+   ]
+  ],
+  "1690": [
+   [
+    "Le feu s’est soudain déclaré dans l’usine.",
+    [
+     "s’est déclaré",
+     "l’incendie",
+     "dans",
+     "l’usine",
+     "soudain"
+    ]
+   ],
+   [
+    "La colère s’est enflammée dans le cœur du jeune homme.",
+    [
+     "s’est enflammée",
+     "la colère",
+     "dans",
+     "le cœur",
+     "du jeune homme"
+    ]
+   ],
+   [
+    "L’enthousiasme s’est embrasé parmi le public dans le stade.",
+    [
+     "s’est embrasé",
+     "l’enthousiasme",
+     "dans",
+     "le public",
+     "dans",
+     "le stade"
+    ]
+   ]
+  ],
+  "1691": [
+   [
+    "Le garçon s’est réchauffé près du poêle en hiver.",
+    [
+     "s’est réchauffé",
+     "le garçon",
+     "près de",
+     "le poêle",
+     "en",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Le voyageur s’est réchauffé avec la couverture pendant la nuit.",
+    [
+     "s’est réchauffé",
+     "le voyageur",
+     "avec la couverture",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La famille s’est réchauffée autour du feu le soir.",
+    [
+     "s’est réchauffée",
+     "la famille",
+     "autour de",
+     "le feu",
+     "le",
+     "soir"
+    ]
+   ]
+  ],
+  "1692": [
+   [
+    "Le voyageur a cherché l’ombre sous l’arbre contre le soleil.",
+    [
+     "a cherché l’ombre",
+     "le voyageur",
+     "sous",
+     "l’arbre",
+     "contre",
+     "le soleil"
+    ]
+   ],
+   [
+    "Le berger s’est abrité de la pluie contre le rocher.",
+    [
+     "s’est abrité",
+     "le berger",
+     "contre le rocher",
+     "dans",
+     "la pluie"
+    ]
+   ],
+   [
+    "Le paysan s’est mis à l’ombre de l’arbre à midi.",
+    [
+     "s’est mis à l’ombre",
+     "le paysan",
+     "à l’ombre",
+     "de l’arbre",
+     "à",
+     "midi"
+    ]
+   ]
+  ],
+  "1693": [
+   [
+    "Le garçon a glissé sur la neige en hiver.",
+    [
+     "a glissé",
+     "le garçon",
+     "sur",
+     "la neige",
+     "en",
+     "l’hiver"
+    ]
+   ],
+   [
+    "L’homme a glissé sur le chemin mouillé par la pluie.",
+    [
+     "a glissé",
+     "l’homme",
+     "sur",
+     "le chemin",
+     "mouillé par la pluie"
+    ]
+   ],
+   [
+    "Sa langue a fourché en parlant devant le directeur.",
+    [
+     "a fourché",
+     "sa langue",
+     "dans",
+     "la parole",
+     "devant",
+     "le directeur"
+    ]
+   ]
+  ],
+  "1694": [
+   [
+    "La pierre a glissé de la main du garçon.",
+    [
+     "a glissé",
+     "la pierre",
+     "de",
+     "la main",
+     "du garçon"
+    ]
+   ],
+   [
+    "Le conducteur a dérapé sur la route glissante.",
+    [
+     "a dérapé",
+     "le conducteur",
+     "sur",
+     "la route",
+     "glissante"
+    ]
+   ],
+   [
+    "Les livres ont glissé de l’étagère sur le sol.",
+    [
+     "ont glissé",
+     "les livres",
+     "de",
+     "l’étagère",
+     "sur",
+     "le sol"
+    ]
+   ]
+  ],
+  "1695": [
+   [
+    "Le garçon a trébuché dans l’escalier haut.",
+    [
+     "a trébuché",
+     "le garçon",
+     "dans",
+     "l’escalier",
+     "haut"
+    ]
+   ],
+   [
+    "L’enquêteur est tombé sur une preuve importante dans l’affaire.",
+    [
+     "est tombé",
+     "l’enquêteur",
+     "sur",
+     "une preuve",
+     "importante",
+     "dans",
+     "l’affaire"
+    ]
+   ],
+   [
+    "Le piéton a trébuché sur la corde tendue.",
+    [
+     "a trébuché",
+     "le piéton",
+     "sur",
+     "la corde",
+     "tendue"
+    ]
+   ]
+  ],
+  "1696": [
+   [
+    "L’affaire est devenue claire après la longue discussion.",
+    [
+     "est devenue claire",
+     "l’affaire",
+     "après",
+     "la discussion",
+     "longue"
+    ]
+   ],
+   [
+    "La vérité est enfin apparue au tribunal.",
+    [
+     "est apparue",
+     "la vérité",
+     "dans",
+     "le tribunal",
+     "enfin"
+    ]
+   ],
+   [
+    "Il est ressorti du rapport que le travail est réussi.",
+    [
+     "est ressorti",
+     "de",
+     "le rapport",
+     "que",
+     "le travail",
+     "réussi"
+    ]
+   ]
+  ],
+  "1697": [
+   [
+    "Le photographe a photographié la montagne le matin.",
+    [
+     "a photographié",
+     "le photographe",
+     "la montagne",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "L’artiste a représenté la vie dans le tableau.",
+    [
+     "a représenté",
+     "l’artiste",
+     "la vie",
+     "dans",
+     "le tableau"
+    ]
+   ],
+   [
+    "Le médecin a visualisé le cœur avec un appareil spécial.",
+    [
+     "a visualisé",
+     "le médecin",
+     "le cœur",
+     "avec un appareil",
+     "spécial"
+    ]
+   ]
+  ],
+  "1698": [
+   [
+    "L’ouvrier était optimiste sur l’avenir du travail.",
+    [
+     "était optimiste",
+     "l’ouvrier",
+     "sur l’avenir",
+     "du travail"
+    ]
+   ],
+   [
+    "Les gens étaient optimistes pour la nouvelle année.",
+    [
+     "étaient optimistes",
+     "les gens",
+     "pour l’année",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Le pêcheur était optimiste quant à sa prise en ce nouveau jour.",
+    [
+     "était optimiste",
+     "le pêcheur",
+     "quant à la prise",
+     "en",
+     "jour",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1699": [
+   [
+    "L’employé était pessimiste quant au résultat attendu.",
+    [
+     "était pessimiste",
+     "l’employé",
+     "quant à",
+     "le résultat",
+     "attendu"
+    ]
+   ],
+   [
+    "Le commerçant était pessimiste quant au marché morose.",
+    [
+     "était pessimiste",
+     "le commerçant",
+     "quant à",
+     "le marché",
+     "morose"
+    ]
+   ],
+   [
+    "L’étudiant était pessimiste quant à l’examen difficile.",
+    [
+     "était pessimiste",
+     "l’étudiant",
+     "quant à",
+     "l’examen",
+     "difficile"
+    ]
+   ]
+  ],
+  "1700": [
+   [
+    "Le garçon avait la nostalgie de sa mère pendant le voyage.",
+    [
+     "avait la nostalgie",
+     "le garçon",
+     "de",
+     "sa mère",
+     "pendant",
+     "le voyage"
+    ]
+   ],
+   [
+    "Le voyageur avait la nostalgie de sa patrie après des années.",
+    [
+     "avait la nostalgie",
+     "le voyageur",
+     "de",
+     "sa patrie",
+     "après",
+     "les années"
+    ]
+   ],
+   [
+    "Les gens aspiraient à la paix après la guerre.",
+    [
+     "aspiraient",
+     "les gens",
+     "à",
+     "la paix",
+     "après",
+     "la guerre"
+    ]
+   ]
+  ]
+ }
+}

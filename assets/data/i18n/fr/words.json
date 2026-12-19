@@ -7330,5 +7330,130 @@
 "id": 1675,
 "translation": "tirer / lâcher",
 "masdar_translation": "le lâcher / le tir"
+},
+{
+"id": 1676,
+"translation": "prêter",
+"masdar_translation": "le prêt"
+},
+{
+"id": 1677,
+"translation": "emprunter de l’argent",
+"masdar_translation": "l’emprunt"
+},
+{
+"id": 1678,
+"translation": "tenir / honorer",
+"masdar_translation": "l’accomplissement"
+},
+{
+"id": 1679,
+"translation": "s’acquitter de / tenir",
+"masdar_translation": "l’accomplissement / l’exécution"
+},
+{
+"id": 1680,
+"translation": "se précipiter",
+"masdar_translation": "l’élan"
+},
+{
+"id": 1681,
+"translation": "veiller (la nuit)",
+"masdar_translation": "la veille"
+},
+{
+"id": 1682,
+"translation": "se fermer",
+"masdar_translation": "la fermeture"
+},
+{
+"id": 1683,
+"translation": "fermer à clé",
+"masdar_translation": "la fermeture à clé"
+},
+{
+"id": 1684,
+"translation": "trouver refuge",
+"masdar_translation": "le refuge"
+},
+{
+"id": 1685,
+"translation": "doubler",
+"masdar_translation": "le doublement"
+},
+{
+"id": 1686,
+"translation": "s’affaiblir",
+"masdar_translation": "la faiblesse"
+},
+{
+"id": 1687,
+"translation": "s’éteindre",
+"masdar_translation": "l’extinction"
+},
+{
+"id": 1688,
+"translation": "éteindre",
+"masdar_translation": "l’extinction"
+},
+{
+"id": 1689,
+"translation": "allumer",
+"masdar_translation": "l’allumage"
+},
+{
+"id": 1690,
+"translation": "brûler / s’enflammer",
+"masdar_translation": "l’incendie"
+},
+{
+"id": 1691,
+"translation": "se réchauffer",
+"masdar_translation": "le fait de se réchauffer"
+},
+{
+"id": 1692,
+"translation": "chercher l’ombre",
+"masdar_translation": "le fait de chercher l’ombre"
+},
+{
+"id": 1693,
+"translation": "glisser",
+"masdar_translation": "la glissade"
+},
+{
+"id": 1694,
+"translation": "glisser",
+"masdar_translation": "la glissade"
+},
+{
+"id": 1695,
+"translation": "trébucher / tomber sur",
+"masdar_translation": "le trébuchement"
+},
+{
+"id": 1696,
+"translation": "devenir clair",
+"masdar_translation": "la clarté"
+},
+{
+"id": 1697,
+"translation": "photographier / représenter",
+"masdar_translation": "la photographie"
+},
+{
+"id": 1698,
+"translation": "être optimiste",
+"masdar_translation": "l’optimisme"
+},
+{
+"id": 1699,
+"translation": "être pessimiste",
+"masdar_translation": "le pessimisme"
+},
+{
+"id": 1700,
+"translation": "avoir la nostalgie / languir",
+"masdar_translation": "la nostalgie"
 }
 ]

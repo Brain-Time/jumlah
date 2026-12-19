@@ -55010,5 +55010,922 @@
 "après",
 "le cours"
 ]
+},
+{
+"word_id": 1676,
+"index": 0,
+"translation": "La banque a prêté une grosse somme au commerçant.",
+"analysis": [
+"a prêté",
+"la banque",
+"au commerçant",
+"une somme",
+"grosse"
+]
+},
+{
+"word_id": 1676,
+"index": 1,
+"translation": "L’ami a prêté à son ami un livre précieux.",
+"analysis": [
+"a prêté",
+"l’ami",
+"à son ami",
+"un livre",
+"précieux"
+]
+},
+{
+"word_id": 1676,
+"index": 2,
+"translation": "Le gouvernement a prêté de l’argent aux paysans pour les cultures.",
+"analysis": [
+"a prêté",
+"le gouvernement",
+"aux paysans",
+"de l’argent",
+"pour la culture"
+]
+},
+{
+"word_id": 1677,
+"index": 0,
+"translation": "Le commerçant a emprunté de l’argent à la banque pour le commerce.",
+"analysis": [
+"a emprunté",
+"le commerçant",
+"à",
+"la banque",
+"pour le commerce"
+]
+},
+{
+"word_id": 1677,
+"index": 1,
+"translation": "Le jeune homme a emprunté de l’argent pour acheter la maison.",
+"analysis": [
+"a emprunté de l’argent",
+"le jeune homme",
+"pour l’achat",
+"de la maison"
+]
+},
+{
+"word_id": 1677,
+"index": 2,
+"translation": "L’entreprise a emprunté de l’argent pour agrandir l’usine.",
+"analysis": [
+"a emprunté de l’argent",
+"l’entreprise",
+"pour l’agrandissement",
+"de l’usine"
+]
+},
+{
+"word_id": 1678,
+"index": 0,
+"translation": "Le directeur a tenu sa promesse envers les ouvriers.",
+"analysis": [
+"a tenu",
+"le directeur",
+"sa promesse",
+"envers les ouvriers"
+]
+},
+{
+"word_id": 1678,
+"index": 1,
+"translation": "L’employé a accompli la tâche à temps.",
+"analysis": [
+"a accompli",
+"l’employé",
+"la tâche",
+"dans",
+"le temps"
+]
+},
+{
+"word_id": 1678,
+"index": 2,
+"translation": "Il a réglé la dette à son créancier à la date convenue.",
+"analysis": [
+"a réglé",
+"la dette",
+"à son créancier",
+"à",
+"son moment",
+"fixé"
+]
+},
+{
+"word_id": 1679,
+"index": 0,
+"translation": "La banque a versé l’échéance à la fin du mois.",
+"analysis": [
+"a versé",
+"la banque",
+"l’échéance",
+"à",
+"la fin",
+"du mois"
+]
+},
+{
+"word_id": 1679,
+"index": 1,
+"translation": "Le soldat a tenu son serment devant le chef.",
+"analysis": [
+"a tenu",
+"le soldat",
+"le serment",
+"devant",
+"le chef"
+]
+},
+{
+"word_id": 1679,
+"index": 2,
+"translation": "L’entreprise a pleinement respecté les conditions du contrat.",
+"analysis": [
+"a respecté",
+"l’entreprise",
+"les conditions",
+"du contrat",
+"pleinement"
+]
+},
+{
+"word_id": 1680,
+"index": 0,
+"translation": "Le soldat s’est précipité courageusement sur l’ennemi.",
+"analysis": [
+"s’est précipité",
+"le soldat",
+"vers",
+"l’ennemi",
+"courageusement"
+]
+},
+{
+"word_id": 1680,
+"index": 1,
+"translation": "L’eau a jailli du barrage avec force.",
+"analysis": [
+"a jailli",
+"l’eau",
+"de",
+"le barrage",
+"avec force"
+]
+},
+{
+"word_id": 1680,
+"index": 2,
+"translation": "Le garçon s’est précipité dans le jardin pour jouer.",
+"analysis": [
+"s’est précipité",
+"le garçon",
+"pour",
+"le jeu",
+"dans",
+"le jardin"
+]
+},
+{
+"word_id": 1681,
+"index": 0,
+"translation": "L’ouvrier a veillé pour préparer l’examen.",
+"analysis": [
+"a veillé",
+"l’ouvrier",
+"dans",
+"la préparation",
+"pour l’examen"
+]
+},
+{
+"word_id": 1681,
+"index": 1,
+"translation": "Le médecin a veillé le malade toute la nuit.",
+"analysis": [
+"a veillé",
+"le médecin",
+"sur",
+"le malade",
+"pendant toute",
+"la nuit"
+]
+},
+{
+"word_id": 1681,
+"index": 2,
+"translation": "Le gardien a veillé au camp jusqu’au matin.",
+"analysis": [
+"a veillé",
+"le gardien",
+"dans",
+"le camp",
+"jusqu’au",
+"matin"
+]
+},
+{
+"word_id": 1682,
+"index": 0,
+"translation": "La porte s’est fermée violemment dans la nuit.",
+"analysis": [
+"s’est fermée",
+"la porte",
+"avec violence",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1682,
+"index": 1,
+"translation": "La fenêtre s’est fermée à cause du vent.",
+"analysis": [
+"s’est fermée",
+"la fenêtre",
+"à cause",
+"du vent"
+]
+},
+{
+"word_id": 1682,
+"index": 2,
+"translation": "Le sujet s’est clos sans résultat.",
+"analysis": [
+"s’est clos",
+"le sujet",
+"sans",
+"résultat"
+]
+},
+{
+"word_id": 1683,
+"index": 0,
+"translation": "Le propriétaire du magasin a fermé la porte à clé le soir.",
+"analysis": [
+"a fermé à clé",
+"le propriétaire",
+"du magasin",
+"la porte",
+"le",
+"soir"
+]
+},
+{
+"word_id": 1683,
+"index": 1,
+"translation": "L’employé a fermé le tiroir avec une petite clé.",
+"analysis": [
+"a fermé à clé",
+"l’employé",
+"le tiroir",
+"avec une clé",
+"petite"
+]
+},
+{
+"word_id": 1683,
+"index": 2,
+"translation": "La femme a fermé à clé le coffre contenant les bijoux.",
+"analysis": [
+"a fermé à clé",
+"la femme",
+"le coffre",
+"sur",
+"les bijoux"
+]
+},
+{
+"word_id": 1684,
+"index": 0,
+"translation": "Le voyageur a trouvé refuge à l’hôtel pour la nuit.",
+"analysis": [
+"a trouvé refuge",
+"le voyageur",
+"à",
+"l’hôtel",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1684,
+"index": 1,
+"translation": "L’oiseau est rentré à son nid le soir.",
+"analysis": [
+"est rentré",
+"l’oiseau",
+"à",
+"son nid",
+"le",
+"soir"
+]
+},
+{
+"word_id": 1684,
+"index": 2,
+"translation": "Les réfugiés ont trouvé asile dans un abri sûr.",
+"analysis": [
+"ont trouvé refuge",
+"les réfugiés",
+"dans un",
+"abri",
+"sûr"
+]
+},
+{
+"word_id": 1685,
+"index": 0,
+"translation": "Le directeur a doublé le salaire de l’ouvrier appliqué.",
+"analysis": [
+"a doublé",
+"le directeur",
+"le salaire",
+"de l’ouvrier",
+"appliqué"
+]
+},
+{
+"word_id": 1685,
+"index": 1,
+"translation": "L’entreprise a doublé sa production cette année.",
+"analysis": [
+"a doublé",
+"l’entreprise",
+"sa production",
+"dans",
+"l’année"
+]
+},
+{
+"word_id": 1685,
+"index": 2,
+"translation": "L’effort a doublé la peine dans la tâche.",
+"analysis": [
+"a doublé",
+"l’effort",
+"la peine",
+"dans",
+"la tâche"
+]
+},
+{
+"word_id": 1686,
+"index": 0,
+"translation": "L’ouvrier s’est affaibli après la longue maladie.",
+"analysis": [
+"s’est affaibli",
+"l’ouvrier",
+"après",
+"la maladie",
+"longue"
+]
+},
+{
+"word_id": 1686,
+"index": 1,
+"translation": "La voix s’est affaiblie à la fin du discours.",
+"analysis": [
+"s’est affaiblie",
+"la voix",
+"à",
+"la fin",
+"du discours"
+]
+},
+{
+"word_id": 1686,
+"index": 2,
+"translation": "L’économie s’est affaiblie ces dernières années.",
+"analysis": [
+"s’est affaiblie",
+"l’économie",
+"dans",
+"les années",
+"dernières"
+]
+},
+{
+"word_id": 1687,
+"index": 0,
+"translation": "La lampe s’est soudain éteinte dans la chambre.",
+"analysis": [
+"s’est éteinte",
+"la lampe",
+"dans",
+"la chambre",
+"soudain"
+]
+},
+{
+"word_id": 1687,
+"index": 1,
+"translation": "Le feu s’est éteint dans le foyer à cause de la pluie.",
+"analysis": [
+"s’est éteint",
+"le feu",
+"dans",
+"le foyer",
+"par la pluie"
+]
+},
+{
+"word_id": 1687,
+"index": 2,
+"translation": "L’espoir s’est éteint dans le cœur du pauvre.",
+"analysis": [
+"s’est éteint",
+"l’espoir",
+"dans",
+"le cœur",
+"du pauvre"
+]
+},
+{
+"word_id": 1688,
+"index": 0,
+"translation": "Le garçon a éteint la lampe avant de dormir.",
+"analysis": [
+"a éteint",
+"le garçon",
+"la lampe",
+"avant",
+"le sommeil"
+]
+},
+{
+"word_id": 1688,
+"index": 1,
+"translation": "Le soldat a éteint le feu du camp.",
+"analysis": [
+"a éteint",
+"le soldat",
+"le feu",
+"dans",
+"le camp"
+]
+},
+{
+"word_id": 1688,
+"index": 2,
+"translation": "Il a éteint l’étincelle avant qu’elle n’atteigne le champ.",
+"analysis": [
+"a éteint",
+"l’étincelle",
+"avant",
+"son arrivée",
+"au",
+"champ"
+]
+},
+{
+"word_id": 1689,
+"index": 0,
+"translation": "Le garçon a allumé la bougie à la fête.",
+"analysis": [
+"a allumé",
+"le garçon",
+"la bougie",
+"à",
+"la fête"
+]
+},
+{
+"word_id": 1689,
+"index": 1,
+"translation": "L’ouvrier a allumé le feu dans le foyer.",
+"analysis": [
+"a allumé",
+"l’ouvrier",
+"le feu",
+"dans",
+"le foyer"
+]
+},
+{
+"word_id": 1689,
+"index": 2,
+"translation": "La nouvelle a attisé la colère chez les gens.",
+"analysis": [
+"a attisé",
+"la nouvelle",
+"la colère",
+"chez",
+"les gens"
+]
+},
+{
+"word_id": 1690,
+"index": 0,
+"translation": "Le feu s’est soudain déclaré dans l’usine.",
+"analysis": [
+"s’est déclaré",
+"l’incendie",
+"dans",
+"l’usine",
+"soudain"
+]
+},
+{
+"word_id": 1690,
+"index": 1,
+"translation": "La colère s’est enflammée dans le cœur du jeune homme.",
+"analysis": [
+"s’est enflammée",
+"la colère",
+"dans",
+"le cœur",
+"du jeune homme"
+]
+},
+{
+"word_id": 1690,
+"index": 2,
+"translation": "L’enthousiasme s’est embrasé parmi le public dans le stade.",
+"analysis": [
+"s’est embrasé",
+"l’enthousiasme",
+"dans",
+"le public",
+"dans",
+"le stade"
+]
+},
+{
+"word_id": 1691,
+"index": 0,
+"translation": "Le garçon s’est réchauffé près du poêle en hiver.",
+"analysis": [
+"s’est réchauffé",
+"le garçon",
+"près de",
+"le poêle",
+"en",
+"l’hiver"
+]
+},
+{
+"word_id": 1691,
+"index": 1,
+"translation": "Le voyageur s’est réchauffé avec la couverture pendant la nuit.",
+"analysis": [
+"s’est réchauffé",
+"le voyageur",
+"avec la couverture",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1691,
+"index": 2,
+"translation": "La famille s’est réchauffée autour du feu le soir.",
+"analysis": [
+"s’est réchauffée",
+"la famille",
+"autour de",
+"le feu",
+"le",
+"soir"
+]
+},
+{
+"word_id": 1692,
+"index": 0,
+"translation": "Le voyageur a cherché l’ombre sous l’arbre contre le soleil.",
+"analysis": [
+"a cherché l’ombre",
+"le voyageur",
+"sous",
+"l’arbre",
+"contre",
+"le soleil"
+]
+},
+{
+"word_id": 1692,
+"index": 1,
+"translation": "Le berger s’est abrité de la pluie contre le rocher.",
+"analysis": [
+"s’est abrité",
+"le berger",
+"contre le rocher",
+"dans",
+"la pluie"
+]
+},
+{
+"word_id": 1692,
+"index": 2,
+"translation": "Le paysan s’est mis à l’ombre de l’arbre à midi.",
+"analysis": [
+"s’est mis à l’ombre",
+"le paysan",
+"à l’ombre",
+"de l’arbre",
+"à",
+"midi"
+]
+},
+{
+"word_id": 1693,
+"index": 0,
+"translation": "Le garçon a glissé sur la neige en hiver.",
+"analysis": [
+"a glissé",
+"le garçon",
+"sur",
+"la neige",
+"en",
+"l’hiver"
+]
+},
+{
+"word_id": 1693,
+"index": 1,
+"translation": "L’homme a glissé sur le chemin mouillé par la pluie.",
+"analysis": [
+"a glissé",
+"l’homme",
+"sur",
+"le chemin",
+"mouillé par la pluie"
+]
+},
+{
+"word_id": 1693,
+"index": 2,
+"translation": "Sa langue a fourché en parlant devant le directeur.",
+"analysis": [
+"a fourché",
+"sa langue",
+"dans",
+"la parole",
+"devant",
+"le directeur"
+]
+},
+{
+"word_id": 1694,
+"index": 0,
+"translation": "La pierre a glissé de la main du garçon.",
+"analysis": [
+"a glissé",
+"la pierre",
+"de",
+"la main",
+"du garçon"
+]
+},
+{
+"word_id": 1694,
+"index": 1,
+"translation": "Le conducteur a dérapé sur la route glissante.",
+"analysis": [
+"a dérapé",
+"le conducteur",
+"sur",
+"la route",
+"glissante"
+]
+},
+{
+"word_id": 1694,
+"index": 2,
+"translation": "Les livres ont glissé de l’étagère sur le sol.",
+"analysis": [
+"ont glissé",
+"les livres",
+"de",
+"l’étagère",
+"sur",
+"le sol"
+]
+},
+{
+"word_id": 1695,
+"index": 0,
+"translation": "Le garçon a trébuché dans l’escalier haut.",
+"analysis": [
+"a trébuché",
+"le garçon",
+"dans",
+"l’escalier",
+"haut"
+]
+},
+{
+"word_id": 1695,
+"index": 1,
+"translation": "L’enquêteur est tombé sur une preuve importante dans l’affaire.",
+"analysis": [
+"est tombé",
+"l’enquêteur",
+"sur",
+"une preuve",
+"importante",
+"dans",
+"l’affaire"
+]
+},
+{
+"word_id": 1695,
+"index": 2,
+"translation": "Le piéton a trébuché sur la corde tendue.",
+"analysis": [
+"a trébuché",
+"le piéton",
+"sur",
+"la corde",
+"tendue"
+]
+},
+{
+"word_id": 1696,
+"index": 0,
+"translation": "L’affaire est devenue claire après la longue discussion.",
+"analysis": [
+"est devenue claire",
+"l’affaire",
+"après",
+"la discussion",
+"longue"
+]
+},
+{
+"word_id": 1696,
+"index": 1,
+"translation": "La vérité est enfin apparue au tribunal.",
+"analysis": [
+"est apparue",
+"la vérité",
+"dans",
+"le tribunal",
+"enfin"
+]
+},
+{
+"word_id": 1696,
+"index": 2,
+"translation": "Il est ressorti du rapport que le travail est réussi.",
+"analysis": [
+"est ressorti",
+"de",
+"le rapport",
+"que",
+"le travail",
+"réussi"
+]
+},
+{
+"word_id": 1697,
+"index": 0,
+"translation": "Le photographe a photographié la montagne le matin.",
+"analysis": [
+"a photographié",
+"le photographe",
+"la montagne",
+"le",
+"matin"
+]
+},
+{
+"word_id": 1697,
+"index": 1,
+"translation": "L’artiste a représenté la vie dans le tableau.",
+"analysis": [
+"a représenté",
+"l’artiste",
+"la vie",
+"dans",
+"le tableau"
+]
+},
+{
+"word_id": 1697,
+"index": 2,
+"translation": "Le médecin a visualisé le cœur avec un appareil spécial.",
+"analysis": [
+"a visualisé",
+"le médecin",
+"le cœur",
+"avec un appareil",
+"spécial"
+]
+},
+{
+"word_id": 1698,
+"index": 0,
+"translation": "L’ouvrier était optimiste sur l’avenir du travail.",
+"analysis": [
+"était optimiste",
+"l’ouvrier",
+"sur l’avenir",
+"du travail"
+]
+},
+{
+"word_id": 1698,
+"index": 1,
+"translation": "Les gens étaient optimistes pour la nouvelle année.",
+"analysis": [
+"étaient optimistes",
+"les gens",
+"pour l’année",
+"nouvelle"
+]
+},
+{
+"word_id": 1698,
+"index": 2,
+"translation": "Le pêcheur était optimiste quant à sa prise en ce nouveau jour.",
+"analysis": [
+"était optimiste",
+"le pêcheur",
+"quant à la prise",
+"en",
+"jour",
+"nouveau"
+]
+},
+{
+"word_id": 1699,
+"index": 0,
+"translation": "L’employé était pessimiste quant au résultat attendu.",
+"analysis": [
+"était pessimiste",
+"l’employé",
+"quant à",
+"le résultat",
+"attendu"
+]
+},
+{
+"word_id": 1699,
+"index": 1,
+"translation": "Le commerçant était pessimiste quant au marché morose.",
+"analysis": [
+"était pessimiste",
+"le commerçant",
+"quant à",
+"le marché",
+"morose"
+]
+},
+{
+"word_id": 1699,
+"index": 2,
+"translation": "L’étudiant était pessimiste quant à l’examen difficile.",
+"analysis": [
+"était pessimiste",
+"l’étudiant",
+"quant à",
+"l’examen",
+"difficile"
+]
+},
+{
+"word_id": 1700,
+"index": 0,
+"translation": "Le garçon avait la nostalgie de sa mère pendant le voyage.",
+"analysis": [
+"avait la nostalgie",
+"le garçon",
+"de",
+"sa mère",
+"pendant",
+"le voyage"
+]
+},
+{
+"word_id": 1700,
+"index": 1,
+"translation": "Le voyageur avait la nostalgie de sa patrie après des années.",
+"analysis": [
+"avait la nostalgie",
+"le voyageur",
+"de",
+"sa patrie",
+"après",
+"les années"
+]
+},
+{
+"word_id": 1700,
+"index": 2,
+"translation": "Les gens aspiraient à la paix après la guerre.",
+"analysis": [
+"aspiraient",
+"les gens",
+"à",
+"la paix",
+"après",
+"la guerre"
+]
 }
 ]
