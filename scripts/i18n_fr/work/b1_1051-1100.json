@@ -1,0 +1,1571 @@
+{
+ "words": {
+  "1051": [
+   "la méthode / la manière"
+  ],
+  "1052": [
+   "la relation"
+  ],
+  "1053": [
+   "l’amitié"
+  ],
+  "1054": [
+   "l’inimitié / l’hostilité"
+  ],
+  "1055": [
+   "le produit"
+  ],
+  "1056": [
+   "le téléphone"
+  ],
+  "1057": [
+   "le test / l’épreuve"
+  ],
+  "1058": [
+   "le conseil"
+  ],
+  "1059": [
+   "le journal"
+  ],
+  "1060": [
+   "le conseil / l’assemblée"
+  ],
+  "1061": [
+   "la réunion / la rencontre"
+  ],
+  "1062": [
+   "le citoyen"
+  ],
+  "1063": [
+   "l’invitation"
+  ],
+  "1064": [
+   "le dîner"
+  ],
+  "1065": [
+   "le petit-déjeuner"
+  ],
+  "1066": [
+   "la fête"
+  ],
+  "1067": [
+   "le mariage / les noces"
+  ],
+  "1068": [
+   "le couteau"
+  ],
+  "1069": [
+   "la fourchette"
+  ],
+  "1070": [
+   "l’assiette / le plat"
+  ],
+  "1071": [
+   "l’éventail / le ventilateur"
+  ],
+  "1072": [
+   "le repas"
+  ],
+  "1073": [
+   "la tasse"
+  ],
+  "1074": [
+   "le lait"
+  ],
+  "1075": [
+   "le jus"
+  ],
+  "1076": [
+   "la notion / le concept"
+  ],
+  "1077": [
+   "l’information / le renseignement"
+  ],
+  "1078": [
+   "l’expérience"
+  ],
+  "1079": [
+   "la règle / la base"
+  ],
+  "1080": [
+   "le principe"
+  ],
+  "1081": [
+   "la théorie"
+  ],
+  "1082": [
+   "l’expérience / l’essai"
+  ],
+  "1083": [
+   "le degré / la note / la marche"
+  ],
+  "1084": [
+   "l’étape / la phase"
+  ],
+  "1085": [
+   "l’unité"
+  ],
+  "1086": [
+   "le genre / l’espèce / le type"
+  ],
+  "1087": [
+   "la quantité / le montant"
+  ],
+  "1088": [
+   "le nombre"
+  ],
+  "1089": [
+   "la source"
+  ],
+  "1090": [
+   "la valeur"
+  ],
+  "1091": [
+   "le plafond / le toit"
+  ],
+  "1092": [
+   "l’étage"
+  ],
+  "1093": [
+   "la direction"
+  ],
+  "1094": [
+   "la hauteur / l’altitude"
+  ],
+  "1095": [
+   "l’horizon"
+  ],
+  "1096": [
+   "l’espace / le cosmos"
+  ],
+  "1097": [
+   "l’estomac"
+  ],
+  "1098": [
+   "la force"
+  ],
+  "1099": [
+   "la douleur"
+  ],
+  "1100": [
+   "le sommeil"
+  ]
+ },
+ "sentences": {
+  "1051": [
+   [
+    "La méthode est facile pour apprendre.",
+    [
+     "la méthode",
+     "facile",
+     "pour l’apprentissage"
+    ]
+   ],
+   [
+    "La méthode d’enseignement est importante.",
+    [
+     "la méthode",
+     "de l’enseignement",
+     "importante"
+    ]
+   ],
+   [
+    "Nous avons cherché une meilleure méthode.",
+    [
+     "nous avons cherché",
+     "une",
+     "méthode",
+     "meilleure"
+    ]
+   ]
+  ],
+  "1052": [
+   [
+    "La relation entre les deux est solide.",
+    [
+     "la relation",
+     "entre eux deux",
+     "solide"
+    ]
+   ],
+   [
+    "La relation d’amitié perdure.",
+    [
+     "la relation",
+     "de l’amitié",
+     "dure"
+    ]
+   ],
+   [
+    "La relation entre les voisins s’est améliorée.",
+    [
+     "s’est améliorée",
+     "la relation",
+     "entre",
+     "les voisins"
+    ]
+   ]
+  ],
+  "1053": [
+   [
+    "L’amitié est précieuse dans la vie.",
+    [
+     "l’amitié",
+     "précieuse",
+     "dans",
+     "la vie"
+    ]
+   ],
+   [
+    "L’amitié entre les élèves est solide.",
+    [
+     "l’amitié",
+     "entre",
+     "les élèves",
+     "solide"
+    ]
+   ],
+   [
+    "Nous bâtissons l’amitié sur la confiance.",
+    [
+     "nous bâtissons",
+     "l’amitié",
+     "sur",
+     "la confiance"
+    ]
+   ]
+  ],
+  "1054": [
+   [
+    "L’inimitié est nuisible pour tous.",
+    [
+     "l’inimitié",
+     "nuisible",
+     "pour tous"
+    ]
+   ],
+   [
+    "L’inimitié entre les deux familles est ancienne.",
+    [
+     "l’inimitié",
+     "entre",
+     "les deux familles",
+     "ancienne"
+    ]
+   ],
+   [
+    "L’inimitié a pris fin après la réconciliation.",
+    [
+     "a pris fin",
+     "l’inimitié",
+     "après",
+     "la réconciliation"
+    ]
+   ]
+  ],
+  "1055": [
+   [
+    "Le produit est nouveau sur le marché.",
+    [
+     "le produit",
+     "nouveau",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "L’entreprise a fabriqué un bon produit.",
+    [
+     "a produit",
+     "l’entreprise",
+     "un produit",
+     "bon"
+    ]
+   ],
+   [
+    "Le produit est vendu dans tous les magasins.",
+    [
+     "le produit",
+     "est vendu",
+     "dans",
+     "tous",
+     "les magasins"
+    ]
+   ]
+  ],
+  "1056": [
+   [
+    "Le téléphone sonne le matin.",
+    [
+     "le téléphone",
+     "sonne",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "Le téléphone est neuf et rapide.",
+    [
+     "le téléphone",
+     "neuf",
+     "et rapide"
+    ]
+   ],
+   [
+    "Le téléphone de la maison est à l’administration.",
+    [
+     "le téléphone",
+     "de la maison",
+     "dans",
+     "l’administration"
+    ]
+   ]
+  ],
+  "1057": [
+   [
+    "Le test est facile cette fois.",
+    [
+     "le test",
+     "facile",
+     "cette",
+     "fois"
+    ]
+   ],
+   [
+    "Le test de langue est long.",
+    [
+     "le test",
+     "de la langue",
+     "long"
+    ]
+   ],
+   [
+    "Nous avons réussi le test avec beaucoup d’efforts.",
+    [
+     "nous avons réussi",
+     "dans",
+     "le test",
+     "avec un effort",
+     "grand"
+    ]
+   ]
+  ],
+  "1058": [
+   [
+    "Le conseil est utile à l’étudiant.",
+    [
+     "le conseil",
+     "utile",
+     "à l’étudiant"
+    ]
+   ],
+   [
+    "Le conseil du médecin est important.",
+    [
+     "le conseil",
+     "du médecin",
+     "important"
+    ]
+   ],
+   [
+    "Nous avons suivi le conseil à temps.",
+    [
+     "nous avons suivi",
+     "le conseil",
+     "dans",
+     "le temps"
+    ]
+   ]
+  ],
+  "1059": [
+   [
+    "Le journal paraît chaque jour.",
+    [
+     "le journal",
+     "paraît",
+     "chaque",
+     "jour"
+    ]
+   ],
+   [
+    "Le nouveau journal est important.",
+    [
+     "le journal",
+     "nouveau",
+     "important"
+    ]
+   ],
+   [
+    "Nous avons lu les nouvelles dans le journal.",
+    [
+     "nous avons lu",
+     "les nouvelles",
+     "dans",
+     "le journal"
+    ]
+   ]
+  ],
+  "1060": [
+   [
+    "Le conseil se réunit dans la ville.",
+    [
+     "le conseil",
+     "se réunit",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le conseil municipal est près du marché.",
+    [
+     "le conseil",
+     "municipal",
+     "proche",
+     "de",
+     "le marché"
+    ]
+   ],
+   [
+    "Le conseil s’est réuni dans la salle.",
+    [
+     "s’est réuni",
+     "le conseil",
+     "dans",
+     "la salle"
+    ]
+   ]
+  ],
+  "1061": [
+   [
+    "La réunion a été longue aujourd’hui.",
+    [
+     "la réunion",
+     "a été",
+     "longue",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La réunion de famille est à la maison.",
+    [
+     "la réunion",
+     "de la famille",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous avons assisté à la réunion le matin.",
+    [
+     "nous avons assisté",
+     "à la réunion",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1062": [
+   [
+    "Le citoyen paie l’impôt.",
+    [
+     "le citoyen",
+     "paie",
+     "l’impôt"
+    ]
+   ],
+   [
+    "Les citoyens aiment leur pays.",
+    [
+     "les citoyens",
+     "aiment",
+     "leur pays"
+    ]
+   ],
+   [
+    "Le bon citoyen conseille les autres.",
+    [
+     "le citoyen",
+     "bon",
+     "conseille",
+     "les autres"
+    ]
+   ]
+  ],
+  "1063": [
+   [
+    "L’invitation au mariage est ancienne.",
+    [
+     "l’invitation",
+     "à",
+     "le mariage",
+     "ancienne"
+    ]
+   ],
+   [
+    "L’invitation de l’ami est arrivée hier.",
+    [
+     "l’invitation",
+     "de l’ami",
+     "est arrivée",
+     "hier"
+    ]
+   ],
+   [
+    "Nous avons accepté l’invitation sans hésiter.",
+    [
+     "nous avons accepté",
+     "l’invitation",
+     "sans",
+     "hésitation"
+    ]
+   ]
+  ],
+  "1064": [
+   [
+    "Le dîner est prêt dans la cuisine.",
+    [
+     "le dîner",
+     "prêt",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "Le dîner de la famille est à sept heures.",
+    [
+     "le dîner",
+     "de la famille",
+     "à",
+     "sept heures"
+    ]
+   ],
+   [
+    "La mère a préparé le dîner rapidement.",
+    [
+     "a préparé",
+     "la mère",
+     "le dîner",
+     "rapidement"
+    ]
+   ]
+  ],
+  "1065": [
+   [
+    "Le petit-déjeuner est tôt le matin.",
+    [
+     "le petit-déjeuner",
+     "dans",
+     "le matin",
+     "tôt"
+    ]
+   ],
+   [
+    "Le petit-déjeuner des enfants est à l’école.",
+    [
+     "le petit-déjeuner",
+     "des enfants",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "Nous avons pris le petit-déjeuner ensemble.",
+    [
+     "nous avons mangé",
+     "le petit-déjeuner",
+     "ensemble"
+    ]
+   ]
+  ],
+  "1066": [
+   [
+    "La fête est le week-end.",
+    [
+     "la fête",
+     "à",
+     "la fin",
+     "de la semaine"
+    ]
+   ],
+   [
+    "La fête d’anniversaire est belle.",
+    [
+     "la fête",
+     "de l’anniversaire",
+     "de la naissance",
+     "belle"
+    ]
+   ],
+   [
+    "La fête des amis est le soir.",
+    [
+     "la fête",
+     "des amis",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1067": [
+   [
+    "Le mariage a lieu dans un beau village.",
+    [
+     "le mariage",
+     "dans",
+     "un village",
+     "beau"
+    ]
+   ],
+   [
+    "Le mariage du frère est ancien et béni.",
+    [
+     "le mariage",
+     "du frère",
+     "ancien",
+     "et béni"
+    ]
+   ],
+   [
+    "Le mariage a eu lieu au mois d’été.",
+    [
+     "a eu lieu",
+     "le mariage",
+     "dans",
+     "le mois",
+     "de l’été"
+    ]
+   ]
+  ],
+  "1068": [
+   [
+    "Le couteau est tranchant dans la cuisine.",
+    [
+     "le couteau",
+     "tranchant",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "Le couteau à pain est grand.",
+    [
+     "le couteau",
+     "du pain",
+     "grand"
+    ]
+   ],
+   [
+    "Nous avons coupé le pain avec le couteau.",
+    [
+     "nous avons coupé",
+     "le pain",
+     "avec le couteau"
+    ]
+   ]
+  ],
+  "1069": [
+   [
+    "La fourchette a été posée sur l’assiette.",
+    [
+     "la fourchette",
+     "a été posée",
+     "sur",
+     "l’assiette"
+    ]
+   ],
+   [
+    "La fourchette de table est petite.",
+    [
+     "la fourchette",
+     "du repas",
+     "petite"
+    ]
+   ],
+   [
+    "Nous avons mangé avec la fourchette au restaurant.",
+    [
+     "nous avons mangé",
+     "avec la fourchette",
+     "dans",
+     "le restaurant"
+    ]
+   ]
+  ],
+  "1070": [
+   [
+    "L’assiette est pleine de nourriture.",
+    [
+     "l’assiette",
+     "pleine",
+     "de nourriture"
+    ]
+   ],
+   [
+    "Le plat de fruits est sur la table.",
+    [
+     "le plat",
+     "des fruits",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "Nous avons mis l’assiette dans l’évier.",
+    [
+     "nous avons mis",
+     "l’assiette",
+     "dans",
+     "l’évier"
+    ]
+   ]
+  ],
+  "1071": [
+   [
+    "Le ventilateur rafraîchit la pièce.",
+    [
+     "le ventilateur",
+     "rafraîchit",
+     "la pièce"
+    ]
+   ],
+   [
+    "Le ventilateur de plafond tourne vite.",
+    [
+     "le ventilateur",
+     "du plafond",
+     "tourne",
+     "vite"
+    ]
+   ],
+   [
+    "Nous avons allumé le ventilateur en été.",
+    [
+     "nous avons allumé",
+     "le ventilateur",
+     "dans",
+     "l’été"
+    ]
+   ]
+  ],
+  "1072": [
+   [
+    "Le repas est le déjeuner à midi.",
+    [
+     "le repas",
+     "déjeuner",
+     "à",
+     "midi"
+    ]
+   ],
+   [
+    "Le repas du soir est léger.",
+    [
+     "le repas",
+     "du soir",
+     "léger"
+    ]
+   ],
+   [
+    "Nous avons acheté un repas au marché.",
+    [
+     "nous avons acheté",
+     "un repas",
+     "à",
+     "le marché"
+    ]
+   ]
+  ],
+  "1073": [
+   [
+    "La tasse est petite et jolie.",
+    [
+     "la tasse",
+     "petite",
+     "et jolie"
+    ]
+   ],
+   [
+    "La tasse de café est chaude.",
+    [
+     "la tasse",
+     "du café",
+     "chaude"
+    ]
+   ],
+   [
+    "Nous avons posé la tasse sur la soucoupe.",
+    [
+     "nous avons posé",
+     "la tasse",
+     "sur",
+     "la soucoupe"
+    ]
+   ]
+  ],
+  "1074": [
+   [
+    "Le lait est frais le matin.",
+    [
+     "le lait",
+     "frais",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "Le lait de vache est bon pour les enfants.",
+    [
+     "le lait",
+     "de la vache",
+     "bon",
+     "pour les enfants"
+    ]
+   ],
+   [
+    "Nous avons bu le lait au petit-déjeuner.",
+    [
+     "nous avons bu",
+     "le lait",
+     "avec",
+     "le petit-déjeuner"
+    ]
+   ]
+  ],
+  "1075": [
+   [
+    "Le jus est froid dans le réfrigérateur.",
+    [
+     "le jus",
+     "froid",
+     "dans",
+     "le réfrigérateur"
+    ]
+   ],
+   [
+    "Le jus d’orange est délicieux.",
+    [
+     "le jus",
+     "d’orange",
+     "délicieux"
+    ]
+   ],
+   [
+    "Nous avons bu le jus en été.",
+    [
+     "nous avons bu",
+     "le jus",
+     "dans",
+     "l’été"
+    ]
+   ]
+  ],
+  "1076": [
+   [
+    "La notion est claire pour les élèves.",
+    [
+     "la notion",
+     "claire",
+     "chez",
+     "les élèves"
+    ]
+   ],
+   [
+    "La notion de liberté est vaste.",
+    [
+     "la notion",
+     "de la liberté",
+     "vaste"
+    ]
+   ],
+   [
+    "Nous avons expliqué la notion par des exemples.",
+    [
+     "nous avons expliqué",
+     "la notion",
+     "par des exemples"
+    ]
+   ]
+  ],
+  "1077": [
+   [
+    "L’information est exacte et importante.",
+    [
+     "l’information",
+     "exacte",
+     "et importante"
+    ]
+   ],
+   [
+    "L’information sur le voyage est arrivée tôt.",
+    [
+     "l’information",
+     "sur le voyage",
+     "est arrivée",
+     "tôt"
+    ]
+   ],
+   [
+    "Nous avons rassemblé les informations depuis Internet.",
+    [
+     "nous avons rassemblé",
+     "les informations",
+     "depuis",
+     "Internet"
+    ]
+   ]
+  ],
+  "1078": [
+   [
+    "L’expérience est importante dans le travail.",
+    [
+     "l’expérience",
+     "importante",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "L’expérience du médecin est longue.",
+    [
+     "l’expérience",
+     "du médecin",
+     "longue"
+    ]
+   ],
+   [
+    "Nous avons acquis de l’expérience par le travail quotidien.",
+    [
+     "nous avons acquis",
+     "l’expérience",
+     "par",
+     "le travail",
+     "quotidien"
+    ]
+   ]
+  ],
+  "1079": [
+   [
+    "La règle est écrite dans le livre.",
+    [
+     "la règle",
+     "écrite",
+     "dans",
+     "le livre"
+    ]
+   ],
+   [
+    "La règle de grammaire est claire.",
+    [
+     "la règle",
+     "de la grammaire",
+     "claire"
+    ]
+   ],
+   [
+    "Nous avons compris la règle grâce à un exemple.",
+    [
+     "nous avons compris",
+     "la règle",
+     "par un exemple"
+    ]
+   ]
+  ],
+  "1080": [
+   [
+    "Le principe est la base de tout travail.",
+    [
+     "le principe",
+     "la base",
+     "de tout",
+     "travail"
+    ]
+   ],
+   [
+    "Le principe du directeur est clair pour tous.",
+    [
+     "le principe",
+     "du directeur",
+     "clair",
+     "pour tous"
+    ]
+   ],
+   [
+    "Nous suivons le principe dans le travail.",
+    [
+     "nous suivons",
+     "le principe",
+     "dans",
+     "le travail"
+    ]
+   ]
+  ],
+  "1081": [
+   [
+    "La théorie est ancienne dans les sciences.",
+    [
+     "la théorie",
+     "ancienne",
+     "dans",
+     "les sciences"
+    ]
+   ],
+   [
+    "La théorie de l’apprentissage est importante.",
+    [
+     "la théorie",
+     "de l’apprentissage",
+     "importante"
+    ]
+   ],
+   [
+    "Nous avons étudié la théorie à l’université.",
+    [
+     "nous avons étudié",
+     "la théorie",
+     "dans",
+     "l’université"
+    ]
+   ]
+  ],
+  "1082": [
+   [
+    "L’expérience est réussie au laboratoire.",
+    [
+     "l’expérience",
+     "réussie",
+     "dans",
+     "le laboratoire"
+    ]
+   ],
+   [
+    "L’expérience professionnelle profite aux jeunes.",
+    [
+     "l’expérience",
+     "du travail",
+     "profite",
+     "aux jeunes"
+    ]
+   ],
+   [
+    "Nous avons tenté l’expérience avec courage.",
+    [
+     "nous nous sommes lancés",
+     "l’expérience",
+     "avec courage"
+    ]
+   ]
+  ],
+  "1083": [
+   [
+    "La note est élevée à l’examen.",
+    [
+     "la note",
+     "élevée",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "Le degré de chaleur est élevé aujourd’hui.",
+    [
+     "le degré",
+     "de la chaleur",
+     "élevé",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Nous sommes descendus d’une marche dans l’escalier.",
+    [
+     "nous sommes descendus",
+     "une marche",
+     "dans",
+     "l’escalier"
+    ]
+   ]
+  ],
+  "1084": [
+   [
+    "La première étape est importante.",
+    [
+     "l’étape",
+     "première",
+     "importante"
+    ]
+   ],
+   [
+    "La phase du projet est longue.",
+    [
+     "la phase",
+     "du projet",
+     "longue"
+    ]
+   ],
+   [
+    "L’étape s’est terminée par un succès.",
+    [
+     "s’est terminée",
+     "l’étape",
+     "par le succès"
+    ]
+   ]
+  ],
+  "1085": [
+   [
+    "L’unité est forte dans le travail.",
+    [
+     "l’unité",
+     "forte",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "Le service de médecine est au marché.",
+    [
+     "le service",
+     "de la médecine",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Nous avons participé à l’unité sincèrement.",
+    [
+     "nous avons participé",
+     "à",
+     "l’unité",
+     "avec sincérité"
+    ]
+   ]
+  ],
+  "1086": [
+   [
+    "Le nouveau type est demandé sur le marché.",
+    [
+     "le type",
+     "nouveau",
+     "demandé",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Cette sorte de fruit est délicieuse.",
+    [
+     "la sorte",
+     "des fruits",
+     "délicieuse"
+    ]
+   ],
+   [
+    "Quelle espèce d’animal est-ce ?",
+    [
+     "quelle",
+     "ceci est",
+     "l’espèce",
+     "de",
+     "les animaux"
+    ]
+   ]
+  ],
+  "1087": [
+   [
+    "La quantité est connue dans le document.",
+    [
+     "la quantité",
+     "connue",
+     "dans",
+     "le document"
+    ]
+   ],
+   [
+    "Le montant d’argent est important.",
+    [
+     "le montant",
+     "de l’argent",
+     "grand"
+    ]
+   ],
+   [
+    "Nous avons déterminé la quantité avec précision.",
+    [
+     "nous avons déterminé",
+     "la quantité",
+     "avec précision"
+    ]
+   ]
+  ],
+  "1088": [
+   [
+    "Le nombre est grand cette semaine.",
+    [
+     "le nombre",
+     "grand",
+     "dans",
+     "la semaine"
+    ]
+   ],
+   [
+    "Le nombre d’élèves augmente chaque année.",
+    [
+     "le nombre",
+     "des élèves",
+     "augmente",
+     "chaque",
+     "année"
+    ]
+   ],
+   [
+    "Il nous a informés du nombre de présents.",
+    [
+     "il nous a informés",
+     "du nombre",
+     "des présents"
+    ]
+   ]
+  ],
+  "1089": [
+   [
+    "La source est fiable dans cette nouvelle.",
+    [
+     "la source",
+     "fiable",
+     "d’elle",
+     "dans",
+     "la nouvelle"
+    ]
+   ],
+   [
+    "La source d’eau est propre.",
+    [
+     "la source",
+     "de l’eau",
+     "propre"
+    ]
+   ],
+   [
+    "Nous avons cité la source dans la recherche.",
+    [
+     "nous avons cité",
+     "la source",
+     "dans",
+     "la recherche"
+    ]
+   ]
+  ],
+  "1090": [
+   [
+    "La valeur est importante dans la vie.",
+    [
+     "la valeur",
+     "importante",
+     "dans",
+     "la vie"
+    ]
+   ],
+   [
+    "La valeur du livre est élevée.",
+    [
+     "la valeur",
+     "du livre",
+     "élevée"
+    ]
+   ],
+   [
+    "Nous avons estimé la valeur par un calcul précis.",
+    [
+     "nous avons estimé",
+     "la valeur",
+     "par un calcul",
+     "précis"
+    ]
+   ]
+  ],
+  "1091": [
+   [
+    "Le plafond est haut dans la salle.",
+    [
+     "le plafond",
+     "haut",
+     "dans",
+     "la salle"
+    ]
+   ],
+   [
+    "Le toit de la maison est solide.",
+    [
+     "le toit",
+     "de la maison",
+     "solide"
+    ]
+   ],
+   [
+    "Nous avons peint le plafond en blanc.",
+    [
+     "nous avons peint",
+     "le plafond",
+     "avec la couleur",
+     "blanche"
+    ]
+   ]
+  ],
+  "1092": [
+   [
+    "Le premier étage est réservé aux employés.",
+    [
+     "l’étage",
+     "premier",
+     "réservé",
+     "aux employés"
+    ]
+   ],
+   [
+    "L’étage d’habitation est en haut.",
+    [
+     "l’étage",
+     "de l’habitation",
+     "dans",
+     "le haut"
+    ]
+   ],
+   [
+    "Nous sommes descendus à l’étage inférieur.",
+    [
+     "nous sommes descendus",
+     "à",
+     "l’étage",
+     "inférieur"
+    ]
+   ]
+  ],
+  "1093": [
+   [
+    "La direction est vers l’est.",
+    [
+     "la direction",
+     "vers",
+     "l’est"
+    ]
+   ],
+   [
+    "La direction du vent est aujourd’hui le nord.",
+    [
+     "la direction",
+     "du vent",
+     "nord",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La direction a changé après l’exposition.",
+    [
+     "a changé",
+     "la direction",
+     "après",
+     "l’exposition"
+    ]
+   ]
+  ],
+  "1094": [
+   [
+    "L’altitude augmente dans la montagne.",
+    [
+     "l’altitude",
+     "augmente",
+     "dans",
+     "la montagne"
+    ]
+   ],
+   [
+    "La hauteur du bâtiment est grande.",
+    [
+     "la hauteur",
+     "du bâtiment",
+     "grande"
+    ]
+   ],
+   [
+    "Nous avons mesuré la hauteur en mètres.",
+    [
+     "nous avons mesuré",
+     "la hauteur",
+     "en mètres"
+    ]
+   ]
+  ],
+  "1095": [
+   [
+    "L’horizon est vaste depuis la montagne.",
+    [
+     "l’horizon",
+     "vaste",
+     "depuis",
+     "la montagne"
+    ]
+   ],
+   [
+    "L’horizon du bateau s’étend dans la mer.",
+    [
+     "l’horizon",
+     "du bateau",
+     "s’étend",
+     "dans",
+     "la mer"
+    ]
+   ],
+   [
+    "Nous avons vu l’horizon depuis la fenêtre.",
+    [
+     "nous avons vu",
+     "l’horizon",
+     "depuis",
+     "la fenêtre"
+    ]
+   ]
+  ],
+  "1096": [
+   [
+    "L’espace est vaste, sans limites.",
+    [
+     "l’espace",
+     "vaste",
+     "sans",
+     "limites"
+    ]
+   ],
+   [
+    "L’espace de la pièce est vaste.",
+    [
+     "l’espace",
+     "de la pièce",
+     "vaste"
+    ]
+   ],
+   [
+    "L’avion vole dans l’espace aérien.",
+    [
+     "vole",
+     "l’avion",
+     "dans",
+     "l’espace aérien"
+    ]
+   ]
+  ],
+  "1097": [
+   [
+    "L’estomac accepte la nourriture tranquillement.",
+    [
+     "l’estomac",
+     "accepte",
+     "la nourriture",
+     "avec calme"
+    ]
+   ],
+   [
+    "L’estomac de l’homme est solide.",
+    [
+     "l’estomac",
+     "de l’homme",
+     "solide"
+    ]
+   ],
+   [
+    "L’estomac a fait mal à l’homme pendant la nuit.",
+    [
+     "a fait mal",
+     "l’estomac",
+     "à l’homme",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1098": [
+   [
+    "La force aide dans le travail.",
+    [
+     "la force",
+     "aide",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "La force de l’armée est grande.",
+    [
+     "la force",
+     "de l’armée",
+     "grande"
+    ]
+   ],
+   [
+    "Nous avons acquis de la force grâce au sport.",
+    [
+     "nous avons acquis",
+     "la force",
+     "par",
+     "le sport"
+    ]
+   ]
+  ],
+  "1099": [
+   [
+    "La douleur est forte dans la main.",
+    [
+     "la douleur",
+     "forte",
+     "dans",
+     "la main"
+    ]
+   ],
+   [
+    "Le mal de tête empêche de dormir.",
+    [
+     "le mal",
+     "de la tête",
+     "empêche",
+     "le sommeil"
+    ]
+   ],
+   [
+    "L’homme a ressenti la douleur dans le flanc.",
+    [
+     "a ressenti",
+     "l’homme",
+     "la douleur",
+     "dans",
+     "le flanc"
+    ]
+   ]
+  ],
+  "1100": [
+   [
+    "Le sommeil est important pour la santé.",
+    [
+     "le sommeil",
+     "important",
+     "pour la santé"
+    ]
+   ],
+   [
+    "Le sommeil de l’enfant est profond la nuit.",
+    [
+     "le sommeil",
+     "de l’enfant",
+     "profond",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Nous nous sommes reposés grâce à un sommeil paisible.",
+    [
+     "nous nous sommes reposés",
+     "par le sommeil",
+     "paisible"
+    ]
+   ]
+  ]
+ }
+}

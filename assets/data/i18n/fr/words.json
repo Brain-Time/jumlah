@@ -4310,5 +4310,640 @@
 {
 "id": 1000,
 "translation": "droit / rectiligne"
+},
+{
+"id": 1001,
+"translation": "essayer",
+"masdar_translation": "la tentative / le fait d’essayer"
+},
+{
+"id": 1002,
+"translation": "présenter / proposer",
+"masdar_translation": "la présentation / l’exposition"
+},
+{
+"id": 1003,
+"translation": "décider / être résolu à",
+"masdar_translation": "la résolution / la décision"
+},
+{
+"id": 1004,
+"translation": "désirer / avoir envie de",
+"masdar_translation": "le désir"
+},
+{
+"id": 1005,
+"translation": "exploser",
+"masdar_translation": "l’explosion"
+},
+{
+"id": 1006,
+"translation": "se noyer / couler",
+"masdar_translation": "la noyade"
+},
+{
+"id": 1007,
+"translation": "accomplir / s’acquitter de",
+"masdar_translation": "l’accomplissement / l’exécution"
+},
+{
+"id": 1008,
+"translation": "préparer",
+"masdar_translation": "la préparation"
+},
+{
+"id": 1009,
+"translation": "permettre / autoriser",
+"masdar_translation": "l’autorisation"
+},
+{
+"id": 1010,
+"translation": "différer / être en désaccord",
+"masdar_translation": "la différence / le désaccord"
+},
+{
+"id": 1011,
+"translation": "dépenser (de l’argent)",
+"masdar_translation": "le fait de dépenser (de l’argent)"
+},
+{
+"id": 1012,
+"translation": "regarder / assister à",
+"masdar_translation": "le fait de regarder"
+},
+{
+"id": 1013,
+"translation": "avouer / reconnaître",
+"masdar_translation": "l’aveu"
+},
+{
+"id": 1014,
+"translation": "commencer",
+"masdar_translation": "le commencement / le début"
+},
+{
+"id": 1015,
+"translation": "annoncer",
+"masdar_translation": "l’annonce"
+},
+{
+"id": 1016,
+"translation": "proposer",
+"masdar_translation": "la proposition"
+},
+{
+"id": 1017,
+"translation": "participer",
+"masdar_translation": "la participation"
+},
+{
+"id": 1018,
+"translation": "ajouter",
+"masdar_translation": "l’ajout"
+},
+{
+"id": 1019,
+"translation": "profiter / tirer profit",
+"masdar_translation": "le profit / le fait de profiter"
+},
+{
+"id": 1020,
+"translation": "descendre",
+"masdar_translation": "la descente"
+},
+{
+"id": 1021,
+"translation": "sécher / se dessécher",
+"masdar_translation": "le séchage / la sécheresse"
+},
+{
+"id": 1022,
+"translation": "se remplir",
+"masdar_translation": "le fait de se remplir"
+},
+{
+"id": 1023,
+"translation": "mériter",
+"masdar_translation": "le fait de mériter"
+},
+{
+"id": 1024,
+"translation": "se rompre / cesser",
+"masdar_translation": "la rupture / l’interruption"
+},
+{
+"id": 1025,
+"translation": "changer / se modifier",
+"masdar_translation": "le changement"
+},
+{
+"id": 1026,
+"translation": "refuser",
+"masdar_translation": "le refus"
+},
+{
+"id": 1027,
+"translation": "se casser",
+"masdar_translation": "le fait de se casser"
+},
+{
+"id": 1028,
+"translation": "prendre soin / s’occuper de",
+"masdar_translation": "le soin / le fait de s’occuper"
+},
+{
+"id": 1029,
+"translation": "menacer",
+"masdar_translation": "la menace"
+},
+{
+"id": 1030,
+"translation": "accomplir / mener à bien",
+"masdar_translation": "l’accomplissement / la réalisation"
+},
+{
+"id": 1031,
+"translation": "compléter / achever",
+"masdar_translation": "l’achèvement / le complément"
+},
+{
+"id": 1032,
+"translation": "influencer / affecter",
+"masdar_translation": "l’influence"
+},
+{
+"id": 1033,
+"translation": "traiter / soigner",
+"masdar_translation": "le traitement"
+},
+{
+"id": 1034,
+"translation": "examiner / mettre à l’épreuve",
+"masdar_translation": "l’examen"
+},
+{
+"id": 1035,
+"translation": "clarifier / expliquer",
+"masdar_translation": "la clarification / l’explication"
+},
+{
+"id": 1036,
+"translation": "le destin / le sort"
+},
+{
+"id": 1037,
+"translation": "la richesse / la fortune"
+},
+{
+"id": 1038,
+"translation": "le poste / l’emploi"
+},
+{
+"id": 1039,
+"translation": "les frontières / les limites"
+},
+{
+"id": 1040,
+"translation": "la compétition / le concours"
+},
+{
+"id": 1041,
+"translation": "le guide / la preuve"
+},
+{
+"id": 1042,
+"translation": "l’ambassadeur"
+},
+{
+"id": 1043,
+"translation": "l’opinion / l’avis"
+},
+{
+"id": 1044,
+"translation": "la police"
+},
+{
+"id": 1045,
+"translation": "l’employé / le fonctionnaire"
+},
+{
+"id": 1046,
+"translation": "la nature"
+},
+{
+"id": 1047,
+"translation": "l’animal"
+},
+{
+"id": 1048,
+"translation": "la plante / la végétation"
+},
+{
+"id": 1049,
+"translation": "l’hôpital"
+},
+{
+"id": 1050,
+"translation": "le moyen / la voie"
+},
+{
+"id": 1051,
+"translation": "la méthode / la manière"
+},
+{
+"id": 1052,
+"translation": "la relation"
+},
+{
+"id": 1053,
+"translation": "l’amitié"
+},
+{
+"id": 1054,
+"translation": "l’inimitié / l’hostilité"
+},
+{
+"id": 1055,
+"translation": "le produit"
+},
+{
+"id": 1056,
+"translation": "le téléphone"
+},
+{
+"id": 1057,
+"translation": "le test / l’épreuve"
+},
+{
+"id": 1058,
+"translation": "le conseil"
+},
+{
+"id": 1059,
+"translation": "le journal"
+},
+{
+"id": 1060,
+"translation": "le conseil / l’assemblée"
+},
+{
+"id": 1061,
+"translation": "la réunion / la rencontre"
+},
+{
+"id": 1062,
+"translation": "le citoyen"
+},
+{
+"id": 1063,
+"translation": "l’invitation"
+},
+{
+"id": 1064,
+"translation": "le dîner"
+},
+{
+"id": 1065,
+"translation": "le petit-déjeuner"
+},
+{
+"id": 1066,
+"translation": "la fête"
+},
+{
+"id": 1067,
+"translation": "le mariage / les noces"
+},
+{
+"id": 1068,
+"translation": "le couteau"
+},
+{
+"id": 1069,
+"translation": "la fourchette"
+},
+{
+"id": 1070,
+"translation": "l’assiette / le plat"
+},
+{
+"id": 1071,
+"translation": "l’éventail / le ventilateur"
+},
+{
+"id": 1072,
+"translation": "le repas"
+},
+{
+"id": 1073,
+"translation": "la tasse"
+},
+{
+"id": 1074,
+"translation": "le lait"
+},
+{
+"id": 1075,
+"translation": "le jus"
+},
+{
+"id": 1076,
+"translation": "la notion / le concept"
+},
+{
+"id": 1077,
+"translation": "l’information / le renseignement"
+},
+{
+"id": 1078,
+"translation": "l’expérience"
+},
+{
+"id": 1079,
+"translation": "la règle / la base"
+},
+{
+"id": 1080,
+"translation": "le principe"
+},
+{
+"id": 1081,
+"translation": "la théorie"
+},
+{
+"id": 1082,
+"translation": "l’expérience / l’essai"
+},
+{
+"id": 1083,
+"translation": "le degré / la note / la marche"
+},
+{
+"id": 1084,
+"translation": "l’étape / la phase"
+},
+{
+"id": 1085,
+"translation": "l’unité"
+},
+{
+"id": 1086,
+"translation": "le genre / l’espèce / le type"
+},
+{
+"id": 1087,
+"translation": "la quantité / le montant"
+},
+{
+"id": 1088,
+"translation": "le nombre"
+},
+{
+"id": 1089,
+"translation": "la source"
+},
+{
+"id": 1090,
+"translation": "la valeur"
+},
+{
+"id": 1091,
+"translation": "le plafond / le toit"
+},
+{
+"id": 1092,
+"translation": "l’étage"
+},
+{
+"id": 1093,
+"translation": "la direction"
+},
+{
+"id": 1094,
+"translation": "la hauteur / l’altitude"
+},
+{
+"id": 1095,
+"translation": "l’horizon"
+},
+{
+"id": 1096,
+"translation": "l’espace / le cosmos"
+},
+{
+"id": 1097,
+"translation": "l’estomac"
+},
+{
+"id": 1098,
+"translation": "la force"
+},
+{
+"id": 1099,
+"translation": "la douleur"
+},
+{
+"id": 1100,
+"translation": "le sommeil"
+},
+{
+"id": 1101,
+"translation": "le ministère"
+},
+{
+"id": 1102,
+"translation": "l’affaire / la question"
+},
+{
+"id": 1103,
+"translation": "la qualité / la caractéristique"
+},
+{
+"id": 1104,
+"translation": "la salle"
+},
+{
+"id": 1105,
+"translation": "le seau"
+},
+{
+"id": 1106,
+"translation": "le balai"
+},
+{
+"id": 1107,
+"translation": "la grêle"
+},
+{
+"id": 1108,
+"translation": "l’inondation / la crue"
+},
+{
+"id": 1109,
+"translation": "le tremblement de terre"
+},
+{
+"id": 1110,
+"translation": "le commerçant / le marchand"
+},
+{
+"id": 1111,
+"translation": "le boucher"
+},
+{
+"id": 1112,
+"translation": "les voisins"
+},
+{
+"id": 1113,
+"translation": "le compagnon"
+},
+{
+"id": 1114,
+"translation": "le collègue"
+},
+{
+"id": 1115,
+"translation": "l’associé / le partenaire"
+},
+{
+"id": 1116,
+"translation": "le touriste"
+},
+{
+"id": 1117,
+"translation": "le voyageur"
+},
+{
+"id": 1118,
+"translation": "le passeport"
+},
+{
+"id": 1119,
+"translation": "le port"
+},
+{
+"id": 1120,
+"translation": "la moitié"
+},
+{
+"id": 1121,
+"translation": "le tiers"
+},
+{
+"id": 1122,
+"translation": "utile"
+},
+{
+"id": 1123,
+"translation": "nécessaire / indispensable"
+},
+{
+"id": 1124,
+"translation": "convenable / approprié"
+},
+{
+"id": 1125,
+"translation": "moderne / récent"
+},
+{
+"id": 1126,
+"translation": "divertissant / agréable"
+},
+{
+"id": 1127,
+"translation": "merveilleux"
+},
+{
+"id": 1128,
+"translation": "capable"
+},
+{
+"id": 1129,
+"translation": "faux / erroné"
+},
+{
+"id": 1130,
+"translation": "élevé / haut"
+},
+{
+"id": 1131,
+"translation": "suffisant"
+},
+{
+"id": 1132,
+"translation": "incomplet"
+},
+{
+"id": 1133,
+"translation": "en retard"
+},
+{
+"id": 1134,
+"translation": "obscur / mystérieux"
+},
+{
+"id": 1135,
+"translation": "seul / unique"
+},
+{
+"id": 1136,
+"translation": "déterminé / précis"
+},
+{
+"id": 1137,
+"translation": "général"
+},
+{
+"id": 1138,
+"translation": "extérieur / étranger"
+},
+{
+"id": 1139,
+"translation": "officiel"
+},
+{
+"id": 1140,
+"translation": "paresseux"
+},
+{
+"id": 1141,
+"translation": "précieux"
+},
+{
+"id": 1142,
+"translation": "impossible"
+},
+{
+"id": 1143,
+"translation": "définitif / final"
+},
+{
+"id": 1144,
+"translation": "dernier / autre"
+},
+{
+"id": 1145,
+"translation": "premier"
+},
+{
+"id": 1146,
+"translation": "toujours"
+},
+{
+"id": 1147,
+"translation": "parfois"
+},
+{
+"id": 1148,
+"translation": "rarement"
+},
+{
+"id": 1149,
+"translation": "derrière"
+},
+{
+"id": 1150,
+"translation": "derrière"
 }
 ]

@@ -1,0 +1,1654 @@
+{
+ "words": {
+  "1001": [
+   "essayer",
+   "la tentative / le fait d’essayer"
+  ],
+  "1002": [
+   "présenter / proposer",
+   "la présentation / l’exposition"
+  ],
+  "1003": [
+   "décider / être résolu à",
+   "la résolution / la décision"
+  ],
+  "1004": [
+   "désirer / avoir envie de",
+   "le désir"
+  ],
+  "1005": [
+   "exploser",
+   "l’explosion"
+  ],
+  "1006": [
+   "se noyer / couler",
+   "la noyade"
+  ],
+  "1007": [
+   "accomplir / s’acquitter de",
+   "l’accomplissement / l’exécution"
+  ],
+  "1008": [
+   "préparer",
+   "la préparation"
+  ],
+  "1009": [
+   "permettre / autoriser",
+   "l’autorisation"
+  ],
+  "1010": [
+   "différer / être en désaccord",
+   "la différence / le désaccord"
+  ],
+  "1011": [
+   "dépenser (de l’argent)",
+   "le fait de dépenser (de l’argent)"
+  ],
+  "1012": [
+   "regarder / assister à",
+   "le fait de regarder"
+  ],
+  "1013": [
+   "avouer / reconnaître",
+   "l’aveu"
+  ],
+  "1014": [
+   "commencer",
+   "le commencement / le début"
+  ],
+  "1015": [
+   "annoncer",
+   "l’annonce"
+  ],
+  "1016": [
+   "proposer",
+   "la proposition"
+  ],
+  "1017": [
+   "participer",
+   "la participation"
+  ],
+  "1018": [
+   "ajouter",
+   "l’ajout"
+  ],
+  "1019": [
+   "profiter / tirer profit",
+   "le profit / le fait de profiter"
+  ],
+  "1020": [
+   "descendre",
+   "la descente"
+  ],
+  "1021": [
+   "sécher / se dessécher",
+   "le séchage / la sécheresse"
+  ],
+  "1022": [
+   "se remplir",
+   "le fait de se remplir"
+  ],
+  "1023": [
+   "mériter",
+   "le fait de mériter"
+  ],
+  "1024": [
+   "se rompre / cesser",
+   "la rupture / l’interruption"
+  ],
+  "1025": [
+   "changer / se modifier",
+   "le changement"
+  ],
+  "1026": [
+   "refuser",
+   "le refus"
+  ],
+  "1027": [
+   "se casser",
+   "le fait de se casser"
+  ],
+  "1028": [
+   "prendre soin / s’occuper de",
+   "le soin / le fait de s’occuper"
+  ],
+  "1029": [
+   "menacer",
+   "la menace"
+  ],
+  "1030": [
+   "accomplir / mener à bien",
+   "l’accomplissement / la réalisation"
+  ],
+  "1031": [
+   "compléter / achever",
+   "l’achèvement / le complément"
+  ],
+  "1032": [
+   "influencer / affecter",
+   "l’influence"
+  ],
+  "1033": [
+   "traiter / soigner",
+   "le traitement"
+  ],
+  "1034": [
+   "examiner / mettre à l’épreuve",
+   "l’examen"
+  ],
+  "1035": [
+   "clarifier / expliquer",
+   "la clarification / l’explication"
+  ],
+  "1036": [
+   "le destin / le sort"
+  ],
+  "1037": [
+   "la richesse / la fortune"
+  ],
+  "1038": [
+   "le poste / l’emploi"
+  ],
+  "1039": [
+   "les frontières / les limites"
+  ],
+  "1040": [
+   "la compétition / le concours"
+  ],
+  "1041": [
+   "le guide / la preuve"
+  ],
+  "1042": [
+   "l’ambassadeur"
+  ],
+  "1043": [
+   "l’opinion / l’avis"
+  ],
+  "1044": [
+   "la police"
+  ],
+  "1045": [
+   "l’employé / le fonctionnaire"
+  ],
+  "1046": [
+   "la nature"
+  ],
+  "1047": [
+   "l’animal"
+  ],
+  "1048": [
+   "la plante / la végétation"
+  ],
+  "1049": [
+   "l’hôpital"
+  ],
+  "1050": [
+   "le moyen / la voie"
+  ]
+ },
+ "sentences": {
+  "1001": [
+   [
+    "L’homme a essayé d’ouvrir la porte.",
+    [
+     "a essayé",
+     "l’homme",
+     "de",
+     "ouvrir",
+     "la porte"
+    ]
+   ],
+   [
+    "L’étudiant a essayé de comprendre la leçon.",
+    [
+     "a essayé",
+     "l’étudiant",
+     "de comprendre",
+     "la leçon"
+    ]
+   ],
+   [
+    "Nous avons essayé de sortir de la maison.",
+    [
+     "nous avons essayé",
+     "de sortir",
+     "de",
+     "la maison"
+    ]
+   ]
+  ],
+  "1002": [
+   [
+    "Le vendeur a présenté les marchandises au marché.",
+    [
+     "a présenté",
+     "le vendeur",
+     "les marchandises",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Le directeur a présenté un nouveau plan.",
+    [
+     "a présenté",
+     "le directeur",
+     "un plan",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le professeur nous a montré un exercice.",
+    [
+     "a montré",
+     "à nous",
+     "le professeur",
+     "un exercice"
+    ]
+   ]
+  ],
+  "1003": [
+   [
+    "L’homme a décidé de voyager demain.",
+    [
+     "a décidé",
+     "l’homme",
+     "de",
+     "voyager",
+     "demain"
+    ]
+   ],
+   [
+    "La femme a décidé de changer de travail.",
+    [
+     "a décidé",
+     "la femme",
+     "de",
+     "changer",
+     "son travail"
+    ]
+   ],
+   [
+    "Nous avons décidé de rendre visite au grand-père.",
+    [
+     "nous avons décidé",
+     "de",
+     "rendre visite",
+     "au grand-père"
+    ]
+   ]
+  ],
+  "1004": [
+   [
+    "L’étudiant a souhaité apprendre l’arabe.",
+    [
+     "a souhaité",
+     "l’étudiant",
+     "de",
+     "apprendre",
+     "l’arabe"
+    ]
+   ],
+   [
+    "La femme a eu envie d’acheter la maison.",
+    [
+     "a eu envie",
+     "la femme",
+     "de",
+     "acheter",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous avons eu envie de voir le film.",
+    [
+     "nous avons eu envie",
+     "de",
+     "voir",
+     "le film"
+    ]
+   ]
+  ],
+  "1005": [
+   [
+    "La bombe a explosé dans la ville.",
+    [
+     "a explosé",
+     "la bombe",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le pneu a éclaté sur la route.",
+    [
+     "a éclaté",
+     "le pneu",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "L’usine a explosé à cause de l’incendie.",
+    [
+     "a explosé",
+     "l’usine",
+     "à cause de",
+     "l’incendie"
+    ]
+   ]
+  ],
+  "1006": [
+   [
+    "L’homme s’est noyé dans le fleuve.",
+    [
+     "s’est noyé",
+     "l’homme",
+     "dans",
+     "le fleuve"
+    ]
+   ],
+   [
+    "Le bateau a coulé près de la côte.",
+    [
+     "a coulé",
+     "le bateau",
+     "près",
+     "de",
+     "la côte"
+    ]
+   ],
+   [
+    "L’enfant s’est noyé dans l’eau profonde.",
+    [
+     "s’est noyé",
+     "l’enfant",
+     "dans",
+     "l’eau",
+     "profonde"
+    ]
+   ]
+  ],
+  "1007": [
+   [
+    "L’étudiant a accompli la tâche avec habileté.",
+    [
+     "a accompli",
+     "l’étudiant",
+     "la tâche",
+     "avec habileté"
+    ]
+   ],
+   [
+    "L’homme a rempli entièrement sa charge de confiance.",
+    [
+     "a rempli",
+     "l’homme",
+     "la charge de confiance",
+     "entièrement"
+    ]
+   ],
+   [
+    "Le soldat a accompli son devoir pendant la guerre.",
+    [
+     "a accompli",
+     "le soldat",
+     "son devoir",
+     "pendant",
+     "la guerre"
+    ]
+   ]
+  ],
+  "1008": [
+   [
+    "La mère a préparé le dîner pour la famille.",
+    [
+     "a préparé",
+     "la mère",
+     "le dîner",
+     "pour la famille"
+    ]
+   ],
+   [
+    "L’étudiant s’est préparé à l’examen.",
+    [
+     "a préparé",
+     "l’étudiant",
+     "lui-même",
+     "à l’examen"
+    ]
+   ],
+   [
+    "L’homme a préparé un plan pour l’avenir.",
+    [
+     "a préparé",
+     "l’homme",
+     "un plan",
+     "pour l’avenir"
+    ]
+   ]
+  ],
+  "1009": [
+   [
+    "Le père a permis à son fils de sortir.",
+    [
+     "a permis",
+     "le père",
+     "à son fils",
+     "de sortir"
+    ]
+   ],
+   [
+    "La directrice a accordé le congé.",
+    [
+     "a accordé",
+     "la directrice",
+     "le congé"
+    ]
+   ],
+   [
+    "Nous avons permis à l’invité d’entrer.",
+    [
+     "nous avons permis",
+     "à l’invité",
+     "d’entrer"
+    ]
+   ]
+  ],
+  "1010": [
+   [
+    "Les deux hommes étaient en désaccord sur l’avis.",
+    [
+     "étaient en désaccord",
+     "les deux hommes",
+     "sur",
+     "l’avis"
+    ]
+   ],
+   [
+    "Les prix diffèrent d’un marché à l’autre.",
+    [
+     "ont différé",
+     "les prix",
+     "de",
+     "un marché",
+     "à",
+     "un autre"
+    ]
+   ],
+   [
+    "Les deux garçons se sont disputés en jouant.",
+    [
+     "se sont disputés",
+     "les deux garçons",
+     "pendant",
+     "le jeu"
+    ]
+   ]
+  ],
+  "1011": [
+   [
+    "L’homme a dépensé l’argent au marché.",
+    [
+     "a dépensé",
+     "l’homme",
+     "l’argent",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "La femme a passé son temps à lire.",
+    [
+     "a passé",
+     "la femme",
+     "son temps",
+     "à",
+     "la lecture"
+    ]
+   ],
+   [
+    "Nous avons dépensé beaucoup d’argent pendant le voyage.",
+    [
+     "nous avons dépensé",
+     "de l’argent",
+     "beaucoup",
+     "pendant",
+     "le voyage"
+    ]
+   ]
+  ],
+  "1012": [
+   [
+    "Le garçon a vu le film au cinéma.",
+    [
+     "a vu",
+     "le garçon",
+     "le film",
+     "dans",
+     "le cinéma"
+    ]
+   ],
+   [
+    "Nous avons regardé le match le soir.",
+    [
+     "nous avons regardé",
+     "le match",
+     "dans",
+     "le soir"
+    ]
+   ],
+   [
+    "Le public a vu la belle scène.",
+    [
+     "a vu",
+     "le public",
+     "la scène",
+     "belle"
+    ]
+   ]
+  ],
+  "1013": [
+   [
+    "L’homme a reconnu son erreur.",
+    [
+     "a reconnu",
+     "l’homme",
+     "son erreur"
+    ]
+   ],
+   [
+    "Le voleur a avoué le vol.",
+    [
+     "a avoué",
+     "le voleur",
+     "le vol"
+    ]
+   ],
+   [
+    "Nous avons reconnu la vérité devant tout le monde.",
+    [
+     "nous avons reconnu",
+     "la vérité",
+     "devant",
+     "tout le monde"
+    ]
+   ]
+  ],
+  "1014": [
+   [
+    "Le cours a commencé à huit heures.",
+    [
+     "a commencé",
+     "le cours",
+     "à",
+     "l’heure",
+     "huit"
+    ]
+   ],
+   [
+    "L’ouvrier a commencé le nouveau travail.",
+    [
+     "a commencé",
+     "l’ouvrier",
+     "le travail",
+     "nouveau"
+    ]
+   ],
+   [
+    "Nous avons commencé la leçon le matin.",
+    [
+     "nous avons commencé",
+     "la leçon",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1015": [
+   [
+    "Le gouvernement a annoncé une nouvelle décision.",
+    [
+     "a annoncé",
+     "le gouvernement",
+     "une décision",
+     "nouvelle"
+    ]
+   ],
+   [
+    "L’entraîneur a annoncé le nom du vainqueur.",
+    [
+     "a annoncé",
+     "l’entraîneur",
+     "le nom",
+     "du vainqueur"
+    ]
+   ],
+   [
+    "Le président a annoncé le début de la réunion.",
+    [
+     "a annoncé",
+     "le président",
+     "le début",
+     "de la réunion"
+    ]
+   ]
+  ],
+  "1016": [
+   [
+    "L’étudiant a proposé une nouvelle idée.",
+    [
+     "a proposé",
+     "l’étudiant",
+     "une idée",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Le directeur a proposé de modifier l’emploi du temps.",
+    [
+     "a proposé",
+     "le directeur",
+     "la modification",
+     "de l’emploi du temps"
+    ]
+   ],
+   [
+    "Nous avons proposé le voyage vers les montagnes.",
+    [
+     "nous avons proposé",
+     "le voyage",
+     "vers",
+     "la montagne"
+    ]
+   ]
+  ],
+  "1017": [
+   [
+    "L’ouvrier a participé à la réunion.",
+    [
+     "a participé",
+     "l’ouvrier",
+     "à",
+     "la réunion"
+    ]
+   ],
+   [
+    "La fille a participé aux jeux.",
+    [
+     "a participé",
+     "la fille",
+     "à",
+     "les jeux"
+    ]
+   ],
+   [
+    "Nous avons participé au grand concours.",
+    [
+     "nous avons participé",
+     "à",
+     "le concours",
+     "grand"
+    ]
+   ]
+  ],
+  "1018": [
+   [
+    "Le cuisinier a ajouté du sel au plat.",
+    [
+     "a ajouté",
+     "le cuisinier",
+     "du sel",
+     "à",
+     "le plat"
+    ]
+   ],
+   [
+    "La femme a ajouté une idée à la conversation.",
+    [
+     "a ajouté",
+     "la femme",
+     "une idée",
+     "à",
+     "la conversation"
+    ]
+   ],
+   [
+    "Nous avons ajouté un nouveau nom à la liste.",
+    [
+     "nous avons ajouté",
+     "un nom",
+     "nouveau",
+     "à",
+     "la liste"
+    ]
+   ]
+  ],
+  "1019": [
+   [
+    "L’étudiant a tiré profit de la leçon.",
+    [
+     "a tiré profit",
+     "l’étudiant",
+     "de",
+     "la leçon"
+    ]
+   ],
+   [
+    "L’entreprise a profité du projet.",
+    [
+     "a profité",
+     "l’entreprise",
+     "de",
+     "le projet"
+    ]
+   ],
+   [
+    "Beaucoup ont tiré profit du conseil.",
+    [
+     "ont tiré profit",
+     "beaucoup",
+     "de",
+     "le conseil"
+    ]
+   ]
+  ],
+  "1020": [
+   [
+    "L’oiseau est descendu vers la terre.",
+    [
+     "est descendu",
+     "l’oiseau",
+     "vers",
+     "la terre"
+    ]
+   ],
+   [
+    "L’homme est descendu de la montagne.",
+    [
+     "est descendu",
+     "l’homme",
+     "de",
+     "la montagne"
+    ]
+   ],
+   [
+    "L’avion a atterri le soir.",
+    [
+     "a atterri",
+     "l’avion",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1021": [
+   [
+    "La terre s’est desséchée après la sécheresse.",
+    [
+     "s’est desséchée",
+     "la terre",
+     "après",
+     "la sécheresse"
+    ]
+   ],
+   [
+    "Le vêtement a séché au soleil.",
+    [
+     "a séché",
+     "le vêtement",
+     "dans",
+     "le soleil"
+    ]
+   ],
+   [
+    "Les arbres se sont desséchés en automne.",
+    [
+     "se sont desséchés",
+     "les arbres",
+     "dans",
+     "l’automne"
+    ]
+   ]
+  ],
+  "1022": [
+   [
+    "Le verre s’est rempli d’eau.",
+    [
+     "s’est rempli",
+     "le verre",
+     "d’eau"
+    ]
+   ],
+   [
+    "Le marché s’est rempli de monde.",
+    [
+     "s’est rempli",
+     "le marché",
+     "de gens"
+    ]
+   ],
+   [
+    "La maison s’est remplie de lumière.",
+    [
+     "s’est remplie",
+     "la maison",
+     "de lumière"
+    ]
+   ]
+  ],
+  "1023": [
+   [
+    "L’étudiant a mérité le prix.",
+    [
+     "a mérité",
+     "l’étudiant",
+     "le prix"
+    ]
+   ],
+   [
+    "L’homme méritait le respect.",
+    [
+     "a mérité",
+     "l’homme",
+     "le respect"
+    ]
+   ],
+   [
+    "La femme a mérité des éloges pour son travail.",
+    [
+     "a mérité",
+     "la femme",
+     "les éloges",
+     "pour son travail"
+    ]
+   ]
+  ],
+  "1024": [
+   [
+    "La corde s’est rompue au milieu.",
+    [
+     "s’est rompue",
+     "la corde",
+     "dans",
+     "le milieu"
+    ]
+   ],
+   [
+    "L’électricité a été coupée dans le village.",
+    [
+     "a été coupée",
+     "l’électricité",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "La corde s’est rompue en pleine nuit.",
+    [
+     "s’est rompue",
+     "la corde",
+     "au milieu de",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1025": [
+   [
+    "Le temps a changé le soir.",
+    [
+     "a changé",
+     "le temps",
+     "dans",
+     "le soir"
+    ]
+   ],
+   [
+    "La vie dans le village a changé.",
+    [
+     "a changé",
+     "la vie",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "L’avis de l’homme a changé après le dialogue.",
+    [
+     "a changé",
+     "l’avis",
+     "de l’homme",
+     "après",
+     "le dialogue"
+    ]
+   ]
+  ],
+  "1026": [
+   [
+    "L’homme a refusé la proposition.",
+    [
+     "a refusé",
+     "l’homme",
+     "la proposition"
+    ]
+   ],
+   [
+    "La femme a refusé le traitement injuste.",
+    [
+     "a refusé",
+     "la femme",
+     "le traitement",
+     "injuste"
+    ]
+   ],
+   [
+    "Nous avons rejeté la décision à l’unanimité.",
+    [
+     "nous avons rejeté",
+     "la décision",
+     "à l’unanimité"
+    ]
+   ]
+  ],
+  "1027": [
+   [
+    "Le verre s’est cassé sur le sol.",
+    [
+     "s’est cassé",
+     "le verre",
+     "sur",
+     "le sol"
+    ]
+   ],
+   [
+    "La jambe de l’enfant s’est cassée.",
+    [
+     "s’est cassée",
+     "la jambe",
+     "de l’enfant"
+    ]
+   ],
+   [
+    "Le stylo s’est cassé dans le sac.",
+    [
+     "s’est cassé",
+     "le stylo",
+     "dans",
+     "le sac"
+    ]
+   ]
+  ],
+  "1028": [
+   [
+    "Le médecin s’est occupé du malade.",
+    [
+     "s’est occupé",
+     "le médecin",
+     "du malade"
+    ]
+   ],
+   [
+    "La mère s’est occupée de l’éducation de ses enfants.",
+    [
+     "s’est occupée",
+     "la mère",
+     "de l’éducation",
+     "de ses enfants"
+    ]
+   ],
+   [
+    "L’homme s’est consacré au travail minutieux.",
+    [
+     "s’est consacré",
+     "l’homme",
+     "au travail",
+     "minutieux"
+    ]
+   ]
+  ],
+  "1029": [
+   [
+    "L’homme a menacé le voleur de la police.",
+    [
+     "a menacé",
+     "l’homme",
+     "le voleur",
+     "de la police"
+    ]
+   ],
+   [
+    "La tempête a menacé le village.",
+    [
+     "a menacé",
+     "la tempête",
+     "le village"
+    ]
+   ],
+   [
+    "Le directeur a menacé l’ouvrier de licenciement.",
+    [
+     "a menacé",
+     "le directeur",
+     "l’ouvrier",
+     "de licenciement"
+    ]
+   ]
+  ],
+  "1030": [
+   [
+    "L’ouvrier a terminé le travail à temps.",
+    [
+     "a terminé",
+     "l’ouvrier",
+     "le travail",
+     "dans",
+     "le temps"
+    ]
+   ],
+   [
+    "L’entreprise a mené à bien le grand projet.",
+    [
+     "a mené à bien",
+     "l’entreprise",
+     "le projet",
+     "grand"
+    ]
+   ],
+   [
+    "Nous avons accompli le travail rapidement.",
+    [
+     "nous avons accompli",
+     "le travail",
+     "rapidement"
+    ]
+   ]
+  ],
+  "1031": [
+   [
+    "L’étudiant a achevé ses études à l’étranger.",
+    [
+     "a achevé",
+     "l’étudiant",
+     "ses études",
+     "dans",
+     "l’étranger"
+    ]
+   ],
+   [
+    "La femme a terminé l’achat des provisions.",
+    [
+     "a terminé",
+     "la femme",
+     "l’achat",
+     "des provisions"
+    ]
+   ],
+   [
+    "L’équipe a complété l’effectif requis.",
+    [
+     "a complété",
+     "l’équipe",
+     "le nombre",
+     "requis"
+    ]
+   ]
+  ],
+  "1032": [
+   [
+    "Le temps a influencé la santé.",
+    [
+     "a influencé",
+     "le temps",
+     "sur",
+     "la santé"
+    ]
+   ],
+   [
+    "La parole a touché tout le monde.",
+    [
+     "a touché",
+     "la parole",
+     "sur",
+     "tout le monde"
+    ]
+   ],
+   [
+    "La décision a influencé l’avenir du pays.",
+    [
+     "a influencé",
+     "la décision",
+     "sur",
+     "l’avenir",
+     "du pays"
+    ]
+   ]
+  ],
+  "1033": [
+   [
+    "Le médecin a soigné le malade avec habileté.",
+    [
+     "a soigné",
+     "le médecin",
+     "le malade",
+     "avec habileté"
+    ]
+   ],
+   [
+    "L’institution a traité le problème calmement.",
+    [
+     "a traité",
+     "l’institution",
+     "le problème",
+     "avec calme"
+    ]
+   ],
+   [
+    "Nous avons traité le sujet pendant la réunion.",
+    [
+     "nous avons traité",
+     "le sujet",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1034": [
+   [
+    "Le professeur a examiné les élèves en arabe.",
+    [
+     "a examiné",
+     "le professeur",
+     "les élèves",
+     "en",
+     "l’arabe"
+    ]
+   ],
+   [
+    "L’entreprise a mis à l’épreuve le nouvel employé.",
+    [
+     "a mis à l’épreuve",
+     "l’entreprise",
+     "l’employé",
+     "nouveau"
+    ]
+   ],
+   [
+    "L’homme a testé sa force dans le sport.",
+    [
+     "a testé",
+     "l’homme",
+     "sa force",
+     "dans",
+     "le sport"
+    ]
+   ]
+  ],
+  "1035": [
+   [
+    "Le professeur a expliqué la règle aux élèves.",
+    [
+     "a expliqué",
+     "le professeur",
+     "la règle",
+     "aux élèves"
+    ]
+   ],
+   [
+    "La femme a clarifié sa position en peu de mots.",
+    [
+     "a clarifié",
+     "la femme",
+     "sa position",
+     "en mots",
+     "peu nombreux"
+    ]
+   ],
+   [
+    "Nous avons expliqué le sens par un exemple.",
+    [
+     "nous avons expliqué",
+     "le sens",
+     "par un exemple"
+    ]
+   ]
+  ],
+  "1036": [
+   [
+    "Le destin est inconnu de l’homme.",
+    [
+     "le destin",
+     "inconnu",
+     "à l’homme"
+    ]
+   ],
+   [
+    "Le sort du pays est entre les mains du peuple.",
+    [
+     "le sort",
+     "du pays",
+     "dans",
+     "les mains",
+     "du peuple"
+    ]
+   ],
+   [
+    "Personne ne connaît le destin.",
+    [
+     "ne",
+     "personne",
+     "connaît",
+     "le destin"
+    ]
+   ]
+  ],
+  "1037": [
+   [
+    "La richesse n’achète pas le bonheur.",
+    [
+     "la richesse",
+     "ne",
+     "achète",
+     "le bonheur"
+    ]
+   ],
+   [
+    "La fortune de l’homme vient de son travail.",
+    [
+     "la fortune",
+     "de l’homme",
+     "de",
+     "son travail"
+    ]
+   ],
+   [
+    "Le pays est riche en ressources naturelles.",
+    [
+     "le pays",
+     "riche",
+     "en richesses",
+     "naturelles"
+    ]
+   ]
+  ],
+  "1038": [
+   [
+    "Le poste convient à l’employé.",
+    [
+     "le poste",
+     "convenable",
+     "à l’employé"
+    ]
+   ],
+   [
+    "L’homme a cherché un nouvel emploi.",
+    [
+     "a cherché",
+     "l’homme",
+     "un",
+     "emploi",
+     "nouveau"
+    ]
+   ],
+   [
+    "Son travail est à l’usine.",
+    [
+     "son emploi",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "1039": [
+   [
+    "La frontière entre les deux pays est longue.",
+    [
+     "la frontière",
+     "entre",
+     "les deux pays",
+     "longue"
+    ]
+   ],
+   [
+    "La frontière est ouverte le matin.",
+    [
+     "la frontière",
+     "ouverte",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "Le soldat s’est tenu à la frontière du pays.",
+    [
+     "s’est tenu",
+     "le soldat",
+     "à",
+     "la frontière",
+     "du pays"
+    ]
+   ]
+  ],
+  "1040": [
+   [
+    "La compétition était rude.",
+    [
+     "la compétition",
+     "était",
+     "rude"
+    ]
+   ],
+   [
+    "L’équipe a gagné le concours.",
+    [
+     "a gagné",
+     "l’équipe",
+     "dans",
+     "le concours"
+    ]
+   ],
+   [
+    "Nous avons participé au concours.",
+    [
+     "nous avons participé",
+     "à",
+     "le concours"
+    ]
+   ]
+  ],
+  "1041": [
+   [
+    "Le guide montre le chemin au touriste.",
+    [
+     "le guide",
+     "montre",
+     "le touriste",
+     "le chemin"
+    ]
+   ],
+   [
+    "C’est une preuve solide de son honnêteté.",
+    [
+     "ceci est",
+     "une preuve",
+     "solide",
+     "de",
+     "son honnêteté"
+    ]
+   ],
+   [
+    "Nous avons acheté le guide de la ville.",
+    [
+     "nous avons acheté",
+     "le guide",
+     "de la ville"
+    ]
+   ]
+  ],
+  "1042": [
+   [
+    "L’ambassadeur représente son pays à l’étranger.",
+    [
+     "l’ambassadeur",
+     "représente",
+     "son pays",
+     "dans",
+     "l’étranger"
+    ]
+   ],
+   [
+    "L’ambassadeur est nouveau dans ce pays.",
+    [
+     "l’ambassadeur",
+     "nouveau",
+     "dans",
+     "ce",
+     "pays"
+    ]
+   ],
+   [
+    "Les ambassadeurs se sont réunis dans la ville.",
+    [
+     "se sont réunis",
+     "les ambassadeurs",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "1043": [
+   [
+    "L’opinion publique est importante en démocratie.",
+    [
+     "l’opinion",
+     "publique",
+     "importante",
+     "dans",
+     "la démocratie"
+    ]
+   ],
+   [
+    "J’ai un autre avis sur cette question.",
+    [
+     "pour moi",
+     "un avis",
+     "autre",
+     "sur",
+     "cette",
+     "question"
+    ]
+   ],
+   [
+    "Mon avis a changé après la discussion.",
+    [
+     "a changé",
+     "mon avis",
+     "après",
+     "la discussion"
+    ]
+   ]
+  ],
+  "1044": [
+   [
+    "La police protège la ville.",
+    [
+     "la police",
+     "protège",
+     "la ville"
+    ]
+   ],
+   [
+    "La police est près de la maison.",
+    [
+     "la police",
+     "proche",
+     "de",
+     "la maison"
+    ]
+   ],
+   [
+    "L’homme a appelé la police à l’aide.",
+    [
+     "a appelé",
+     "l’homme",
+     "la police",
+     "à l’aide"
+    ]
+   ]
+  ],
+  "1045": [
+   [
+    "L’employé travaille au bureau.",
+    [
+     "l’employé",
+     "travaille",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "L’employé est assidu dans son travail.",
+    [
+     "l’employé",
+     "assidu",
+     "dans",
+     "son travail"
+    ]
+   ],
+   [
+    "Le directeur a fait venir l’employé.",
+    [
+     "a fait venir",
+     "le directeur",
+     "l’employé"
+    ]
+   ]
+  ],
+  "1046": [
+   [
+    "La nature est belle au printemps.",
+    [
+     "la nature",
+     "belle",
+     "dans",
+     "le printemps"
+    ]
+   ],
+   [
+    "Nous aimons la nature et ses arbres.",
+    [
+     "nous aimons",
+     "la nature",
+     "et ses arbres"
+    ]
+   ],
+   [
+    "La nature nous donne l’air pur.",
+    [
+     "la nature",
+     "nous donne",
+     "l’air",
+     "pur"
+    ]
+   ]
+  ],
+  "1047": [
+   [
+    "L’animal mange l’herbe dans le champ.",
+    [
+     "l’animal",
+     "mange",
+     "l’herbe",
+     "dans",
+     "le champ"
+    ]
+   ],
+   [
+    "L’animal est un petit dans l’enclos.",
+    [
+     "l’animal",
+     "un petit",
+     "dans",
+     "l’enclos"
+    ]
+   ],
+   [
+    "L’animal de la forêt est grand et fort.",
+    [
+     "l’animal",
+     "de la forêt",
+     "grand",
+     "et fort"
+    ]
+   ]
+  ],
+  "1048": [
+   [
+    "La plante a besoin d’eau.",
+    [
+     "la plante",
+     "a besoin",
+     "de",
+     "l’eau"
+    ]
+   ],
+   [
+    "La plante du jardin est verte en été.",
+    [
+     "la plante",
+     "du jardin",
+     "verte",
+     "dans",
+     "l’été"
+    ]
+   ],
+   [
+    "L’agriculteur a planté la plante dans la terre.",
+    [
+     "a planté",
+     "l’agriculteur",
+     "la plante",
+     "dans",
+     "la terre"
+    ]
+   ]
+  ],
+  "1049": [
+   [
+    "L’hôpital est loin de la ville.",
+    [
+     "l’hôpital",
+     "loin",
+     "de",
+     "la ville"
+    ]
+   ],
+   [
+    "L’hôpital est plein de malades.",
+    [
+     "l’hôpital",
+     "plein",
+     "de malades"
+    ]
+   ],
+   [
+    "Nous sommes allés à l’hôpital le matin.",
+    [
+     "nous sommes allés",
+     "à",
+     "l’hôpital",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1050": [
+   [
+    "La conversation est un moyen de comprendre.",
+    [
+     "la conversation",
+     "un moyen",
+     "pour la compréhension"
+    ]
+   ],
+   [
+    "Ce moyen de transport est plus rapide que le train.",
+    [
+     "le moyen",
+     "plus rapide",
+     "que",
+     "le train"
+    ]
+   ],
+   [
+    "L’homme a cherché un moyen de réussir.",
+    [
+     "a cherché",
+     "l’homme",
+     "de",
+     "un moyen",
+     "pour la réussite"
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1641 @@
+{
+ "words": {
+  "1101": [
+   "le ministère"
+  ],
+  "1102": [
+   "l’affaire / la question"
+  ],
+  "1103": [
+   "la qualité / la caractéristique"
+  ],
+  "1104": [
+   "la salle"
+  ],
+  "1105": [
+   "le seau"
+  ],
+  "1106": [
+   "le balai"
+  ],
+  "1107": [
+   "la grêle"
+  ],
+  "1108": [
+   "l’inondation / la crue"
+  ],
+  "1109": [
+   "le tremblement de terre"
+  ],
+  "1110": [
+   "le commerçant / le marchand"
+  ],
+  "1111": [
+   "le boucher"
+  ],
+  "1112": [
+   "les voisins"
+  ],
+  "1113": [
+   "le compagnon"
+  ],
+  "1114": [
+   "le collègue"
+  ],
+  "1115": [
+   "l’associé / le partenaire"
+  ],
+  "1116": [
+   "le touriste"
+  ],
+  "1117": [
+   "le voyageur"
+  ],
+  "1118": [
+   "le passeport"
+  ],
+  "1119": [
+   "le port"
+  ],
+  "1120": [
+   "la moitié"
+  ],
+  "1121": [
+   "le tiers"
+  ],
+  "1122": [
+   "utile"
+  ],
+  "1123": [
+   "nécessaire / indispensable"
+  ],
+  "1124": [
+   "convenable / approprié"
+  ],
+  "1125": [
+   "moderne / récent"
+  ],
+  "1126": [
+   "divertissant / agréable"
+  ],
+  "1127": [
+   "merveilleux"
+  ],
+  "1128": [
+   "capable"
+  ],
+  "1129": [
+   "faux / erroné"
+  ],
+  "1130": [
+   "élevé / haut"
+  ],
+  "1131": [
+   "suffisant"
+  ],
+  "1132": [
+   "incomplet"
+  ],
+  "1133": [
+   "en retard"
+  ],
+  "1134": [
+   "obscur / mystérieux"
+  ],
+  "1135": [
+   "seul / unique"
+  ],
+  "1136": [
+   "déterminé / précis"
+  ],
+  "1137": [
+   "général"
+  ],
+  "1138": [
+   "extérieur / étranger"
+  ],
+  "1139": [
+   "officiel"
+  ],
+  "1140": [
+   "paresseux"
+  ],
+  "1141": [
+   "précieux"
+  ],
+  "1142": [
+   "impossible"
+  ],
+  "1143": [
+   "définitif / final"
+  ],
+  "1144": [
+   "dernier / autre"
+  ],
+  "1145": [
+   "premier"
+  ],
+  "1146": [
+   "toujours"
+  ],
+  "1147": [
+   "parfois"
+  ],
+  "1148": [
+   "rarement"
+  ],
+  "1149": [
+   "derrière"
+  ],
+  "1150": [
+   "derrière"
+  ]
+ },
+ "sentences": {
+  "1101": [
+   [
+    "Le ministère est près du marché.",
+    [
+     "le ministère",
+     "proche",
+     "de",
+     "le marché"
+    ]
+   ],
+   [
+    "Le ministère des Affaires étrangères dirige la politique.",
+    [
+     "le ministère",
+     "des Affaires étrangères",
+     "dirige",
+     "la politique"
+    ]
+   ],
+   [
+    "Le ministère a travaillé avec zèle cette année.",
+    [
+     "a travaillé",
+     "le ministère",
+     "avec zèle",
+     "dans",
+     "l’année"
+    ]
+   ]
+  ],
+  "1102": [
+   [
+    "L’affaire privée appartient au citoyen.",
+    [
+     "l’affaire",
+     "privée",
+     "au citoyen"
+    ]
+   ],
+   [
+    "L’affaire du pays est importante pour tous.",
+    [
+     "l’affaire",
+     "du pays",
+     "importante",
+     "pour tous"
+    ]
+   ],
+   [
+    "Nous avons discuté de l’affaire pendant la réunion.",
+    [
+     "nous avons discuté",
+     "l’affaire",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1103": [
+   [
+    "La caractéristique est claire dans le livre.",
+    [
+     "la caractéristique",
+     "claire",
+     "dans",
+     "le livre"
+    ]
+   ],
+   [
+    "La qualité de l’équipe est forte au jeu.",
+    [
+     "la qualité",
+     "de l’équipe",
+     "forte",
+     "dans",
+     "le jeu"
+    ]
+   ],
+   [
+    "Nous avons mentionné la caractéristique dans la description.",
+    [
+     "nous avons mentionné",
+     "la caractéristique",
+     "dans",
+     "la description"
+    ]
+   ]
+  ],
+  "1104": [
+   [
+    "La salle est grande au centre.",
+    [
+     "la salle",
+     "grande",
+     "dans",
+     "le centre"
+    ]
+   ],
+   [
+    "La salle de réunion est lumineuse.",
+    [
+     "la salle",
+     "de la réunion",
+     "lumineuse"
+    ]
+   ],
+   [
+    "Nous nous sommes réunis dans la grande salle.",
+    [
+     "nous nous sommes réunis",
+     "dans",
+     "la salle",
+     "grande"
+    ]
+   ]
+  ],
+  "1105": [
+   [
+    "Le seau est plein d’eau.",
+    [
+     "le seau",
+     "plein",
+     "d’eau"
+    ]
+   ],
+   [
+    "Le seau du puits est vieux.",
+    [
+     "le seau",
+     "du puits",
+     "vieux"
+    ]
+   ],
+   [
+    "Nous avons rempli le seau au puits.",
+    [
+     "nous avons rempli",
+     "le seau",
+     "de",
+     "le puits"
+    ]
+   ]
+  ],
+  "1106": [
+   [
+    "Le balai est dans le coin.",
+    [
+     "le balai",
+     "dans",
+     "le coin"
+    ]
+   ],
+   [
+    "Le balai de rue est neuf.",
+    [
+     "le balai",
+     "de la rue",
+     "neuf"
+    ]
+   ],
+   [
+    "Nous avons balayé la maison avec le balai.",
+    [
+     "nous avons balayé",
+     "la maison",
+     "avec le balai"
+    ]
+   ]
+  ],
+  "1107": [
+   [
+    "La grêle est grosse en hiver.",
+    [
+     "la grêle",
+     "grosse",
+     "dans",
+     "l’hiver"
+    ]
+   ],
+   [
+    "La grêle du ciel est forte aujourd’hui.",
+    [
+     "la grêle",
+     "du ciel",
+     "forte",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La grêle est tombée sur la terre.",
+    [
+     "est tombée",
+     "la grêle",
+     "sur",
+     "la terre"
+    ]
+   ]
+  ],
+  "1108": [
+   [
+    "L’inondation est dangereuse dans le village.",
+    [
+     "l’inondation",
+     "dangereuse",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "La crue du fleuve est grande cette année.",
+    [
+     "la crue",
+     "du fleuve",
+     "grande",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "L’inondation s’est étendue jusqu’aux champs.",
+    [
+     "s’est étendue",
+     "l’inondation",
+     "jusqu’à",
+     "les champs"
+    ]
+   ]
+  ],
+  "1109": [
+   [
+    "Le tremblement de terre est fort dans la ville.",
+    [
+     "le tremblement de terre",
+     "fort",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le tremblement de terre du matin a effrayé les gens.",
+    [
+     "le tremblement de terre",
+     "du matin",
+     "a effrayé",
+     "les gens"
+    ]
+   ],
+   [
+    "Les scientifiques ont enregistré le tremblement de terre avec les appareils.",
+    [
+     "ont enregistré",
+     "les scientifiques",
+     "le tremblement de terre",
+     "avec les appareils"
+    ]
+   ]
+  ],
+  "1110": [
+   [
+    "Le commerçant vend les marchandises au marché.",
+    [
+     "le commerçant",
+     "vend",
+     "les marchandises",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Le marchand de blé est riche.",
+    [
+     "le marchand",
+     "du blé",
+     "riche"
+    ]
+   ],
+   [
+    "Le commerçant a bu le café au café.",
+    [
+     "a bu",
+     "le commerçant",
+     "le café",
+     "dans",
+     "le café"
+    ]
+   ]
+  ],
+  "1111": [
+   [
+    "Le boucher coupe la viande dans la boutique.",
+    [
+     "le boucher",
+     "coupe",
+     "la viande",
+     "dans",
+     "la boutique"
+    ]
+   ],
+   [
+    "Le boucher du marché est connu.",
+    [
+     "le boucher",
+     "du marché",
+     "connu"
+    ]
+   ],
+   [
+    "Nous avons acheté la viande chez le boucher.",
+    [
+     "nous avons acheté",
+     "la viande",
+     "chez",
+     "le boucher"
+    ]
+   ]
+  ],
+  "1112": [
+   [
+    "Les voisins nous rendent visite à la fête.",
+    [
+     "les voisins",
+     "nous rendent visite",
+     "dans",
+     "la fête"
+    ]
+   ],
+   [
+    "Les voisins de la maison sont accueillants.",
+    [
+     "les voisins",
+     "de la maison",
+     "accueillants"
+    ]
+   ],
+   [
+    "Nous coopérons avec les voisins dans le quartier.",
+    [
+     "nous coopérons",
+     "avec",
+     "les voisins",
+     "dans",
+     "le quartier"
+    ]
+   ]
+  ],
+  "1113": [
+   [
+    "Le compagnon est fidèle dans l’épreuve.",
+    [
+     "le compagnon",
+     "fidèle",
+     "dans",
+     "l’épreuve"
+    ]
+   ],
+   [
+    "Le compagnon de voyage est agréable.",
+    [
+     "le compagnon",
+     "du voyage",
+     "agréable"
+    ]
+   ],
+   [
+    "Le compagnon a vécu avec nous dans la maison.",
+    [
+     "a vécu",
+     "le compagnon",
+     "avec nous",
+     "dans",
+     "la maison"
+    ]
+   ]
+  ],
+  "1114": [
+   [
+    "Le collègue est malade aujourd’hui.",
+    [
+     "le collègue",
+     "malade",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Le collègue de travail est assidu.",
+    [
+     "le collègue",
+     "du travail",
+     "assidu"
+    ]
+   ],
+   [
+    "Le collègue a rencontré le directeur le matin.",
+    [
+     "a rencontré",
+     "le collègue",
+     "le directeur",
+     "dans",
+     "le matin"
+    ]
+   ]
+  ],
+  "1115": [
+   [
+    "Le partenaire travaille avec l’agriculteur.",
+    [
+     "le partenaire",
+     "travaille",
+     "avec",
+     "l’agriculteur"
+    ]
+   ],
+   [
+    "Le partenaire du projet est actif.",
+    [
+     "le partenaire",
+     "du projet",
+     "actif"
+    ]
+   ],
+   [
+    "L’homme a choisi un partenaire fidèle.",
+    [
+     "a choisi",
+     "l’homme",
+     "un partenaire",
+     "fidèle"
+    ]
+   ]
+  ],
+  "1116": [
+   [
+    "Le touriste se promène dans la ville.",
+    [
+     "le touriste",
+     "se promène",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le touriste japonais est arrivé en été.",
+    [
+     "le touriste",
+     "du Japon",
+     "est arrivé",
+     "dans",
+     "l’été"
+    ]
+   ],
+   [
+    "Nous avons vu le touriste au musée.",
+    [
+     "nous avons vu",
+     "le touriste",
+     "dans",
+     "le musée"
+    ]
+   ]
+  ],
+  "1117": [
+   [
+    "Le voyageur attend le train à la gare.",
+    [
+     "le voyageur",
+     "attend",
+     "le train",
+     "dans",
+     "la gare"
+    ]
+   ],
+   [
+    "Le voyageur du matin est arrivé tôt.",
+    [
+     "le voyageur",
+     "du matin",
+     "est arrivé",
+     "tôt"
+    ]
+   ],
+   [
+    "Nous avons aidé le voyageur à porter son sac.",
+    [
+     "nous avons aidé",
+     "le voyageur",
+     "à",
+     "porter",
+     "le sac"
+    ]
+   ]
+  ],
+  "1118": [
+   [
+    "Le passeport est nécessaire pour le voyage.",
+    [
+     "le passeport",
+     "nécessaire",
+     "pour le voyage"
+    ]
+   ],
+   [
+    "Le passeport de voyage est neuf.",
+    [
+     "le passeport",
+     "du voyage",
+     "neuf"
+    ]
+   ],
+   [
+    "Nous avons montré le passeport à l’employé.",
+    [
+     "nous avons montré",
+     "le passeport",
+     "à l’employé"
+    ]
+   ]
+  ],
+  "1119": [
+   [
+    "Le port est plein de bateaux.",
+    [
+     "le port",
+     "occupé",
+     "par les bateaux"
+    ]
+   ],
+   [
+    "Le port du navire est grand.",
+    [
+     "le port",
+     "du navire",
+     "grand"
+    ]
+   ],
+   [
+    "Le bateau a accosté au port.",
+    [
+     "a accosté",
+     "le bateau",
+     "dans",
+     "le port"
+    ]
+   ]
+  ],
+  "1120": [
+   [
+    "La première moitié du livre est bonne.",
+    [
+     "la moitié",
+     "première",
+     "de",
+     "le livre",
+     "est bonne"
+    ]
+   ],
+   [
+    "La moitié de la commande est arrivée le matin.",
+    [
+     "la moitié",
+     "de la commande",
+     "est arrivée",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "Nous avons mangé la moitié des fruits.",
+    [
+     "nous avons mangé",
+     "la moitié",
+     "des",
+     "fruits"
+    ]
+   ]
+  ],
+  "1121": [
+   [
+    "Le dernier tiers de la leçon est difficile.",
+    [
+     "le tiers",
+     "dernier",
+     "difficile",
+     "dans",
+     "la leçon"
+    ]
+   ],
+   [
+    "Un tiers du semestre est passé vite.",
+    [
+     "un tiers",
+     "du semestre",
+     "est passé",
+     "rapidement"
+    ]
+   ],
+   [
+    "Nous avons lu un tiers du livre pendant la nuit.",
+    [
+     "nous avons lu",
+     "un tiers",
+     "du livre",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1122": [
+   [
+    "Le livre est utile aux élèves.",
+    [
+     "le livre",
+     "utile",
+     "aux élèves"
+    ]
+   ],
+   [
+    "La leçon était très utile.",
+    [
+     "était",
+     "la leçon",
+     "utile",
+     "très"
+    ]
+   ],
+   [
+    "Ce projet est utile à tous.",
+    [
+     "ce",
+     "projet",
+     "utile",
+     "à tous"
+    ]
+   ]
+  ],
+  "1123": [
+   [
+    "L’eau est indispensable à la vie.",
+    [
+     "l’eau",
+     "indispensable",
+     "à la vie"
+    ]
+   ],
+   [
+    "Le passeport était nécessaire pour le voyage.",
+    [
+     "était",
+     "le passeport",
+     "nécessaire",
+     "pour le voyage"
+    ]
+   ],
+   [
+    "Ce travail est nécessaire pour réussir.",
+    [
+     "ce",
+     "travail",
+     "nécessaire",
+     "pour la réussite"
+    ]
+   ]
+  ],
+  "1124": [
+   [
+    "Le moment est approprié pour la réunion.",
+    [
+     "le moment",
+     "approprié",
+     "pour la réunion"
+    ]
+   ],
+   [
+    "Le vêtement était adapté au temps.",
+    [
+     "était",
+     "le vêtement",
+     "adapté",
+     "au temps"
+    ]
+   ],
+   [
+    "Ce sujet est approprié pour la leçon.",
+    [
+     "ce",
+     "sujet",
+     "approprié",
+     "pour la leçon"
+    ]
+   ]
+  ],
+  "1125": [
+   [
+    "La maison est moderne dans le quartier.",
+    [
+     "la maison",
+     "moderne",
+     "dans",
+     "le quartier"
+    ]
+   ],
+   [
+    "Le téléphone était moderne et rapide.",
+    [
+     "était",
+     "le téléphone",
+     "moderne",
+     "et rapide"
+    ]
+   ],
+   [
+    "Ce centre commercial est moderne.",
+    [
+     "ce",
+     "centre",
+     "commercial",
+     "moderne"
+    ]
+   ]
+  ],
+  "1126": [
+   [
+    "L’histoire est divertissante pour les enfants.",
+    [
+     "l’histoire",
+     "divertissante",
+     "pour les enfants"
+    ]
+   ],
+   [
+    "Le film était très divertissant.",
+    [
+     "était",
+     "le film",
+     "divertissant",
+     "très"
+    ]
+   ],
+   [
+    "Ce livre est agréable à lire.",
+    [
+     "ce",
+     "livre",
+     "agréable",
+     "dans",
+     "la lecture"
+    ]
+   ]
+  ],
+  "1127": [
+   [
+    "Le paysage est magnifique depuis la montagne.",
+    [
+     "le paysage",
+     "magnifique",
+     "depuis",
+     "la montagne"
+    ]
+   ],
+   [
+    "Le travail était remarquable à l’exposition.",
+    [
+     "était",
+     "le travail",
+     "remarquable",
+     "dans",
+     "l’exposition"
+    ]
+   ],
+   [
+    "Cette journée est merveilleuse pendant le voyage.",
+    [
+     "ce",
+     "jour",
+     "merveilleux",
+     "dans",
+     "le voyage"
+    ]
+   ]
+  ],
+  "1128": [
+   [
+    "L’homme est capable de travailler.",
+    [
+     "l’homme",
+     "capable",
+     "de",
+     "le travail"
+    ]
+   ],
+   [
+    "Le médecin était capable de soigner.",
+    [
+     "était",
+     "le médecin",
+     "capable",
+     "de",
+     "le traitement"
+    ]
+   ],
+   [
+    "Cet employé est capable d’assumer des responsabilités.",
+    [
+     "cet",
+     "employé",
+     "capable",
+     "de",
+     "assumer"
+    ]
+   ]
+  ],
+  "1129": [
+   [
+    "La réponse est fausse à l’examen.",
+    [
+     "la réponse",
+     "fausse",
+     "dans",
+     "l’examen"
+    ]
+   ],
+   [
+    "L’avis était faux au début.",
+    [
+     "était",
+     "l’avis",
+     "faux",
+     "dans",
+     "le début"
+    ]
+   ],
+   [
+    "Ce chemin est mauvais pour le voyage.",
+    [
+     "ce",
+     "chemin",
+     "faux",
+     "pour le voyage"
+    ]
+   ]
+  ],
+  "1130": [
+   [
+    "Le bâtiment est haut dans la ville.",
+    [
+     "le bâtiment",
+     "haut",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le prix était élevé ce mois-ci.",
+    [
+     "était",
+     "le prix",
+     "élevé",
+     "ce",
+     "mois"
+    ]
+   ],
+   [
+    "Cet endroit est surélevé par rapport au sol.",
+    [
+     "cet",
+     "endroit",
+     "surélevé",
+     "par rapport à",
+     "le sol"
+    ]
+   ]
+  ],
+  "1131": [
+   [
+    "Le temps est suffisant pour le travail.",
+    [
+     "le temps",
+     "suffisant",
+     "pour le travail"
+    ]
+   ],
+   [
+    "La nourriture était suffisante pour tous.",
+    [
+     "était",
+     "la nourriture",
+     "suffisante",
+     "pour tous"
+    ]
+   ],
+   [
+    "Cette réponse est suffisante pour la question.",
+    [
+     "cette",
+     "réponse",
+     "suffisante",
+     "pour la question"
+    ]
+   ]
+  ],
+  "1132": [
+   [
+    "La réponse est incomplète sur la feuille.",
+    [
+     "la réponse",
+     "incomplète",
+     "sur",
+     "la feuille"
+    ]
+   ],
+   [
+    "Le nombre était incomplet dans la liste.",
+    [
+     "était",
+     "le nombre",
+     "incomplet",
+     "dans",
+     "la liste"
+    ]
+   ],
+   [
+    "Ce livre est incomplet à la bibliothèque.",
+    [
+     "ce",
+     "livre",
+     "incomplet",
+     "dans",
+     "la bibliothèque"
+    ]
+   ]
+  ],
+  "1133": [
+   [
+    "Le train est en retard à la gare.",
+    [
+     "le train",
+     "en retard",
+     "dans",
+     "la gare"
+    ]
+   ],
+   [
+    "L’étudiant était en retard à la leçon.",
+    [
+     "était",
+     "l’étudiant",
+     "en retard",
+     "à",
+     "la leçon"
+    ]
+   ],
+   [
+    "Cette nouvelle est tardive dans le journal.",
+    [
+     "cette",
+     "nouvelle",
+     "tardive",
+     "dans",
+     "le journal"
+    ]
+   ]
+  ],
+  "1134": [
+   [
+    "L’affaire est obscure pour tous.",
+    [
+     "l’affaire",
+     "obscure",
+     "pour tous"
+    ]
+   ],
+   [
+    "Le discours était obscur dans le sermon.",
+    [
+     "était",
+     "le discours",
+     "obscur",
+     "dans",
+     "le sermon"
+    ]
+   ],
+   [
+    "Ce sujet est mystérieux dans le livre.",
+    [
+     "ce",
+     "sujet",
+     "mystérieux",
+     "dans",
+     "le livre"
+    ]
+   ]
+  ],
+  "1135": [
+   [
+    "L’homme est seul dans la maison.",
+    [
+     "l’homme",
+     "seul",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "L’enfant était seul dans le jardin.",
+    [
+     "était",
+     "l’enfant",
+     "seul",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "Ce siège est le seul de la rangée.",
+    [
+     "ce",
+     "siège",
+     "unique",
+     "dans",
+     "la rangée"
+    ]
+   ]
+  ],
+  "1136": [
+   [
+    "L’heure est fixée pour la réunion.",
+    [
+     "l’heure",
+     "fixée",
+     "pour la réunion"
+    ]
+   ],
+   [
+    "Le sujet était précisé dans le programme.",
+    [
+     "était",
+     "le sujet",
+     "précisé",
+     "dans",
+     "le programme"
+    ]
+   ],
+   [
+    "Cette quantité est fixée dans le document.",
+    [
+     "cette",
+     "quantité",
+     "fixée",
+     "dans",
+     "le document"
+    ]
+   ]
+  ],
+  "1137": [
+   [
+    "La déclaration est générale dans le discours.",
+    [
+     "la déclaration",
+     "générale",
+     "dans",
+     "le discours"
+    ]
+   ],
+   [
+    "L’avis était général dans la discussion.",
+    [
+     "était",
+     "l’avis",
+     "général",
+     "dans",
+     "la discussion"
+    ]
+   ],
+   [
+    "Cette affaire est commune à tous les gens.",
+    [
+     "cette",
+     "affaire",
+     "générale",
+     "pour tous",
+     "les gens"
+    ]
+   ]
+  ],
+  "1138": [
+   [
+    "Le mur est extérieur au bâtiment.",
+    [
+     "le mur",
+     "extérieur",
+     "dans",
+     "le bâtiment"
+    ]
+   ],
+   [
+    "L’élève était externe à l’école.",
+    [
+     "était",
+     "l’élève",
+     "externe",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "Cette affaire concerne l’étranger.",
+    [
+     "cette",
+     "affaire",
+     "extérieure",
+     "hors de",
+     "le pays"
+    ]
+   ]
+  ],
+  "1139": [
+   [
+    "La nouvelle est officielle, de la part du gouvernement.",
+    [
+     "la nouvelle",
+     "officielle",
+     "de",
+     "le gouvernement"
+    ]
+   ],
+   [
+    "La décision était officielle pendant la réunion.",
+    [
+     "était",
+     "la décision",
+     "officielle",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Ce livre est officiel à l’école.",
+    [
+     "ce",
+     "livre",
+     "officiel",
+     "dans",
+     "l’école"
+    ]
+   ]
+  ],
+  "1140": [
+   [
+    "L’élève est paresseux en cours.",
+    [
+     "l’élève",
+     "paresseux",
+     "dans",
+     "la leçon"
+    ]
+   ],
+   [
+    "L’ouvrier était indolent ces jours-ci.",
+    [
+     "était",
+     "l’ouvrier",
+     "indolent",
+     "ces",
+     "jours"
+    ]
+   ],
+   [
+    "Ce garçon est paresseux à la maison.",
+    [
+     "ce",
+     "garçon",
+     "paresseux",
+     "dans",
+     "la maison"
+    ]
+   ]
+  ],
+  "1141": [
+   [
+    "Le livre est précieux à la bibliothèque.",
+    [
+     "le livre",
+     "précieux",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "Le temps était précieux pendant le voyage.",
+    [
+     "était",
+     "le temps",
+     "précieux",
+     "dans",
+     "le voyage"
+    ]
+   ],
+   [
+    "Ce cadeau est précieux pour la fête.",
+    [
+     "ce",
+     "cadeau",
+     "précieux",
+     "dans",
+     "la fête"
+    ]
+   ]
+  ],
+  "1142": [
+   [
+    "La chose est impossible dans le travail.",
+    [
+     "la chose",
+     "impossible",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "Le voyage était impossible pendant la tempête.",
+    [
+     "était",
+     "le voyage",
+     "impossible",
+     "dans",
+     "la tempête"
+    ]
+   ],
+   [
+    "Cette solution est impossible au début.",
+    [
+     "cette",
+     "solution",
+     "impossible",
+     "dans",
+     "le début"
+    ]
+   ]
+  ],
+  "1143": [
+   [
+    "La décision est définitive à la réunion.",
+    [
+     "la décision",
+     "définitive",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "La réponse était définitive dans le discours.",
+    [
+     "était",
+     "la réponse",
+     "définitive",
+     "dans",
+     "le discours"
+    ]
+   ],
+   [
+    "Cette position est définitive pendant la guerre.",
+    [
+     "cette",
+     "position",
+     "définitive",
+     "dans",
+     "la guerre"
+    ]
+   ]
+  ],
+  "1144": [
+   [
+    "Ce jour est le dernier des jours de fête.",
+    [
+     "le jour",
+     "dernier",
+     "des jours",
+     "de la fête"
+    ]
+   ],
+   [
+    "La classe était la dernière de l’école.",
+    [
+     "était",
+     "la classe",
+     "dernière",
+     "classe",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "C’est la dernière maison du quartier.",
+    [
+     "ceci",
+     "elle",
+     "la maison",
+     "dernière",
+     "dans",
+     "le quartier"
+    ]
+   ]
+  ],
+  "1145": [
+   [
+    "Ce jour est le premier des jours du printemps.",
+    [
+     "le jour",
+     "premier",
+     "des jours",
+     "du printemps"
+    ]
+   ],
+   [
+    "L’étudiant était le premier vainqueur du concours.",
+    [
+     "était",
+     "l’étudiant",
+     "premier",
+     "vainqueur",
+     "dans",
+     "le concours"
+    ]
+   ],
+   [
+    "C’est la première leçon du livre.",
+    [
+     "ceci",
+     "elle",
+     "la leçon",
+     "première",
+     "dans",
+     "le livre"
+    ]
+   ]
+  ],
+  "1146": [
+   [
+    "L’homme travaille toujours dans le champ.",
+    [
+     "travaille",
+     "l’homme",
+     "toujours",
+     "dans",
+     "le champ"
+    ]
+   ],
+   [
+    "La femme était toujours dans la cuisine.",
+    [
+     "était",
+     "la femme",
+     "toujours",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "Nous veillons toujours à la propreté.",
+    [
+     "nous veillons",
+     "toujours",
+     "sur",
+     "la propreté"
+    ]
+   ]
+  ],
+  "1147": [
+   [
+    "Il nous rend parfois visite pendant les vacances.",
+    [
+     "il nous rend visite",
+     "parfois",
+     "dans",
+     "les vacances"
+    ]
+   ],
+   [
+    "Nous reculons parfois dans le travail.",
+    [
+     "nous reculons",
+     "parfois",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "L’homme oubliait parfois le temps.",
+    [
+     "était",
+     "l’homme",
+     "parfois",
+     "oubliait",
+     "le temps"
+    ]
+   ]
+  ],
+  "1148": [
+   [
+    "Il pleut rarement dans cette ville.",
+    [
+     "il pleut",
+     "rarement",
+     "dans",
+     "cette",
+     "ville"
+    ]
+   ],
+   [
+    "Nous rendons rarement visite au grand-père en hiver.",
+    [
+     "nous rendons visite",
+     "au grand-père",
+     "rarement",
+     "dans",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Il parlait rarement pendant la réunion.",
+    [
+     "il était",
+     "il parlait",
+     "rarement",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1149": [
+   [
+    "La maison est derrière le jardin.",
+    [
+     "la maison",
+     "derrière",
+     "le jardin"
+    ]
+   ],
+   [
+    "L’homme s’est tenu derrière la porte.",
+    [
+     "s’est tenu",
+     "l’homme",
+     "derrière",
+     "la porte"
+    ]
+   ],
+   [
+    "Derrière la montagne se trouve un petit village.",
+    [
+     "derrière",
+     "la montagne",
+     "un village",
+     "petit"
+    ]
+   ]
+  ],
+  "1150": [
+   [
+    "Derrière le fleuve, il y a beaucoup d’arbres.",
+    [
+     "derrière",
+     "le fleuve",
+     "des arbres",
+     "nombreux"
+    ]
+   ],
+   [
+    "Le garçon s’est tenu derrière son père.",
+    [
+     "s’est tenu",
+     "le garçon",
+     "derrière",
+     "son père"
+    ]
+   ],
+   [
+    "Derrière la porte, il y a beaucoup de clés.",
+    [
+     "derrière",
+     "la porte",
+     "des clés",
+     "nombreuses"
+    ]
+   ]
+  ]
+ }
+}
