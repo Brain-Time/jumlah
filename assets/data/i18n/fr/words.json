@@ -4945,5 +4945,255 @@
 {
 "id": 1150,
 "translation": "derrière"
+},
+{
+"id": 1151,
+"translation": "s’informer / demander",
+"masdar_translation": "le renseignement / la demande d’information"
+},
+{
+"id": 1152,
+"translation": "convoquer / faire venir",
+"masdar_translation": "la convocation / le fait de faire venir"
+},
+{
+"id": 1153,
+"translation": "s’éloigner",
+"masdar_translation": "l’éloignement"
+},
+{
+"id": 1154,
+"translation": "être économe / économiser",
+"masdar_translation": "l’économie / la modération"
+},
+{
+"id": 1155,
+"translation": "avoir lieu (réunion)",
+"masdar_translation": "le fait d’avoir lieu / la tenue"
+},
+{
+"id": 1156,
+"translation": "devenir célèbre",
+"masdar_translation": "la célébrité"
+},
+{
+"id": 1157,
+"translation": "refuser de / s’abstenir",
+"masdar_translation": "le refus / l’abstention"
+},
+{
+"id": 1158,
+"translation": "supporter / endurer",
+"masdar_translation": "l’endurance / la possibilité"
+},
+{
+"id": 1159,
+"translation": "jouir de / profiter de",
+"masdar_translation": "le plaisir"
+},
+{
+"id": 1160,
+"translation": "s’attacher à",
+"masdar_translation": "l’attachement"
+},
+{
+"id": 1161,
+"translation": "vaincre / triompher",
+"masdar_translation": "la victoire"
+},
+{
+"id": 1162,
+"translation": "contenir / absorber",
+"masdar_translation": "le fait de contenir / l’absorption"
+},
+{
+"id": 1163,
+"translation": "demander de l’aide / recourir à",
+"masdar_translation": "la demande d’aide"
+},
+{
+"id": 1164,
+"translation": "s’emparer de",
+"masdar_translation": "la prise de possession"
+},
+{
+"id": 1165,
+"translation": "se venger",
+"masdar_translation": "la vengeance"
+},
+{
+"id": 1166,
+"translation": "se pencher / se courber",
+"masdar_translation": "le fait de se pencher"
+},
+{
+"id": 1167,
+"translation": "se rassurer / avoir confiance",
+"masdar_translation": "la tranquillité / l’apaisement"
+},
+{
+"id": 1168,
+"translation": "s’habituer",
+"masdar_translation": "l’habitude / l’accoutumance"
+},
+{
+"id": 1169,
+"translation": "s’imaginer",
+"masdar_translation": "l’imagination"
+},
+{
+"id": 1170,
+"translation": "éviter / esquiver",
+"masdar_translation": "l’évitement"
+},
+{
+"id": 1171,
+"translation": "se rassembler",
+"masdar_translation": "le rassemblement"
+},
+{
+"id": 1172,
+"translation": "se répartir",
+"masdar_translation": "la répartition"
+},
+{
+"id": 1173,
+"translation": "posséder",
+"masdar_translation": "la possession"
+},
+{
+"id": 1174,
+"translation": "croire / être convaincu",
+"masdar_translation": "la conviction"
+},
+{
+"id": 1175,
+"translation": "rejoindre / s’associer",
+"masdar_translation": "l’adhésion"
+},
+{
+"id": 1176,
+"translation": "conserver / garder",
+"masdar_translation": "la conservation"
+},
+{
+"id": 1177,
+"translation": "se fâcher / être agacé",
+"masdar_translation": "l’agacement / le mécontentement"
+},
+{
+"id": 1178,
+"translation": "récupérer / reprendre",
+"masdar_translation": "la récupération"
+},
+{
+"id": 1179,
+"translation": "se retirer",
+"masdar_translation": "le retrait"
+},
+{
+"id": 1180,
+"translation": "sous-estimer / mépriser",
+"masdar_translation": "le mépris / la sous-estimation"
+},
+{
+"id": 1181,
+"translation": "prendre des précautions",
+"masdar_translation": "la précaution / la prudence"
+},
+{
+"id": 1182,
+"translation": "s’étendre",
+"masdar_translation": "l’extension"
+},
+{
+"id": 1183,
+"translation": "se renverser / se retourner",
+"masdar_translation": "le renversement / le coup d’État"
+},
+{
+"id": 1184,
+"translation": "brûler",
+"masdar_translation": "l’incendie / le fait de brûler"
+},
+{
+"id": 1185,
+"translation": "se laver / faire ses ablutions",
+"masdar_translation": "le lavage"
+},
+{
+"id": 1186,
+"translation": "coopérer",
+"masdar_translation": "la coopération"
+},
+{
+"id": 1187,
+"translation": "reculer / se rétracter",
+"masdar_translation": "le recul / le désistement"
+},
+{
+"id": 1188,
+"translation": "agir / se comporter",
+"masdar_translation": "le comportement / l’action"
+},
+{
+"id": 1189,
+"translation": "s’imprimer / s’ancrer",
+"masdar_translation": "l’empreinte"
+},
+{
+"id": 1190,
+"translation": "enquêter / examiner à fond",
+"masdar_translation": "l’enquête"
+},
+{
+"id": 1191,
+"translation": "s’en remettre à / recourir à l’arbitrage",
+"masdar_translation": "l’arbitrage"
+},
+{
+"id": 1192,
+"translation": "rejoindre / se joindre à",
+"masdar_translation": "l’adhésion"
+},
+{
+"id": 1193,
+"translation": "exploiter",
+"masdar_translation": "l’exploitation / le rendement"
+},
+{
+"id": 1194,
+"translation": "être émerveillé",
+"masdar_translation": "l’émerveillement / l’admiration"
+},
+{
+"id": 1195,
+"translation": "être fier / puissant",
+"masdar_translation": "la fierté"
+},
+{
+"id": 1196,
+"translation": "se détendre",
+"masdar_translation": "la détente"
+},
+{
+"id": 1197,
+"translation": "être seul / s’isoler",
+"masdar_translation": "la solitude"
+},
+{
+"id": 1198,
+"translation": "reprendre ses esprits / se réveiller",
+"masdar_translation": "le réveil"
+},
+{
+"id": 1199,
+"translation": "avoir la ferme intention",
+"masdar_translation": "l’intention"
+},
+{
+"id": 1200,
+"translation": "approuver / trouver bon",
+"masdar_translation": "l’approbation"
 }
 ]

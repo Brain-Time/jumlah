@@ -1,0 +1,851 @@
+{
+ "words": {
+  "1151": [
+   "s’informer / demander",
+   "le renseignement / la demande d’information"
+  ],
+  "1152": [
+   "convoquer / faire venir",
+   "la convocation / le fait de faire venir"
+  ],
+  "1153": [
+   "s’éloigner",
+   "l’éloignement"
+  ],
+  "1154": [
+   "être économe / économiser",
+   "l’économie / la modération"
+  ],
+  "1155": [
+   "avoir lieu (réunion)",
+   "le fait d’avoir lieu / la tenue"
+  ],
+  "1156": [
+   "devenir célèbre",
+   "la célébrité"
+  ],
+  "1157": [
+   "refuser de / s’abstenir",
+   "le refus / l’abstention"
+  ],
+  "1158": [
+   "supporter / endurer",
+   "l’endurance / la possibilité"
+  ],
+  "1159": [
+   "jouir de / profiter de",
+   "le plaisir"
+  ],
+  "1160": [
+   "s’attacher à",
+   "l’attachement"
+  ],
+  "1161": [
+   "vaincre / triompher",
+   "la victoire"
+  ],
+  "1162": [
+   "contenir / absorber",
+   "le fait de contenir / l’absorption"
+  ],
+  "1163": [
+   "demander de l’aide / recourir à",
+   "la demande d’aide"
+  ],
+  "1164": [
+   "s’emparer de",
+   "la prise de possession"
+  ],
+  "1165": [
+   "se venger",
+   "la vengeance"
+  ],
+  "1166": [
+   "se pencher / se courber",
+   "le fait de se pencher"
+  ],
+  "1167": [
+   "se rassurer / avoir confiance",
+   "la tranquillité / l’apaisement"
+  ],
+  "1168": [
+   "s’habituer",
+   "l’habitude / l’accoutumance"
+  ],
+  "1169": [
+   "s’imaginer",
+   "l’imagination"
+  ],
+  "1170": [
+   "éviter / esquiver",
+   "l’évitement"
+  ],
+  "1171": [
+   "se rassembler",
+   "le rassemblement"
+  ],
+  "1172": [
+   "se répartir",
+   "la répartition"
+  ],
+  "1173": [
+   "posséder",
+   "la possession"
+  ],
+  "1174": [
+   "croire / être convaincu",
+   "la conviction"
+  ],
+  "1175": [
+   "rejoindre / s’associer",
+   "l’adhésion"
+  ]
+ },
+ "sentences": {
+  "1151": [
+   [
+    "L’étudiant s’est renseigné sur l’heure.",
+    [
+     "s’est renseigné",
+     "l’étudiant",
+     "sur",
+     "l’heure"
+    ]
+   ],
+   [
+    "L’homme a pris des nouvelles de ses voisins.",
+    [
+     "a demandé",
+     "l’homme",
+     "sur",
+     "les nouvelles",
+     "des voisins"
+    ]
+   ],
+   [
+    "Nous nous sommes renseignés sur l’emplacement du marché.",
+    [
+     "nous nous sommes renseignés",
+     "sur",
+     "l’emplacement",
+     "du marché"
+    ]
+   ]
+  ],
+  "1152": [
+   [
+    "Le directeur a convoqué les employés à la réunion.",
+    [
+     "a convoqué",
+     "le directeur",
+     "les employés",
+     "à",
+     "la réunion"
+    ]
+   ],
+   [
+    "La femme a fait venir le médecin à la maison.",
+    [
+     "a fait venir",
+     "la femme",
+     "le médecin",
+     "à",
+     "la maison"
+    ]
+   ],
+   [
+    "Le juge a convoqué les témoins au tribunal.",
+    [
+     "a convoqué",
+     "le juge",
+     "les témoins",
+     "à",
+     "le tribunal"
+    ]
+   ]
+  ],
+  "1153": [
+   [
+    "Le garçon s’est éloigné du feu.",
+    [
+     "s’est éloigné",
+     "le garçon",
+     "de",
+     "le feu"
+    ]
+   ],
+   [
+    "Le bateau s’est éloigné de la côte.",
+    [
+     "s’est éloigné",
+     "le bateau",
+     "de",
+     "la côte"
+    ]
+   ],
+   [
+    "Nous nous sommes éloignés du sujet pendant la discussion.",
+    [
+     "nous nous sommes éloignés",
+     "du",
+     "sujet",
+     "dans",
+     "la discussion"
+    ]
+   ]
+  ],
+  "1154": [
+   [
+    "L’homme a été économe dans ses dépenses.",
+    [
+     "a été économe",
+     "l’homme",
+     "dans",
+     "ses dépenses"
+    ]
+   ],
+   [
+    "La femme a économisé en achetant les provisions.",
+    [
+     "a été économe",
+     "la femme",
+     "dans",
+     "l’achat",
+     "des provisions"
+    ]
+   ],
+   [
+    "Nous avons économisé l’eau en été.",
+    [
+     "nous avons économisé",
+     "sur",
+     "l’eau",
+     "dans",
+     "l’été"
+    ]
+   ]
+  ],
+  "1155": [
+   [
+    "La réunion a eu lieu dans la ville.",
+    [
+     "a eu lieu",
+     "la réunion",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "La conférence a eu lieu au Caire.",
+    [
+     "a eu lieu",
+     "la conférence",
+     "dans",
+     "Le Caire"
+    ]
+   ],
+   [
+    "Le conseil s’est tenu dans la grande salle.",
+    [
+     "s’est tenu",
+     "le conseil",
+     "dans",
+     "la salle",
+     "grande"
+    ]
+   ]
+  ],
+  "1156": [
+   [
+    "Le chanteur est devenu célèbre dans tous les pays.",
+    [
+     "est devenu célèbre",
+     "le chanteur",
+     "dans",
+     "tous",
+     "les pays"
+    ]
+   ],
+   [
+    "Le livre est devenu célèbre à l’université.",
+    [
+     "est devenu célèbre",
+     "le livre",
+     "dans",
+     "l’université"
+    ]
+   ],
+   [
+    "La ville est devenue célèbre grâce à sa belle montagne.",
+    [
+     "est devenue célèbre",
+     "la ville",
+     "par la montagne",
+     "belle"
+    ]
+   ]
+  ],
+  "1157": [
+   [
+    "L’homme a refusé de fumer.",
+    [
+     "s’est abstenu",
+     "l’homme",
+     "de",
+     "fumer"
+    ]
+   ],
+   [
+    "La femme a refusé de répondre.",
+    [
+     "s’est abstenue",
+     "la femme",
+     "de",
+     "répondre"
+    ]
+   ],
+   [
+    "Nous avons renoncé au voyage pendant la tempête.",
+    [
+     "nous nous sommes abstenus",
+     "de",
+     "le voyage",
+     "dans",
+     "la tempête"
+    ]
+   ]
+  ],
+  "1158": [
+   [
+    "Le soldat a supporté la chaleur du désert.",
+    [
+     "a supporté",
+     "le soldat",
+     "la chaleur",
+     "dans",
+     "le désert"
+    ]
+   ],
+   [
+    "L’homme a supporté la douleur avec patience.",
+    [
+     "a supporté",
+     "l’homme",
+     "la douleur",
+     "avec patience"
+    ]
+   ],
+   [
+    "Nous avons supporté l’attente à la gare.",
+    [
+     "nous avons supporté",
+     "l’attente",
+     "dans",
+     "la gare"
+    ]
+   ]
+  ],
+  "1159": [
+   [
+    "L’homme a pris plaisir à lire le soir.",
+    [
+     "a pris plaisir",
+     "l’homme",
+     "à la lecture",
+     "dans",
+     "le soir"
+    ]
+   ],
+   [
+    "Les enfants ont profité du voyage.",
+    [
+     "ont profité",
+     "les enfants",
+     "du voyage"
+    ]
+   ],
+   [
+    "Nous avons profité de la vue depuis la montagne.",
+    [
+     "nous avons profité",
+     "de la vue",
+     "depuis",
+     "la montagne"
+    ]
+   ]
+  ],
+  "1160": [
+   [
+    "Le garçon s’est attaché à sa mère.",
+    [
+     "s’est attaché",
+     "le garçon",
+     "à sa mère"
+    ]
+   ],
+   [
+    "L’homme s’est attaché à la nouvelle idée.",
+    [
+     "s’est attaché",
+     "l’homme",
+     "à l’idée",
+     "nouvelle"
+    ]
+   ],
+   [
+    "La femme s’est accrochée à son ancienne vie.",
+    [
+     "s’est accrochée",
+     "la femme",
+     "à sa vie",
+     "ancienne"
+    ]
+   ]
+  ],
+  "1161": [
+   [
+    "L’armée a triomphé dans la bataille.",
+    [
+     "a triomphé",
+     "l’armée",
+     "dans",
+     "la bataille"
+    ]
+   ],
+   [
+    "L’équipe a gagné le match.",
+    [
+     "a gagné",
+     "l’équipe",
+     "dans",
+     "le match"
+    ]
+   ],
+   [
+    "La vérité a triomphé à la fin.",
+    [
+     "a triomphé",
+     "la vérité",
+     "dans",
+     "la fin"
+    ]
+   ]
+  ],
+  "1162": [
+   [
+    "La maison a pu accueillir tous les invités.",
+    [
+     "a pu accueillir",
+     "la maison",
+     "tous",
+     "les invités"
+    ]
+   ],
+   [
+    "Le livre a traité le sujet entièrement.",
+    [
+     "a embrassé",
+     "le livre",
+     "le sujet",
+     "entièrement"
+    ]
+   ],
+   [
+    "La salle a pu accueillir cent personnes.",
+    [
+     "a pu accueillir",
+     "la salle",
+     "les cent",
+     "personnes"
+    ]
+   ]
+  ],
+  "1163": [
+   [
+    "L’homme a demandé l’aide de son ami pour le travail.",
+    [
+     "a demandé de l’aide",
+     "l’homme",
+     "à son ami",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "L’entreprise a fait appel à des experts.",
+    [
+     "a fait appel",
+     "l’entreprise",
+     "aux experts"
+    ]
+   ],
+   [
+    "Nous nous sommes aidés du livre pendant la leçon.",
+    [
+     "nous nous sommes aidés",
+     "du livre",
+     "dans",
+     "la leçon"
+    ]
+   ]
+  ],
+  "1164": [
+   [
+    "L’armée s’est emparée de la ville.",
+    [
+     "s’est emparée",
+     "l’armée",
+     "de",
+     "la ville"
+    ]
+   ],
+   [
+    "La peur s’est emparée des gens.",
+    [
+     "s’est emparée",
+     "la peur",
+     "de",
+     "les gens"
+    ]
+   ],
+   [
+    "L’homme s’est emparé du sac.",
+    [
+     "s’est emparé",
+     "l’homme",
+     "de",
+     "le sac"
+    ]
+   ]
+  ],
+  "1165": [
+   [
+    "L’homme s’est vengé du voleur.",
+    [
+     "s’est vengé",
+     "l’homme",
+     "de",
+     "le voleur"
+    ]
+   ],
+   [
+    "La femme s’est vengée de l’oppresseur.",
+    [
+     "s’est vengée",
+     "la femme",
+     "de",
+     "l’oppresseur"
+    ]
+   ],
+   [
+    "Le frère s’est vengé de son ennemi.",
+    [
+     "s’est vengé",
+     "le frère",
+     "de",
+     "son ennemi"
+    ]
+   ]
+  ],
+  "1166": [
+   [
+    "L’homme s’est penché pour ramasser le stylo.",
+    [
+     "s’est penché",
+     "l’homme",
+     "pour ramasser",
+     "le stylo"
+    ]
+   ],
+   [
+    "L’arbre s’est courbé pendant la tempête.",
+    [
+     "s’est courbé",
+     "l’arbre",
+     "dans",
+     "la tempête"
+    ]
+   ],
+   [
+    "L’étudiant s’est penché sur le cahier.",
+    [
+     "s’est penché",
+     "l’étudiant",
+     "sur",
+     "le cahier"
+    ]
+   ]
+  ],
+  "1167": [
+   [
+    "L’homme s’est rassuré après la bonne nouvelle.",
+    [
+     "s’est rassuré",
+     "l’homme",
+     "après",
+     "la nouvelle",
+     "bonne"
+    ]
+   ],
+   [
+    "Le cœur s’est apaisé lors de la rencontre.",
+    [
+     "s’est apaisé",
+     "le cœur",
+     "lors de",
+     "la rencontre"
+    ]
+   ],
+   [
+    "Le peuple a eu confiance en la décision.",
+    [
+     "a eu confiance",
+     "le peuple",
+     "en",
+     "la décision"
+    ]
+   ]
+  ],
+  "1168": [
+   [
+    "L’homme s’est habitué à se lever tôt.",
+    [
+     "s’est habitué",
+     "l’homme",
+     "à",
+     "se lever",
+     "tôt"
+    ]
+   ],
+   [
+    "Le garçon s’est habitué à lire la nuit.",
+    [
+     "s’est habitué",
+     "le garçon",
+     "à",
+     "la lecture",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La femme s’est habituée au travail quotidien.",
+    [
+     "s’est habituée",
+     "la femme",
+     "à",
+     "le travail",
+     "quotidien"
+    ]
+   ]
+  ],
+  "1169": [
+   [
+    "L’enfant s’est imaginé une belle histoire.",
+    [
+     "s’est imaginé",
+     "l’enfant",
+     "une histoire",
+     "belle"
+    ]
+   ],
+   [
+    "L’homme s’est imaginé une vie meilleure.",
+    [
+     "s’est imaginé",
+     "l’homme",
+     "une vie",
+     "meilleure"
+    ]
+   ],
+   [
+    "Nous nous sommes imaginé l’avenir pendant le voyage.",
+    [
+     "nous nous sommes imaginé",
+     "l’avenir",
+     "dans",
+     "le voyage"
+    ]
+   ]
+  ],
+  "1170": [
+   [
+    "L’homme a évité le problème avec sagesse.",
+    [
+     "a évité",
+     "l’homme",
+     "le problème",
+     "avec sagesse"
+    ]
+   ],
+   [
+    "La voiture a évité l’obstacle sur la route.",
+    [
+     "a évité",
+     "la voiture",
+     "l’obstacle",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "Nous avons évité de parler du sujet.",
+    [
+     "nous avons évité",
+     "la conversation",
+     "sur",
+     "le sujet"
+    ]
+   ]
+  ],
+  "1171": [
+   [
+    "Les gens se sont rassemblés au marché.",
+    [
+     "se sont rassemblés",
+     "les gens",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Les amis se sont rassemblés autour de la table.",
+    [
+     "se sont rassemblés",
+     "les amis",
+     "autour de",
+     "la table"
+    ]
+   ],
+   [
+    "L’eau s’est amassée dans le récipient.",
+    [
+     "s’est amassée",
+     "l’eau",
+     "dans",
+     "le récipient"
+    ]
+   ]
+  ],
+  "1172": [
+   [
+    "Les rations ont été réparties entre les soldats.",
+    [
+     "ont été réparties",
+     "les rations",
+     "entre",
+     "les soldats"
+    ]
+   ],
+   [
+    "Le bénéfice s’est réparti entre les associés.",
+    [
+     "s’est réparti",
+     "le bénéfice",
+     "entre",
+     "les associés"
+    ]
+   ],
+   [
+    "Les questions ont été réparties entre les élèves.",
+    [
+     "ont été réparties",
+     "les questions",
+     "entre",
+     "les élèves"
+    ]
+   ]
+  ],
+  "1173": [
+   [
+    "L’homme possédait une maison en ville.",
+    [
+     "possédait",
+     "l’homme",
+     "une maison",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "L’entreprise possédait beaucoup d’usines.",
+    [
+     "possédait",
+     "l’entreprise",
+     "des usines",
+     "nombreuses"
+    ]
+   ],
+   [
+    "L’agriculteur possédait une vaste terre.",
+    [
+     "possédait",
+     "l’agriculteur",
+     "une terre",
+     "vaste"
+    ]
+   ]
+  ],
+  "1174": [
+   [
+    "L’homme croyait que la décision était juste.",
+    [
+     "croyait",
+     "l’homme",
+     "que",
+     "la décision",
+     "juste"
+    ]
+   ],
+   [
+    "L’étudiant était convaincu de l’importance de la leçon.",
+    [
+     "était convaincu",
+     "l’étudiant",
+     "de",
+     "l’importance",
+     "de la leçon"
+    ]
+   ],
+   [
+    "Les gens ont cru à la véracité de la nouvelle.",
+    [
+     "ont cru",
+     "les gens",
+     "à",
+     "la véracité",
+     "de la nouvelle"
+    ]
+   ]
+  ],
+  "1175": [
+   [
+    "Le garçon a rejoint l’équipe.",
+    [
+     "a rejoint",
+     "le garçon",
+     "à",
+     "l’équipe"
+    ]
+   ],
+   [
+    "L’employé a adhéré au syndicat.",
+    [
+     "a adhéré",
+     "l’employé",
+     "à",
+     "le syndicat"
+    ]
+   ],
+   [
+    "L’ami a rejoint le groupe.",
+    [
+     "a rejoint",
+     "l’ami",
+     "à",
+     "le groupe"
+    ]
+   ]
+  ]
+ }
+}

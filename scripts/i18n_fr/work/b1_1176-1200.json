@@ -1,0 +1,860 @@
+{
+ "words": {
+  "1176": [
+   "conserver / garder",
+   "la conservation"
+  ],
+  "1177": [
+   "se fâcher / être agacé",
+   "l’agacement / le mécontentement"
+  ],
+  "1178": [
+   "récupérer / reprendre",
+   "la récupération"
+  ],
+  "1179": [
+   "se retirer",
+   "le retrait"
+  ],
+  "1180": [
+   "sous-estimer / mépriser",
+   "le mépris / la sous-estimation"
+  ],
+  "1181": [
+   "prendre des précautions",
+   "la précaution / la prudence"
+  ],
+  "1182": [
+   "s’étendre",
+   "l’extension"
+  ],
+  "1183": [
+   "se renverser / se retourner",
+   "le renversement / le coup d’État"
+  ],
+  "1184": [
+   "brûler",
+   "l’incendie / le fait de brûler"
+  ],
+  "1185": [
+   "se laver / faire ses ablutions",
+   "le lavage"
+  ],
+  "1186": [
+   "coopérer",
+   "la coopération"
+  ],
+  "1187": [
+   "reculer / se rétracter",
+   "le recul / le désistement"
+  ],
+  "1188": [
+   "agir / se comporter",
+   "le comportement / l’action"
+  ],
+  "1189": [
+   "s’imprimer / s’ancrer",
+   "l’empreinte"
+  ],
+  "1190": [
+   "enquêter / examiner à fond",
+   "l’enquête"
+  ],
+  "1191": [
+   "s’en remettre à / recourir à l’arbitrage",
+   "l’arbitrage"
+  ],
+  "1192": [
+   "rejoindre / se joindre à",
+   "l’adhésion"
+  ],
+  "1193": [
+   "exploiter",
+   "l’exploitation / le rendement"
+  ],
+  "1194": [
+   "être émerveillé",
+   "l’émerveillement / l’admiration"
+  ],
+  "1195": [
+   "être fier / puissant",
+   "la fierté"
+  ],
+  "1196": [
+   "se détendre",
+   "la détente"
+  ],
+  "1197": [
+   "être seul / s’isoler",
+   "la solitude"
+  ],
+  "1198": [
+   "reprendre ses esprits / se réveiller",
+   "le réveil"
+  ],
+  "1199": [
+   "avoir la ferme intention",
+   "l’intention"
+  ],
+  "1200": [
+   "approuver / trouver bon",
+   "l’approbation"
+  ]
+ },
+ "sentences": {
+  "1176": [
+   [
+    "L’homme a conservé les anciens documents.",
+    [
+     "a conservé",
+     "l’homme",
+     "les documents",
+     "anciens"
+    ]
+   ],
+   [
+    "La femme a conservé les précieuses photos.",
+    [
+     "a conservé",
+     "la femme",
+     "les photos",
+     "précieuses"
+    ]
+   ],
+   [
+    "Nous avons gardé les clés dans le tiroir.",
+    [
+     "nous avons gardé",
+     "les clés",
+     "dans",
+     "le tiroir"
+    ]
+   ]
+  ],
+  "1177": [
+   [
+    "L’homme s’est agacé du bruit.",
+    [
+     "s’est agacé",
+     "l’homme",
+     "de",
+     "le bruit"
+    ]
+   ],
+   [
+    "Le garçon s’est fâché de la mauvaise nouvelle.",
+    [
+     "s’est fâché",
+     "le garçon",
+     "de",
+     "la nouvelle",
+     "mauvaise"
+    ]
+   ],
+   [
+    "La femme s’est agacée du retard.",
+    [
+     "s’est agacée",
+     "la femme",
+     "de",
+     "le retard"
+    ]
+   ]
+  ],
+  "1178": [
+   [
+    "L’homme a récupéré son argent à la banque.",
+    [
+     "a récupéré",
+     "l’homme",
+     "son argent",
+     "de",
+     "la banque"
+    ]
+   ],
+   [
+    "L’entreprise a repris les marchandises retournées.",
+    [
+     "a repris",
+     "l’entreprise",
+     "les marchandises",
+     "retournées"
+    ]
+   ],
+   [
+    "Nous avons récupéré le sac dans le train.",
+    [
+     "nous avons récupéré",
+     "le sac",
+     "dans",
+     "le train"
+    ]
+   ]
+  ],
+  "1179": [
+   [
+    "L’homme s’est retiré de la vie publique.",
+    [
+     "s’est retiré",
+     "l’homme",
+     "de la vie",
+     "publique"
+    ]
+   ],
+   [
+    "L’ouvrier a quitté le travail après la fatigue.",
+    [
+     "s’est retiré",
+     "l’ouvrier",
+     "du travail",
+     "après",
+     "la peine"
+    ]
+   ],
+   [
+    "La femme s’est éloignée des amis ces jours-ci.",
+    [
+     "s’est éloignée",
+     "la femme",
+     "des amis",
+     "dans",
+     "ces",
+     "jours"
+    ]
+   ]
+  ],
+  "1180": [
+   [
+    "Le directeur a sous-estimé le talent de l’employé.",
+    [
+     "a sous-estimé",
+     "le directeur",
+     "le talent",
+     "de l’employé"
+    ]
+   ],
+   [
+    "L’homme a sous-estimé le danger du voyage.",
+    [
+     "a sous-estimé",
+     "l’homme",
+     "le danger",
+     "du voyage"
+    ]
+   ],
+   [
+    "Le garçon a méprisé le conseil de son père.",
+    [
+     "a méprisé",
+     "le garçon",
+     "le conseil",
+     "du père"
+    ]
+   ]
+  ],
+  "1181": [
+   [
+    "L’homme a pris des précautions pendant le long voyage.",
+    [
+     "a pris des précautions",
+     "l’homme",
+     "dans",
+     "le voyage",
+     "long"
+    ]
+   ],
+   [
+    "Le chef a été prudent dans la planification de la bataille.",
+    [
+     "a pris des précautions",
+     "le chef",
+     "dans",
+     "la planification",
+     "de la bataille"
+    ]
+   ],
+   [
+    "La femme a pris garde pour éviter le danger.",
+    [
+     "a pris des précautions",
+     "la femme",
+     "pour éviter",
+     "le danger"
+    ]
+   ]
+  ],
+  "1182": [
+   [
+    "La route s’étendait jusqu’à la montagne.",
+    [
+     "s’étendait",
+     "la route",
+     "jusqu’à",
+     "la montagne"
+    ]
+   ],
+   [
+    "Le jardin s’étendait au bord du fleuve.",
+    [
+     "s’étendait",
+     "le jardin",
+     "sur",
+     "le bord",
+     "du fleuve"
+    ]
+   ],
+   [
+    "Les jours de congé se sont étendus sur deux semaines.",
+    [
+     "se sont étendus",
+     "les jours",
+     "du congé",
+     "deux semaines"
+    ]
+   ]
+  ],
+  "1183": [
+   [
+    "La voiture s’est renversée sur la route.",
+    [
+     "s’est renversée",
+     "la voiture",
+     "dans",
+     "la route"
+    ]
+   ],
+   [
+    "Le verre s’est renversé sur la table.",
+    [
+     "s’est renversé",
+     "le verre",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "La décision a été renversée à la fin de la réunion.",
+    [
+     "a été renversée",
+     "la décision",
+     "dans",
+     "la fin",
+     "de la réunion"
+    ]
+   ]
+  ],
+  "1184": [
+   [
+    "La maison a brûlé dans le grand incendie.",
+    [
+     "a brûlé",
+     "la maison",
+     "dans",
+     "l’incendie",
+     "grand"
+    ]
+   ],
+   [
+    "Le repas a brûlé dans la cuisine.",
+    [
+     "a brûlé",
+     "la nourriture",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "Les feuilles ont brûlé dans le feu.",
+    [
+     "ont brûlé",
+     "les feuilles",
+     "dans",
+     "le feu"
+    ]
+   ]
+  ],
+  "1185": [
+   [
+    "L’homme s’est lavé avant la prière.",
+    [
+     "s’est lavé",
+     "l’homme",
+     "avant",
+     "la prière"
+    ]
+   ],
+   [
+    "Le garçon s’est lavé à l’eau froide.",
+    [
+     "s’est lavé",
+     "le garçon",
+     "avec l’eau",
+     "froide"
+    ]
+   ],
+   [
+    "Nous nous sommes lavés après le travail aux champs.",
+    [
+     "nous nous sommes lavés",
+     "après",
+     "le travail",
+     "dans",
+     "le champ"
+    ]
+   ]
+  ],
+  "1186": [
+   [
+    "Les voisins ont coopéré à la construction du mur.",
+    [
+     "ont coopéré",
+     "les voisins",
+     "dans",
+     "la construction",
+     "du mur"
+    ]
+   ],
+   [
+    "Les élèves ont coopéré pendant la leçon.",
+    [
+     "ont coopéré",
+     "les élèves",
+     "dans",
+     "la leçon"
+    ]
+   ],
+   [
+    "Les ouvriers ont coopéré dans l’usine.",
+    [
+     "ont coopéré",
+     "les ouvriers",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "1187": [
+   [
+    "L’ouvrier est revenu sur sa décision.",
+    [
+     "est revenu",
+     "l’ouvrier",
+     "sur",
+     "sa décision"
+    ]
+   ],
+   [
+    "Le nombre a reculé au marché.",
+    [
+     "a reculé",
+     "le nombre",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "La force a diminué après la maladie.",
+    [
+     "a diminué",
+     "la force",
+     "après",
+     "la maladie"
+    ]
+   ]
+  ],
+  "1188": [
+   [
+    "L’homme a agi avec sagesse dans cette situation.",
+    [
+     "a agi",
+     "l’homme",
+     "avec sagesse",
+     "dans",
+     "la situation"
+    ]
+   ],
+   [
+    "L’employé s’est comporté de façon responsable.",
+    [
+     "s’est comporté",
+     "l’employé",
+     "avec responsabilité"
+    ]
+   ],
+   [
+    "Nous avons réagi rapidement face à l’incendie.",
+    [
+     "nous avons agi",
+     "rapidement",
+     "dans",
+     "l’incendie"
+    ]
+   ]
+  ],
+  "1189": [
+   [
+    "Le sens s’est gravé dans l’esprit de l’élève.",
+    [
+     "s’est gravé",
+     "le sens",
+     "dans",
+     "l’esprit",
+     "de l’élève"
+    ]
+   ],
+   [
+    "Le film s’est gravé dans la mémoire de tous.",
+    [
+     "s’est gravé",
+     "le film",
+     "dans",
+     "la mémoire",
+     "de tous"
+    ]
+   ],
+   [
+    "L’image s’est imprimée sur le papier.",
+    [
+     "s’est imprimée",
+     "l’image",
+     "sur",
+     "le papier"
+    ]
+   ]
+  ],
+  "1190": [
+   [
+    "Le juge a examiné la vérité à fond.",
+    [
+     "a examiné à fond",
+     "le juge",
+     "la vérité",
+     "entièrement"
+    ]
+   ],
+   [
+    "Le médecin a recherché à fond les causes de la maladie.",
+    [
+     "a examiné à fond",
+     "le médecin",
+     "les causes",
+     "de la maladie"
+    ]
+   ],
+   [
+    "Le chercheur a étudié les détails au laboratoire.",
+    [
+     "a examiné à fond",
+     "le chercheur",
+     "les détails",
+     "dans",
+     "le laboratoire"
+    ]
+   ]
+  ],
+  "1191": [
+   [
+    "Les deux hommes se sont soumis au juge.",
+    [
+     "se sont soumis",
+     "les deux hommes",
+     "à",
+     "le juge"
+    ]
+   ],
+   [
+    "L’équipe s’est soumise à l’arbitre.",
+    [
+     "s’est soumise",
+     "l’équipe",
+     "à",
+     "l’arbitre"
+    ]
+   ],
+   [
+    "Nous nous sommes référés à la raison dans la discussion.",
+    [
+     "nous nous sommes référés",
+     "à",
+     "la raison",
+     "dans",
+     "la discussion"
+    ]
+   ]
+  ],
+  "1192": [
+   [
+    "Le soldat a rejoint la nouvelle armée.",
+    [
+     "a rejoint",
+     "le soldat",
+     "à",
+     "l’armée",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Le citoyen a adhéré au parti.",
+    [
+     "a adhéré",
+     "le citoyen",
+     "à",
+     "le parti"
+    ]
+   ],
+   [
+    "Les compagnons se sont rejoints les uns les autres.",
+    [
+     "se sont rejoints",
+     "les compagnons",
+     "les uns",
+     "à",
+     "les autres"
+    ]
+   ]
+  ],
+  "1193": [
+   [
+    "Le propriétaire de l’usine a exploité les ouvriers.",
+    [
+     "a exploité",
+     "le propriétaire",
+     "de l’usine",
+     "les ouvriers"
+    ]
+   ],
+   [
+    "L’homme a profité de l’occasion pour réussir.",
+    [
+     "a exploité",
+     "l’homme",
+     "l’occasion",
+     "pour la réussite"
+    ]
+   ],
+   [
+    "L’agriculteur a exploité la terre au printemps.",
+    [
+     "a exploité",
+     "l’agriculteur",
+     "la terre",
+     "dans",
+     "le printemps"
+    ]
+   ]
+  ],
+  "1194": [
+   [
+    "L’homme s’est émerveillé devant le beau paysage.",
+    [
+     "s’est émerveillé",
+     "l’homme",
+     "devant le paysage",
+     "beau"
+    ]
+   ],
+   [
+    "L’enfant s’est émerveillé devant les nouveaux jouets.",
+    [
+     "s’est émerveillé",
+     "l’enfant",
+     "devant les jouets",
+     "nouveaux"
+    ]
+   ],
+   [
+    "Les personnes présentes ont été éblouies par le discours.",
+    [
+     "ont été éblouis",
+     "les présents",
+     "par le discours"
+    ]
+   ]
+  ],
+  "1195": [
+   [
+    "L’homme tirait sa fierté de son honnêteté.",
+    [
+     "a été fier",
+     "l’homme",
+     "de son honnêteté"
+    ]
+   ],
+   [
+    "L’ouvrier était fier de son travail soigné.",
+    [
+     "a été fier",
+     "l’ouvrier",
+     "de son travail",
+     "soigné"
+    ]
+   ],
+   [
+    "Le peuple était fier de sa patrie.",
+    [
+     "a été fier",
+     "le peuple",
+     "de sa patrie"
+    ]
+   ]
+  ],
+  "1196": [
+   [
+    "L’homme s’est détendu après le long travail.",
+    [
+     "s’est détendu",
+     "l’homme",
+     "après",
+     "le travail",
+     "long"
+    ]
+   ],
+   [
+    "Le corps s’est détendu dans l’eau chaude.",
+    [
+     "s’est détendu",
+     "le corps",
+     "dans",
+     "l’eau",
+     "chaude"
+    ]
+   ],
+   [
+    "Les ouvriers se sont détendus pendant les vacances.",
+    [
+     "se sont détendus",
+     "les ouvriers",
+     "dans",
+     "les vacances"
+    ]
+   ]
+  ],
+  "1197": [
+   [
+    "L’homme était seul dans la pièce.",
+    [
+     "était seul",
+     "l’homme",
+     "dans",
+     "la pièce"
+    ]
+   ],
+   [
+    "L’artiste était seul avec son travail dans l’atelier.",
+    [
+     "était seul",
+     "l’artiste",
+     "avec son travail",
+     "dans",
+     "l’atelier"
+    ]
+   ],
+   [
+    "Le garçon est resté seul, loin de ses amis, le soir.",
+    [
+     "est resté seul",
+     "le garçon",
+     "loin de",
+     "ses amis",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1198": [
+   [
+    "L’homme s’est réveillé de son profond sommeil.",
+    [
+     "s’est réveillé",
+     "l’homme",
+     "de",
+     "le sommeil",
+     "profond"
+    ]
+   ],
+   [
+    "L’enfant s’est réveillé de son rêve.",
+    [
+     "s’est réveillé",
+     "l’enfant",
+     "de",
+     "le rêve"
+    ]
+   ],
+   [
+    "La femme a repris connaissance à l’hôpital après son évanouissement.",
+    [
+     "a repris ses esprits",
+     "la femme",
+     "de",
+     "l’évanouissement",
+     "dans",
+     "l’hôpital"
+    ]
+   ]
+  ],
+  "1199": [
+   [
+    "L’homme avait la ferme intention d’apprendre la langue.",
+    [
+     "avait l’intention",
+     "l’homme",
+     "de",
+     "apprendre",
+     "la langue"
+    ]
+   ],
+   [
+    "L’étudiant était déterminé à s’appliquer pendant la leçon.",
+    [
+     "avait l’intention",
+     "l’étudiant",
+     "de",
+     "s’appliquer",
+     "dans",
+     "la leçon"
+    ]
+   ],
+   [
+    "Nous avions la ferme intention de voyager en été.",
+    [
+     "nous avions l’intention",
+     "de",
+     "voyager",
+     "dans",
+     "l’été"
+    ]
+   ]
+  ],
+  "1200": [
+   [
+    "Le directeur a trouvé bonne l’idée de l’employé.",
+    [
+     "a trouvé bon",
+     "le directeur",
+     "l’idée",
+     "de l’employé"
+    ]
+   ],
+   [
+    "Le public a apprécié la prestation au théâtre.",
+    [
+     "a apprécié",
+     "le public",
+     "la prestation",
+     "dans",
+     "le théâtre"
+    ]
+   ],
+   [
+    "Le père a approuvé la conduite de son fils.",
+    [
+     "a approuvé",
+     "le père",
+     "la conduite",
+     "de son fils"
+    ]
+   ]
+  ]
+ }
+}

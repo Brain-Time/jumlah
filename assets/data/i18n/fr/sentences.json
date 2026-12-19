@@ -36384,5 +36384,1704 @@
 "des clés",
 "nombreuses"
 ]
+},
+{
+"word_id": 1151,
+"index": 0,
+"translation": "L’étudiant s’est renseigné sur l’heure.",
+"analysis": [
+"s’est renseigné",
+"l’étudiant",
+"sur",
+"l’heure"
+]
+},
+{
+"word_id": 1151,
+"index": 1,
+"translation": "L’homme a pris des nouvelles de ses voisins.",
+"analysis": [
+"a demandé",
+"l’homme",
+"sur",
+"les nouvelles",
+"des voisins"
+]
+},
+{
+"word_id": 1151,
+"index": 2,
+"translation": "Nous nous sommes renseignés sur l’emplacement du marché.",
+"analysis": [
+"nous nous sommes renseignés",
+"sur",
+"l’emplacement",
+"du marché"
+]
+},
+{
+"word_id": 1152,
+"index": 0,
+"translation": "Le directeur a convoqué les employés à la réunion.",
+"analysis": [
+"a convoqué",
+"le directeur",
+"les employés",
+"à",
+"la réunion"
+]
+},
+{
+"word_id": 1152,
+"index": 1,
+"translation": "La femme a fait venir le médecin à la maison.",
+"analysis": [
+"a fait venir",
+"la femme",
+"le médecin",
+"à",
+"la maison"
+]
+},
+{
+"word_id": 1152,
+"index": 2,
+"translation": "Le juge a convoqué les témoins au tribunal.",
+"analysis": [
+"a convoqué",
+"le juge",
+"les témoins",
+"à",
+"le tribunal"
+]
+},
+{
+"word_id": 1153,
+"index": 0,
+"translation": "Le garçon s’est éloigné du feu.",
+"analysis": [
+"s’est éloigné",
+"le garçon",
+"de",
+"le feu"
+]
+},
+{
+"word_id": 1153,
+"index": 1,
+"translation": "Le bateau s’est éloigné de la côte.",
+"analysis": [
+"s’est éloigné",
+"le bateau",
+"de",
+"la côte"
+]
+},
+{
+"word_id": 1153,
+"index": 2,
+"translation": "Nous nous sommes éloignés du sujet pendant la discussion.",
+"analysis": [
+"nous nous sommes éloignés",
+"du",
+"sujet",
+"dans",
+"la discussion"
+]
+},
+{
+"word_id": 1154,
+"index": 0,
+"translation": "L’homme a été économe dans ses dépenses.",
+"analysis": [
+"a été économe",
+"l’homme",
+"dans",
+"ses dépenses"
+]
+},
+{
+"word_id": 1154,
+"index": 1,
+"translation": "La femme a économisé en achetant les provisions.",
+"analysis": [
+"a été économe",
+"la femme",
+"dans",
+"l’achat",
+"des provisions"
+]
+},
+{
+"word_id": 1154,
+"index": 2,
+"translation": "Nous avons économisé l’eau en été.",
+"analysis": [
+"nous avons économisé",
+"sur",
+"l’eau",
+"dans",
+"l’été"
+]
+},
+{
+"word_id": 1155,
+"index": 0,
+"translation": "La réunion a eu lieu dans la ville.",
+"analysis": [
+"a eu lieu",
+"la réunion",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1155,
+"index": 1,
+"translation": "La conférence a eu lieu au Caire.",
+"analysis": [
+"a eu lieu",
+"la conférence",
+"dans",
+"Le Caire"
+]
+},
+{
+"word_id": 1155,
+"index": 2,
+"translation": "Le conseil s’est tenu dans la grande salle.",
+"analysis": [
+"s’est tenu",
+"le conseil",
+"dans",
+"la salle",
+"grande"
+]
+},
+{
+"word_id": 1156,
+"index": 0,
+"translation": "Le chanteur est devenu célèbre dans tous les pays.",
+"analysis": [
+"est devenu célèbre",
+"le chanteur",
+"dans",
+"tous",
+"les pays"
+]
+},
+{
+"word_id": 1156,
+"index": 1,
+"translation": "Le livre est devenu célèbre à l’université.",
+"analysis": [
+"est devenu célèbre",
+"le livre",
+"dans",
+"l’université"
+]
+},
+{
+"word_id": 1156,
+"index": 2,
+"translation": "La ville est devenue célèbre grâce à sa belle montagne.",
+"analysis": [
+"est devenue célèbre",
+"la ville",
+"par la montagne",
+"belle"
+]
+},
+{
+"word_id": 1157,
+"index": 0,
+"translation": "L’homme a refusé de fumer.",
+"analysis": [
+"s’est abstenu",
+"l’homme",
+"de",
+"fumer"
+]
+},
+{
+"word_id": 1157,
+"index": 1,
+"translation": "La femme a refusé de répondre.",
+"analysis": [
+"s’est abstenue",
+"la femme",
+"de",
+"répondre"
+]
+},
+{
+"word_id": 1157,
+"index": 2,
+"translation": "Nous avons renoncé au voyage pendant la tempête.",
+"analysis": [
+"nous nous sommes abstenus",
+"de",
+"le voyage",
+"dans",
+"la tempête"
+]
+},
+{
+"word_id": 1158,
+"index": 0,
+"translation": "Le soldat a supporté la chaleur du désert.",
+"analysis": [
+"a supporté",
+"le soldat",
+"la chaleur",
+"dans",
+"le désert"
+]
+},
+{
+"word_id": 1158,
+"index": 1,
+"translation": "L’homme a supporté la douleur avec patience.",
+"analysis": [
+"a supporté",
+"l’homme",
+"la douleur",
+"avec patience"
+]
+},
+{
+"word_id": 1158,
+"index": 2,
+"translation": "Nous avons supporté l’attente à la gare.",
+"analysis": [
+"nous avons supporté",
+"l’attente",
+"dans",
+"la gare"
+]
+},
+{
+"word_id": 1159,
+"index": 0,
+"translation": "L’homme a pris plaisir à lire le soir.",
+"analysis": [
+"a pris plaisir",
+"l’homme",
+"à la lecture",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1159,
+"index": 1,
+"translation": "Les enfants ont profité du voyage.",
+"analysis": [
+"ont profité",
+"les enfants",
+"du voyage"
+]
+},
+{
+"word_id": 1159,
+"index": 2,
+"translation": "Nous avons profité de la vue depuis la montagne.",
+"analysis": [
+"nous avons profité",
+"de la vue",
+"depuis",
+"la montagne"
+]
+},
+{
+"word_id": 1160,
+"index": 0,
+"translation": "Le garçon s’est attaché à sa mère.",
+"analysis": [
+"s’est attaché",
+"le garçon",
+"à sa mère"
+]
+},
+{
+"word_id": 1160,
+"index": 1,
+"translation": "L’homme s’est attaché à la nouvelle idée.",
+"analysis": [
+"s’est attaché",
+"l’homme",
+"à l’idée",
+"nouvelle"
+]
+},
+{
+"word_id": 1160,
+"index": 2,
+"translation": "La femme s’est accrochée à son ancienne vie.",
+"analysis": [
+"s’est accrochée",
+"la femme",
+"à sa vie",
+"ancienne"
+]
+},
+{
+"word_id": 1161,
+"index": 0,
+"translation": "L’armée a triomphé dans la bataille.",
+"analysis": [
+"a triomphé",
+"l’armée",
+"dans",
+"la bataille"
+]
+},
+{
+"word_id": 1161,
+"index": 1,
+"translation": "L’équipe a gagné le match.",
+"analysis": [
+"a gagné",
+"l’équipe",
+"dans",
+"le match"
+]
+},
+{
+"word_id": 1161,
+"index": 2,
+"translation": "La vérité a triomphé à la fin.",
+"analysis": [
+"a triomphé",
+"la vérité",
+"dans",
+"la fin"
+]
+},
+{
+"word_id": 1162,
+"index": 0,
+"translation": "La maison a pu accueillir tous les invités.",
+"analysis": [
+"a pu accueillir",
+"la maison",
+"tous",
+"les invités"
+]
+},
+{
+"word_id": 1162,
+"index": 1,
+"translation": "Le livre a traité le sujet entièrement.",
+"analysis": [
+"a embrassé",
+"le livre",
+"le sujet",
+"entièrement"
+]
+},
+{
+"word_id": 1162,
+"index": 2,
+"translation": "La salle a pu accueillir cent personnes.",
+"analysis": [
+"a pu accueillir",
+"la salle",
+"les cent",
+"personnes"
+]
+},
+{
+"word_id": 1163,
+"index": 0,
+"translation": "L’homme a demandé l’aide de son ami pour le travail.",
+"analysis": [
+"a demandé de l’aide",
+"l’homme",
+"à son ami",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1163,
+"index": 1,
+"translation": "L’entreprise a fait appel à des experts.",
+"analysis": [
+"a fait appel",
+"l’entreprise",
+"aux experts"
+]
+},
+{
+"word_id": 1163,
+"index": 2,
+"translation": "Nous nous sommes aidés du livre pendant la leçon.",
+"analysis": [
+"nous nous sommes aidés",
+"du livre",
+"dans",
+"la leçon"
+]
+},
+{
+"word_id": 1164,
+"index": 0,
+"translation": "L’armée s’est emparée de la ville.",
+"analysis": [
+"s’est emparée",
+"l’armée",
+"de",
+"la ville"
+]
+},
+{
+"word_id": 1164,
+"index": 1,
+"translation": "La peur s’est emparée des gens.",
+"analysis": [
+"s’est emparée",
+"la peur",
+"de",
+"les gens"
+]
+},
+{
+"word_id": 1164,
+"index": 2,
+"translation": "L’homme s’est emparé du sac.",
+"analysis": [
+"s’est emparé",
+"l’homme",
+"de",
+"le sac"
+]
+},
+{
+"word_id": 1165,
+"index": 0,
+"translation": "L’homme s’est vengé du voleur.",
+"analysis": [
+"s’est vengé",
+"l’homme",
+"de",
+"le voleur"
+]
+},
+{
+"word_id": 1165,
+"index": 1,
+"translation": "La femme s’est vengée de l’oppresseur.",
+"analysis": [
+"s’est vengée",
+"la femme",
+"de",
+"l’oppresseur"
+]
+},
+{
+"word_id": 1165,
+"index": 2,
+"translation": "Le frère s’est vengé de son ennemi.",
+"analysis": [
+"s’est vengé",
+"le frère",
+"de",
+"son ennemi"
+]
+},
+{
+"word_id": 1166,
+"index": 0,
+"translation": "L’homme s’est penché pour ramasser le stylo.",
+"analysis": [
+"s’est penché",
+"l’homme",
+"pour ramasser",
+"le stylo"
+]
+},
+{
+"word_id": 1166,
+"index": 1,
+"translation": "L’arbre s’est courbé pendant la tempête.",
+"analysis": [
+"s’est courbé",
+"l’arbre",
+"dans",
+"la tempête"
+]
+},
+{
+"word_id": 1166,
+"index": 2,
+"translation": "L’étudiant s’est penché sur le cahier.",
+"analysis": [
+"s’est penché",
+"l’étudiant",
+"sur",
+"le cahier"
+]
+},
+{
+"word_id": 1167,
+"index": 0,
+"translation": "L’homme s’est rassuré après la bonne nouvelle.",
+"analysis": [
+"s’est rassuré",
+"l’homme",
+"après",
+"la nouvelle",
+"bonne"
+]
+},
+{
+"word_id": 1167,
+"index": 1,
+"translation": "Le cœur s’est apaisé lors de la rencontre.",
+"analysis": [
+"s’est apaisé",
+"le cœur",
+"lors de",
+"la rencontre"
+]
+},
+{
+"word_id": 1167,
+"index": 2,
+"translation": "Le peuple a eu confiance en la décision.",
+"analysis": [
+"a eu confiance",
+"le peuple",
+"en",
+"la décision"
+]
+},
+{
+"word_id": 1168,
+"index": 0,
+"translation": "L’homme s’est habitué à se lever tôt.",
+"analysis": [
+"s’est habitué",
+"l’homme",
+"à",
+"se lever",
+"tôt"
+]
+},
+{
+"word_id": 1168,
+"index": 1,
+"translation": "Le garçon s’est habitué à lire la nuit.",
+"analysis": [
+"s’est habitué",
+"le garçon",
+"à",
+"la lecture",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1168,
+"index": 2,
+"translation": "La femme s’est habituée au travail quotidien.",
+"analysis": [
+"s’est habituée",
+"la femme",
+"à",
+"le travail",
+"quotidien"
+]
+},
+{
+"word_id": 1169,
+"index": 0,
+"translation": "L’enfant s’est imaginé une belle histoire.",
+"analysis": [
+"s’est imaginé",
+"l’enfant",
+"une histoire",
+"belle"
+]
+},
+{
+"word_id": 1169,
+"index": 1,
+"translation": "L’homme s’est imaginé une vie meilleure.",
+"analysis": [
+"s’est imaginé",
+"l’homme",
+"une vie",
+"meilleure"
+]
+},
+{
+"word_id": 1169,
+"index": 2,
+"translation": "Nous nous sommes imaginé l’avenir pendant le voyage.",
+"analysis": [
+"nous nous sommes imaginé",
+"l’avenir",
+"dans",
+"le voyage"
+]
+},
+{
+"word_id": 1170,
+"index": 0,
+"translation": "L’homme a évité le problème avec sagesse.",
+"analysis": [
+"a évité",
+"l’homme",
+"le problème",
+"avec sagesse"
+]
+},
+{
+"word_id": 1170,
+"index": 1,
+"translation": "La voiture a évité l’obstacle sur la route.",
+"analysis": [
+"a évité",
+"la voiture",
+"l’obstacle",
+"sur",
+"la route"
+]
+},
+{
+"word_id": 1170,
+"index": 2,
+"translation": "Nous avons évité de parler du sujet.",
+"analysis": [
+"nous avons évité",
+"la conversation",
+"sur",
+"le sujet"
+]
+},
+{
+"word_id": 1171,
+"index": 0,
+"translation": "Les gens se sont rassemblés au marché.",
+"analysis": [
+"se sont rassemblés",
+"les gens",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1171,
+"index": 1,
+"translation": "Les amis se sont rassemblés autour de la table.",
+"analysis": [
+"se sont rassemblés",
+"les amis",
+"autour de",
+"la table"
+]
+},
+{
+"word_id": 1171,
+"index": 2,
+"translation": "L’eau s’est amassée dans le récipient.",
+"analysis": [
+"s’est amassée",
+"l’eau",
+"dans",
+"le récipient"
+]
+},
+{
+"word_id": 1172,
+"index": 0,
+"translation": "Les rations ont été réparties entre les soldats.",
+"analysis": [
+"ont été réparties",
+"les rations",
+"entre",
+"les soldats"
+]
+},
+{
+"word_id": 1172,
+"index": 1,
+"translation": "Le bénéfice s’est réparti entre les associés.",
+"analysis": [
+"s’est réparti",
+"le bénéfice",
+"entre",
+"les associés"
+]
+},
+{
+"word_id": 1172,
+"index": 2,
+"translation": "Les questions ont été réparties entre les élèves.",
+"analysis": [
+"ont été réparties",
+"les questions",
+"entre",
+"les élèves"
+]
+},
+{
+"word_id": 1173,
+"index": 0,
+"translation": "L’homme possédait une maison en ville.",
+"analysis": [
+"possédait",
+"l’homme",
+"une maison",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1173,
+"index": 1,
+"translation": "L’entreprise possédait beaucoup d’usines.",
+"analysis": [
+"possédait",
+"l’entreprise",
+"des usines",
+"nombreuses"
+]
+},
+{
+"word_id": 1173,
+"index": 2,
+"translation": "L’agriculteur possédait une vaste terre.",
+"analysis": [
+"possédait",
+"l’agriculteur",
+"une terre",
+"vaste"
+]
+},
+{
+"word_id": 1174,
+"index": 0,
+"translation": "L’homme croyait que la décision était juste.",
+"analysis": [
+"croyait",
+"l’homme",
+"que",
+"la décision",
+"juste"
+]
+},
+{
+"word_id": 1174,
+"index": 1,
+"translation": "L’étudiant était convaincu de l’importance de la leçon.",
+"analysis": [
+"était convaincu",
+"l’étudiant",
+"de",
+"l’importance",
+"de la leçon"
+]
+},
+{
+"word_id": 1174,
+"index": 2,
+"translation": "Les gens ont cru à la véracité de la nouvelle.",
+"analysis": [
+"ont cru",
+"les gens",
+"à",
+"la véracité",
+"de la nouvelle"
+]
+},
+{
+"word_id": 1175,
+"index": 0,
+"translation": "Le garçon a rejoint l’équipe.",
+"analysis": [
+"a rejoint",
+"le garçon",
+"à",
+"l’équipe"
+]
+},
+{
+"word_id": 1175,
+"index": 1,
+"translation": "L’employé a adhéré au syndicat.",
+"analysis": [
+"a adhéré",
+"l’employé",
+"à",
+"le syndicat"
+]
+},
+{
+"word_id": 1175,
+"index": 2,
+"translation": "L’ami a rejoint le groupe.",
+"analysis": [
+"a rejoint",
+"l’ami",
+"à",
+"le groupe"
+]
+},
+{
+"word_id": 1176,
+"index": 0,
+"translation": "L’homme a conservé les anciens documents.",
+"analysis": [
+"a conservé",
+"l’homme",
+"les documents",
+"anciens"
+]
+},
+{
+"word_id": 1176,
+"index": 1,
+"translation": "La femme a conservé les précieuses photos.",
+"analysis": [
+"a conservé",
+"la femme",
+"les photos",
+"précieuses"
+]
+},
+{
+"word_id": 1176,
+"index": 2,
+"translation": "Nous avons gardé les clés dans le tiroir.",
+"analysis": [
+"nous avons gardé",
+"les clés",
+"dans",
+"le tiroir"
+]
+},
+{
+"word_id": 1177,
+"index": 0,
+"translation": "L’homme s’est agacé du bruit.",
+"analysis": [
+"s’est agacé",
+"l’homme",
+"de",
+"le bruit"
+]
+},
+{
+"word_id": 1177,
+"index": 1,
+"translation": "Le garçon s’est fâché de la mauvaise nouvelle.",
+"analysis": [
+"s’est fâché",
+"le garçon",
+"de",
+"la nouvelle",
+"mauvaise"
+]
+},
+{
+"word_id": 1177,
+"index": 2,
+"translation": "La femme s’est agacée du retard.",
+"analysis": [
+"s’est agacée",
+"la femme",
+"de",
+"le retard"
+]
+},
+{
+"word_id": 1178,
+"index": 0,
+"translation": "L’homme a récupéré son argent à la banque.",
+"analysis": [
+"a récupéré",
+"l’homme",
+"son argent",
+"de",
+"la banque"
+]
+},
+{
+"word_id": 1178,
+"index": 1,
+"translation": "L’entreprise a repris les marchandises retournées.",
+"analysis": [
+"a repris",
+"l’entreprise",
+"les marchandises",
+"retournées"
+]
+},
+{
+"word_id": 1178,
+"index": 2,
+"translation": "Nous avons récupéré le sac dans le train.",
+"analysis": [
+"nous avons récupéré",
+"le sac",
+"dans",
+"le train"
+]
+},
+{
+"word_id": 1179,
+"index": 0,
+"translation": "L’homme s’est retiré de la vie publique.",
+"analysis": [
+"s’est retiré",
+"l’homme",
+"de la vie",
+"publique"
+]
+},
+{
+"word_id": 1179,
+"index": 1,
+"translation": "L’ouvrier a quitté le travail après la fatigue.",
+"analysis": [
+"s’est retiré",
+"l’ouvrier",
+"du travail",
+"après",
+"la peine"
+]
+},
+{
+"word_id": 1179,
+"index": 2,
+"translation": "La femme s’est éloignée des amis ces jours-ci.",
+"analysis": [
+"s’est éloignée",
+"la femme",
+"des amis",
+"dans",
+"ces",
+"jours"
+]
+},
+{
+"word_id": 1180,
+"index": 0,
+"translation": "Le directeur a sous-estimé le talent de l’employé.",
+"analysis": [
+"a sous-estimé",
+"le directeur",
+"le talent",
+"de l’employé"
+]
+},
+{
+"word_id": 1180,
+"index": 1,
+"translation": "L’homme a sous-estimé le danger du voyage.",
+"analysis": [
+"a sous-estimé",
+"l’homme",
+"le danger",
+"du voyage"
+]
+},
+{
+"word_id": 1180,
+"index": 2,
+"translation": "Le garçon a méprisé le conseil de son père.",
+"analysis": [
+"a méprisé",
+"le garçon",
+"le conseil",
+"du père"
+]
+},
+{
+"word_id": 1181,
+"index": 0,
+"translation": "L’homme a pris des précautions pendant le long voyage.",
+"analysis": [
+"a pris des précautions",
+"l’homme",
+"dans",
+"le voyage",
+"long"
+]
+},
+{
+"word_id": 1181,
+"index": 1,
+"translation": "Le chef a été prudent dans la planification de la bataille.",
+"analysis": [
+"a pris des précautions",
+"le chef",
+"dans",
+"la planification",
+"de la bataille"
+]
+},
+{
+"word_id": 1181,
+"index": 2,
+"translation": "La femme a pris garde pour éviter le danger.",
+"analysis": [
+"a pris des précautions",
+"la femme",
+"pour éviter",
+"le danger"
+]
+},
+{
+"word_id": 1182,
+"index": 0,
+"translation": "La route s’étendait jusqu’à la montagne.",
+"analysis": [
+"s’étendait",
+"la route",
+"jusqu’à",
+"la montagne"
+]
+},
+{
+"word_id": 1182,
+"index": 1,
+"translation": "Le jardin s’étendait au bord du fleuve.",
+"analysis": [
+"s’étendait",
+"le jardin",
+"sur",
+"le bord",
+"du fleuve"
+]
+},
+{
+"word_id": 1182,
+"index": 2,
+"translation": "Les jours de congé se sont étendus sur deux semaines.",
+"analysis": [
+"se sont étendus",
+"les jours",
+"du congé",
+"deux semaines"
+]
+},
+{
+"word_id": 1183,
+"index": 0,
+"translation": "La voiture s’est renversée sur la route.",
+"analysis": [
+"s’est renversée",
+"la voiture",
+"dans",
+"la route"
+]
+},
+{
+"word_id": 1183,
+"index": 1,
+"translation": "Le verre s’est renversé sur la table.",
+"analysis": [
+"s’est renversé",
+"le verre",
+"sur",
+"la table"
+]
+},
+{
+"word_id": 1183,
+"index": 2,
+"translation": "La décision a été renversée à la fin de la réunion.",
+"analysis": [
+"a été renversée",
+"la décision",
+"dans",
+"la fin",
+"de la réunion"
+]
+},
+{
+"word_id": 1184,
+"index": 0,
+"translation": "La maison a brûlé dans le grand incendie.",
+"analysis": [
+"a brûlé",
+"la maison",
+"dans",
+"l’incendie",
+"grand"
+]
+},
+{
+"word_id": 1184,
+"index": 1,
+"translation": "Le repas a brûlé dans la cuisine.",
+"analysis": [
+"a brûlé",
+"la nourriture",
+"dans",
+"la cuisine"
+]
+},
+{
+"word_id": 1184,
+"index": 2,
+"translation": "Les feuilles ont brûlé dans le feu.",
+"analysis": [
+"ont brûlé",
+"les feuilles",
+"dans",
+"le feu"
+]
+},
+{
+"word_id": 1185,
+"index": 0,
+"translation": "L’homme s’est lavé avant la prière.",
+"analysis": [
+"s’est lavé",
+"l’homme",
+"avant",
+"la prière"
+]
+},
+{
+"word_id": 1185,
+"index": 1,
+"translation": "Le garçon s’est lavé à l’eau froide.",
+"analysis": [
+"s’est lavé",
+"le garçon",
+"avec l’eau",
+"froide"
+]
+},
+{
+"word_id": 1185,
+"index": 2,
+"translation": "Nous nous sommes lavés après le travail aux champs.",
+"analysis": [
+"nous nous sommes lavés",
+"après",
+"le travail",
+"dans",
+"le champ"
+]
+},
+{
+"word_id": 1186,
+"index": 0,
+"translation": "Les voisins ont coopéré à la construction du mur.",
+"analysis": [
+"ont coopéré",
+"les voisins",
+"dans",
+"la construction",
+"du mur"
+]
+},
+{
+"word_id": 1186,
+"index": 1,
+"translation": "Les élèves ont coopéré pendant la leçon.",
+"analysis": [
+"ont coopéré",
+"les élèves",
+"dans",
+"la leçon"
+]
+},
+{
+"word_id": 1186,
+"index": 2,
+"translation": "Les ouvriers ont coopéré dans l’usine.",
+"analysis": [
+"ont coopéré",
+"les ouvriers",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1187,
+"index": 0,
+"translation": "L’ouvrier est revenu sur sa décision.",
+"analysis": [
+"est revenu",
+"l’ouvrier",
+"sur",
+"sa décision"
+]
+},
+{
+"word_id": 1187,
+"index": 1,
+"translation": "Le nombre a reculé au marché.",
+"analysis": [
+"a reculé",
+"le nombre",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1187,
+"index": 2,
+"translation": "La force a diminué après la maladie.",
+"analysis": [
+"a diminué",
+"la force",
+"après",
+"la maladie"
+]
+},
+{
+"word_id": 1188,
+"index": 0,
+"translation": "L’homme a agi avec sagesse dans cette situation.",
+"analysis": [
+"a agi",
+"l’homme",
+"avec sagesse",
+"dans",
+"la situation"
+]
+},
+{
+"word_id": 1188,
+"index": 1,
+"translation": "L’employé s’est comporté de façon responsable.",
+"analysis": [
+"s’est comporté",
+"l’employé",
+"avec responsabilité"
+]
+},
+{
+"word_id": 1188,
+"index": 2,
+"translation": "Nous avons réagi rapidement face à l’incendie.",
+"analysis": [
+"nous avons agi",
+"rapidement",
+"dans",
+"l’incendie"
+]
+},
+{
+"word_id": 1189,
+"index": 0,
+"translation": "Le sens s’est gravé dans l’esprit de l’élève.",
+"analysis": [
+"s’est gravé",
+"le sens",
+"dans",
+"l’esprit",
+"de l’élève"
+]
+},
+{
+"word_id": 1189,
+"index": 1,
+"translation": "Le film s’est gravé dans la mémoire de tous.",
+"analysis": [
+"s’est gravé",
+"le film",
+"dans",
+"la mémoire",
+"de tous"
+]
+},
+{
+"word_id": 1189,
+"index": 2,
+"translation": "L’image s’est imprimée sur le papier.",
+"analysis": [
+"s’est imprimée",
+"l’image",
+"sur",
+"le papier"
+]
+},
+{
+"word_id": 1190,
+"index": 0,
+"translation": "Le juge a examiné la vérité à fond.",
+"analysis": [
+"a examiné à fond",
+"le juge",
+"la vérité",
+"entièrement"
+]
+},
+{
+"word_id": 1190,
+"index": 1,
+"translation": "Le médecin a recherché à fond les causes de la maladie.",
+"analysis": [
+"a examiné à fond",
+"le médecin",
+"les causes",
+"de la maladie"
+]
+},
+{
+"word_id": 1190,
+"index": 2,
+"translation": "Le chercheur a étudié les détails au laboratoire.",
+"analysis": [
+"a examiné à fond",
+"le chercheur",
+"les détails",
+"dans",
+"le laboratoire"
+]
+},
+{
+"word_id": 1191,
+"index": 0,
+"translation": "Les deux hommes se sont soumis au juge.",
+"analysis": [
+"se sont soumis",
+"les deux hommes",
+"à",
+"le juge"
+]
+},
+{
+"word_id": 1191,
+"index": 1,
+"translation": "L’équipe s’est soumise à l’arbitre.",
+"analysis": [
+"s’est soumise",
+"l’équipe",
+"à",
+"l’arbitre"
+]
+},
+{
+"word_id": 1191,
+"index": 2,
+"translation": "Nous nous sommes référés à la raison dans la discussion.",
+"analysis": [
+"nous nous sommes référés",
+"à",
+"la raison",
+"dans",
+"la discussion"
+]
+},
+{
+"word_id": 1192,
+"index": 0,
+"translation": "Le soldat a rejoint la nouvelle armée.",
+"analysis": [
+"a rejoint",
+"le soldat",
+"à",
+"l’armée",
+"nouvelle"
+]
+},
+{
+"word_id": 1192,
+"index": 1,
+"translation": "Le citoyen a adhéré au parti.",
+"analysis": [
+"a adhéré",
+"le citoyen",
+"à",
+"le parti"
+]
+},
+{
+"word_id": 1192,
+"index": 2,
+"translation": "Les compagnons se sont rejoints les uns les autres.",
+"analysis": [
+"se sont rejoints",
+"les compagnons",
+"les uns",
+"à",
+"les autres"
+]
+},
+{
+"word_id": 1193,
+"index": 0,
+"translation": "Le propriétaire de l’usine a exploité les ouvriers.",
+"analysis": [
+"a exploité",
+"le propriétaire",
+"de l’usine",
+"les ouvriers"
+]
+},
+{
+"word_id": 1193,
+"index": 1,
+"translation": "L’homme a profité de l’occasion pour réussir.",
+"analysis": [
+"a exploité",
+"l’homme",
+"l’occasion",
+"pour la réussite"
+]
+},
+{
+"word_id": 1193,
+"index": 2,
+"translation": "L’agriculteur a exploité la terre au printemps.",
+"analysis": [
+"a exploité",
+"l’agriculteur",
+"la terre",
+"dans",
+"le printemps"
+]
+},
+{
+"word_id": 1194,
+"index": 0,
+"translation": "L’homme s’est émerveillé devant le beau paysage.",
+"analysis": [
+"s’est émerveillé",
+"l’homme",
+"devant le paysage",
+"beau"
+]
+},
+{
+"word_id": 1194,
+"index": 1,
+"translation": "L’enfant s’est émerveillé devant les nouveaux jouets.",
+"analysis": [
+"s’est émerveillé",
+"l’enfant",
+"devant les jouets",
+"nouveaux"
+]
+},
+{
+"word_id": 1194,
+"index": 2,
+"translation": "Les personnes présentes ont été éblouies par le discours.",
+"analysis": [
+"ont été éblouis",
+"les présents",
+"par le discours"
+]
+},
+{
+"word_id": 1195,
+"index": 0,
+"translation": "L’homme tirait sa fierté de son honnêteté.",
+"analysis": [
+"a été fier",
+"l’homme",
+"de son honnêteté"
+]
+},
+{
+"word_id": 1195,
+"index": 1,
+"translation": "L’ouvrier était fier de son travail soigné.",
+"analysis": [
+"a été fier",
+"l’ouvrier",
+"de son travail",
+"soigné"
+]
+},
+{
+"word_id": 1195,
+"index": 2,
+"translation": "Le peuple était fier de sa patrie.",
+"analysis": [
+"a été fier",
+"le peuple",
+"de sa patrie"
+]
+},
+{
+"word_id": 1196,
+"index": 0,
+"translation": "L’homme s’est détendu après le long travail.",
+"analysis": [
+"s’est détendu",
+"l’homme",
+"après",
+"le travail",
+"long"
+]
+},
+{
+"word_id": 1196,
+"index": 1,
+"translation": "Le corps s’est détendu dans l’eau chaude.",
+"analysis": [
+"s’est détendu",
+"le corps",
+"dans",
+"l’eau",
+"chaude"
+]
+},
+{
+"word_id": 1196,
+"index": 2,
+"translation": "Les ouvriers se sont détendus pendant les vacances.",
+"analysis": [
+"se sont détendus",
+"les ouvriers",
+"dans",
+"les vacances"
+]
+},
+{
+"word_id": 1197,
+"index": 0,
+"translation": "L’homme était seul dans la pièce.",
+"analysis": [
+"était seul",
+"l’homme",
+"dans",
+"la pièce"
+]
+},
+{
+"word_id": 1197,
+"index": 1,
+"translation": "L’artiste était seul avec son travail dans l’atelier.",
+"analysis": [
+"était seul",
+"l’artiste",
+"avec son travail",
+"dans",
+"l’atelier"
+]
+},
+{
+"word_id": 1197,
+"index": 2,
+"translation": "Le garçon est resté seul, loin de ses amis, le soir.",
+"analysis": [
+"est resté seul",
+"le garçon",
+"loin de",
+"ses amis",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1198,
+"index": 0,
+"translation": "L’homme s’est réveillé de son profond sommeil.",
+"analysis": [
+"s’est réveillé",
+"l’homme",
+"de",
+"le sommeil",
+"profond"
+]
+},
+{
+"word_id": 1198,
+"index": 1,
+"translation": "L’enfant s’est réveillé de son rêve.",
+"analysis": [
+"s’est réveillé",
+"l’enfant",
+"de",
+"le rêve"
+]
+},
+{
+"word_id": 1198,
+"index": 2,
+"translation": "La femme a repris connaissance à l’hôpital après son évanouissement.",
+"analysis": [
+"a repris ses esprits",
+"la femme",
+"de",
+"l’évanouissement",
+"dans",
+"l’hôpital"
+]
+},
+{
+"word_id": 1199,
+"index": 0,
+"translation": "L’homme avait la ferme intention d’apprendre la langue.",
+"analysis": [
+"avait l’intention",
+"l’homme",
+"de",
+"apprendre",
+"la langue"
+]
+},
+{
+"word_id": 1199,
+"index": 1,
+"translation": "L’étudiant était déterminé à s’appliquer pendant la leçon.",
+"analysis": [
+"avait l’intention",
+"l’étudiant",
+"de",
+"s’appliquer",
+"dans",
+"la leçon"
+]
+},
+{
+"word_id": 1199,
+"index": 2,
+"translation": "Nous avions la ferme intention de voyager en été.",
+"analysis": [
+"nous avions l’intention",
+"de",
+"voyager",
+"dans",
+"l’été"
+]
+},
+{
+"word_id": 1200,
+"index": 0,
+"translation": "Le directeur a trouvé bonne l’idée de l’employé.",
+"analysis": [
+"a trouvé bon",
+"le directeur",
+"l’idée",
+"de l’employé"
+]
+},
+{
+"word_id": 1200,
+"index": 1,
+"translation": "Le public a apprécié la prestation au théâtre.",
+"analysis": [
+"a apprécié",
+"le public",
+"la prestation",
+"dans",
+"le théâtre"
+]
+},
+{
+"word_id": 1200,
+"index": 2,
+"translation": "Le père a approuvé la conduite de son fils.",
+"analysis": [
+"a approuvé",
+"le père",
+"la conduite",
+"de son fils"
+]
 }
 ]
