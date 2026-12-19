@@ -50431,5 +50431,1856 @@
 "après",
 "le conseil"
 ]
+},
+{
+"word_id": 1551,
+"index": 0,
+"translation": "L’ouvrier s’est dérobé à la tâche dans l’usine.",
+"analysis": [
+"s’est dérobé",
+"l’ouvrier",
+"à",
+"la tâche",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1551,
+"index": 1,
+"translation": "Le conducteur s’est soustrait au paiement de l’amende.",
+"analysis": [
+"s’est soustrait",
+"le conducteur",
+"à",
+"le paiement",
+"de l’amende"
+]
+},
+{
+"word_id": 1551,
+"index": 2,
+"translation": "Le jeune homme a fui ses responsabilités à la maison.",
+"analysis": [
+"a fui",
+"le jeune homme",
+"de",
+"la responsabilité",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 1552,
+"index": 0,
+"translation": "La couleur de la robe s’accordait avec le sac.",
+"analysis": [
+"s’est accordée",
+"la couleur",
+"de la robe",
+"avec",
+"le sac"
+]
+},
+{
+"word_id": 1552,
+"index": 1,
+"translation": "Les ouvriers étaient en harmonie dans le travail à l’usine.",
+"analysis": [
+"se sont accordés",
+"les ouvriers",
+"dans",
+"le travail",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1552,
+"index": 2,
+"translation": "La conversation s’accordait avec le sujet de la réunion.",
+"analysis": [
+"s’est accordée",
+"la conversation",
+"avec",
+"le sujet",
+"de la réunion"
+]
+},
+{
+"word_id": 1553,
+"index": 0,
+"translation": "L’ouvrier a travaillé toute la journée à l’usine.",
+"analysis": [
+"a travaillé",
+"l’ouvrier",
+"dans",
+"l’usine",
+"pendant",
+"le jour"
+]
+},
+{
+"word_id": 1553,
+"index": 1,
+"translation": "Le forgeron a travaillé dans l’art du fer.",
+"analysis": [
+"a travaillé",
+"le forgeron",
+"dans",
+"le métier",
+"du fer"
+]
+},
+{
+"word_id": 1553,
+"index": 2,
+"translation": "Le médecin a travaillé sérieusement à l’hôpital.",
+"analysis": [
+"a travaillé",
+"le médecin",
+"avec sérieux",
+"dans",
+"l’hôpital"
+]
+},
+{
+"word_id": 1554,
+"index": 0,
+"translation": "Le garçon a craint l’obscurité pendant la nuit.",
+"analysis": [
+"a craint",
+"le garçon",
+"l’obscurité",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1554,
+"index": 1,
+"translation": "Le directeur a craint l’échec du nouveau projet.",
+"analysis": [
+"a craint",
+"le directeur",
+"l’échec",
+"du projet",
+"nouveau"
+]
+},
+{
+"word_id": 1554,
+"index": 2,
+"translation": "L’employé a craint la colère du directeur au bureau.",
+"analysis": [
+"a craint",
+"l’employé",
+"la colère",
+"du directeur",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1555,
+"index": 0,
+"translation": "La pluie a duré toute la nuit au village.",
+"analysis": [
+"a duré",
+"la pluie",
+"pendant",
+"la nuit",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 1555,
+"index": 1,
+"translation": "La guerre a duré de longues années entre les pays.",
+"analysis": [
+"a duré",
+"la guerre",
+"des années",
+"longues",
+"entre",
+"les pays"
+]
+},
+{
+"word_id": 1555,
+"index": 2,
+"translation": "Le travail à l’usine a duré jusqu’au soir.",
+"analysis": [
+"a duré",
+"le travail",
+"dans",
+"l’usine",
+"jusqu’à",
+"le soir"
+]
+},
+{
+"word_id": 1556,
+"index": 0,
+"translation": "Le garçon a bien joué avec ses amis.",
+"analysis": [
+"a bien fait",
+"le garçon",
+"dans",
+"le jeu",
+"avec",
+"ses amis"
+]
+},
+{
+"word_id": 1556,
+"index": 1,
+"translation": "L’étudiant a bien maîtrisé l’arabe parlé en classe.",
+"analysis": [
+"a bien maîtrisé",
+"l’étudiant",
+"la parole",
+"arabe",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1556,
+"index": 2,
+"translation": "Il a bien cuisiné dans la nouvelle cuisine.",
+"analysis": [
+"a bien fait",
+"la cuisine",
+"dans",
+"la cuisine",
+"nouvelle"
+]
+},
+{
+"word_id": 1557,
+"index": 0,
+"translation": "L’armée a adopté une nouvelle voie pendant la guerre.",
+"analysis": [
+"a adopté",
+"l’armée",
+"une voie",
+"nouvelle",
+"dans",
+"la guerre"
+]
+},
+{
+"word_id": 1557,
+"index": 1,
+"translation": "Le professeur a adopté la méthode moderne dans l’enseignement.",
+"analysis": [
+"a adopté",
+"le professeur",
+"la méthode",
+"moderne",
+"dans",
+"l’enseignement"
+]
+},
+{
+"word_id": 1557,
+"index": 2,
+"translation": "Le médecin a adopté une approche prudente dans le traitement.",
+"analysis": [
+"a adopté",
+"le médecin",
+"une approche",
+"prudente",
+"dans",
+"le traitement"
+]
+},
+{
+"word_id": 1558,
+"index": 0,
+"translation": "L’ingénieur a employé les ouvriers sur le projet.",
+"analysis": [
+"a employé",
+"l’ingénieur",
+"les ouvriers",
+"dans",
+"le projet"
+]
+},
+{
+"word_id": 1558,
+"index": 1,
+"translation": "Le travail a pris beaucoup du temps de l’employé.",
+"analysis": [
+"a occupé",
+"le travail",
+"beaucoup",
+"de",
+"le temps",
+"de l’employé"
+]
+},
+{
+"word_id": 1558,
+"index": 2,
+"translation": "La musique a occupé le cœur le soir.",
+"analysis": [
+"a occupé",
+"la musique",
+"le cœur",
+"dans",
+"le soir"
+]
+},
+{
+"word_id": 1559,
+"index": 0,
+"translation": "Le directeur a décidé de commencer le travail tôt.",
+"analysis": [
+"a décidé",
+"le directeur",
+"de",
+"commencer",
+"le travail",
+"tôt"
+]
+},
+{
+"word_id": 1559,
+"index": 1,
+"translation": "Le juge a enfin décidé au tribunal.",
+"analysis": [
+"a décidé",
+"le juge",
+"dans",
+"le tribunal",
+"enfin"
+]
+},
+{
+"word_id": 1559,
+"index": 2,
+"translation": "La famille a décidé de voyager en été.",
+"analysis": [
+"a décidé",
+"la famille",
+"le voyage",
+"dans",
+"l’été"
+]
+},
+{
+"word_id": 1560,
+"index": 0,
+"translation": "L’employé est monté à un poste élevé cette année.",
+"analysis": [
+"est monté",
+"l’employé",
+"à",
+"un poste",
+"élevé",
+"dans",
+"l’année"
+]
+},
+{
+"word_id": 1560,
+"index": 1,
+"translation": "L’oiseau s’est élevé vers le ciel haut.",
+"analysis": [
+"s’est élevé",
+"l’oiseau",
+"vers",
+"le ciel",
+"haut"
+]
+},
+{
+"word_id": 1560,
+"index": 2,
+"translation": "La civilisation s’est élevée grâce à l’éducation constante.",
+"analysis": [
+"s’est élevée",
+"la civilisation",
+"par l’éducation",
+"constante"
+]
+},
+{
+"word_id": 1561,
+"index": 0,
+"translation": "L’eau a jailli avec force du robinet.",
+"analysis": [
+"a jailli",
+"l’eau",
+"de",
+"le robinet",
+"avec force"
+]
+},
+{
+"word_id": 1561,
+"index": 1,
+"translation": "Le public a afflué vers le stade avant le match.",
+"analysis": [
+"a afflué",
+"le public",
+"vers",
+"le stade",
+"avant",
+"le match"
+]
+},
+{
+"word_id": 1561,
+"index": 2,
+"translation": "Les poèmes ont jailli du cœur du poète.",
+"analysis": [
+"ont jailli",
+"les poèmes",
+"de",
+"le cœur",
+"du poète"
+]
+},
+{
+"word_id": 1562,
+"index": 0,
+"translation": "Le fleuve s’écoulait entre les champs verts.",
+"analysis": [
+"s’est écoulé",
+"le fleuve",
+"entre",
+"les champs",
+"verts"
+]
+},
+{
+"word_id": 1562,
+"index": 1,
+"translation": "La voiture a glissé sur la grand-route.",
+"analysis": [
+"a glissé",
+"la voiture",
+"sur",
+"la route",
+"principale"
+]
+},
+{
+"word_id": 1562,
+"index": 2,
+"translation": "Le beau son s’est répandu dans la salle.",
+"analysis": [
+"s’est répandu",
+"le son",
+"beau",
+"dans",
+"la salle"
+]
+},
+{
+"word_id": 1563,
+"index": 0,
+"translation": "L’avion a décollé de l’aéroport à l’heure.",
+"analysis": [
+"a décollé",
+"l’avion",
+"de",
+"l’aéroport",
+"dans",
+"l’heure"
+]
+},
+{
+"word_id": 1563,
+"index": 1,
+"translation": "L’agriculteur a arraché le vieil arbre du champ.",
+"analysis": [
+"a arraché",
+"l’agriculteur",
+"l’arbre",
+"vieux",
+"de",
+"le champ"
+]
+},
+{
+"word_id": 1563,
+"index": 2,
+"translation": "La pluie a cessé après une heure de la nuit.",
+"analysis": [
+"a cessé",
+"la pluie",
+"après",
+"une heure",
+"de",
+"la nuit"
+]
+},
+{
+"word_id": 1564,
+"index": 0,
+"translation": "Le professeur a répété la leçon aux élèves une fois encore.",
+"analysis": [
+"a répété",
+"le professeur",
+"la leçon",
+"aux élèves",
+"une fois",
+"encore"
+]
+},
+{
+"word_id": 1564,
+"index": 1,
+"translation": "Il a répété la récitation à la mosquée chaque matin.",
+"analysis": [
+"a répété",
+"la récitation",
+"dans",
+"la mosquée",
+"chaque",
+"matin"
+]
+},
+{
+"word_id": 1564,
+"index": 2,
+"translation": "L’homme a répété ses paroles au bureau à voix haute.",
+"analysis": [
+"a répété",
+"l’homme",
+"ses paroles",
+"dans",
+"le bureau",
+"d’une voix",
+"haute"
+]
+},
+{
+"word_id": 1565,
+"index": 0,
+"translation": "L’étudiant a répété la leçon trois fois.",
+"analysis": [
+"a répété",
+"l’étudiant",
+"la leçon",
+"trois",
+"fois"
+]
+},
+{
+"word_id": 1565,
+"index": 1,
+"translation": "Le présentateur a répété la nouvelle dans le journal principal.",
+"analysis": [
+"a répété",
+"le présentateur",
+"la nouvelle",
+"dans",
+"le bulletin",
+"principal"
+]
+},
+{
+"word_id": 1565,
+"index": 2,
+"translation": "Le directeur a réitéré ses ordres pendant la réunion.",
+"analysis": [
+"a réitéré",
+"le directeur",
+"ses ordres",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1566,
+"index": 0,
+"translation": "L’eau a vite bouilli dans la marmite.",
+"analysis": [
+"a bouilli",
+"l’eau",
+"dans",
+"la marmite",
+"rapidement"
+]
+},
+{
+"word_id": 1566,
+"index": 1,
+"translation": "Le lait a bouilli, alors la mère a ajouté le sucre.",
+"analysis": [
+"a bouilli",
+"le lait",
+"alors a mis",
+"la mère",
+"le sucre"
+]
+},
+{
+"word_id": 1566,
+"index": 2,
+"translation": "Les sentiments bouillonnaient dans le cœur du poète.",
+"analysis": [
+"ont bouillonné",
+"les sentiments",
+"dans",
+"le cœur",
+"du poète"
+]
+},
+{
+"word_id": 1567,
+"index": 0,
+"translation": "Les gens se sont demandé la cause du retard.",
+"analysis": [
+"se sont demandé",
+"les gens",
+"sur",
+"la cause",
+"du retard"
+]
+},
+{
+"word_id": 1567,
+"index": 1,
+"translation": "Les employés se sont interrogés sur le sort du projet.",
+"analysis": [
+"se sont interrogés",
+"les employés",
+"sur",
+"le sort",
+"du projet"
+]
+},
+{
+"word_id": 1567,
+"index": 2,
+"translation": "L’étudiant s’est demandé en lui-même avant l’examen.",
+"analysis": [
+"s’est demandé",
+"l’étudiant",
+"dans",
+"lui-même",
+"avant",
+"l’examen"
+]
+},
+{
+"word_id": 1568,
+"index": 0,
+"translation": "L’enquêteur a conclu au voleur à partir des traces.",
+"analysis": [
+"a conclu",
+"l’enquêteur",
+"sur",
+"le voleur",
+"par les traces"
+]
+},
+{
+"word_id": 1568,
+"index": 1,
+"translation": "Le médecin a conclu à la maladie d’après les symptômes.",
+"analysis": [
+"a conclu",
+"le médecin",
+"sur",
+"la maladie",
+"de",
+"les symptômes"
+]
+},
+{
+"word_id": 1568,
+"index": 2,
+"translation": "Le scientifique a déduit la réponse de l’expérience.",
+"analysis": [
+"a déduit",
+"le scientifique",
+"sur",
+"la réponse",
+"de",
+"l’expérience"
+]
+},
+{
+"word_id": 1569,
+"index": 0,
+"translation": "Le chimiste a analysé l’eau au laboratoire.",
+"analysis": [
+"a analysé",
+"le chimiste",
+"l’eau",
+"dans",
+"le laboratoire"
+]
+},
+{
+"word_id": 1569,
+"index": 1,
+"translation": "L’analyste a analysé soigneusement le résultat des élections.",
+"analysis": [
+"a analysé",
+"l’analyste",
+"le résultat",
+"des élections",
+"avec soin"
+]
+},
+{
+"word_id": 1569,
+"index": 2,
+"translation": "Le directeur a analysé la situation avant de prendre la décision.",
+"analysis": [
+"a analysé",
+"le directeur",
+"la situation",
+"avant",
+"la prise",
+"de la décision"
+]
+},
+{
+"word_id": 1570,
+"index": 0,
+"translation": "Le juge a tranché définitivement l’affaire au tribunal.",
+"analysis": [
+"a tranché",
+"le juge",
+"l’affaire",
+"dans",
+"le tribunal"
+]
+},
+{
+"word_id": 1570,
+"index": 1,
+"translation": "Le directeur a mis fin au conflit entre les ouvriers.",
+"analysis": [
+"a mis fin",
+"le directeur",
+"le conflit",
+"entre",
+"les ouvriers"
+]
+},
+{
+"word_id": 1570,
+"index": 2,
+"translation": "Le match a décidé de la supériorité de la première équipe.",
+"analysis": [
+"a décidé",
+"le match",
+"la supériorité",
+"de l’équipe",
+"première"
+]
+},
+{
+"word_id": 1571,
+"index": 0,
+"translation": "Le séisme a détruit les maisons du village.",
+"analysis": [
+"a détruit",
+"le séisme",
+"les maisons",
+"dans",
+"le village"
+]
+},
+{
+"word_id": 1571,
+"index": 1,
+"translation": "La guerre a entièrement détruit la vieille ville.",
+"analysis": [
+"a détruit",
+"la guerre",
+"la ville",
+"ancienne",
+"entièrement"
+]
+},
+{
+"word_id": 1571,
+"index": 2,
+"translation": "La pluie a détruit les cultures dans les champs.",
+"analysis": [
+"a détruit",
+"la pluie",
+"les cultures",
+"dans",
+"les champs"
+]
+},
+{
+"word_id": 1572,
+"index": 0,
+"translation": "L’écrivain a puisé son idée dans la vie.",
+"analysis": [
+"a puisé",
+"l’écrivain",
+"son idée",
+"de",
+"la vie"
+]
+},
+{
+"word_id": 1572,
+"index": 1,
+"translation": "L’ingénieur s’est inspiré de la nature pour le design.",
+"analysis": [
+"s’est inspiré",
+"l’ingénieur",
+"le design",
+"de",
+"la nature"
+]
+},
+{
+"word_id": 1572,
+"index": 2,
+"translation": "Le poète a puisé son poème dans l’histoire.",
+"analysis": [
+"a puisé",
+"le poète",
+"le poème",
+"de",
+"l’histoire"
+]
+},
+{
+"word_id": 1573,
+"index": 0,
+"translation": "L’étudiant a échoué à l’examen final.",
+"analysis": [
+"a échoué",
+"l’étudiant",
+"dans",
+"l’examen",
+"final"
+]
+},
+{
+"word_id": 1573,
+"index": 1,
+"translation": "Le projet a échoué sur le marché à cause de la concurrence.",
+"analysis": [
+"a échoué",
+"le projet",
+"dans",
+"le marché",
+"à cause de",
+"la concurrence"
+]
+},
+{
+"word_id": 1573,
+"index": 2,
+"translation": "La tentative a échoué la première fois pour l’ingénieur.",
+"analysis": [
+"a échoué",
+"la tentative",
+"pour l’ingénieur",
+"dans",
+"la fois",
+"première"
+]
+},
+{
+"word_id": 1574,
+"index": 0,
+"translation": "Le garçon a trébuché sur la pierre et est tombé.",
+"analysis": [
+"a trébuché",
+"le garçon",
+"sur",
+"la pierre",
+"et est tombé"
+]
+},
+{
+"word_id": 1574,
+"index": 1,
+"translation": "La discussion a buté pendant la réunion à cause de la confusion.",
+"analysis": [
+"a buté",
+"la discussion",
+"dans",
+"la réunion",
+"à cause de",
+"la confusion"
+]
+},
+{
+"word_id": 1574,
+"index": 2,
+"translation": "L’employé a hésité en présentant le rapport.",
+"analysis": [
+"a buté",
+"l’employé",
+"dans",
+"la présentation",
+"du rapport"
+]
+},
+{
+"word_id": 1575,
+"index": 0,
+"translation": "Le vieux bâtiment s’est effondré dans la tempête.",
+"analysis": [
+"s’est effondré",
+"le bâtiment",
+"ancien",
+"dans",
+"la tempête"
+]
+},
+{
+"word_id": 1575,
+"index": 1,
+"translation": "Le plafond de la pièce s’est effondré après la pluie.",
+"analysis": [
+"s’est effondré",
+"le plafond",
+"de la pièce",
+"après",
+"la pluie"
+]
+},
+{
+"word_id": 1575,
+"index": 2,
+"translation": "L’homme s’est effondré de fatigue à la fin de la journée.",
+"analysis": [
+"s’est effondré",
+"l’homme",
+"de",
+"la fatigue",
+"dans",
+"la fin",
+"du jour"
+]
+},
+{
+"word_id": 1576,
+"index": 0,
+"translation": "Les gens ont soudain été troublés par la nouvelle.",
+"analysis": [
+"a été troublé",
+"les gens",
+"par",
+"la nouvelle",
+"soudain"
+]
+},
+{
+"word_id": 1576,
+"index": 1,
+"translation": "Le bateau tanguait dans la mer houleuse.",
+"analysis": [
+"a tangué",
+"le bateau",
+"dans",
+"la mer",
+"houleuse"
+]
+},
+{
+"word_id": 1576,
+"index": 2,
+"translation": "Le cœur du malade battait irrégulièrement pendant l’examen.",
+"analysis": [
+"a battu irrégulièrement",
+"le cœur",
+"du malade",
+"pendant",
+"l’examen"
+]
+},
+{
+"word_id": 1577,
+"index": 0,
+"translation": "Le père a légué sa maison à son fils aîné.",
+"analysis": [
+"a légué",
+"le père",
+"sa maison",
+"à son fils",
+"aîné"
+]
+},
+{
+"word_id": 1577,
+"index": 1,
+"translation": "Le médecin a recommandé le repos au malade.",
+"analysis": [
+"a recommandé",
+"le médecin",
+"au malade",
+"le repos"
+]
+},
+{
+"word_id": 1577,
+"index": 2,
+"translation": "La maîtresse a recommandé l’application aux élèves.",
+"analysis": [
+"a recommandé",
+"la maîtresse",
+"aux élèves",
+"l’application"
+]
+},
+{
+"word_id": 1578,
+"index": 0,
+"translation": "L’accusé a persisté à rejeter l’accusation.",
+"analysis": [
+"s’est accroché",
+"l’accusé",
+"au refus",
+"de l’accusation"
+]
+},
+{
+"word_id": 1578,
+"index": 1,
+"translation": "Les soldats se sont réfugiés dans la forteresse toute la nuit.",
+"analysis": [
+"se sont réfugiés",
+"les soldats",
+"dans",
+"la forteresse",
+"pendant",
+"la nuit"
+]
+},
+{
+"word_id": 1578,
+"index": 2,
+"translation": "Les gens se sont accrochés à l’espoir dans les moments difficiles.",
+"analysis": [
+"se sont accrochés",
+"les gens",
+"à l’espoir",
+"dans",
+"le moment",
+"difficile"
+]
+},
+{
+"word_id": 1579,
+"index": 0,
+"translation": "Le soldat a préservé la sécurité du pays.",
+"analysis": [
+"a préservé",
+"le soldat",
+"sur",
+"la sécurité",
+"du pays"
+]
+},
+{
+"word_id": 1579,
+"index": 1,
+"translation": "Le déposant a conservé les documents importants.",
+"analysis": [
+"a conservé",
+"le déposant",
+"sur",
+"les documents",
+"importants"
+]
+},
+{
+"word_id": 1579,
+"index": 2,
+"translation": "Le garçon a gardé la maison propre.",
+"analysis": [
+"a veillé",
+"le garçon",
+"sur",
+"la propreté",
+"de la maison"
+]
+},
+{
+"word_id": 1580,
+"index": 0,
+"translation": "La pluie s’est calmée après deux heures.",
+"analysis": [
+"s’est calmée",
+"la pluie",
+"après",
+"deux heures"
+]
+},
+{
+"word_id": 1580,
+"index": 1,
+"translation": "Les gens se sont calmés après le discours du directeur.",
+"analysis": [
+"se sont calmés",
+"les gens",
+"après",
+"le discours",
+"du directeur"
+]
+},
+{
+"word_id": 1580,
+"index": 2,
+"translation": "La mer s’est calmée un soir paisible.",
+"analysis": [
+"s’est calmée",
+"la mer",
+"dans",
+"le soir",
+"paisible"
+]
+},
+{
+"word_id": 1581,
+"index": 0,
+"translation": "Le vieux mur s’est écroulé pendant la nuit.",
+"analysis": [
+"s’est écroulé",
+"le mur",
+"ancien",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1581,
+"index": 1,
+"translation": "La tour s’est effondrée à cause du séisme.",
+"analysis": [
+"s’est effondrée",
+"la tour",
+"à cause de",
+"le séisme"
+]
+},
+{
+"word_id": 1581,
+"index": 2,
+"translation": "Son espoir dans le travail s’est brisé après l’échec.",
+"analysis": [
+"s’est brisé",
+"son espoir",
+"dans",
+"le travail",
+"après",
+"l’échec"
+]
+},
+{
+"word_id": 1582,
+"index": 0,
+"translation": "Les ouvriers ont creusé un puits au milieu du village.",
+"analysis": [
+"ont creusé",
+"les ouvriers",
+"un puits",
+"dans",
+"le milieu",
+"du village"
+]
+},
+{
+"word_id": 1582,
+"index": 1,
+"translation": "L’agriculteur a creusé la fosse pour la plantation.",
+"analysis": [
+"a creusé",
+"l’agriculteur",
+"la fosse",
+"pour la culture"
+]
+},
+{
+"word_id": 1582,
+"index": 2,
+"translation": "Le gardien a creusé un fossé autour du camp.",
+"analysis": [
+"a creusé",
+"le gardien",
+"un fossé",
+"autour de",
+"le camp"
+]
+},
+{
+"word_id": 1583,
+"index": 0,
+"translation": "Le ruisseau descendait de la haute montagne.",
+"analysis": [
+"a dévalé",
+"le ruisseau",
+"de",
+"la montagne",
+"haute"
+]
+},
+{
+"word_id": 1583,
+"index": 1,
+"translation": "Le prix a baissé au marché en hiver.",
+"analysis": [
+"a baissé",
+"le prix",
+"dans",
+"le marché",
+"dans",
+"l’hiver"
+]
+},
+{
+"word_id": 1583,
+"index": 2,
+"translation": "Le bus a descendu la route de montagne.",
+"analysis": [
+"a descendu",
+"le bus",
+"de",
+"la route",
+"de montagne"
+]
+},
+{
+"word_id": 1584,
+"index": 0,
+"translation": "Les feuilles se sont éparpillées sur le sol en automne.",
+"analysis": [
+"se sont éparpillées",
+"les feuilles",
+"sur",
+"le sol",
+"dans",
+"l’automne"
+]
+},
+{
+"word_id": 1584,
+"index": 1,
+"translation": "Les grains se sont répandus dans le champ depuis le sac.",
+"analysis": [
+"se sont répandus",
+"les grains",
+"dans",
+"le champ",
+"de",
+"le sac"
+]
+},
+{
+"word_id": 1584,
+"index": 2,
+"translation": "Les nouvelles se sont répandues vite dans la ville.",
+"analysis": [
+"se sont répandues",
+"les nouvelles",
+"dans",
+"la ville",
+"rapidement"
+]
+},
+{
+"word_id": 1585,
+"index": 0,
+"translation": "Le public s’est dispersé après le match.",
+"analysis": [
+"s’est dispersé",
+"le public",
+"après",
+"le match"
+]
+},
+{
+"word_id": 1585,
+"index": 1,
+"translation": "Les secrets se sont éventés après la réunion.",
+"analysis": [
+"se sont dispersés",
+"les secrets",
+"après",
+"la réunion"
+]
+},
+{
+"word_id": 1585,
+"index": 2,
+"translation": "Les enfants se sont répartis dans le jardin pour jouer.",
+"analysis": [
+"se sont répartis",
+"les enfants",
+"dans",
+"le jardin",
+"pour le jeu"
+]
+},
+{
+"word_id": 1586,
+"index": 0,
+"translation": "Le policier a arrêté le voleur au marché.",
+"analysis": [
+"a saisi",
+"le policier",
+"sur",
+"le voleur",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1586,
+"index": 1,
+"translation": "Il a saisi un stylo de la main au bureau.",
+"analysis": [
+"a saisi",
+"la main",
+"sur",
+"un stylo",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1586,
+"index": 2,
+"translation": "Le percepteur a encaissé la somme due auprès du commerçant.",
+"analysis": [
+"a encaissé",
+"le percepteur",
+"la somme due",
+"de",
+"le commerçant"
+]
+},
+{
+"word_id": 1587,
+"index": 0,
+"translation": "L’homme a respiré l’air pur de la montagne.",
+"analysis": [
+"a respiré",
+"l’homme",
+"l’air",
+"pur",
+"dans",
+"la montagne"
+]
+},
+{
+"word_id": 1587,
+"index": 1,
+"translation": "Le garçon a respiré le parfum des roses dans le jardin.",
+"analysis": [
+"a respiré",
+"le garçon",
+"le parfum",
+"des roses",
+"dans",
+"le jardin"
+]
+},
+{
+"word_id": 1587,
+"index": 2,
+"translation": "Le médecin a senti le médicament au laboratoire.",
+"analysis": [
+"a senti",
+"le médecin",
+"le médicament",
+"dans",
+"le laboratoire"
+]
+},
+{
+"word_id": 1588,
+"index": 0,
+"translation": "L’homme a éternué dans la pièce bondée.",
+"analysis": [
+"a éternué",
+"l’homme",
+"dans",
+"la pièce",
+"bondée"
+]
+},
+{
+"word_id": 1588,
+"index": 1,
+"translation": "Le garçon a éternué trois fois le matin.",
+"analysis": [
+"a éternué",
+"le garçon",
+"trois",
+"fois",
+"dans",
+"le matin"
+]
+},
+{
+"word_id": 1588,
+"index": 2,
+"translation": "Le malade a éternué sans mouchoir devant les gens.",
+"analysis": [
+"a éternué",
+"le malade",
+"sans",
+"mouchoirs",
+"devant",
+"les gens"
+]
+},
+{
+"word_id": 1589,
+"index": 0,
+"translation": "L’ouvrier a toussé dans l’usine poussiéreuse.",
+"analysis": [
+"a toussé",
+"l’ouvrier",
+"dans",
+"l’usine",
+"poussiéreuse"
+]
+},
+{
+"word_id": 1589,
+"index": 1,
+"translation": "Le malade a toussé toute la nuit à l’hôpital.",
+"analysis": [
+"a toussé",
+"le malade",
+"pendant",
+"la nuit",
+"dans",
+"l’hôpital"
+]
+},
+{
+"word_id": 1589,
+"index": 2,
+"translation": "Le vieil homme a toussé après la longue marche.",
+"analysis": [
+"a toussé",
+"le vieillard",
+"après",
+"la marche",
+"longue"
+]
+},
+{
+"word_id": 1590,
+"index": 0,
+"translation": "L’agriculteur a tiré la charrue dans le champ.",
+"analysis": [
+"a tiré",
+"l’agriculteur",
+"la charrue",
+"dans",
+"le champ"
+]
+},
+{
+"word_id": 1590,
+"index": 1,
+"translation": "Le garçon a tiré la longue corde dans le stade.",
+"analysis": [
+"a tiré",
+"le garçon",
+"la corde",
+"longue",
+"dans",
+"le stade"
+]
+},
+{
+"word_id": 1590,
+"index": 2,
+"translation": "Le nuage a amené la pluie vers le village.",
+"analysis": [
+"a tiré",
+"le nuage",
+"la pluie",
+"vers",
+"le village"
+]
+},
+{
+"word_id": 1591,
+"index": 0,
+"translation": "L’ouvrier s’est réveillé à six heures.",
+"analysis": [
+"s’est réveillé",
+"l’ouvrier",
+"à",
+"l’heure",
+"sixième"
+]
+},
+{
+"word_id": 1591,
+"index": 1,
+"translation": "Le garçon s’est réveillé effrayé par le rêve.",
+"analysis": [
+"s’est réveillé",
+"le garçon",
+"effrayé",
+"de",
+"le rêve"
+]
+},
+{
+"word_id": 1591,
+"index": 2,
+"translation": "Le malade s’est réveillé le matin à l’hôpital.",
+"analysis": [
+"s’est réveillé",
+"le malade",
+"dans",
+"l’hôpital",
+"le matin"
+]
+},
+{
+"word_id": 1592,
+"index": 0,
+"translation": "Le portier a fermé la porte à dix heures.",
+"analysis": [
+"a fermé",
+"le portier",
+"la porte",
+"à",
+"l’heure",
+"dixième"
+]
+},
+{
+"word_id": 1592,
+"index": 1,
+"translation": "L’entreprise a fermé l’usine pendant les vacances.",
+"analysis": [
+"a fermé",
+"l’entreprise",
+"l’usine",
+"dans",
+"les vacances"
+]
+},
+{
+"word_id": 1592,
+"index": 2,
+"translation": "Le commerçant a clôturé les comptes à la fin de la journée.",
+"analysis": [
+"a clôturé",
+"le commerçant",
+"les comptes",
+"dans",
+"la fin",
+"du jour"
+]
+},
+{
+"word_id": 1593,
+"index": 0,
+"translation": "L’eau a gelé dans le tuyau en hiver.",
+"analysis": [
+"a gelé",
+"l’eau",
+"dans",
+"le tuyau",
+"dans",
+"l’hiver"
+]
+},
+{
+"word_id": 1593,
+"index": 1,
+"translation": "Le cœur s’est glacé de peur pendant la nuit.",
+"analysis": [
+"s’est glacé",
+"le cœur",
+"de",
+"la peur",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1593,
+"index": 2,
+"translation": "La discussion s’est figée après la question du directeur.",
+"analysis": [
+"s’est figée",
+"la discussion",
+"après",
+"la question",
+"du directeur"
+]
+},
+{
+"word_id": 1594,
+"index": 0,
+"translation": "La plaie s’est figée la nuit à cause du froid.",
+"analysis": [
+"s’est figée",
+"la plaie",
+"de",
+"le froid",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1594,
+"index": 1,
+"translation": "La neige a gelé sur le sommet de la montagne.",
+"analysis": [
+"a gelé",
+"la neige",
+"sur",
+"le sommet",
+"de la montagne"
+]
+},
+{
+"word_id": 1594,
+"index": 2,
+"translation": "La circulation s’est figée dans la rue à midi.",
+"analysis": [
+"s’est figée",
+"la circulation",
+"dans",
+"la rue",
+"dans",
+"le midi"
+]
+},
+{
+"word_id": 1595,
+"index": 0,
+"translation": "L’eau s’est évaporée du sol sous le soleil.",
+"analysis": [
+"s’est évaporée",
+"l’eau",
+"de",
+"le sol",
+"dans",
+"le soleil"
+]
+},
+{
+"word_id": 1595,
+"index": 1,
+"translation": "La sueur s’est évaporée après la longue course.",
+"analysis": [
+"s’est évaporée",
+"la sueur",
+"après",
+"la course",
+"longue"
+]
+},
+{
+"word_id": 1595,
+"index": 2,
+"translation": "L’argent s’est volatilisé dans le projet déficitaire.",
+"analysis": [
+"s’est volatilisé",
+"l’argent",
+"dans",
+"le projet",
+"déficitaire"
+]
+},
+{
+"word_id": 1596,
+"index": 0,
+"translation": "Le soldat est revenu de la bataille au camp.",
+"analysis": [
+"est revenu",
+"le soldat",
+"de",
+"la bataille",
+"à",
+"le camp"
+]
+},
+{
+"word_id": 1596,
+"index": 1,
+"translation": "La question est revenue sans réponse à son auteur.",
+"analysis": [
+"est revenue",
+"la question",
+"à",
+"son auteur",
+"sans",
+"réponse"
+]
+},
+{
+"word_id": 1596,
+"index": 2,
+"translation": "Le commerçant s’est finalement rétracté de la vente.",
+"analysis": [
+"s’est rétracté",
+"le commerçant",
+"de",
+"la vente",
+"dans",
+"la fin"
+]
+},
+{
+"word_id": 1597,
+"index": 0,
+"translation": "Le garçon a déchiré le papier de colère.",
+"analysis": [
+"a déchiré",
+"le garçon",
+"le papier",
+"par la colère"
+]
+},
+{
+"word_id": 1597,
+"index": 1,
+"translation": "Le voleur a déchiré les documents dans le bureau.",
+"analysis": [
+"a déchiré",
+"le voleur",
+"les documents",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1597,
+"index": 2,
+"translation": "Le vent a déchiré les voiles en mer.",
+"analysis": [
+"a déchiré",
+"le vent",
+"les voiles",
+"dans",
+"la mer"
+]
+},
+{
+"word_id": 1598,
+"index": 0,
+"translation": "Le soldat a ravagé les villages pendant la guerre.",
+"analysis": [
+"a ravagé",
+"le soldat",
+"les villages",
+"dans",
+"la guerre"
+]
+},
+{
+"word_id": 1598,
+"index": 1,
+"translation": "L’inondation a ravagé les champs en hiver.",
+"analysis": [
+"a ravagé",
+"l’inondation",
+"les champs",
+"dans",
+"l’hiver"
+]
+},
+{
+"word_id": 1598,
+"index": 2,
+"translation": "La pluie a détruit le vieux pont.",
+"analysis": [
+"a détruit",
+"la pluie",
+"le pont",
+"ancien"
+]
+},
+{
+"word_id": 1599,
+"index": 0,
+"translation": "L’ouvrier a soulevé la lourde caisse avec force.",
+"analysis": [
+"a soulevé",
+"l’ouvrier",
+"la caisse",
+"lourde",
+"avec force"
+]
+},
+{
+"word_id": 1599,
+"index": 1,
+"translation": "L’homme a hissé le sac de blé sur son épaule.",
+"analysis": [
+"a soulevé",
+"l’homme",
+"le sac",
+"de blé",
+"sur",
+"son épaule"
+]
+},
+{
+"word_id": 1599,
+"index": 2,
+"translation": "Le nuage s’est élevé au-dessus de la montagne.",
+"analysis": [
+"s’est élevé",
+"le nuage",
+"lui-même",
+"au-dessus de",
+"la montagne"
+]
+},
+{
+"word_id": 1600,
+"index": 0,
+"translation": "La pierre a dévalé de la haute montagne.",
+"analysis": [
+"a dévalé",
+"la pierre",
+"de",
+"la montagne",
+"haute"
+]
+},
+{
+"word_id": 1600,
+"index": 1,
+"translation": "L’économie s’est effondrée après la grande crise.",
+"analysis": [
+"s’est effondrée",
+"l’économie",
+"après",
+"la crise",
+"grande"
+]
+},
+{
+"word_id": 1600,
+"index": 2,
+"translation": "La confiance a baissé entre les gens cette année.",
+"analysis": [
+"a baissé",
+"la confiance",
+"entre",
+"les gens",
+"dans",
+"l’année"
+]
 }
 ]

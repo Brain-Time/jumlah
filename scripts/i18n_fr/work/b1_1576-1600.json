@@ -1,0 +1,923 @@
+{
+ "words": {
+  "1576": [
+   "s’agiter / être troublé",
+   "l’agitation / le trouble"
+  ],
+  "1577": [
+   "léguer / recommander",
+   "le legs / la recommandation"
+  ],
+  "1578": [
+   "s’accrocher / se réfugier",
+   "le fait de s’accrocher"
+  ],
+  "1579": [
+   "préserver / veiller sur",
+   "la préservation / la sauvegarde"
+  ],
+  "1580": [
+   "s’apaiser / se calmer",
+   "le calme"
+  ],
+  "1581": [
+   "s’écrouler / être démoli",
+   "l’écroulement"
+  ],
+  "1582": [
+   "creuser",
+   "le creusement"
+  ],
+  "1583": [
+   "descendre / dévaler",
+   "la descente"
+  ],
+  "1584": [
+   "se disperser",
+   "la dispersion"
+  ],
+  "1585": [
+   "se séparer / se disperser",
+   "la dispersion"
+  ],
+  "1586": [
+   "saisir / arrêter",
+   "la saisie / l’arrestation"
+  ],
+  "1587": [
+   "inspirer / respirer",
+   "l’inspiration"
+  ],
+  "1588": [
+   "éternuer",
+   "l’éternuement"
+  ],
+  "1589": [
+   "tousser",
+   "la toux"
+  ],
+  "1590": [
+   "tirer / traîner",
+   "le fait de tirer"
+  ],
+  "1591": [
+   "se réveiller",
+   "le réveil"
+  ],
+  "1592": [
+   "fermer",
+   "la fermeture"
+  ],
+  "1593": [
+   "geler / se figer",
+   "la congélation"
+  ],
+  "1594": [
+   "se solidifier / se figer",
+   "la solidification"
+  ],
+  "1595": [
+   "s’évaporer",
+   "l’évaporation"
+  ],
+  "1596": [
+   "revenir / se rétracter",
+   "le retour"
+  ],
+  "1597": [
+   "déchirer",
+   "la déchirure"
+  ],
+  "1598": [
+   "ravager / dévaster",
+   "la dévastation"
+  ],
+  "1599": [
+   "soulever",
+   "le fait de soulever"
+  ],
+  "1600": [
+   "dégringoler / s’écrouler",
+   "la chute"
+  ]
+ },
+ "sentences": {
+  "1576": [
+   [
+    "Les gens ont soudain été troublés par la nouvelle.",
+    [
+     "a été troublé",
+     "les gens",
+     "par",
+     "la nouvelle",
+     "soudain"
+    ]
+   ],
+   [
+    "Le bateau tanguait dans la mer houleuse.",
+    [
+     "a tangué",
+     "le bateau",
+     "dans",
+     "la mer",
+     "houleuse"
+    ]
+   ],
+   [
+    "Le cœur du malade battait irrégulièrement pendant l’examen.",
+    [
+     "a battu irrégulièrement",
+     "le cœur",
+     "du malade",
+     "pendant",
+     "l’examen"
+    ]
+   ]
+  ],
+  "1577": [
+   [
+    "Le père a légué sa maison à son fils aîné.",
+    [
+     "a légué",
+     "le père",
+     "sa maison",
+     "à son fils",
+     "aîné"
+    ]
+   ],
+   [
+    "Le médecin a recommandé le repos au malade.",
+    [
+     "a recommandé",
+     "le médecin",
+     "au malade",
+     "le repos"
+    ]
+   ],
+   [
+    "La maîtresse a recommandé l’application aux élèves.",
+    [
+     "a recommandé",
+     "la maîtresse",
+     "aux élèves",
+     "l’application"
+    ]
+   ]
+  ],
+  "1578": [
+   [
+    "L’accusé a persisté à rejeter l’accusation.",
+    [
+     "s’est accroché",
+     "l’accusé",
+     "au refus",
+     "de l’accusation"
+    ]
+   ],
+   [
+    "Les soldats se sont réfugiés dans la forteresse toute la nuit.",
+    [
+     "se sont réfugiés",
+     "les soldats",
+     "dans",
+     "la forteresse",
+     "pendant",
+     "la nuit"
+    ]
+   ],
+   [
+    "Les gens se sont accrochés à l’espoir dans les moments difficiles.",
+    [
+     "se sont accrochés",
+     "les gens",
+     "à l’espoir",
+     "dans",
+     "le moment",
+     "difficile"
+    ]
+   ]
+  ],
+  "1579": [
+   [
+    "Le soldat a préservé la sécurité du pays.",
+    [
+     "a préservé",
+     "le soldat",
+     "sur",
+     "la sécurité",
+     "du pays"
+    ]
+   ],
+   [
+    "Le déposant a conservé les documents importants.",
+    [
+     "a conservé",
+     "le déposant",
+     "sur",
+     "les documents",
+     "importants"
+    ]
+   ],
+   [
+    "Le garçon a gardé la maison propre.",
+    [
+     "a veillé",
+     "le garçon",
+     "sur",
+     "la propreté",
+     "de la maison"
+    ]
+   ]
+  ],
+  "1580": [
+   [
+    "La pluie s’est calmée après deux heures.",
+    [
+     "s’est calmée",
+     "la pluie",
+     "après",
+     "deux heures"
+    ]
+   ],
+   [
+    "Les gens se sont calmés après le discours du directeur.",
+    [
+     "se sont calmés",
+     "les gens",
+     "après",
+     "le discours",
+     "du directeur"
+    ]
+   ],
+   [
+    "La mer s’est calmée un soir paisible.",
+    [
+     "s’est calmée",
+     "la mer",
+     "dans",
+     "le soir",
+     "paisible"
+    ]
+   ]
+  ],
+  "1581": [
+   [
+    "Le vieux mur s’est écroulé pendant la nuit.",
+    [
+     "s’est écroulé",
+     "le mur",
+     "ancien",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La tour s’est effondrée à cause du séisme.",
+    [
+     "s’est effondrée",
+     "la tour",
+     "à cause de",
+     "le séisme"
+    ]
+   ],
+   [
+    "Son espoir dans le travail s’est brisé après l’échec.",
+    [
+     "s’est brisé",
+     "son espoir",
+     "dans",
+     "le travail",
+     "après",
+     "l’échec"
+    ]
+   ]
+  ],
+  "1582": [
+   [
+    "Les ouvriers ont creusé un puits au milieu du village.",
+    [
+     "ont creusé",
+     "les ouvriers",
+     "un puits",
+     "dans",
+     "le milieu",
+     "du village"
+    ]
+   ],
+   [
+    "L’agriculteur a creusé la fosse pour la plantation.",
+    [
+     "a creusé",
+     "l’agriculteur",
+     "la fosse",
+     "pour la culture"
+    ]
+   ],
+   [
+    "Le gardien a creusé un fossé autour du camp.",
+    [
+     "a creusé",
+     "le gardien",
+     "un fossé",
+     "autour de",
+     "le camp"
+    ]
+   ]
+  ],
+  "1583": [
+   [
+    "Le ruisseau descendait de la haute montagne.",
+    [
+     "a dévalé",
+     "le ruisseau",
+     "de",
+     "la montagne",
+     "haute"
+    ]
+   ],
+   [
+    "Le prix a baissé au marché en hiver.",
+    [
+     "a baissé",
+     "le prix",
+     "dans",
+     "le marché",
+     "dans",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Le bus a descendu la route de montagne.",
+    [
+     "a descendu",
+     "le bus",
+     "de",
+     "la route",
+     "de montagne"
+    ]
+   ]
+  ],
+  "1584": [
+   [
+    "Les feuilles se sont éparpillées sur le sol en automne.",
+    [
+     "se sont éparpillées",
+     "les feuilles",
+     "sur",
+     "le sol",
+     "dans",
+     "l’automne"
+    ]
+   ],
+   [
+    "Les grains se sont répandus dans le champ depuis le sac.",
+    [
+     "se sont répandus",
+     "les grains",
+     "dans",
+     "le champ",
+     "de",
+     "le sac"
+    ]
+   ],
+   [
+    "Les nouvelles se sont répandues vite dans la ville.",
+    [
+     "se sont répandues",
+     "les nouvelles",
+     "dans",
+     "la ville",
+     "rapidement"
+    ]
+   ]
+  ],
+  "1585": [
+   [
+    "Le public s’est dispersé après le match.",
+    [
+     "s’est dispersé",
+     "le public",
+     "après",
+     "le match"
+    ]
+   ],
+   [
+    "Les secrets se sont éventés après la réunion.",
+    [
+     "se sont dispersés",
+     "les secrets",
+     "après",
+     "la réunion"
+    ]
+   ],
+   [
+    "Les enfants se sont répartis dans le jardin pour jouer.",
+    [
+     "se sont répartis",
+     "les enfants",
+     "dans",
+     "le jardin",
+     "pour le jeu"
+    ]
+   ]
+  ],
+  "1586": [
+   [
+    "Le policier a arrêté le voleur au marché.",
+    [
+     "a saisi",
+     "le policier",
+     "sur",
+     "le voleur",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Il a saisi un stylo de la main au bureau.",
+    [
+     "a saisi",
+     "la main",
+     "sur",
+     "un stylo",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "Le percepteur a encaissé la somme due auprès du commerçant.",
+    [
+     "a encaissé",
+     "le percepteur",
+     "la somme due",
+     "de",
+     "le commerçant"
+    ]
+   ]
+  ],
+  "1587": [
+   [
+    "L’homme a respiré l’air pur de la montagne.",
+    [
+     "a respiré",
+     "l’homme",
+     "l’air",
+     "pur",
+     "dans",
+     "la montagne"
+    ]
+   ],
+   [
+    "Le garçon a respiré le parfum des roses dans le jardin.",
+    [
+     "a respiré",
+     "le garçon",
+     "le parfum",
+     "des roses",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "Le médecin a senti le médicament au laboratoire.",
+    [
+     "a senti",
+     "le médecin",
+     "le médicament",
+     "dans",
+     "le laboratoire"
+    ]
+   ]
+  ],
+  "1588": [
+   [
+    "L’homme a éternué dans la pièce bondée.",
+    [
+     "a éternué",
+     "l’homme",
+     "dans",
+     "la pièce",
+     "bondée"
+    ]
+   ],
+   [
+    "Le garçon a éternué trois fois le matin.",
+    [
+     "a éternué",
+     "le garçon",
+     "trois",
+     "fois",
+     "dans",
+     "le matin"
+    ]
+   ],
+   [
+    "Le malade a éternué sans mouchoir devant les gens.",
+    [
+     "a éternué",
+     "le malade",
+     "sans",
+     "mouchoirs",
+     "devant",
+     "les gens"
+    ]
+   ]
+  ],
+  "1589": [
+   [
+    "L’ouvrier a toussé dans l’usine poussiéreuse.",
+    [
+     "a toussé",
+     "l’ouvrier",
+     "dans",
+     "l’usine",
+     "poussiéreuse"
+    ]
+   ],
+   [
+    "Le malade a toussé toute la nuit à l’hôpital.",
+    [
+     "a toussé",
+     "le malade",
+     "pendant",
+     "la nuit",
+     "dans",
+     "l’hôpital"
+    ]
+   ],
+   [
+    "Le vieil homme a toussé après la longue marche.",
+    [
+     "a toussé",
+     "le vieillard",
+     "après",
+     "la marche",
+     "longue"
+    ]
+   ]
+  ],
+  "1590": [
+   [
+    "L’agriculteur a tiré la charrue dans le champ.",
+    [
+     "a tiré",
+     "l’agriculteur",
+     "la charrue",
+     "dans",
+     "le champ"
+    ]
+   ],
+   [
+    "Le garçon a tiré la longue corde dans le stade.",
+    [
+     "a tiré",
+     "le garçon",
+     "la corde",
+     "longue",
+     "dans",
+     "le stade"
+    ]
+   ],
+   [
+    "Le nuage a amené la pluie vers le village.",
+    [
+     "a tiré",
+     "le nuage",
+     "la pluie",
+     "vers",
+     "le village"
+    ]
+   ]
+  ],
+  "1591": [
+   [
+    "L’ouvrier s’est réveillé à six heures.",
+    [
+     "s’est réveillé",
+     "l’ouvrier",
+     "à",
+     "l’heure",
+     "sixième"
+    ]
+   ],
+   [
+    "Le garçon s’est réveillé effrayé par le rêve.",
+    [
+     "s’est réveillé",
+     "le garçon",
+     "effrayé",
+     "de",
+     "le rêve"
+    ]
+   ],
+   [
+    "Le malade s’est réveillé le matin à l’hôpital.",
+    [
+     "s’est réveillé",
+     "le malade",
+     "dans",
+     "l’hôpital",
+     "le matin"
+    ]
+   ]
+  ],
+  "1592": [
+   [
+    "Le portier a fermé la porte à dix heures.",
+    [
+     "a fermé",
+     "le portier",
+     "la porte",
+     "à",
+     "l’heure",
+     "dixième"
+    ]
+   ],
+   [
+    "L’entreprise a fermé l’usine pendant les vacances.",
+    [
+     "a fermé",
+     "l’entreprise",
+     "l’usine",
+     "dans",
+     "les vacances"
+    ]
+   ],
+   [
+    "Le commerçant a clôturé les comptes à la fin de la journée.",
+    [
+     "a clôturé",
+     "le commerçant",
+     "les comptes",
+     "dans",
+     "la fin",
+     "du jour"
+    ]
+   ]
+  ],
+  "1593": [
+   [
+    "L’eau a gelé dans le tuyau en hiver.",
+    [
+     "a gelé",
+     "l’eau",
+     "dans",
+     "le tuyau",
+     "dans",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Le cœur s’est glacé de peur pendant la nuit.",
+    [
+     "s’est glacé",
+     "le cœur",
+     "de",
+     "la peur",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La discussion s’est figée après la question du directeur.",
+    [
+     "s’est figée",
+     "la discussion",
+     "après",
+     "la question",
+     "du directeur"
+    ]
+   ]
+  ],
+  "1594": [
+   [
+    "La plaie s’est figée la nuit à cause du froid.",
+    [
+     "s’est figée",
+     "la plaie",
+     "de",
+     "le froid",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La neige a gelé sur le sommet de la montagne.",
+    [
+     "a gelé",
+     "la neige",
+     "sur",
+     "le sommet",
+     "de la montagne"
+    ]
+   ],
+   [
+    "La circulation s’est figée dans la rue à midi.",
+    [
+     "s’est figée",
+     "la circulation",
+     "dans",
+     "la rue",
+     "dans",
+     "le midi"
+    ]
+   ]
+  ],
+  "1595": [
+   [
+    "L’eau s’est évaporée du sol sous le soleil.",
+    [
+     "s’est évaporée",
+     "l’eau",
+     "de",
+     "le sol",
+     "dans",
+     "le soleil"
+    ]
+   ],
+   [
+    "La sueur s’est évaporée après la longue course.",
+    [
+     "s’est évaporée",
+     "la sueur",
+     "après",
+     "la course",
+     "longue"
+    ]
+   ],
+   [
+    "L’argent s’est volatilisé dans le projet déficitaire.",
+    [
+     "s’est volatilisé",
+     "l’argent",
+     "dans",
+     "le projet",
+     "déficitaire"
+    ]
+   ]
+  ],
+  "1596": [
+   [
+    "Le soldat est revenu de la bataille au camp.",
+    [
+     "est revenu",
+     "le soldat",
+     "de",
+     "la bataille",
+     "à",
+     "le camp"
+    ]
+   ],
+   [
+    "La question est revenue sans réponse à son auteur.",
+    [
+     "est revenue",
+     "la question",
+     "à",
+     "son auteur",
+     "sans",
+     "réponse"
+    ]
+   ],
+   [
+    "Le commerçant s’est finalement rétracté de la vente.",
+    [
+     "s’est rétracté",
+     "le commerçant",
+     "de",
+     "la vente",
+     "dans",
+     "la fin"
+    ]
+   ]
+  ],
+  "1597": [
+   [
+    "Le garçon a déchiré le papier de colère.",
+    [
+     "a déchiré",
+     "le garçon",
+     "le papier",
+     "par la colère"
+    ]
+   ],
+   [
+    "Le voleur a déchiré les documents dans le bureau.",
+    [
+     "a déchiré",
+     "le voleur",
+     "les documents",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "Le vent a déchiré les voiles en mer.",
+    [
+     "a déchiré",
+     "le vent",
+     "les voiles",
+     "dans",
+     "la mer"
+    ]
+   ]
+  ],
+  "1598": [
+   [
+    "Le soldat a ravagé les villages pendant la guerre.",
+    [
+     "a ravagé",
+     "le soldat",
+     "les villages",
+     "dans",
+     "la guerre"
+    ]
+   ],
+   [
+    "L’inondation a ravagé les champs en hiver.",
+    [
+     "a ravagé",
+     "l’inondation",
+     "les champs",
+     "dans",
+     "l’hiver"
+    ]
+   ],
+   [
+    "La pluie a détruit le vieux pont.",
+    [
+     "a détruit",
+     "la pluie",
+     "le pont",
+     "ancien"
+    ]
+   ]
+  ],
+  "1599": [
+   [
+    "L’ouvrier a soulevé la lourde caisse avec force.",
+    [
+     "a soulevé",
+     "l’ouvrier",
+     "la caisse",
+     "lourde",
+     "avec force"
+    ]
+   ],
+   [
+    "L’homme a hissé le sac de blé sur son épaule.",
+    [
+     "a soulevé",
+     "l’homme",
+     "le sac",
+     "de blé",
+     "sur",
+     "son épaule"
+    ]
+   ],
+   [
+    "Le nuage s’est élevé au-dessus de la montagne.",
+    [
+     "s’est élevé",
+     "le nuage",
+     "lui-même",
+     "au-dessus de",
+     "la montagne"
+    ]
+   ]
+  ],
+  "1600": [
+   [
+    "La pierre a dévalé de la haute montagne.",
+    [
+     "a dévalé",
+     "la pierre",
+     "de",
+     "la montagne",
+     "haute"
+    ]
+   ],
+   [
+    "L’économie s’est effondrée après la grande crise.",
+    [
+     "s’est effondrée",
+     "l’économie",
+     "après",
+     "la crise",
+     "grande"
+    ]
+   ],
+   [
+    "La confiance a baissé entre les gens cette année.",
+    [
+     "a baissé",
+     "la confiance",
+     "entre",
+     "les gens",
+     "dans",
+     "l’année"
+    ]
+   ]
+  ]
+ }
+}

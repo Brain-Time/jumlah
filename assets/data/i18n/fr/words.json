@@ -6705,5 +6705,255 @@
 "id": 1550,
 "translation": "être droit / se redresser",
 "masdar_translation": "la rectitude / l’intégrité"
+},
+{
+"id": 1551,
+"translation": "se dérober / éviter",
+"masdar_translation": "la dérobade / l’évitement"
+},
+{
+"id": 1552,
+"translation": "s’harmoniser / s’accorder",
+"masdar_translation": "l’harmonie / l’accord"
+},
+{
+"id": 1553,
+"translation": "travailler",
+"masdar_translation": "le fait de travailler"
+},
+{
+"id": 1554,
+"translation": "craindre",
+"masdar_translation": "la crainte"
+},
+{
+"id": 1555,
+"translation": "durer",
+"masdar_translation": "la durée"
+},
+{
+"id": 1556,
+"translation": "bien faire / maîtriser",
+"masdar_translation": "le fait de bien faire / la bienfaisance"
+},
+{
+"id": 1557,
+"translation": "adopter (une voie)",
+"masdar_translation": "le fait d’adopter (une voie)"
+},
+{
+"id": 1558,
+"translation": "occuper / employer",
+"masdar_translation": "l’occupation"
+},
+{
+"id": 1559,
+"translation": "décider",
+"masdar_translation": "la décision / le rapport"
+},
+{
+"id": 1560,
+"translation": "monter / progresser",
+"masdar_translation": "l’ascension / la progression"
+},
+{
+"id": 1561,
+"translation": "affluer / jaillir",
+"masdar_translation": "l’afflux / le jaillissement"
+},
+{
+"id": 1562,
+"translation": "s’écouler / glisser",
+"masdar_translation": "l’écoulement / le glissement"
+},
+{
+"id": 1563,
+"translation": "décoller / démarrer",
+"masdar_translation": "le décollage / le départ"
+},
+{
+"id": 1564,
+"translation": "répéter",
+"masdar_translation": "la répétition"
+},
+{
+"id": 1565,
+"translation": "répéter / réitérer",
+"masdar_translation": "la répétition"
+},
+{
+"id": 1566,
+"translation": "bouillir",
+"masdar_translation": "l’ébullition"
+},
+{
+"id": 1567,
+"translation": "se demander",
+"masdar_translation": "l’interrogation"
+},
+{
+"id": 1568,
+"translation": "déduire / conclure",
+"masdar_translation": "la déduction"
+},
+{
+"id": 1569,
+"translation": "analyser",
+"masdar_translation": "l’analyse"
+},
+{
+"id": 1570,
+"translation": "trancher / mettre fin à",
+"masdar_translation": "la décision / la fin"
+},
+{
+"id": 1571,
+"translation": "détruire",
+"masdar_translation": "la destruction"
+},
+{
+"id": 1572,
+"translation": "s’inspirer de / puiser",
+"masdar_translation": "l’inspiration / le fait de puiser"
+},
+{
+"id": 1573,
+"translation": "échouer",
+"masdar_translation": "l’échec"
+},
+{
+"id": 1574,
+"translation": "trébucher / buter",
+"masdar_translation": "le trébuchement"
+},
+{
+"id": 1575,
+"translation": "s’effondrer",
+"masdar_translation": "l’effondrement"
+},
+{
+"id": 1576,
+"translation": "s’agiter / être troublé",
+"masdar_translation": "l’agitation / le trouble"
+},
+{
+"id": 1577,
+"translation": "léguer / recommander",
+"masdar_translation": "le legs / la recommandation"
+},
+{
+"id": 1578,
+"translation": "s’accrocher / se réfugier",
+"masdar_translation": "le fait de s’accrocher"
+},
+{
+"id": 1579,
+"translation": "préserver / veiller sur",
+"masdar_translation": "la préservation / la sauvegarde"
+},
+{
+"id": 1580,
+"translation": "s’apaiser / se calmer",
+"masdar_translation": "le calme"
+},
+{
+"id": 1581,
+"translation": "s’écrouler / être démoli",
+"masdar_translation": "l’écroulement"
+},
+{
+"id": 1582,
+"translation": "creuser",
+"masdar_translation": "le creusement"
+},
+{
+"id": 1583,
+"translation": "descendre / dévaler",
+"masdar_translation": "la descente"
+},
+{
+"id": 1584,
+"translation": "se disperser",
+"masdar_translation": "la dispersion"
+},
+{
+"id": 1585,
+"translation": "se séparer / se disperser",
+"masdar_translation": "la dispersion"
+},
+{
+"id": 1586,
+"translation": "saisir / arrêter",
+"masdar_translation": "la saisie / l’arrestation"
+},
+{
+"id": 1587,
+"translation": "inspirer / respirer",
+"masdar_translation": "l’inspiration"
+},
+{
+"id": 1588,
+"translation": "éternuer",
+"masdar_translation": "l’éternuement"
+},
+{
+"id": 1589,
+"translation": "tousser",
+"masdar_translation": "la toux"
+},
+{
+"id": 1590,
+"translation": "tirer / traîner",
+"masdar_translation": "le fait de tirer"
+},
+{
+"id": 1591,
+"translation": "se réveiller",
+"masdar_translation": "le réveil"
+},
+{
+"id": 1592,
+"translation": "fermer",
+"masdar_translation": "la fermeture"
+},
+{
+"id": 1593,
+"translation": "geler / se figer",
+"masdar_translation": "la congélation"
+},
+{
+"id": 1594,
+"translation": "se solidifier / se figer",
+"masdar_translation": "la solidification"
+},
+{
+"id": 1595,
+"translation": "s’évaporer",
+"masdar_translation": "l’évaporation"
+},
+{
+"id": 1596,
+"translation": "revenir / se rétracter",
+"masdar_translation": "le retour"
+},
+{
+"id": 1597,
+"translation": "déchirer",
+"masdar_translation": "la déchirure"
+},
+{
+"id": 1598,
+"translation": "ravager / dévaster",
+"masdar_translation": "la dévastation"
+},
+{
+"id": 1599,
+"translation": "soulever",
+"masdar_translation": "le fait de soulever"
+},
+{
+"id": 1600,
+"translation": "dégringoler / s’écrouler",
+"masdar_translation": "la chute"
 }
 ]

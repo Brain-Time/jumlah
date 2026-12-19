@@ -1,0 +1,940 @@
+{
+ "words": {
+  "1551": [
+   "se dérober / éviter",
+   "la dérobade / l’évitement"
+  ],
+  "1552": [
+   "s’harmoniser / s’accorder",
+   "l’harmonie / l’accord"
+  ],
+  "1553": [
+   "travailler",
+   "le fait de travailler"
+  ],
+  "1554": [
+   "craindre",
+   "la crainte"
+  ],
+  "1555": [
+   "durer",
+   "la durée"
+  ],
+  "1556": [
+   "bien faire / maîtriser",
+   "le fait de bien faire / la bienfaisance"
+  ],
+  "1557": [
+   "adopter (une voie)",
+   "le fait d’adopter (une voie)"
+  ],
+  "1558": [
+   "occuper / employer",
+   "l’occupation"
+  ],
+  "1559": [
+   "décider",
+   "la décision / le rapport"
+  ],
+  "1560": [
+   "monter / progresser",
+   "l’ascension / la progression"
+  ],
+  "1561": [
+   "affluer / jaillir",
+   "l’afflux / le jaillissement"
+  ],
+  "1562": [
+   "s’écouler / glisser",
+   "l’écoulement / le glissement"
+  ],
+  "1563": [
+   "décoller / démarrer",
+   "le décollage / le départ"
+  ],
+  "1564": [
+   "répéter",
+   "la répétition"
+  ],
+  "1565": [
+   "répéter / réitérer",
+   "la répétition"
+  ],
+  "1566": [
+   "bouillir",
+   "l’ébullition"
+  ],
+  "1567": [
+   "se demander",
+   "l’interrogation"
+  ],
+  "1568": [
+   "déduire / conclure",
+   "la déduction"
+  ],
+  "1569": [
+   "analyser",
+   "l’analyse"
+  ],
+  "1570": [
+   "trancher / mettre fin à",
+   "la décision / la fin"
+  ],
+  "1571": [
+   "détruire",
+   "la destruction"
+  ],
+  "1572": [
+   "s’inspirer de / puiser",
+   "l’inspiration / le fait de puiser"
+  ],
+  "1573": [
+   "échouer",
+   "l’échec"
+  ],
+  "1574": [
+   "trébucher / buter",
+   "le trébuchement"
+  ],
+  "1575": [
+   "s’effondrer",
+   "l’effondrement"
+  ]
+ },
+ "sentences": {
+  "1551": [
+   [
+    "L’ouvrier s’est dérobé à la tâche dans l’usine.",
+    [
+     "s’est dérobé",
+     "l’ouvrier",
+     "à",
+     "la tâche",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Le conducteur s’est soustrait au paiement de l’amende.",
+    [
+     "s’est soustrait",
+     "le conducteur",
+     "à",
+     "le paiement",
+     "de l’amende"
+    ]
+   ],
+   [
+    "Le jeune homme a fui ses responsabilités à la maison.",
+    [
+     "a fui",
+     "le jeune homme",
+     "de",
+     "la responsabilité",
+     "dans",
+     "la maison"
+    ]
+   ]
+  ],
+  "1552": [
+   [
+    "La couleur de la robe s’accordait avec le sac.",
+    [
+     "s’est accordée",
+     "la couleur",
+     "de la robe",
+     "avec",
+     "le sac"
+    ]
+   ],
+   [
+    "Les ouvriers étaient en harmonie dans le travail à l’usine.",
+    [
+     "se sont accordés",
+     "les ouvriers",
+     "dans",
+     "le travail",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "La conversation s’accordait avec le sujet de la réunion.",
+    [
+     "s’est accordée",
+     "la conversation",
+     "avec",
+     "le sujet",
+     "de la réunion"
+    ]
+   ]
+  ],
+  "1553": [
+   [
+    "L’ouvrier a travaillé toute la journée à l’usine.",
+    [
+     "a travaillé",
+     "l’ouvrier",
+     "dans",
+     "l’usine",
+     "pendant",
+     "le jour"
+    ]
+   ],
+   [
+    "Le forgeron a travaillé dans l’art du fer.",
+    [
+     "a travaillé",
+     "le forgeron",
+     "dans",
+     "le métier",
+     "du fer"
+    ]
+   ],
+   [
+    "Le médecin a travaillé sérieusement à l’hôpital.",
+    [
+     "a travaillé",
+     "le médecin",
+     "avec sérieux",
+     "dans",
+     "l’hôpital"
+    ]
+   ]
+  ],
+  "1554": [
+   [
+    "Le garçon a craint l’obscurité pendant la nuit.",
+    [
+     "a craint",
+     "le garçon",
+     "l’obscurité",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le directeur a craint l’échec du nouveau projet.",
+    [
+     "a craint",
+     "le directeur",
+     "l’échec",
+     "du projet",
+     "nouveau"
+    ]
+   ],
+   [
+    "L’employé a craint la colère du directeur au bureau.",
+    [
+     "a craint",
+     "l’employé",
+     "la colère",
+     "du directeur",
+     "dans",
+     "le bureau"
+    ]
+   ]
+  ],
+  "1555": [
+   [
+    "La pluie a duré toute la nuit au village.",
+    [
+     "a duré",
+     "la pluie",
+     "pendant",
+     "la nuit",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "La guerre a duré de longues années entre les pays.",
+    [
+     "a duré",
+     "la guerre",
+     "des années",
+     "longues",
+     "entre",
+     "les pays"
+    ]
+   ],
+   [
+    "Le travail à l’usine a duré jusqu’au soir.",
+    [
+     "a duré",
+     "le travail",
+     "dans",
+     "l’usine",
+     "jusqu’à",
+     "le soir"
+    ]
+   ]
+  ],
+  "1556": [
+   [
+    "Le garçon a bien joué avec ses amis.",
+    [
+     "a bien fait",
+     "le garçon",
+     "dans",
+     "le jeu",
+     "avec",
+     "ses amis"
+    ]
+   ],
+   [
+    "L’étudiant a bien maîtrisé l’arabe parlé en classe.",
+    [
+     "a bien maîtrisé",
+     "l’étudiant",
+     "la parole",
+     "arabe",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Il a bien cuisiné dans la nouvelle cuisine.",
+    [
+     "a bien fait",
+     "la cuisine",
+     "dans",
+     "la cuisine",
+     "nouvelle"
+    ]
+   ]
+  ],
+  "1557": [
+   [
+    "L’armée a adopté une nouvelle voie pendant la guerre.",
+    [
+     "a adopté",
+     "l’armée",
+     "une voie",
+     "nouvelle",
+     "dans",
+     "la guerre"
+    ]
+   ],
+   [
+    "Le professeur a adopté la méthode moderne dans l’enseignement.",
+    [
+     "a adopté",
+     "le professeur",
+     "la méthode",
+     "moderne",
+     "dans",
+     "l’enseignement"
+    ]
+   ],
+   [
+    "Le médecin a adopté une approche prudente dans le traitement.",
+    [
+     "a adopté",
+     "le médecin",
+     "une approche",
+     "prudente",
+     "dans",
+     "le traitement"
+    ]
+   ]
+  ],
+  "1558": [
+   [
+    "L’ingénieur a employé les ouvriers sur le projet.",
+    [
+     "a employé",
+     "l’ingénieur",
+     "les ouvriers",
+     "dans",
+     "le projet"
+    ]
+   ],
+   [
+    "Le travail a pris beaucoup du temps de l’employé.",
+    [
+     "a occupé",
+     "le travail",
+     "beaucoup",
+     "de",
+     "le temps",
+     "de l’employé"
+    ]
+   ],
+   [
+    "La musique a occupé le cœur le soir.",
+    [
+     "a occupé",
+     "la musique",
+     "le cœur",
+     "dans",
+     "le soir"
+    ]
+   ]
+  ],
+  "1559": [
+   [
+    "Le directeur a décidé de commencer le travail tôt.",
+    [
+     "a décidé",
+     "le directeur",
+     "de",
+     "commencer",
+     "le travail",
+     "tôt"
+    ]
+   ],
+   [
+    "Le juge a enfin décidé au tribunal.",
+    [
+     "a décidé",
+     "le juge",
+     "dans",
+     "le tribunal",
+     "enfin"
+    ]
+   ],
+   [
+    "La famille a décidé de voyager en été.",
+    [
+     "a décidé",
+     "la famille",
+     "le voyage",
+     "dans",
+     "l’été"
+    ]
+   ]
+  ],
+  "1560": [
+   [
+    "L’employé est monté à un poste élevé cette année.",
+    [
+     "est monté",
+     "l’employé",
+     "à",
+     "un poste",
+     "élevé",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "L’oiseau s’est élevé vers le ciel haut.",
+    [
+     "s’est élevé",
+     "l’oiseau",
+     "vers",
+     "le ciel",
+     "haut"
+    ]
+   ],
+   [
+    "La civilisation s’est élevée grâce à l’éducation constante.",
+    [
+     "s’est élevée",
+     "la civilisation",
+     "par l’éducation",
+     "constante"
+    ]
+   ]
+  ],
+  "1561": [
+   [
+    "L’eau a jailli avec force du robinet.",
+    [
+     "a jailli",
+     "l’eau",
+     "de",
+     "le robinet",
+     "avec force"
+    ]
+   ],
+   [
+    "Le public a afflué vers le stade avant le match.",
+    [
+     "a afflué",
+     "le public",
+     "vers",
+     "le stade",
+     "avant",
+     "le match"
+    ]
+   ],
+   [
+    "Les poèmes ont jailli du cœur du poète.",
+    [
+     "ont jailli",
+     "les poèmes",
+     "de",
+     "le cœur",
+     "du poète"
+    ]
+   ]
+  ],
+  "1562": [
+   [
+    "Le fleuve s’écoulait entre les champs verts.",
+    [
+     "s’est écoulé",
+     "le fleuve",
+     "entre",
+     "les champs",
+     "verts"
+    ]
+   ],
+   [
+    "La voiture a glissé sur la grand-route.",
+    [
+     "a glissé",
+     "la voiture",
+     "sur",
+     "la route",
+     "principale"
+    ]
+   ],
+   [
+    "Le beau son s’est répandu dans la salle.",
+    [
+     "s’est répandu",
+     "le son",
+     "beau",
+     "dans",
+     "la salle"
+    ]
+   ]
+  ],
+  "1563": [
+   [
+    "L’avion a décollé de l’aéroport à l’heure.",
+    [
+     "a décollé",
+     "l’avion",
+     "de",
+     "l’aéroport",
+     "dans",
+     "l’heure"
+    ]
+   ],
+   [
+    "L’agriculteur a arraché le vieil arbre du champ.",
+    [
+     "a arraché",
+     "l’agriculteur",
+     "l’arbre",
+     "vieux",
+     "de",
+     "le champ"
+    ]
+   ],
+   [
+    "La pluie a cessé après une heure de la nuit.",
+    [
+     "a cessé",
+     "la pluie",
+     "après",
+     "une heure",
+     "de",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1564": [
+   [
+    "Le professeur a répété la leçon aux élèves une fois encore.",
+    [
+     "a répété",
+     "le professeur",
+     "la leçon",
+     "aux élèves",
+     "une fois",
+     "encore"
+    ]
+   ],
+   [
+    "Il a répété la récitation à la mosquée chaque matin.",
+    [
+     "a répété",
+     "la récitation",
+     "dans",
+     "la mosquée",
+     "chaque",
+     "matin"
+    ]
+   ],
+   [
+    "L’homme a répété ses paroles au bureau à voix haute.",
+    [
+     "a répété",
+     "l’homme",
+     "ses paroles",
+     "dans",
+     "le bureau",
+     "d’une voix",
+     "haute"
+    ]
+   ]
+  ],
+  "1565": [
+   [
+    "L’étudiant a répété la leçon trois fois.",
+    [
+     "a répété",
+     "l’étudiant",
+     "la leçon",
+     "trois",
+     "fois"
+    ]
+   ],
+   [
+    "Le présentateur a répété la nouvelle dans le journal principal.",
+    [
+     "a répété",
+     "le présentateur",
+     "la nouvelle",
+     "dans",
+     "le bulletin",
+     "principal"
+    ]
+   ],
+   [
+    "Le directeur a réitéré ses ordres pendant la réunion.",
+    [
+     "a réitéré",
+     "le directeur",
+     "ses ordres",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1566": [
+   [
+    "L’eau a vite bouilli dans la marmite.",
+    [
+     "a bouilli",
+     "l’eau",
+     "dans",
+     "la marmite",
+     "rapidement"
+    ]
+   ],
+   [
+    "Le lait a bouilli, alors la mère a ajouté le sucre.",
+    [
+     "a bouilli",
+     "le lait",
+     "alors a mis",
+     "la mère",
+     "le sucre"
+    ]
+   ],
+   [
+    "Les sentiments bouillonnaient dans le cœur du poète.",
+    [
+     "ont bouillonné",
+     "les sentiments",
+     "dans",
+     "le cœur",
+     "du poète"
+    ]
+   ]
+  ],
+  "1567": [
+   [
+    "Les gens se sont demandé la cause du retard.",
+    [
+     "se sont demandé",
+     "les gens",
+     "sur",
+     "la cause",
+     "du retard"
+    ]
+   ],
+   [
+    "Les employés se sont interrogés sur le sort du projet.",
+    [
+     "se sont interrogés",
+     "les employés",
+     "sur",
+     "le sort",
+     "du projet"
+    ]
+   ],
+   [
+    "L’étudiant s’est demandé en lui-même avant l’examen.",
+    [
+     "s’est demandé",
+     "l’étudiant",
+     "dans",
+     "lui-même",
+     "avant",
+     "l’examen"
+    ]
+   ]
+  ],
+  "1568": [
+   [
+    "L’enquêteur a conclu au voleur à partir des traces.",
+    [
+     "a conclu",
+     "l’enquêteur",
+     "sur",
+     "le voleur",
+     "par les traces"
+    ]
+   ],
+   [
+    "Le médecin a conclu à la maladie d’après les symptômes.",
+    [
+     "a conclu",
+     "le médecin",
+     "sur",
+     "la maladie",
+     "de",
+     "les symptômes"
+    ]
+   ],
+   [
+    "Le scientifique a déduit la réponse de l’expérience.",
+    [
+     "a déduit",
+     "le scientifique",
+     "sur",
+     "la réponse",
+     "de",
+     "l’expérience"
+    ]
+   ]
+  ],
+  "1569": [
+   [
+    "Le chimiste a analysé l’eau au laboratoire.",
+    [
+     "a analysé",
+     "le chimiste",
+     "l’eau",
+     "dans",
+     "le laboratoire"
+    ]
+   ],
+   [
+    "L’analyste a analysé soigneusement le résultat des élections.",
+    [
+     "a analysé",
+     "l’analyste",
+     "le résultat",
+     "des élections",
+     "avec soin"
+    ]
+   ],
+   [
+    "Le directeur a analysé la situation avant de prendre la décision.",
+    [
+     "a analysé",
+     "le directeur",
+     "la situation",
+     "avant",
+     "la prise",
+     "de la décision"
+    ]
+   ]
+  ],
+  "1570": [
+   [
+    "Le juge a tranché définitivement l’affaire au tribunal.",
+    [
+     "a tranché",
+     "le juge",
+     "l’affaire",
+     "dans",
+     "le tribunal"
+    ]
+   ],
+   [
+    "Le directeur a mis fin au conflit entre les ouvriers.",
+    [
+     "a mis fin",
+     "le directeur",
+     "le conflit",
+     "entre",
+     "les ouvriers"
+    ]
+   ],
+   [
+    "Le match a décidé de la supériorité de la première équipe.",
+    [
+     "a décidé",
+     "le match",
+     "la supériorité",
+     "de l’équipe",
+     "première"
+    ]
+   ]
+  ],
+  "1571": [
+   [
+    "Le séisme a détruit les maisons du village.",
+    [
+     "a détruit",
+     "le séisme",
+     "les maisons",
+     "dans",
+     "le village"
+    ]
+   ],
+   [
+    "La guerre a entièrement détruit la vieille ville.",
+    [
+     "a détruit",
+     "la guerre",
+     "la ville",
+     "ancienne",
+     "entièrement"
+    ]
+   ],
+   [
+    "La pluie a détruit les cultures dans les champs.",
+    [
+     "a détruit",
+     "la pluie",
+     "les cultures",
+     "dans",
+     "les champs"
+    ]
+   ]
+  ],
+  "1572": [
+   [
+    "L’écrivain a puisé son idée dans la vie.",
+    [
+     "a puisé",
+     "l’écrivain",
+     "son idée",
+     "de",
+     "la vie"
+    ]
+   ],
+   [
+    "L’ingénieur s’est inspiré de la nature pour le design.",
+    [
+     "s’est inspiré",
+     "l’ingénieur",
+     "le design",
+     "de",
+     "la nature"
+    ]
+   ],
+   [
+    "Le poète a puisé son poème dans l’histoire.",
+    [
+     "a puisé",
+     "le poète",
+     "le poème",
+     "de",
+     "l’histoire"
+    ]
+   ]
+  ],
+  "1573": [
+   [
+    "L’étudiant a échoué à l’examen final.",
+    [
+     "a échoué",
+     "l’étudiant",
+     "dans",
+     "l’examen",
+     "final"
+    ]
+   ],
+   [
+    "Le projet a échoué sur le marché à cause de la concurrence.",
+    [
+     "a échoué",
+     "le projet",
+     "dans",
+     "le marché",
+     "à cause de",
+     "la concurrence"
+    ]
+   ],
+   [
+    "La tentative a échoué la première fois pour l’ingénieur.",
+    [
+     "a échoué",
+     "la tentative",
+     "pour l’ingénieur",
+     "dans",
+     "la fois",
+     "première"
+    ]
+   ]
+  ],
+  "1574": [
+   [
+    "Le garçon a trébuché sur la pierre et est tombé.",
+    [
+     "a trébuché",
+     "le garçon",
+     "sur",
+     "la pierre",
+     "et est tombé"
+    ]
+   ],
+   [
+    "La discussion a buté pendant la réunion à cause de la confusion.",
+    [
+     "a buté",
+     "la discussion",
+     "dans",
+     "la réunion",
+     "à cause de",
+     "la confusion"
+    ]
+   ],
+   [
+    "L’employé a hésité en présentant le rapport.",
+    [
+     "a buté",
+     "l’employé",
+     "dans",
+     "la présentation",
+     "du rapport"
+    ]
+   ]
+  ],
+  "1575": [
+   [
+    "Le vieux bâtiment s’est effondré dans la tempête.",
+    [
+     "s’est effondré",
+     "le bâtiment",
+     "ancien",
+     "dans",
+     "la tempête"
+    ]
+   ],
+   [
+    "Le plafond de la pièce s’est effondré après la pluie.",
+    [
+     "s’est effondré",
+     "le plafond",
+     "de la pièce",
+     "après",
+     "la pluie"
+    ]
+   ],
+   [
+    "L’homme s’est effondré de fatigue à la fin de la journée.",
+    [
+     "s’est effondré",
+     "l’homme",
+     "de",
+     "la fatigue",
+     "dans",
+     "la fin",
+     "du jour"
+    ]
+   ]
+  ]
+ }
+}
