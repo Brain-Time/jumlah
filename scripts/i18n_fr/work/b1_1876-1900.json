@@ -1,0 +1,918 @@
+{
+ "words": {
+  "1876": [
+   "se dévoiler",
+   "la révélation"
+  ],
+  "1877": [
+   "être vaincu",
+   "la défaite"
+  ],
+  "1878": [
+   "être bien guidé / trouver le chemin",
+   "la bonne direction"
+  ],
+  "1879": [
+   "regretter / s’excuser",
+   "le regret / l’excuse"
+  ],
+  "1880": [
+   "contempler / réfléchir",
+   "la contemplation / la réflexion"
+  ],
+  "1881": [
+   "adopter / reprendre",
+   "l’adoption / la reprise"
+  ],
+  "1882": [
+   "être fier / se vanter",
+   "la fierté / la vantardise"
+  ],
+  "1883": [
+   "faire un don",
+   "le don"
+  ],
+  "1884": [
+   "ignorer",
+   "le fait d’ignorer"
+  ],
+  "1885": [
+   "se renouveler",
+   "le renouvellement"
+  ],
+  "1886": [
+   "se réaliser / vérifier",
+   "la réalisation / la vérification"
+  ],
+  "1887": [
+   "supporter / assumer",
+   "le fait de supporter / la prise en charge"
+  ],
+  "1888": [
+   "franchir / dépasser",
+   "le franchissement"
+  ],
+  "1889": [
+   "se débarrasser de",
+   "le fait de se débarrasser"
+  ],
+  "1890": [
+   "échanger / faire circuler",
+   "l’échange"
+  ],
+  "1891": [
+   "hésiter",
+   "l’hésitation"
+  ],
+  "1892": [
+   "se marier",
+   "le mariage"
+  ],
+  "1893": [
+   "participer ensemble",
+   "la participation"
+  ],
+  "1894": [
+   "remercier",
+   "le remerciement"
+  ],
+  "1895": [
+   "faire l’aumône",
+   "l’aumône / la charité"
+  ],
+  "1896": [
+   "parler franchement",
+   "la franchise"
+  ],
+  "1897": [
+   "adorer / servir pieusement",
+   "l’adoration / la piété"
+  ],
+  "1898": [
+   "être impossible",
+   "l’impossibilité"
+  ],
+  "1899": [
+   "faire exprès",
+   "l’intention délibérée"
+  ],
+  "1900": [
+   "approfondir",
+   "l’approfondissement"
+  ]
+ },
+ "sentences": {
+  "1876": [
+   [
+    "Le secret s’est dévoilé après une longue recherche.",
+    [
+     "s’est dévoilé",
+     "le secret",
+     "après",
+     "la recherche",
+     "longue"
+    ]
+   ],
+   [
+    "La vérité s’est montrée à tous pendant le procès.",
+    [
+     "s’est montrée",
+     "la vérité",
+     "devant",
+     "tous",
+     "dans",
+     "le procès"
+    ]
+   ],
+   [
+    "Le brouillard s’est levé de la montagne le matin.",
+    [
+     "s’est levé",
+     "le brouillard",
+     "de",
+     "la montagne",
+     "le",
+     "matin"
+    ]
+   ]
+  ],
+  "1877": [
+   [
+    "L’armée a été vaincue dans la bataille de l’est.",
+    [
+     "a été vaincue",
+     "l’armée",
+     "dans",
+     "la bataille",
+     "orientale"
+    ]
+   ],
+   [
+    "L’équipe a été battue en finale.",
+    [
+     "a été battue",
+     "l’équipe",
+     "dans",
+     "le match",
+     "final"
+    ]
+   ],
+   [
+    "Le candidat a été battu aux élections.",
+    [
+     "a été battu",
+     "le candidat",
+     "dans",
+     "les élections"
+    ]
+   ]
+  ],
+  "1878": [
+   [
+    "Le voyageur a trouvé le bon chemin.",
+    [
+     "a trouvé",
+     "le voyageur",
+     "vers",
+     "le chemin",
+     "bon"
+    ]
+   ],
+   [
+    "Le chercheur a trouvé la solution après réflexion.",
+    [
+     "a trouvé",
+     "le chercheur",
+     "vers",
+     "la solution",
+     "après",
+     "la réflexion"
+    ]
+   ],
+   [
+    "Les gens sont parvenus à la vérité après la discussion.",
+    [
+     "sont parvenus",
+     "les gens",
+     "vers",
+     "la vérité",
+     "après",
+     "la discussion"
+    ]
+   ]
+  ],
+  "1879": [
+   [
+    "Le directeur a regretté le retard de la réponse.",
+    [
+     "a regretté",
+     "le directeur",
+     "le retard",
+     "dans",
+     "la réponse"
+    ]
+   ],
+   [
+    "Le garçon s’est excusé de ce qu’il avait fait à son ami.",
+    [
+     "s’est excusé",
+     "le garçon",
+     "de",
+     "ce que",
+     "il a fait",
+     "à son ami"
+    ]
+   ],
+   [
+    "L’entreprise s’est excusée de l’erreur dans la facture.",
+    [
+     "s’est excusée",
+     "l’entreprise",
+     "de",
+     "l’erreur",
+     "dans",
+     "la facture"
+    ]
+   ]
+  ],
+  "1880": [
+   [
+    "L’artiste a contemplé le paysage avant de dessiner.",
+    [
+     "a contemplé",
+     "l’artiste",
+     "le paysage",
+     "avant",
+     "le dessin"
+    ]
+   ],
+   [
+    "Le sage a bien réfléchi à l’affaire avant la décision.",
+    [
+     "a réfléchi",
+     "le sage",
+     "l’affaire",
+     "avant",
+     "la décision"
+    ]
+   ],
+   [
+    "La femme a contemplé le tableau au musée.",
+    [
+     "a contemplé",
+     "la femme",
+     "le tableau",
+     "dans",
+     "le musée"
+    ]
+   ]
+  ],
+  "1881": [
+   [
+    "Le directeur a adopté la nouvelle idée au travail.",
+    [
+     "a adopté",
+     "le directeur",
+     "l’idée",
+     "nouvelle",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "La famille a adopté l’orphelin après la guerre.",
+    [
+     "a adopté",
+     "la famille",
+     "l’orphelin",
+     "après",
+     "la guerre"
+    ]
+   ],
+   [
+    "L’assemblée a finalement adopté l’avis des experts.",
+    [
+     "a adopté",
+     "l’assemblée",
+     "l’avis",
+     "des experts",
+     "dans",
+     "la fin"
+    ]
+   ]
+  ],
+  "1882": [
+   [
+    "Le jeune homme s’est vanté de son succès à l’examen.",
+    [
+     "s’est vanté",
+     "le jeune homme",
+     "de son succès",
+     "à",
+     "l’examen"
+    ]
+   ],
+   [
+    "La ville était fière de ses anciens monuments.",
+    [
+     "était fière",
+     "la ville",
+     "de ses monuments",
+     "anciens"
+    ]
+   ],
+   [
+    "Les amis se sont glorifiés de leur rang au club.",
+    [
+     "se sont glorifiés",
+     "les amis",
+     "de leur rang",
+     "dans",
+     "le club"
+    ]
+   ]
+  ],
+  "1883": [
+   [
+    "L’homme a fait don d’une somme à la bibliothèque.",
+    [
+     "a fait don",
+     "l’homme",
+     "d’une somme",
+     "à la bibliothèque"
+    ]
+   ],
+   [
+    "La femme a donné les vêtements aux pauvres.",
+    [
+     "a donné",
+     "la femme",
+     "les vêtements",
+     "aux pauvres"
+    ]
+   ],
+   [
+    "Les commerçants ont donné du pain à la fête.",
+    [
+     "ont donné",
+     "les commerçants",
+     "du pain",
+     "à",
+     "la fête"
+    ]
+   ]
+  ],
+  "1884": [
+   [
+    "L’homme a ignoré la question de la femme pendant la réunion.",
+    [
+     "a ignoré",
+     "l’homme",
+     "la question",
+     "de la femme",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Le garçon a ignoré l’appel de son père dans le parc.",
+    [
+     "a ignoré",
+     "le garçon",
+     "l’appel",
+     "de son père",
+     "dans",
+     "le parc"
+    ]
+   ],
+   [
+    "La directrice a ignoré la critique avec calme.",
+    [
+     "a ignoré",
+     "la directrice",
+     "la critique",
+     "avec calme"
+    ]
+   ]
+  ],
+  "1885": [
+   [
+    "L’espoir s’est renouvelé après les bonnes nouvelles.",
+    [
+     "s’est renouvelé",
+     "l’espoir",
+     "après",
+     "les nouvelles",
+     "bonnes"
+    ]
+   ],
+   [
+    "Les relations entre les voisins se sont renouées après la dispute.",
+    [
+     "se sont renouvelées",
+     "les relations",
+     "entre",
+     "les voisins",
+     "après",
+     "la dispute"
+    ]
+   ],
+   [
+    "L’intérêt pour les vieux livres s’est renouvelé.",
+    [
+     "s’est renouvelé",
+     "l’intérêt",
+     "pour les livres",
+     "anciens"
+    ]
+   ]
+  ],
+  "1886": [
+   [
+    "La maladie a été constatée après l’examen médical.",
+    [
+     "a été constatée",
+     "la maladie",
+     "après",
+     "l’examen",
+     "médical"
+    ]
+   ],
+   [
+    "Le directeur s’est assuré des nouvelles avant la publication.",
+    [
+     "s’est assuré",
+     "le directeur",
+     "de",
+     "les nouvelles",
+     "avant",
+     "la publication"
+    ]
+   ],
+   [
+    "La promesse s’est réalisée au moment fixé.",
+    [
+     "s’est réalisée",
+     "la promesse",
+     "dans",
+     "le moment",
+     "fixé"
+    ]
+   ]
+  ],
+  "1887": [
+   [
+    "Le père a assumé la responsabilité à la maison.",
+    [
+     "a assumé",
+     "le père",
+     "la responsabilité",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "L’ouvrier a supporté la peine au travail.",
+    [
+     "a supporté",
+     "l’ouvrier",
+     "la peine",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "L’ami a pris en charge tous les frais du voyage.",
+    [
+     "a pris en charge",
+     "l’ami",
+     "les frais",
+     "du voyage",
+     "tous"
+    ]
+   ]
+  ],
+  "1888": [
+   [
+    "Le coureur a franchi l’obstacle pendant la compétition.",
+    [
+     "a franchi",
+     "le coureur",
+     "l’obstacle",
+     "dans",
+     "la compétition"
+    ]
+   ],
+   [
+    "L’employé a franchi la première étape au travail.",
+    [
+     "a franchi",
+     "l’employé",
+     "l’étape",
+     "première",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "Le discours a dépassé les limites de la bienséance.",
+    [
+     "a dépassé",
+     "le discours",
+     "les limites",
+     "de la bienséance"
+    ]
+   ]
+  ],
+  "1889": [
+   [
+    "Le pays s’est enfin libéré de l’occupation.",
+    [
+     "s’est libéré",
+     "le pays",
+     "de",
+     "l’occupation",
+     "enfin",
+     "finalement"
+    ]
+   ],
+   [
+    "L’homme s’est débarrassé de sa mauvaise habitude.",
+    [
+     "s’est débarrassé",
+     "l’homme",
+     "de",
+     "l’habitude",
+     "mauvaise"
+    ]
+   ],
+   [
+    "La famille s’est débarrassée du vieux meuble.",
+    [
+     "s’est débarrassée",
+     "la famille",
+     "de",
+     "le meuble",
+     "vieux"
+    ]
+   ]
+  ],
+  "1890": [
+   [
+    "Les employés ont échangé les nouvelles au bureau.",
+    [
+     "ont échangé",
+     "les employés",
+     "les nouvelles",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "Les experts se sont relayés dans les rôles de gestion du projet.",
+    [
+     "se sont relayés",
+     "les experts",
+     "les rôles",
+     "de la gestion",
+     "dans",
+     "le projet"
+    ]
+   ],
+   [
+    "Les gens se sont relayés pour parler au café.",
+    [
+     "se sont relayés",
+     "les gens",
+     "la parole",
+     "dans",
+     "le café"
+    ]
+   ]
+  ],
+  "1891": [
+   [
+    "Le jeune homme a hésité à répondre à la question.",
+    [
+     "a hésité",
+     "le jeune homme",
+     "dans",
+     "la réponse",
+     "à",
+     "la question"
+    ]
+   ],
+   [
+    "L’élève a hésité entre les deux livres de la bibliothèque.",
+    [
+     "a hésité",
+     "l’élève",
+     "entre",
+     "les deux livres",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "Le directeur a hésité à prendre la décision.",
+    [
+     "a hésité",
+     "le directeur",
+     "à",
+     "la prise",
+     "de la décision"
+    ]
+   ]
+  ],
+  "1892": [
+   [
+    "Le jeune homme a épousé une fille du village voisin.",
+    [
+     "a épousé",
+     "le jeune homme",
+     "une fille",
+     "de",
+     "le village",
+     "voisin"
+    ]
+   ],
+   [
+    "L’ami s’est marié l’été dernier.",
+    [
+     "s’est marié",
+     "l’ami",
+     "en",
+     "l’été",
+     "dernier"
+    ]
+   ],
+   [
+    "La femme a épousé un homme honnête.",
+    [
+     "a épousé",
+     "la femme",
+     "un",
+     "homme",
+     "honnête"
+    ]
+   ]
+  ],
+  "1893": [
+   [
+    "Les amis se sont partagé l’achat du cadeau.",
+    [
+     "se sont partagé",
+     "les amis",
+     "dans",
+     "l’achat",
+     "du cadeau"
+    ]
+   ],
+   [
+    "Les ouvriers ont participé ensemble à l’organisation de la fête.",
+    [
+     "ont participé",
+     "les ouvriers",
+     "à",
+     "l’organisation",
+     "de la fête"
+    ]
+   ],
+   [
+    "Les voisins ont participé ensemble à la garde du quartier la nuit.",
+    [
+     "ont participé",
+     "les voisins",
+     "à",
+     "la garde",
+     "du quartier",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1894": [
+   [
+    "L’employé a remercié le directeur de son aide.",
+    [
+     "a remercié",
+     "l’employé",
+     "le directeur",
+     "pour",
+     "l’aide"
+    ]
+   ],
+   [
+    "Le garçon a remercié le professeur pour son effort.",
+    [
+     "a remercié",
+     "le garçon",
+     "le professeur",
+     "pour",
+     "l’effort"
+    ]
+   ],
+   [
+    "La femme a remercié l’invité pour le cadeau.",
+    [
+     "a remercié",
+     "la femme",
+     "l’invité",
+     "pour",
+     "le cadeau"
+    ]
+   ]
+  ],
+  "1895": [
+   [
+    "L’homme a fait l’aumône aux pauvres avec son argent.",
+    [
+     "a fait l’aumône",
+     "l’homme",
+     "avec l’argent",
+     "aux",
+     "pauvres"
+    ]
+   ],
+   [
+    "La femme a fait l’aumône à l’enfant pauvre.",
+    [
+     "a fait l’aumône",
+     "la femme",
+     "à",
+     "l’enfant",
+     "pauvre"
+    ]
+   ],
+   [
+    "L’employé a donné des vêtements en hiver.",
+    [
+     "a donné",
+     "l’employé",
+     "des vêtements",
+     "en",
+     "hiver"
+    ]
+   ]
+  ],
+  "1896": [
+   [
+    "Le père a dit franchement la vérité à son fils.",
+    [
+     "a dit franchement",
+     "le père",
+     "à son fils",
+     "la vérité"
+    ]
+   ],
+   [
+    "La femme a dit franchement son avis à son amie.",
+    [
+     "a dit franchement",
+     "la femme",
+     "à son amie",
+     "son avis"
+    ]
+   ],
+   [
+    "Le médecin a dit franchement au patient quel est son état.",
+    [
+     "a dit franchement",
+     "le médecin",
+     "au patient",
+     "son état"
+    ]
+   ]
+  ],
+  "1897": [
+   [
+    "Le moine a longtemps servi pieusement dans le monastère.",
+    [
+     "a servi pieusement",
+     "le moine",
+     "dans",
+     "le monastère",
+     "longtemps"
+    ]
+   ],
+   [
+    "Le père a prié avec dévotion à la mosquée chaque vendredi.",
+    [
+     "a prié avec dévotion",
+     "le père",
+     "dans",
+     "la mosquée",
+     "chaque",
+     "vendredi"
+    ]
+   ],
+   [
+    "Les gens ont servi leur Seigneur par la prière.",
+    [
+     "ont servi",
+     "les gens",
+     "leur Seigneur",
+     "par la prière"
+    ]
+   ]
+  ],
+  "1898": [
+   [
+    "Le voyage était impossible à cause du brouillard épais.",
+    [
+     "était impossible",
+     "le voyage",
+     "à cause de",
+     "le brouillard",
+     "épais"
+    ]
+   ],
+   [
+    "Arriver au village était impossible en hiver.",
+    [
+     "était impossible",
+     "l’arrivée",
+     "à",
+     "le village",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "La réponse à la question difficile était impossible.",
+    [
+     "était impossible",
+     "la réponse",
+     "à",
+     "la question",
+     "difficile"
+    ]
+   ]
+  ],
+  "1899": [
+   [
+    "L’écrivain a voulu changer la fin du roman.",
+    [
+     "a voulu",
+     "l’écrivain",
+     "le changement",
+     "de la fin",
+     "dans",
+     "le roman"
+    ]
+   ],
+   [
+    "Le garçon a voulu énerver son petit frère.",
+    [
+     "a voulu",
+     "le garçon",
+     "l’énervement",
+     "de son frère",
+     "petit"
+    ]
+   ],
+   [
+    "Le directeur a voulu retarder l’annonce.",
+    [
+     "a voulu",
+     "le directeur",
+     "le report",
+     "de l’annonce"
+    ]
+   ]
+  ],
+  "1900": [
+   [
+    "Le chercheur s’est plongé dans l’étude de l’histoire ancienne.",
+    [
+     "s’est plongé",
+     "le chercheur",
+     "dans",
+     "l’étude",
+     "l’histoire",
+     "ancienne"
+    ]
+   ],
+   [
+    "Le fleuve devient plus profond au milieu de la vallée.",
+    [
+     "est devenu profond",
+     "le fleuve",
+     "dans",
+     "le milieu",
+     "de la vallée"
+    ]
+   ],
+   [
+    "Le chagrin s’est approfondi dans le cœur de la femme.",
+    [
+     "s’est approfondi",
+     "le chagrin",
+     "dans",
+     "le cœur",
+     "de la femme"
+    ]
+   ]
+  ]
+ }
+}

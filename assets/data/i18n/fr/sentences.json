@@ -62065,5 +62065,917 @@
 "sa mère",
 "calmement"
 ]
+},
+{
+"word_id": 1876,
+"index": 0,
+"translation": "Le secret s’est dévoilé après une longue recherche.",
+"analysis": [
+"s’est dévoilé",
+"le secret",
+"après",
+"la recherche",
+"longue"
+]
+},
+{
+"word_id": 1876,
+"index": 1,
+"translation": "La vérité s’est montrée à tous pendant le procès.",
+"analysis": [
+"s’est montrée",
+"la vérité",
+"devant",
+"tous",
+"dans",
+"le procès"
+]
+},
+{
+"word_id": 1876,
+"index": 2,
+"translation": "Le brouillard s’est levé de la montagne le matin.",
+"analysis": [
+"s’est levé",
+"le brouillard",
+"de",
+"la montagne",
+"le",
+"matin"
+]
+},
+{
+"word_id": 1877,
+"index": 0,
+"translation": "L’armée a été vaincue dans la bataille de l’est.",
+"analysis": [
+"a été vaincue",
+"l’armée",
+"dans",
+"la bataille",
+"orientale"
+]
+},
+{
+"word_id": 1877,
+"index": 1,
+"translation": "L’équipe a été battue en finale.",
+"analysis": [
+"a été battue",
+"l’équipe",
+"dans",
+"le match",
+"final"
+]
+},
+{
+"word_id": 1877,
+"index": 2,
+"translation": "Le candidat a été battu aux élections.",
+"analysis": [
+"a été battu",
+"le candidat",
+"dans",
+"les élections"
+]
+},
+{
+"word_id": 1878,
+"index": 0,
+"translation": "Le voyageur a trouvé le bon chemin.",
+"analysis": [
+"a trouvé",
+"le voyageur",
+"vers",
+"le chemin",
+"bon"
+]
+},
+{
+"word_id": 1878,
+"index": 1,
+"translation": "Le chercheur a trouvé la solution après réflexion.",
+"analysis": [
+"a trouvé",
+"le chercheur",
+"vers",
+"la solution",
+"après",
+"la réflexion"
+]
+},
+{
+"word_id": 1878,
+"index": 2,
+"translation": "Les gens sont parvenus à la vérité après la discussion.",
+"analysis": [
+"sont parvenus",
+"les gens",
+"vers",
+"la vérité",
+"après",
+"la discussion"
+]
+},
+{
+"word_id": 1879,
+"index": 0,
+"translation": "Le directeur a regretté le retard de la réponse.",
+"analysis": [
+"a regretté",
+"le directeur",
+"le retard",
+"dans",
+"la réponse"
+]
+},
+{
+"word_id": 1879,
+"index": 1,
+"translation": "Le garçon s’est excusé de ce qu’il avait fait à son ami.",
+"analysis": [
+"s’est excusé",
+"le garçon",
+"de",
+"ce que",
+"il a fait",
+"à son ami"
+]
+},
+{
+"word_id": 1879,
+"index": 2,
+"translation": "L’entreprise s’est excusée de l’erreur dans la facture.",
+"analysis": [
+"s’est excusée",
+"l’entreprise",
+"de",
+"l’erreur",
+"dans",
+"la facture"
+]
+},
+{
+"word_id": 1880,
+"index": 0,
+"translation": "L’artiste a contemplé le paysage avant de dessiner.",
+"analysis": [
+"a contemplé",
+"l’artiste",
+"le paysage",
+"avant",
+"le dessin"
+]
+},
+{
+"word_id": 1880,
+"index": 1,
+"translation": "Le sage a bien réfléchi à l’affaire avant la décision.",
+"analysis": [
+"a réfléchi",
+"le sage",
+"l’affaire",
+"avant",
+"la décision"
+]
+},
+{
+"word_id": 1880,
+"index": 2,
+"translation": "La femme a contemplé le tableau au musée.",
+"analysis": [
+"a contemplé",
+"la femme",
+"le tableau",
+"dans",
+"le musée"
+]
+},
+{
+"word_id": 1881,
+"index": 0,
+"translation": "Le directeur a adopté la nouvelle idée au travail.",
+"analysis": [
+"a adopté",
+"le directeur",
+"l’idée",
+"nouvelle",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1881,
+"index": 1,
+"translation": "La famille a adopté l’orphelin après la guerre.",
+"analysis": [
+"a adopté",
+"la famille",
+"l’orphelin",
+"après",
+"la guerre"
+]
+},
+{
+"word_id": 1881,
+"index": 2,
+"translation": "L’assemblée a finalement adopté l’avis des experts.",
+"analysis": [
+"a adopté",
+"l’assemblée",
+"l’avis",
+"des experts",
+"dans",
+"la fin"
+]
+},
+{
+"word_id": 1882,
+"index": 0,
+"translation": "Le jeune homme s’est vanté de son succès à l’examen.",
+"analysis": [
+"s’est vanté",
+"le jeune homme",
+"de son succès",
+"à",
+"l’examen"
+]
+},
+{
+"word_id": 1882,
+"index": 1,
+"translation": "La ville était fière de ses anciens monuments.",
+"analysis": [
+"était fière",
+"la ville",
+"de ses monuments",
+"anciens"
+]
+},
+{
+"word_id": 1882,
+"index": 2,
+"translation": "Les amis se sont glorifiés de leur rang au club.",
+"analysis": [
+"se sont glorifiés",
+"les amis",
+"de leur rang",
+"dans",
+"le club"
+]
+},
+{
+"word_id": 1883,
+"index": 0,
+"translation": "L’homme a fait don d’une somme à la bibliothèque.",
+"analysis": [
+"a fait don",
+"l’homme",
+"d’une somme",
+"à la bibliothèque"
+]
+},
+{
+"word_id": 1883,
+"index": 1,
+"translation": "La femme a donné les vêtements aux pauvres.",
+"analysis": [
+"a donné",
+"la femme",
+"les vêtements",
+"aux pauvres"
+]
+},
+{
+"word_id": 1883,
+"index": 2,
+"translation": "Les commerçants ont donné du pain à la fête.",
+"analysis": [
+"ont donné",
+"les commerçants",
+"du pain",
+"à",
+"la fête"
+]
+},
+{
+"word_id": 1884,
+"index": 0,
+"translation": "L’homme a ignoré la question de la femme pendant la réunion.",
+"analysis": [
+"a ignoré",
+"l’homme",
+"la question",
+"de la femme",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1884,
+"index": 1,
+"translation": "Le garçon a ignoré l’appel de son père dans le parc.",
+"analysis": [
+"a ignoré",
+"le garçon",
+"l’appel",
+"de son père",
+"dans",
+"le parc"
+]
+},
+{
+"word_id": 1884,
+"index": 2,
+"translation": "La directrice a ignoré la critique avec calme.",
+"analysis": [
+"a ignoré",
+"la directrice",
+"la critique",
+"avec calme"
+]
+},
+{
+"word_id": 1885,
+"index": 0,
+"translation": "L’espoir s’est renouvelé après les bonnes nouvelles.",
+"analysis": [
+"s’est renouvelé",
+"l’espoir",
+"après",
+"les nouvelles",
+"bonnes"
+]
+},
+{
+"word_id": 1885,
+"index": 1,
+"translation": "Les relations entre les voisins se sont renouées après la dispute.",
+"analysis": [
+"se sont renouvelées",
+"les relations",
+"entre",
+"les voisins",
+"après",
+"la dispute"
+]
+},
+{
+"word_id": 1885,
+"index": 2,
+"translation": "L’intérêt pour les vieux livres s’est renouvelé.",
+"analysis": [
+"s’est renouvelé",
+"l’intérêt",
+"pour les livres",
+"anciens"
+]
+},
+{
+"word_id": 1886,
+"index": 0,
+"translation": "La maladie a été constatée après l’examen médical.",
+"analysis": [
+"a été constatée",
+"la maladie",
+"après",
+"l’examen",
+"médical"
+]
+},
+{
+"word_id": 1886,
+"index": 1,
+"translation": "Le directeur s’est assuré des nouvelles avant la publication.",
+"analysis": [
+"s’est assuré",
+"le directeur",
+"de",
+"les nouvelles",
+"avant",
+"la publication"
+]
+},
+{
+"word_id": 1886,
+"index": 2,
+"translation": "La promesse s’est réalisée au moment fixé.",
+"analysis": [
+"s’est réalisée",
+"la promesse",
+"dans",
+"le moment",
+"fixé"
+]
+},
+{
+"word_id": 1887,
+"index": 0,
+"translation": "Le père a assumé la responsabilité à la maison.",
+"analysis": [
+"a assumé",
+"le père",
+"la responsabilité",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 1887,
+"index": 1,
+"translation": "L’ouvrier a supporté la peine au travail.",
+"analysis": [
+"a supporté",
+"l’ouvrier",
+"la peine",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1887,
+"index": 2,
+"translation": "L’ami a pris en charge tous les frais du voyage.",
+"analysis": [
+"a pris en charge",
+"l’ami",
+"les frais",
+"du voyage",
+"tous"
+]
+},
+{
+"word_id": 1888,
+"index": 0,
+"translation": "Le coureur a franchi l’obstacle pendant la compétition.",
+"analysis": [
+"a franchi",
+"le coureur",
+"l’obstacle",
+"dans",
+"la compétition"
+]
+},
+{
+"word_id": 1888,
+"index": 1,
+"translation": "L’employé a franchi la première étape au travail.",
+"analysis": [
+"a franchi",
+"l’employé",
+"l’étape",
+"première",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1888,
+"index": 2,
+"translation": "Le discours a dépassé les limites de la bienséance.",
+"analysis": [
+"a dépassé",
+"le discours",
+"les limites",
+"de la bienséance"
+]
+},
+{
+"word_id": 1889,
+"index": 0,
+"translation": "Le pays s’est enfin libéré de l’occupation.",
+"analysis": [
+"s’est libéré",
+"le pays",
+"de",
+"l’occupation",
+"enfin",
+"finalement"
+]
+},
+{
+"word_id": 1889,
+"index": 1,
+"translation": "L’homme s’est débarrassé de sa mauvaise habitude.",
+"analysis": [
+"s’est débarrassé",
+"l’homme",
+"de",
+"l’habitude",
+"mauvaise"
+]
+},
+{
+"word_id": 1889,
+"index": 2,
+"translation": "La famille s’est débarrassée du vieux meuble.",
+"analysis": [
+"s’est débarrassée",
+"la famille",
+"de",
+"le meuble",
+"vieux"
+]
+},
+{
+"word_id": 1890,
+"index": 0,
+"translation": "Les employés ont échangé les nouvelles au bureau.",
+"analysis": [
+"ont échangé",
+"les employés",
+"les nouvelles",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1890,
+"index": 1,
+"translation": "Les experts se sont relayés dans les rôles de gestion du projet.",
+"analysis": [
+"se sont relayés",
+"les experts",
+"les rôles",
+"de la gestion",
+"dans",
+"le projet"
+]
+},
+{
+"word_id": 1890,
+"index": 2,
+"translation": "Les gens se sont relayés pour parler au café.",
+"analysis": [
+"se sont relayés",
+"les gens",
+"la parole",
+"dans",
+"le café"
+]
+},
+{
+"word_id": 1891,
+"index": 0,
+"translation": "Le jeune homme a hésité à répondre à la question.",
+"analysis": [
+"a hésité",
+"le jeune homme",
+"dans",
+"la réponse",
+"à",
+"la question"
+]
+},
+{
+"word_id": 1891,
+"index": 1,
+"translation": "L’élève a hésité entre les deux livres de la bibliothèque.",
+"analysis": [
+"a hésité",
+"l’élève",
+"entre",
+"les deux livres",
+"dans",
+"la bibliothèque"
+]
+},
+{
+"word_id": 1891,
+"index": 2,
+"translation": "Le directeur a hésité à prendre la décision.",
+"analysis": [
+"a hésité",
+"le directeur",
+"à",
+"la prise",
+"de la décision"
+]
+},
+{
+"word_id": 1892,
+"index": 0,
+"translation": "Le jeune homme a épousé une fille du village voisin.",
+"analysis": [
+"a épousé",
+"le jeune homme",
+"une fille",
+"de",
+"le village",
+"voisin"
+]
+},
+{
+"word_id": 1892,
+"index": 1,
+"translation": "L’ami s’est marié l’été dernier.",
+"analysis": [
+"s’est marié",
+"l’ami",
+"en",
+"l’été",
+"dernier"
+]
+},
+{
+"word_id": 1892,
+"index": 2,
+"translation": "La femme a épousé un homme honnête.",
+"analysis": [
+"a épousé",
+"la femme",
+"un",
+"homme",
+"honnête"
+]
+},
+{
+"word_id": 1893,
+"index": 0,
+"translation": "Les amis se sont partagé l’achat du cadeau.",
+"analysis": [
+"se sont partagé",
+"les amis",
+"dans",
+"l’achat",
+"du cadeau"
+]
+},
+{
+"word_id": 1893,
+"index": 1,
+"translation": "Les ouvriers ont participé ensemble à l’organisation de la fête.",
+"analysis": [
+"ont participé",
+"les ouvriers",
+"à",
+"l’organisation",
+"de la fête"
+]
+},
+{
+"word_id": 1893,
+"index": 2,
+"translation": "Les voisins ont participé ensemble à la garde du quartier la nuit.",
+"analysis": [
+"ont participé",
+"les voisins",
+"à",
+"la garde",
+"du quartier",
+"dans",
+"la nuit"
+]
+},
+{
+"word_id": 1894,
+"index": 0,
+"translation": "L’employé a remercié le directeur de son aide.",
+"analysis": [
+"a remercié",
+"l’employé",
+"le directeur",
+"pour",
+"l’aide"
+]
+},
+{
+"word_id": 1894,
+"index": 1,
+"translation": "Le garçon a remercié le professeur pour son effort.",
+"analysis": [
+"a remercié",
+"le garçon",
+"le professeur",
+"pour",
+"l’effort"
+]
+},
+{
+"word_id": 1894,
+"index": 2,
+"translation": "La femme a remercié l’invité pour le cadeau.",
+"analysis": [
+"a remercié",
+"la femme",
+"l’invité",
+"pour",
+"le cadeau"
+]
+},
+{
+"word_id": 1895,
+"index": 0,
+"translation": "L’homme a fait l’aumône aux pauvres avec son argent.",
+"analysis": [
+"a fait l’aumône",
+"l’homme",
+"avec l’argent",
+"aux",
+"pauvres"
+]
+},
+{
+"word_id": 1895,
+"index": 1,
+"translation": "La femme a fait l’aumône à l’enfant pauvre.",
+"analysis": [
+"a fait l’aumône",
+"la femme",
+"à",
+"l’enfant",
+"pauvre"
+]
+},
+{
+"word_id": 1895,
+"index": 2,
+"translation": "L’employé a donné des vêtements en hiver.",
+"analysis": [
+"a donné",
+"l’employé",
+"des vêtements",
+"en",
+"hiver"
+]
+},
+{
+"word_id": 1896,
+"index": 0,
+"translation": "Le père a dit franchement la vérité à son fils.",
+"analysis": [
+"a dit franchement",
+"le père",
+"à son fils",
+"la vérité"
+]
+},
+{
+"word_id": 1896,
+"index": 1,
+"translation": "La femme a dit franchement son avis à son amie.",
+"analysis": [
+"a dit franchement",
+"la femme",
+"à son amie",
+"son avis"
+]
+},
+{
+"word_id": 1896,
+"index": 2,
+"translation": "Le médecin a dit franchement au patient quel est son état.",
+"analysis": [
+"a dit franchement",
+"le médecin",
+"au patient",
+"son état"
+]
+},
+{
+"word_id": 1897,
+"index": 0,
+"translation": "Le moine a longtemps servi pieusement dans le monastère.",
+"analysis": [
+"a servi pieusement",
+"le moine",
+"dans",
+"le monastère",
+"longtemps"
+]
+},
+{
+"word_id": 1897,
+"index": 1,
+"translation": "Le père a prié avec dévotion à la mosquée chaque vendredi.",
+"analysis": [
+"a prié avec dévotion",
+"le père",
+"dans",
+"la mosquée",
+"chaque",
+"vendredi"
+]
+},
+{
+"word_id": 1897,
+"index": 2,
+"translation": "Les gens ont servi leur Seigneur par la prière.",
+"analysis": [
+"ont servi",
+"les gens",
+"leur Seigneur",
+"par la prière"
+]
+},
+{
+"word_id": 1898,
+"index": 0,
+"translation": "Le voyage était impossible à cause du brouillard épais.",
+"analysis": [
+"était impossible",
+"le voyage",
+"à cause de",
+"le brouillard",
+"épais"
+]
+},
+{
+"word_id": 1898,
+"index": 1,
+"translation": "Arriver au village était impossible en hiver.",
+"analysis": [
+"était impossible",
+"l’arrivée",
+"à",
+"le village",
+"en",
+"hiver"
+]
+},
+{
+"word_id": 1898,
+"index": 2,
+"translation": "La réponse à la question difficile était impossible.",
+"analysis": [
+"était impossible",
+"la réponse",
+"à",
+"la question",
+"difficile"
+]
+},
+{
+"word_id": 1899,
+"index": 0,
+"translation": "L’écrivain a voulu changer la fin du roman.",
+"analysis": [
+"a voulu",
+"l’écrivain",
+"le changement",
+"de la fin",
+"dans",
+"le roman"
+]
+},
+{
+"word_id": 1899,
+"index": 1,
+"translation": "Le garçon a voulu énerver son petit frère.",
+"analysis": [
+"a voulu",
+"le garçon",
+"l’énervement",
+"de son frère",
+"petit"
+]
+},
+{
+"word_id": 1899,
+"index": 2,
+"translation": "Le directeur a voulu retarder l’annonce.",
+"analysis": [
+"a voulu",
+"le directeur",
+"le report",
+"de l’annonce"
+]
+},
+{
+"word_id": 1900,
+"index": 0,
+"translation": "Le chercheur s’est plongé dans l’étude de l’histoire ancienne.",
+"analysis": [
+"s’est plongé",
+"le chercheur",
+"dans",
+"l’étude",
+"l’histoire",
+"ancienne"
+]
+},
+{
+"word_id": 1900,
+"index": 1,
+"translation": "Le fleuve devient plus profond au milieu de la vallée.",
+"analysis": [
+"est devenu profond",
+"le fleuve",
+"dans",
+"le milieu",
+"de la vallée"
+]
+},
+{
+"word_id": 1900,
+"index": 2,
+"translation": "Le chagrin s’est approfondi dans le cœur de la femme.",
+"analysis": [
+"s’est approfondi",
+"le chagrin",
+"dans",
+"le cœur",
+"de la femme"
+]
 }
 ]
