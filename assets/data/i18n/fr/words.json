@@ -4110,5 +4110,205 @@
 {
 "id": 950,
 "translation": "la justice"
+},
+{
+"id": 951,
+"translation": "la bienfaisance / la bonté"
+},
+{
+"id": 952,
+"translation": "le dinar (monnaie)"
+},
+{
+"id": 953,
+"translation": "le dirham (monnaie)"
+},
+{
+"id": 954,
+"translation": "la culture"
+},
+{
+"id": 955,
+"translation": "l’art"
+},
+{
+"id": 956,
+"translation": "le chant"
+},
+{
+"id": 957,
+"translation": "le tableau / la planche"
+},
+{
+"id": 958,
+"translation": "le théâtre"
+},
+{
+"id": 959,
+"translation": "la statue"
+},
+{
+"id": 960,
+"translation": "la cloche / la sonnette"
+},
+{
+"id": 961,
+"translation": "le magazine / la revue"
+},
+{
+"id": 962,
+"translation": "le bulletin / la circulaire"
+},
+{
+"id": 963,
+"translation": "la radio (diffusion)"
+},
+{
+"id": 964,
+"translation": "l’article"
+},
+{
+"id": 965,
+"translation": "la partie"
+},
+{
+"id": 966,
+"translation": "la question / l’affaire"
+},
+{
+"id": 967,
+"translation": "la marchandise"
+},
+{
+"id": 968,
+"translation": "le traitement / la transaction"
+},
+{
+"id": 969,
+"translation": "l’autorité / le pouvoir"
+},
+{
+"id": 970,
+"translation": "le paysage / la vue"
+},
+{
+"id": 971,
+"translation": "la scène"
+},
+{
+"id": 972,
+"translation": "le joueur"
+},
+{
+"id": 973,
+"translation": "l’équipe / le groupe"
+},
+{
+"id": 974,
+"translation": "le terrain de sport"
+},
+{
+"id": 975,
+"translation": "le club"
+},
+{
+"id": 976,
+"translation": "le héros"
+},
+{
+"id": 977,
+"translation": "le prix / la récompense"
+},
+{
+"id": 978,
+"translation": "le poète"
+},
+{
+"id": 979,
+"translation": "la littérature / la bienséance"
+},
+{
+"id": 980,
+"translation": "l’histoire / le récit"
+},
+{
+"id": 981,
+"translation": "le roman"
+},
+{
+"id": 982,
+"translation": "le beurre"
+},
+{
+"id": 983,
+"translation": "le gâteau / la pâtisserie"
+},
+{
+"id": 984,
+"translation": "la figue"
+},
+{
+"id": 985,
+"translation": "la grenade"
+},
+{
+"id": 986,
+"translation": "la pêche"
+},
+{
+"id": 987,
+"translation": "la carotte"
+},
+{
+"id": 988,
+"translation": "le poivre"
+},
+{
+"id": 989,
+"translation": "la citrouille / le potiron"
+},
+{
+"id": 990,
+"translation": "le corps"
+},
+{
+"id": 991,
+"translation": "la cheville"
+},
+{
+"id": 992,
+"translation": "la tempe"
+},
+{
+"id": 993,
+"translation": "la hanche"
+},
+{
+"id": 994,
+"translation": "le côté / le flanc"
+},
+{
+"id": 995,
+"translation": "le bateau à vapeur"
+},
+{
+"id": 996,
+"translation": "l’exposition"
+},
+{
+"id": 997,
+"translation": "la balance / l’équilibre"
+},
+{
+"id": 998,
+"translation": "le bien-aimé"
+},
+{
+"id": 999,
+"translation": "commun"
+},
+{
+"id": 1000,
+"translation": "droit / rectiligne"
 }
 ]

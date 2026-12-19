@@ -1,0 +1,1572 @@
+{
+ "words": {
+  "951": [
+   "la bienfaisance / la bonté"
+  ],
+  "952": [
+   "le dinar (monnaie)"
+  ],
+  "953": [
+   "le dirham (monnaie)"
+  ],
+  "954": [
+   "la culture"
+  ],
+  "955": [
+   "l’art"
+  ],
+  "956": [
+   "le chant"
+  ],
+  "957": [
+   "le tableau / la planche"
+  ],
+  "958": [
+   "le théâtre"
+  ],
+  "959": [
+   "la statue"
+  ],
+  "960": [
+   "la cloche / la sonnette"
+  ],
+  "961": [
+   "le magazine / la revue"
+  ],
+  "962": [
+   "le bulletin / la circulaire"
+  ],
+  "963": [
+   "la radio (diffusion)"
+  ],
+  "964": [
+   "l’article"
+  ],
+  "965": [
+   "la partie"
+  ],
+  "966": [
+   "la question / l’affaire"
+  ],
+  "967": [
+   "la marchandise"
+  ],
+  "968": [
+   "le traitement / la transaction"
+  ],
+  "969": [
+   "l’autorité / le pouvoir"
+  ],
+  "970": [
+   "le paysage / la vue"
+  ],
+  "971": [
+   "la scène"
+  ],
+  "972": [
+   "le joueur"
+  ],
+  "973": [
+   "l’équipe / le groupe"
+  ],
+  "974": [
+   "le terrain de sport"
+  ],
+  "975": [
+   "le club"
+  ],
+  "976": [
+   "le héros"
+  ],
+  "977": [
+   "le prix / la récompense"
+  ],
+  "978": [
+   "le poète"
+  ],
+  "979": [
+   "la littérature / la bienséance"
+  ],
+  "980": [
+   "l’histoire / le récit"
+  ],
+  "981": [
+   "le roman"
+  ],
+  "982": [
+   "le beurre"
+  ],
+  "983": [
+   "le gâteau / la pâtisserie"
+  ],
+  "984": [
+   "la figue"
+  ],
+  "985": [
+   "la grenade"
+  ],
+  "986": [
+   "la pêche"
+  ],
+  "987": [
+   "la carotte"
+  ],
+  "988": [
+   "le poivre"
+  ],
+  "989": [
+   "la citrouille / le potiron"
+  ],
+  "990": [
+   "le corps"
+  ],
+  "991": [
+   "la cheville"
+  ],
+  "992": [
+   "la tempe"
+  ],
+  "993": [
+   "la hanche"
+  ],
+  "994": [
+   "le côté / le flanc"
+  ],
+  "995": [
+   "le bateau à vapeur"
+  ],
+  "996": [
+   "l’exposition"
+  ],
+  "997": [
+   "la balance / l’équilibre"
+  ],
+  "998": [
+   "le bien-aimé"
+  ],
+  "999": [
+   "commun"
+  ],
+  "1000": [
+   "droit / rectiligne"
+  ]
+ },
+ "sentences": {
+  "951": [
+   [
+    "La bienfaisance envers le pauvre est une bonne action.",
+    [
+     "la bienfaisance",
+     "envers",
+     "le pauvre",
+     "une action",
+     "bonne"
+    ]
+   ],
+   [
+    "Nous aimons la bonté en toutes choses.",
+    [
+     "nous aimons",
+     "la bonté",
+     "dans",
+     "toutes",
+     "choses"
+    ]
+   ],
+   [
+    "La bonté augmente l’amour entre les gens.",
+    [
+     "la bonté",
+     "augmente",
+     "l’amour",
+     "entre",
+     "les gens"
+    ]
+   ]
+  ],
+  "952": [
+   [
+    "Le dinar est dans la poche de l’homme.",
+    [
+     "le dinar",
+     "dans",
+     "la poche",
+     "de l’homme"
+    ]
+   ],
+   [
+    "Nous avons acheté le livre pour vingt dinars.",
+    [
+     "nous avons acheté",
+     "le livre",
+     "pour vingt",
+     "dinars"
+    ]
+   ],
+   [
+    "Le dinar a de la valeur au marché.",
+    [
+     "le dinar",
+     "précieux",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "953": [
+   [
+    "Le dirham est dans l’armoire.",
+    [
+     "le dirham",
+     "dans",
+     "l’armoire"
+    ]
+   ],
+   [
+    "L’homme a donné quelques dirhams au vendeur.",
+    [
+     "a donné",
+     "l’homme",
+     "le vendeur",
+     "des dirhams",
+     "quelques"
+    ]
+   ],
+   [
+    "La monnaie de notre pays est le dirham.",
+    [
+     "la monnaie",
+     "dans",
+     "notre pays",
+     "est",
+     "le dirham"
+    ]
+   ]
+  ],
+  "954": [
+   [
+    "La culture est importante pour le peuple.",
+    [
+     "la culture",
+     "importante",
+     "pour le peuple"
+    ]
+   ],
+   [
+    "Nous apprenons la culture dans les livres.",
+    [
+     "nous apprenons",
+     "la culture",
+     "dans",
+     "les livres"
+    ]
+   ],
+   [
+    "La culture se répand dans la ville.",
+    [
+     "la culture",
+     "se répand",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "955": [
+   [
+    "L’art est beau en tout temps.",
+    [
+     "l’art",
+     "beau",
+     "en",
+     "chaque",
+     "époque"
+    ]
+   ],
+   [
+    "Nous aimons l’art arabe.",
+    [
+     "nous aimons",
+     "l’art",
+     "arabe"
+    ]
+   ],
+   [
+    "L’art enseigne la beauté aux gens.",
+    [
+     "l’art",
+     "enseigne",
+     "les gens",
+     "la beauté"
+    ]
+   ]
+  ],
+  "956": [
+   [
+    "Le chant réjouit les cœurs.",
+    [
+     "le chant",
+     "réjouit",
+     "les cœurs"
+    ]
+   ],
+   [
+    "Le chant passe à la radio chaque jour.",
+    [
+     "le chant",
+     "à",
+     "la radio",
+     "chaque",
+     "jour"
+    ]
+   ],
+   [
+    "Nous aimons le chant lors des occasions.",
+    [
+     "nous aimons",
+     "le chant",
+     "dans",
+     "les occasions"
+    ]
+   ]
+  ],
+  "957": [
+   [
+    "Le tableau est accroché au mur.",
+    [
+     "le tableau",
+     "sur",
+     "le mur"
+    ]
+   ],
+   [
+    "L’artiste a peint un beau tableau.",
+    [
+     "a peint",
+     "l’artiste",
+     "un tableau",
+     "beau"
+    ]
+   ],
+   [
+    "Le tableau est accroché au musée.",
+    [
+     "le tableau",
+     "est accroché",
+     "dans",
+     "le musée"
+    ]
+   ]
+  ],
+  "958": [
+   [
+    "Le théâtre est près de la ville.",
+    [
+     "le théâtre",
+     "proche",
+     "de",
+     "la ville"
+    ]
+   ],
+   [
+    "Nous sommes allés au théâtre le soir.",
+    [
+     "nous sommes allés",
+     "au",
+     "théâtre",
+     "le",
+     "soir"
+    ]
+   ],
+   [
+    "Les acteurs travaillent au théâtre.",
+    [
+     "les acteurs",
+     "travaillent",
+     "dans",
+     "le théâtre"
+    ]
+   ]
+  ],
+  "959": [
+   [
+    "La statue est ancienne.",
+    [
+     "la statue",
+     "ancienne"
+    ]
+   ],
+   [
+    "La statue est au centre de la ville.",
+    [
+     "la statue",
+     "dans",
+     "le centre",
+     "de la ville"
+    ]
+   ],
+   [
+    "L’artiste a fait une statue en pierre.",
+    [
+     "a fait",
+     "l’artiste",
+     "une statue",
+     "en",
+     "pierre"
+    ]
+   ]
+  ],
+  "960": [
+   [
+    "La cloche sonne le matin.",
+    [
+     "la cloche",
+     "sonne",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Nous avons entendu la cloche de l’école.",
+    [
+     "nous avons entendu",
+     "la cloche",
+     "de l’école"
+    ]
+   ],
+   [
+    "La cloche est en métal.",
+    [
+     "la cloche",
+     "en métal"
+    ]
+   ]
+  ],
+  "961": [
+   [
+    "Le magazine est nouveau.",
+    [
+     "le magazine",
+     "nouveau"
+    ]
+   ],
+   [
+    "Nous avons lu un article dans le magazine.",
+    [
+     "nous avons lu",
+     "un article",
+     "dans",
+     "le magazine"
+    ]
+   ],
+   [
+    "Le magazine paraît chaque mois.",
+    [
+     "le magazine",
+     "paraît",
+     "chaque",
+     "mois"
+    ]
+   ]
+  ],
+  "962": [
+   [
+    "Le bulletin arrive chaque jour.",
+    [
+     "le bulletin",
+     "arrive",
+     "chaque",
+     "jour"
+    ]
+   ],
+   [
+    "Nous avons entendu le bulletin à la radio.",
+    [
+     "nous avons entendu",
+     "le bulletin",
+     "à",
+     "la radio"
+    ]
+   ],
+   [
+    "Le nouveau bulletin est clair.",
+    [
+     "le bulletin",
+     "nouveau",
+     "clair"
+    ]
+   ]
+  ],
+  "963": [
+   [
+    "La radio diffuse les nouvelles le matin.",
+    [
+     "la radio",
+     "diffuse",
+     "les nouvelles",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Nous écoutons la radio à la maison.",
+    [
+     "nous écoutons",
+     "la radio",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "La radio est connue dans le monde.",
+    [
+     "la radio",
+     "connue",
+     "dans",
+     "le monde"
+    ]
+   ]
+  ],
+  "964": [
+   [
+    "L’article est bon aujourd’hui.",
+    [
+     "l’article",
+     "bon",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "L’auteur a écrit un article important.",
+    [
+     "a écrit",
+     "l’auteur",
+     "un article",
+     "important"
+    ]
+   ],
+   [
+    "Nous avons lu l’article dans le journal.",
+    [
+     "nous avons lu",
+     "l’article",
+     "dans",
+     "le journal"
+    ]
+   ]
+  ],
+  "965": [
+   [
+    "La première partie du livre est belle.",
+    [
+     "la partie",
+     "première",
+     "de",
+     "le livre",
+     "belle"
+    ]
+   ],
+   [
+    "Nous avons lu une partie du Coran.",
+    [
+     "nous avons lu",
+     "une partie",
+     "du",
+     "Coran"
+    ]
+   ],
+   [
+    "C’est une partie du travail.",
+    [
+     "ceci",
+     "une partie",
+     "du",
+     "travail"
+    ]
+   ]
+  ],
+  "966": [
+   [
+    "La question est difficile.",
+    [
+     "la question",
+     "difficile"
+    ]
+   ],
+   [
+    "L’élève a résolu l’exercice en classe.",
+    [
+     "a résolu",
+     "l’élève",
+     "l’exercice",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "L’affaire demande réflexion.",
+    [
+     "l’affaire",
+     "demande",
+     "de",
+     "réflexion"
+    ]
+   ]
+  ],
+  "967": [
+   [
+    "La marchandise est chère.",
+    [
+     "la marchandise",
+     "chère"
+    ]
+   ],
+   [
+    "Le commerçant a acheté une nouvelle marchandise.",
+    [
+     "a acheté",
+     "le commerçant",
+     "une marchandise",
+     "nouvelle"
+    ]
+   ],
+   [
+    "La marchandise est vendue à la boutique.",
+    [
+     "la marchandise",
+     "est vendue",
+     "dans",
+     "la boutique"
+    ]
+   ]
+  ],
+  "968": [
+   [
+    "Nous aimons le bon traitement envers les gens.",
+    [
+     "nous aimons",
+     "le traitement",
+     "bon",
+     "envers",
+     "les gens"
+    ]
+   ],
+   [
+    "Le déroulement des transactions au marché est rapide.",
+    [
+     "la transaction",
+     "dans",
+     "le marché",
+     "rapide"
+    ]
+   ],
+   [
+    "Les relations entre les amis étaient belles.",
+    [
+     "étaient",
+     "les relations",
+     "entre",
+     "les amis",
+     "belles"
+    ]
+   ]
+  ],
+  "969": [
+   [
+    "Le pouvoir est entre les mains du président.",
+    [
+     "le pouvoir",
+     "dans",
+     "la main",
+     "du président"
+    ]
+   ],
+   [
+    "L’autorité protège les droits.",
+    [
+     "l’autorité",
+     "protège",
+     "les droits"
+    ]
+   ],
+   [
+    "Le juge a une autorité dans le jugement.",
+    [
+     "le juge a",
+     "une autorité",
+     "dans",
+     "le jugement"
+    ]
+   ]
+  ],
+  "970": [
+   [
+    "Le paysage est beau depuis la montagne.",
+    [
+     "le paysage",
+     "beau",
+     "depuis",
+     "la montagne"
+    ]
+   ],
+   [
+    "Nous avons regardé le paysage lointain.",
+    [
+     "nous avons regardé",
+     "vers",
+     "le paysage",
+     "lointain"
+    ]
+   ],
+   [
+    "La vue depuis la fenêtre était vaste.",
+    [
+     "était",
+     "la vue",
+     "depuis",
+     "la fenêtre",
+     "vaste"
+    ]
+   ]
+  ],
+  "971": [
+   [
+    "La scène du film est belle.",
+    [
+     "la scène",
+     "dans",
+     "le film",
+     "belle"
+    ]
+   ],
+   [
+    "Nous nous sommes souvenus de la scène de l’histoire.",
+    [
+     "nous nous sommes souvenus",
+     "de la scène",
+     "de",
+     "l’histoire"
+    ]
+   ],
+   [
+    "La scène est célèbre au théâtre.",
+    [
+     "la scène",
+     "célèbre",
+     "dans",
+     "le théâtre"
+    ]
+   ]
+  ],
+  "972": [
+   [
+    "Le joueur est bon au football.",
+    [
+     "le joueur",
+     "bon",
+     "dans",
+     "le ballon"
+    ]
+   ],
+   [
+    "Le joueur a marqué un but pendant le match.",
+    [
+     "a marqué",
+     "le joueur",
+     "un but",
+     "dans",
+     "le match"
+    ]
+   ],
+   [
+    "Les joueurs s’entraînent chaque jour.",
+    [
+     "les joueurs",
+     "s’entraînent",
+     "chaque",
+     "jour"
+    ]
+   ]
+  ],
+  "973": [
+   [
+    "L’équipe est forte.",
+    [
+     "l’équipe",
+     "forte"
+    ]
+   ],
+   [
+    "L’équipe a gagné le match.",
+    [
+     "a gagné",
+     "l’équipe",
+     "dans",
+     "le match"
+    ]
+   ],
+   [
+    "L’équipe joue sur le terrain.",
+    [
+     "l’équipe",
+     "joue",
+     "sur",
+     "le terrain"
+    ]
+   ]
+  ],
+  "974": [
+   [
+    "Le terrain est vaste.",
+    [
+     "le terrain",
+     "vaste"
+    ]
+   ],
+   [
+    "Les garçons jouent sur le terrain.",
+    [
+     "jouent",
+     "les garçons",
+     "sur",
+     "le terrain"
+    ]
+   ],
+   [
+    "Le terrain est près de l’école.",
+    [
+     "le terrain",
+     "proche",
+     "de",
+     "l’école"
+    ]
+   ]
+  ],
+  "975": [
+   [
+    "Le club est nouveau dans la ville.",
+    [
+     "le club",
+     "nouveau",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Les membres se réunissent au club chaque semaine.",
+    [
+     "se réunissent",
+     "les membres",
+     "dans",
+     "le club",
+     "chaque",
+     "semaine"
+    ]
+   ],
+   [
+    "Le joueur est dans le club célèbre.",
+    [
+     "le joueur",
+     "dans",
+     "le club",
+     "célèbre"
+    ]
+   ]
+  ],
+  "976": [
+   [
+    "Le héros est fort et courageux.",
+    [
+     "le héros",
+     "fort",
+     "et courageux"
+    ]
+   ],
+   [
+    "Le héros a défendu le pays pendant la guerre.",
+    [
+     "le héros",
+     "a défendu",
+     "le pays",
+     "dans",
+     "la guerre"
+    ]
+   ],
+   [
+    "L’homme était un héros dans le village.",
+    [
+     "était",
+     "l’homme",
+     "un héros",
+     "dans",
+     "le village"
+    ]
+   ]
+  ],
+  "977": [
+   [
+    "Le prix est grand.",
+    [
+     "le prix",
+     "grand"
+    ]
+   ],
+   [
+    "L’élève a reçu le prix au concours.",
+    [
+     "a reçu",
+     "l’élève",
+     "le prix",
+     "dans",
+     "le concours"
+    ]
+   ],
+   [
+    "Le prix revient au premier gagnant.",
+    [
+     "le prix",
+     "au gagnant",
+     "premier"
+    ]
+   ]
+  ],
+  "978": [
+   [
+    "Le poète écrit de la poésie.",
+    [
+     "le poète",
+     "écrit",
+     "la poésie"
+    ]
+   ],
+   [
+    "Le poète est célèbre dans le pays.",
+    [
+     "le poète",
+     "célèbre",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Nous avons lu la poésie du grand poète.",
+    [
+     "nous avons lu",
+     "la poésie",
+     "du poète",
+     "grand"
+    ]
+   ]
+  ],
+  "979": [
+   [
+    "La bienséance est importante dans la vie.",
+    [
+     "la bienséance",
+     "importante",
+     "dans",
+     "la vie"
+    ]
+   ],
+   [
+    "Le garçon apprend la bienséance auprès de son père.",
+    [
+     "le garçon",
+     "apprend",
+     "la bienséance",
+     "de",
+     "son père"
+    ]
+   ],
+   [
+    "Nous lisons des livres de littérature à l’école.",
+    [
+     "nous lisons",
+     "les livres",
+     "de la littérature",
+     "à",
+     "l’école"
+    ]
+   ]
+  ],
+  "980": [
+   [
+    "L’histoire est belle et courte.",
+    [
+     "l’histoire",
+     "belle",
+     "et courte"
+    ]
+   ],
+   [
+    "La grand-mère a raconté une histoire aux enfants.",
+    [
+     "a raconté",
+     "la grand-mère",
+     "une histoire",
+     "aux enfants"
+    ]
+   ],
+   [
+    "L’histoire du livre est célèbre.",
+    [
+     "l’histoire",
+     "dans",
+     "le livre",
+     "célèbre"
+    ]
+   ]
+  ],
+  "981": [
+   [
+    "Le roman est long.",
+    [
+     "le roman",
+     "long"
+    ]
+   ],
+   [
+    "Nous avons lu le roman pendant les vacances.",
+    [
+     "nous avons lu",
+     "le roman",
+     "pendant",
+     "les vacances"
+    ]
+   ],
+   [
+    "Le roman est célèbre dans le monde.",
+    [
+     "le roman",
+     "célèbre",
+     "dans",
+     "le monde"
+    ]
+   ]
+  ],
+  "982": [
+   [
+    "Le beurre est dans le réfrigérateur.",
+    [
+     "le beurre",
+     "dans",
+     "le réfrigérateur"
+    ]
+   ],
+   [
+    "Nous avons étalé le beurre sur le pain.",
+    [
+     "nous avons étalé",
+     "le beurre",
+     "sur",
+     "le pain"
+    ]
+   ],
+   [
+    "Le beurre vient du lait.",
+    [
+     "le beurre",
+     "de",
+     "le lait"
+    ]
+   ]
+  ],
+  "983": [
+   [
+    "Le gâteau est délicieux.",
+    [
+     "le gâteau",
+     "délicieux"
+    ]
+   ],
+   [
+    "La mère a fait un gâteau pour la fête.",
+    [
+     "a cuit",
+     "la mère",
+     "un gâteau",
+     "pour",
+     "la fête"
+    ]
+   ],
+   [
+    "Nous avons acheté des pâtisseries à la boulangerie.",
+    [
+     "nous avons acheté",
+     "des pâtisseries",
+     "à",
+     "la boulangerie"
+    ]
+   ]
+  ],
+  "984": [
+   [
+    "La figue est sucrée.",
+    [
+     "la figue",
+     "sucrée"
+    ]
+   ],
+   [
+    "Le figuier pousse dans les pays chauds.",
+    [
+     "la figue",
+     "pousse",
+     "dans",
+     "les pays",
+     "chauds"
+    ]
+   ],
+   [
+    "Nous avons mangé une figue sucrée.",
+    [
+     "nous avons mangé",
+     "une figue",
+     "sucrée"
+    ]
+   ]
+  ],
+  "985": [
+   [
+    "La grenade est rouge.",
+    [
+     "la grenade",
+     "rouge"
+    ]
+   ],
+   [
+    "La grenade est bonne pour le corps.",
+    [
+     "la grenade",
+     "bonne",
+     "pour le corps"
+    ]
+   ],
+   [
+    "Nous avons acheté des grenades au marché.",
+    [
+     "nous avons acheté",
+     "des grenades",
+     "au",
+     "marché"
+    ]
+   ]
+  ],
+  "986": [
+   [
+    "La pêche est mûre.",
+    [
+     "la pêche",
+     "mûre"
+    ]
+   ],
+   [
+    "La pêche est sucrée en été.",
+    [
+     "la pêche",
+     "sucrée",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "La mère a apporté des pêches aux enfants.",
+    [
+     "a apporté",
+     "la mère",
+     "des pêches",
+     "aux enfants"
+    ]
+   ]
+  ],
+  "987": [
+   [
+    "La carotte est orange.",
+    [
+     "la carotte",
+     "orange"
+    ]
+   ],
+   [
+    "Le lièvre mange la carotte.",
+    [
+     "le lièvre",
+     "mange",
+     "la carotte"
+    ]
+   ],
+   [
+    "Nous avons coupé les carottes pour le repas.",
+    [
+     "nous avons coupé",
+     "les carottes",
+     "pour le repas"
+    ]
+   ]
+  ],
+  "988": [
+   [
+    "Le poivre est piquant.",
+    [
+     "le poivre",
+     "piquant"
+    ]
+   ],
+   [
+    "Nous avons mis le poivre dans le plat.",
+    [
+     "nous avons mis",
+     "le poivre",
+     "dans",
+     "le plat"
+    ]
+   ],
+   [
+    "Le poivre est utile avec modération.",
+    [
+     "le poivre",
+     "utile",
+     "avec modération"
+    ]
+   ]
+  ],
+  "989": [
+   [
+    "La citrouille est grosse.",
+    [
+     "la citrouille",
+     "grosse"
+    ]
+   ],
+   [
+    "La citrouille est jaune.",
+    [
+     "la citrouille",
+     "jaune"
+    ]
+   ],
+   [
+    "Nous avons mangé de la soupe de potiron en hiver.",
+    [
+     "nous avons mangé",
+     "la soupe",
+     "de potiron",
+     "en",
+     "hiver"
+    ]
+   ]
+  ],
+  "990": [
+   [
+    "Le corps est sain.",
+    [
+     "le corps",
+     "sain"
+    ]
+   ],
+   [
+    "Le sport renforce le corps.",
+    [
+     "le sport",
+     "renforce",
+     "le corps"
+    ]
+   ],
+   [
+    "L’être humain lave son corps chaque jour.",
+    [
+     "l’être humain",
+     "lave",
+     "son corps",
+     "chaque",
+     "jour"
+    ]
+   ]
+  ],
+  "991": [
+   [
+    "La cheville est au pied.",
+    [
+     "la cheville",
+     "dans",
+     "le pied"
+    ]
+   ],
+   [
+    "La cheville bouge pendant la marche.",
+    [
+     "la cheville",
+     "bouge",
+     "pendant",
+     "la marche"
+    ]
+   ],
+   [
+    "L’homme a ressenti une douleur à la cheville.",
+    [
+     "a ressenti",
+     "l’homme",
+     "une douleur",
+     "dans",
+     "sa cheville"
+    ]
+   ]
+  ],
+  "992": [
+   [
+    "La tempe est sur le côté de la tête.",
+    [
+     "la tempe",
+     "sur",
+     "le côté",
+     "de la tête"
+    ]
+   ],
+   [
+    "L’homme a ressenti une douleur à la tempe.",
+    [
+     "a ressenti",
+     "l’homme",
+     "une douleur",
+     "dans",
+     "sa tempe"
+    ]
+   ],
+   [
+    "L’homme s’est passé la main sur la tempe.",
+    [
+     "a passé la main",
+     "l’homme",
+     "sa tempe",
+     "avec sa main"
+    ]
+   ]
+  ],
+  "993": [
+   [
+    "La hanche est près du ventre.",
+    [
+     "la hanche",
+     "proche",
+     "de",
+     "le ventre"
+    ]
+   ],
+   [
+    "La hanche bouge pendant la marche.",
+    [
+     "bouge",
+     "la hanche",
+     "pendant",
+     "la marche"
+    ]
+   ],
+   [
+    "L’homme a ressenti une douleur à la hanche.",
+    [
+     "a ressenti",
+     "l’homme",
+     "une douleur",
+     "dans",
+     "la hanche"
+    ]
+   ]
+  ],
+  "994": [
+   [
+    "Le flanc est sur le corps de l’être humain.",
+    [
+     "le flanc",
+     "sur",
+     "le corps",
+     "de l’être humain"
+    ]
+   ],
+   [
+    "L’homme a dormi sur le côté droit.",
+    [
+     "a dormi",
+     "l’homme",
+     "sur",
+     "son côté",
+     "droit"
+    ]
+   ],
+   [
+    "L’homme a ressenti une douleur au flanc.",
+    [
+     "a ressenti",
+     "l’homme",
+     "une douleur",
+     "dans",
+     "le flanc"
+    ]
+   ]
+  ],
+  "995": [
+   [
+    "Le bateau à vapeur est grand.",
+    [
+     "le bateau à vapeur",
+     "grand"
+    ]
+   ],
+   [
+    "Nous avons voyagé en bateau vers l’île.",
+    [
+     "nous avons voyagé",
+     "en bateau",
+     "vers",
+     "l’île"
+    ]
+   ],
+   [
+    "Le bateau à vapeur s’arrête au port.",
+    [
+     "le bateau à vapeur",
+     "s’arrête",
+     "dans",
+     "le port"
+    ]
+   ]
+  ],
+  "996": [
+   [
+    "L’exposition est grande dans la ville.",
+    [
+     "l’exposition",
+     "grande",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Nous sommes allés à l’exposition le matin.",
+    [
+     "nous sommes allés",
+     "à",
+     "l’exposition",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "L’exposition présente de beaux tableaux.",
+    [
+     "l’exposition",
+     "présente",
+     "des tableaux",
+     "beaux"
+    ]
+   ]
+  ],
+  "997": [
+   [
+    "La balance est juste.",
+    [
+     "la balance",
+     "juste"
+    ]
+   ],
+   [
+    "L’homme a pesé les marchandises avec la balance.",
+    [
+     "a pesé",
+     "l’homme",
+     "les marchandises",
+     "avec la balance"
+    ]
+   ],
+   [
+    "La balance mesure le lourd et le léger.",
+    [
+     "la balance",
+     "mesure",
+     "le lourd",
+     "et le léger"
+    ]
+   ]
+  ],
+  "998": [
+   [
+    "Le bien-aimé est absent aujourd’hui.",
+    [
+     "le bien-aimé",
+     "absent",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Le père aime son préféré.",
+    [
+     "aime",
+     "le père",
+     "son bien-aimé"
+    ]
+   ],
+   [
+    "Le bien-aimé est rentré à la maison.",
+    [
+     "est rentré",
+     "le bien-aimé",
+     "à",
+     "la maison"
+    ]
+   ]
+  ],
+  "999": [
+   [
+    "Le travail commun est réussi.",
+    [
+     "le travail",
+     "commun",
+     "réussi"
+    ]
+   ],
+   [
+    "C’est un projet commun entre nous.",
+    [
+     "ceci est",
+     "un projet",
+     "commun",
+     "entre nous"
+    ]
+   ],
+   [
+    "Nous habitons dans une maison commune.",
+    [
+     "nous habitons",
+     "dans",
+     "une maison",
+     "commune"
+    ]
+   ]
+  ],
+  "1000": [
+   [
+    "La route est droite.",
+    [
+     "la route",
+     "droite"
+    ]
+   ],
+   [
+    "La ligne est droite dans le cahier.",
+    [
+     "la ligne",
+     "droite",
+     "dans",
+     "le cahier"
+    ]
+   ],
+   [
+    "Nous marchons sur un chemin droit.",
+    [
+     "nous marchons",
+     "sur",
+     "un chemin",
+     "droit"
+    ]
+   ]
+  ]
+ }
+}
