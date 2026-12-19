@@ -1,0 +1,1560 @@
+{
+ "words": {
+  "251": [
+   "sad"
+  ],
+  "252": [
+   "ignorant"
+  ],
+  "253": [
+   "sensible"
+  ],
+  "254": [
+   "lawful"
+  ],
+  "255": [
+   "forbidden"
+  ],
+  "256": [
+   "believing"
+  ],
+  "257": [
+   "or"
+  ],
+  "258": [
+   "then"
+  ],
+  "259": [
+   "but"
+  ],
+  "260": [
+   "already / may"
+  ],
+  "261": [
+   "give / bestow",
+   "gift"
+  ],
+  "262": [
+   "intend / aim",
+   "intention"
+  ],
+  "263": [
+   "explain",
+   "explanation"
+  ],
+  "264": [
+   "steal",
+   "theft"
+  ],
+  "265": [
+   "betray",
+   "betrayal"
+  ],
+  "266": [
+   "emigrate",
+   "emigration"
+  ],
+  "267": [
+   "rejoice",
+   "joy"
+  ],
+  "268": [
+   "rest",
+   "rest / relaxation"
+  ],
+  "269": [
+   "sword"
+  ],
+  "270": [
+   "army"
+  ],
+  "271": [
+   "justice"
+  ],
+  "272": [
+   "injustice"
+  ],
+  "273": [
+   "truthfulness"
+  ],
+  "274": [
+   "lie"
+  ],
+  "275": [
+   "mercy"
+  ],
+  "276": [
+   "patience"
+  ],
+  "277": [
+   "gratitude"
+  ],
+  "278": [
+   "faith"
+  ],
+  "279": [
+   "fear"
+  ],
+  "280": [
+   "love"
+  ],
+  "281": [
+   "sheikh / old man"
+  ],
+  "282": [
+   "reward / wage"
+  ],
+  "283": [
+   "pure"
+  ],
+  "284": [
+   "noble"
+  ],
+  "285": [
+   "brave"
+  ],
+  "286": [
+   "cowardly"
+  ],
+  "287": [
+   "generous"
+  ],
+  "288": [
+   "stingy"
+  ],
+  "289": [
+   "humiliated"
+  ],
+  "290": [
+   "clean"
+  ],
+  "291": [
+   "lose",
+   "loss"
+  ],
+  "292": [
+   "obtain / happen",
+   "obtaining"
+  ],
+  "293": [
+   "search / research",
+   "research / search"
+  ],
+  "294": [
+   "change",
+   "change"
+  ],
+  "295": [
+   "return",
+   "return"
+  ],
+  "296": [
+   "return / reply",
+   "reply / return"
+  ],
+  "297": [
+   "teach",
+   "teaching"
+  ],
+  "298": [
+   "notice",
+   "noticing / remark"
+  ],
+  "299": [
+   "key"
+  ],
+  "300": [
+   "room"
+  ]
+ },
+ "sentences": {
+  "251": [
+   [
+    "The man was sad about his friend.",
+    [
+     "was",
+     "the man",
+     "sad",
+     "about",
+     "his friend"
+    ]
+   ],
+   [
+    "Her heart is sad.",
+    [
+     "her heart",
+     "sad"
+    ]
+   ],
+   [
+    "We were sad about his departure.",
+    [
+     "we were",
+     "sad",
+     "about",
+     "his departure"
+    ]
+   ]
+  ],
+  "252": [
+   [
+    "This man is ignorant of the truth.",
+    [
+     "this",
+     "man",
+     "ignorant",
+     "of the truth"
+    ]
+   ],
+   [
+    "Do not be ignorant.",
+    [
+     "not",
+     "be",
+     "ignorant"
+    ]
+   ],
+   [
+    "The ignorant man does not know his worth.",
+    [
+     "the ignorant man",
+     "not",
+     "knows",
+     "his worth"
+    ]
+   ]
+  ],
+  "253": [
+   [
+    "The sensible man is patient.",
+    [
+     "the man",
+     "the sensible",
+     "is patient"
+    ]
+   ],
+   [
+    "The woman was sensible.",
+    [
+     "was",
+     "the woman",
+     "sensible"
+    ]
+   ],
+   [
+    "The sensible person thinks before he speaks.",
+    [
+     "the sensible person",
+     "thinks",
+     "before",
+     "that",
+     "he speaks"
+    ]
+   ]
+  ],
+  "254": [
+   [
+    "This food is lawful.",
+    [
+     "this",
+     "food",
+     "lawful"
+    ]
+   ],
+   [
+    "He earned his wealth in a lawful way.",
+    [
+     "earned",
+     "his wealth",
+     "by",
+     "a way",
+     "lawful"
+    ]
+   ],
+   [
+    "The lawful is clear, and the unlawful is clear.",
+    [
+     "the lawful",
+     "clear",
+     "and the unlawful",
+     "clear"
+    ]
+   ]
+  ],
+  "255": [
+   [
+    "Consuming interest is forbidden.",
+    [
+     "consuming",
+     "interest",
+     "forbidden"
+    ]
+   ],
+   [
+    "This act is forbidden for you.",
+    [
+     "this",
+     "act",
+     "forbidden",
+     "for you"
+    ]
+   ],
+   [
+    "Do not eat what is forbidden.",
+    [
+     "not",
+     "eat",
+     "the forbidden"
+    ]
+   ]
+  ],
+  "256": [
+   [
+    "The believing man bears the trial patiently.",
+    [
+     "the man",
+     "the believing",
+     "is patient",
+     "in",
+     "the trial"
+    ]
+   ],
+   [
+    "The woman was a sincere believer.",
+    [
+     "was",
+     "the woman",
+     "a believer",
+     "sincere"
+    ]
+   ],
+   [
+    "The believer thanks his Lord.",
+    [
+     "the believer",
+     "thanks",
+     "his Lord"
+    ]
+   ]
+  ],
+  "257": [
+   [
+    "Do you want water or honey?",
+    [
+     "(question particle)",
+     "do you want",
+     "water",
+     "or",
+     "honey"
+    ]
+   ],
+   [
+    "We go in the morning or in the evening.",
+    [
+     "we go",
+     "in the morning",
+     "or",
+     "in the evening"
+    ]
+   ],
+   [
+    "This is right or wrong.",
+    [
+     "this is",
+     "right",
+     "or",
+     "wrong"
+    ]
+   ]
+  ],
+  "258": [
+   [
+    "He entered the house, then sat down.",
+    [
+     "he entered",
+     "the house",
+     "then",
+     "he sat down"
+    ]
+   ],
+   [
+    "We ate, then we drank.",
+    [
+     "we ate",
+     "then",
+     "we drank"
+    ]
+   ],
+   [
+    "He read the lesson, then wrote it down.",
+    [
+     "he read",
+     "the lesson",
+     "then",
+     "he wrote it"
+    ]
+   ]
+  ],
+  "259": [
+   [
+    "He went to the market but found nothing.",
+    [
+     "he went",
+     "to",
+     "the market",
+     "but",
+     "not",
+     "he found",
+     "anything"
+    ]
+   ],
+   [
+    "The man is poor, but his heart is rich.",
+    [
+     "the man",
+     "poor",
+     "but",
+     "his heart",
+     "rich"
+    ]
+   ],
+   [
+    "We wanted to travel, but the road is long.",
+    [
+     "we wanted",
+     "travelling",
+     "but",
+     "the road",
+     "far"
+    ]
+   ]
+  ],
+  "260": [
+   [
+    "I have already understood the lesson.",
+    [
+     "already",
+     "I understood",
+     "the lesson"
+    ]
+   ],
+   [
+    "He may come tomorrow.",
+    [
+     "perhaps",
+     "he comes",
+     "tomorrow"
+    ]
+   ],
+   [
+    "We have seen this before.",
+    [
+     "already",
+     "we saw",
+     "this",
+     "from",
+     "before"
+    ]
+   ]
+  ],
+  "261": [
+   [
+    "Allah gave him a son.",
+    [
+     "gave",
+     "Allah",
+     "him",
+     "a son"
+    ]
+   ],
+   [
+    "The king gave money to the poor man.",
+    [
+     "gave",
+     "the king",
+     "money",
+     "to the poor man"
+    ]
+   ],
+   [
+    "We gave our friend a book.",
+    [
+     "we gave",
+     "our friend",
+     "a book"
+    ]
+   ]
+  ],
+  "262": [
+   [
+    "The man headed for the city.",
+    [
+     "headed for",
+     "the man",
+     "the city"
+    ]
+   ],
+   [
+    "We intended to do good.",
+    [
+     "we intended",
+     "doing",
+     "good"
+    ]
+   ],
+   [
+    "What did you mean by these words?",
+    [
+     "what",
+     "did you mean",
+     "by these",
+     "words"
+    ]
+   ]
+  ],
+  "263": [
+   [
+    "The teacher explained the lesson.",
+    [
+     "explained",
+     "the teacher",
+     "the lesson"
+    ]
+   ],
+   [
+    "I explained the matter to him.",
+    [
+     "I explained",
+     "to him",
+     "the matter"
+    ]
+   ],
+   [
+    "The teacher explained the story to the students.",
+    [
+     "explained",
+     "the teacher",
+     "the story",
+     "to the students"
+    ]
+   ]
+  ],
+  "264": [
+   [
+    "The man stole money.",
+    [
+     "stole",
+     "the man",
+     "money"
+    ]
+   ],
+   [
+    "The woman stole a gold ring.",
+    [
+     "stole",
+     "the woman",
+     "a ring",
+     "of",
+     "gold"
+    ]
+   ],
+   [
+    "Do not steal people’s money.",
+    [
+     "not",
+     "steal",
+     "the money",
+     "of the people"
+    ]
+   ]
+  ],
+  "265": [
+   [
+    "The man betrayed his friend.",
+    [
+     "betrayed",
+     "the man",
+     "his friend"
+    ]
+   ],
+   [
+    "The woman broke her pledge.",
+    [
+     "broke",
+     "the woman",
+     "her pledge"
+    ]
+   ],
+   [
+    "The soldier betrayed his homeland.",
+    [
+     "betrayed",
+     "the soldier",
+     "his homeland"
+    ]
+   ]
+  ],
+  "266": [
+   [
+    "The man emigrated to another city.",
+    [
+     "emigrated",
+     "the man",
+     "to",
+     "a city",
+     "another"
+    ]
+   ],
+   [
+    "The tribe migrated in search of water.",
+    [
+     "migrated",
+     "the tribe",
+     "in search",
+     "of",
+     "water"
+    ]
+   ],
+   [
+    "We emigrated to a safe country.",
+    [
+     "we emigrated",
+     "to",
+     "a country",
+     "safe"
+    ]
+   ]
+  ],
+  "267": [
+   [
+    "The boy rejoiced over his gift.",
+    [
+     "rejoiced",
+     "the boy",
+     "over his gift"
+    ]
+   ],
+   [
+    "The mother rejoiced over her son’s success.",
+    [
+     "rejoiced",
+     "the mother",
+     "over the success",
+     "of her son"
+    ]
+   ],
+   [
+    "We rejoiced at his return.",
+    [
+     "we rejoiced",
+     "at his return"
+    ]
+   ]
+  ],
+  "268": [
+   [
+    "The man rested after work.",
+    [
+     "rested",
+     "the man",
+     "after",
+     "the work"
+    ]
+   ],
+   [
+    "We rested under the tree.",
+    [
+     "we rested",
+     "under",
+     "the tree"
+    ]
+   ],
+   [
+    "The woman rested a little, then went back to work.",
+    [
+     "rested",
+     "the woman",
+     "a little",
+     "then",
+     "returned",
+     "to",
+     "the work"
+    ]
+   ]
+  ],
+  "269": [
+   [
+    "The soldier carried a sword.",
+    [
+     "carried",
+     "the soldier",
+     "a sword"
+    ]
+   ],
+   [
+    "His sword was sharp.",
+    [
+     "was",
+     "his sword",
+     "sharp"
+    ]
+   ],
+   [
+    "This sword is old.",
+    [
+     "this",
+     "the sword",
+     "old"
+    ]
+   ]
+  ],
+  "270": [
+   [
+    "The king’s army was mighty.",
+    [
+     "was",
+     "the army",
+     "of the king",
+     "mighty"
+    ]
+   ],
+   [
+    "The army entered the city.",
+    [
+     "entered",
+     "the army",
+     "the city"
+    ]
+   ],
+   [
+    "The army fled from the war.",
+    [
+     "fled",
+     "the army",
+     "from",
+     "the war"
+    ]
+   ]
+  ],
+  "271": [
+   [
+    "Justice is the foundation of rule.",
+    [
+     "justice",
+     "the foundation",
+     "of rule"
+    ]
+   ],
+   [
+    "The king ruled with justice.",
+    [
+     "ruled",
+     "the king",
+     "with justice"
+    ]
+   ],
+   [
+    "The people wanted justice.",
+    [
+     "wanted",
+     "the people",
+     "justice"
+    ]
+   ]
+  ],
+  "272": [
+   [
+    "Injustice is forbidden.",
+    [
+     "injustice",
+     "forbidden"
+    ]
+   ],
+   [
+    "The people suffered from injustice.",
+    [
+     "suffered",
+     "the people",
+     "from",
+     "injustice"
+    ]
+   ],
+   [
+    "Do not accept injustice.",
+    [
+     "not",
+     "accept",
+     "injustice"
+    ]
+   ]
+  ],
+  "273": [
+   [
+    "He spoke truthfully.",
+    [
+     "he spoke",
+     "with truthfulness"
+    ]
+   ],
+   [
+    "Truthfulness saves its owner.",
+    [
+     "truthfulness",
+     "saves",
+     "its owner"
+    ]
+   ],
+   [
+    "We recognised his truthfulness from his words.",
+    [
+     "we recognised",
+     "his truthfulness",
+     "from",
+     "his words"
+    ]
+   ]
+  ],
+  "274": [
+   [
+    "Lying is forbidden.",
+    [
+     "lying",
+     "forbidden"
+    ]
+   ],
+   [
+    "I recognised his lie.",
+    [
+     "I recognised",
+     "his lie"
+    ]
+   ],
+   [
+    "There is nothing good in lying.",
+    [
+     "not",
+     "good",
+     "in",
+     "lying"
+    ]
+   ]
+  ],
+  "275": [
+   [
+    "The mercy of Allah is vast.",
+    [
+     "the mercy",
+     "of Allah",
+     "vast"
+    ]
+   ],
+   [
+    "We asked the king for mercy.",
+    [
+     "we asked",
+     "for mercy",
+     "from",
+     "the king"
+    ]
+   ],
+   [
+    "He treated us with mercy.",
+    [
+     "he treated us",
+     "with mercy"
+    ]
+   ]
+  ],
+  "276": [
+   [
+    "Patience is the key to relief.",
+    [
+     "patience",
+     "the key",
+     "to relief"
+    ]
+   ],
+   [
+    "We needed a lot of patience.",
+    [
+     "we needed",
+     "of",
+     "patience",
+     "long"
+    ]
+   ],
+   [
+    "His patience in the face of pain was great.",
+    [
+     "his patience",
+     "in the face of",
+     "the pain",
+     "was",
+     "great"
+    ]
+   ]
+  ],
+  "277": [
+   [
+    "Thanks are due to Allah.",
+    [
+     "the thanks",
+     "belong to Allah"
+    ]
+   ],
+   [
+    "We expressed our thanks to him.",
+    [
+     "we offered",
+     "to him",
+     "the thanks"
+    ]
+   ],
+   [
+    "Thank you for your help.",
+    [
+     "thanks",
+     "for",
+     "your help"
+    ]
+   ]
+  ],
+  "278": [
+   [
+    "Faith is in the heart.",
+    [
+     "faith",
+     "in",
+     "the heart"
+    ]
+   ],
+   [
+    "His faith grew strong after the trial.",
+    [
+     "grew strong",
+     "his faith",
+     "after",
+     "the trial"
+    ]
+   ],
+   [
+    "Her faith is sincere.",
+    [
+     "her faith",
+     "sincere"
+    ]
+   ]
+  ],
+  "279": [
+   [
+    "No fear shall be upon them.",
+    [
+     "no",
+     "fear",
+     "upon them"
+    ]
+   ],
+   [
+    "He felt fear at night.",
+    [
+     "he felt",
+     "fear",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "His fear of the sea is great.",
+    [
+     "his fear",
+     "of",
+     "the sea",
+     "great"
+    ]
+   ]
+  ],
+  "280": [
+   [
+    "Love is in the heart.",
+    [
+     "love",
+     "in",
+     "the heart"
+    ]
+   ],
+   [
+    "His love for his homeland is great.",
+    [
+     "his love",
+     "for his homeland",
+     "great"
+    ]
+   ],
+   [
+    "They lived in love and peace.",
+    [
+     "they lived",
+     "in",
+     "love",
+     "and peace"
+    ]
+   ]
+  ],
+  "281": [
+   [
+    "The old man sat in front of the house.",
+    [
+     "sat",
+     "the old man",
+     "in front of",
+     "the house"
+    ]
+   ],
+   [
+    "The old man was wise.",
+    [
+     "was",
+     "the old man",
+     "wise"
+    ]
+   ],
+   [
+    "We asked the sheikh for his opinion.",
+    [
+     "we asked",
+     "the sheikh",
+     "about",
+     "his opinion"
+    ]
+   ]
+  ],
+  "282": [
+   [
+    "He will have a great reward.",
+    [
+     "for him",
+     "a reward",
+     "great"
+    ]
+   ],
+   [
+    "The worker took his wage.",
+    [
+     "took",
+     "the worker",
+     "his wage"
+    ]
+   ],
+   [
+    "Allah does not let the reward of the doers of good go to waste.",
+    [
+     "Allah",
+     "not",
+     "lets go to waste",
+     "the reward",
+     "of the doers of good"
+    ]
+   ]
+  ],
+  "283": [
+   [
+    "The water is pure.",
+    [
+     "the water",
+     "pure"
+    ]
+   ],
+   [
+    "His heart is pure.",
+    [
+     "his heart",
+     "pure"
+    ]
+   ],
+   [
+    "His clothes were clean.",
+    [
+     "were",
+     "his clothes",
+     "clean"
+    ]
+   ]
+  ],
+  "284": [
+   [
+    "This man is noble.",
+    [
+     "this",
+     "man",
+     "noble"
+    ]
+   ],
+   [
+    "His lineage was noble.",
+    [
+     "was",
+     "his lineage",
+     "noble"
+    ]
+   ],
+   [
+    "He treated us with noble character.",
+    [
+     "he treated us",
+     "with character",
+     "noble"
+    ]
+   ]
+  ],
+  "285": [
+   [
+    "The soldier is brave.",
+    [
+     "the soldier",
+     "brave"
+    ]
+   ],
+   [
+    "The king was brave in war.",
+    [
+     "was",
+     "the king",
+     "brave",
+     "in",
+     "war"
+    ]
+   ],
+   [
+    "He fought with a brave heart.",
+    [
+     "he fought",
+     "with a heart",
+     "brave"
+    ]
+   ]
+  ],
+  "286": [
+   [
+    "This man is not a coward.",
+    [
+     "is not",
+     "this",
+     "man",
+     "cowardly"
+    ]
+   ],
+   [
+    "The coward flees from war.",
+    [
+     "the coward",
+     "flees",
+     "from",
+     "the war"
+    ]
+   ],
+   [
+    "Do not be a coward.",
+    [
+     "not",
+     "be",
+     "cowardly"
+    ]
+   ]
+  ],
+  "287": [
+   [
+    "This man is generous.",
+    [
+     "this",
+     "man",
+     "generous"
+    ]
+   ],
+   [
+    "The king was generous to the poor.",
+    [
+     "was",
+     "the king",
+     "generous",
+     "to",
+     "the poor"
+    ]
+   ],
+   [
+    "His father is a generous man.",
+    [
+     "his father",
+     "a man",
+     "generous"
+    ]
+   ]
+  ],
+  "288": [
+   [
+    "This man is stingy.",
+    [
+     "this",
+     "man",
+     "stingy"
+    ]
+   ],
+   [
+    "Do not be stingy with your family.",
+    [
+     "not",
+     "be",
+     "stingy",
+     "with",
+     "your family"
+    ]
+   ],
+   [
+    "People do not like the stingy.",
+    [
+     "the stingy person",
+     "not",
+     "like him",
+     "the people"
+    ]
+   ]
+  ],
+  "289": [
+   [
+    "He lived in humiliation after the defeat.",
+    [
+     "he lived",
+     "humiliated",
+     "after",
+     "the defeat"
+    ]
+   ],
+   [
+    "He remained humiliated all his life.",
+    [
+     "he remained",
+     "humiliated",
+     "throughout",
+     "his life"
+    ]
+   ],
+   [
+    "His stance was humiliating.",
+    [
+     "was",
+     "his stance",
+     "humiliating"
+    ]
+   ]
+  ],
+  "290": [
+   [
+    "This house is clean.",
+    [
+     "this",
+     "house",
+     "clean"
+    ]
+   ],
+   [
+    "Clean water is essential for life.",
+    [
+     "the water",
+     "clean",
+     "essential",
+     "for life"
+    ]
+   ],
+   [
+    "The woman cleaned the dress until it was clean.",
+    [
+     "cleaned",
+     "the woman",
+     "the garment",
+     "until",
+     "it became",
+     "clean"
+    ]
+   ]
+  ],
+  "291": [
+   [
+    "The man lost his money.",
+    [
+     "lost",
+     "the man",
+     "his money"
+    ]
+   ],
+   [
+    "The mother lost her son at the market.",
+    [
+     "lost",
+     "the mother",
+     "her son",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "We lost the way in the night.",
+    [
+     "we lost",
+     "the way",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "292": [
+   [
+    "The student obtained the book.",
+    [
+     "obtained",
+     "the student",
+     "-",
+     "the book"
+    ]
+   ],
+   [
+    "The woman got a new job.",
+    [
+     "got",
+     "the woman",
+     "-",
+     "a job",
+     "new"
+    ]
+   ],
+   [
+    "What happened at the market?",
+    [
+     "what",
+     "happened",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "293": [
+   [
+    "The man searched for work.",
+    [
+     "searched",
+     "the man",
+     "for",
+     "work"
+    ]
+   ],
+   [
+    "We searched for the truth.",
+    [
+     "we searched",
+     "for",
+     "the truth"
+    ]
+   ],
+   [
+    "The woman searched everywhere for her son.",
+    [
+     "searched",
+     "the woman",
+     "for",
+     "her son",
+     "in",
+     "every",
+     "place"
+    ]
+   ]
+  ],
+  "294": [
+   [
+    "The man changed his mind.",
+    [
+     "changed",
+     "the man",
+     "his opinion"
+    ]
+   ],
+   [
+    "We changed our plan.",
+    [
+     "we changed",
+     "our plan"
+    ]
+   ],
+   [
+    "The city changed a lot after the war.",
+    [
+     "changed",
+     "the city",
+     "a lot",
+     "after",
+     "the war"
+    ]
+   ]
+  ],
+  "295": [
+   [
+    "The man returned to his house.",
+    [
+     "returned",
+     "the man",
+     "to",
+     "his house"
+    ]
+   ],
+   [
+    "The birds returned in spring.",
+    [
+     "returned",
+     "the birds",
+     "in",
+     "spring"
+    ]
+   ],
+   [
+    "We returned safely from the trip.",
+    [
+     "we returned",
+     "from",
+     "the trip",
+     "safe"
+    ]
+   ]
+  ],
+  "296": [
+   [
+    "The man returned the book to its owner.",
+    [
+     "returned",
+     "the man",
+     "the book",
+     "-",
+     "its owner"
+    ]
+   ],
+   [
+    "The woman answered the question.",
+    [
+     "answered",
+     "the woman",
+     "to",
+     "the question"
+    ]
+   ],
+   [
+    "We returned the greeting.",
+    [
+     "we returned",
+     "the greeting"
+    ]
+   ]
+  ],
+  "297": [
+   [
+    "The sheikh taught the students.",
+    [
+     "taught",
+     "the sheikh",
+     "the students"
+    ]
+   ],
+   [
+    "The mother taught us truthfulness.",
+    [
+     "taught us",
+     "the mother",
+     "truthfulness"
+    ]
+   ],
+   [
+    "My father taught me patience.",
+    [
+     "taught me",
+     "my father",
+     "patience"
+    ]
+   ]
+  ],
+  "298": [
+   [
+    "The teacher noticed the student’s mistake.",
+    [
+     "noticed",
+     "the teacher",
+     "the mistake",
+     "of the student"
+    ]
+   ],
+   [
+    "We noticed a change in the city.",
+    [
+     "we noticed",
+     "a change",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The woman noticed his sadness.",
+    [
+     "noticed",
+     "the woman",
+     "his sadness"
+    ]
+   ]
+  ],
+  "299": [
+   [
+    "The man took the house key.",
+    [
+     "took",
+     "the man",
+     "the key",
+     "of the house"
+    ]
+   ],
+   [
+    "I lost my key.",
+    [
+     "I lost",
+     "my key"
+    ]
+   ],
+   [
+    "This key is small.",
+    [
+     "this",
+     "the key",
+     "small"
+    ]
+   ]
+  ],
+  "300": [
+   [
+    "The boy entered the room.",
+    [
+     "entered",
+     "the boy",
+     "the room"
+    ]
+   ],
+   [
+    "This room is clean.",
+    [
+     "this",
+     "room",
+     "clean"
+    ]
+   ],
+   [
+    "We sat in the room.",
+    [
+     "we sat",
+     "in",
+     "the room"
+    ]
+   ]
+  ]
+ }
+}
