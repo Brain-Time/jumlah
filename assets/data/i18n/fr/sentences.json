@@ -55927,5 +55927,883 @@
 "après",
 "la guerre"
 ]
+},
+{
+"word_id": 1701,
+"index": 0,
+"translation": "Le garçon était stupéfait de la nouvelle.",
+"analysis": [
+"était stupéfait",
+"le garçon",
+"de",
+"la nouvelle"
+]
+},
+{
+"word_id": 1701,
+"index": 1,
+"translation": "Tous étaient stupéfaits de la surprise.",
+"analysis": [
+"était stupéfait",
+"tous",
+"de",
+"la surprise"
+]
+},
+{
+"word_id": 1701,
+"index": 2,
+"translation": "La femme était stupéfaite en entendant la nouvelle.",
+"analysis": [
+"était stupéfaite",
+"la femme",
+"à",
+"l’écoute",
+"de la nouvelle"
+]
+},
+{
+"word_id": 1702,
+"index": 0,
+"translation": "L’invité s’est étonné de la beauté de la maison.",
+"analysis": [
+"s’est étonné",
+"l’invité",
+"de",
+"la beauté",
+"de la maison"
+]
+},
+{
+"word_id": 1702,
+"index": 1,
+"translation": "L’enfant s’est étonné de la nouvelle histoire.",
+"analysis": [
+"s’est étonné",
+"l’enfant",
+"de",
+"l’histoire",
+"nouvelle"
+]
+},
+{
+"word_id": 1702,
+"index": 2,
+"translation": "Les gens se sont étonnés de la vitesse de l’ordinateur.",
+"analysis": [
+"se sont étonnés",
+"les gens",
+"de",
+"la vitesse",
+"de l’ordinateur"
+]
+},
+{
+"word_id": 1703,
+"index": 0,
+"translation": "Le directeur a écrit un rapport complet au bureau.",
+"analysis": [
+"un rapport",
+"complet",
+"a écrit",
+"le directeur",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1703,
+"index": 1,
+"translation": "Un rapport détaillé a été posé sur la table.",
+"analysis": [
+"un rapport",
+"détaillé",
+"a été posé",
+"sur",
+"la table"
+]
+},
+{
+"word_id": 1703,
+"index": 2,
+"translation": "Un reportage a été publié dans le journal.",
+"analysis": [
+"un rapport",
+"journalistique",
+"a été publié",
+"dans",
+"le journal"
+]
+},
+{
+"word_id": 1704,
+"index": 0,
+"translation": "Le juge a rejeté une fausse affirmation.",
+"analysis": [
+"une affirmation",
+"fausse",
+"a rejeté",
+"le juge"
+]
+},
+{
+"word_id": 1704,
+"index": 1,
+"translation": "Une affirmation forte a besoin d’une preuve.",
+"analysis": [
+"une affirmation",
+"forte",
+"a besoin",
+"de",
+"une preuve"
+]
+},
+{
+"word_id": 1704,
+"index": 2,
+"translation": "Une affirmation erronée a irrité les employés.",
+"analysis": [
+"une affirmation",
+"erronée",
+"a irrité",
+"les employés"
+]
+},
+{
+"word_id": 1705,
+"index": 0,
+"translation": "Le professeur a un grand mérite envers les élèves.",
+"analysis": [
+"un mérite",
+"grand",
+"du professeur",
+"envers",
+"les élèves"
+]
+},
+{
+"word_id": 1705,
+"index": 1,
+"translation": "Le mérite des parents envers les enfants est grand.",
+"analysis": [
+"le mérite",
+"des parents",
+"envers",
+"les enfants",
+"est grand"
+]
+},
+{
+"word_id": 1705,
+"index": 2,
+"translation": "La valeur de l’amitié se voit dans les épreuves.",
+"analysis": [
+"la valeur",
+"de l’amitié",
+"se montre",
+"dans",
+"les épreuves"
+]
+},
+{
+"word_id": 1706,
+"index": 0,
+"translation": "Le coucher du soleil est beau en été.",
+"analysis": [
+"le coucher",
+"du soleil",
+"est beau",
+"en",
+"l’été"
+]
+},
+{
+"word_id": 1706,
+"index": 1,
+"translation": "Nous avons vu un coucher de soleil limpide depuis la montagne.",
+"analysis": [
+"un coucher",
+"limpide",
+"nous l’avons vu",
+"depuis",
+"la montagne"
+]
+},
+{
+"word_id": 1706,
+"index": 2,
+"translation": "L’ouest du continent est proche de la mer.",
+"analysis": [
+"l’ouest",
+"du continent",
+"se trouve",
+"près de",
+"la mer"
+]
+},
+{
+"word_id": 1707,
+"index": 0,
+"translation": "L’est du pays est favorable à l’agriculture.",
+"analysis": [
+"l’est",
+"du pays",
+"favorable",
+"pour l’agriculture"
+]
+},
+{
+"word_id": 1707,
+"index": 1,
+"translation": "Le lever du soleil commence après l’aube.",
+"analysis": [
+"le lever",
+"du soleil",
+"commence",
+"après",
+"l’aube"
+]
+},
+{
+"word_id": 1707,
+"index": 2,
+"translation": "La partie est de la ville est couverte de maisons.",
+"analysis": [
+"l’est",
+"de la ville",
+"peuplée",
+"de maisons"
+]
+},
+{
+"word_id": 1708,
+"index": 0,
+"translation": "Une grosse vague a frappé la côte.",
+"analysis": [
+"une vague",
+"grosse",
+"a frappé",
+"la côte"
+]
+},
+{
+"word_id": 1708,
+"index": 1,
+"translation": "La vague de chaleur s’est intensifiée en été.",
+"analysis": [
+"la vague",
+"de chaleur",
+"a augmenté",
+"en",
+"l’été"
+]
+},
+{
+"word_id": 1708,
+"index": 2,
+"translation": "Une forte vague a soulevé le bateau.",
+"analysis": [
+"une vague",
+"forte",
+"a soulevé",
+"le bateau"
+]
+},
+{
+"word_id": 1709,
+"index": 0,
+"translation": "Une glace blanche couvrait les montagnes.",
+"analysis": [
+"la glace",
+"blanche",
+"a couvert",
+"les montagnes"
+]
+},
+{
+"word_id": 1709,
+"index": 1,
+"translation": "La glace polaire fond rapidement.",
+"analysis": [
+"la glace",
+"du pôle",
+"fond",
+"rapidement"
+]
+},
+{
+"word_id": 1709,
+"index": 2,
+"translation": "De la glace dure est tombée sur la route.",
+"analysis": [
+"la glace",
+"dure",
+"est tombée",
+"sur",
+"la route"
+]
+},
+{
+"word_id": 1710,
+"index": 0,
+"translation": "La circulation est dense dans la ville.",
+"analysis": [
+"le mouvement",
+"des voitures",
+"est intense",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1710,
+"index": 1,
+"translation": "Un geste rapide a sauvé l’enfant.",
+"analysis": [
+"un mouvement",
+"rapide",
+"a sauvé",
+"l’enfant"
+]
+},
+{
+"word_id": 1710,
+"index": 2,
+"translation": "Le mouvement du corps augmente pendant le sport.",
+"analysis": [
+"le mouvement",
+"du corps",
+"augmente",
+"pendant",
+"le sport"
+]
+},
+{
+"word_id": 1711,
+"index": 0,
+"translation": "L’homme a acheté des vêtements neufs au marché.",
+"analysis": [
+"les vêtements",
+"neufs",
+"il les a achetés",
+"l’homme",
+"au",
+"marché"
+]
+},
+{
+"word_id": 1711,
+"index": 1,
+"translation": "Les vêtements des enfants sont propres aujourd’hui.",
+"analysis": [
+"les vêtements",
+"des enfants",
+"propres",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1711,
+"index": 2,
+"translation": "Les vêtements d’été sont légers et confortables.",
+"analysis": [
+"les vêtements",
+"de l’été",
+"légers",
+"et confortables"
+]
+},
+{
+"word_id": 1712,
+"index": 0,
+"translation": "Le professeur porte des lunettes de vue.",
+"analysis": [
+"des lunettes",
+"médicales",
+"il les porte",
+"le professeur"
+]
+},
+{
+"word_id": 1712,
+"index": 1,
+"translation": "Les lunettes de soleil ont protégé les yeux.",
+"analysis": [
+"les lunettes",
+"du soleil",
+"ont protégé",
+"les yeux"
+]
+},
+{
+"word_id": 1712,
+"index": 2,
+"translation": "Le médecin a posé de nouvelles lunettes sur la table.",
+"analysis": [
+"des lunettes",
+"nouvelles",
+"il les a posées",
+"le médecin",
+"sur",
+"la table"
+]
+},
+{
+"word_id": 1713,
+"index": 0,
+"translation": "Le garçon se lave les mains avec du savon propre.",
+"analysis": [
+"le savon",
+"propre",
+"lave",
+"avec lui",
+"le garçon",
+"ses mains"
+]
+},
+{
+"word_id": 1713,
+"index": 1,
+"translation": "Le savon de bain a un parfum agréable.",
+"analysis": [
+"le savon",
+"du bain",
+"son parfum",
+"est agréable"
+]
+},
+{
+"word_id": 1713,
+"index": 2,
+"translation": "Un savon liquide a été placé près du lavabo.",
+"analysis": [
+"le savon",
+"liquide",
+"a été posé",
+"près de",
+"le lavabo"
+]
+},
+{
+"word_id": 1714,
+"index": 0,
+"translation": "Le discours du président était court.",
+"analysis": [
+"le discours",
+"du président",
+"a été",
+"court"
+]
+},
+{
+"word_id": 1714,
+"index": 1,
+"translation": "Le directeur a prononcé une allocution claire devant les ouvriers.",
+"analysis": [
+"une allocution",
+"claire",
+"il l’a prononcée",
+"le directeur",
+"devant",
+"les ouvriers"
+]
+},
+{
+"word_id": 1714,
+"index": 2,
+"translation": "L’allocution du professeur contenait un conseil pour les élèves.",
+"analysis": [
+"l’allocution",
+"du professeur",
+"a contenu",
+"un conseil",
+"pour les élèves"
+]
+},
+{
+"word_id": 1715,
+"index": 0,
+"translation": "Un télégramme urgent est arrivé au bureau.",
+"analysis": [
+"un télégramme",
+"urgent",
+"est arrivé",
+"à",
+"le bureau"
+]
+},
+{
+"word_id": 1715,
+"index": 1,
+"translation": "Le télégramme de félicitations a réjoui la famille.",
+"analysis": [
+"le télégramme",
+"de félicitations",
+"a réjoui",
+"la famille"
+]
+},
+{
+"word_id": 1715,
+"index": 2,
+"translation": "Le voyageur a envoyé un court télégramme à sa famille.",
+"analysis": [
+"un télégramme",
+"court",
+"il l’a envoyé",
+"le voyageur",
+"à",
+"sa famille"
+]
+},
+{
+"word_id": 1716,
+"index": 0,
+"translation": "Un ancien texte a été publié dans la revue.",
+"analysis": [
+"un texte",
+"ancien",
+"a été publié",
+"dans",
+"la revue"
+]
+},
+{
+"word_id": 1716,
+"index": 1,
+"translation": "Le texte du livre est difficile pour le débutant.",
+"analysis": [
+"le texte",
+"du livre",
+"est difficile",
+"pour",
+"le débutant"
+]
+},
+{
+"word_id": 1716,
+"index": 2,
+"translation": "Un texte compréhensible après la deuxième lecture.",
+"analysis": [
+"un texte",
+"compréhensible",
+"après",
+"la lecture",
+"deuxième"
+]
+},
+{
+"word_id": 1717,
+"index": 0,
+"translation": "Le respect du voisin est un devoir pour tous.",
+"analysis": [
+"le respect",
+"du voisin",
+"est un devoir",
+"pour",
+"tous"
+]
+},
+{
+"word_id": 1717,
+"index": 1,
+"translation": "Le respect du professeur est grand chez les élèves.",
+"analysis": [
+"le respect",
+"du professeur",
+"chez",
+"les élèves",
+"est grand"
+]
+},
+{
+"word_id": 1717,
+"index": 2,
+"translation": "Le respect des femmes est connu dans le village.",
+"analysis": [
+"le respect",
+"des femmes",
+"dans",
+"le village",
+"est connu"
+]
+},
+{
+"word_id": 1718,
+"index": 0,
+"translation": "Ils ont construit un beau quartier au nord de la ville.",
+"analysis": [
+"un quartier",
+"beau",
+"ils l’ont construit",
+"dans",
+"le nord",
+"de la ville"
+]
+},
+{
+"word_id": 1718,
+"index": 1,
+"translation": "Le quartier des ouvriers se trouve près de l’usine.",
+"analysis": [
+"le quartier",
+"des ouvriers",
+"se trouve",
+"près de",
+"l’usine"
+]
+},
+{
+"word_id": 1718,
+"index": 2,
+"translation": "Les habitants aimaient un quartier tranquille.",
+"analysis": [
+"un quartier",
+"tranquille",
+"ils l’ont aimé",
+"les habitants"
+]
+},
+{
+"word_id": 1719,
+"index": 0,
+"translation": "Le syndicat des ouvriers a défendu les droits.",
+"analysis": [
+"le syndicat",
+"des ouvriers",
+"a défendu",
+"les",
+"droits"
+]
+},
+{
+"word_id": 1719,
+"index": 1,
+"translation": "Une union forte a mené les négociations.",
+"analysis": [
+"une union",
+"forte",
+"a mené",
+"les négociations"
+]
+},
+{
+"word_id": 1719,
+"index": 2,
+"translation": "L’union des pays a renforcé l’économie.",
+"analysis": [
+"l’union",
+"des pays",
+"a renforcé",
+"l’économie"
+]
+},
+{
+"word_id": 1720,
+"index": 0,
+"translation": "L’équipe de football a gagné le match.",
+"analysis": [
+"l’équipe",
+"de football",
+"a gagné",
+"le",
+"match"
+]
+},
+{
+"word_id": 1720,
+"index": 1,
+"translation": "Une équipe soudée travaille avec application.",
+"analysis": [
+"une équipe",
+"soudée",
+"travaille",
+"avec application"
+]
+},
+{
+"word_id": 1720,
+"index": 2,
+"translation": "L’équipe de secours est arrivée rapidement.",
+"analysis": [
+"l’équipe",
+"de secours",
+"est arrivée",
+"rapidement"
+]
+},
+{
+"word_id": 1721,
+"index": 0,
+"translation": "Un nouveau membre a rejoint le club.",
+"analysis": [
+"un membre",
+"nouveau",
+"a rejoint",
+"le",
+"club"
+]
+},
+{
+"word_id": 1721,
+"index": 1,
+"translation": "Le membre du comité a assisté à la réunion.",
+"analysis": [
+"le membre",
+"du comité",
+"a assisté",
+"à la réunion"
+]
+},
+{
+"word_id": 1721,
+"index": 2,
+"translation": "Un membre actif a aidé à l’organisation.",
+"analysis": [
+"un membre",
+"actif",
+"a aidé",
+"dans",
+"l’organisation"
+]
+},
+{
+"word_id": 1722,
+"index": 0,
+"translation": "Le suppléant du directeur a dirigé la réunion.",
+"analysis": [
+"le suppléant",
+"du directeur",
+"a dirigé",
+"la réunion"
+]
+},
+{
+"word_id": 1722,
+"index": 1,
+"translation": "Un représentant fort a représenté le village.",
+"analysis": [
+"un représentant",
+"fort",
+"a représenté",
+"le village"
+]
+},
+{
+"word_id": 1722,
+"index": 2,
+"translation": "Le député du peuple a pris la parole au parlement.",
+"analysis": [
+"le député",
+"du peuple",
+"a parlé",
+"dans",
+"le parlement"
+]
+},
+{
+"word_id": 1723,
+"index": 0,
+"translation": "Le niveau de vie de l’ouvrier s’est amélioré après le travail.",
+"analysis": [
+"le niveau de vie",
+"de l’ouvrier",
+"s’est amélioré",
+"après",
+"le travail"
+]
+},
+{
+"word_id": 1723,
+"index": 1,
+"translation": "L’homme souhaite une vie paisible.",
+"analysis": [
+"une vie",
+"paisible",
+"il la souhaite",
+"l’être humain"
+]
+},
+{
+"word_id": 1723,
+"index": 2,
+"translation": "Les moyens de subsistance de la famille dépendent du revenu.",
+"analysis": [
+"la subsistance",
+"de la famille",
+"dépend",
+"du",
+"revenu"
+]
+},
+{
+"word_id": 1724,
+"index": 0,
+"translation": "La qualité du produit est élevée à l’usine.",
+"analysis": [
+"la qualité",
+"du produit",
+"est élevée",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1724,
+"index": 1,
+"translation": "La qualité de l’air baisse en hiver.",
+"analysis": [
+"la qualité",
+"de l’air",
+"baisse",
+"en",
+"l’hiver"
+]
+},
+{
+"word_id": 1724,
+"index": 2,
+"translation": "Une qualité excellente distinguait les marchandises.",
+"analysis": [
+"une qualité",
+"excellente",
+"a distingué",
+"les marchandises"
+]
+},
+{
+"word_id": 1725,
+"index": 0,
+"translation": "L’élève a apporté un petit carnet à l’école.",
+"analysis": [
+"un carnet",
+"petit",
+"il l’a apporté",
+"l’élève",
+"à",
+"l’école"
+]
+},
+{
+"word_id": 1725,
+"index": 1,
+"translation": "Les notes ont rempli le carnet de l’employé.",
+"analysis": [
+"le carnet",
+"de l’employé",
+"l’ont rempli",
+"les notes"
+]
+},
+{
+"word_id": 1725,
+"index": 2,
+"translation": "L’écrivain s’est acheté un nouveau carnet.",
+"analysis": [
+"un carnet",
+"nouveau",
+"il l’a acheté",
+"l’écrivain"
+]
 }
 ]

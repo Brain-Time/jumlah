@@ -7455,5 +7455,107 @@
 "id": 1700,
 "translation": "avoir la nostalgie / languir",
 "masdar_translation": "la nostalgie"
+},
+{
+"id": 1701,
+"translation": "être stupéfait",
+"masdar_translation": "la stupéfaction"
+},
+{
+"id": 1702,
+"translation": "s’étonner",
+"masdar_translation": "l’étonnement"
+},
+{
+"id": 1703,
+"translation": "le rapport"
+},
+{
+"id": 1704,
+"translation": "l’affirmation"
+},
+{
+"id": 1705,
+"translation": "le mérite / la bonté"
+},
+{
+"id": 1706,
+"translation": "l’ouest / le coucher du soleil"
+},
+{
+"id": 1707,
+"translation": "l’est"
+},
+{
+"id": 1708,
+"translation": "la vague"
+},
+{
+"id": 1709,
+"translation": "la glace"
+},
+{
+"id": 1710,
+"translation": "le mouvement"
+},
+{
+"id": 1711,
+"translation": "les vêtements"
+},
+{
+"id": 1712,
+"translation": "les lunettes"
+},
+{
+"id": 1713,
+"translation": "le savon"
+},
+{
+"id": 1714,
+"translation": "le discours / l’allocution"
+},
+{
+"id": 1715,
+"translation": "le télégramme"
+},
+{
+"id": 1716,
+"translation": "le texte"
+},
+{
+"id": 1717,
+"translation": "le respect / l’honneur"
+},
+{
+"id": 1718,
+"translation": "le quartier"
+},
+{
+"id": 1719,
+"translation": "l’union / le syndicat"
+},
+{
+"id": 1720,
+"translation": "l’équipe"
+},
+{
+"id": 1721,
+"translation": "le membre"
+},
+{
+"id": 1722,
+"translation": "le suppléant / le représentant"
+},
+{
+"id": 1723,
+"translation": "la subsistance / le niveau de vie"
+},
+{
+"id": 1724,
+"translation": "la qualité"
+},
+{
+"id": 1725,
+"translation": "le carnet"
 }
 ]

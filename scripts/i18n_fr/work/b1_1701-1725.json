@@ -1,0 +1,861 @@
+{
+ "words": {
+  "1701": [
+   "être stupéfait",
+   "la stupéfaction"
+  ],
+  "1702": [
+   "s’étonner",
+   "l’étonnement"
+  ],
+  "1703": [
+   "le rapport"
+  ],
+  "1704": [
+   "l’affirmation"
+  ],
+  "1705": [
+   "le mérite / la bonté"
+  ],
+  "1706": [
+   "l’ouest / le coucher du soleil"
+  ],
+  "1707": [
+   "l’est"
+  ],
+  "1708": [
+   "la vague"
+  ],
+  "1709": [
+   "la glace"
+  ],
+  "1710": [
+   "le mouvement"
+  ],
+  "1711": [
+   "les vêtements"
+  ],
+  "1712": [
+   "les lunettes"
+  ],
+  "1713": [
+   "le savon"
+  ],
+  "1714": [
+   "le discours / l’allocution"
+  ],
+  "1715": [
+   "le télégramme"
+  ],
+  "1716": [
+   "le texte"
+  ],
+  "1717": [
+   "le respect / l’honneur"
+  ],
+  "1718": [
+   "le quartier"
+  ],
+  "1719": [
+   "l’union / le syndicat"
+  ],
+  "1720": [
+   "l’équipe"
+  ],
+  "1721": [
+   "le membre"
+  ],
+  "1722": [
+   "le suppléant / le représentant"
+  ],
+  "1723": [
+   "la subsistance / le niveau de vie"
+  ],
+  "1724": [
+   "la qualité"
+  ],
+  "1725": [
+   "le carnet"
+  ]
+ },
+ "sentences": {
+  "1701": [
+   [
+    "Le garçon était stupéfait de la nouvelle.",
+    [
+     "était stupéfait",
+     "le garçon",
+     "de",
+     "la nouvelle"
+    ]
+   ],
+   [
+    "Tous étaient stupéfaits de la surprise.",
+    [
+     "était stupéfait",
+     "tous",
+     "de",
+     "la surprise"
+    ]
+   ],
+   [
+    "La femme était stupéfaite en entendant la nouvelle.",
+    [
+     "était stupéfaite",
+     "la femme",
+     "à",
+     "l’écoute",
+     "de la nouvelle"
+    ]
+   ]
+  ],
+  "1702": [
+   [
+    "L’invité s’est étonné de la beauté de la maison.",
+    [
+     "s’est étonné",
+     "l’invité",
+     "de",
+     "la beauté",
+     "de la maison"
+    ]
+   ],
+   [
+    "L’enfant s’est étonné de la nouvelle histoire.",
+    [
+     "s’est étonné",
+     "l’enfant",
+     "de",
+     "l’histoire",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Les gens se sont étonnés de la vitesse de l’ordinateur.",
+    [
+     "se sont étonnés",
+     "les gens",
+     "de",
+     "la vitesse",
+     "de l’ordinateur"
+    ]
+   ]
+  ],
+  "1703": [
+   [
+    "Le directeur a écrit un rapport complet au bureau.",
+    [
+     "un rapport",
+     "complet",
+     "a écrit",
+     "le directeur",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "Un rapport détaillé a été posé sur la table.",
+    [
+     "un rapport",
+     "détaillé",
+     "a été posé",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "Un reportage a été publié dans le journal.",
+    [
+     "un rapport",
+     "journalistique",
+     "a été publié",
+     "dans",
+     "le journal"
+    ]
+   ]
+  ],
+  "1704": [
+   [
+    "Le juge a rejeté une fausse affirmation.",
+    [
+     "une affirmation",
+     "fausse",
+     "a rejeté",
+     "le juge"
+    ]
+   ],
+   [
+    "Une affirmation forte a besoin d’une preuve.",
+    [
+     "une affirmation",
+     "forte",
+     "a besoin",
+     "de",
+     "une preuve"
+    ]
+   ],
+   [
+    "Une affirmation erronée a irrité les employés.",
+    [
+     "une affirmation",
+     "erronée",
+     "a irrité",
+     "les employés"
+    ]
+   ]
+  ],
+  "1705": [
+   [
+    "Le professeur a un grand mérite envers les élèves.",
+    [
+     "un mérite",
+     "grand",
+     "du professeur",
+     "envers",
+     "les élèves"
+    ]
+   ],
+   [
+    "Le mérite des parents envers les enfants est grand.",
+    [
+     "le mérite",
+     "des parents",
+     "envers",
+     "les enfants",
+     "est grand"
+    ]
+   ],
+   [
+    "La valeur de l’amitié se voit dans les épreuves.",
+    [
+     "la valeur",
+     "de l’amitié",
+     "se montre",
+     "dans",
+     "les épreuves"
+    ]
+   ]
+  ],
+  "1706": [
+   [
+    "Le coucher du soleil est beau en été.",
+    [
+     "le coucher",
+     "du soleil",
+     "est beau",
+     "en",
+     "l’été"
+    ]
+   ],
+   [
+    "Nous avons vu un coucher de soleil limpide depuis la montagne.",
+    [
+     "un coucher",
+     "limpide",
+     "nous l’avons vu",
+     "depuis",
+     "la montagne"
+    ]
+   ],
+   [
+    "L’ouest du continent est proche de la mer.",
+    [
+     "l’ouest",
+     "du continent",
+     "se trouve",
+     "près de",
+     "la mer"
+    ]
+   ]
+  ],
+  "1707": [
+   [
+    "L’est du pays est favorable à l’agriculture.",
+    [
+     "l’est",
+     "du pays",
+     "favorable",
+     "pour l’agriculture"
+    ]
+   ],
+   [
+    "Le lever du soleil commence après l’aube.",
+    [
+     "le lever",
+     "du soleil",
+     "commence",
+     "après",
+     "l’aube"
+    ]
+   ],
+   [
+    "La partie est de la ville est couverte de maisons.",
+    [
+     "l’est",
+     "de la ville",
+     "peuplée",
+     "de maisons"
+    ]
+   ]
+  ],
+  "1708": [
+   [
+    "Une grosse vague a frappé la côte.",
+    [
+     "une vague",
+     "grosse",
+     "a frappé",
+     "la côte"
+    ]
+   ],
+   [
+    "La vague de chaleur s’est intensifiée en été.",
+    [
+     "la vague",
+     "de chaleur",
+     "a augmenté",
+     "en",
+     "l’été"
+    ]
+   ],
+   [
+    "Une forte vague a soulevé le bateau.",
+    [
+     "une vague",
+     "forte",
+     "a soulevé",
+     "le bateau"
+    ]
+   ]
+  ],
+  "1709": [
+   [
+    "Une glace blanche couvrait les montagnes.",
+    [
+     "la glace",
+     "blanche",
+     "a couvert",
+     "les montagnes"
+    ]
+   ],
+   [
+    "La glace polaire fond rapidement.",
+    [
+     "la glace",
+     "du pôle",
+     "fond",
+     "rapidement"
+    ]
+   ],
+   [
+    "De la glace dure est tombée sur la route.",
+    [
+     "la glace",
+     "dure",
+     "est tombée",
+     "sur",
+     "la route"
+    ]
+   ]
+  ],
+  "1710": [
+   [
+    "La circulation est dense dans la ville.",
+    [
+     "le mouvement",
+     "des voitures",
+     "est intense",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Un geste rapide a sauvé l’enfant.",
+    [
+     "un mouvement",
+     "rapide",
+     "a sauvé",
+     "l’enfant"
+    ]
+   ],
+   [
+    "Le mouvement du corps augmente pendant le sport.",
+    [
+     "le mouvement",
+     "du corps",
+     "augmente",
+     "pendant",
+     "le sport"
+    ]
+   ]
+  ],
+  "1711": [
+   [
+    "L’homme a acheté des vêtements neufs au marché.",
+    [
+     "les vêtements",
+     "neufs",
+     "il les a achetés",
+     "l’homme",
+     "au",
+     "marché"
+    ]
+   ],
+   [
+    "Les vêtements des enfants sont propres aujourd’hui.",
+    [
+     "les vêtements",
+     "des enfants",
+     "propres",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Les vêtements d’été sont légers et confortables.",
+    [
+     "les vêtements",
+     "de l’été",
+     "légers",
+     "et confortables"
+    ]
+   ]
+  ],
+  "1712": [
+   [
+    "Le professeur porte des lunettes de vue.",
+    [
+     "des lunettes",
+     "médicales",
+     "il les porte",
+     "le professeur"
+    ]
+   ],
+   [
+    "Les lunettes de soleil ont protégé les yeux.",
+    [
+     "les lunettes",
+     "du soleil",
+     "ont protégé",
+     "les yeux"
+    ]
+   ],
+   [
+    "Le médecin a posé de nouvelles lunettes sur la table.",
+    [
+     "des lunettes",
+     "nouvelles",
+     "il les a posées",
+     "le médecin",
+     "sur",
+     "la table"
+    ]
+   ]
+  ],
+  "1713": [
+   [
+    "Le garçon se lave les mains avec du savon propre.",
+    [
+     "le savon",
+     "propre",
+     "lave",
+     "avec lui",
+     "le garçon",
+     "ses mains"
+    ]
+   ],
+   [
+    "Le savon de bain a un parfum agréable.",
+    [
+     "le savon",
+     "du bain",
+     "son parfum",
+     "est agréable"
+    ]
+   ],
+   [
+    "Un savon liquide a été placé près du lavabo.",
+    [
+     "le savon",
+     "liquide",
+     "a été posé",
+     "près de",
+     "le lavabo"
+    ]
+   ]
+  ],
+  "1714": [
+   [
+    "Le discours du président était court.",
+    [
+     "le discours",
+     "du président",
+     "a été",
+     "court"
+    ]
+   ],
+   [
+    "Le directeur a prononcé une allocution claire devant les ouvriers.",
+    [
+     "une allocution",
+     "claire",
+     "il l’a prononcée",
+     "le directeur",
+     "devant",
+     "les ouvriers"
+    ]
+   ],
+   [
+    "L’allocution du professeur contenait un conseil pour les élèves.",
+    [
+     "l’allocution",
+     "du professeur",
+     "a contenu",
+     "un conseil",
+     "pour les élèves"
+    ]
+   ]
+  ],
+  "1715": [
+   [
+    "Un télégramme urgent est arrivé au bureau.",
+    [
+     "un télégramme",
+     "urgent",
+     "est arrivé",
+     "à",
+     "le bureau"
+    ]
+   ],
+   [
+    "Le télégramme de félicitations a réjoui la famille.",
+    [
+     "le télégramme",
+     "de félicitations",
+     "a réjoui",
+     "la famille"
+    ]
+   ],
+   [
+    "Le voyageur a envoyé un court télégramme à sa famille.",
+    [
+     "un télégramme",
+     "court",
+     "il l’a envoyé",
+     "le voyageur",
+     "à",
+     "sa famille"
+    ]
+   ]
+  ],
+  "1716": [
+   [
+    "Un ancien texte a été publié dans la revue.",
+    [
+     "un texte",
+     "ancien",
+     "a été publié",
+     "dans",
+     "la revue"
+    ]
+   ],
+   [
+    "Le texte du livre est difficile pour le débutant.",
+    [
+     "le texte",
+     "du livre",
+     "est difficile",
+     "pour",
+     "le débutant"
+    ]
+   ],
+   [
+    "Un texte compréhensible après la deuxième lecture.",
+    [
+     "un texte",
+     "compréhensible",
+     "après",
+     "la lecture",
+     "deuxième"
+    ]
+   ]
+  ],
+  "1717": [
+   [
+    "Le respect du voisin est un devoir pour tous.",
+    [
+     "le respect",
+     "du voisin",
+     "est un devoir",
+     "pour",
+     "tous"
+    ]
+   ],
+   [
+    "Le respect du professeur est grand chez les élèves.",
+    [
+     "le respect",
+     "du professeur",
+     "chez",
+     "les élèves",
+     "est grand"
+    ]
+   ],
+   [
+    "Le respect des femmes est connu dans le village.",
+    [
+     "le respect",
+     "des femmes",
+     "dans",
+     "le village",
+     "est connu"
+    ]
+   ]
+  ],
+  "1718": [
+   [
+    "Ils ont construit un beau quartier au nord de la ville.",
+    [
+     "un quartier",
+     "beau",
+     "ils l’ont construit",
+     "dans",
+     "le nord",
+     "de la ville"
+    ]
+   ],
+   [
+    "Le quartier des ouvriers se trouve près de l’usine.",
+    [
+     "le quartier",
+     "des ouvriers",
+     "se trouve",
+     "près de",
+     "l’usine"
+    ]
+   ],
+   [
+    "Les habitants aimaient un quartier tranquille.",
+    [
+     "un quartier",
+     "tranquille",
+     "ils l’ont aimé",
+     "les habitants"
+    ]
+   ]
+  ],
+  "1719": [
+   [
+    "Le syndicat des ouvriers a défendu les droits.",
+    [
+     "le syndicat",
+     "des ouvriers",
+     "a défendu",
+     "les",
+     "droits"
+    ]
+   ],
+   [
+    "Une union forte a mené les négociations.",
+    [
+     "une union",
+     "forte",
+     "a mené",
+     "les négociations"
+    ]
+   ],
+   [
+    "L’union des pays a renforcé l’économie.",
+    [
+     "l’union",
+     "des pays",
+     "a renforcé",
+     "l’économie"
+    ]
+   ]
+  ],
+  "1720": [
+   [
+    "L’équipe de football a gagné le match.",
+    [
+     "l’équipe",
+     "de football",
+     "a gagné",
+     "le",
+     "match"
+    ]
+   ],
+   [
+    "Une équipe soudée travaille avec application.",
+    [
+     "une équipe",
+     "soudée",
+     "travaille",
+     "avec application"
+    ]
+   ],
+   [
+    "L’équipe de secours est arrivée rapidement.",
+    [
+     "l’équipe",
+     "de secours",
+     "est arrivée",
+     "rapidement"
+    ]
+   ]
+  ],
+  "1721": [
+   [
+    "Un nouveau membre a rejoint le club.",
+    [
+     "un membre",
+     "nouveau",
+     "a rejoint",
+     "le",
+     "club"
+    ]
+   ],
+   [
+    "Le membre du comité a assisté à la réunion.",
+    [
+     "le membre",
+     "du comité",
+     "a assisté",
+     "à la réunion"
+    ]
+   ],
+   [
+    "Un membre actif a aidé à l’organisation.",
+    [
+     "un membre",
+     "actif",
+     "a aidé",
+     "dans",
+     "l’organisation"
+    ]
+   ]
+  ],
+  "1722": [
+   [
+    "Le suppléant du directeur a dirigé la réunion.",
+    [
+     "le suppléant",
+     "du directeur",
+     "a dirigé",
+     "la réunion"
+    ]
+   ],
+   [
+    "Un représentant fort a représenté le village.",
+    [
+     "un représentant",
+     "fort",
+     "a représenté",
+     "le village"
+    ]
+   ],
+   [
+    "Le député du peuple a pris la parole au parlement.",
+    [
+     "le député",
+     "du peuple",
+     "a parlé",
+     "dans",
+     "le parlement"
+    ]
+   ]
+  ],
+  "1723": [
+   [
+    "Le niveau de vie de l’ouvrier s’est amélioré après le travail.",
+    [
+     "le niveau de vie",
+     "de l’ouvrier",
+     "s’est amélioré",
+     "après",
+     "le travail"
+    ]
+   ],
+   [
+    "L’homme souhaite une vie paisible.",
+    [
+     "une vie",
+     "paisible",
+     "il la souhaite",
+     "l’être humain"
+    ]
+   ],
+   [
+    "Les moyens de subsistance de la famille dépendent du revenu.",
+    [
+     "la subsistance",
+     "de la famille",
+     "dépend",
+     "du",
+     "revenu"
+    ]
+   ]
+  ],
+  "1724": [
+   [
+    "La qualité du produit est élevée à l’usine.",
+    [
+     "la qualité",
+     "du produit",
+     "est élevée",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "La qualité de l’air baisse en hiver.",
+    [
+     "la qualité",
+     "de l’air",
+     "baisse",
+     "en",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Une qualité excellente distinguait les marchandises.",
+    [
+     "une qualité",
+     "excellente",
+     "a distingué",
+     "les marchandises"
+    ]
+   ]
+  ],
+  "1725": [
+   [
+    "L’élève a apporté un petit carnet à l’école.",
+    [
+     "un carnet",
+     "petit",
+     "il l’a apporté",
+     "l’élève",
+     "à",
+     "l’école"
+    ]
+   ],
+   [
+    "Les notes ont rempli le carnet de l’employé.",
+    [
+     "le carnet",
+     "de l’employé",
+     "l’ont rempli",
+     "les notes"
+    ]
+   ],
+   [
+    "L’écrivain s’est acheté un nouveau carnet.",
+    [
+     "un carnet",
+     "nouveau",
+     "il l’a acheté",
+     "l’écrivain"
+    ]
+   ]
+  ]
+ }
+}
