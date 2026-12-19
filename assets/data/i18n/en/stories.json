@@ -1,0 +1,2002 @@
+[
+{
+"word_id": 1,
+"translation": "The man wrote a letter."
+},
+{
+"word_id": 2,
+"translation": "The man read the book."
+},
+{
+"word_id": 3,
+"translation": "The man said: Hello."
+},
+{
+"word_id": 4,
+"translation": "The man went home."
+},
+{
+"word_id": 5,
+"translation": "His friend came joyfully."
+},
+{
+"word_id": 6,
+"translation": "The man learned the news."
+},
+{
+"word_id": 7,
+"translation": "The man did a job."
+},
+{
+"word_id": 8,
+"translation": "The man saw a beautiful book."
+},
+{
+"word_id": 9,
+"translation": "The man heard a sound."
+},
+{
+"word_id": 10,
+"translation": "The man ate the food."
+},
+{
+"word_id": 11,
+"translation": "The man drank some of the fresh water."
+},
+{
+"word_id": 12,
+"translation": "Allah created the heavens and the earth."
+},
+{
+"word_id": 13,
+"translation": "The man worshipped Allah alone."
+},
+{
+"word_id": 14,
+"translation": "The man believed in Allah and His Messenger."
+},
+{
+"word_id": 15,
+"translation": "After receiving guidance, the man denied Allah’s favour."
+},
+{
+"word_id": 16,
+"translation": "Allah had mercy on His believing servants."
+},
+{
+"word_id": 17,
+"translation": "Allah forgave the man his sin."
+},
+{
+"word_id": 18,
+"translation": "Allah guided the man to the straight path."
+},
+{
+"word_id": 19,
+"translation": "The man strayed from the straight path."
+},
+{
+"word_id": 20,
+"translation": "Mercy descended from the sky."
+},
+{
+"word_id": 21,
+"translation": "The man climbed onto the roof."
+},
+{
+"word_id": 22,
+"translation": "The man entered the market."
+},
+{
+"word_id": 23,
+"translation": "The man left the room."
+},
+{
+"word_id": 24,
+"translation": "The man sat down with his friend."
+},
+{
+"word_id": 25,
+"translation": "The man got up at the time of prayer."
+},
+{
+"word_id": 26,
+"translation": "The man walked to the market."
+},
+{
+"word_id": 27,
+"translation": "The man found his friend at the market."
+},
+{
+"word_id": 28,
+"translation": "The man asked for help."
+},
+{
+"word_id": 29,
+"translation": "The man asked his friend a question."
+},
+{
+"word_id": 30,
+"translation": "His friend answered joyfully."
+},
+{
+"word_id": 31,
+"translation": "The man understood the wisdom of the day."
+},
+{
+"word_id": 32,
+"translation": "The man expected good."
+},
+{
+"word_id": 33,
+"translation": "The man thought that he was mistaken."
+},
+{
+"word_id": 34,
+"translation": "The man wanted to thank his Lord."
+},
+{
+"word_id": 35,
+"translation": "The man was able to carry out the work."
+},
+{
+"word_id": 36,
+"translation": "The man loved his mother very much."
+},
+{
+"word_id": 37,
+"translation": "The man hated lying."
+},
+{
+"word_id": 38,
+"translation": "The man feared poverty."
+},
+{
+"word_id": 39,
+"translation": "The man felt safe in his house."
+},
+{
+"word_id": 40,
+"translation": "The man was patient in hardship."
+},
+{
+"word_id": 41,
+"translation": "The man thanked his Lord for everything good."
+},
+{
+"word_id": 42,
+"translation": "The man worked diligently in his field."
+},
+{
+"word_id": 43,
+"translation": "The man built a house for his family."
+},
+{
+"word_id": 44,
+"translation": "The wrongdoer perished because of his injustice."
+},
+{
+"word_id": 45,
+"translation": "The man lived for many years in peace."
+},
+{
+"word_id": 46,
+"translation": "The man died after a blessed life."
+},
+{
+"word_id": 47,
+"translation": "The woman gave birth to a beautiful boy."
+},
+{
+"word_id": 48,
+"translation": "The man helped his friend in hardship."
+},
+{
+"word_id": 49,
+"translation": "The man judged between the people with truth."
+},
+{
+"word_id": 50,
+"translation": "The man was just in his judgment among the people."
+},
+{
+"word_id": 51,
+"translation": "The man mentioned his friend’s name."
+},
+{
+"word_id": 52,
+"translation": "The man looked at the market."
+},
+{
+"word_id": 53,
+"translation": "The man opened the door."
+},
+{
+"word_id": 54,
+"translation": "The man closed the door."
+},
+{
+"word_id": 55,
+"translation": "The boy broke the glass."
+},
+{
+"word_id": 56,
+"translation": "The man carried the bag."
+},
+{
+"word_id": 57,
+"translation": "The man threw away the broken glass."
+},
+{
+"word_id": 58,
+"translation": "The man took the key."
+},
+{
+"word_id": 59,
+"translation": "The man gave food to the poor man."
+},
+{
+"word_id": 60,
+"translation": "The man sold his goods."
+},
+{
+"word_id": 61,
+"translation": "The man bought bread at the market."
+},
+{
+"word_id": 62,
+"translation": "A thief struck the man."
+},
+{
+"word_id": 63,
+"translation": "The hunter killed the wolf."
+},
+{
+"word_id": 64,
+"translation": "The man kept his goods safe."
+},
+{
+"word_id": 65,
+"translation": "The man forgot his money."
+},
+{
+"word_id": 66,
+"translation": "The man hid his fear."
+},
+{
+"word_id": 67,
+"translation": "The man put on his robe."
+},
+{
+"word_id": 68,
+"translation": "In the evening the man slept."
+},
+{
+"word_id": 69,
+"translation": "The man woke up early."
+},
+{
+"word_id": 70,
+"translation": "The man laughed loudly."
+},
+{
+"word_id": 71,
+"translation": "The boy cried because he had lost."
+},
+{
+"word_id": 72,
+"translation": "The boy played with his friends."
+},
+{
+"word_id": 73,
+"translation": "The man taught the pupils."
+},
+{
+"word_id": 74,
+"translation": "The man returned to his house."
+},
+{
+"word_id": 75,
+"translation": "The man left his house in the morning."
+},
+{
+"word_id": 76,
+"translation": "The man began his new job."
+},
+{
+"word_id": 77,
+"translation": "The day ended joyfully."
+},
+{
+"word_id": 78,
+"translation": "His friend won the prize."
+},
+{
+"word_id": 79,
+"translation": "The man lost the competition."
+},
+{
+"word_id": 80,
+"translation": "The man met his friend at the market."
+},
+{
+"word_id": 81,
+"translation": "The farmer knew his land well."
+},
+{
+"word_id": 82,
+"translation": "The farmer needed water."
+},
+{
+"word_id": 83,
+"translation": "The farmer owned a wide field."
+},
+{
+"word_id": 84,
+"translation": "The farmer became angry about the drought."
+},
+{
+"word_id": 85,
+"translation": "The farmer was content when the rain came."
+},
+{
+"word_id": 86,
+"translation": "The farmer strove hard in his work."
+},
+{
+"word_id": 87,
+"translation": "The farmer made bread from the wheat."
+},
+{
+"word_id": 88,
+"translation": "The farmer planted the seeds."
+},
+{
+"word_id": 89,
+"translation": "The farmer harvested the wheat."
+},
+{
+"word_id": 90,
+"translation": "The farmer cooked food for his family."
+},
+{
+"word_id": 91,
+"translation": "The man washed his car."
+},
+{
+"word_id": 92,
+"translation": "The man stayed in the city for a year."
+},
+{
+"word_id": 93,
+"translation": "The man travelled to Egypt."
+},
+{
+"word_id": 94,
+"translation": "The man hoped for Allah’s mercy."
+},
+{
+"word_id": 95,
+"translation": "The bird flew up to the sky."
+},
+{
+"word_id": 96,
+"translation": "The boy swam in the river."
+},
+{
+"word_id": 97,
+"translation": "The water flowed in the river."
+},
+{
+"word_id": 98,
+"translation": "The man burned the papers."
+},
+{
+"word_id": 99,
+"translation": "The man cut the rope."
+},
+{
+"word_id": 100,
+"translation": "The man’s condition improved after the trip."
+},
+{
+"word_id": 101,
+"translation": "A man entered the house."
+},
+{
+"word_id": 102,
+"translation": "A woman entered the school."
+},
+{
+"word_id": 103,
+"translation": "The man bought a small house."
+},
+{
+"word_id": 104,
+"translation": "The boy drank cold water."
+},
+{
+"word_id": 105,
+"translation": "A new day came."
+},
+{
+"word_id": 106,
+"translation": "The man’s heart is good."
+},
+{
+"word_id": 107,
+"translation": "The boy’s eye is blue."
+},
+{
+"word_id": 108,
+"translation": "The boy swam in the sea."
+},
+{
+"word_id": 109,
+"translation": "The snow fell on the mountain."
+},
+{
+"word_id": 110,
+"translation": "The sun rose in the morning."
+},
+{
+"word_id": 111,
+"translation": "The moon rose at night."
+},
+{
+"word_id": 112,
+"translation": "Night came after the day."
+},
+{
+"word_id": 113,
+"translation": "The man worked all day long."
+},
+{
+"word_id": 114,
+"translation": "We travelled to a big city."
+},
+{
+"word_id": 115,
+"translation": "The man walked along the road."
+},
+{
+"word_id": 116,
+"translation": "The woman closed the door hard."
+},
+{
+"word_id": 117,
+"translation": "The Lord is merciful to His servants."
+},
+{
+"word_id": 118,
+"translation": "The man wrote a word on the sheet."
+},
+{
+"word_id": 119,
+"translation": "We told truth from falsehood."
+},
+{
+"word_id": 120,
+"translation": "The fire broke out in the forest."
+},
+{
+"word_id": 121,
+"translation": "The man owned a lot of money."
+},
+{
+"word_id": 122,
+"translation": "We have no time."
+},
+{
+"word_id": 123,
+"translation": "The student carried a heavy book."
+},
+{
+"word_id": 124,
+"translation": "The king was just."
+},
+{
+"word_id": 125,
+"translation": "The scholar spread knowledge."
+},
+{
+"word_id": 126,
+"translation": "The father stopped his son from playing."
+},
+{
+"word_id": 127,
+"translation": "The king ordered the soldiers to travel."
+},
+{
+"word_id": 128,
+"translation": "The man promised his friend help."
+},
+{
+"word_id": 129,
+"translation": "The man prayed to Allah for healing."
+},
+{
+"word_id": 130,
+"translation": "The man bore witness to the truth."
+},
+{
+"word_id": 131,
+"translation": "The boy lied to his father."
+},
+{
+"word_id": 132,
+"translation": "The man was truthful in his promise."
+},
+{
+"word_id": 133,
+"translation": "The soldier guarded the door."
+},
+{
+"word_id": 134,
+"translation": "The man collected the books."
+},
+{
+"word_id": 135,
+"translation": "The man distinguished between right and wrong."
+},
+{
+"word_id": 136,
+"translation": "Lightning flashed in the sky."
+},
+{
+"word_id": 137,
+"translation": "Allah created the earth."
+},
+{
+"word_id": 138,
+"translation": "The man knew himself."
+},
+{
+"word_id": 139,
+"translation": "The man carried the book in his hand."
+},
+{
+"word_id": 140,
+"translation": "The man washed his face."
+},
+{
+"word_id": 141,
+"translation": "The man raised his head."
+},
+{
+"word_id": 142,
+"translation": "The believer entered Paradise."
+},
+{
+"word_id": 143,
+"translation": "This religion is easy."
+},
+{
+"word_id": 144,
+"translation": "The man travelled for a whole month."
+},
+{
+"word_id": 145,
+"translation": "A year has passed since our trip."
+},
+{
+"word_id": 146,
+"translation": "We drank some of the cold water."
+},
+{
+"word_id": 147,
+"translation": "The man sat in the house."
+},
+{
+"word_id": 148,
+"translation": "We put the book on the table."
+},
+{
+"word_id": 149,
+"translation": "The woman looked at the moon."
+},
+{
+"word_id": 150,
+"translation": "The man spoke about his journey."
+},
+{
+"word_id": 151,
+"translation": "The boy played with his friends."
+},
+{
+"word_id": 152,
+"translation": "The man returned after the trip."
+},
+{
+"word_id": 153,
+"translation": "The man woke up before dawn."
+},
+{
+"word_id": 154,
+"translation": "We sat by the river."
+},
+{
+"word_id": 155,
+"translation": "The man sat between his two sons."
+},
+{
+"word_id": 156,
+"translation": "We waited until morning."
+},
+{
+"word_id": 157,
+"translation": "When night came, we slept."
+},
+{
+"word_id": 158,
+"translation": "The sun rose behind the mountain."
+},
+{
+"word_id": 159,
+"translation": "The sun set behind the sea."
+},
+{
+"word_id": 160,
+"translation": "The man arrived in the city."
+},
+{
+"word_id": 161,
+"translation": "The man put the key on the table."
+},
+{
+"word_id": 162,
+"translation": "The man lifted the stone."
+},
+{
+"word_id": 163,
+"translation": "The man lowered his voice."
+},
+{
+"word_id": 164,
+"translation": "The man cleaned the house."
+},
+{
+"word_id": 165,
+"translation": "The man thought about the problem."
+},
+{
+"word_id": 166,
+"translation": "The man pointed at the door."
+},
+{
+"word_id": 167,
+"translation": "The man visited his friend."
+},
+{
+"word_id": 168,
+"translation": "The man defended his family."
+},
+{
+"word_id": 169,
+"translation": "The men gathered in the square."
+},
+{
+"word_id": 170,
+"translation": "This man has an only son."
+},
+{
+"word_id": 171,
+"translation": "The child cried in the night."
+},
+{
+"word_id": 172,
+"translation": "The man visited his old friend."
+},
+{
+"word_id": 173,
+"translation": "The student studied in the library."
+},
+{
+"word_id": 174,
+"translation": "The mother cooked the meal."
+},
+{
+"word_id": 175,
+"translation": "The father worked at the market."
+},
+{
+"word_id": 176,
+"translation": "The man helped his brother."
+},
+{
+"word_id": 177,
+"translation": "The tree grew quickly."
+},
+{
+"word_id": 178,
+"translation": "The children played in the garden."
+},
+{
+"word_id": 179,
+"translation": "The government built a new school."
+},
+{
+"word_id": 180,
+"translation": "The woman sold the vegetables at the market."
+},
+{
+"word_id": 181,
+"translation": "The sheep drank from the river."
+},
+{
+"word_id": 182,
+"translation": "This is a big house."
+},
+{
+"word_id": 183,
+"translation": "This is a small house."
+},
+{
+"word_id": 184,
+"translation": "This is a beautiful sight."
+},
+{
+"word_id": 185,
+"translation": "This is a tall man."
+},
+{
+"word_id": 186,
+"translation": "The man bought a new house."
+},
+{
+"word_id": 187,
+"translation": "This is an old house."
+},
+{
+"word_id": 188,
+"translation": "He has a lot of money."
+},
+{
+"word_id": 189,
+"translation": "This is good food."
+},
+{
+"word_id": 190,
+"translation": "The weather is hot today."
+},
+{
+"word_id": 191,
+"translation": "The weather is cold in winter."
+},
+{
+"word_id": 192,
+"translation": "Are you well?"
+},
+{
+"word_id": 193,
+"translation": "How are you?"
+},
+{
+"word_id": 194,
+"translation": "Where is your house?"
+},
+{
+"word_id": 195,
+"translation": "When are you coming back?"
+},
+{
+"word_id": 196,
+"translation": "Why did you cry?"
+},
+{
+"word_id": 197,
+"translation": "Who is this man?"
+},
+{
+"word_id": 198,
+"translation": "What did you do today?"
+},
+{
+"word_id": 199,
+"translation": "Every man has an opinion."
+},
+{
+"word_id": 200,
+"translation": "I don’t know the answer."
+},
+{
+"word_id": 201,
+"translation": "The man was a doctor."
+},
+{
+"word_id": 202,
+"translation": "Allah made the night a place of rest."
+},
+{
+"word_id": 203,
+"translation": "The moon appeared in the night."
+},
+{
+"word_id": 204,
+"translation": "The man stood at the door."
+},
+{
+"word_id": 205,
+"translation": "The boy outdid his friends."
+},
+{
+"word_id": 206,
+"translation": "The man escaped the danger."
+},
+{
+"word_id": 207,
+"translation": "The man fled from the war."
+},
+{
+"word_id": 208,
+"translation": "The man lived in the city."
+},
+{
+"word_id": 209,
+"translation": "The man passed by the house."
+},
+{
+"word_id": 210,
+"translation": "This life is short."
+},
+{
+"word_id": 211,
+"translation": "We saw a light in the darkness."
+},
+{
+"word_id": 212,
+"translation": "The man did good."
+},
+{
+"word_id": 213,
+"translation": "The man has a strong mind."
+},
+{
+"word_id": 214,
+"translation": "A human being has a soul and a body."
+},
+{
+"word_id": 215,
+"translation": "This language is Arabic."
+},
+{
+"word_id": 216,
+"translation": "Blood flowed from the wound."
+},
+{
+"word_id": 217,
+"translation": "The boy threw a stone."
+},
+{
+"word_id": 218,
+"translation": "The wind blew strongly."
+},
+{
+"word_id": 219,
+"translation": "The rain fell on the city."
+},
+{
+"word_id": 220,
+"translation": "We saw a star in the sky."
+},
+{
+"word_id": 221,
+"translation": "The man ate a delicious meal."
+},
+{
+"word_id": 222,
+"translation": "This is a great man."
+},
+{
+"word_id": 223,
+"translation": "This man is strong."
+},
+{
+"word_id": 224,
+"translation": "This boy is weak."
+},
+{
+"word_id": 225,
+"translation": "This man is rich."
+},
+{
+"word_id": 226,
+"translation": "This man is poor."
+},
+{
+"word_id": 227,
+"translation": "This lesson is easy."
+},
+{
+"word_id": 228,
+"translation": "This house is far away."
+},
+{
+"word_id": 229,
+"translation": "Our house is near the school."
+},
+{
+"word_id": 230,
+"translation": "The man said: Yes."
+},
+{
+"word_id": 231,
+"translation": "It was the man’s duty to work."
+},
+{
+"word_id": 232,
+"translation": "A great thing happened."
+},
+{
+"word_id": 233,
+"translation": "The man stayed in the house."
+},
+{
+"word_id": 234,
+"translation": "The boy followed his father."
+},
+{
+"word_id": 235,
+"translation": "The king sent a messenger."
+},
+{
+"word_id": 236,
+"translation": "The man called his friend."
+},
+{
+"word_id": 237,
+"translation": "The water in the river rose."
+},
+{
+"word_id": 238,
+"translation": "The doctor diagnosed the illness."
+},
+{
+"word_id": 239,
+"translation": "This man is an enemy to us."
+},
+{
+"word_id": 240,
+"translation": "We heard a voice from afar."
+},
+{
+"word_id": 241,
+"translation": "The messenger was truthful."
+},
+{
+"word_id": 242,
+"translation": "The war began in that year."
+},
+{
+"word_id": 243,
+"translation": "The king wanted peace, not war."
+},
+{
+"word_id": 244,
+"translation": "We ate meat and bread."
+},
+{
+"word_id": 245,
+"translation": "The child ate the bread."
+},
+{
+"word_id": 246,
+"translation": "This honey is sweet."
+},
+{
+"word_id": 247,
+"translation": "The woman bought gold."
+},
+{
+"word_id": 248,
+"translation": "We saw a beautiful bird."
+},
+{
+"word_id": 249,
+"translation": "This answer is correct."
+},
+{
+"word_id": 250,
+"translation": "The boy is happy with his gift."
+},
+{
+"word_id": 251,
+"translation": "The man was sad about his friend."
+},
+{
+"word_id": 252,
+"translation": "This man is ignorant of the truth."
+},
+{
+"word_id": 253,
+"translation": "The sensible man is patient."
+},
+{
+"word_id": 254,
+"translation": "This food is lawful."
+},
+{
+"word_id": 255,
+"translation": "Consuming interest is forbidden."
+},
+{
+"word_id": 256,
+"translation": "The believing man bears the trial patiently."
+},
+{
+"word_id": 257,
+"translation": "Do you want water or honey?"
+},
+{
+"word_id": 258,
+"translation": "He entered the house, then sat down."
+},
+{
+"word_id": 259,
+"translation": "He went to the market but found nothing."
+},
+{
+"word_id": 260,
+"translation": "I have already understood the lesson."
+},
+{
+"word_id": 261,
+"translation": "Allah gave him a son."
+},
+{
+"word_id": 262,
+"translation": "The man headed for the city."
+},
+{
+"word_id": 263,
+"translation": "The teacher explained the lesson."
+},
+{
+"word_id": 264,
+"translation": "The man stole money."
+},
+{
+"word_id": 265,
+"translation": "The man betrayed his friend."
+},
+{
+"word_id": 266,
+"translation": "The man emigrated to another city."
+},
+{
+"word_id": 267,
+"translation": "The boy rejoiced over his gift."
+},
+{
+"word_id": 268,
+"translation": "The man rested after work."
+},
+{
+"word_id": 269,
+"translation": "The soldier carried a sword."
+},
+{
+"word_id": 270,
+"translation": "The king’s army was mighty."
+},
+{
+"word_id": 271,
+"translation": "Justice is the foundation of rule."
+},
+{
+"word_id": 272,
+"translation": "Injustice is forbidden."
+},
+{
+"word_id": 273,
+"translation": "He spoke truthfully."
+},
+{
+"word_id": 274,
+"translation": "Lying is forbidden."
+},
+{
+"word_id": 275,
+"translation": "The mercy of Allah is vast."
+},
+{
+"word_id": 276,
+"translation": "Patience is the key to relief."
+},
+{
+"word_id": 277,
+"translation": "Thanks are due to Allah."
+},
+{
+"word_id": 278,
+"translation": "Faith is in the heart."
+},
+{
+"word_id": 279,
+"translation": "No fear shall be upon them."
+},
+{
+"word_id": 280,
+"translation": "Love is in the heart."
+},
+{
+"word_id": 281,
+"translation": "The old man sat in front of the house."
+},
+{
+"word_id": 282,
+"translation": "He will have a great reward."
+},
+{
+"word_id": 283,
+"translation": "The water is pure."
+},
+{
+"word_id": 284,
+"translation": "This man is noble."
+},
+{
+"word_id": 285,
+"translation": "The soldier is brave."
+},
+{
+"word_id": 286,
+"translation": "This man is not a coward."
+},
+{
+"word_id": 287,
+"translation": "This man is generous."
+},
+{
+"word_id": 288,
+"translation": "This man is stingy."
+},
+{
+"word_id": 289,
+"translation": "He lived in humiliation after the defeat."
+},
+{
+"word_id": 290,
+"translation": "This house is clean."
+},
+{
+"word_id": 291,
+"translation": "The man lost his money."
+},
+{
+"word_id": 292,
+"translation": "The student obtained the book."
+},
+{
+"word_id": 293,
+"translation": "The man searched for work."
+},
+{
+"word_id": 294,
+"translation": "The man changed his mind."
+},
+{
+"word_id": 295,
+"translation": "The man returned to his house."
+},
+{
+"word_id": 296,
+"translation": "The man returned the book to its owner."
+},
+{
+"word_id": 297,
+"translation": "The sheikh taught the students."
+},
+{
+"word_id": 298,
+"translation": "The teacher noticed the student’s mistake."
+},
+{
+"word_id": 299,
+"translation": "The man took the house key."
+},
+{
+"word_id": 300,
+"translation": "The boy entered the room."
+},
+{
+"word_id": 301,
+"translation": "The boy opened the window."
+},
+{
+"word_id": 302,
+"translation": "The man built a wall."
+},
+{
+"word_id": 303,
+"translation": "The woman sat down on the chair."
+},
+{
+"word_id": 304,
+"translation": "The child slept on the bed."
+},
+{
+"word_id": 305,
+"translation": "The man switched on the lamp."
+},
+{
+"word_id": 306,
+"translation": "The man tied the rope tight."
+},
+{
+"word_id": 307,
+"translation": "The woman sewed with the needle."
+},
+{
+"word_id": 308,
+"translation": "The woman looked in the mirror."
+},
+{
+"word_id": 309,
+"translation": "He looked at the clock."
+},
+{
+"word_id": 310,
+"translation": "The man found a good opportunity."
+},
+{
+"word_id": 311,
+"translation": "We solved the problem."
+},
+{
+"word_id": 312,
+"translation": "We found a solution to the problem."
+},
+{
+"word_id": 313,
+"translation": "This question is difficult."
+},
+{
+"word_id": 314,
+"translation": "This matter is possible."
+},
+{
+"word_id": 315,
+"translation": "This matter is important."
+},
+{
+"word_id": 316,
+"translation": "This road is dangerous."
+},
+{
+"word_id": 317,
+"translation": "This country is safe."
+},
+{
+"word_id": 318,
+"translation": "People have different opinions."
+},
+{
+"word_id": 319,
+"translation": "This situation is similar to the first."
+},
+{
+"word_id": 320,
+"translation": "The answer is clear."
+},
+{
+"word_id": 321,
+"translation": "The man hurried along the road."
+},
+{
+"word_id": 322,
+"translation": "The man was slow at his work."
+},
+{
+"word_id": 323,
+"translation": "The evening drew near."
+},
+{
+"word_id": 324,
+"translation": "The king sent a messenger to the people."
+},
+{
+"word_id": 325,
+"translation": "The man reached the city."
+},
+{
+"word_id": 326,
+"translation": "The man sealed the letter."
+},
+{
+"word_id": 327,
+"translation": "The boy fell to the ground."
+},
+{
+"word_id": 328,
+"translation": "The man tied up the horse."
+},
+{
+"word_id": 329,
+"translation": "The clouds covered the sky."
+},
+{
+"word_id": 330,
+"translation": "We saw the lightning in the sky."
+},
+{
+"word_id": 331,
+"translation": "The thunder was loud."
+},
+{
+"word_id": 332,
+"translation": "The snow covered the mountain."
+},
+{
+"word_id": 333,
+"translation": "We travelled to a distant island."
+},
+{
+"word_id": 334,
+"translation": "The man dug a well."
+},
+{
+"word_id": 335,
+"translation": "The man crossed the bridge."
+},
+{
+"word_id": 336,
+"translation": "The bone in his leg broke."
+},
+{
+"word_id": 337,
+"translation": "Her hair is long."
+},
+{
+"word_id": 338,
+"translation": "The mother cut her child’s fingernails."
+},
+{
+"word_id": 339,
+"translation": "The hunter broke the bird’s wing."
+},
+{
+"word_id": 340,
+"translation": "The dust covered the road."
+},
+{
+"word_id": 341,
+"translation": "We walked on the sand."
+},
+{
+"word_id": 342,
+"translation": "The man entered the cave."
+},
+{
+"word_id": 343,
+"translation": "This road is wide."
+},
+{
+"word_id": 344,
+"translation": "The river was deep."
+},
+{
+"word_id": 345,
+"translation": "This stone is rough."
+},
+{
+"word_id": 346,
+"translation": "The house is dark at night."
+},
+{
+"word_id": 347,
+"translation": "This man is short."
+},
+{
+"word_id": 348,
+"translation": "This bread is dry."
+},
+{
+"word_id": 349,
+"translation": "This food is soft."
+},
+{
+"word_id": 350,
+"translation": "We have little water."
+},
+{
+"word_id": 351,
+"translation": "The man went on pilgrimage to Mecca."
+},
+{
+"word_id": 352,
+"translation": "The man fasted for a whole day."
+},
+{
+"word_id": 353,
+"translation": "The man prayed in the mosque."
+},
+{
+"word_id": 354,
+"translation": "The crops flourished after the rain."
+},
+{
+"word_id": 355,
+"translation": "The pilgrim circled the Kaaba."
+},
+{
+"word_id": 356,
+"translation": "The man prostrated himself before Allah."
+},
+{
+"word_id": 357,
+"translation": "The man protected his house."
+},
+{
+"word_id": 358,
+"translation": "The man took charge of the people’s affairs."
+},
+{
+"word_id": 359,
+"translation": "The Muslims built a mosque."
+},
+{
+"word_id": 360,
+"translation": "The soldier carried a spear."
+},
+{
+"word_id": 361,
+"translation": "The man gave the zakat on his wealth."
+},
+{
+"word_id": 362,
+"translation": "The man was a leader of his people."
+},
+{
+"word_id": 363,
+"translation": "The man was the successor of the king."
+},
+{
+"word_id": 364,
+"translation": "The soldier fought bravely."
+},
+{
+"word_id": 365,
+"translation": "The soldiers carried the weapons."
+},
+{
+"word_id": 366,
+"translation": "The king wore the crown."
+},
+{
+"word_id": 367,
+"translation": "The king sat on the throne."
+},
+{
+"word_id": 368,
+"translation": "The king built a palace."
+},
+{
+"word_id": 369,
+"translation": "The man worked in trade."
+},
+{
+"word_id": 370,
+"translation": "The woman bought a silver ring."
+},
+{
+"word_id": 371,
+"translation": "The man found a precious jewel."
+},
+{
+"word_id": 372,
+"translation": "The holiness of this place is well known."
+},
+{
+"word_id": 373,
+"translation": "The man was patient with his children."
+},
+{
+"word_id": 374,
+"translation": "Allah is merciful to His servants."
+},
+{
+"word_id": 375,
+"translation": "Allah is Oft-Forgiving and Merciful."
+},
+{
+"word_id": 376,
+"translation": "The man was patient with the pain."
+},
+{
+"word_id": 377,
+"translation": "The man was grateful to his Lord."
+},
+{
+"word_id": 378,
+"translation": "This man is trustworthy."
+},
+{
+"word_id": 379,
+"translation": "The man was wise."
+},
+{
+"word_id": 380,
+"translation": "Allah is All-Knowing of all things."
+},
+{
+"word_id": 381,
+"translation": "The woman strung the pearls."
+},
+{
+"word_id": 382,
+"translation": "His hair grew long."
+},
+{
+"word_id": 383,
+"translation": "The stone was too heavy for him."
+},
+{
+"word_id": 384,
+"translation": "The weight of the box became light."
+},
+{
+"word_id": 385,
+"translation": "The food became sweet from the honey."
+},
+{
+"word_id": 386,
+"translation": "The man helped his friend."
+},
+{
+"word_id": 387,
+"translation": "The boy learned to read."
+},
+{
+"word_id": 388,
+"translation": "The man remembered his old friend."
+},
+{
+"word_id": 389,
+"translation": "The man heard with his ear."
+},
+{
+"word_id": 390,
+"translation": "His neck is long."
+},
+{
+"word_id": 391,
+"translation": "The man carried the bag on his back."
+},
+{
+"word_id": 392,
+"translation": "A pain in his stomach."
+},
+{
+"word_id": 393,
+"translation": "The man hurt his finger."
+},
+{
+"word_id": 394,
+"translation": "The child opened his mouth."
+},
+{
+"word_id": 395,
+"translation": "His nose is long."
+},
+{
+"word_id": 396,
+"translation": "The mother kissed her child’s cheek."
+},
+{
+"word_id": 397,
+"translation": "His leg broke."
+},
+{
+"word_id": 398,
+"translation": "He put his hand on his shoulder."
+},
+{
+"word_id": 399,
+"translation": "This is my husband."
+},
+{
+"word_id": 400,
+"translation": "The bride was beautiful."
+},
+{
+"word_id": 401,
+"translation": "His skin is rough."
+},
+{
+"word_id": 402,
+"translation": "His lip is dry."
+},
+{
+"word_id": 403,
+"translation": "The boy was hungry."
+},
+{
+"word_id": 404,
+"translation": "The man was thirsty."
+},
+{
+"word_id": 405,
+"translation": "The man was sick."
+},
+{
+"word_id": 406,
+"translation": "The soldier returned unharmed."
+},
+{
+"word_id": 407,
+"translation": "The man was tired."
+},
+{
+"word_id": 408,
+"translation": "This garment is dirty."
+},
+{
+"word_id": 409,
+"translation": "This food is sour."
+},
+{
+"word_id": 410,
+"translation": "The boy was active."
+},
+{
+"word_id": 411,
+"translation": "The man made a profit in trade."
+},
+{
+"word_id": 412,
+"translation": "The man left the city."
+},
+{
+"word_id": 413,
+"translation": "The father warned his son of the danger."
+},
+{
+"word_id": 414,
+"translation": "The man vowed to fast."
+},
+{
+"word_id": 415,
+"translation": "The woman covered her face."
+},
+{
+"word_id": 416,
+"translation": "The student succeeded in his lesson."
+},
+{
+"word_id": 417,
+"translation": "The man failed at his work."
+},
+{
+"word_id": 418,
+"translation": "His work was completed."
+},
+{
+"word_id": 419,
+"translation": "The man visited the doctor."
+},
+{
+"word_id": 420,
+"translation": "The man rode the horse."
+},
+{
+"word_id": 421,
+"translation": "The man wore a shirt."
+},
+{
+"word_id": 422,
+"translation": "The man drank from the cup."
+},
+{
+"word_id": 423,
+"translation": "The woman put the food on the table."
+},
+{
+"word_id": 424,
+"translation": "He put the food on the plate."
+},
+{
+"word_id": 425,
+"translation": "The woman put salt in the food."
+},
+{
+"word_id": 426,
+"translation": "The woman cooked with oil."
+},
+{
+"word_id": 427,
+"translation": "The child ate an apple."
+},
+{
+"word_id": 428,
+"translation": "We ate grapes."
+},
+{
+"word_id": 429,
+"translation": "The man ate dates."
+},
+{
+"word_id": 430,
+"translation": "The engineer designed the house."
+},
+{
+"word_id": 431,
+"translation": "The woman put sugar in the water."
+},
+{
+"word_id": 432,
+"translation": "The boy wrote with the pen."
+},
+{
+"word_id": 433,
+"translation": "The man was fast at his work."
+},
+{
+"word_id": 434,
+"translation": "This shirt is cheap."
+},
+{
+"word_id": 435,
+"translation": "The man was kind to his guests."
+},
+{
+"word_id": 436,
+"translation": "This is an amazing thing."
+},
+{
+"word_id": 437,
+"translation": "A stranger came to the city."
+},
+{
+"word_id": 438,
+"translation": "He is worthy of trust."
+},
+{
+"word_id": 439,
+"translation": "The man was famous in his city."
+},
+{
+"word_id": 440,
+"translation": "The students were present."
+},
+{
+"word_id": 441,
+"translation": "The boy jumped over the wall."
+},
+{
+"word_id": 442,
+"translation": "The child crawled on the floor."
+},
+{
+"word_id": 443,
+"translation": "The man screamed in pain."
+},
+{
+"word_id": 444,
+"translation": "The man whispered in his friend’s ear."
+},
+{
+"word_id": 445,
+"translation": "The men danced at the wedding."
+},
+{
+"word_id": 446,
+"translation": "The man sang a beautiful song."
+},
+{
+"word_id": 447,
+"translation": "The woman swept the house."
+},
+{
+"word_id": 448,
+"translation": "The man knocked on the door."
+},
+{
+"word_id": 449,
+"translation": "The cloud covered the sky."
+},
+{
+"word_id": 450,
+"translation": "Summer is a hot season."
+},
+{
+"word_id": 451,
+"translation": "Summer is hot."
+},
+{
+"word_id": 452,
+"translation": "Winter is cold."
+},
+{
+"word_id": 453,
+"translation": "Spring is the season of flowers."
+},
+{
+"word_id": 454,
+"translation": "Leaves fall in autumn."
+},
+{
+"word_id": 455,
+"translation": "We saw the crescent in the sky."
+},
+{
+"word_id": 456,
+"translation": "We went into the forest."
+},
+{
+"word_id": 457,
+"translation": "The man sat on the rock."
+},
+{
+"word_id": 458,
+"translation": "We woke up at dawn."
+},
+{
+"word_id": 459,
+"translation": "We ate at noon."
+},
+{
+"word_id": 460,
+"translation": "We visited our friend in the evening."
+},
+{
+"word_id": 461,
+"translation": "We saw a light in the darkness."
+},
+{
+"word_id": 462,
+"translation": "We sat in the shade of the tree."
+},
+{
+"word_id": 463,
+"translation": "This shirt is red."
+},
+{
+"word_id": 464,
+"translation": "The sky is blue."
+},
+{
+"word_id": 465,
+"translation": "The sun is yellow."
+},
+{
+"word_id": 466,
+"translation": "The grass is green."
+},
+{
+"word_id": 467,
+"translation": "This cat is black."
+},
+{
+"word_id": 468,
+"translation": "The snow is white."
+},
+{
+"word_id": 469,
+"translation": "This bread is dry."
+},
+{
+"word_id": 470,
+"translation": "The bag was heavy."
+},
+{
+"word_id": 471,
+"translation": "The man chose the short road."
+},
+{
+"word_id": 472,
+"translation": "The students listened to the teacher."
+},
+{
+"word_id": 473,
+"translation": "The man repaired the door."
+},
+{
+"word_id": 474,
+"translation": "The boy drew a house."
+},
+{
+"word_id": 475,
+"translation": "The man apologised for being late."
+},
+{
+"word_id": 476,
+"translation": "The man received his guests."
+},
+{
+"word_id": 477,
+"translation": "The workers demolished the old house."
+},
+{
+"word_id": 478,
+"translation": "The man carved a statue out of stone."
+},
+{
+"word_id": 479,
+"translation": "The boy visited his grandfather."
+},
+{
+"word_id": 480,
+"translation": "The grandmother cooked delicious food."
+},
+{
+"word_id": 481,
+"translation": "The grandfather has a little grandson."
+},
+{
+"word_id": 482,
+"translation": "I have a little sister."
+},
+{
+"word_id": 483,
+"translation": "My uncle visited us yesterday."
+},
+{
+"word_id": 484,
+"translation": "My uncle works in trade."
+},
+{
+"word_id": 485,
+"translation": "His wife is a teacher."
+},
+{
+"word_id": 486,
+"translation": "The man put his hand on his chest."
+},
+{
+"word_id": 487,
+"translation": "The boy broke his leg."
+},
+{
+"word_id": 488,
+"translation": "The man was the chief of the village."
+},
+{
+"word_id": 489,
+"translation": "The worker worked in the factory."
+},
+{
+"word_id": 490,
+"translation": "The farmer planted the wheat."
+},
+{
+"word_id": 491,
+"translation": "The dog has a long tail."
+},
+{
+"word_id": 492,
+"translation": "The man wrote with black ink."
+},
+{
+"word_id": 493,
+"translation": "The man is busy today."
+},
+{
+"word_id": 494,
+"translation": "The cup is empty."
+},
+{
+"word_id": 495,
+"translation": "The mountain is very high."
+},
+{
+"word_id": 496,
+"translation": "This mountain is low."
+},
+{
+"word_id": 497,
+"translation": "The cup is full of water."
+},
+{
+"word_id": 498,
+"translation": "He has a private house."
+},
+{
+"word_id": 499,
+"translation": "This is a public road."
+},
+{
+"word_id": 500,
+"translation": "The sea is calm today."
+}
+]

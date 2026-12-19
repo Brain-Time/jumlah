@@ -1,0 +1,2205 @@
+[
+{
+"id": 1,
+"translation": "write",
+"masdar_translation": "writing"
+},
+{
+"id": 2,
+"translation": "read",
+"masdar_translation": "reading"
+},
+{
+"id": 3,
+"translation": "say",
+"masdar_translation": "saying / speech"
+},
+{
+"id": 4,
+"translation": "go",
+"masdar_translation": "going"
+},
+{
+"id": 5,
+"translation": "come",
+"masdar_translation": "coming"
+},
+{
+"id": 6,
+"translation": "know",
+"masdar_translation": "knowledge"
+},
+{
+"id": 7,
+"translation": "do",
+"masdar_translation": "doing / action"
+},
+{
+"id": 8,
+"translation": "see",
+"masdar_translation": "seeing"
+},
+{
+"id": 9,
+"translation": "hear",
+"masdar_translation": "hearing"
+},
+{
+"id": 10,
+"translation": "eat",
+"masdar_translation": "eating"
+},
+{
+"id": 11,
+"translation": "drink",
+"masdar_translation": "drinking"
+},
+{
+"id": 12,
+"translation": "create",
+"masdar_translation": "creation"
+},
+{
+"id": 13,
+"translation": "worship",
+"masdar_translation": "worship"
+},
+{
+"id": 14,
+"translation": "believe",
+"masdar_translation": "faith"
+},
+{
+"id": 15,
+"translation": "disbelieve",
+"masdar_translation": "disbelief"
+},
+{
+"id": 16,
+"translation": "have mercy",
+"masdar_translation": "mercy"
+},
+{
+"id": 17,
+"translation": "forgive",
+"masdar_translation": "forgiveness"
+},
+{
+"id": 18,
+"translation": "guide",
+"masdar_translation": "guidance"
+},
+{
+"id": 19,
+"translation": "go astray",
+"masdar_translation": "going astray"
+},
+{
+"id": 20,
+"translation": "descend",
+"masdar_translation": "descent"
+},
+{
+"id": 21,
+"translation": "ascend",
+"masdar_translation": "ascent"
+},
+{
+"id": 22,
+"translation": "enter",
+"masdar_translation": "entering"
+},
+{
+"id": 23,
+"translation": "go out",
+"masdar_translation": "going out"
+},
+{
+"id": 24,
+"translation": "sit",
+"masdar_translation": "sitting"
+},
+{
+"id": 25,
+"translation": "stand up",
+"masdar_translation": "standing up"
+},
+{
+"id": 26,
+"translation": "walk",
+"masdar_translation": "walking"
+},
+{
+"id": 27,
+"translation": "find",
+"masdar_translation": "finding"
+},
+{
+"id": 28,
+"translation": "seek / ask for",
+"masdar_translation": "seeking / request"
+},
+{
+"id": 29,
+"translation": "ask",
+"masdar_translation": "question"
+},
+{
+"id": 30,
+"translation": "answer",
+"masdar_translation": "answer"
+},
+{
+"id": 31,
+"translation": "understand",
+"masdar_translation": "understanding"
+},
+{
+"id": 32,
+"translation": "suppose",
+"masdar_translation": "supposition"
+},
+{
+"id": 33,
+"translation": "reckon / calculate",
+"masdar_translation": "reckoning / calculation"
+},
+{
+"id": 34,
+"translation": "want",
+"masdar_translation": "will"
+},
+{
+"id": 35,
+"translation": "be able to",
+"masdar_translation": "ability"
+},
+{
+"id": 36,
+"translation": "love",
+"masdar_translation": "love"
+},
+{
+"id": 37,
+"translation": "hate",
+"masdar_translation": "hatred / dislike"
+},
+{
+"id": 38,
+"translation": "fear",
+"masdar_translation": "fear"
+},
+{
+"id": 39,
+"translation": "feel safe",
+"masdar_translation": "safety"
+},
+{
+"id": 40,
+"translation": "be patient",
+"masdar_translation": "patience"
+},
+{
+"id": 41,
+"translation": "thank",
+"masdar_translation": "thanks / gratitude"
+},
+{
+"id": 42,
+"translation": "work / act",
+"masdar_translation": "work / deed"
+},
+{
+"id": 43,
+"translation": "build",
+"masdar_translation": "construction"
+},
+{
+"id": 44,
+"translation": "perish",
+"masdar_translation": "destruction"
+},
+{
+"id": 45,
+"translation": "live",
+"masdar_translation": "life"
+},
+{
+"id": 46,
+"translation": "die",
+"masdar_translation": "death"
+},
+{
+"id": 47,
+"translation": "give birth",
+"masdar_translation": "birth"
+},
+{
+"id": 48,
+"translation": "help / support",
+"masdar_translation": "help / victory"
+},
+{
+"id": 49,
+"translation": "judge / rule",
+"masdar_translation": "judgment / rule"
+},
+{
+"id": 50,
+"translation": "be just",
+"masdar_translation": "justice"
+},
+{
+"id": 51,
+"translation": "remember / mention",
+"masdar_translation": "remembrance / mention"
+},
+{
+"id": 52,
+"translation": "look / observe",
+"masdar_translation": "look / gaze"
+},
+{
+"id": 53,
+"translation": "open",
+"masdar_translation": "opening"
+},
+{
+"id": 54,
+"translation": "close",
+"masdar_translation": "closing"
+},
+{
+"id": 55,
+"translation": "break",
+"masdar_translation": "breaking"
+},
+{
+"id": 56,
+"translation": "carry",
+"masdar_translation": "carrying"
+},
+{
+"id": 57,
+"translation": "throw",
+"masdar_translation": "throwing"
+},
+{
+"id": 58,
+"translation": "take",
+"masdar_translation": "taking"
+},
+{
+"id": 59,
+"translation": "give",
+"masdar_translation": "giving"
+},
+{
+"id": 60,
+"translation": "sell",
+"masdar_translation": "sale"
+},
+{
+"id": 61,
+"translation": "buy",
+"masdar_translation": "purchase"
+},
+{
+"id": 62,
+"translation": "strike",
+"masdar_translation": "blow"
+},
+{
+"id": 63,
+"translation": "kill",
+"masdar_translation": "killing"
+},
+{
+"id": 64,
+"translation": "preserve / memorise",
+"masdar_translation": "preservation"
+},
+{
+"id": 65,
+"translation": "forget",
+"masdar_translation": "forgetting"
+},
+{
+"id": 66,
+"translation": "conceal",
+"masdar_translation": "concealing"
+},
+{
+"id": 67,
+"translation": "wear / put on",
+"masdar_translation": "wearing"
+},
+{
+"id": 68,
+"translation": "sleep",
+"masdar_translation": "sleep"
+},
+{
+"id": 69,
+"translation": "wake up",
+"masdar_translation": "waking up"
+},
+{
+"id": 70,
+"translation": "laugh",
+"masdar_translation": "laughter"
+},
+{
+"id": 71,
+"translation": "cry",
+"masdar_translation": "crying"
+},
+{
+"id": 72,
+"translation": "play",
+"masdar_translation": "playing"
+},
+{
+"id": 73,
+"translation": "teach",
+"masdar_translation": "teaching"
+},
+{
+"id": 74,
+"translation": "return",
+"masdar_translation": "return"
+},
+{
+"id": 75,
+"translation": "leave",
+"masdar_translation": "leaving"
+},
+{
+"id": 76,
+"translation": "begin",
+"masdar_translation": "beginning"
+},
+{
+"id": 77,
+"translation": "end",
+"masdar_translation": "ending"
+},
+{
+"id": 78,
+"translation": "win",
+"masdar_translation": "victory"
+},
+{
+"id": 79,
+"translation": "lose",
+"masdar_translation": "loss"
+},
+{
+"id": 80,
+"translation": "meet",
+"masdar_translation": "meeting"
+},
+{
+"id": 81,
+"translation": "know / recognise",
+"masdar_translation": "knowing / knowledge"
+},
+{
+"id": 82,
+"translation": "need",
+"masdar_translation": "need"
+},
+{
+"id": 83,
+"translation": "own / rule",
+"masdar_translation": "rule / possession"
+},
+{
+"id": 84,
+"translation": "be angry",
+"masdar_translation": "anger"
+},
+{
+"id": 85,
+"translation": "be pleased",
+"masdar_translation": "contentment"
+},
+{
+"id": 86,
+"translation": "strive / struggle",
+"masdar_translation": "struggle / striving"
+},
+{
+"id": 87,
+"translation": "make / manufacture",
+"masdar_translation": "manufacture"
+},
+{
+"id": 88,
+"translation": "plant",
+"masdar_translation": "planting"
+},
+{
+"id": 89,
+"translation": "harvest",
+"masdar_translation": "harvest"
+},
+{
+"id": 90,
+"translation": "cook",
+"masdar_translation": "cooking"
+},
+{
+"id": 91,
+"translation": "wash",
+"masdar_translation": "washing"
+},
+{
+"id": 92,
+"translation": "stay / linger",
+"masdar_translation": "staying"
+},
+{
+"id": 93,
+"translation": "travel",
+"masdar_translation": "journey"
+},
+{
+"id": 94,
+"translation": "hope",
+"masdar_translation": "hope"
+},
+{
+"id": 95,
+"translation": "fly",
+"masdar_translation": "flight"
+},
+{
+"id": 96,
+"translation": "swim",
+"masdar_translation": "swimming"
+},
+{
+"id": 97,
+"translation": "run / flow",
+"masdar_translation": "running / flowing"
+},
+{
+"id": 98,
+"translation": "burn",
+"masdar_translation": "burning"
+},
+{
+"id": 99,
+"translation": "cut",
+"masdar_translation": "cutting"
+},
+{
+"id": 100,
+"translation": "be good / right",
+"masdar_translation": "righteousness"
+},
+{
+"id": 101,
+"translation": "man"
+},
+{
+"id": 102,
+"translation": "woman"
+},
+{
+"id": 103,
+"translation": "house"
+},
+{
+"id": 104,
+"translation": "water"
+},
+{
+"id": 105,
+"translation": "day"
+},
+{
+"id": 106,
+"translation": "heart"
+},
+{
+"id": 107,
+"translation": "eye"
+},
+{
+"id": 108,
+"translation": "sea"
+},
+{
+"id": 109,
+"translation": "mountain"
+},
+{
+"id": 110,
+"translation": "sun"
+},
+{
+"id": 111,
+"translation": "moon"
+},
+{
+"id": 112,
+"translation": "night"
+},
+{
+"id": 113,
+"translation": "day / daytime"
+},
+{
+"id": 114,
+"translation": "city"
+},
+{
+"id": 115,
+"translation": "road / way"
+},
+{
+"id": 116,
+"translation": "door"
+},
+{
+"id": 117,
+"translation": "Lord"
+},
+{
+"id": 118,
+"translation": "word"
+},
+{
+"id": 119,
+"translation": "truth / right"
+},
+{
+"id": 120,
+"translation": "fire"
+},
+{
+"id": 121,
+"translation": "wealth / money"
+},
+{
+"id": 122,
+"translation": "time"
+},
+{
+"id": 123,
+"translation": "book"
+},
+{
+"id": 124,
+"translation": "king"
+},
+{
+"id": 125,
+"translation": "knowledge"
+},
+{
+"id": 126,
+"translation": "prevent",
+"masdar_translation": "prevention"
+},
+{
+"id": 127,
+"translation": "command",
+"masdar_translation": "command"
+},
+{
+"id": 128,
+"translation": "promise",
+"masdar_translation": "promise"
+},
+{
+"id": 129,
+"translation": "call / pray",
+"masdar_translation": "supplication / call"
+},
+{
+"id": 130,
+"translation": "witness / testify",
+"masdar_translation": "testimony"
+},
+{
+"id": 131,
+"translation": "lie",
+"masdar_translation": "lie"
+},
+{
+"id": 132,
+"translation": "be truthful",
+"masdar_translation": "truthfulness"
+},
+{
+"id": 133,
+"translation": "guard",
+"masdar_translation": "guarding"
+},
+{
+"id": 134,
+"translation": "gather / collect",
+"masdar_translation": "gathering"
+},
+{
+"id": 135,
+"translation": "separate",
+"masdar_translation": "separation / difference"
+},
+{
+"id": 136,
+"translation": "sky"
+},
+{
+"id": 137,
+"translation": "earth"
+},
+{
+"id": 138,
+"translation": "soul / self"
+},
+{
+"id": 139,
+"translation": "hand"
+},
+{
+"id": 140,
+"translation": "face"
+},
+{
+"id": 141,
+"translation": "head"
+},
+{
+"id": 142,
+"translation": "paradise / garden"
+},
+{
+"id": 143,
+"translation": "religion"
+},
+{
+"id": 144,
+"translation": "month"
+},
+{
+"id": 145,
+"translation": "year"
+},
+{
+"id": 146,
+"translation": "from"
+},
+{
+"id": 147,
+"translation": "in"
+},
+{
+"id": 148,
+"translation": "on"
+},
+{
+"id": 149,
+"translation": "to"
+},
+{
+"id": 150,
+"translation": "about / from"
+},
+{
+"id": 151,
+"translation": "with"
+},
+{
+"id": 152,
+"translation": "after"
+},
+{
+"id": 153,
+"translation": "before"
+},
+{
+"id": 154,
+"translation": "at / with"
+},
+{
+"id": 155,
+"translation": "between"
+},
+{
+"id": 156,
+"translation": "until"
+},
+{
+"id": 157,
+"translation": "when / if"
+},
+{
+"id": 158,
+"translation": "rise / appear",
+"masdar_translation": "rising"
+},
+{
+"id": 159,
+"translation": "set (sun)",
+"masdar_translation": "sunset"
+},
+{
+"id": 160,
+"translation": "arrive",
+"masdar_translation": "arrival"
+},
+{
+"id": 161,
+"translation": "put / place",
+"masdar_translation": "placing / position"
+},
+{
+"id": 162,
+"translation": "raise / lift",
+"masdar_translation": "raising"
+},
+{
+"id": 163,
+"translation": "lower",
+"masdar_translation": "lowering"
+},
+{
+"id": 164,
+"translation": "clean",
+"masdar_translation": "cleaning"
+},
+{
+"id": 165,
+"translation": "think",
+"masdar_translation": "thinking"
+},
+{
+"id": 166,
+"translation": "point / indicate",
+"masdar_translation": "sign / hint"
+},
+{
+"id": 167,
+"translation": "visit",
+"masdar_translation": "visit"
+},
+{
+"id": 168,
+"translation": "defend",
+"masdar_translation": "defence"
+},
+{
+"id": 169,
+"translation": "gather",
+"masdar_translation": "gathering"
+},
+{
+"id": 170,
+"translation": "boy / child"
+},
+{
+"id": 171,
+"translation": "child"
+},
+{
+"id": 172,
+"translation": "friend"
+},
+{
+"id": 173,
+"translation": "student"
+},
+{
+"id": 174,
+"translation": "mother"
+},
+{
+"id": 175,
+"translation": "father"
+},
+{
+"id": 176,
+"translation": "brother"
+},
+{
+"id": 177,
+"translation": "tree"
+},
+{
+"id": 178,
+"translation": "garden"
+},
+{
+"id": 179,
+"translation": "school"
+},
+{
+"id": 180,
+"translation": "market"
+},
+{
+"id": 181,
+"translation": "river"
+},
+{
+"id": 182,
+"translation": "big"
+},
+{
+"id": 183,
+"translation": "small"
+},
+{
+"id": 184,
+"translation": "beautiful"
+},
+{
+"id": 185,
+"translation": "long / tall"
+},
+{
+"id": 186,
+"translation": "new"
+},
+{
+"id": 187,
+"translation": "old"
+},
+{
+"id": 188,
+"translation": "much / many"
+},
+{
+"id": 189,
+"translation": "good"
+},
+{
+"id": 190,
+"translation": "hot"
+},
+{
+"id": 191,
+"translation": "cold"
+},
+{
+"id": 192,
+"translation": "(question particle)"
+},
+{
+"id": 193,
+"translation": "how"
+},
+{
+"id": 194,
+"translation": "where"
+},
+{
+"id": 195,
+"translation": "when"
+},
+{
+"id": 196,
+"translation": "why"
+},
+{
+"id": 197,
+"translation": "who"
+},
+{
+"id": 198,
+"translation": "what"
+},
+{
+"id": 199,
+"translation": "every / all / whole"
+},
+{
+"id": 200,
+"translation": "not / no"
+},
+{
+"id": 201,
+"translation": "be / become",
+"masdar_translation": "being / existence"
+},
+{
+"id": 202,
+"translation": "make / set",
+"masdar_translation": "making"
+},
+{
+"id": 203,
+"translation": "appear",
+"masdar_translation": "appearance"
+},
+{
+"id": 204,
+"translation": "stand / stop",
+"masdar_translation": "standing / stopping"
+},
+{
+"id": 205,
+"translation": "precede / surpass",
+"masdar_translation": "preceding"
+},
+{
+"id": 206,
+"translation": "be saved / escape",
+"masdar_translation": "salvation"
+},
+{
+"id": 207,
+"translation": "flee",
+"masdar_translation": "flight"
+},
+{
+"id": 208,
+"translation": "dwell / calm down",
+"masdar_translation": "dwelling / calm"
+},
+{
+"id": 209,
+"translation": "pass by",
+"masdar_translation": "passing"
+},
+{
+"id": 210,
+"translation": "life"
+},
+{
+"id": 211,
+"translation": "light"
+},
+{
+"id": 212,
+"translation": "good"
+},
+{
+"id": 213,
+"translation": "intellect / reason"
+},
+{
+"id": 214,
+"translation": "soul / spirit"
+},
+{
+"id": 215,
+"translation": "tongue / language"
+},
+{
+"id": 216,
+"translation": "blood"
+},
+{
+"id": 217,
+"translation": "stone"
+},
+{
+"id": 218,
+"translation": "wind"
+},
+{
+"id": 219,
+"translation": "rain"
+},
+{
+"id": 220,
+"translation": "star"
+},
+{
+"id": 221,
+"translation": "food / meal"
+},
+{
+"id": 222,
+"translation": "great / mighty"
+},
+{
+"id": 223,
+"translation": "strong"
+},
+{
+"id": 224,
+"translation": "weak"
+},
+{
+"id": 225,
+"translation": "rich"
+},
+{
+"id": 226,
+"translation": "poor"
+},
+{
+"id": 227,
+"translation": "easy"
+},
+{
+"id": 228,
+"translation": "far"
+},
+{
+"id": 229,
+"translation": "near"
+},
+{
+"id": 230,
+"translation": "yes"
+},
+{
+"id": 231,
+"translation": "be obligatory",
+"masdar_translation": "obligation"
+},
+{
+"id": 232,
+"translation": "happen",
+"masdar_translation": "happening"
+},
+{
+"id": 233,
+"translation": "remain / stay",
+"masdar_translation": "remaining"
+},
+{
+"id": 234,
+"translation": "follow",
+"masdar_translation": "following"
+},
+{
+"id": 235,
+"translation": "send",
+"masdar_translation": "sending"
+},
+{
+"id": 236,
+"translation": "call out",
+"masdar_translation": "call"
+},
+{
+"id": 237,
+"translation": "increase",
+"masdar_translation": "increase"
+},
+{
+"id": 238,
+"translation": "uncover / reveal",
+"masdar_translation": "uncovering"
+},
+{
+"id": 239,
+"translation": "enemy"
+},
+{
+"id": 240,
+"translation": "voice"
+},
+{
+"id": 241,
+"translation": "messenger"
+},
+{
+"id": 242,
+"translation": "war"
+},
+{
+"id": 243,
+"translation": "peace"
+},
+{
+"id": 244,
+"translation": "meat"
+},
+{
+"id": 245,
+"translation": "bread"
+},
+{
+"id": 246,
+"translation": "honey"
+},
+{
+"id": 247,
+"translation": "gold"
+},
+{
+"id": 248,
+"translation": "bird"
+},
+{
+"id": 249,
+"translation": "correct / healthy"
+},
+{
+"id": 250,
+"translation": "happy"
+},
+{
+"id": 251,
+"translation": "sad"
+},
+{
+"id": 252,
+"translation": "ignorant"
+},
+{
+"id": 253,
+"translation": "sensible"
+},
+{
+"id": 254,
+"translation": "lawful"
+},
+{
+"id": 255,
+"translation": "forbidden"
+},
+{
+"id": 256,
+"translation": "believing"
+},
+{
+"id": 257,
+"translation": "or"
+},
+{
+"id": 258,
+"translation": "then"
+},
+{
+"id": 259,
+"translation": "but"
+},
+{
+"id": 260,
+"translation": "already / may"
+},
+{
+"id": 261,
+"translation": "give / bestow",
+"masdar_translation": "gift"
+},
+{
+"id": 262,
+"translation": "intend / aim",
+"masdar_translation": "intention"
+},
+{
+"id": 263,
+"translation": "explain",
+"masdar_translation": "explanation"
+},
+{
+"id": 264,
+"translation": "steal",
+"masdar_translation": "theft"
+},
+{
+"id": 265,
+"translation": "betray",
+"masdar_translation": "betrayal"
+},
+{
+"id": 266,
+"translation": "emigrate",
+"masdar_translation": "emigration"
+},
+{
+"id": 267,
+"translation": "rejoice",
+"masdar_translation": "joy"
+},
+{
+"id": 268,
+"translation": "rest",
+"masdar_translation": "rest / relaxation"
+},
+{
+"id": 269,
+"translation": "sword"
+},
+{
+"id": 270,
+"translation": "army"
+},
+{
+"id": 271,
+"translation": "justice"
+},
+{
+"id": 272,
+"translation": "injustice"
+},
+{
+"id": 273,
+"translation": "truthfulness"
+},
+{
+"id": 274,
+"translation": "lie"
+},
+{
+"id": 275,
+"translation": "mercy"
+},
+{
+"id": 276,
+"translation": "patience"
+},
+{
+"id": 277,
+"translation": "gratitude"
+},
+{
+"id": 278,
+"translation": "faith"
+},
+{
+"id": 279,
+"translation": "fear"
+},
+{
+"id": 280,
+"translation": "love"
+},
+{
+"id": 281,
+"translation": "sheikh / old man"
+},
+{
+"id": 282,
+"translation": "reward / wage"
+},
+{
+"id": 283,
+"translation": "pure"
+},
+{
+"id": 284,
+"translation": "noble"
+},
+{
+"id": 285,
+"translation": "brave"
+},
+{
+"id": 286,
+"translation": "cowardly"
+},
+{
+"id": 287,
+"translation": "generous"
+},
+{
+"id": 288,
+"translation": "stingy"
+},
+{
+"id": 289,
+"translation": "humiliated"
+},
+{
+"id": 290,
+"translation": "clean"
+},
+{
+"id": 291,
+"translation": "lose",
+"masdar_translation": "loss"
+},
+{
+"id": 292,
+"translation": "obtain / happen",
+"masdar_translation": "obtaining"
+},
+{
+"id": 293,
+"translation": "search / research",
+"masdar_translation": "research / search"
+},
+{
+"id": 294,
+"translation": "change",
+"masdar_translation": "change"
+},
+{
+"id": 295,
+"translation": "return",
+"masdar_translation": "return"
+},
+{
+"id": 296,
+"translation": "return / reply",
+"masdar_translation": "reply / return"
+},
+{
+"id": 297,
+"translation": "teach",
+"masdar_translation": "teaching"
+},
+{
+"id": 298,
+"translation": "notice",
+"masdar_translation": "noticing / remark"
+},
+{
+"id": 299,
+"translation": "key"
+},
+{
+"id": 300,
+"translation": "room"
+},
+{
+"id": 301,
+"translation": "window"
+},
+{
+"id": 302,
+"translation": "wall"
+},
+{
+"id": 303,
+"translation": "chair"
+},
+{
+"id": 304,
+"translation": "bed"
+},
+{
+"id": 305,
+"translation": "lamp"
+},
+{
+"id": 306,
+"translation": "rope"
+},
+{
+"id": 307,
+"translation": "needle"
+},
+{
+"id": 308,
+"translation": "mirror"
+},
+{
+"id": 309,
+"translation": "clock / hour"
+},
+{
+"id": 310,
+"translation": "opportunity"
+},
+{
+"id": 311,
+"translation": "problem"
+},
+{
+"id": 312,
+"translation": "solution"
+},
+{
+"id": 313,
+"translation": "difficult"
+},
+{
+"id": 314,
+"translation": "possible"
+},
+{
+"id": 315,
+"translation": "important"
+},
+{
+"id": 316,
+"translation": "dangerous"
+},
+{
+"id": 317,
+"translation": "safe"
+},
+{
+"id": 318,
+"translation": "different"
+},
+{
+"id": 319,
+"translation": "similar"
+},
+{
+"id": 320,
+"translation": "clear"
+},
+{
+"id": 321,
+"translation": "hurry",
+"masdar_translation": "hurrying / haste"
+},
+{
+"id": 322,
+"translation": "be slow",
+"masdar_translation": "slowness"
+},
+{
+"id": 323,
+"translation": "approach",
+"masdar_translation": "approach"
+},
+{
+"id": 324,
+"translation": "send / resurrect",
+"masdar_translation": "sending / resurrection"
+},
+{
+"id": 325,
+"translation": "reach / attain",
+"masdar_translation": "reaching"
+},
+{
+"id": 326,
+"translation": "seal / conclude",
+"masdar_translation": "sealing"
+},
+{
+"id": 327,
+"translation": "fall",
+"masdar_translation": "falling"
+},
+{
+"id": 328,
+"translation": "tie / bind",
+"masdar_translation": "tying"
+},
+{
+"id": 329,
+"translation": "cloud"
+},
+{
+"id": 330,
+"translation": "lightning"
+},
+{
+"id": 331,
+"translation": "thunder"
+},
+{
+"id": 332,
+"translation": "snow"
+},
+{
+"id": 333,
+"translation": "island"
+},
+{
+"id": 334,
+"translation": "well"
+},
+{
+"id": 335,
+"translation": "bridge"
+},
+{
+"id": 336,
+"translation": "bone"
+},
+{
+"id": 337,
+"translation": "hair"
+},
+{
+"id": 338,
+"translation": "fingernail"
+},
+{
+"id": 339,
+"translation": "wing"
+},
+{
+"id": 340,
+"translation": "dust / soil"
+},
+{
+"id": 341,
+"translation": "sand"
+},
+{
+"id": 342,
+"translation": "cave"
+},
+{
+"id": 343,
+"translation": "wide"
+},
+{
+"id": 344,
+"translation": "deep"
+},
+{
+"id": 345,
+"translation": "rough"
+},
+{
+"id": 346,
+"translation": "dark"
+},
+{
+"id": 347,
+"translation": "short"
+},
+{
+"id": 348,
+"translation": "dry"
+},
+{
+"id": 349,
+"translation": "moist / soft"
+},
+{
+"id": 350,
+"translation": "little / few"
+},
+{
+"id": 351,
+"translation": "go on pilgrimage",
+"masdar_translation": "pilgrimage (Hajj)"
+},
+{
+"id": 352,
+"translation": "fast",
+"masdar_translation": "fasting"
+},
+{
+"id": 353,
+"translation": "pray",
+"masdar_translation": "prayer"
+},
+{
+"id": 354,
+"translation": "grow / be blessed",
+"masdar_translation": "growth / blessing"
+},
+{
+"id": 355,
+"translation": "circle / go around",
+"masdar_translation": "circling"
+},
+{
+"id": 356,
+"translation": "prostrate",
+"masdar_translation": "prostration"
+},
+{
+"id": 357,
+"translation": "protect",
+"masdar_translation": "protection"
+},
+{
+"id": 358,
+"translation": "take charge / administer",
+"masdar_translation": "charge / rule"
+},
+{
+"id": 359,
+"translation": "mosque"
+},
+{
+"id": 360,
+"translation": "spear"
+},
+{
+"id": 361,
+"translation": "zakat (obligatory charity)"
+},
+{
+"id": 362,
+"translation": "leader / imam"
+},
+{
+"id": 363,
+"translation": "successor / caliph"
+},
+{
+"id": 364,
+"translation": "soldier"
+},
+{
+"id": 365,
+"translation": "weapon"
+},
+{
+"id": 366,
+"translation": "crown"
+},
+{
+"id": 367,
+"translation": "throne"
+},
+{
+"id": 368,
+"translation": "palace"
+},
+{
+"id": 369,
+"translation": "trade"
+},
+{
+"id": 370,
+"translation": "silver"
+},
+{
+"id": 371,
+"translation": "jewel / gem"
+},
+{
+"id": 372,
+"translation": "holiness"
+},
+{
+"id": 373,
+"translation": "forbearing / clement"
+},
+{
+"id": 374,
+"translation": "merciful"
+},
+{
+"id": 375,
+"translation": "oft-forgiving"
+},
+{
+"id": 376,
+"translation": "patient"
+},
+{
+"id": 377,
+"translation": "grateful"
+},
+{
+"id": 378,
+"translation": "trustworthy"
+},
+{
+"id": 379,
+"translation": "wise"
+},
+{
+"id": 380,
+"translation": "all-knowing"
+},
+{
+"id": 381,
+"translation": "string / arrange",
+"masdar_translation": "arranging"
+},
+{
+"id": 382,
+"translation": "be long / grow long",
+"masdar_translation": "length"
+},
+{
+"id": 383,
+"translation": "be heavy / grow heavy",
+"masdar_translation": "heaviness"
+},
+{
+"id": 384,
+"translation": "be light / grow light",
+"masdar_translation": "lightness"
+},
+{
+"id": 385,
+"translation": "be sweet / grow sweet",
+"masdar_translation": "sweetness"
+},
+{
+"id": 386,
+"translation": "help / assist",
+"masdar_translation": "help"
+},
+{
+"id": 387,
+"translation": "learn",
+"masdar_translation": "learning"
+},
+{
+"id": 388,
+"translation": "remember",
+"masdar_translation": "remembering"
+},
+{
+"id": 389,
+"translation": "ear"
+},
+{
+"id": 390,
+"translation": "neck"
+},
+{
+"id": 391,
+"translation": "back"
+},
+{
+"id": 392,
+"translation": "belly / stomach"
+},
+{
+"id": 393,
+"translation": "finger"
+},
+{
+"id": 394,
+"translation": "mouth"
+},
+{
+"id": 395,
+"translation": "nose"
+},
+{
+"id": 396,
+"translation": "cheek"
+},
+{
+"id": 397,
+"translation": "leg / shin"
+},
+{
+"id": 398,
+"translation": "shoulder"
+},
+{
+"id": 399,
+"translation": "husband / spouse"
+},
+{
+"id": 400,
+"translation": "bride / groom"
+},
+{
+"id": 401,
+"translation": "skin"
+},
+{
+"id": 402,
+"translation": "lip"
+},
+{
+"id": 403,
+"translation": "hungry"
+},
+{
+"id": 404,
+"translation": "thirsty"
+},
+{
+"id": 405,
+"translation": "sick"
+},
+{
+"id": 406,
+"translation": "unharmed / healthy"
+},
+{
+"id": 407,
+"translation": "tired"
+},
+{
+"id": 408,
+"translation": "dirty"
+},
+{
+"id": 409,
+"translation": "sour"
+},
+{
+"id": 410,
+"translation": "active / lively"
+},
+{
+"id": 411,
+"translation": "profit / gain",
+"masdar_translation": "profit"
+},
+{
+"id": 412,
+"translation": "leave / depart",
+"masdar_translation": "departure"
+},
+{
+"id": 413,
+"translation": "warn",
+"masdar_translation": "warning"
+},
+{
+"id": 414,
+"translation": "vow",
+"masdar_translation": "vow"
+},
+{
+"id": 415,
+"translation": "cover / conceal",
+"masdar_translation": "covering"
+},
+{
+"id": 416,
+"translation": "succeed",
+"masdar_translation": "success"
+},
+{
+"id": 417,
+"translation": "fail",
+"masdar_translation": "failure"
+},
+{
+"id": 418,
+"translation": "be complete",
+"masdar_translation": "completeness"
+},
+{
+"id": 419,
+"translation": "doctor"
+},
+{
+"id": 420,
+"translation": "horse"
+},
+{
+"id": 421,
+"translation": "shirt"
+},
+{
+"id": 422,
+"translation": "cup"
+},
+{
+"id": 423,
+"translation": "table"
+},
+{
+"id": 424,
+"translation": "plate"
+},
+{
+"id": 425,
+"translation": "salt"
+},
+{
+"id": 426,
+"translation": "oil"
+},
+{
+"id": 427,
+"translation": "apple"
+},
+{
+"id": 428,
+"translation": "grape"
+},
+{
+"id": 429,
+"translation": "date (fruit)"
+},
+{
+"id": 430,
+"translation": "engineer"
+},
+{
+"id": 431,
+"translation": "sugar"
+},
+{
+"id": 432,
+"translation": "pen"
+},
+{
+"id": 433,
+"translation": "fast"
+},
+{
+"id": 434,
+"translation": "cheap"
+},
+{
+"id": 435,
+"translation": "gentle / kind"
+},
+{
+"id": 436,
+"translation": "amazing / strange"
+},
+{
+"id": 437,
+"translation": "strange / foreign"
+},
+{
+"id": 438,
+"translation": "worthy / suitable"
+},
+{
+"id": 439,
+"translation": "famous"
+},
+{
+"id": 440,
+"translation": "present"
+},
+{
+"id": 441,
+"translation": "jump",
+"masdar_translation": "jumping"
+},
+{
+"id": 442,
+"translation": "crawl",
+"masdar_translation": "crawling"
+},
+{
+"id": 443,
+"translation": "scream",
+"masdar_translation": "screaming"
+},
+{
+"id": 444,
+"translation": "whisper",
+"masdar_translation": "whispering"
+},
+{
+"id": 445,
+"translation": "dance",
+"masdar_translation": "dancing"
+},
+{
+"id": 446,
+"translation": "sing",
+"masdar_translation": "singing"
+},
+{
+"id": 447,
+"translation": "sweep",
+"masdar_translation": "sweeping"
+},
+{
+"id": 448,
+"translation": "knock",
+"masdar_translation": "knocking"
+},
+{
+"id": 449,
+"translation": "cloud"
+},
+{
+"id": 450,
+"translation": "season"
+},
+{
+"id": 451,
+"translation": "summer"
+},
+{
+"id": 452,
+"translation": "winter"
+},
+{
+"id": 453,
+"translation": "spring"
+},
+{
+"id": 454,
+"translation": "autumn"
+},
+{
+"id": 455,
+"translation": "crescent moon"
+},
+{
+"id": 456,
+"translation": "forest"
+},
+{
+"id": 457,
+"translation": "rock"
+},
+{
+"id": 458,
+"translation": "dawn"
+},
+{
+"id": 459,
+"translation": "noon"
+},
+{
+"id": 460,
+"translation": "evening"
+},
+{
+"id": 461,
+"translation": "light"
+},
+{
+"id": 462,
+"translation": "shadow / shade"
+},
+{
+"id": 463,
+"translation": "red"
+},
+{
+"id": 464,
+"translation": "blue"
+},
+{
+"id": 465,
+"translation": "yellow"
+},
+{
+"id": 466,
+"translation": "green"
+},
+{
+"id": 467,
+"translation": "black"
+},
+{
+"id": 468,
+"translation": "white"
+},
+{
+"id": 469,
+"translation": "dry"
+},
+{
+"id": 470,
+"translation": "heavy"
+},
+{
+"id": 471,
+"translation": "choose",
+"masdar_translation": "choice"
+},
+{
+"id": 472,
+"translation": "listen",
+"masdar_translation": "listening"
+},
+{
+"id": 473,
+"translation": "repair",
+"masdar_translation": "repair"
+},
+{
+"id": 474,
+"translation": "draw",
+"masdar_translation": "drawing"
+},
+{
+"id": 475,
+"translation": "apologise",
+"masdar_translation": "apology"
+},
+{
+"id": 476,
+"translation": "welcome / receive",
+"masdar_translation": "reception"
+},
+{
+"id": 477,
+"translation": "demolish",
+"masdar_translation": "demolition"
+},
+{
+"id": 478,
+"translation": "carve",
+"masdar_translation": "carving"
+},
+{
+"id": 479,
+"translation": "grandfather"
+},
+{
+"id": 480,
+"translation": "grandmother"
+},
+{
+"id": 481,
+"translation": "grandchild"
+},
+{
+"id": 482,
+"translation": "sister"
+},
+{
+"id": 483,
+"translation": "uncle (paternal)"
+},
+{
+"id": 484,
+"translation": "uncle (maternal)"
+},
+{
+"id": 485,
+"translation": "wife"
+},
+{
+"id": 486,
+"translation": "chest"
+},
+{
+"id": 487,
+"translation": "leg / foot"
+},
+{
+"id": 488,
+"translation": "head / chief"
+},
+{
+"id": 489,
+"translation": "worker"
+},
+{
+"id": 490,
+"translation": "farmer"
+},
+{
+"id": 491,
+"translation": "tail"
+},
+{
+"id": 492,
+"translation": "ink"
+},
+{
+"id": 493,
+"translation": "busy"
+},
+{
+"id": 494,
+"translation": "empty / free"
+},
+{
+"id": 495,
+"translation": "high"
+},
+{
+"id": 496,
+"translation": "low"
+},
+{
+"id": 497,
+"translation": "full"
+},
+{
+"id": 498,
+"translation": "special / private"
+},
+{
+"id": 499,
+"translation": "general / public"
+},
+{
+"id": 500,
+"translation": "calm / still"
+}
+]

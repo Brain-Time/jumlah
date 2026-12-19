@@ -123,9 +123,9 @@ void main() {
   });
 
   test(
-    'Nicht unterstützte Sprachen (ar, en) fallen auf Deutsch zurück',
+    'Nicht unterstützte Sprachen (ar) fallen auf Deutsch zurück',
     () async {
-      for (final code in ['ar', 'en', 'xx']) {
+      for (final code in ['ar', 'xx']) {
         await ContentI18n.instance.setLanguage(code, bundle: _frBundle());
         expect(ContentI18n.instance.language, 'de', reason: code);
         expect(ContentI18n.instance.localizeWord(_word), same(_word));
