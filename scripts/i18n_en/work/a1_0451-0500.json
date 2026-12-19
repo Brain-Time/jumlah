@@ -1,0 +1,1511 @@
+{
+ "words": {
+  "451": [
+   "summer"
+  ],
+  "452": [
+   "winter"
+  ],
+  "453": [
+   "spring"
+  ],
+  "454": [
+   "autumn"
+  ],
+  "455": [
+   "crescent moon"
+  ],
+  "456": [
+   "forest"
+  ],
+  "457": [
+   "rock"
+  ],
+  "458": [
+   "dawn"
+  ],
+  "459": [
+   "noon"
+  ],
+  "460": [
+   "evening"
+  ],
+  "461": [
+   "light"
+  ],
+  "462": [
+   "shadow / shade"
+  ],
+  "463": [
+   "red"
+  ],
+  "464": [
+   "blue"
+  ],
+  "465": [
+   "yellow"
+  ],
+  "466": [
+   "green"
+  ],
+  "467": [
+   "black"
+  ],
+  "468": [
+   "white"
+  ],
+  "469": [
+   "dry"
+  ],
+  "470": [
+   "heavy"
+  ],
+  "471": [
+   "choose",
+   "choice"
+  ],
+  "472": [
+   "listen",
+   "listening"
+  ],
+  "473": [
+   "repair",
+   "repair"
+  ],
+  "474": [
+   "draw",
+   "drawing"
+  ],
+  "475": [
+   "apologise",
+   "apology"
+  ],
+  "476": [
+   "welcome / receive",
+   "reception"
+  ],
+  "477": [
+   "demolish",
+   "demolition"
+  ],
+  "478": [
+   "carve",
+   "carving"
+  ],
+  "479": [
+   "grandfather"
+  ],
+  "480": [
+   "grandmother"
+  ],
+  "481": [
+   "grandchild"
+  ],
+  "482": [
+   "sister"
+  ],
+  "483": [
+   "uncle (paternal)"
+  ],
+  "484": [
+   "uncle (maternal)"
+  ],
+  "485": [
+   "wife"
+  ],
+  "486": [
+   "chest"
+  ],
+  "487": [
+   "leg / foot"
+  ],
+  "488": [
+   "head / chief"
+  ],
+  "489": [
+   "worker"
+  ],
+  "490": [
+   "farmer"
+  ],
+  "491": [
+   "tail"
+  ],
+  "492": [
+   "ink"
+  ],
+  "493": [
+   "busy"
+  ],
+  "494": [
+   "empty / free"
+  ],
+  "495": [
+   "high"
+  ],
+  "496": [
+   "low"
+  ],
+  "497": [
+   "full"
+  ],
+  "498": [
+   "special / private"
+  ],
+  "499": [
+   "general / public"
+  ],
+  "500": [
+   "calm / still"
+  ]
+ },
+ "sentences": {
+  "451": [
+   [
+    "Summer is hot.",
+    [
+     "the summer",
+     "hot"
+    ]
+   ],
+   [
+    "We travel in summer.",
+    [
+     "we travel",
+     "in",
+     "summer"
+    ]
+   ],
+   [
+    "Summer came after spring.",
+    [
+     "came",
+     "the summer",
+     "after",
+     "spring"
+    ]
+   ]
+  ],
+  "452": [
+   [
+    "Winter is cold.",
+    [
+     "the winter",
+     "cold"
+    ]
+   ],
+   [
+    "Snow falls in winter.",
+    [
+     "falls",
+     "the snow",
+     "in",
+     "winter"
+    ]
+   ],
+   [
+    "Winter is a cold season.",
+    [
+     "the winter",
+     "a season",
+     "cold"
+    ]
+   ]
+  ],
+  "453": [
+   [
+    "Spring is the season of flowers.",
+    [
+     "the spring",
+     "the season",
+     "of flowers"
+    ]
+   ],
+   [
+    "Flowers grow in spring.",
+    [
+     "grow",
+     "the flowers",
+     "in",
+     "spring"
+    ]
+   ],
+   [
+    "Spring came after winter.",
+    [
+     "came",
+     "the spring",
+     "after",
+     "winter"
+    ]
+   ]
+  ],
+  "454": [
+   [
+    "Leaves fall in autumn.",
+    [
+     "fall",
+     "the leaves",
+     "in",
+     "autumn"
+    ]
+   ],
+   [
+    "Autumn is the season of gathering the fruit.",
+    [
+     "the autumn",
+     "the season",
+     "of gathering",
+     "of the fruit"
+    ]
+   ],
+   [
+    "Autumn came after summer.",
+    [
+     "came",
+     "the autumn",
+     "after",
+     "summer"
+    ]
+   ]
+  ],
+  "455": [
+   [
+    "We saw the crescent in the sky.",
+    [
+     "we saw",
+     "the crescent",
+     "in",
+     "the sky"
+    ]
+   ],
+   [
+    "This crescent is small.",
+    [
+     "this",
+     "crescent",
+     "small"
+    ]
+   ],
+   [
+    "The crescent appears at the beginning of the month.",
+    [
+     "appears",
+     "the crescent",
+     "at",
+     "the beginning",
+     "of the month"
+    ]
+   ]
+  ],
+  "456": [
+   [
+    "We went into the forest.",
+    [
+     "we went",
+     "to",
+     "the forest"
+    ]
+   ],
+   [
+    "In the forest there are many trees.",
+    [
+     "in",
+     "the forest",
+     "trees",
+     "many"
+    ]
+   ],
+   [
+    "The man lived in the forest.",
+    [
+     "lived",
+     "the man",
+     "in",
+     "the forest"
+    ]
+   ]
+  ],
+  "457": [
+   [
+    "The man sat on the rock.",
+    [
+     "sat",
+     "the man",
+     "on",
+     "the rock"
+    ]
+   ],
+   [
+    "This rock is big.",
+    [
+     "this",
+     "rock",
+     "big"
+    ]
+   ],
+   [
+    "The water fell on the rock.",
+    [
+     "fell",
+     "the water",
+     "on",
+     "the rock"
+    ]
+   ]
+  ],
+  "458": [
+   [
+    "We woke up at dawn.",
+    [
+     "we woke up",
+     "at",
+     "dawn"
+    ]
+   ],
+   [
+    "The light of dawn appeared.",
+    [
+     "appeared",
+     "the light",
+     "of dawn"
+    ]
+   ],
+   [
+    "The man went out before dawn.",
+    [
+     "went out",
+     "the man",
+     "before",
+     "dawn"
+    ]
+   ]
+  ],
+  "459": [
+   [
+    "We ate at noon.",
+    [
+     "we ate",
+     "at",
+     "noon"
+    ]
+   ],
+   [
+    "The sun is hot at noon.",
+    [
+     "the sun",
+     "hot",
+     "at",
+     "noon"
+    ]
+   ],
+   [
+    "The man returned home at noon.",
+    [
+     "returned",
+     "the man",
+     "to",
+     "the house",
+     "at noon"
+    ]
+   ]
+  ],
+  "460": [
+   [
+    "We visited our friend in the evening.",
+    [
+     "we visited",
+     "our friend",
+     "in the evening"
+    ]
+   ],
+   [
+    "This evening is beautiful.",
+    [
+     "this",
+     "evening",
+     "beautiful"
+    ]
+   ],
+   [
+    "The child fell asleep in the evening.",
+    [
+     "fell asleep",
+     "the child",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "461": [
+   [
+    "We saw a light in the darkness.",
+    [
+     "we saw",
+     "a light",
+     "in",
+     "the darkness"
+    ]
+   ],
+   [
+    "Sunlight is strong.",
+    [
+     "the light",
+     "of the sun",
+     "strong"
+    ]
+   ],
+   [
+    "Moonlight lit up the road.",
+    [
+     "lit up",
+     "the light",
+     "of the moon",
+     "the road"
+    ]
+   ]
+  ],
+  "462": [
+   [
+    "We sat in the shade of the tree.",
+    [
+     "we sat",
+     "in",
+     "the shade",
+     "of the tree"
+    ]
+   ],
+   [
+    "This shade is cool.",
+    [
+     "this",
+     "shade",
+     "cool"
+    ]
+   ],
+   [
+    "The shadow grew long in the evening.",
+    [
+     "grew long",
+     "the shadow",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "463": [
+   [
+    "This shirt is red.",
+    [
+     "this",
+     "shirt",
+     "red"
+    ]
+   ],
+   [
+    "The rose is red.",
+    [
+     "the rose",
+     "red"
+    ]
+   ],
+   [
+    "We saw a red bird.",
+    [
+     "we saw",
+     "a bird",
+     "red"
+    ]
+   ]
+  ],
+  "464": [
+   [
+    "The sky is blue.",
+    [
+     "the sky",
+     "blue"
+    ]
+   ],
+   [
+    "The sea is blue.",
+    [
+     "the sea",
+     "blue"
+    ]
+   ],
+   [
+    "The woman bought a blue shirt.",
+    [
+     "bought",
+     "the woman",
+     "a shirt",
+     "blue"
+    ]
+   ]
+  ],
+  "465": [
+   [
+    "The sun is yellow.",
+    [
+     "the sun",
+     "yellow"
+    ]
+   ],
+   [
+    "This apple is yellow.",
+    [
+     "this",
+     "apple",
+     "yellow"
+    ]
+   ],
+   [
+    "The girl wore a yellow dress.",
+    [
+     "wore",
+     "the girl",
+     "a dress",
+     "yellow"
+    ]
+   ]
+  ],
+  "466": [
+   [
+    "The grass is green.",
+    [
+     "the grass",
+     "green"
+    ]
+   ],
+   [
+    "This tree is green.",
+    [
+     "this",
+     "tree",
+     "green"
+    ]
+   ],
+   [
+    "We saw a green field.",
+    [
+     "we saw",
+     "a field",
+     "green"
+    ]
+   ]
+  ],
+  "467": [
+   [
+    "This cat is black.",
+    [
+     "this",
+     "cat",
+     "black"
+    ]
+   ],
+   [
+    "The man wore a black robe.",
+    [
+     "wore",
+     "the man",
+     "a garment",
+     "black"
+    ]
+   ],
+   [
+    "The cloud is black today.",
+    [
+     "the cloud",
+     "black",
+     "today"
+    ]
+   ]
+  ],
+  "468": [
+   [
+    "The snow is white.",
+    [
+     "the snow",
+     "white"
+    ]
+   ],
+   [
+    "The doctor wore a white coat.",
+    [
+     "wore",
+     "the doctor",
+     "a garment",
+     "white"
+    ]
+   ],
+   [
+    "The white horse is beautiful.",
+    [
+     "the horse",
+     "the white",
+     "beautiful"
+    ]
+   ]
+  ],
+  "469": [
+   [
+    "This bread is dry.",
+    [
+     "this",
+     "bread",
+     "dry"
+    ]
+   ],
+   [
+    "The ground is dry in summer.",
+    [
+     "the ground",
+     "dry",
+     "in",
+     "summer"
+    ]
+   ],
+   [
+    "The air is dry today.",
+    [
+     "the air",
+     "dry",
+     "today"
+    ]
+   ]
+  ],
+  "470": [
+   [
+    "The bag was heavy.",
+    [
+     "was",
+     "the bag",
+     "heavy"
+    ]
+   ],
+   [
+    "The man carried a heavy load.",
+    [
+     "carried",
+     "the man",
+     "a load",
+     "heavy"
+    ]
+   ],
+   [
+    "The book was heavy.",
+    [
+     "was",
+     "the book",
+     "heavy"
+    ]
+   ]
+  ],
+  "471": [
+   [
+    "The man chose the short road.",
+    [
+     "chose",
+     "the man",
+     "the road",
+     "the short"
+    ]
+   ],
+   [
+    "We chose this house.",
+    [
+     "we chose",
+     "this",
+     "house"
+    ]
+   ],
+   [
+    "The woman chose a beautiful dress.",
+    [
+     "chose",
+     "the woman",
+     "a dress",
+     "beautiful"
+    ]
+   ]
+  ],
+  "472": [
+   [
+    "The students listened to the teacher.",
+    [
+     "listened",
+     "the students",
+     "to",
+     "the teacher"
+    ]
+   ],
+   [
+    "We listened to the Quran.",
+    [
+     "we listened",
+     "to",
+     "the Quran"
+    ]
+   ],
+   [
+    "The mother listened to her son.",
+    [
+     "listened",
+     "the mother",
+     "to her son"
+    ]
+   ]
+  ],
+  "473": [
+   [
+    "The man repaired the door.",
+    [
+     "repaired",
+     "the man",
+     "the door"
+    ]
+   ],
+   [
+    "We repaired the clock.",
+    [
+     "we repaired",
+     "the clock"
+    ]
+   ],
+   [
+    "The carpenter repaired the chair.",
+    [
+     "repaired",
+     "the carpenter",
+     "the chair"
+    ]
+   ]
+  ],
+  "474": [
+   [
+    "The boy drew a house.",
+    [
+     "drew",
+     "the boy",
+     "a house"
+    ]
+   ],
+   [
+    "The girl drew a flower.",
+    [
+     "drew",
+     "the girl",
+     "a flower"
+    ]
+   ],
+   [
+    "We drew a map.",
+    [
+     "we drew",
+     "a map"
+    ]
+   ]
+  ],
+  "475": [
+   [
+    "The man apologised for being late.",
+    [
+     "apologised",
+     "the man",
+     "for",
+     "his lateness"
+    ]
+   ],
+   [
+    "We apologised to the teacher.",
+    [
+     "we apologised",
+     "to",
+     "the teacher"
+    ]
+   ],
+   [
+    "The girl apologised to her friend.",
+    [
+     "apologised",
+     "the girl",
+     "to her friend"
+    ]
+   ]
+  ],
+  "476": [
+   [
+    "The man received his guests.",
+    [
+     "received",
+     "the man",
+     "his guests"
+    ]
+   ],
+   [
+    "We welcomed the guest at the door.",
+    [
+     "we welcomed",
+     "the guest",
+     "at",
+     "the door"
+    ]
+   ],
+   [
+    "The city welcomed the pilgrims.",
+    [
+     "welcomed",
+     "the city",
+     "the pilgrims"
+    ]
+   ]
+  ],
+  "477": [
+   [
+    "The workers demolished the old house.",
+    [
+     "demolished",
+     "the workers",
+     "the house",
+     "the old"
+    ]
+   ],
+   [
+    "The wind knocked down the wall.",
+    [
+     "knocked down",
+     "the wind",
+     "the wall"
+    ]
+   ],
+   [
+    "We tore down the old wall.",
+    [
+     "we tore down",
+     "the wall",
+     "the old"
+    ]
+   ]
+  ],
+  "478": [
+   [
+    "The man carved a statue out of stone.",
+    [
+     "carved",
+     "the man",
+     "a statue",
+     "from",
+     "stone"
+    ]
+   ],
+   [
+    "We carved wood.",
+    [
+     "we carved",
+     "wood"
+    ]
+   ],
+   [
+    "The carpenter carved a door out of wood.",
+    [
+     "carved",
+     "the carpenter",
+     "a door",
+     "from",
+     "wood"
+    ]
+   ]
+  ],
+  "479": [
+   [
+    "The boy visited his grandfather.",
+    [
+     "visited",
+     "the boy",
+     "his grandfather"
+    ]
+   ],
+   [
+    "My grandfather is a wise man.",
+    [
+     "my grandfather",
+     "a man",
+     "wise"
+    ]
+   ],
+   [
+    "The grandfather lives with his children.",
+    [
+     "lives",
+     "the grandfather",
+     "with",
+     "his children"
+    ]
+   ]
+  ],
+  "480": [
+   [
+    "The grandmother cooked delicious food.",
+    [
+     "cooked",
+     "the grandmother",
+     "food",
+     "delicious"
+    ]
+   ],
+   [
+    "The children loved their grandmother.",
+    [
+     "loved",
+     "the children",
+     "their grandmother"
+    ]
+   ],
+   [
+    "My grandmother is kind-hearted.",
+    [
+     "my grandmother",
+     "good",
+     "of heart"
+    ]
+   ]
+  ],
+  "481": [
+   [
+    "The grandfather has a little grandson.",
+    [
+     "the grandfather has",
+     "a grandson",
+     "little"
+    ]
+   ],
+   [
+    "The grandson visited his grandmother.",
+    [
+     "visited",
+     "the grandson",
+     "his grandmother"
+    ]
+   ],
+   [
+    "The grandmother loved her grandson.",
+    [
+     "loved",
+     "the grandmother",
+     "her grandson"
+    ]
+   ]
+  ],
+  "482": [
+   [
+    "I have a little sister.",
+    [
+     "I have",
+     "a sister",
+     "little"
+    ]
+   ],
+   [
+    "My sister loves reading.",
+    [
+     "loves",
+     "my sister",
+     "reading"
+    ]
+   ],
+   [
+    "The two sisters played together.",
+    [
+     "played",
+     "the two sisters",
+     "together"
+    ]
+   ]
+  ],
+  "483": [
+   [
+    "My uncle visited us yesterday.",
+    [
+     "visited us",
+     "my uncle",
+     "yesterday"
+    ]
+   ],
+   [
+    "My uncle is a well-known merchant.",
+    [
+     "my uncle",
+     "a merchant",
+     "well-known"
+    ]
+   ],
+   [
+    "My uncle has many children.",
+    [
+     "my uncle has",
+     "children",
+     "many"
+    ]
+   ]
+  ],
+  "484": [
+   [
+    "My uncle works in trade.",
+    [
+     "works",
+     "my uncle",
+     "in",
+     "trade"
+    ]
+   ],
+   [
+    "My uncle is a generous man.",
+    [
+     "my uncle",
+     "a man",
+     "generous"
+    ]
+   ],
+   [
+    "I visited my uncle in the village.",
+    [
+     "I visited",
+     "my uncle",
+     "in",
+     "the village"
+    ]
+   ]
+  ],
+  "485": [
+   [
+    "His wife is a teacher.",
+    [
+     "his wife",
+     "a teacher"
+    ]
+   ],
+   [
+    "The man loved his wife.",
+    [
+     "loved",
+     "the man",
+     "his wife"
+    ]
+   ],
+   [
+    "The wife travelled with her husband.",
+    [
+     "travelled",
+     "the wife",
+     "with",
+     "her husband"
+    ]
+   ]
+  ],
+  "486": [
+   [
+    "The man put his hand on his chest.",
+    [
+     "put",
+     "the man",
+     "his hand",
+     "on",
+     "his chest"
+    ]
+   ],
+   [
+    "The bird’s breast is white.",
+    [
+     "the breast",
+     "of the bird",
+     "white"
+    ]
+   ],
+   [
+    "He felt a pain in his chest.",
+    [
+     "he felt",
+     "a pain",
+     "in",
+     "his chest"
+    ]
+   ]
+  ],
+  "487": [
+   [
+    "The boy broke his leg.",
+    [
+     "broke",
+     "the boy",
+     "his leg"
+    ]
+   ],
+   [
+    "The man washed his feet.",
+    [
+     "washed",
+     "the man",
+     "his feet"
+    ]
+   ],
+   [
+    "He stood on one leg.",
+    [
+     "he stood",
+     "on",
+     "a leg",
+     "one"
+    ]
+   ]
+  ],
+  "488": [
+   [
+    "The man was the chief of the village.",
+    [
+     "was",
+     "the man",
+     "the head",
+     "of the village"
+    ]
+   ],
+   [
+    "The boss met with the workers.",
+    [
+     "met",
+     "the boss",
+     "with the workers"
+    ]
+   ],
+   [
+    "The people chose a new leader.",
+    [
+     "chose",
+     "the people",
+     "a leader",
+     "new"
+    ]
+   ]
+  ],
+  "489": [
+   [
+    "The worker worked in the factory.",
+    [
+     "worked",
+     "the worker",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The worker is tired after work.",
+    [
+     "the worker",
+     "tired",
+     "after",
+     "the work"
+    ]
+   ],
+   [
+    "The boss helped the worker.",
+    [
+     "helped",
+     "the boss",
+     "the worker"
+    ]
+   ]
+  ],
+  "490": [
+   [
+    "The farmer planted the wheat.",
+    [
+     "planted",
+     "the farmer",
+     "the wheat"
+    ]
+   ],
+   [
+    "The farmer works in the field.",
+    [
+     "works",
+     "the farmer",
+     "in",
+     "the field"
+    ]
+   ],
+   [
+    "The farmer harvested the wheat.",
+    [
+     "harvested",
+     "the farmer",
+     "the wheat"
+    ]
+   ]
+  ],
+  "491": [
+   [
+    "The dog has a long tail.",
+    [
+     "the dog has",
+     "a tail",
+     "long"
+    ]
+   ],
+   [
+    "The cat moved its tail.",
+    [
+     "moved",
+     "the cat",
+     "its tail"
+    ]
+   ],
+   [
+    "The man cut off the animal’s tail.",
+    [
+     "cut off",
+     "the man",
+     "the tail",
+     "of the animal"
+    ]
+   ]
+  ],
+  "492": [
+   [
+    "The man wrote with black ink.",
+    [
+     "wrote",
+     "the man",
+     "with ink",
+     "the black"
+    ]
+   ],
+   [
+    "The ink fell on the paper.",
+    [
+     "fell",
+     "the ink",
+     "on",
+     "the paper"
+    ]
+   ],
+   [
+    "We bought a pen and ink.",
+    [
+     "we bought",
+     "a pen",
+     "and ink"
+    ]
+   ]
+  ],
+  "493": [
+   [
+    "The man is busy today.",
+    [
+     "the man",
+     "busy",
+     "today"
+    ]
+   ],
+   [
+    "The woman was busy with her work.",
+    [
+     "was",
+     "the woman",
+     "busy",
+     "with her work"
+    ]
+   ],
+   [
+    "This seat is taken.",
+    [
+     "this",
+     "place",
+     "taken"
+    ]
+   ]
+  ],
+  "494": [
+   [
+    "The cup is empty.",
+    [
+     "the cup",
+     "empty"
+    ]
+   ],
+   [
+    "The house was empty.",
+    [
+     "was",
+     "the house",
+     "empty"
+    ]
+   ],
+   [
+    "The man is free today.",
+    [
+     "the man",
+     "free",
+     "today"
+    ]
+   ]
+  ],
+  "495": [
+   [
+    "The mountain is very high.",
+    [
+     "the mountain",
+     "high",
+     "very"
+    ]
+   ],
+   [
+    "The man built a tall tower.",
+    [
+     "built",
+     "the man",
+     "a tower",
+     "tall"
+    ]
+   ],
+   [
+    "His voice is loud.",
+    [
+     "his voice",
+     "loud"
+    ]
+   ]
+  ],
+  "496": [
+   [
+    "This mountain is low.",
+    [
+     "this",
+     "mountain",
+     "low"
+    ]
+   ],
+   [
+    "The ceiling was low.",
+    [
+     "was",
+     "the ceiling",
+     "low"
+    ]
+   ],
+   [
+    "The voice is quiet.",
+    [
+     "the voice",
+     "low"
+    ]
+   ]
+  ],
+  "497": [
+   [
+    "The cup is full of water.",
+    [
+     "the cup",
+     "full",
+     "of water"
+    ]
+   ],
+   [
+    "The house was full of people.",
+    [
+     "was",
+     "the house",
+     "full",
+     "of people"
+    ]
+   ],
+   [
+    "The market is full of people.",
+    [
+     "the market",
+     "full",
+     "of people"
+    ]
+   ]
+  ],
+  "498": [
+   [
+    "He has a private house.",
+    [
+     "he has",
+     "a house",
+     "private"
+    ]
+   ],
+   [
+    "This is special food for children.",
+    [
+     "this is",
+     "food",
+     "special",
+     "for children"
+    ]
+   ],
+   [
+    "Every person has his own opinion.",
+    [
+     "every",
+     "person has",
+     "an opinion",
+     "own"
+    ]
+   ]
+  ],
+  "499": [
+   [
+    "This is a public road.",
+    [
+     "this is",
+     "a road",
+     "public"
+    ]
+   ],
+   [
+    "The boss spoke at a public meeting.",
+    [
+     "spoke",
+     "the boss",
+     "in",
+     "a meeting",
+     "public"
+    ]
+   ],
+   [
+    "This is a general opinion.",
+    [
+     "this is",
+     "an opinion",
+     "general"
+    ]
+   ]
+  ],
+  "500": [
+   [
+    "The sea is calm today.",
+    [
+     "the sea",
+     "calm",
+     "today"
+    ]
+   ],
+   [
+    "The house was quiet.",
+    [
+     "was",
+     "the house",
+     "quiet"
+    ]
+   ],
+   [
+    "The night is still.",
+    [
+     "the night",
+     "still"
+    ]
+   ]
+  ]
+ }
+}
