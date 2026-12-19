@@ -63893,5 +63893,931 @@
 "un succès",
 "grand"
 ]
+},
+{
+"word_id": 1926,
+"index": 0,
+"translation": "Le père a légué à son fils la vieille maison.",
+"analysis": [
+"a légué",
+"le père",
+"à son fils",
+"la maison",
+"ancienne"
+]
+},
+{
+"word_id": 1926,
+"index": 1,
+"translation": "Le grand-père a légué la terre à ses petits-enfants.",
+"analysis": [
+"a légué",
+"le grand-père",
+"la terre",
+"à ses petits-enfants"
+]
+},
+{
+"word_id": 1926,
+"index": 2,
+"translation": "La femme a légué son argent à l’association caritative.",
+"analysis": [
+"a légué",
+"la femme",
+"son argent",
+"à l’association",
+"de bienfaisance"
+]
+},
+{
+"word_id": 1927,
+"index": 0,
+"translation": "Le malade a désespéré de guérir après longtemps.",
+"analysis": [
+"a désespéré",
+"le malade",
+"de",
+"la guérison",
+"après",
+"un temps",
+"long"
+]
+},
+{
+"word_id": 1927,
+"index": 1,
+"translation": "L’élève a désespéré de résoudre le problème difficile.",
+"analysis": [
+"a désespéré",
+"l’élève",
+"de",
+"la résolution",
+"du problème",
+"difficile"
+]
+},
+{
+"word_id": 1927,
+"index": 2,
+"translation": "L’ouvrier a désespéré de progresser dans son travail.",
+"analysis": [
+"a désespéré",
+"l’ouvrier",
+"de",
+"le progrès",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1928,
+"index": 0,
+"translation": "Les gens du village s’entraident au travail.",
+"analysis": [
+"les gens",
+"du village",
+"solidaires",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1928,
+"index": 1,
+"translation": "La famille de l’homme habite dans une grande ville.",
+"analysis": [
+"la famille",
+"de l’homme",
+"habite",
+"dans",
+"une ville",
+"grande"
+]
+},
+{
+"word_id": 1928,
+"index": 2,
+"translation": "Des gens nobles ont accueilli les invités avec joie.",
+"analysis": [
+"des gens",
+"nobles",
+"ont accueilli",
+"les invités",
+"avec joie"
+]
+},
+{
+"word_id": 1929,
+"index": 0,
+"translation": "La spécialité du médecin est la chirurgie du cœur.",
+"analysis": [
+"la spécialité",
+"du médecin",
+"la chirurgie",
+"du cœur"
+]
+},
+{
+"word_id": 1929,
+"index": 1,
+"translation": "Le centre moderne recherche une spécialité rare.",
+"analysis": [
+"une spécialité",
+"rare",
+"recherche",
+"le centre",
+"moderne"
+]
+},
+{
+"word_id": 1929,
+"index": 2,
+"translation": "La spécialité du professeur en langue profite aux élèves.",
+"analysis": [
+"la spécialité",
+"du professeur",
+"en",
+"la langue",
+"profite",
+"aux élèves"
+]
+},
+{
+"word_id": 1930,
+"index": 0,
+"translation": "L’attente des voyageurs est longue à la gare.",
+"analysis": [
+"l’attente",
+"des voyageurs",
+"est longue",
+"dans",
+"la gare"
+]
+},
+{
+"word_id": 1930,
+"index": 1,
+"translation": "Une attente patiente vaut mieux que la précipitation.",
+"analysis": [
+"une attente",
+"patiente",
+"est meilleure",
+"que",
+"la précipitation"
+]
+},
+{
+"word_id": 1930,
+"index": 2,
+"translation": "L’attente du résultat inquiète les élèves.",
+"analysis": [
+"l’attente",
+"du résultat",
+"inquiète",
+"les élèves"
+]
+},
+{
+"word_id": 1931,
+"index": 0,
+"translation": "L’éducation des enfants est nécessaire à l’école.",
+"analysis": [
+"l’éducation",
+"des enfants",
+"est nécessaire",
+"dans",
+"l’école"
+]
+},
+{
+"word_id": 1931,
+"index": 1,
+"translation": "Une haute éducation profite à toute la société.",
+"analysis": [
+"une éducation",
+"supérieure",
+"profite",
+"à la société",
+"entière"
+]
+},
+{
+"word_id": 1931,
+"index": 2,
+"translation": "L’enseignement des langues ouvre des horizons.",
+"analysis": [
+"l’enseignement",
+"des langues",
+"ouvre",
+"les horizons"
+]
+},
+{
+"word_id": 1932,
+"index": 0,
+"translation": "L’application de la loi protège les citoyens.",
+"analysis": [
+"l’application",
+"de la loi",
+"protège",
+"les citoyens"
+]
+},
+{
+"word_id": 1932,
+"index": 1,
+"translation": "Une nouvelle application a facilité le travail au bureau.",
+"analysis": [
+"une application",
+"nouvelle",
+"a facilité",
+"le travail",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1932,
+"index": 2,
+"translation": "L’application de la science dans la vie favorise le progrès.",
+"analysis": [
+"l’application",
+"de la science",
+"dans",
+"la vie",
+"augmente",
+"le progrès"
+]
+},
+{
+"word_id": 1933,
+"index": 0,
+"translation": "L’interprétation du texte est claire dans le livre.",
+"analysis": [
+"l’interprétation",
+"du texte",
+"est claire",
+"dans",
+"le livre"
+]
+},
+{
+"word_id": 1933,
+"index": 1,
+"translation": "Une interprétation scientifique a aidé les chercheurs.",
+"analysis": [
+"une interprétation",
+"scientifique",
+"a aidé",
+"les chercheurs"
+]
+},
+{
+"word_id": 1933,
+"index": 2,
+"translation": "L’interprétation des rêves est ancienne dans la culture.",
+"analysis": [
+"l’interprétation",
+"des rêves",
+"est ancienne",
+"dans",
+"la culture"
+]
+},
+{
+"word_id": 1934,
+"index": 0,
+"translation": "Le public de la pièce a applaudi à la fin.",
+"analysis": [
+"le public",
+"de la pièce",
+"a applaudi",
+"à",
+"la fin"
+]
+},
+{
+"word_id": 1934,
+"index": 1,
+"translation": "Un large public a assisté à la fête annuelle.",
+"analysis": [
+"un public",
+"nombreux",
+"a assisté",
+"à la fête",
+"annuelle"
+]
+},
+{
+"word_id": 1934,
+"index": 2,
+"translation": "La foule des supporters s’est réjouie de la victoire de l’équipe.",
+"analysis": [
+"la foule",
+"des supporters",
+"s’est réjouie",
+"de la victoire",
+"de l’équipe"
+]
+},
+{
+"word_id": 1935,
+"index": 0,
+"translation": "L’étude de la langue demande beaucoup de temps.",
+"analysis": [
+"l’étude",
+"de la langue",
+"demande",
+"du temps",
+"long"
+]
+},
+{
+"word_id": 1935,
+"index": 1,
+"translation": "Des études universitaires forment les experts.",
+"analysis": [
+"des études",
+"universitaires",
+"forment",
+"les experts"
+]
+},
+{
+"word_id": 1935,
+"index": 2,
+"translation": "L’apprentissage des enfants commence à un jeune âge.",
+"analysis": [
+"l’apprentissage",
+"des enfants",
+"commence",
+"à",
+"un âge",
+"jeune"
+]
+},
+{
+"word_id": 1936,
+"index": 0,
+"translation": "Le soin des pauvres est un devoir de la société.",
+"analysis": [
+"le soin",
+"des pauvres",
+"est un devoir",
+"pour",
+"la société"
+]
+},
+{
+"word_id": 1936,
+"index": 1,
+"translation": "Des soins médicaux avancés existent à l’hôpital.",
+"analysis": [
+"des soins",
+"médicaux",
+"avancés",
+"dans",
+"l’hôpital"
+]
+},
+{
+"word_id": 1936,
+"index": 2,
+"translation": "La garde des enfants demande beaucoup de patience.",
+"analysis": [
+"la garde",
+"des enfants",
+"demande",
+"beaucoup de",
+"patience",
+"grande"
+]
+},
+{
+"word_id": 1937,
+"index": 0,
+"translation": "Le prix du pain est élevé aujourd’hui au marché.",
+"analysis": [
+"le prix",
+"du pain",
+"est élevé",
+"sur",
+"le marché",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1937,
+"index": 1,
+"translation": "Un prix raisonnable a attiré les clients.",
+"analysis": [
+"un prix",
+"raisonnable",
+"a attiré",
+"les clients"
+]
+},
+{
+"word_id": 1937,
+"index": 2,
+"translation": "Le prix du médicament est élevé à la pharmacie.",
+"analysis": [
+"le prix",
+"du médicament",
+"est cher",
+"dans",
+"la pharmacie"
+]
+},
+{
+"word_id": 1938,
+"index": 0,
+"translation": "La charia est la source de la législation dans le pays.",
+"analysis": [
+"la charia",
+"de l’islam",
+"la source",
+"de la législation",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1938,
+"index": 1,
+"translation": "Une ancienne loi religieuse régit la vie des gens.",
+"analysis": [
+"une loi religieuse",
+"ancienne",
+"régit",
+"la vie",
+"des gens"
+]
+},
+{
+"word_id": 1938,
+"index": 2,
+"translation": "L’ordre juridique doit être respecté dans l’État.",
+"analysis": [
+"l’ordre juridique",
+"de la règle",
+"est obligatoire",
+"le respect",
+"dans",
+"l’État"
+]
+},
+{
+"word_id": 1939,
+"index": 0,
+"translation": "L’adoration de l’individu est sincère dans le temple.",
+"analysis": [
+"l’adoration",
+"de l’individu",
+"est sincère",
+"dans",
+"le temple"
+]
+},
+{
+"word_id": 1939,
+"index": 1,
+"translation": "Une adoration spirituelle remplit le cœur de paix.",
+"analysis": [
+"une adoration",
+"spirituelle",
+"remplit",
+"le cœur",
+"de paix"
+]
+},
+{
+"word_id": 1939,
+"index": 2,
+"translation": "Adorer Allah est le but suprême en ce monde.",
+"analysis": [
+"l’adoration",
+"d’Allah",
+"est le plus haut",
+"but",
+"dans",
+"ce monde"
+]
+},
+{
+"word_id": 1940,
+"index": 0,
+"translation": "La cherté de la nourriture a touché la famille.",
+"analysis": [
+"la cherté",
+"de la nourriture",
+"a touché",
+"la",
+"famille"
+]
+},
+{
+"word_id": 1940,
+"index": 1,
+"translation": "Une hausse soudaine du prix a irrité les gens.",
+"analysis": [
+"une cherté",
+"soudaine",
+"dans",
+"le prix",
+"a irrité",
+"les gens"
+]
+},
+{
+"word_id": 1940,
+"index": 2,
+"translation": "La cherté de l’électricité a augmenté l’hiver dernier.",
+"analysis": [
+"la cherté",
+"de l’électricité",
+"a augmenté",
+"l’",
+"hiver",
+"dernier"
+]
+},
+{
+"word_id": 1941,
+"index": 0,
+"translation": "La quantité d’eau est suffisante pour tous à la maison.",
+"analysis": [
+"la quantité",
+"de l’eau",
+"est suffisante",
+"pour tous",
+"dans",
+"la maison"
+]
+},
+{
+"word_id": 1941,
+"index": 1,
+"translation": "Une grande quantité de nourriture a été posée sur la table.",
+"analysis": [
+"une quantité",
+"grande",
+"de",
+"nourriture",
+"a été posée",
+"sur",
+"la table"
+]
+},
+{
+"word_id": 1941,
+"index": 2,
+"translation": "Le nombre d’employés augmente chaque année.",
+"analysis": [
+"le nombre",
+"des employés",
+"augmente",
+"chaque",
+"année"
+]
+},
+{
+"word_id": 1942,
+"index": 0,
+"translation": "Le succès du projet est évident à la fin de l’année.",
+"analysis": [
+"le succès",
+"du projet",
+"est évident",
+"à",
+"la fin",
+"de l’année"
+]
+},
+{
+"word_id": 1942,
+"index": 1,
+"translation": "Un grand succès a été obtenu dans le concours mondial.",
+"analysis": [
+"un succès",
+"grand",
+"a été obtenu",
+"dans",
+"le concours",
+"mondial"
+]
+},
+{
+"word_id": 1942,
+"index": 2,
+"translation": "Le succès des élèves réjouit les professeurs.",
+"analysis": [
+"le succès",
+"des élèves",
+"réjouit",
+"les professeurs"
+]
+},
+{
+"word_id": 1943,
+"index": 0,
+"translation": "L’ambition du jeune homme est grande dans la quête du savoir.",
+"analysis": [
+"l’ambition",
+"du jeune homme",
+"est grande",
+"dans",
+"la quête",
+"du savoir"
+]
+},
+{
+"word_id": 1943,
+"index": 1,
+"translation": "Une forte ambition pousse l’homme au travail.",
+"analysis": [
+"une ambition",
+"forte",
+"pousse",
+"l’homme",
+"vers",
+"le travail"
+]
+},
+{
+"word_id": 1943,
+"index": 2,
+"translation": "L’élan de l’ouvrier se voit dans chaque projet.",
+"analysis": [
+"l’élan",
+"de l’ouvrier",
+"se voit",
+"dans",
+"chaque",
+"projet"
+]
+},
+{
+"word_id": 1944,
+"index": 0,
+"translation": "Le temps de l’homme est court en ce monde.",
+"analysis": [
+"le temps",
+"de l’homme",
+"est court",
+"dans",
+"ce",
+"monde"
+]
+},
+{
+"word_id": 1944,
+"index": 1,
+"translation": "Un long temps s’est écoulé depuis la construction de la pyramide.",
+"analysis": [
+"un temps",
+"long",
+"s’est écoulé",
+"depuis",
+"la construction",
+"de la pyramide"
+]
+},
+{
+"word_id": 1944,
+"index": 2,
+"translation": "L’époque de la paix reste dans la mémoire des gens.",
+"analysis": [
+"l’époque",
+"de la paix",
+"reste",
+"dans",
+"la mémoire",
+"des gens"
+]
+},
+{
+"word_id": 1945,
+"index": 0,
+"translation": "Le goût de l’artiste est raffiné dans ses œuvres.",
+"analysis": [
+"le goût",
+"de l’artiste",
+"est raffiné",
+"dans",
+"ses œuvres"
+]
+},
+{
+"word_id": 1945,
+"index": 1,
+"translation": "Un beau goût se voit dans la décoration de la maison.",
+"analysis": [
+"un goût",
+"beau",
+"se voit",
+"dans",
+"la décoration",
+"de la maison"
+]
+},
+{
+"word_id": 1945,
+"index": 2,
+"translation": "Les goûts du groupe ont différé dans le choix des vêtements.",
+"analysis": [
+"le goût",
+"du groupe",
+"a différé",
+"dans",
+"le choix",
+"des vêtements"
+]
+},
+{
+"word_id": 1946,
+"index": 0,
+"translation": "Le sentiment de joie a rempli les cœurs à la fête.",
+"analysis": [
+"le sentiment",
+"de la joie",
+"a rempli",
+"les cœurs",
+"à",
+"la fête"
+]
+},
+{
+"word_id": 1946,
+"index": 1,
+"translation": "Un profond sentiment de gratitude a uni les amis.",
+"analysis": [
+"un sentiment",
+"profond",
+"de gratitude",
+"a uni",
+"les amis"
+]
+},
+{
+"word_id": 1946,
+"index": 2,
+"translation": "Le sentiment de sécurité envahit le pays après la paix.",
+"analysis": [
+"le sentiment",
+"de la sécurité",
+"envahit",
+"le pays",
+"après",
+"la paix"
+]
+},
+{
+"word_id": 1947,
+"index": 0,
+"translation": "La victime de la guerre a tout perdu.",
+"analysis": [
+"la victime",
+"de la guerre",
+"a perdu",
+"tout",
+"chose"
+]
+},
+{
+"word_id": 1947,
+"index": 1,
+"translation": "Une victime innocente est tombée dans l’accident.",
+"analysis": [
+"une victime",
+"innocente",
+"est tombée",
+"dans",
+"l’accident"
+]
+},
+{
+"word_id": 1947,
+"index": 2,
+"translation": "La victime de l’incendie a reçu l’aide des voisins.",
+"analysis": [
+"la victime",
+"de l’incendie",
+"a reçu",
+"de l’aide",
+"de",
+"les voisins"
+]
+},
+{
+"word_id": 1948,
+"index": 0,
+"translation": "La leçon de la vie est écrite dans les anciennes histoires.",
+"analysis": [
+"la leçon",
+"de la vie",
+"est écrite",
+"dans",
+"les histoires",
+"anciennes"
+]
+},
+{
+"word_id": 1948,
+"index": 1,
+"translation": "Tous en ont tiré une profonde leçon à la fin.",
+"analysis": [
+"une leçon",
+"profonde",
+"ont tiré profit",
+"d’elle",
+"tous",
+"à",
+"la fin"
+]
+},
+{
+"word_id": 1948,
+"index": 2,
+"translation": "La leçon du passé profite à l’avenir.",
+"analysis": [
+"la leçon",
+"du passé",
+"profite",
+"à l’avenir"
+]
+},
+{
+"word_id": 1949,
+"index": 0,
+"translation": "Le discours du directeur est puissant pendant la réunion.",
+"analysis": [
+"le discours",
+"du directeur",
+"est puissant",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1949,
+"index": 1,
+"translation": "Un discours clair fait comprendre le sujet à tous.",
+"analysis": [
+"un discours",
+"clair",
+"fait comprendre",
+"à tous",
+"le sujet"
+]
+},
+{
+"word_id": 1949,
+"index": 2,
+"translation": "La poésie du poète est belle et touchante.",
+"analysis": [
+"la poésie",
+"du poète",
+"est belle",
+"et touchante"
+]
+},
+{
+"word_id": 1950,
+"index": 0,
+"translation": "Le bâtiment de l’école est neuf au centre du village.",
+"analysis": [
+"le bâtiment",
+"de l’école",
+"est neuf",
+"dans",
+"le centre",
+"du village"
+]
+},
+{
+"word_id": 1950,
+"index": 1,
+"translation": "Un grand bâtiment a été construit près de la côte.",
+"analysis": [
+"un bâtiment",
+"grand",
+"a été construit",
+"près de",
+"la côte"
+]
+},
+{
+"word_id": 1950,
+"index": 2,
+"translation": "Le bâtiment du gouvernement paraît vieux mais il est solide.",
+"analysis": [
+"le bâtiment",
+"du gouvernement",
+"paraît",
+"vieux",
+"mais il est",
+"solide"
+]
 }
 ]

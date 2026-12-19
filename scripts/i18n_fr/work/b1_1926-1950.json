@@ -1,0 +1,909 @@
+{
+ "words": {
+  "1926": [
+   "léguer",
+   "l’héritage transmis"
+  ],
+  "1927": [
+   "désespérer",
+   "le désespoir"
+  ],
+  "1928": [
+   "les gens / la famille"
+  ],
+  "1929": [
+   "la spécialité"
+  ],
+  "1930": [
+   "l’attente"
+  ],
+  "1931": [
+   "l’éducation / l’enseignement"
+  ],
+  "1932": [
+   "l’application"
+  ],
+  "1933": [
+   "l’interprétation"
+  ],
+  "1934": [
+   "le public"
+  ],
+  "1935": [
+   "l’étude"
+  ],
+  "1936": [
+   "le soin / la prise en charge"
+  ],
+  "1937": [
+   "le prix"
+  ],
+  "1938": [
+   "la loi religieuse / la charia"
+  ],
+  "1939": [
+   "le culte / l’adoration"
+  ],
+  "1940": [
+   "la cherté"
+  ],
+  "1941": [
+   "la quantité"
+  ],
+  "1942": [
+   "le succès"
+  ],
+  "1943": [
+   "l’ambition / l’énergie"
+  ],
+  "1944": [
+   "le temps / l’époque"
+  ],
+  "1945": [
+   "le goût"
+  ],
+  "1946": [
+   "le sentiment"
+  ],
+  "1947": [
+   "la victime"
+  ],
+  "1948": [
+   "la leçon / l’enseignement"
+  ],
+  "1949": [
+   "la parole / le discours"
+  ],
+  "1950": [
+   "le bâtiment"
+  ]
+ },
+ "sentences": {
+  "1926": [
+   [
+    "Le père a légué à son fils la vieille maison.",
+    [
+     "a légué",
+     "le père",
+     "à son fils",
+     "la maison",
+     "ancienne"
+    ]
+   ],
+   [
+    "Le grand-père a légué la terre à ses petits-enfants.",
+    [
+     "a légué",
+     "le grand-père",
+     "la terre",
+     "à ses petits-enfants"
+    ]
+   ],
+   [
+    "La femme a légué son argent à l’association caritative.",
+    [
+     "a légué",
+     "la femme",
+     "son argent",
+     "à l’association",
+     "de bienfaisance"
+    ]
+   ]
+  ],
+  "1927": [
+   [
+    "Le malade a désespéré de guérir après longtemps.",
+    [
+     "a désespéré",
+     "le malade",
+     "de",
+     "la guérison",
+     "après",
+     "un temps",
+     "long"
+    ]
+   ],
+   [
+    "L’élève a désespéré de résoudre le problème difficile.",
+    [
+     "a désespéré",
+     "l’élève",
+     "de",
+     "la résolution",
+     "du problème",
+     "difficile"
+    ]
+   ],
+   [
+    "L’ouvrier a désespéré de progresser dans son travail.",
+    [
+     "a désespéré",
+     "l’ouvrier",
+     "de",
+     "le progrès",
+     "dans",
+     "le travail"
+    ]
+   ]
+  ],
+  "1928": [
+   [
+    "Les gens du village s’entraident au travail.",
+    [
+     "les gens",
+     "du village",
+     "solidaires",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "La famille de l’homme habite dans une grande ville.",
+    [
+     "la famille",
+     "de l’homme",
+     "habite",
+     "dans",
+     "une ville",
+     "grande"
+    ]
+   ],
+   [
+    "Des gens nobles ont accueilli les invités avec joie.",
+    [
+     "des gens",
+     "nobles",
+     "ont accueilli",
+     "les invités",
+     "avec joie"
+    ]
+   ]
+  ],
+  "1929": [
+   [
+    "La spécialité du médecin est la chirurgie du cœur.",
+    [
+     "la spécialité",
+     "du médecin",
+     "la chirurgie",
+     "du cœur"
+    ]
+   ],
+   [
+    "Le centre moderne recherche une spécialité rare.",
+    [
+     "une spécialité",
+     "rare",
+     "recherche",
+     "le centre",
+     "moderne"
+    ]
+   ],
+   [
+    "La spécialité du professeur en langue profite aux élèves.",
+    [
+     "la spécialité",
+     "du professeur",
+     "en",
+     "la langue",
+     "profite",
+     "aux élèves"
+    ]
+   ]
+  ],
+  "1930": [
+   [
+    "L’attente des voyageurs est longue à la gare.",
+    [
+     "l’attente",
+     "des voyageurs",
+     "est longue",
+     "dans",
+     "la gare"
+    ]
+   ],
+   [
+    "Une attente patiente vaut mieux que la précipitation.",
+    [
+     "une attente",
+     "patiente",
+     "est meilleure",
+     "que",
+     "la précipitation"
+    ]
+   ],
+   [
+    "L’attente du résultat inquiète les élèves.",
+    [
+     "l’attente",
+     "du résultat",
+     "inquiète",
+     "les élèves"
+    ]
+   ]
+  ],
+  "1931": [
+   [
+    "L’éducation des enfants est nécessaire à l’école.",
+    [
+     "l’éducation",
+     "des enfants",
+     "est nécessaire",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "Une haute éducation profite à toute la société.",
+    [
+     "une éducation",
+     "supérieure",
+     "profite",
+     "à la société",
+     "entière"
+    ]
+   ],
+   [
+    "L’enseignement des langues ouvre des horizons.",
+    [
+     "l’enseignement",
+     "des langues",
+     "ouvre",
+     "les horizons"
+    ]
+   ]
+  ],
+  "1932": [
+   [
+    "L’application de la loi protège les citoyens.",
+    [
+     "l’application",
+     "de la loi",
+     "protège",
+     "les citoyens"
+    ]
+   ],
+   [
+    "Une nouvelle application a facilité le travail au bureau.",
+    [
+     "une application",
+     "nouvelle",
+     "a facilité",
+     "le travail",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "L’application de la science dans la vie favorise le progrès.",
+    [
+     "l’application",
+     "de la science",
+     "dans",
+     "la vie",
+     "augmente",
+     "le progrès"
+    ]
+   ]
+  ],
+  "1933": [
+   [
+    "L’interprétation du texte est claire dans le livre.",
+    [
+     "l’interprétation",
+     "du texte",
+     "est claire",
+     "dans",
+     "le livre"
+    ]
+   ],
+   [
+    "Une interprétation scientifique a aidé les chercheurs.",
+    [
+     "une interprétation",
+     "scientifique",
+     "a aidé",
+     "les chercheurs"
+    ]
+   ],
+   [
+    "L’interprétation des rêves est ancienne dans la culture.",
+    [
+     "l’interprétation",
+     "des rêves",
+     "est ancienne",
+     "dans",
+     "la culture"
+    ]
+   ]
+  ],
+  "1934": [
+   [
+    "Le public de la pièce a applaudi à la fin.",
+    [
+     "le public",
+     "de la pièce",
+     "a applaudi",
+     "à",
+     "la fin"
+    ]
+   ],
+   [
+    "Un large public a assisté à la fête annuelle.",
+    [
+     "un public",
+     "nombreux",
+     "a assisté",
+     "à la fête",
+     "annuelle"
+    ]
+   ],
+   [
+    "La foule des supporters s’est réjouie de la victoire de l’équipe.",
+    [
+     "la foule",
+     "des supporters",
+     "s’est réjouie",
+     "de la victoire",
+     "de l’équipe"
+    ]
+   ]
+  ],
+  "1935": [
+   [
+    "L’étude de la langue demande beaucoup de temps.",
+    [
+     "l’étude",
+     "de la langue",
+     "demande",
+     "du temps",
+     "long"
+    ]
+   ],
+   [
+    "Des études universitaires forment les experts.",
+    [
+     "des études",
+     "universitaires",
+     "forment",
+     "les experts"
+    ]
+   ],
+   [
+    "L’apprentissage des enfants commence à un jeune âge.",
+    [
+     "l’apprentissage",
+     "des enfants",
+     "commence",
+     "à",
+     "un âge",
+     "jeune"
+    ]
+   ]
+  ],
+  "1936": [
+   [
+    "Le soin des pauvres est un devoir de la société.",
+    [
+     "le soin",
+     "des pauvres",
+     "est un devoir",
+     "pour",
+     "la société"
+    ]
+   ],
+   [
+    "Des soins médicaux avancés existent à l’hôpital.",
+    [
+     "des soins",
+     "médicaux",
+     "avancés",
+     "dans",
+     "l’hôpital"
+    ]
+   ],
+   [
+    "La garde des enfants demande beaucoup de patience.",
+    [
+     "la garde",
+     "des enfants",
+     "demande",
+     "beaucoup de",
+     "patience",
+     "grande"
+    ]
+   ]
+  ],
+  "1937": [
+   [
+    "Le prix du pain est élevé aujourd’hui au marché.",
+    [
+     "le prix",
+     "du pain",
+     "est élevé",
+     "sur",
+     "le marché",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Un prix raisonnable a attiré les clients.",
+    [
+     "un prix",
+     "raisonnable",
+     "a attiré",
+     "les clients"
+    ]
+   ],
+   [
+    "Le prix du médicament est élevé à la pharmacie.",
+    [
+     "le prix",
+     "du médicament",
+     "est cher",
+     "dans",
+     "la pharmacie"
+    ]
+   ]
+  ],
+  "1938": [
+   [
+    "La charia est la source de la législation dans le pays.",
+    [
+     "la charia",
+     "de l’islam",
+     "la source",
+     "de la législation",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Une ancienne loi religieuse régit la vie des gens.",
+    [
+     "une loi religieuse",
+     "ancienne",
+     "régit",
+     "la vie",
+     "des gens"
+    ]
+   ],
+   [
+    "L’ordre juridique doit être respecté dans l’État.",
+    [
+     "l’ordre juridique",
+     "de la règle",
+     "est obligatoire",
+     "le respect",
+     "dans",
+     "l’État"
+    ]
+   ]
+  ],
+  "1939": [
+   [
+    "L’adoration de l’individu est sincère dans le temple.",
+    [
+     "l’adoration",
+     "de l’individu",
+     "est sincère",
+     "dans",
+     "le temple"
+    ]
+   ],
+   [
+    "Une adoration spirituelle remplit le cœur de paix.",
+    [
+     "une adoration",
+     "spirituelle",
+     "remplit",
+     "le cœur",
+     "de paix"
+    ]
+   ],
+   [
+    "Adorer Allah est le but suprême en ce monde.",
+    [
+     "l’adoration",
+     "d’Allah",
+     "est le plus haut",
+     "but",
+     "dans",
+     "ce monde"
+    ]
+   ]
+  ],
+  "1940": [
+   [
+    "La cherté de la nourriture a touché la famille.",
+    [
+     "la cherté",
+     "de la nourriture",
+     "a touché",
+     "la",
+     "famille"
+    ]
+   ],
+   [
+    "Une hausse soudaine du prix a irrité les gens.",
+    [
+     "une cherté",
+     "soudaine",
+     "dans",
+     "le prix",
+     "a irrité",
+     "les gens"
+    ]
+   ],
+   [
+    "La cherté de l’électricité a augmenté l’hiver dernier.",
+    [
+     "la cherté",
+     "de l’électricité",
+     "a augmenté",
+     "l’",
+     "hiver",
+     "dernier"
+    ]
+   ]
+  ],
+  "1941": [
+   [
+    "La quantité d’eau est suffisante pour tous à la maison.",
+    [
+     "la quantité",
+     "de l’eau",
+     "est suffisante",
+     "pour tous",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "Une grande quantité de nourriture a été posée sur la table.",
+    [
+     "une quantité",
+     "grande",
+     "de",
+     "nourriture",
+     "a été posée",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "Le nombre d’employés augmente chaque année.",
+    [
+     "le nombre",
+     "des employés",
+     "augmente",
+     "chaque",
+     "année"
+    ]
+   ]
+  ],
+  "1942": [
+   [
+    "Le succès du projet est évident à la fin de l’année.",
+    [
+     "le succès",
+     "du projet",
+     "est évident",
+     "à",
+     "la fin",
+     "de l’année"
+    ]
+   ],
+   [
+    "Un grand succès a été obtenu dans le concours mondial.",
+    [
+     "un succès",
+     "grand",
+     "a été obtenu",
+     "dans",
+     "le concours",
+     "mondial"
+    ]
+   ],
+   [
+    "Le succès des élèves réjouit les professeurs.",
+    [
+     "le succès",
+     "des élèves",
+     "réjouit",
+     "les professeurs"
+    ]
+   ]
+  ],
+  "1943": [
+   [
+    "L’ambition du jeune homme est grande dans la quête du savoir.",
+    [
+     "l’ambition",
+     "du jeune homme",
+     "est grande",
+     "dans",
+     "la quête",
+     "du savoir"
+    ]
+   ],
+   [
+    "Une forte ambition pousse l’homme au travail.",
+    [
+     "une ambition",
+     "forte",
+     "pousse",
+     "l’homme",
+     "vers",
+     "le travail"
+    ]
+   ],
+   [
+    "L’élan de l’ouvrier se voit dans chaque projet.",
+    [
+     "l’élan",
+     "de l’ouvrier",
+     "se voit",
+     "dans",
+     "chaque",
+     "projet"
+    ]
+   ]
+  ],
+  "1944": [
+   [
+    "Le temps de l’homme est court en ce monde.",
+    [
+     "le temps",
+     "de l’homme",
+     "est court",
+     "dans",
+     "ce",
+     "monde"
+    ]
+   ],
+   [
+    "Un long temps s’est écoulé depuis la construction de la pyramide.",
+    [
+     "un temps",
+     "long",
+     "s’est écoulé",
+     "depuis",
+     "la construction",
+     "de la pyramide"
+    ]
+   ],
+   [
+    "L’époque de la paix reste dans la mémoire des gens.",
+    [
+     "l’époque",
+     "de la paix",
+     "reste",
+     "dans",
+     "la mémoire",
+     "des gens"
+    ]
+   ]
+  ],
+  "1945": [
+   [
+    "Le goût de l’artiste est raffiné dans ses œuvres.",
+    [
+     "le goût",
+     "de l’artiste",
+     "est raffiné",
+     "dans",
+     "ses œuvres"
+    ]
+   ],
+   [
+    "Un beau goût se voit dans la décoration de la maison.",
+    [
+     "un goût",
+     "beau",
+     "se voit",
+     "dans",
+     "la décoration",
+     "de la maison"
+    ]
+   ],
+   [
+    "Les goûts du groupe ont différé dans le choix des vêtements.",
+    [
+     "le goût",
+     "du groupe",
+     "a différé",
+     "dans",
+     "le choix",
+     "des vêtements"
+    ]
+   ]
+  ],
+  "1946": [
+   [
+    "Le sentiment de joie a rempli les cœurs à la fête.",
+    [
+     "le sentiment",
+     "de la joie",
+     "a rempli",
+     "les cœurs",
+     "à",
+     "la fête"
+    ]
+   ],
+   [
+    "Un profond sentiment de gratitude a uni les amis.",
+    [
+     "un sentiment",
+     "profond",
+     "de gratitude",
+     "a uni",
+     "les amis"
+    ]
+   ],
+   [
+    "Le sentiment de sécurité envahit le pays après la paix.",
+    [
+     "le sentiment",
+     "de la sécurité",
+     "envahit",
+     "le pays",
+     "après",
+     "la paix"
+    ]
+   ]
+  ],
+  "1947": [
+   [
+    "La victime de la guerre a tout perdu.",
+    [
+     "la victime",
+     "de la guerre",
+     "a perdu",
+     "tout",
+     "chose"
+    ]
+   ],
+   [
+    "Une victime innocente est tombée dans l’accident.",
+    [
+     "une victime",
+     "innocente",
+     "est tombée",
+     "dans",
+     "l’accident"
+    ]
+   ],
+   [
+    "La victime de l’incendie a reçu l’aide des voisins.",
+    [
+     "la victime",
+     "de l’incendie",
+     "a reçu",
+     "de l’aide",
+     "de",
+     "les voisins"
+    ]
+   ]
+  ],
+  "1948": [
+   [
+    "La leçon de la vie est écrite dans les anciennes histoires.",
+    [
+     "la leçon",
+     "de la vie",
+     "est écrite",
+     "dans",
+     "les histoires",
+     "anciennes"
+    ]
+   ],
+   [
+    "Tous en ont tiré une profonde leçon à la fin.",
+    [
+     "une leçon",
+     "profonde",
+     "ont tiré profit",
+     "d’elle",
+     "tous",
+     "à",
+     "la fin"
+    ]
+   ],
+   [
+    "La leçon du passé profite à l’avenir.",
+    [
+     "la leçon",
+     "du passé",
+     "profite",
+     "à l’avenir"
+    ]
+   ]
+  ],
+  "1949": [
+   [
+    "Le discours du directeur est puissant pendant la réunion.",
+    [
+     "le discours",
+     "du directeur",
+     "est puissant",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Un discours clair fait comprendre le sujet à tous.",
+    [
+     "un discours",
+     "clair",
+     "fait comprendre",
+     "à tous",
+     "le sujet"
+    ]
+   ],
+   [
+    "La poésie du poète est belle et touchante.",
+    [
+     "la poésie",
+     "du poète",
+     "est belle",
+     "et touchante"
+    ]
+   ]
+  ],
+  "1950": [
+   [
+    "Le bâtiment de l’école est neuf au centre du village.",
+    [
+     "le bâtiment",
+     "de l’école",
+     "est neuf",
+     "dans",
+     "le centre",
+     "du village"
+    ]
+   ],
+   [
+    "Un grand bâtiment a été construit près de la côte.",
+    [
+     "un bâtiment",
+     "grand",
+     "a été construit",
+     "près de",
+     "la côte"
+    ]
+   ],
+   [
+    "Le bâtiment du gouvernement paraît vieux mais il est solide.",
+    [
+     "le bâtiment",
+     "du gouvernement",
+     "paraît",
+     "vieux",
+     "mais il est",
+     "solide"
+    ]
+   ]
+  ]
+ }
+}
