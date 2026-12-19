@@ -1,0 +1,1645 @@
+{
+ "words": {
+  "901": [
+   "fin / délicat"
+  ],
+  "902": [
+   "épais / grossier"
+  ],
+  "903": [
+   "mince / svelte"
+  ],
+  "904": [
+   "gros / gras (personne)"
+  ],
+  "905": [
+   "indolent / inactif"
+  ],
+  "906": [
+   "affectueux / aimable"
+  ],
+  "907": [
+   "violent / fort"
+  ],
+  "908": [
+   "facile / insignifiant"
+  ],
+  "909": [
+   "vénérable / grand"
+  ],
+  "910": [
+   "prendre (une décision) / adopter",
+   "le fait de prendre"
+  ],
+  "911": [
+   "sortir / extraire",
+   "l’extraction"
+  ],
+  "912": [
+   "atteindre / comprendre",
+   "l’atteinte"
+  ],
+  "913": [
+   "répondre / donner suite",
+   "la réponse"
+  ],
+  "914": [
+   "exprimer",
+   "l’expression"
+  ],
+  "915": [
+   "considérer comme",
+   "la considération"
+  ],
+  "916": [
+   "contenir / comprendre",
+   "le fait de contenir"
+  ],
+  "917": [
+   "inclure / rassembler",
+   "le fait de rassembler"
+  ],
+  "918": [
+   "contenir",
+   "le fait de contenir"
+  ],
+  "919": [
+   "tirer",
+   "le tirage"
+  ],
+  "920": [
+   "tirer / attirer",
+   "l’attraction"
+  ],
+  "921": [
+   "jeter / lancer",
+   "le jet"
+  ],
+  "922": [
+   "publier / diffuser",
+   "la publication"
+  ],
+  "923": [
+   "se répandre",
+   "la propagation"
+  ],
+  "924": [
+   "compter sur",
+   "la confiance"
+  ],
+  "925": [
+   "s’appuyer sur",
+   "l’appui"
+  ],
+  "926": [
+   "affronter",
+   "la confrontation"
+  ],
+  "927": [
+   "consacrer / se spécialiser",
+   "la spécialisation"
+  ],
+  "928": [
+   "investir / exploiter",
+   "l’investissement"
+  ],
+  "929": [
+   "se contenter",
+   "la suffisance"
+  ],
+  "930": [
+   "diminuer / manquer",
+   "le manque"
+  ],
+  "931": [
+   "s’élargir",
+   "l’élargissement"
+  ],
+  "932": [
+   "dépasser",
+   "le dépassement"
+  ],
+  "933": [
+   "traverser",
+   "la traversée"
+  ],
+  "934": [
+   "plaire / impressionner",
+   "le plaisir"
+  ],
+  "935": [
+   "sourire",
+   "le sourire"
+  ],
+  "936": [
+   "dire adieu",
+   "les adieux"
+  ],
+  "937": [
+   "célébrer",
+   "la célébration"
+  ],
+  "938": [
+   "pêcher / chasser",
+   "la chasse"
+  ],
+  "939": [
+   "recevoir (en hôte) / inviter",
+   "l’accueil"
+  ],
+  "940": [
+   "discuter / débattre",
+   "la discussion"
+  ],
+  "941": [
+   "consulter",
+   "la consultation"
+  ],
+  "942": [
+   "contribuer",
+   "la contribution"
+  ],
+  "943": [
+   "transformer / détourner",
+   "la transformation"
+  ],
+  "944": [
+   "l’avion"
+  ],
+  "945": [
+   "la monnaie"
+  ],
+  "946": [
+   "le contrat"
+  ],
+  "947": [
+   "l’accord"
+  ],
+  "948": [
+   "le prêt / le crédit"
+  ],
+  "949": [
+   "l’égalité"
+  ],
+  "950": [
+   "la justice"
+  ]
+ },
+ "sentences": {
+  "901": [
+   [
+    "Le tissu est fin.",
+    [
+     "le tissu",
+     "fin"
+    ]
+   ],
+   [
+    "Le papier est fin.",
+    [
+     "le papier",
+     "fin"
+    ]
+   ],
+   [
+    "Le jeune homme était délicat.",
+    [
+     "était",
+     "le jeune homme",
+     "délicat"
+    ]
+   ]
+  ],
+  "902": [
+   [
+    "Le mur est épais.",
+    [
+     "le mur",
+     "épais"
+    ]
+   ],
+   [
+    "La corde est épaisse et solide.",
+    [
+     "la corde",
+     "épaisse",
+     "et solide"
+    ]
+   ],
+   [
+    "La voix de l’homme est rauque.",
+    [
+     "la voix",
+     "de l’homme",
+     "rauque"
+    ]
+   ]
+  ],
+  "903": [
+   [
+    "Le garçon est mince.",
+    [
+     "le garçon",
+     "mince"
+    ]
+   ],
+   [
+    "Le jeune homme mince court vite.",
+    [
+     "le jeune homme",
+     "mince",
+     "court",
+     "vite"
+    ]
+   ],
+   [
+    "L’homme était maigre à cause du voyage.",
+    [
+     "était",
+     "l’homme",
+     "maigre",
+     "à cause de",
+     "le voyage"
+    ]
+   ]
+  ],
+  "904": [
+   [
+    "L’homme est gros.",
+    [
+     "l’homme",
+     "gros"
+    ]
+   ],
+   [
+    "Le gros chat mange beaucoup.",
+    [
+     "le chat",
+     "gros",
+     "mange",
+     "beaucoup"
+    ]
+   ],
+   [
+    "L’homme gros a besoin de sport.",
+    [
+     "l’homme",
+     "gros",
+     "a besoin",
+     "de",
+     "sport"
+    ]
+   ]
+  ],
+  "905": [
+   [
+    "L’ouvrier est indolent au travail.",
+    [
+     "l’ouvrier",
+     "indolent",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "L’élève paresseux ne réussit pas.",
+    [
+     "l’élève",
+     "paresseux",
+     "ne pas",
+     "réussit"
+    ]
+   ],
+   [
+    "Les gens détestent le paresseux.",
+    [
+     "les gens",
+     "détestent",
+     "le paresseux"
+    ]
+   ]
+  ],
+  "906": [
+   [
+    "L’homme est aimable avec les gens.",
+    [
+     "l’homme",
+     "aimable",
+     "avec",
+     "les gens"
+    ]
+   ],
+   [
+    "Le voisin est affectueux avec les enfants.",
+    [
+     "le voisin",
+     "affectueux",
+     "avec",
+     "les enfants"
+    ]
+   ],
+   [
+    "La mère est affectueuse avec son enfant.",
+    [
+     "la mère",
+     "affectueuse",
+     "avec",
+     "son enfant"
+    ]
+   ]
+  ],
+  "907": [
+   [
+    "Le froid est vif en hiver.",
+    [
+     "le froid",
+     "vif",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "La pluie était forte la nuit.",
+    [
+     "était",
+     "la pluie",
+     "forte",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "La douleur est forte chez le malade.",
+    [
+     "la douleur",
+     "forte",
+     "chez",
+     "le malade"
+    ]
+   ]
+  ],
+  "908": [
+   [
+    "Le travail est facile.",
+    [
+     "le travail",
+     "facile"
+    ]
+   ],
+   [
+    "La chose est facile.",
+    [
+     "la chose",
+     "facile"
+    ]
+   ],
+   [
+    "Ce n’est pas rien.",
+    [
+     "ceci",
+     "n’est pas",
+     "quelque chose",
+     "d’insignifiant"
+    ]
+   ]
+  ],
+  "909": [
+   [
+    "La grande action impressionne les gens.",
+    [
+     "l’action",
+     "grande",
+     "impressionne",
+     "les gens"
+    ]
+   ],
+   [
+    "La chose est vénérable aux yeux des gens.",
+    [
+     "la chose",
+     "vénérable",
+     "dans",
+     "le regard",
+     "des gens"
+    ]
+   ],
+   [
+    "L’homme était respecté parmi les gens.",
+    [
+     "était",
+     "l’homme",
+     "respecté",
+     "parmi",
+     "les gens"
+    ]
+   ]
+  ],
+  "910": [
+   [
+    "L’homme a pris une décision.",
+    [
+     "a pris",
+     "l’homme",
+     "une décision"
+    ]
+   ],
+   [
+    "Le gouvernement a pris une nouvelle mesure.",
+    [
+     "a pris",
+     "le gouvernement",
+     "une mesure",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Nous avons pris cette maison comme demeure.",
+    [
+     "nous avons pris",
+     "cette",
+     "maison",
+     "comme demeure"
+    ]
+   ]
+  ],
+  "911": [
+   [
+    "L’homme a sorti la clé de la poche.",
+    [
+     "a sorti",
+     "l’homme",
+     "la clé",
+     "de",
+     "la poche"
+    ]
+   ],
+   [
+    "La femme a sorti le livre du sac.",
+    [
+     "a sorti",
+     "la femme",
+     "le livre",
+     "de",
+     "le sac"
+    ]
+   ],
+   [
+    "Nous avons tiré l’eau du puits.",
+    [
+     "nous avons tiré",
+     "l’eau",
+     "de",
+     "le puits"
+    ]
+   ]
+  ],
+  "912": [
+   [
+    "L’homme a compris la vérité après réflexion.",
+    [
+     "a compris",
+     "l’homme",
+     "la vérité",
+     "après",
+     "la réflexion"
+    ]
+   ],
+   [
+    "Nous avons attrapé le train à temps.",
+    [
+     "nous avons attrapé",
+     "le train",
+     "à temps"
+    ]
+   ],
+   [
+    "L’élève a compris le sens de la leçon.",
+    [
+     "a compris",
+     "l’élève",
+     "le sens",
+     "de la leçon"
+    ]
+   ]
+  ],
+  "913": [
+   [
+    "L’homme a répondu à l’appel.",
+    [
+     "a répondu",
+     "l’homme",
+     "à l’appel"
+    ]
+   ],
+   [
+    "Le gouvernement a répondu aux revendications du peuple.",
+    [
+     "a répondu",
+     "le gouvernement",
+     "aux revendications",
+     "du peuple"
+    ]
+   ],
+   [
+    "Nous avons répondu à l’invitation de l’ami.",
+    [
+     "nous avons répondu",
+     "à l’invitation",
+     "de l’ami"
+    ]
+   ]
+  ],
+  "914": [
+   [
+    "L’homme a exprimé son idée.",
+    [
+     "a exprimé",
+     "l’homme",
+     "sur",
+     "son idée"
+    ]
+   ],
+   [
+    "La fille a exprimé sa joie en riant.",
+    [
+     "a exprimé",
+     "la fille",
+     "sur",
+     "sa joie",
+     "par le rire"
+    ]
+   ],
+   [
+    "Nous avons exprimé notre opinion pendant la réunion.",
+    [
+     "nous avons exprimé",
+     "sur",
+     "notre opinion",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "915": [
+   [
+    "L’homme a considéré le sujet comme important.",
+    [
+     "a considéré",
+     "l’homme",
+     "le sujet",
+     "important"
+    ]
+   ],
+   [
+    "Nous avons considéré le voyage comme nécessaire.",
+    [
+     "nous avons considéré",
+     "le voyage",
+     "comme nécessaire"
+    ]
+   ],
+   [
+    "Les gens ont considéré l’homme comme un chef.",
+    [
+     "ont considéré",
+     "les gens",
+     "l’homme",
+     "comme chef"
+    ]
+   ]
+  ],
+  "916": [
+   [
+    "Le livre contenait cinq chapitres.",
+    [
+     "contenait",
+     "le livre",
+     "sur",
+     "cinq",
+     "chapitres"
+    ]
+   ],
+   [
+    "La séance comprenait une longue discussion.",
+    [
+     "comprenait",
+     "la réunion",
+     "une",
+     "discussion",
+     "longue"
+    ]
+   ],
+   [
+    "La maison comprenait trois pièces.",
+    [
+     "comprenait",
+     "la maison",
+     "sur",
+     "trois",
+     "pièces"
+    ]
+   ]
+  ],
+  "917": [
+   [
+    "Le livre comprenait de nombreuses histoires.",
+    [
+     "comprenait",
+     "le livre",
+     "des histoires",
+     "nombreuses"
+    ]
+   ],
+   [
+    "Le groupe comptait cinq membres.",
+    [
+     "comptait",
+     "le groupe",
+     "cinq",
+     "membres"
+    ]
+   ],
+   [
+    "L’homme a serré son enfant contre sa poitrine.",
+    [
+     "a serré",
+     "l’homme",
+     "son enfant",
+     "contre",
+     "sa poitrine"
+    ]
+   ]
+  ],
+  "918": [
+   [
+    "La caisse contenait des objets précieux.",
+    [
+     "contenait",
+     "la caisse",
+     "sur",
+     "des objets",
+     "précieux"
+    ]
+   ],
+   [
+    "Le jardin contenait beaucoup d’arbres.",
+    [
+     "contenait",
+     "le jardin",
+     "sur",
+     "des arbres",
+     "nombreux"
+    ]
+   ],
+   [
+    "La leçon contenait des exemples clairs.",
+    [
+     "contenait",
+     "la leçon",
+     "sur",
+     "des exemples",
+     "clairs"
+    ]
+   ]
+  ],
+  "919": [
+   [
+    "L’homme a tiré la corde.",
+    [
+     "a tiré",
+     "l’homme",
+     "la corde"
+    ]
+   ],
+   [
+    "La femme a tiré la chaise vers la porte.",
+    [
+     "a tiré",
+     "la femme",
+     "la chaise",
+     "vers",
+     "la porte"
+    ]
+   ],
+   [
+    "Nous avons retiré l’argent de la banque.",
+    [
+     "nous avons retiré",
+     "l’argent",
+     "de",
+     "la banque"
+    ]
+   ]
+  ],
+  "920": [
+   [
+    "L’homme a tiré le chariot avec la corde.",
+    [
+     "a tiré",
+     "l’homme",
+     "le chariot",
+     "avec la corde"
+    ]
+   ],
+   [
+    "L’aimant a attiré le fer.",
+    [
+     "a attiré",
+     "l’aimant",
+     "le fer",
+     "vers lui"
+    ]
+   ],
+   [
+    "L’homme a attiré la main de l’enfant vers lui.",
+    [
+     "a attiré",
+     "l’homme",
+     "la main",
+     "de l’enfant",
+     "vers lui"
+    ]
+   ]
+  ],
+  "921": [
+   [
+    "Le garçon a jeté la pierre dans la mer.",
+    [
+     "a jeté",
+     "le garçon",
+     "la pierre",
+     "dans",
+     "la mer"
+    ]
+   ],
+   [
+    "L’enseignante a posé la question aux élèves.",
+    [
+     "a posé",
+     "l’enseignante",
+     "la question",
+     "aux",
+     "élèves"
+    ]
+   ],
+   [
+    "Nous avons jeté les déchets dans le panier.",
+    [
+     "nous avons jeté",
+     "les déchets",
+     "dans",
+     "le panier"
+    ]
+   ]
+  ],
+  "922": [
+   [
+    "L’auteur a publié un nouveau livre.",
+    [
+     "a publié",
+     "l’auteur",
+     "un livre",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le journal a diffusé la nouvelle.",
+    [
+     "a diffusé",
+     "le journal",
+     "la nouvelle"
+    ]
+   ],
+   [
+    "Nous avons diffusé le savoir parmi les gens.",
+    [
+     "nous avons diffusé",
+     "le savoir",
+     "parmi",
+     "les gens"
+    ]
+   ]
+  ],
+  "923": [
+   [
+    "La nouvelle s’est répandue dans la ville.",
+    [
+     "s’est répandue",
+     "la nouvelle",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "La culture s’est répandue parmi les jeunes.",
+    [
+     "s’est répandue",
+     "la culture",
+     "parmi",
+     "les jeunes"
+    ]
+   ],
+   [
+    "La lumière s’est répandue partout.",
+    [
+     "s’est répandue",
+     "la lumière",
+     "dans",
+     "chaque",
+     "endroit"
+    ]
+   ]
+  ],
+  "924": [
+   [
+    "L’homme a compté sur lui-même.",
+    [
+     "a compté",
+     "l’homme",
+     "sur",
+     "lui-même"
+    ]
+   ],
+   [
+    "La famille a compté sur l’agriculture.",
+    [
+     "a compté",
+     "la famille",
+     "sur",
+     "l’agriculture"
+    ]
+   ],
+   [
+    "Nous nous sommes fiés à la carte pendant le voyage.",
+    [
+     "nous nous sommes fiés",
+     "sur",
+     "la carte",
+     "pendant",
+     "le voyage"
+    ]
+   ]
+  ],
+  "925": [
+   [
+    "L’homme s’est appuyé contre le mur.",
+    [
+     "s’est appuyé",
+     "l’homme",
+     "sur",
+     "le mur"
+    ]
+   ],
+   [
+    "La femme s’est appuyée sur le bâton.",
+    [
+     "s’est appuyée",
+     "la femme",
+     "sur",
+     "le bâton"
+    ]
+   ],
+   [
+    "Nous nous sommes appuyés sur l’expérience dans le travail.",
+    [
+     "nous nous sommes appuyés",
+     "sur",
+     "l’expérience",
+     "dans",
+     "le travail"
+    ]
+   ]
+  ],
+  "926": [
+   [
+    "L’homme a affronté les difficultés avec patience.",
+    [
+     "a affronté",
+     "l’homme",
+     "les difficultés",
+     "avec patience"
+    ]
+   ],
+   [
+    "La femme a affronté le problème avec intelligence.",
+    [
+     "a affronté",
+     "la femme",
+     "le problème",
+     "avec intelligence"
+    ]
+   ],
+   [
+    "Nous avons accueilli l’invité à la porte.",
+    [
+     "nous avons accueilli",
+     "l’invité",
+     "à",
+     "la porte"
+    ]
+   ]
+  ],
+  "927": [
+   [
+    "L’homme a consacré du temps à la lecture.",
+    [
+     "a consacré",
+     "l’homme",
+     "du temps",
+     "à la lecture"
+    ]
+   ],
+   [
+    "Le gouvernement a consacré de l’argent aux écoles.",
+    [
+     "a consacré",
+     "le gouvernement",
+     "de l’argent",
+     "aux écoles"
+    ]
+   ],
+   [
+    "Nous avons réservé cette chambre aux invités.",
+    [
+     "nous avons réservé",
+     "cette",
+     "chambre",
+     "aux invités"
+    ]
+   ]
+  ],
+  "928": [
+   [
+    "L’homme a investi son argent dans le commerce.",
+    [
+     "a investi",
+     "l’homme",
+     "son argent",
+     "dans",
+     "le commerce"
+    ]
+   ],
+   [
+    "L’entreprise a investi dans l’usine.",
+    [
+     "a investi",
+     "l’entreprise",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Nous avons mis le temps à profit pour apprendre.",
+    [
+     "nous avons mis à profit",
+     "le temps",
+     "pour",
+     "l’apprentissage"
+    ]
+   ]
+  ],
+  "929": [
+   [
+    "L’homme s’est contenté de peu.",
+    [
+     "s’est contenté",
+     "l’homme",
+     "de peu"
+    ]
+   ],
+   [
+    "La femme s’est contentée de cette quantité.",
+    [
+     "s’est contentée",
+     "la femme",
+     "de cette",
+     "quantité"
+    ]
+   ],
+   [
+    "Nous nous sommes contentés de la réponse courte.",
+    [
+     "nous nous sommes contentés",
+     "de la réponse",
+     "courte"
+    ]
+   ]
+  ],
+  "930": [
+   [
+    "L’eau du puits a diminué.",
+    [
+     "a diminué",
+     "l’eau",
+     "dans",
+     "le puits"
+    ]
+   ],
+   [
+    "Les prix ont baissé après la fête.",
+    [
+     "ont baissé",
+     "les prix",
+     "après",
+     "la fête"
+    ]
+   ],
+   [
+    "Cette année, le blé a manqué chez nous.",
+    [
+     "a manqué",
+     "chez nous",
+     "le blé",
+     "cette",
+     "année"
+    ]
+   ]
+  ],
+  "931": [
+   [
+    "La route s’est élargie après la réparation.",
+    [
+     "s’est élargie",
+     "la route",
+     "après",
+     "la réparation"
+    ]
+   ],
+   [
+    "La ville s’est étendue ces dernières années.",
+    [
+     "s’est étendue",
+     "la ville",
+     "dans",
+     "les années",
+     "dernières"
+    ]
+   ],
+   [
+    "La maison est devenue plus spacieuse après l’extension.",
+    [
+     "est devenue plus spacieuse",
+     "la maison",
+     "après",
+     "l’extension"
+    ]
+   ]
+  ],
+  "932": [
+   [
+    "Le nombre des élèves a dépassé cinq cents.",
+    [
+     "a dépassé",
+     "le nombre",
+     "des élèves",
+     "cinq cents"
+    ]
+   ],
+   [
+    "Les dépenses ont dépassé les revenus.",
+    [
+     "ont dépassé",
+     "les dépenses",
+     "les revenus"
+    ]
+   ],
+   [
+    "Nous avons surmonté les problèmes avec patience.",
+    [
+     "nous avons surmonté",
+     "les problèmes",
+     "par la patience"
+    ]
+   ]
+  ],
+  "933": [
+   [
+    "L’homme a traversé le fleuve en barque.",
+    [
+     "a traversé",
+     "l’homme",
+     "le fleuve",
+     "en barque"
+    ]
+   ],
+   [
+    "La voiture a traversé le pont.",
+    [
+     "a traversé",
+     "la voiture",
+     "le pont"
+    ]
+   ],
+   [
+    "Nous avons traversé le désert en trois jours.",
+    [
+     "nous avons traversé",
+     "le désert",
+     "en",
+     "trois",
+     "jours"
+    ]
+   ]
+  ],
+  "934": [
+   [
+    "Ce livre m’a plu.",
+    [
+     "ce",
+     "le livre",
+     "m’a plu"
+    ]
+   ],
+   [
+    "Le cadeau a impressionné la femme.",
+    [
+     "le cadeau",
+     "a impressionné",
+     "la femme"
+    ]
+   ],
+   [
+    "Le beau paysage nous a plu.",
+    [
+     "nous a plu",
+     "le paysage",
+     "beau"
+    ]
+   ]
+  ],
+  "935": [
+   [
+    "Le garçon a souri à sa mère.",
+    [
+     "a souri",
+     "le garçon",
+     "à sa mère"
+    ]
+   ],
+   [
+    "La femme a souri de bonheur.",
+    [
+     "a souri",
+     "la femme",
+     "de bonheur"
+    ]
+   ],
+   [
+    "Nous avons souri lors de la rencontre.",
+    [
+     "nous avons souri",
+     "à",
+     "la rencontre"
+    ]
+   ]
+  ],
+  "936": [
+   [
+    "L’homme a dit adieu à son ami à l’aéroport.",
+    [
+     "a dit adieu",
+     "l’homme",
+     "à son ami",
+     "à",
+     "l’aéroport"
+    ]
+   ],
+   [
+    "La famille a salué les invités à la porte.",
+    [
+     "a dit adieu",
+     "la famille",
+     "les invités",
+     "à",
+     "la porte"
+    ]
+   ],
+   [
+    "Nous avons dit adieu à nos amis à la gare.",
+    [
+     "nous avons dit adieu",
+     "à nos amis",
+     "à",
+     "la gare"
+    ]
+   ]
+  ],
+  "937": [
+   [
+    "Les gens ont célébré la fête sur la place.",
+    [
+     "ont célébré",
+     "les gens",
+     "la fête",
+     "sur",
+     "la place"
+    ]
+   ],
+   [
+    "La famille a célébré le mariage de son fils.",
+    [
+     "a célébré",
+     "la famille",
+     "le mariage",
+     "de son fils"
+    ]
+   ],
+   [
+    "Nous avons fêté la réussite à l’école.",
+    [
+     "nous avons fêté",
+     "la réussite",
+     "à",
+     "l’école"
+    ]
+   ]
+  ],
+  "938": [
+   [
+    "Le pêcheur a pris des poissons dans la mer.",
+    [
+     "a pris",
+     "le pêcheur",
+     "les poissons",
+     "dans",
+     "la mer"
+    ]
+   ],
+   [
+    "Le chat a attrapé la souris la nuit.",
+    [
+     "a attrapé",
+     "le chat",
+     "la souris",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Nous avons attrapé un oiseau dans la forêt.",
+    [
+     "nous avons attrapé",
+     "un oiseau",
+     "dans",
+     "la forêt"
+    ]
+   ]
+  ],
+  "939": [
+   [
+    "L’homme a reçu ses invités chez lui.",
+    [
+     "a reçu",
+     "l’homme",
+     "ses invités",
+     "dans",
+     "sa maison"
+    ]
+   ],
+   [
+    "La famille a invité le voisin à déjeuner.",
+    [
+     "a invité",
+     "la famille",
+     "le voisin",
+     "à",
+     "le déjeuner"
+    ]
+   ],
+   [
+    "Nous avons reçu les amis pendant les vacances.",
+    [
+     "nous avons reçu",
+     "les amis",
+     "pendant",
+     "les vacances"
+    ]
+   ]
+  ],
+  "940": [
+   [
+    "Les scientifiques ont discuté du sujet pendant la réunion.",
+    [
+     "ont discuté",
+     "les scientifiques",
+     "le sujet",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "La commission a examiné le projet avec soin.",
+    [
+     "a examiné",
+     "la commission",
+     "le projet",
+     "avec soin"
+    ]
+   ],
+   [
+    "Nous avons discuté de l’affaire avec le directeur.",
+    [
+     "nous avons discuté",
+     "l’affaire",
+     "avec",
+     "le directeur"
+    ]
+   ]
+  ],
+  "941": [
+   [
+    "L’homme a consulté le médecin à propos de la maladie.",
+    [
+     "a consulté",
+     "l’homme",
+     "le médecin",
+     "sur",
+     "la maladie"
+    ]
+   ],
+   [
+    "La femme a consulté l’enseignante au sujet du livre.",
+    [
+     "a consulté",
+     "la femme",
+     "l’enseignante",
+     "au sujet de",
+     "le livre"
+    ]
+   ],
+   [
+    "Nous avons consulté l’expert avant la décision.",
+    [
+     "nous avons consulté",
+     "l’expert",
+     "avant",
+     "la décision"
+    ]
+   ]
+  ],
+  "942": [
+   [
+    "L’homme a contribué à la construction de l’école.",
+    [
+     "a contribué",
+     "l’homme",
+     "à",
+     "la construction",
+     "de l’école"
+    ]
+   ],
+   [
+    "La femme a contribué à l’action caritative.",
+    [
+     "a contribué",
+     "la femme",
+     "à",
+     "l’action",
+     "caritative"
+    ]
+   ],
+   [
+    "Nous avons contribué à l’aide après l’événement.",
+    [
+     "nous avons contribué",
+     "à",
+     "l’aide",
+     "après",
+     "l’événement"
+    ]
+   ]
+  ],
+  "943": [
+   [
+    "L’homme a transformé le champ en jardin.",
+    [
+     "a transformé",
+     "l’homme",
+     "le champ",
+     "en",
+     "jardin"
+    ]
+   ],
+   [
+    "L’entreprise a détourné la route dans une autre direction.",
+    [
+     "a détourné",
+     "l’entreprise",
+     "la route",
+     "vers",
+     "une direction",
+     "autre"
+    ]
+   ],
+   [
+    "Nous avons transformé les paroles en actes.",
+    [
+     "nous avons transformé",
+     "les paroles",
+     "en",
+     "acte"
+    ]
+   ]
+  ],
+  "944": [
+   [
+    "L’avion est grand et beau.",
+    [
+     "l’avion",
+     "grand",
+     "et beau"
+    ]
+   ],
+   [
+    "Nous avons voyagé en avion jusqu’au Caire.",
+    [
+     "nous avons voyagé",
+     "en avion",
+     "vers",
+     "Le Caire"
+    ]
+   ],
+   [
+    "L’avion a atterri à l’aéroport.",
+    [
+     "a atterri",
+     "l’avion",
+     "à",
+     "l’aéroport"
+    ]
+   ]
+  ],
+  "945": [
+   [
+    "La monnaie est importante dans le commerce.",
+    [
+     "la monnaie",
+     "importante",
+     "dans",
+     "le commerce"
+    ]
+   ],
+   [
+    "Nous avons changé la monnaie à la banque avant le voyage.",
+    [
+     "nous avons changé",
+     "la monnaie",
+     "à",
+     "la banque",
+     "avant",
+     "le voyage"
+    ]
+   ],
+   [
+    "Chaque pays a sa propre monnaie.",
+    [
+     "chaque",
+     "pays",
+     "a",
+     "une monnaie",
+     "propre"
+    ]
+   ]
+  ],
+  "946": [
+   [
+    "Le contrat est nouveau.",
+    [
+     "le contrat",
+     "nouveau"
+    ]
+   ],
+   [
+    "L’homme a signé le contrat avec l’entreprise.",
+    [
+     "a signé",
+     "l’homme",
+     "le contrat",
+     "avec",
+     "l’entreprise"
+    ]
+   ],
+   [
+    "Nous avons lu le contrat avant la signature.",
+    [
+     "nous avons lu",
+     "le contrat",
+     "avant",
+     "la signature"
+    ]
+   ]
+  ],
+  "947": [
+   [
+    "L’accord est nouveau entre eux.",
+    [
+     "l’accord",
+     "nouveau",
+     "entre eux"
+    ]
+   ],
+   [
+    "Les ouvriers ont agi conformément à l’accord.",
+    [
+     "ont agi",
+     "les ouvriers",
+     "conformément à l’accord"
+    ]
+   ],
+   [
+    "L’accord était clair.",
+    [
+     "était",
+     "l’accord",
+     "clair"
+    ]
+   ]
+  ],
+  "948": [
+   [
+    "Le prêt vient de la banque.",
+    [
+     "le prêt",
+     "de",
+     "la banque"
+    ]
+   ],
+   [
+    "L’homme a contracté un prêt pour acheter la maison.",
+    [
+     "a pris",
+     "l’homme",
+     "un prêt",
+     "pour l’achat",
+     "de la maison"
+    ]
+   ],
+   [
+    "Nous avons remboursé le prêt à temps.",
+    [
+     "nous avons remboursé",
+     "le prêt",
+     "à temps"
+    ]
+   ]
+  ],
+  "949": [
+   [
+    "L’égalité entre les gens est importante.",
+    [
+     "l’égalité",
+     "entre",
+     "les gens",
+     "importante"
+    ]
+   ],
+   [
+    "Les gens réclament l’égalité.",
+    [
+     "réclament",
+     "les gens",
+     "l’égalité"
+    ]
+   ],
+   [
+    "L’islam enseigne l’égalité entre les gens.",
+    [
+     "l’islam",
+     "enseigne",
+     "l’égalité",
+     "entre",
+     "les gens"
+    ]
+   ]
+  ],
+  "950": [
+   [
+    "La justice est importante dans le jugement.",
+    [
+     "la justice",
+     "importante",
+     "dans",
+     "le jugement"
+    ]
+   ],
+   [
+    "Le juge juge avec justice.",
+    [
+     "juge",
+     "le juge",
+     "avec la justice"
+    ]
+   ],
+   [
+    "Nous avons besoin de justice partout.",
+    [
+     "nous avons besoin",
+     "de la justice",
+     "dans",
+     "chaque",
+     "endroit"
+    ]
+   ]
+  ]
+ }
+}

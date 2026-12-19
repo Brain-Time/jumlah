@@ -1,0 +1,1538 @@
+{
+ "words": {
+  "851": [
+   "le chapeau / le bonnet"
+  ],
+  "852": [
+   "le parapluie"
+  ],
+  "853": [
+   "le foie"
+  ],
+  "854": [
+   "le rein"
+  ],
+  "855": [
+   "le muscle"
+  ],
+  "856": [
+   "le nombril"
+  ],
+  "857": [
+   "la gorge"
+  ],
+  "858": [
+   "le menton"
+  ],
+  "859": [
+   "le sourcil"
+  ],
+  "860": [
+   "le mouchoir / le foulard"
+  ],
+  "861": [
+   "le cheval (jument)"
+  ],
+  "862": [
+   "la chamelle"
+  ],
+  "863": [
+   "le taureau / le bœuf"
+  ],
+  "864": [
+   "le veau"
+  ],
+  "865": [
+   "la brebis"
+  ],
+  "866": [
+   "le canard"
+  ],
+  "867": [
+   "l’autruche"
+  ],
+  "868": [
+   "le faucon"
+  ],
+  "869": [
+   "l’aigle"
+  ],
+  "870": [
+   "le scorpion"
+  ],
+  "871": [
+   "la tortue"
+  ],
+  "872": [
+   "la mouche"
+  ],
+  "873": [
+   "la fleur"
+  ],
+  "874": [
+   "la rose"
+  ],
+  "875": [
+   "l’herbe"
+  ],
+  "876": [
+   "l’est"
+  ],
+  "877": [
+   "le nord"
+  ],
+  "878": [
+   "le sud"
+  ],
+  "879": [
+   "le quai / le trottoir"
+  ],
+  "880": [
+   "le magasin / le commerce"
+  ],
+  "881": [
+   "la boutique"
+  ],
+  "882": [
+   "l’infirmier"
+  ],
+  "883": [
+   "le journaliste"
+  ],
+  "884": [
+   "le conducteur / le chauffeur"
+  ],
+  "885": [
+   "l’officier"
+  ],
+  "886": [
+   "le policier"
+  ],
+  "887": [
+   "l’avocat"
+  ],
+  "888": [
+   "l’acteur"
+  ],
+  "889": [
+   "le chanteur"
+  ],
+  "890": [
+   "le professeur (d’université) / le maître"
+  ],
+  "891": [
+   "la faculté"
+  ],
+  "892": [
+   "l’institut"
+  ],
+  "893": [
+   "la feuille (de papier)"
+  ],
+  "894": [
+   "la voiture à cheval / le chariot"
+  ],
+  "895": [
+   "la phrase / la somme"
+  ],
+  "896": [
+   "la croissance"
+  ],
+  "897": [
+   "l’accompagnement"
+  ],
+  "898": [
+   "travailleur / assidu"
+  ],
+  "899": [
+   "intelligent"
+  ],
+  "900": [
+   "bête / stupide"
+  ]
+ },
+ "sentences": {
+  "851": [
+   [
+    "Le chapeau est beau.",
+    [
+     "le chapeau",
+     "beau"
+    ]
+   ],
+   [
+    "L’homme porte le chapeau en été.",
+    [
+     "porte",
+     "l’homme",
+     "le chapeau",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "Le garçon a mis un chapeau sur sa tête.",
+    [
+     "a mis",
+     "le garçon",
+     "un chapeau",
+     "sur",
+     "sa tête"
+    ]
+   ]
+  ],
+  "852": [
+   [
+    "Le parapluie est cassé.",
+    [
+     "le parapluie",
+     "cassé"
+    ]
+   ],
+   [
+    "L’homme a porté le parapluie sous la pluie.",
+    [
+     "a porté",
+     "l’homme",
+     "le parapluie",
+     "sous",
+     "la pluie"
+    ]
+   ],
+   [
+    "Nous avons acheté un grand parapluie.",
+    [
+     "nous avons acheté",
+     "un parapluie",
+     "grand"
+    ]
+   ]
+  ],
+  "853": [
+   [
+    "Le foie de l’être humain est important pour le corps.",
+    [
+     "le foie",
+     "de l’être humain",
+     "important",
+     "pour le corps"
+    ]
+   ],
+   [
+    "L’homme a ressenti une douleur au foie.",
+    [
+     "a ressenti",
+     "l’homme",
+     "une douleur",
+     "dans",
+     "le foie"
+    ]
+   ],
+   [
+    "Le foie purifie le sang.",
+    [
+     "le foie",
+     "purifie",
+     "le sang"
+    ]
+   ]
+  ],
+  "854": [
+   [
+    "Le rein est dans le corps de l’être humain.",
+    [
+     "le rein",
+     "dans",
+     "le corps",
+     "de l’être humain"
+    ]
+   ],
+   [
+    "Le rein purifie le sang.",
+    [
+     "le rein",
+     "purifie",
+     "le sang"
+    ]
+   ],
+   [
+    "Le médecin a dit : le rein est sain.",
+    [
+     "a dit",
+     "le médecin",
+     "le rein",
+     "sain"
+    ]
+   ]
+  ],
+  "855": [
+   [
+    "Le muscle est fort.",
+    [
+     "le muscle",
+     "fort"
+    ]
+   ],
+   [
+    "Le sport renforce les muscles.",
+    [
+     "le sport",
+     "renforce",
+     "les muscles"
+    ]
+   ],
+   [
+    "L’homme a ressenti une douleur dans le muscle.",
+    [
+     "a ressenti",
+     "l’homme",
+     "une douleur",
+     "dans",
+     "le muscle"
+    ]
+   ]
+  ],
+  "856": [
+   [
+    "Le nombril est au milieu du ventre.",
+    [
+     "le nombril",
+     "au",
+     "milieu",
+     "du ventre"
+    ]
+   ],
+   [
+    "Le nombril est visible sur le ventre.",
+    [
+     "le nombril",
+     "visible",
+     "sur",
+     "le ventre"
+    ]
+   ],
+   [
+    "L’homme a nettoyé son nombril dans la salle de bain.",
+    [
+     "a nettoyé",
+     "l’homme",
+     "son nombril",
+     "dans",
+     "la salle de bain"
+    ]
+   ]
+  ],
+  "857": [
+   [
+    "La gorge du malade est douloureuse.",
+    [
+     "la gorge",
+     "douloureuse",
+     "chez",
+     "le malade"
+    ]
+   ],
+   [
+    "L’homme a ressenti une douleur à la gorge.",
+    [
+     "a ressenti",
+     "l’homme",
+     "une douleur",
+     "dans",
+     "sa gorge"
+    ]
+   ],
+   [
+    "La nourriture passe par la gorge.",
+    [
+     "passe",
+     "la nourriture",
+     "par",
+     "la gorge"
+    ]
+   ]
+  ],
+  "858": [
+   [
+    "Le menton est petit.",
+    [
+     "le menton",
+     "petit"
+    ]
+   ],
+   [
+    "La barbe est au menton.",
+    [
+     "la barbe",
+     "sur",
+     "le menton"
+    ]
+   ],
+   [
+    "L’homme a regardé son menton dans le miroir.",
+    [
+     "a regardé",
+     "l’homme",
+     "vers",
+     "son menton",
+     "dans",
+     "le miroir"
+    ]
+   ]
+  ],
+  "859": [
+   [
+    "Le sourcil est au-dessus de l’œil.",
+    [
+     "le sourcil",
+     "au-dessus de",
+     "l’œil"
+    ]
+   ],
+   [
+    "Le sourcil de l’homme est épais.",
+    [
+     "le sourcil",
+     "épais",
+     "chez",
+     "l’homme"
+    ]
+   ],
+   [
+    "L’homme a levé le sourcil d’étonnement.",
+    [
+     "a levé",
+     "l’homme",
+     "son sourcil",
+     "par",
+     "l’étonnement"
+    ]
+   ]
+  ],
+  "860": [
+   [
+    "Le mouchoir est propre.",
+    [
+     "le mouchoir",
+     "propre"
+    ]
+   ],
+   [
+    "L’homme s’est essuyé le visage avec le mouchoir.",
+    [
+     "a essuyé",
+     "l’homme",
+     "son visage",
+     "avec le mouchoir"
+    ]
+   ],
+   [
+    "Nous avons acheté un beau foulard.",
+    [
+     "nous avons acheté",
+     "un foulard",
+     "beau"
+    ]
+   ]
+  ],
+  "861": [
+   [
+    "Le cheval est beau.",
+    [
+     "le cheval",
+     "beau"
+    ]
+   ],
+   [
+    "L’homme a monté le cheval.",
+    [
+     "a monté",
+     "l’homme",
+     "le cheval"
+    ]
+   ],
+   [
+    "Le cheval court vite.",
+    [
+     "le cheval",
+     "court",
+     "vite"
+    ]
+   ]
+  ],
+  "862": [
+   [
+    "La chamelle est dans le désert.",
+    [
+     "la chamelle",
+     "dans",
+     "le désert"
+    ]
+   ],
+   [
+    "La chamelle donne du lait.",
+    [
+     "la chamelle",
+     "donne",
+     "le lait"
+    ]
+   ],
+   [
+    "Le bédouin a voyagé sur la chamelle.",
+    [
+     "a voyagé",
+     "le bédouin",
+     "sur",
+     "la chamelle"
+    ]
+   ]
+  ],
+  "863": [
+   [
+    "Le taureau est grand et fort.",
+    [
+     "le taureau",
+     "grand",
+     "et fort"
+    ]
+   ],
+   [
+    "Le bœuf laboure la terre.",
+    [
+     "le bœuf",
+     "laboure",
+     "la terre"
+    ]
+   ],
+   [
+    "Nous avons vu un taureau à la ferme.",
+    [
+     "nous avons vu",
+     "un taureau",
+     "dans",
+     "la ferme"
+    ]
+   ]
+  ],
+  "864": [
+   [
+    "Le veau est petit.",
+    [
+     "le veau",
+     "petit"
+    ]
+   ],
+   [
+    "Le veau mange l’herbe.",
+    [
+     "le veau",
+     "mange",
+     "l’herbe"
+    ]
+   ],
+   [
+    "Le paysan a acheté un veau.",
+    [
+     "a acheté",
+     "le paysan",
+     "un veau"
+    ]
+   ]
+  ],
+  "865": [
+   [
+    "La brebis est blanche.",
+    [
+     "la brebis",
+     "blanche"
+    ]
+   ],
+   [
+    "La brebis donne de la laine.",
+    [
+     "la brebis",
+     "donne",
+     "de la laine"
+    ]
+   ],
+   [
+    "Le berger a gardé la brebis dans le champ.",
+    [
+     "a gardé",
+     "le berger",
+     "la brebis",
+     "dans",
+     "le champ"
+    ]
+   ]
+  ],
+  "866": [
+   [
+    "Le canard est dans le lac.",
+    [
+     "le canard",
+     "dans",
+     "le lac"
+    ]
+   ],
+   [
+    "Le canard nage dans l’eau.",
+    [
+     "nage",
+     "le canard",
+     "dans",
+     "l’eau"
+    ]
+   ],
+   [
+    "Nous avons vu un canard dans le jardin.",
+    [
+     "nous avons vu",
+     "un canard",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "867": [
+   [
+    "L’autruche est un grand oiseau.",
+    [
+     "l’autruche",
+     "un oiseau",
+     "grand"
+    ]
+   ],
+   [
+    "L’autruche court vite.",
+    [
+     "l’autruche",
+     "court",
+     "vite"
+    ]
+   ],
+   [
+    "Nous avons vu une autruche dans le jardin.",
+    [
+     "nous avons vu",
+     "une autruche",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "868": [
+   [
+    "Le faucon vole haut.",
+    [
+     "le faucon",
+     "vole",
+     "haut"
+    ]
+   ],
+   [
+    "Le faucon est un oiseau puissant.",
+    [
+     "le faucon",
+     "un oiseau",
+     "puissant"
+    ]
+   ],
+   [
+    "Nous avons vu un faucon au-dessus de la montagne.",
+    [
+     "nous avons vu",
+     "un faucon",
+     "au-dessus de",
+     "la montagne"
+    ]
+   ]
+  ],
+  "869": [
+   [
+    "L’aigle est grand.",
+    [
+     "l’aigle",
+     "grand"
+    ]
+   ],
+   [
+    "L’aigle vit dans les montagnes.",
+    [
+     "vit",
+     "l’aigle",
+     "dans",
+     "les montagnes"
+    ]
+   ],
+   [
+    "L’aigle vole avec de larges ailes.",
+    [
+     "l’aigle",
+     "vole",
+     "avec des ailes",
+     "larges"
+    ]
+   ]
+  ],
+  "870": [
+   [
+    "Le scorpion est dangereux.",
+    [
+     "le scorpion",
+     "dangereux"
+    ]
+   ],
+   [
+    "Le scorpion a piqué l’homme.",
+    [
+     "a piqué",
+     "le scorpion",
+     "l’homme"
+    ]
+   ],
+   [
+    "Le scorpion vit dans le désert.",
+    [
+     "le scorpion",
+     "vit",
+     "dans",
+     "le désert"
+    ]
+   ]
+  ],
+  "871": [
+   [
+    "La tortue est lente.",
+    [
+     "la tortue",
+     "lente"
+    ]
+   ],
+   [
+    "La tortue vit longtemps.",
+    [
+     "la tortue",
+     "vit",
+     "longtemps"
+    ]
+   ],
+   [
+    "Nous avons vu une tortue sur la plage.",
+    [
+     "nous avons vu",
+     "une tortue",
+     "sur",
+     "la plage"
+    ]
+   ]
+  ],
+  "872": [
+   [
+    "La mouche est petite.",
+    [
+     "la mouche",
+     "petite"
+    ]
+   ],
+   [
+    "La mouche a volé au-dessus de la nourriture.",
+    [
+     "a volé",
+     "la mouche",
+     "au-dessus de",
+     "la nourriture"
+    ]
+   ],
+   [
+    "La mouche dérange les gens.",
+    [
+     "la mouche",
+     "dérange",
+     "les gens"
+    ]
+   ]
+  ],
+  "873": [
+   [
+    "La fleur est belle.",
+    [
+     "la fleur",
+     "belle"
+    ]
+   ],
+   [
+    "La fille a cueilli une fleur dans le jardin.",
+    [
+     "a cueilli",
+     "la fille",
+     "une fleur",
+     "dans",
+     "le jardin"
+    ]
+   ],
+   [
+    "La fleur s’ouvre au printemps.",
+    [
+     "la fleur",
+     "s’ouvre",
+     "au",
+     "printemps"
+    ]
+   ]
+  ],
+  "874": [
+   [
+    "La rose est rouge.",
+    [
+     "la rose",
+     "rouge"
+    ]
+   ],
+   [
+    "L’homme a offert une rose à son ami.",
+    [
+     "a offert",
+     "l’homme",
+     "une rose",
+     "à son ami"
+    ]
+   ],
+   [
+    "Le parfum de la rose est beau.",
+    [
+     "le parfum",
+     "de la rose",
+     "beau"
+    ]
+   ]
+  ],
+  "875": [
+   [
+    "L’herbe est verte au printemps.",
+    [
+     "l’herbe",
+     "verte",
+     "au",
+     "printemps"
+    ]
+   ],
+   [
+    "Le cheval mange l’herbe.",
+    [
+     "mange",
+     "le cheval",
+     "l’herbe"
+    ]
+   ],
+   [
+    "Nous nous asseyons sur l’herbe dans le jardin.",
+    [
+     "nous nous asseyons",
+     "sur",
+     "l’herbe",
+     "dans",
+     "le jardin"
+    ]
+   ]
+  ],
+  "876": [
+   [
+    "Le soleil se lève à l’est.",
+    [
+     "le soleil",
+     "se lève",
+     "à",
+     "l’est"
+    ]
+   ],
+   [
+    "L’est est beau le matin.",
+    [
+     "l’est",
+     "beau",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Le marin regarde vers l’est.",
+    [
+     "regarde",
+     "le marin",
+     "vers",
+     "l’est"
+    ]
+   ]
+  ],
+  "877": [
+   [
+    "Le nord est froid.",
+    [
+     "le nord",
+     "froid"
+    ]
+   ],
+   [
+    "Le vent vient du nord.",
+    [
+     "le vent",
+     "vient",
+     "du",
+     "nord"
+    ]
+   ],
+   [
+    "Nous avons voyagé dans le nord du pays.",
+    [
+     "nous avons voyagé",
+     "vers",
+     "le nord",
+     "du pays"
+    ]
+   ]
+  ],
+  "878": [
+   [
+    "Le sud est chaud en été.",
+    [
+     "le sud",
+     "chaud",
+     "en",
+     "été"
+    ]
+   ],
+   [
+    "Nous habitons dans le sud de la ville.",
+    [
+     "nous habitons",
+     "dans",
+     "le sud",
+     "de la ville"
+    ]
+   ],
+   [
+    "Les oiseaux volent vers le sud en hiver.",
+    [
+     "les oiseaux",
+     "volent",
+     "vers",
+     "le sud",
+     "en",
+     "hiver"
+    ]
+   ]
+  ],
+  "879": [
+   [
+    "Le quai est large.",
+    [
+     "le quai",
+     "large"
+    ]
+   ],
+   [
+    "Les gens se tiennent sur le quai.",
+    [
+     "se tiennent",
+     "les gens",
+     "sur",
+     "le quai"
+    ]
+   ],
+   [
+    "Nous avons marché sur le trottoir, à côté de la rue.",
+    [
+     "nous avons marché",
+     "sur",
+     "le trottoir",
+     "à côté de",
+     "la rue"
+    ]
+   ]
+  ],
+  "880": [
+   [
+    "Le magasin est grand.",
+    [
+     "le magasin",
+     "grand"
+    ]
+   ],
+   [
+    "L’homme a ouvert un nouveau magasin.",
+    [
+     "a ouvert",
+     "l’homme",
+     "un magasin",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le magasin vend des tissus.",
+    [
+     "vend",
+     "le magasin",
+     "les tissus"
+    ]
+   ]
+  ],
+  "881": [
+   [
+    "La boutique est près de la maison.",
+    [
+     "la boutique",
+     "proche",
+     "de",
+     "la maison"
+    ]
+   ],
+   [
+    "Nous avons acheté le pain à la boutique.",
+    [
+     "nous avons acheté",
+     "le pain",
+     "à",
+     "la boutique"
+    ]
+   ],
+   [
+    "La boutique est pleine de marchandises.",
+    [
+     "la boutique",
+     "pleine",
+     "de marchandises"
+    ]
+   ]
+  ],
+  "882": [
+   [
+    "L’infirmier travaille à l’hôpital.",
+    [
+     "l’infirmier",
+     "travaille",
+     "dans",
+     "l’hôpital"
+    ]
+   ],
+   [
+    "L’infirmier aide les malades.",
+    [
+     "l’infirmier",
+     "aide",
+     "les malades"
+    ]
+   ],
+   [
+    "L’infirmier est gentil avec les enfants.",
+    [
+     "l’infirmier",
+     "gentil",
+     "avec",
+     "les enfants"
+    ]
+   ]
+  ],
+  "883": [
+   [
+    "Le journaliste écrit les nouvelles.",
+    [
+     "le journaliste",
+     "écrit",
+     "les nouvelles"
+    ]
+   ],
+   [
+    "Le journaliste cherche la vérité.",
+    [
+     "le journaliste",
+     "demande",
+     "sur",
+     "la vérité"
+    ]
+   ],
+   [
+    "Nous avons rencontré le journaliste au bureau.",
+    [
+     "nous avons rencontré",
+     "le journaliste",
+     "dans",
+     "le bureau"
+    ]
+   ]
+  ],
+  "884": [
+   [
+    "Le conducteur conduit la voiture.",
+    [
+     "le conducteur",
+     "conduit",
+     "la voiture"
+    ]
+   ],
+   [
+    "Le conducteur est prudent sur la route.",
+    [
+     "le conducteur",
+     "prudent",
+     "sur",
+     "la route"
+    ]
+   ],
+   [
+    "Le conducteur s’est arrêté au feu.",
+    [
+     "s’est arrêté",
+     "le conducteur",
+     "à",
+     "le feu"
+    ]
+   ]
+  ],
+  "885": [
+   [
+    "L’officier maintient l’ordre.",
+    [
+     "l’officier",
+     "maintient",
+     "l’",
+     "ordre"
+    ]
+   ],
+   [
+    "L’officier est dans l’armée.",
+    [
+     "l’officier",
+     "dans",
+     "l’armée"
+    ]
+   ],
+   [
+    "Nous avons vu l’officier dans la rue.",
+    [
+     "nous avons vu",
+     "l’officier",
+     "dans",
+     "la rue"
+    ]
+   ]
+  ],
+  "886": [
+   [
+    "Le policier protège les gens.",
+    [
+     "le policier",
+     "protège",
+     "les gens"
+    ]
+   ],
+   [
+    "Le policier travaille dans la rue.",
+    [
+     "le policier",
+     "travaille",
+     "dans",
+     "la rue"
+    ]
+   ],
+   [
+    "Nous avons demandé le chemin au policier.",
+    [
+     "nous avons demandé",
+     "au policier",
+     "sur",
+     "le chemin"
+    ]
+   ]
+  ],
+  "887": [
+   [
+    "L’avocat défend l’accusé.",
+    [
+     "l’avocat",
+     "défend",
+     "l’",
+     "accusé"
+    ]
+   ],
+   [
+    "L’homme est allé chez l’avocat.",
+    [
+     "est allé",
+     "l’homme",
+     "chez",
+     "l’avocat"
+    ]
+   ],
+   [
+    "L’avocat est au tribunal.",
+    [
+     "l’avocat",
+     "dans",
+     "le tribunal"
+    ]
+   ]
+  ],
+  "888": [
+   [
+    "L’acteur est bon dans son jeu.",
+    [
+     "l’acteur",
+     "bon",
+     "dans",
+     "le jeu d’acteur"
+    ]
+   ],
+   [
+    "L’acteur travaille au théâtre.",
+    [
+     "l’acteur",
+     "travaille",
+     "dans",
+     "le théâtre"
+    ]
+   ],
+   [
+    "L’acteur a joué un grand rôle.",
+    [
+     "a joué",
+     "l’acteur",
+     "un rôle",
+     "grand"
+    ]
+   ]
+  ],
+  "889": [
+   [
+    "Le chanteur chante bien.",
+    [
+     "le chanteur",
+     "chante",
+     "bien"
+    ]
+   ],
+   [
+    "Le chanteur est célèbre dans le pays.",
+    [
+     "le chanteur",
+     "célèbre",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Nous avons entendu le chanteur à la radio.",
+    [
+     "nous avons entendu",
+     "le chanteur",
+     "à",
+     "la radio"
+    ]
+   ]
+  ],
+  "890": [
+   [
+    "Le professeur enseigne aux étudiants.",
+    [
+     "le professeur",
+     "enseigne",
+     "les étudiants"
+    ]
+   ],
+   [
+    "Le professeur est expert dans sa matière.",
+    [
+     "le professeur",
+     "expert",
+     "dans",
+     "sa science"
+    ]
+   ],
+   [
+    "Nous avons posé une question au professeur.",
+    [
+     "nous avons posé",
+     "au professeur",
+     "une question"
+    ]
+   ]
+  ],
+  "891": [
+   [
+    "La faculté est grande.",
+    [
+     "la faculté",
+     "grande"
+    ]
+   ],
+   [
+    "L’étudiant a étudié à la faculté.",
+    [
+     "a étudié",
+     "l’étudiant",
+     "à",
+     "la faculté"
+    ]
+   ],
+   [
+    "La faculté est proche de la ville.",
+    [
+     "la faculté",
+     "proche",
+     "de",
+     "la ville"
+    ]
+   ]
+  ],
+  "892": [
+   [
+    "L’institut est neuf.",
+    [
+     "l’institut",
+     "neuf"
+    ]
+   ],
+   [
+    "Les enseignants travaillent à l’institut.",
+    [
+     "travaillent",
+     "les enseignants",
+     "dans",
+     "l’institut"
+    ]
+   ],
+   [
+    "L’institut est connu dans le pays.",
+    [
+     "l’institut",
+     "connu",
+     "dans",
+     "le pays"
+    ]
+   ]
+  ],
+  "893": [
+   [
+    "La feuille est blanche.",
+    [
+     "la feuille",
+     "blanche"
+    ]
+   ],
+   [
+    "L’élève a écrit sur la feuille.",
+    [
+     "a écrit",
+     "l’élève",
+     "sur",
+     "la feuille"
+    ]
+   ],
+   [
+    "Nous avons coupé la feuille en deux parties.",
+    [
+     "nous avons coupé",
+     "la feuille",
+     "en",
+     "deux parties"
+    ]
+   ]
+  ],
+  "894": [
+   [
+    "Le chariot est dans la rue.",
+    [
+     "le chariot",
+     "dans",
+     "la rue"
+    ]
+   ],
+   [
+    "Nous sommes montés en chariot au village.",
+    [
+     "nous sommes montés",
+     "dans le chariot",
+     "vers",
+     "le village"
+    ]
+   ],
+   [
+    "Le chariot est vieux.",
+    [
+     "le chariot",
+     "vieux"
+    ]
+   ]
+  ],
+  "895": [
+   [
+    "La phrase est courte.",
+    [
+     "la phrase",
+     "courte"
+    ]
+   ],
+   [
+    "Le professeur a formé une phrase pendant le cours.",
+    [
+     "a formé",
+     "le professeur",
+     "une phrase",
+     "dans",
+     "le cours"
+    ]
+   ],
+   [
+    "Cette phrase est juste.",
+    [
+     "cette",
+     "phrase",
+     "juste"
+    ]
+   ]
+  ],
+  "896": [
+   [
+    "La croissance des plantes est rapide au printemps.",
+    [
+     "la croissance",
+     "des plantes",
+     "rapide",
+     "au",
+     "printemps"
+    ]
+   ],
+   [
+    "La nourriture aide à la croissance du corps.",
+    [
+     "la nourriture",
+     "aide",
+     "à",
+     "la croissance",
+     "du corps"
+    ]
+   ],
+   [
+    "La croissance est importante pour les enfants.",
+    [
+     "la croissance",
+     "importante",
+     "pour les enfants"
+    ]
+   ]
+  ],
+  "897": [
+   [
+    "L’accompagnement en voyage est utile.",
+    [
+     "l’accompagnement",
+     "dans",
+     "le voyage",
+     "utile"
+    ]
+   ],
+   [
+    "L’homme est allé au marché en compagnie de son fils.",
+    [
+     "est allé",
+     "l’homme",
+     "à",
+     "le marché",
+     "en compagnie",
+     "de son fils"
+    ]
+   ],
+   [
+    "L’accompagnement aide le malade.",
+    [
+     "l’accompagnement",
+     "aide",
+     "le malade"
+    ]
+   ]
+  ],
+  "898": [
+   [
+    "L’étudiant est assidu en cours.",
+    [
+     "l’étudiant",
+     "assidu",
+     "dans",
+     "le cours"
+    ]
+   ],
+   [
+    "L’ouvrier est assidu dans son travail.",
+    [
+     "l’ouvrier",
+     "assidu",
+     "dans",
+     "son travail"
+    ]
+   ],
+   [
+    "Nous sommes assidus à l’école.",
+    [
+     "nous sommes",
+     "assidus",
+     "à",
+     "l’école"
+    ]
+   ]
+  ],
+  "899": [
+   [
+    "Le garçon est intelligent.",
+    [
+     "le garçon",
+     "intelligent"
+    ]
+   ],
+   [
+    "L’élève est douée en mathématiques.",
+    [
+     "l’élève",
+     "douée",
+     "en",
+     "mathématiques"
+    ]
+   ],
+   [
+    "L’élève intelligent comprend vite la leçon.",
+    [
+     "comprend",
+     "l’élève",
+     "intelligent",
+     "la leçon",
+     "vite"
+    ]
+   ]
+  ],
+  "900": [
+   [
+    "Le garçon n’est pas bête.",
+    [
+     "le garçon",
+     "n’est pas",
+     "bête"
+    ]
+   ],
+   [
+    "La décision stupide est nuisible.",
+    [
+     "la décision",
+     "stupide",
+     "nuisible"
+    ]
+   ],
+   [
+    "La réponse était stupide.",
+    [
+     "était",
+     "la réponse",
+     "stupide"
+    ]
+   ]
+  ]
+ }
+}

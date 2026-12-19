@@ -3460,5 +3460,655 @@
 {
 "id": 800,
 "translation": "original / authentique"
+},
+{
+"id": 801,
+"translation": "confiant / sûr de soi"
+},
+{
+"id": 802,
+"translation": "poli / bien élevé"
+},
+{
+"id": 803,
+"translation": "pur / propre"
+},
+{
+"id": 804,
+"translation": "clair / limpide"
+},
+{
+"id": 805,
+"translation": "libre"
+},
+{
+"id": 806,
+"translation": "aimer",
+"masdar_translation": "l’amour"
+},
+{
+"id": 807,
+"translation": "augmenter",
+"masdar_translation": "l’augmentation"
+},
+{
+"id": 808,
+"translation": "disparaître",
+"masdar_translation": "la disparition"
+},
+{
+"id": 809,
+"translation": "se dépêcher",
+"masdar_translation": "la hâte"
+},
+{
+"id": 810,
+"translation": "courir",
+"masdar_translation": "la course"
+},
+{
+"id": 811,
+"translation": "marcher / voyager (avancer)",
+"masdar_translation": "la marche"
+},
+{
+"id": 812,
+"translation": "devenir (au matin)",
+"masdar_translation": "le fait de devenir au matin"
+},
+{
+"id": 813,
+"translation": "habiter / séjourner",
+"masdar_translation": "le séjour"
+},
+{
+"id": 814,
+"translation": "tendre / passer (à quelqu’un)",
+"masdar_translation": "la remise"
+},
+{
+"id": 815,
+"translation": "recevoir",
+"masdar_translation": "la réception"
+},
+{
+"id": 816,
+"translation": "utiliser",
+"masdar_translation": "l’utilisation"
+},
+{
+"id": 817,
+"translation": "servir",
+"masdar_translation": "le service"
+},
+{
+"id": 818,
+"translation": "conseiller",
+"masdar_translation": "le conseil"
+},
+{
+"id": 819,
+"translation": "montrer / faire apparaître",
+"masdar_translation": "la manifestation"
+},
+{
+"id": 820,
+"translation": "distribuer",
+"masdar_translation": "la distribution"
+},
+{
+"id": 821,
+"translation": "devenir (le soir)",
+"masdar_translation": "le fait de devenir au soir"
+},
+{
+"id": 822,
+"translation": "hier"
+},
+{
+"id": 823,
+"translation": "la seconde"
+},
+{
+"id": 824,
+"translation": "l’avenir"
+},
+{
+"id": 825,
+"translation": "le passé"
+},
+{
+"id": 826,
+"translation": "l’état / la situation"
+},
+{
+"id": 827,
+"translation": "l’époque / le temps"
+},
+{
+"id": 828,
+"translation": "la tristesse"
+},
+{
+"id": 829,
+"translation": "l’inquiétude"
+},
+{
+"id": 830,
+"translation": "le souci / le chagrin"
+},
+{
+"id": 831,
+"translation": "le désespoir"
+},
+{
+"id": 832,
+"translation": "la parure / la décoration"
+},
+{
+"id": 833,
+"translation": "l’argent"
+},
+{
+"id": 834,
+"translation": "l’argent liquide / la caisse"
+},
+{
+"id": 835,
+"translation": "le calcul / le compte"
+},
+{
+"id": 836,
+"translation": "la banque"
+},
+{
+"id": 837,
+"translation": "le cahier"
+},
+{
+"id": 838,
+"translation": "l’armoire"
+},
+{
+"id": 839,
+"translation": "le tiroir"
+},
+{
+"id": 840,
+"translation": "le tapis (de prière)"
+},
+{
+"id": 841,
+"translation": "le rideau"
+},
+{
+"id": 842,
+"translation": "le verre / la coupe"
+},
+{
+"id": 843,
+"translation": "la bouteille"
+},
+{
+"id": 844,
+"translation": "la caisse / le coffre"
+},
+{
+"id": 845,
+"translation": "le panier"
+},
+{
+"id": 846,
+"translation": "le sac / le sachet"
+},
+{
+"id": 847,
+"translation": "la bouteille / la fiole"
+},
+{
+"id": 848,
+"translation": "le manteau"
+},
+{
+"id": 849,
+"translation": "le pantalon"
+},
+{
+"id": 850,
+"translation": "la chaussette"
+},
+{
+"id": 851,
+"translation": "le chapeau / le bonnet"
+},
+{
+"id": 852,
+"translation": "le parapluie"
+},
+{
+"id": 853,
+"translation": "le foie"
+},
+{
+"id": 854,
+"translation": "le rein"
+},
+{
+"id": 855,
+"translation": "le muscle"
+},
+{
+"id": 856,
+"translation": "le nombril"
+},
+{
+"id": 857,
+"translation": "la gorge"
+},
+{
+"id": 858,
+"translation": "le menton"
+},
+{
+"id": 859,
+"translation": "le sourcil"
+},
+{
+"id": 860,
+"translation": "le mouchoir / le foulard"
+},
+{
+"id": 861,
+"translation": "le cheval (jument)"
+},
+{
+"id": 862,
+"translation": "la chamelle"
+},
+{
+"id": 863,
+"translation": "le taureau / le bœuf"
+},
+{
+"id": 864,
+"translation": "le veau"
+},
+{
+"id": 865,
+"translation": "la brebis"
+},
+{
+"id": 866,
+"translation": "le canard"
+},
+{
+"id": 867,
+"translation": "l’autruche"
+},
+{
+"id": 868,
+"translation": "le faucon"
+},
+{
+"id": 869,
+"translation": "l’aigle"
+},
+{
+"id": 870,
+"translation": "le scorpion"
+},
+{
+"id": 871,
+"translation": "la tortue"
+},
+{
+"id": 872,
+"translation": "la mouche"
+},
+{
+"id": 873,
+"translation": "la fleur"
+},
+{
+"id": 874,
+"translation": "la rose"
+},
+{
+"id": 875,
+"translation": "l’herbe"
+},
+{
+"id": 876,
+"translation": "l’est"
+},
+{
+"id": 877,
+"translation": "le nord"
+},
+{
+"id": 878,
+"translation": "le sud"
+},
+{
+"id": 879,
+"translation": "le quai / le trottoir"
+},
+{
+"id": 880,
+"translation": "le magasin / le commerce"
+},
+{
+"id": 881,
+"translation": "la boutique"
+},
+{
+"id": 882,
+"translation": "l’infirmier"
+},
+{
+"id": 883,
+"translation": "le journaliste"
+},
+{
+"id": 884,
+"translation": "le conducteur / le chauffeur"
+},
+{
+"id": 885,
+"translation": "l’officier"
+},
+{
+"id": 886,
+"translation": "le policier"
+},
+{
+"id": 887,
+"translation": "l’avocat"
+},
+{
+"id": 888,
+"translation": "l’acteur"
+},
+{
+"id": 889,
+"translation": "le chanteur"
+},
+{
+"id": 890,
+"translation": "le professeur (d’université) / le maître"
+},
+{
+"id": 891,
+"translation": "la faculté"
+},
+{
+"id": 892,
+"translation": "l’institut"
+},
+{
+"id": 893,
+"translation": "la feuille (de papier)"
+},
+{
+"id": 894,
+"translation": "la voiture à cheval / le chariot"
+},
+{
+"id": 895,
+"translation": "la phrase / la somme"
+},
+{
+"id": 896,
+"translation": "la croissance"
+},
+{
+"id": 897,
+"translation": "l’accompagnement"
+},
+{
+"id": 898,
+"translation": "travailleur / assidu"
+},
+{
+"id": 899,
+"translation": "intelligent"
+},
+{
+"id": 900,
+"translation": "bête / stupide"
+},
+{
+"id": 901,
+"translation": "fin / délicat"
+},
+{
+"id": 902,
+"translation": "épais / grossier"
+},
+{
+"id": 903,
+"translation": "mince / svelte"
+},
+{
+"id": 904,
+"translation": "gros / gras (personne)"
+},
+{
+"id": 905,
+"translation": "indolent / inactif"
+},
+{
+"id": 906,
+"translation": "affectueux / aimable"
+},
+{
+"id": 907,
+"translation": "violent / fort"
+},
+{
+"id": 908,
+"translation": "facile / insignifiant"
+},
+{
+"id": 909,
+"translation": "vénérable / grand"
+},
+{
+"id": 910,
+"translation": "prendre (une décision) / adopter",
+"masdar_translation": "le fait de prendre"
+},
+{
+"id": 911,
+"translation": "sortir / extraire",
+"masdar_translation": "l’extraction"
+},
+{
+"id": 912,
+"translation": "atteindre / comprendre",
+"masdar_translation": "l’atteinte"
+},
+{
+"id": 913,
+"translation": "répondre / donner suite",
+"masdar_translation": "la réponse"
+},
+{
+"id": 914,
+"translation": "exprimer",
+"masdar_translation": "l’expression"
+},
+{
+"id": 915,
+"translation": "considérer comme",
+"masdar_translation": "la considération"
+},
+{
+"id": 916,
+"translation": "contenir / comprendre",
+"masdar_translation": "le fait de contenir"
+},
+{
+"id": 917,
+"translation": "inclure / rassembler",
+"masdar_translation": "le fait de rassembler"
+},
+{
+"id": 918,
+"translation": "contenir",
+"masdar_translation": "le fait de contenir"
+},
+{
+"id": 919,
+"translation": "tirer",
+"masdar_translation": "le tirage"
+},
+{
+"id": 920,
+"translation": "tirer / attirer",
+"masdar_translation": "l’attraction"
+},
+{
+"id": 921,
+"translation": "jeter / lancer",
+"masdar_translation": "le jet"
+},
+{
+"id": 922,
+"translation": "publier / diffuser",
+"masdar_translation": "la publication"
+},
+{
+"id": 923,
+"translation": "se répandre",
+"masdar_translation": "la propagation"
+},
+{
+"id": 924,
+"translation": "compter sur",
+"masdar_translation": "la confiance"
+},
+{
+"id": 925,
+"translation": "s’appuyer sur",
+"masdar_translation": "l’appui"
+},
+{
+"id": 926,
+"translation": "affronter",
+"masdar_translation": "la confrontation"
+},
+{
+"id": 927,
+"translation": "consacrer / se spécialiser",
+"masdar_translation": "la spécialisation"
+},
+{
+"id": 928,
+"translation": "investir / exploiter",
+"masdar_translation": "l’investissement"
+},
+{
+"id": 929,
+"translation": "se contenter",
+"masdar_translation": "la suffisance"
+},
+{
+"id": 930,
+"translation": "diminuer / manquer",
+"masdar_translation": "le manque"
+},
+{
+"id": 931,
+"translation": "s’élargir",
+"masdar_translation": "l’élargissement"
+},
+{
+"id": 932,
+"translation": "dépasser",
+"masdar_translation": "le dépassement"
+},
+{
+"id": 933,
+"translation": "traverser",
+"masdar_translation": "la traversée"
+},
+{
+"id": 934,
+"translation": "plaire / impressionner",
+"masdar_translation": "le plaisir"
+},
+{
+"id": 935,
+"translation": "sourire",
+"masdar_translation": "le sourire"
+},
+{
+"id": 936,
+"translation": "dire adieu",
+"masdar_translation": "les adieux"
+},
+{
+"id": 937,
+"translation": "célébrer",
+"masdar_translation": "la célébration"
+},
+{
+"id": 938,
+"translation": "pêcher / chasser",
+"masdar_translation": "la chasse"
+},
+{
+"id": 939,
+"translation": "recevoir (en hôte) / inviter",
+"masdar_translation": "l’accueil"
+},
+{
+"id": 940,
+"translation": "discuter / débattre",
+"masdar_translation": "la discussion"
+},
+{
+"id": 941,
+"translation": "consulter",
+"masdar_translation": "la consultation"
+},
+{
+"id": 942,
+"translation": "contribuer",
+"masdar_translation": "la contribution"
+},
+{
+"id": 943,
+"translation": "transformer / détourner",
+"masdar_translation": "la transformation"
+},
+{
+"id": 944,
+"translation": "l’avion"
+},
+{
+"id": 945,
+"translation": "la monnaie"
+},
+{
+"id": 946,
+"translation": "le contrat"
+},
+{
+"id": 947,
+"translation": "l’accord"
+},
+{
+"id": 948,
+"translation": "le prêt / le crédit"
+},
+{
+"id": 949,
+"translation": "l’égalité"
+},
+{
+"id": 950,
+"translation": "la justice"
 }
 ]

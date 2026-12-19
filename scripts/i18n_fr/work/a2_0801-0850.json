@@ -1,0 +1,1570 @@
+{
+ "words": {
+  "801": [
+   "confiant / sûr de soi"
+  ],
+  "802": [
+   "poli / bien élevé"
+  ],
+  "803": [
+   "pur / propre"
+  ],
+  "804": [
+   "clair / limpide"
+  ],
+  "805": [
+   "libre"
+  ],
+  "806": [
+   "aimer",
+   "l’amour"
+  ],
+  "807": [
+   "augmenter",
+   "l’augmentation"
+  ],
+  "808": [
+   "disparaître",
+   "la disparition"
+  ],
+  "809": [
+   "se dépêcher",
+   "la hâte"
+  ],
+  "810": [
+   "courir",
+   "la course"
+  ],
+  "811": [
+   "marcher / voyager (avancer)",
+   "la marche"
+  ],
+  "812": [
+   "devenir (au matin)",
+   "le fait de devenir au matin"
+  ],
+  "813": [
+   "habiter / séjourner",
+   "le séjour"
+  ],
+  "814": [
+   "tendre / passer (à quelqu’un)",
+   "la remise"
+  ],
+  "815": [
+   "recevoir",
+   "la réception"
+  ],
+  "816": [
+   "utiliser",
+   "l’utilisation"
+  ],
+  "817": [
+   "servir",
+   "le service"
+  ],
+  "818": [
+   "conseiller",
+   "le conseil"
+  ],
+  "819": [
+   "montrer / faire apparaître",
+   "la manifestation"
+  ],
+  "820": [
+   "distribuer",
+   "la distribution"
+  ],
+  "821": [
+   "devenir (le soir)",
+   "le fait de devenir au soir"
+  ],
+  "822": [
+   "hier"
+  ],
+  "823": [
+   "la seconde"
+  ],
+  "824": [
+   "l’avenir"
+  ],
+  "825": [
+   "le passé"
+  ],
+  "826": [
+   "l’état / la situation"
+  ],
+  "827": [
+   "l’époque / le temps"
+  ],
+  "828": [
+   "la tristesse"
+  ],
+  "829": [
+   "l’inquiétude"
+  ],
+  "830": [
+   "le souci / le chagrin"
+  ],
+  "831": [
+   "le désespoir"
+  ],
+  "832": [
+   "la parure / la décoration"
+  ],
+  "833": [
+   "l’argent"
+  ],
+  "834": [
+   "l’argent liquide / la caisse"
+  ],
+  "835": [
+   "le calcul / le compte"
+  ],
+  "836": [
+   "la banque"
+  ],
+  "837": [
+   "le cahier"
+  ],
+  "838": [
+   "l’armoire"
+  ],
+  "839": [
+   "le tiroir"
+  ],
+  "840": [
+   "le tapis (de prière)"
+  ],
+  "841": [
+   "le rideau"
+  ],
+  "842": [
+   "le verre / la coupe"
+  ],
+  "843": [
+   "la bouteille"
+  ],
+  "844": [
+   "la caisse / le coffre"
+  ],
+  "845": [
+   "le panier"
+  ],
+  "846": [
+   "le sac / le sachet"
+  ],
+  "847": [
+   "la bouteille / la fiole"
+  ],
+  "848": [
+   "le manteau"
+  ],
+  "849": [
+   "le pantalon"
+  ],
+  "850": [
+   "la chaussette"
+  ]
+ },
+ "sentences": {
+  "801": [
+   [
+    "L’homme a confiance en lui.",
+    [
+     "l’homme",
+     "confiant",
+     "en",
+     "lui-même"
+    ]
+   ],
+   [
+    "Nous sommes confiants dans la réussite.",
+    [
+     "nous sommes",
+     "confiants",
+     "dans",
+     "la réussite"
+    ]
+   ],
+   [
+    "La femme était sûre de la réponse.",
+    [
+     "était",
+     "la femme",
+     "sûre",
+     "de",
+     "la réponse"
+    ]
+   ]
+  ],
+  "802": [
+   [
+    "Le garçon est poli.",
+    [
+     "le garçon",
+     "poli"
+    ]
+   ],
+   [
+    "L’enfant est poli avec les invités.",
+    [
+     "l’enfant",
+     "poli",
+     "avec",
+     "les invités"
+    ]
+   ],
+   [
+    "Les gens ont aimé le jeune homme poli.",
+    [
+     "ont aimé",
+     "les gens",
+     "le jeune homme",
+     "poli"
+    ]
+   ]
+  ],
+  "803": [
+   [
+    "L’eau est pure.",
+    [
+     "l’eau",
+     "pure"
+    ]
+   ],
+   [
+    "L’air est pur dans les montagnes.",
+    [
+     "l’air",
+     "pur",
+     "dans",
+     "les montagnes"
+    ]
+   ],
+   [
+    "Nous buvons de l’eau pure.",
+    [
+     "nous buvons",
+     "de l’eau",
+     "pure"
+    ]
+   ]
+  ],
+  "804": [
+   [
+    "L’eau est limpide.",
+    [
+     "l’eau",
+     "limpide"
+    ]
+   ],
+   [
+    "Le ciel est dégagé aujourd’hui.",
+    [
+     "le ciel",
+     "dégagé",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "L’air est clair après la pluie.",
+    [
+     "l’air",
+     "clair",
+     "après",
+     "la pluie"
+    ]
+   ]
+  ],
+  "805": [
+   [
+    "L’être humain est libre.",
+    [
+     "l’être humain",
+     "libre"
+    ]
+   ],
+   [
+    "Nous vivons dans un pays libre.",
+    [
+     "nous vivons",
+     "dans",
+     "un pays",
+     "libre"
+    ]
+   ],
+   [
+    "Le peuple est libre dans son opinion.",
+    [
+     "le peuple",
+     "libre",
+     "dans",
+     "son opinion"
+    ]
+   ]
+  ],
+  "806": [
+   [
+    "L’homme a aimé ses enfants.",
+    [
+     "a aimé",
+     "l’homme",
+     "ses enfants"
+    ]
+   ],
+   [
+    "La mère a aimé son fils.",
+    [
+     "a aimé",
+     "la mère",
+     "son fils"
+    ]
+   ],
+   [
+    "Le garçon a beaucoup aimé son ami.",
+    [
+     "a aimé",
+     "le garçon",
+     "son ami",
+     "beaucoup"
+    ]
+   ]
+  ],
+  "807": [
+   [
+    "La pluie a augmenté en hiver.",
+    [
+     "a augmenté",
+     "la pluie",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "Les prix ont augmenté cette année.",
+    [
+     "ont augmenté",
+     "les prix",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Le travail a augmenté à l’usine.",
+    [
+     "a augmenté",
+     "le travail",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "808": [
+   [
+    "La lune a disparu derrière les nuages.",
+    [
+     "a disparu",
+     "la lune",
+     "derrière",
+     "les nuages"
+    ]
+   ],
+   [
+    "Le soleil a disparu le soir.",
+    [
+     "a disparu",
+     "le soleil",
+     "le",
+     "soir"
+    ]
+   ],
+   [
+    "Le voleur a disparu de la ville.",
+    [
+     "a disparu",
+     "le voleur",
+     "de",
+     "la ville"
+    ]
+   ]
+  ],
+  "809": [
+   [
+    "L’homme s’est dépêché au travail.",
+    [
+     "s’est dépêché",
+     "l’homme",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "La femme s’est dépêchée pour arriver à l’heure.",
+    [
+     "s’est dépêchée",
+     "la femme",
+     "pour arriver",
+     "à",
+     "l’heure"
+    ]
+   ],
+   [
+    "Nous nous sommes dépêchés de sortir.",
+    [
+     "nous nous sommes dépêchés",
+     "pour",
+     "la sortie"
+    ]
+   ]
+  ],
+  "810": [
+   [
+    "Le garçon a couru sur le terrain.",
+    [
+     "a couru",
+     "le garçon",
+     "sur",
+     "le terrain"
+    ]
+   ],
+   [
+    "Le cheval a couru vite.",
+    [
+     "a couru",
+     "le cheval",
+     "vite"
+    ]
+   ],
+   [
+    "Nous avons couru vers la gare.",
+    [
+     "nous avons couru",
+     "vers",
+     "la gare"
+    ]
+   ]
+  ],
+  "811": [
+   [
+    "L’homme a marché sur le chemin.",
+    [
+     "a marché",
+     "l’homme",
+     "sur",
+     "le chemin"
+    ]
+   ],
+   [
+    "La caravane a traversé le désert.",
+    [
+     "a avancé",
+     "la caravane",
+     "dans",
+     "le désert"
+    ]
+   ],
+   [
+    "Nous sommes rentrés à pied la nuit.",
+    [
+     "nous sommes allés",
+     "à",
+     "la maison",
+     "à pied",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "812": [
+   [
+    "Le temps est devenu froid en hiver.",
+    [
+     "est devenu",
+     "le temps",
+     "froid",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "La ville est devenue grande.",
+    [
+     "est devenue",
+     "la ville",
+     "grande"
+    ]
+   ],
+   [
+    "L’homme est devenu riche.",
+    [
+     "est devenu",
+     "l’homme",
+     "riche"
+    ]
+   ]
+  ],
+  "813": [
+   [
+    "L’homme a habité en ville.",
+    [
+     "a habité",
+     "l’homme",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "La famille a séjourné à l’hôtel.",
+    [
+     "a séjourné",
+     "la famille",
+     "dans",
+     "l’hôtel"
+    ]
+   ],
+   [
+    "Nous avons séjourné une semaine chez notre frère.",
+    [
+     "nous avons séjourné",
+     "chez",
+     "notre frère",
+     "une semaine"
+    ]
+   ]
+  ],
+  "814": [
+   [
+    "L’homme a tendu le pain au pauvre.",
+    [
+     "a tendu",
+     "l’homme",
+     "le pain",
+     "au pauvre"
+    ]
+   ],
+   [
+    "La femme a tendu l’eau à l’enfant.",
+    [
+     "a tendu",
+     "la femme",
+     "l’enfant",
+     "l’eau"
+    ]
+   ],
+   [
+    "Nous avons servi le thé aux invités.",
+    [
+     "nous avons servi",
+     "les invités",
+     "le thé"
+    ]
+   ]
+  ],
+  "815": [
+   [
+    "L’homme a reçu la lettre.",
+    [
+     "a reçu",
+     "l’homme",
+     "la lettre"
+    ]
+   ],
+   [
+    "La fille a reçu le prix.",
+    [
+     "a reçu",
+     "la fille",
+     "le prix"
+    ]
+   ],
+   [
+    "Nous avons reçu l’argent à la banque.",
+    [
+     "nous avons reçu",
+     "l’argent",
+     "à",
+     "la banque"
+    ]
+   ]
+  ],
+  "816": [
+   [
+    "L’homme a utilisé le stylo.",
+    [
+     "a utilisé",
+     "l’homme",
+     "le stylo"
+    ]
+   ],
+   [
+    "La femme a utilisé l’ordinateur au travail.",
+    [
+     "a utilisé",
+     "la femme",
+     "l’ordinateur",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "Nous avons utilisé la clé pour ouvrir la porte.",
+    [
+     "nous avons utilisé",
+     "la clé",
+     "pour ouvrir",
+     "la porte"
+    ]
+   ]
+  ],
+  "817": [
+   [
+    "L’homme a servi la société.",
+    [
+     "a servi",
+     "l’homme",
+     "la société"
+    ]
+   ],
+   [
+    "La femme a servi sa mère.",
+    [
+     "a servi",
+     "la femme",
+     "sa mère"
+    ]
+   ],
+   [
+    "Nous avons servi les voisins avec bienveillance.",
+    [
+     "nous avons servi",
+     "les voisins",
+     "avec bienveillance"
+    ]
+   ]
+  ],
+  "818": [
+   [
+    "Le médecin a conseillé le malade.",
+    [
+     "a conseillé",
+     "le médecin",
+     "le malade"
+    ]
+   ],
+   [
+    "L’enseignante a conseillé les élèves.",
+    [
+     "a conseillé",
+     "l’enseignante",
+     "les élèves"
+    ]
+   ],
+   [
+    "Nous avons conseillé à notre frère d’étudier.",
+    [
+     "nous avons conseillé",
+     "notre frère",
+     "le savoir"
+    ]
+   ]
+  ],
+  "819": [
+   [
+    "Le directeur a montré le résultat.",
+    [
+     "a montré",
+     "le directeur",
+     "le résultat"
+    ]
+   ],
+   [
+    "La femme a montré son amour pour ses enfants.",
+    [
+     "a montré",
+     "la femme",
+     "son amour",
+     "pour ses enfants"
+    ]
+   ],
+   [
+    "Nous avons montré le chemin au touriste.",
+    [
+     "nous avons montré",
+     "le chemin",
+     "au touriste"
+    ]
+   ]
+  ],
+  "820": [
+   [
+    "Le professeur a distribué les livres aux élèves.",
+    [
+     "a distribué",
+     "le professeur",
+     "les livres",
+     "aux",
+     "élèves"
+    ]
+   ],
+   [
+    "La femme a distribué la nourriture aux pauvres.",
+    [
+     "a distribué",
+     "la femme",
+     "la nourriture",
+     "aux",
+     "pauvres"
+    ]
+   ],
+   [
+    "Nous avons distribué l’eau dans le village.",
+    [
+     "nous avons distribué",
+     "l’eau",
+     "dans",
+     "le village"
+    ]
+   ]
+  ],
+  "821": [
+   [
+    "Vers le soir, l’homme est tombé malade.",
+    [
+     "est devenu le soir",
+     "l’homme",
+     "malade"
+    ]
+   ],
+   [
+    "Vers le soir, le ciel s’est dégagé.",
+    [
+     "est devenu le soir",
+     "le ciel",
+     "clair"
+    ]
+   ],
+   [
+    "Nous étions le soir dans la vieille ville.",
+    [
+     "nous étions le soir",
+     "dans",
+     "la ville",
+     "ancienne"
+    ]
+   ]
+  ],
+  "822": [
+   [
+    "Nous avons voyagé hier vers la montagne.",
+    [
+     "nous avons voyagé",
+     "hier",
+     "vers",
+     "la montagne"
+    ]
+   ],
+   [
+    "Le garçon est allé à l’école hier.",
+    [
+     "est allé",
+     "le garçon",
+     "à",
+     "l’école",
+     "hier"
+    ]
+   ],
+   [
+    "Le temps était beau hier.",
+    [
+     "était",
+     "le temps",
+     "beau",
+     "hier"
+    ]
+   ]
+  ],
+  "823": [
+   [
+    "La seconde est courte.",
+    [
+     "la seconde",
+     "courte"
+    ]
+   ],
+   [
+    "La minute compte soixante secondes.",
+    [
+     "dans",
+     "la minute",
+     "soixante",
+     "secondes"
+    ]
+   ],
+   [
+    "Nous avons attendu quelques secondes avant d’entrer.",
+    [
+     "nous avons attendu",
+     "quelques",
+     "secondes",
+     "avant",
+     "d’entrer"
+    ]
+   ]
+  ],
+  "824": [
+   [
+    "L’avenir est radieux.",
+    [
+     "l’avenir",
+     "radieux"
+    ]
+   ],
+   [
+    "Nous pensons à l’avenir.",
+    [
+     "nous pensons",
+     "à",
+     "l’avenir"
+    ]
+   ],
+   [
+    "Nous étudions pour l’avenir.",
+    [
+     "nous étudions",
+     "pour l’avenir"
+    ]
+   ]
+  ],
+  "825": [
+   [
+    "Le passé est beau.",
+    [
+     "le passé",
+     "beau"
+    ]
+   ],
+   [
+    "Nous nous souvenons du passé avec plaisir.",
+    [
+     "nous nous souvenons",
+     "le passé",
+     "avec plaisir"
+    ]
+   ],
+   [
+    "Le passé était important pour les gens.",
+    [
+     "était",
+     "le passé",
+     "important",
+     "pour les gens"
+    ]
+   ]
+  ],
+  "826": [
+   [
+    "L’état de l’homme est bon.",
+    [
+     "l’état",
+     "de l’homme",
+     "bon"
+    ]
+   ],
+   [
+    "La situation a changé dans la ville.",
+    [
+     "a changé",
+     "la situation",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Nous demandons des nouvelles des amis.",
+    [
+     "nous demandons",
+     "sur",
+     "l’état",
+     "des amis"
+    ]
+   ]
+  ],
+  "827": [
+   [
+    "La saison des pluies est en hiver.",
+    [
+     "le temps",
+     "de la pluie",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "C’était à une époque lointaine.",
+    [
+     "c’était",
+     "cela",
+     "dans",
+     "une époque",
+     "lointaine"
+    ]
+   ],
+   [
+    "Le temps change toujours.",
+    [
+     "change",
+     "le temps",
+     "toujours"
+    ]
+   ]
+  ],
+  "828": [
+   [
+    "La tristesse est dans le cœur de l’homme.",
+    [
+     "la tristesse",
+     "dans",
+     "le cœur",
+     "de l’homme"
+    ]
+   ],
+   [
+    "La tristesse était grande après l’événement.",
+    [
+     "était",
+     "la tristesse",
+     "grande",
+     "après",
+     "l’événement"
+    ]
+   ],
+   [
+    "La tristesse fait partie de la vie.",
+    [
+     "il est inévitable",
+     "de",
+     "la tristesse",
+     "dans",
+     "la vie"
+    ]
+   ]
+  ],
+  "829": [
+   [
+    "L’inquiétude est faible chez l’homme.",
+    [
+     "l’inquiétude",
+     "faible",
+     "chez",
+     "l’homme"
+    ]
+   ],
+   [
+    "L’inquiétude a disparu après la réussite.",
+    [
+     "a disparu",
+     "l’inquiétude",
+     "après",
+     "la réussite"
+    ]
+   ],
+   [
+    "Nous étions inquiets à cause de l’examen.",
+    [
+     "il y avait",
+     "chez nous",
+     "une inquiétude",
+     "à cause de",
+     "l’examen"
+    ]
+   ]
+  ],
+  "830": [
+   [
+    "Les soucis sont grands chez le pauvre.",
+    [
+     "le souci",
+     "grand",
+     "chez",
+     "le pauvre"
+    ]
+   ],
+   [
+    "Le chagrin s’est allégé après la rencontre.",
+    [
+     "s’est allégé",
+     "le chagrin",
+     "après",
+     "la rencontre"
+    ]
+   ],
+   [
+    "Avec le travail, le souci disparaît.",
+    [
+     "avec",
+     "le travail",
+     "disparaît",
+     "le souci"
+    ]
+   ]
+  ],
+  "831": [
+   [
+    "Le désespoir est grand chez le malade.",
+    [
+     "le désespoir",
+     "grand",
+     "chez",
+     "le malade"
+    ]
+   ],
+   [
+    "Avec le travail, il n’y a pas de désespoir.",
+    [
+     "il n’y a pas",
+     "de désespoir",
+     "avec",
+     "le travail"
+    ]
+   ],
+   [
+    "Après le désespoir est venu le soulagement.",
+    [
+     "après",
+     "le désespoir",
+     "est venu",
+     "le soulagement"
+    ]
+   ]
+  ],
+  "832": [
+   [
+    "La décoration est belle dans la maison.",
+    [
+     "la décoration",
+     "belle",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "La femme a accroché la décoration au mur.",
+    [
+     "a accroché",
+     "la femme",
+     "la décoration",
+     "sur",
+     "le mur"
+    ]
+   ],
+   [
+    "La décoration du mariage était magnifique.",
+    [
+     "la décoration",
+     "du mariage",
+     "était",
+     "magnifique"
+    ]
+   ]
+  ],
+  "833": [
+   [
+    "Le commerçant a beaucoup d’argent.",
+    [
+     "l’argent",
+     "abondant",
+     "chez",
+     "le commerçant"
+    ]
+   ],
+   [
+    "L’homme a mis l’argent à la banque.",
+    [
+     "a mis",
+     "l’homme",
+     "l’argent",
+     "dans",
+     "la banque"
+    ]
+   ],
+   [
+    "Nous avons besoin d’argent pour le voyage.",
+    [
+     "nous avons besoin",
+     "d’argent",
+     "pour le voyage"
+    ]
+   ]
+  ],
+  "834": [
+   [
+    "L’argent liquide est dans la caisse.",
+    [
+     "l’argent liquide",
+     "se trouve",
+     "dans",
+     "la caisse"
+    ]
+   ],
+   [
+    "L’homme a payé comptant au vendeur.",
+    [
+     "a payé",
+     "l’homme",
+     "l’argent liquide",
+     "au vendeur"
+    ]
+   ],
+   [
+    "Nous avons acheté le livre comptant.",
+    [
+     "nous avons acheté",
+     "le livre",
+     "comptant"
+    ]
+   ]
+  ],
+  "835": [
+   [
+    "Le calcul est simple.",
+    [
+     "le calcul",
+     "simple"
+    ]
+   ],
+   [
+    "Le garçon a résolu le calcul rapidement.",
+    [
+     "a résolu",
+     "le garçon",
+     "le calcul",
+     "rapidement"
+    ]
+   ],
+   [
+    "Le comptable a écrit le compte dans le cahier.",
+    [
+     "a écrit",
+     "le comptable",
+     "le compte",
+     "dans",
+     "le cahier"
+    ]
+   ]
+  ],
+  "836": [
+   [
+    "La banque est près du marché.",
+    [
+     "la banque",
+     "proche",
+     "du",
+     "marché"
+    ]
+   ],
+   [
+    "L’homme est allé à la banque.",
+    [
+     "est allé",
+     "l’homme",
+     "à",
+     "la banque"
+    ]
+   ],
+   [
+    "Mon frère travaille à la banque.",
+    [
+     "travaille",
+     "mon frère",
+     "dans",
+     "la banque"
+    ]
+   ]
+  ],
+  "837": [
+   [
+    "Le cahier est neuf.",
+    [
+     "le cahier",
+     "neuf"
+    ]
+   ],
+   [
+    "L’élève a écrit dans le cahier.",
+    [
+     "a écrit",
+     "l’élève",
+     "dans",
+     "le cahier"
+    ]
+   ],
+   [
+    "Nous avons acheté un grand cahier.",
+    [
+     "nous avons acheté",
+     "un cahier",
+     "grand"
+    ]
+   ]
+  ],
+  "838": [
+   [
+    "L’armoire est grande.",
+    [
+     "l’armoire",
+     "grande"
+    ]
+   ],
+   [
+    "La femme a rangé les vêtements dans l’armoire.",
+    [
+     "a rangé",
+     "la femme",
+     "les vêtements",
+     "dans",
+     "l’armoire"
+    ]
+   ],
+   [
+    "L’armoire est pleine de livres.",
+    [
+     "l’armoire",
+     "pleine",
+     "de livres"
+    ]
+   ]
+  ],
+  "839": [
+   [
+    "Le tiroir est dans le bureau.",
+    [
+     "le tiroir",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "L’homme a mis les outils dans le tiroir.",
+    [
+     "a mis",
+     "l’homme",
+     "les outils",
+     "dans",
+     "le tiroir"
+    ]
+   ],
+   [
+    "Le tiroir a été ouvert avec la clé.",
+    [
+     "a été ouvert",
+     "le tiroir",
+     "avec la clé"
+    ]
+   ]
+  ],
+  "840": [
+   [
+    "Le tapis est beau.",
+    [
+     "le tapis",
+     "beau"
+    ]
+   ],
+   [
+    "La femme a étendu le tapis dans la chambre.",
+    [
+     "a étendu",
+     "la femme",
+     "le tapis",
+     "dans",
+     "la chambre"
+    ]
+   ],
+   [
+    "Le tapis est en laine.",
+    [
+     "le tapis",
+     "en",
+     "laine"
+    ]
+   ]
+  ],
+  "841": [
+   [
+    "Le rideau est rouge.",
+    [
+     "le rideau",
+     "rouge"
+    ]
+   ],
+   [
+    "L’homme a ouvert le rideau le matin.",
+    [
+     "a ouvert",
+     "l’homme",
+     "le rideau",
+     "le",
+     "matin"
+    ]
+   ],
+   [
+    "Le rideau est devant la fenêtre.",
+    [
+     "le rideau",
+     "devant",
+     "la fenêtre"
+    ]
+   ]
+  ],
+  "842": [
+   [
+    "Le verre est sur la table.",
+    [
+     "le verre",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "L’homme a bu de l’eau dans le verre.",
+    [
+     "a bu",
+     "l’homme",
+     "de l’eau",
+     "dans",
+     "le verre"
+    ]
+   ],
+   [
+    "Nous avons acheté un nouveau verre.",
+    [
+     "nous avons acheté",
+     "un verre",
+     "nouveau"
+    ]
+   ]
+  ],
+  "843": [
+   [
+    "La bouteille est dans le réfrigérateur.",
+    [
+     "la bouteille",
+     "dans",
+     "le réfrigérateur"
+    ]
+   ],
+   [
+    "Nous avons bu le jus de la bouteille.",
+    [
+     "nous avons bu",
+     "le jus",
+     "de",
+     "la bouteille"
+    ]
+   ],
+   [
+    "La femme a acheté une bouteille d’huile.",
+    [
+     "a acheté",
+     "la femme",
+     "une bouteille",
+     "d’huile"
+    ]
+   ]
+  ],
+  "844": [
+   [
+    "La caisse est grande et lourde.",
+    [
+     "la caisse",
+     "grande",
+     "et lourde"
+    ]
+   ],
+   [
+    "Nous avons ouvert la caisse avec une clé.",
+    [
+     "nous avons ouvert",
+     "la caisse",
+     "avec une clé"
+    ]
+   ],
+   [
+    "L’homme a mis les vêtements dans la caisse.",
+    [
+     "a mis",
+     "l’homme",
+     "les vêtements",
+     "dans",
+     "la caisse"
+    ]
+   ]
+  ],
+  "845": [
+   [
+    "Le panier est plein de fruits.",
+    [
+     "le panier",
+     "plein",
+     "de fruits"
+    ]
+   ],
+   [
+    "La femme a mis le pain dans le panier.",
+    [
+     "a mis",
+     "la femme",
+     "le pain",
+     "dans",
+     "le panier"
+    ]
+   ],
+   [
+    "Le panier était léger.",
+    [
+     "était",
+     "le panier",
+     "léger"
+    ]
+   ]
+  ],
+  "846": [
+   [
+    "Le sac est dans la main du garçon.",
+    [
+     "le sac",
+     "dans",
+     "la main",
+     "du garçon"
+    ]
+   ],
+   [
+    "La femme a acheté un sac de riz.",
+    [
+     "a acheté",
+     "la femme",
+     "un sac",
+     "de riz"
+    ]
+   ],
+   [
+    "L’homme a mis les affaires dans le sac.",
+    [
+     "a mis",
+     "l’homme",
+     "les affaires",
+     "dans",
+     "le sac"
+    ]
+   ]
+  ],
+  "847": [
+   [
+    "La bouteille est dans la cuisine.",
+    [
+     "la bouteille",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "L’homme a ouvert la bouteille avec l’ouvre-bouteille.",
+    [
+     "a ouvert",
+     "l’homme",
+     "la bouteille",
+     "avec l’ouvre-bouteille"
+    ]
+   ],
+   [
+    "Nous avons acheté une bouteille d’eau.",
+    [
+     "nous avons acheté",
+     "une bouteille",
+     "d’eau"
+    ]
+   ]
+  ],
+  "848": [
+   [
+    "Le manteau est neuf.",
+    [
+     "le manteau",
+     "neuf"
+    ]
+   ],
+   [
+    "L’homme a porté le manteau en hiver.",
+    [
+     "a porté",
+     "l’homme",
+     "le manteau",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "Le manteau est lourd et chaud.",
+    [
+     "le manteau",
+     "lourd",
+     "et chaud"
+    ]
+   ]
+  ],
+  "849": [
+   [
+    "Le pantalon est noir.",
+    [
+     "le pantalon",
+     "noir"
+    ]
+   ],
+   [
+    "L’homme a acheté un nouveau pantalon.",
+    [
+     "a acheté",
+     "l’homme",
+     "un pantalon",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le garçon porte un short.",
+    [
+     "le garçon",
+     "porte",
+     "un pantalon",
+     "court"
+    ]
+   ]
+  ],
+  "850": [
+   [
+    "La chaussette est blanche.",
+    [
+     "la chaussette",
+     "blanche"
+    ]
+   ],
+   [
+    "Nous avons lavé la chaussette dans l’eau.",
+    [
+     "nous avons lavé",
+     "la chaussette",
+     "dans",
+     "l’eau"
+    ]
+   ],
+   [
+    "Nous avons acheté deux chaussettes neuves.",
+    [
+     "nous avons acheté",
+     "deux chaussettes",
+     "neuves"
+    ]
+   ]
+  ]
+ }
+}
