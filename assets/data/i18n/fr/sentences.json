@@ -60299,5 +60299,897 @@
 "pendant",
 "les vacances"
 ]
+},
+{
+"word_id": 1826,
+"index": 0,
+"translation": "La pluie est abondante en automne.",
+"analysis": [
+"abondante",
+"la pluie",
+"en",
+"automne"
+]
+},
+{
+"word_id": 1826,
+"index": 1,
+"translation": "Les eaux du grand fleuve sont abondantes.",
+"analysis": [
+"abondantes",
+"les eaux",
+"dans",
+"le fleuve",
+"grand"
+]
+},
+{
+"word_id": 1826,
+"index": 2,
+"translation": "La production de l’usine est abondante.",
+"analysis": [
+"abondante",
+"la production",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1827,
+"index": 0,
+"translation": "Le bâtiment est solide face aux séismes.",
+"analysis": [
+"solide",
+"le bâtiment",
+"lors des",
+"séismes"
+]
+},
+{
+"word_id": 1827,
+"index": 1,
+"translation": "La relation entre les amis est solide.",
+"analysis": [
+"solide",
+"la relation",
+"entre",
+"les amis"
+]
+},
+{
+"word_id": 1827,
+"index": 2,
+"translation": "La corde du navire est solide.",
+"analysis": [
+"solide",
+"la corde",
+"sur",
+"le navire"
+]
+},
+{
+"word_id": 1828,
+"index": 0,
+"translation": "Le savoir est ancré dans le cœur.",
+"analysis": [
+"ancré",
+"le savoir",
+"dans",
+"le cœur"
+]
+},
+{
+"word_id": 1828,
+"index": 1,
+"translation": "La valeur est ancrée dans la société.",
+"analysis": [
+"ancrée",
+"la valeur",
+"dans",
+"la société"
+]
+},
+{
+"word_id": 1828,
+"index": 2,
+"translation": "La racine est profondément enfoncée dans la terre.",
+"analysis": [
+"profondément enracinée",
+"la racine",
+"dans",
+"la terre"
+]
+},
+{
+"word_id": 1829,
+"index": 0,
+"translation": "Le pauvre est incapable d’acheter.",
+"analysis": [
+"incapable",
+"le pauvre",
+"de",
+"l’achat"
+]
+},
+{
+"word_id": 1829,
+"index": 1,
+"translation": "La femme est incapable de porter la lourde charge.",
+"analysis": [
+"incapable",
+"la femme",
+"de",
+"le port",
+"de la charge lourde"
+]
+},
+{
+"word_id": 1829,
+"index": 2,
+"translation": "Le malade est incapable de marcher beaucoup.",
+"analysis": [
+"incapable",
+"le malade",
+"de",
+"la marche",
+"longue"
+]
+},
+{
+"word_id": 1830,
+"index": 0,
+"translation": "Le vieil homme est analphabète, il ne lit pas le livre.",
+"analysis": [
+"analphabète",
+"le vieil homme",
+"ne … pas",
+"lit",
+"le livre"
+]
+},
+{
+"word_id": 1830,
+"index": 1,
+"translation": "La femme du village lointain est analphabète.",
+"analysis": [
+"analphabète",
+"la femme",
+"dans",
+"le village",
+"lointain"
+]
+},
+{
+"word_id": 1830,
+"index": 2,
+"translation": "Le paysan est inculte, il travaille aux champs.",
+"analysis": [
+"inculte",
+"le paysan",
+"travaille",
+"dans",
+"le champ"
+]
+},
+{
+"word_id": 1831,
+"index": 0,
+"translation": "D’abord nous allons à l’école, puis nous rentrons.",
+"analysis": [
+"d’abord",
+"nous allons",
+"à",
+"l’école",
+"puis",
+"nous rentrons"
+]
+},
+{
+"word_id": 1831,
+"index": 1,
+"translation": "D’abord lis la question, puis réponds.",
+"analysis": [
+"d’abord",
+"lis",
+"la question",
+"puis",
+"réponds"
+]
+},
+{
+"word_id": 1831,
+"index": 2,
+"translation": "D’abord le train est arrivé, puis les voyageurs.",
+"analysis": [
+"d’abord",
+"est arrivé",
+"le train",
+"puis",
+"les voyageurs"
+]
+},
+{
+"word_id": 1832,
+"index": 0,
+"translation": "Deuxièmement, l’invité visite le musée après le déjeuner.",
+"analysis": [
+"deuxièmement",
+"visite",
+"l’invité",
+"le musée",
+"après",
+"le déjeuner"
+]
+},
+{
+"word_id": 1832,
+"index": 1,
+"translation": "Deuxièmement, nous avons appris les règles en classe.",
+"analysis": [
+"deuxièmement",
+"nous avons appris",
+"les règles",
+"dans",
+"la classe"
+]
+},
+{
+"word_id": 1832,
+"index": 2,
+"translation": "Deuxièmement, l’ingénieur a assisté à la réunion à midi.",
+"analysis": [
+"deuxièmement",
+"a assisté",
+"l’ingénieur",
+"à la réunion",
+"à",
+"midi"
+]
+},
+{
+"word_id": 1833,
+"index": 0,
+"translation": "Troisièmement, les ouvriers se réunissent dans la salle.",
+"analysis": [
+"troisièmement",
+"se réunissent",
+"les ouvriers",
+"dans",
+"la salle"
+]
+},
+{
+"word_id": 1833,
+"index": 1,
+"translation": "Troisièmement, nous avons lu l’histoire à voix haute.",
+"analysis": [
+"troisièmement",
+"nous avons lu",
+"l’histoire",
+"à voix",
+"haute"
+]
+},
+{
+"word_id": 1833,
+"index": 2,
+"translation": "Troisièmement, la porte est fermée à dix heures.",
+"analysis": [
+"troisièmement",
+"est fermée",
+"la porte",
+"à",
+"dix heures"
+]
+},
+{
+"word_id": 1834,
+"index": 0,
+"translation": "Quatrièmement, le touriste retourne à l’hôtel.",
+"analysis": [
+"quatrièmement",
+"retourne",
+"le touriste",
+"à",
+"l’hôtel"
+]
+},
+{
+"word_id": 1834,
+"index": 1,
+"translation": "Quatrièmement, le cours se termine à cinq heures.",
+"analysis": [
+"quatrièmement",
+"se termine",
+"le cours",
+"à",
+"cinq heures"
+]
+},
+{
+"word_id": 1834,
+"index": 2,
+"translation": "Quatrièmement, les questions ont été rassemblées en bas de la page.",
+"analysis": [
+"quatrièmement",
+"ont été rassemblées",
+"les questions",
+"en",
+"bas",
+"de la page"
+]
+},
+{
+"word_id": 1835,
+"index": 0,
+"translation": "Actuellement, le père vit dans une nouvelle ville.",
+"analysis": [
+"actuellement",
+"vit",
+"le père",
+"dans",
+"une ville",
+"nouvelle"
+]
+},
+{
+"word_id": 1835,
+"index": 1,
+"translation": "Actuellement, le match a lieu au stade.",
+"analysis": [
+"actuellement",
+"a lieu",
+"le match",
+"dans",
+"le stade"
+]
+},
+{
+"word_id": 1835,
+"index": 2,
+"translation": "Actuellement, les prix sont bas.",
+"analysis": [
+"actuellement",
+"sont",
+"les prix",
+"bas"
+]
+},
+{
+"word_id": 1836,
+"index": 0,
+"translation": "Récemment, l’invité nous a rendu visite chez nous.",
+"analysis": [
+"récemment",
+"nous a rendu visite",
+"l’invité",
+"dans",
+"notre maison"
+]
+},
+{
+"word_id": 1836,
+"index": 1,
+"translation": "Récemment, le magasin a été ouvert au marché.",
+"analysis": [
+"récemment",
+"a été ouvert",
+"le magasin",
+"sur",
+"le marché"
+]
+},
+{
+"word_id": 1836,
+"index": 2,
+"translation": "Récemment, le temps a changé en ville.",
+"analysis": [
+"récemment",
+"a changé",
+"le temps",
+"dans",
+"la ville"
+]
+},
+{
+"word_id": 1837,
+"index": 0,
+"translation": "Le fleuve du pays est très long.",
+"analysis": [
+"très",
+"long",
+"le fleuve",
+"dans",
+"le pays"
+]
+},
+{
+"word_id": 1837,
+"index": 1,
+"translation": "Le temps est très froid en hiver.",
+"analysis": [
+"très",
+"froid",
+"le temps",
+"en",
+"hiver"
+]
+},
+{
+"word_id": 1837,
+"index": 2,
+"translation": "L’endroit est très éloigné de la ville.",
+"analysis": [
+"très",
+"éloigné",
+"l’endroit",
+"de",
+"la ville"
+]
+},
+{
+"word_id": 1838,
+"index": 0,
+"translation": "Le matin, le paysan se réveille tôt.",
+"analysis": [
+"le matin",
+"se réveille",
+"le paysan",
+"tôt"
+]
+},
+{
+"word_id": 1838,
+"index": 1,
+"translation": "Le matin, les boutiques du marché ouvrent.",
+"analysis": [
+"le matin",
+"ouvrent",
+"les boutiques",
+"dans",
+"le marché"
+]
+},
+{
+"word_id": 1838,
+"index": 2,
+"translation": "Le matin, l’employé part au travail.",
+"analysis": [
+"le matin",
+"part",
+"l’employé",
+"pour",
+"le travail"
+]
+},
+{
+"word_id": 1839,
+"index": 0,
+"translation": "Chaque jour, l’homme lit le journal.",
+"analysis": [
+"chaque jour",
+"lit",
+"l’homme",
+"le journal"
+]
+},
+{
+"word_id": 1839,
+"index": 1,
+"translation": "Chaque jour, la femme fait du sport.",
+"analysis": [
+"chaque jour",
+"pratique",
+"la femme",
+"le sport"
+]
+},
+{
+"word_id": 1839,
+"index": 2,
+"translation": "Chaque jour, les ouvriers se réunissent avant le travail.",
+"analysis": [
+"chaque jour",
+"se réunissent",
+"les ouvriers",
+"avant",
+"le travail"
+]
+},
+{
+"word_id": 1840,
+"index": 0,
+"translation": "Il y a peu d’eau dans la tasse aujourd’hui.",
+"analysis": [
+"peu",
+"d’eau",
+"dans",
+"la tasse",
+"aujourd’hui"
+]
+},
+{
+"word_id": 1840,
+"index": 1,
+"translation": "Il restait peu de temps avant la fin.",
+"analysis": [
+"peu",
+"de temps",
+"est resté",
+"jusqu’à la fin"
+]
+},
+{
+"word_id": 1840,
+"index": 2,
+"translation": "Le garçon parle peu devant les gens.",
+"analysis": [
+"peu",
+"parle",
+"le garçon",
+"devant",
+"les gens"
+]
+},
+{
+"word_id": 1841,
+"index": 0,
+"translation": "Le mur s’est partiellement effondré lors du séisme.",
+"analysis": [
+"partiellement",
+"s’est effondré",
+"le mur",
+"pendant",
+"le séisme"
+]
+},
+{
+"word_id": 1841,
+"index": 1,
+"translation": "Le plan a partiellement changé pendant le travail.",
+"analysis": [
+"partiellement",
+"a changé",
+"le plan",
+"dans",
+"le travail"
+]
+},
+{
+"word_id": 1841,
+"index": 2,
+"translation": "Le verre est partiellement rempli d’eau.",
+"analysis": [
+"partiellement",
+"rempli",
+"le verre",
+"d’eau"
+]
+},
+{
+"word_id": 1842,
+"index": 0,
+"translation": "L’ordinateur du bureau est complètement tombé en panne.",
+"analysis": [
+"complètement",
+"est tombé en panne",
+"l’ordinateur",
+"dans",
+"le bureau"
+]
+},
+{
+"word_id": 1842,
+"index": 1,
+"translation": "L’attitude de l’homme a totalement changé après la conversation.",
+"analysis": [
+"totalement",
+"a changé",
+"l’attitude",
+"de l’homme",
+"après",
+"la conversation"
+]
+},
+{
+"word_id": 1842,
+"index": 2,
+"translation": "L’équipe s’est entièrement réunie dans la salle.",
+"analysis": [
+"entièrement",
+"s’est réunie",
+"l’équipe",
+"dans",
+"la salle"
+]
+},
+{
+"word_id": 1843,
+"index": 0,
+"translation": "En fait, le succès est venu après l’effort.",
+"analysis": [
+"en fait",
+"est venu",
+"le succès",
+"après",
+"l’effort"
+]
+},
+{
+"word_id": 1843,
+"index": 1,
+"translation": "En fait, la réunion a lieu dans la salle.",
+"analysis": [
+"en fait",
+"a lieu",
+"la réunion",
+"dans",
+"la salle"
+]
+},
+{
+"word_id": 1843,
+"index": 2,
+"translation": "En fait, le cours a commencé à huit heures.",
+"analysis": [
+"en fait",
+"a commencé",
+"le cours",
+"à",
+"huit heures"
+]
+},
+{
+"word_id": 1844,
+"index": 0,
+"translation": "Au total, les employés ont beaucoup travaillé au bureau.",
+"analysis": [
+"au total",
+"ont travaillé",
+"les employés",
+"dans",
+"le bureau",
+"beaucoup"
+]
+},
+{
+"word_id": 1844,
+"index": 1,
+"translation": "Au total, l’argent a été dépensé pour le projet.",
+"analysis": [
+"au total",
+"a été dépensé",
+"l’argent",
+"dans",
+"le projet"
+]
+},
+{
+"word_id": 1844,
+"index": 2,
+"translation": "Au total, tous ont accepté la décision lors de la réunion.",
+"analysis": [
+"au total",
+"ont accepté",
+"tous",
+"la décision",
+"dans",
+"la réunion"
+]
+},
+{
+"word_id": 1845,
+"index": 0,
+"translation": "Au sujet du projet, le directeur a rencontré les experts.",
+"analysis": [
+"au sujet de",
+"le projet",
+"a rencontré",
+"le directeur",
+"les experts"
+]
+},
+{
+"word_id": 1845,
+"index": 1,
+"translation": "Au sujet du voyage, le père a parlé avec son fils.",
+"analysis": [
+"au sujet de",
+"le voyage",
+"a parlé",
+"le père",
+"avec",
+"son fils"
+]
+},
+{
+"word_id": 1845,
+"index": 2,
+"translation": "Au sujet des prix, le vendeur du marché a été interrogé.",
+"analysis": [
+"au sujet de",
+"les prix",
+"a été interrogé",
+"le vendeur",
+"sur",
+"le marché"
+]
+},
+{
+"word_id": 1846,
+"index": 0,
+"translation": "En face de la mosquée se trouve le grand magasin.",
+"analysis": [
+"en face de",
+"la mosquée",
+"se trouve",
+"le magasin",
+"grand"
+]
+},
+{
+"word_id": 1846,
+"index": 1,
+"translation": "En face de la maison, les voisins étaient assis le soir.",
+"analysis": [
+"en face de",
+"la maison",
+"étaient assis",
+"les voisins",
+"le",
+"soir"
+]
+},
+{
+"word_id": 1846,
+"index": 2,
+"translation": "En face du bureau, la table a été placée.",
+"analysis": [
+"en face de",
+"le bureau",
+"a été placée",
+"la table"
+]
+},
+{
+"word_id": 1847,
+"index": 0,
+"translation": "Au milieu de la ville se dresse l’ancien monument.",
+"analysis": [
+"au milieu de",
+"la ville",
+"se dresse",
+"le monument",
+"ancien"
+]
+},
+{
+"word_id": 1847,
+"index": 1,
+"translation": "Au milieu du désert, le voyageur a trouvé de l’eau.",
+"analysis": [
+"au milieu de",
+"le désert",
+"a trouvé",
+"le voyageur",
+"l’eau"
+]
+},
+{
+"word_id": 1847,
+"index": 2,
+"translation": "Au milieu du champ, les arbres ont poussé.",
+"analysis": [
+"au milieu de",
+"le champ",
+"ont poussé",
+"les arbres"
+]
+},
+{
+"word_id": 1848,
+"index": 0,
+"translation": "L’ouvrier a exécuté l’ordre à l’usine.",
+"analysis": [
+"a exécuté",
+"l’ouvrier",
+"l’ordre",
+"dans",
+"l’usine"
+]
+},
+{
+"word_id": 1848,
+"index": 1,
+"translation": "Le gouvernement a mené le plan avec succès.",
+"analysis": [
+"a mené à bien",
+"le gouvernement",
+"le plan",
+"avec succès"
+]
+},
+{
+"word_id": 1848,
+"index": 2,
+"translation": "Le directeur a appliqué la décision le jour même.",
+"analysis": [
+"a exécuté",
+"le directeur",
+"la décision",
+"le",
+"même",
+"jour"
+]
+},
+{
+"word_id": 1849,
+"index": 0,
+"translation": "Le directeur a levé la séance au bout d’une heure.",
+"analysis": [
+"a dissous",
+"le directeur",
+"la réunion",
+"après",
+"une heure"
+]
+},
+{
+"word_id": 1849,
+"index": 1,
+"translation": "L’administration a résolu le problème rapidement.",
+"analysis": [
+"a résolu",
+"l’administration",
+"le problème",
+"rapidement"
+]
+},
+{
+"word_id": 1849,
+"index": 2,
+"translation": "Le juge a dissous l’entreprise après la faillite.",
+"analysis": [
+"a dissous",
+"le juge",
+"l’entreprise",
+"après",
+"la faillite"
+]
+},
+{
+"word_id": 1850,
+"index": 0,
+"translation": "Le garçon a sorti le livre du sac.",
+"analysis": [
+"a sorti",
+"le garçon",
+"le livre",
+"de",
+"le sac"
+]
+},
+{
+"word_id": 1850,
+"index": 1,
+"translation": "La directrice a sorti les dossiers du tiroir.",
+"analysis": [
+"a sorti",
+"la directrice",
+"les dossiers",
+"de",
+"le tiroir"
+]
+},
+{
+"word_id": 1850,
+"index": 2,
+"translation": "Le médecin a arraché la dent pourrie.",
+"analysis": [
+"a arraché",
+"le médecin",
+"la dent",
+"pourrie"
+]
 }
 ]

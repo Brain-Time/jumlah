@@ -1,0 +1,876 @@
+{
+ "words": {
+  "1826": [
+   "abondant"
+  ],
+  "1827": [
+   "solide"
+  ],
+  "1828": [
+   "ancré"
+  ],
+  "1829": [
+   "incapable"
+  ],
+  "1830": [
+   "analphabète"
+  ],
+  "1831": [
+   "d’abord"
+  ],
+  "1832": [
+   "deuxièmement"
+  ],
+  "1833": [
+   "troisièmement"
+  ],
+  "1834": [
+   "quatrièmement"
+  ],
+  "1835": [
+   "actuellement"
+  ],
+  "1836": [
+   "récemment"
+  ],
+  "1837": [
+   "très"
+  ],
+  "1838": [
+   "le matin"
+  ],
+  "1839": [
+   "quotidiennement"
+  ],
+  "1840": [
+   "peu"
+  ],
+  "1841": [
+   "partiellement"
+  ],
+  "1842": [
+   "totalement"
+  ],
+  "1843": [
+   "en fait / effectivement"
+  ],
+  "1844": [
+   "au total"
+  ],
+  "1845": [
+   "au sujet de"
+  ],
+  "1846": [
+   "en face de"
+  ],
+  "1847": [
+   "au milieu de"
+  ],
+  "1848": [
+   "mettre à exécution",
+   "l’exécution"
+  ],
+  "1849": [
+   "autoriser / dissoudre",
+   "le fait de rendre licite / la dissolution"
+  ],
+  "1850": [
+   "sortir / exécuter",
+   "le fait de sortir / l’exécution"
+  ]
+ },
+ "sentences": {
+  "1826": [
+   [
+    "La pluie est abondante en automne.",
+    [
+     "abondante",
+     "la pluie",
+     "en",
+     "automne"
+    ]
+   ],
+   [
+    "Les eaux du grand fleuve sont abondantes.",
+    [
+     "abondantes",
+     "les eaux",
+     "dans",
+     "le fleuve",
+     "grand"
+    ]
+   ],
+   [
+    "La production de l’usine est abondante.",
+    [
+     "abondante",
+     "la production",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "1827": [
+   [
+    "Le bâtiment est solide face aux séismes.",
+    [
+     "solide",
+     "le bâtiment",
+     "lors des",
+     "séismes"
+    ]
+   ],
+   [
+    "La relation entre les amis est solide.",
+    [
+     "solide",
+     "la relation",
+     "entre",
+     "les amis"
+    ]
+   ],
+   [
+    "La corde du navire est solide.",
+    [
+     "solide",
+     "la corde",
+     "sur",
+     "le navire"
+    ]
+   ]
+  ],
+  "1828": [
+   [
+    "Le savoir est ancré dans le cœur.",
+    [
+     "ancré",
+     "le savoir",
+     "dans",
+     "le cœur"
+    ]
+   ],
+   [
+    "La valeur est ancrée dans la société.",
+    [
+     "ancrée",
+     "la valeur",
+     "dans",
+     "la société"
+    ]
+   ],
+   [
+    "La racine est profondément enfoncée dans la terre.",
+    [
+     "profondément enracinée",
+     "la racine",
+     "dans",
+     "la terre"
+    ]
+   ]
+  ],
+  "1829": [
+   [
+    "Le pauvre est incapable d’acheter.",
+    [
+     "incapable",
+     "le pauvre",
+     "de",
+     "l’achat"
+    ]
+   ],
+   [
+    "La femme est incapable de porter la lourde charge.",
+    [
+     "incapable",
+     "la femme",
+     "de",
+     "le port",
+     "de la charge lourde"
+    ]
+   ],
+   [
+    "Le malade est incapable de marcher beaucoup.",
+    [
+     "incapable",
+     "le malade",
+     "de",
+     "la marche",
+     "longue"
+    ]
+   ]
+  ],
+  "1830": [
+   [
+    "Le vieil homme est analphabète, il ne lit pas le livre.",
+    [
+     "analphabète",
+     "le vieil homme",
+     "ne … pas",
+     "lit",
+     "le livre"
+    ]
+   ],
+   [
+    "La femme du village lointain est analphabète.",
+    [
+     "analphabète",
+     "la femme",
+     "dans",
+     "le village",
+     "lointain"
+    ]
+   ],
+   [
+    "Le paysan est inculte, il travaille aux champs.",
+    [
+     "inculte",
+     "le paysan",
+     "travaille",
+     "dans",
+     "le champ"
+    ]
+   ]
+  ],
+  "1831": [
+   [
+    "D’abord nous allons à l’école, puis nous rentrons.",
+    [
+     "d’abord",
+     "nous allons",
+     "à",
+     "l’école",
+     "puis",
+     "nous rentrons"
+    ]
+   ],
+   [
+    "D’abord lis la question, puis réponds.",
+    [
+     "d’abord",
+     "lis",
+     "la question",
+     "puis",
+     "réponds"
+    ]
+   ],
+   [
+    "D’abord le train est arrivé, puis les voyageurs.",
+    [
+     "d’abord",
+     "est arrivé",
+     "le train",
+     "puis",
+     "les voyageurs"
+    ]
+   ]
+  ],
+  "1832": [
+   [
+    "Deuxièmement, l’invité visite le musée après le déjeuner.",
+    [
+     "deuxièmement",
+     "visite",
+     "l’invité",
+     "le musée",
+     "après",
+     "le déjeuner"
+    ]
+   ],
+   [
+    "Deuxièmement, nous avons appris les règles en classe.",
+    [
+     "deuxièmement",
+     "nous avons appris",
+     "les règles",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Deuxièmement, l’ingénieur a assisté à la réunion à midi.",
+    [
+     "deuxièmement",
+     "a assisté",
+     "l’ingénieur",
+     "à la réunion",
+     "à",
+     "midi"
+    ]
+   ]
+  ],
+  "1833": [
+   [
+    "Troisièmement, les ouvriers se réunissent dans la salle.",
+    [
+     "troisièmement",
+     "se réunissent",
+     "les ouvriers",
+     "dans",
+     "la salle"
+    ]
+   ],
+   [
+    "Troisièmement, nous avons lu l’histoire à voix haute.",
+    [
+     "troisièmement",
+     "nous avons lu",
+     "l’histoire",
+     "à voix",
+     "haute"
+    ]
+   ],
+   [
+    "Troisièmement, la porte est fermée à dix heures.",
+    [
+     "troisièmement",
+     "est fermée",
+     "la porte",
+     "à",
+     "dix heures"
+    ]
+   ]
+  ],
+  "1834": [
+   [
+    "Quatrièmement, le touriste retourne à l’hôtel.",
+    [
+     "quatrièmement",
+     "retourne",
+     "le touriste",
+     "à",
+     "l’hôtel"
+    ]
+   ],
+   [
+    "Quatrièmement, le cours se termine à cinq heures.",
+    [
+     "quatrièmement",
+     "se termine",
+     "le cours",
+     "à",
+     "cinq heures"
+    ]
+   ],
+   [
+    "Quatrièmement, les questions ont été rassemblées en bas de la page.",
+    [
+     "quatrièmement",
+     "ont été rassemblées",
+     "les questions",
+     "en",
+     "bas",
+     "de la page"
+    ]
+   ]
+  ],
+  "1835": [
+   [
+    "Actuellement, le père vit dans une nouvelle ville.",
+    [
+     "actuellement",
+     "vit",
+     "le père",
+     "dans",
+     "une ville",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Actuellement, le match a lieu au stade.",
+    [
+     "actuellement",
+     "a lieu",
+     "le match",
+     "dans",
+     "le stade"
+    ]
+   ],
+   [
+    "Actuellement, les prix sont bas.",
+    [
+     "actuellement",
+     "sont",
+     "les prix",
+     "bas"
+    ]
+   ]
+  ],
+  "1836": [
+   [
+    "Récemment, l’invité nous a rendu visite chez nous.",
+    [
+     "récemment",
+     "nous a rendu visite",
+     "l’invité",
+     "dans",
+     "notre maison"
+    ]
+   ],
+   [
+    "Récemment, le magasin a été ouvert au marché.",
+    [
+     "récemment",
+     "a été ouvert",
+     "le magasin",
+     "sur",
+     "le marché"
+    ]
+   ],
+   [
+    "Récemment, le temps a changé en ville.",
+    [
+     "récemment",
+     "a changé",
+     "le temps",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "1837": [
+   [
+    "Le fleuve du pays est très long.",
+    [
+     "très",
+     "long",
+     "le fleuve",
+     "dans",
+     "le pays"
+    ]
+   ],
+   [
+    "Le temps est très froid en hiver.",
+    [
+     "très",
+     "froid",
+     "le temps",
+     "en",
+     "hiver"
+    ]
+   ],
+   [
+    "L’endroit est très éloigné de la ville.",
+    [
+     "très",
+     "éloigné",
+     "l’endroit",
+     "de",
+     "la ville"
+    ]
+   ]
+  ],
+  "1838": [
+   [
+    "Le matin, le paysan se réveille tôt.",
+    [
+     "le matin",
+     "se réveille",
+     "le paysan",
+     "tôt"
+    ]
+   ],
+   [
+    "Le matin, les boutiques du marché ouvrent.",
+    [
+     "le matin",
+     "ouvrent",
+     "les boutiques",
+     "dans",
+     "le marché"
+    ]
+   ],
+   [
+    "Le matin, l’employé part au travail.",
+    [
+     "le matin",
+     "part",
+     "l’employé",
+     "pour",
+     "le travail"
+    ]
+   ]
+  ],
+  "1839": [
+   [
+    "Chaque jour, l’homme lit le journal.",
+    [
+     "chaque jour",
+     "lit",
+     "l’homme",
+     "le journal"
+    ]
+   ],
+   [
+    "Chaque jour, la femme fait du sport.",
+    [
+     "chaque jour",
+     "pratique",
+     "la femme",
+     "le sport"
+    ]
+   ],
+   [
+    "Chaque jour, les ouvriers se réunissent avant le travail.",
+    [
+     "chaque jour",
+     "se réunissent",
+     "les ouvriers",
+     "avant",
+     "le travail"
+    ]
+   ]
+  ],
+  "1840": [
+   [
+    "Il y a peu d’eau dans la tasse aujourd’hui.",
+    [
+     "peu",
+     "d’eau",
+     "dans",
+     "la tasse",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Il restait peu de temps avant la fin.",
+    [
+     "peu",
+     "de temps",
+     "est resté",
+     "jusqu’à la fin"
+    ]
+   ],
+   [
+    "Le garçon parle peu devant les gens.",
+    [
+     "peu",
+     "parle",
+     "le garçon",
+     "devant",
+     "les gens"
+    ]
+   ]
+  ],
+  "1841": [
+   [
+    "Le mur s’est partiellement effondré lors du séisme.",
+    [
+     "partiellement",
+     "s’est effondré",
+     "le mur",
+     "pendant",
+     "le séisme"
+    ]
+   ],
+   [
+    "Le plan a partiellement changé pendant le travail.",
+    [
+     "partiellement",
+     "a changé",
+     "le plan",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "Le verre est partiellement rempli d’eau.",
+    [
+     "partiellement",
+     "rempli",
+     "le verre",
+     "d’eau"
+    ]
+   ]
+  ],
+  "1842": [
+   [
+    "L’ordinateur du bureau est complètement tombé en panne.",
+    [
+     "complètement",
+     "est tombé en panne",
+     "l’ordinateur",
+     "dans",
+     "le bureau"
+    ]
+   ],
+   [
+    "L’attitude de l’homme a totalement changé après la conversation.",
+    [
+     "totalement",
+     "a changé",
+     "l’attitude",
+     "de l’homme",
+     "après",
+     "la conversation"
+    ]
+   ],
+   [
+    "L’équipe s’est entièrement réunie dans la salle.",
+    [
+     "entièrement",
+     "s’est réunie",
+     "l’équipe",
+     "dans",
+     "la salle"
+    ]
+   ]
+  ],
+  "1843": [
+   [
+    "En fait, le succès est venu après l’effort.",
+    [
+     "en fait",
+     "est venu",
+     "le succès",
+     "après",
+     "l’effort"
+    ]
+   ],
+   [
+    "En fait, la réunion a lieu dans la salle.",
+    [
+     "en fait",
+     "a lieu",
+     "la réunion",
+     "dans",
+     "la salle"
+    ]
+   ],
+   [
+    "En fait, le cours a commencé à huit heures.",
+    [
+     "en fait",
+     "a commencé",
+     "le cours",
+     "à",
+     "huit heures"
+    ]
+   ]
+  ],
+  "1844": [
+   [
+    "Au total, les employés ont beaucoup travaillé au bureau.",
+    [
+     "au total",
+     "ont travaillé",
+     "les employés",
+     "dans",
+     "le bureau",
+     "beaucoup"
+    ]
+   ],
+   [
+    "Au total, l’argent a été dépensé pour le projet.",
+    [
+     "au total",
+     "a été dépensé",
+     "l’argent",
+     "dans",
+     "le projet"
+    ]
+   ],
+   [
+    "Au total, tous ont accepté la décision lors de la réunion.",
+    [
+     "au total",
+     "ont accepté",
+     "tous",
+     "la décision",
+     "dans",
+     "la réunion"
+    ]
+   ]
+  ],
+  "1845": [
+   [
+    "Au sujet du projet, le directeur a rencontré les experts.",
+    [
+     "au sujet de",
+     "le projet",
+     "a rencontré",
+     "le directeur",
+     "les experts"
+    ]
+   ],
+   [
+    "Au sujet du voyage, le père a parlé avec son fils.",
+    [
+     "au sujet de",
+     "le voyage",
+     "a parlé",
+     "le père",
+     "avec",
+     "son fils"
+    ]
+   ],
+   [
+    "Au sujet des prix, le vendeur du marché a été interrogé.",
+    [
+     "au sujet de",
+     "les prix",
+     "a été interrogé",
+     "le vendeur",
+     "sur",
+     "le marché"
+    ]
+   ]
+  ],
+  "1846": [
+   [
+    "En face de la mosquée se trouve le grand magasin.",
+    [
+     "en face de",
+     "la mosquée",
+     "se trouve",
+     "le magasin",
+     "grand"
+    ]
+   ],
+   [
+    "En face de la maison, les voisins étaient assis le soir.",
+    [
+     "en face de",
+     "la maison",
+     "étaient assis",
+     "les voisins",
+     "le",
+     "soir"
+    ]
+   ],
+   [
+    "En face du bureau, la table a été placée.",
+    [
+     "en face de",
+     "le bureau",
+     "a été placée",
+     "la table"
+    ]
+   ]
+  ],
+  "1847": [
+   [
+    "Au milieu de la ville se dresse l’ancien monument.",
+    [
+     "au milieu de",
+     "la ville",
+     "se dresse",
+     "le monument",
+     "ancien"
+    ]
+   ],
+   [
+    "Au milieu du désert, le voyageur a trouvé de l’eau.",
+    [
+     "au milieu de",
+     "le désert",
+     "a trouvé",
+     "le voyageur",
+     "l’eau"
+    ]
+   ],
+   [
+    "Au milieu du champ, les arbres ont poussé.",
+    [
+     "au milieu de",
+     "le champ",
+     "ont poussé",
+     "les arbres"
+    ]
+   ]
+  ],
+  "1848": [
+   [
+    "L’ouvrier a exécuté l’ordre à l’usine.",
+    [
+     "a exécuté",
+     "l’ouvrier",
+     "l’ordre",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "Le gouvernement a mené le plan avec succès.",
+    [
+     "a mené à bien",
+     "le gouvernement",
+     "le plan",
+     "avec succès"
+    ]
+   ],
+   [
+    "Le directeur a appliqué la décision le jour même.",
+    [
+     "a exécuté",
+     "le directeur",
+     "la décision",
+     "le",
+     "même",
+     "jour"
+    ]
+   ]
+  ],
+  "1849": [
+   [
+    "Le directeur a levé la séance au bout d’une heure.",
+    [
+     "a dissous",
+     "le directeur",
+     "la réunion",
+     "après",
+     "une heure"
+    ]
+   ],
+   [
+    "L’administration a résolu le problème rapidement.",
+    [
+     "a résolu",
+     "l’administration",
+     "le problème",
+     "rapidement"
+    ]
+   ],
+   [
+    "Le juge a dissous l’entreprise après la faillite.",
+    [
+     "a dissous",
+     "le juge",
+     "l’entreprise",
+     "après",
+     "la faillite"
+    ]
+   ]
+  ],
+  "1850": [
+   [
+    "Le garçon a sorti le livre du sac.",
+    [
+     "a sorti",
+     "le garçon",
+     "le livre",
+     "de",
+     "le sac"
+    ]
+   ],
+   [
+    "La directrice a sorti les dossiers du tiroir.",
+    [
+     "a sorti",
+     "la directrice",
+     "les dossiers",
+     "de",
+     "le tiroir"
+    ]
+   ],
+   [
+    "Le médecin a arraché la dent pourrie.",
+    [
+     "a arraché",
+     "le médecin",
+     "la dent",
+     "pourrie"
+    ]
+   ]
+  ]
+ }
+}
