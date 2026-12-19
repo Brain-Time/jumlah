@@ -1,0 +1,1496 @@
+{
+ "words": {
+  "301": [
+   "window"
+  ],
+  "302": [
+   "wall"
+  ],
+  "303": [
+   "chair"
+  ],
+  "304": [
+   "bed"
+  ],
+  "305": [
+   "lamp"
+  ],
+  "306": [
+   "rope"
+  ],
+  "307": [
+   "needle"
+  ],
+  "308": [
+   "mirror"
+  ],
+  "309": [
+   "clock / hour"
+  ],
+  "310": [
+   "opportunity"
+  ],
+  "311": [
+   "problem"
+  ],
+  "312": [
+   "solution"
+  ],
+  "313": [
+   "difficult"
+  ],
+  "314": [
+   "possible"
+  ],
+  "315": [
+   "important"
+  ],
+  "316": [
+   "dangerous"
+  ],
+  "317": [
+   "safe"
+  ],
+  "318": [
+   "different"
+  ],
+  "319": [
+   "similar"
+  ],
+  "320": [
+   "clear"
+  ],
+  "321": [
+   "hurry",
+   "hurrying / haste"
+  ],
+  "322": [
+   "be slow",
+   "slowness"
+  ],
+  "323": [
+   "approach",
+   "approach"
+  ],
+  "324": [
+   "send / resurrect",
+   "sending / resurrection"
+  ],
+  "325": [
+   "reach / attain",
+   "reaching"
+  ],
+  "326": [
+   "seal / conclude",
+   "sealing"
+  ],
+  "327": [
+   "fall",
+   "falling"
+  ],
+  "328": [
+   "tie / bind",
+   "tying"
+  ],
+  "329": [
+   "cloud"
+  ],
+  "330": [
+   "lightning"
+  ],
+  "331": [
+   "thunder"
+  ],
+  "332": [
+   "snow"
+  ],
+  "333": [
+   "island"
+  ],
+  "334": [
+   "well"
+  ],
+  "335": [
+   "bridge"
+  ],
+  "336": [
+   "bone"
+  ],
+  "337": [
+   "hair"
+  ],
+  "338": [
+   "fingernail"
+  ],
+  "339": [
+   "wing"
+  ],
+  "340": [
+   "dust / soil"
+  ],
+  "341": [
+   "sand"
+  ],
+  "342": [
+   "cave"
+  ],
+  "343": [
+   "wide"
+  ],
+  "344": [
+   "deep"
+  ],
+  "345": [
+   "rough"
+  ],
+  "346": [
+   "dark"
+  ],
+  "347": [
+   "short"
+  ],
+  "348": [
+   "dry"
+  ],
+  "349": [
+   "moist / soft"
+  ],
+  "350": [
+   "little / few"
+  ]
+ },
+ "sentences": {
+  "301": [
+   [
+    "The boy opened the window.",
+    [
+     "opened",
+     "the boy",
+     "the window"
+    ]
+   ],
+   [
+    "I looked out of the window.",
+    [
+     "I looked",
+     "from",
+     "the window"
+    ]
+   ],
+   [
+    "This window is big.",
+    [
+     "this",
+     "window",
+     "big"
+    ]
+   ]
+  ],
+  "302": [
+   [
+    "The man built a wall.",
+    [
+     "built",
+     "the man",
+     "a wall"
+    ]
+   ],
+   [
+    "The wall collapsed.",
+    [
+     "collapsed",
+     "the wall"
+    ]
+   ],
+   [
+    "There is a picture on the wall.",
+    [
+     "on",
+     "the wall",
+     "a picture"
+    ]
+   ]
+  ],
+  "303": [
+   [
+    "The woman sat down on the chair.",
+    [
+     "sat down",
+     "the woman",
+     "on",
+     "the chair"
+    ]
+   ],
+   [
+    "This chair is old.",
+    [
+     "this",
+     "chair",
+     "old"
+    ]
+   ],
+   [
+    "We carried the chairs into the room.",
+    [
+     "we carried",
+     "the chairs",
+     "to",
+     "the room"
+    ]
+   ]
+  ],
+  "304": [
+   [
+    "The child slept on the bed.",
+    [
+     "slept",
+     "the child",
+     "on",
+     "the bed"
+    ]
+   ],
+   [
+    "This bed is soft.",
+    [
+     "this",
+     "bed",
+     "soft"
+    ]
+   ],
+   [
+    "The woman sat on the bed.",
+    [
+     "sat",
+     "the woman",
+     "on",
+     "the bed"
+    ]
+   ]
+  ],
+  "305": [
+   [
+    "The man switched on the lamp.",
+    [
+     "lit",
+     "the man",
+     "the lamp"
+    ]
+   ],
+   [
+    "This lamp is bright.",
+    [
+     "this",
+     "lamp",
+     "strong"
+    ]
+   ],
+   [
+    "The lamp lit up the room.",
+    [
+     "lit up",
+     "the lamp",
+     "the room"
+    ]
+   ]
+  ],
+  "306": [
+   [
+    "The man tied the rope tight.",
+    [
+     "tied",
+     "the man",
+     "the rope"
+    ]
+   ],
+   [
+    "This rope is long.",
+    [
+     "this",
+     "rope",
+     "long"
+    ]
+   ],
+   [
+    "He fell off the rope.",
+    [
+     "he fell",
+     "from",
+     "the rope"
+    ]
+   ]
+  ],
+  "307": [
+   [
+    "The woman sewed with the needle.",
+    [
+     "sewed",
+     "the woman",
+     "with the needle"
+    ]
+   ],
+   [
+    "This needle is small.",
+    [
+     "this",
+     "needle",
+     "small"
+    ]
+   ],
+   [
+    "The mother lost her needle.",
+    [
+     "lost",
+     "the mother",
+     "her needle"
+    ]
+   ]
+  ],
+  "308": [
+   [
+    "The woman looked in the mirror.",
+    [
+     "looked",
+     "the woman",
+     "in",
+     "the mirror"
+    ]
+   ],
+   [
+    "This mirror is old.",
+    [
+     "this",
+     "mirror",
+     "old"
+    ]
+   ],
+   [
+    "The boy broke the mirror.",
+    [
+     "broke",
+     "the boy",
+     "the mirror"
+    ]
+   ]
+  ],
+  "309": [
+   [
+    "He looked at the clock.",
+    [
+     "he looked",
+     "at",
+     "the clock"
+    ]
+   ],
+   [
+    "We waited a whole hour.",
+    [
+     "we waited",
+     "an hour",
+     "whole"
+    ]
+   ],
+   [
+    "This watch is expensive.",
+    [
+     "this",
+     "watch",
+     "expensive"
+    ]
+   ]
+  ],
+  "310": [
+   [
+    "The man found a good opportunity.",
+    [
+     "found",
+     "the man",
+     "an opportunity",
+     "good"
+    ]
+   ],
+   [
+    "Do not miss the opportunity.",
+    [
+     "not",
+     "miss",
+     "the opportunity"
+    ]
+   ],
+   [
+    "This is a rare opportunity.",
+    [
+     "this is",
+     "an opportunity",
+     "rare"
+    ]
+   ]
+  ],
+  "311": [
+   [
+    "We solved the problem.",
+    [
+     "we solved",
+     "the problem"
+    ]
+   ],
+   [
+    "This is a big problem.",
+    [
+     "this is",
+     "a problem",
+     "big"
+    ]
+   ],
+   [
+    "We faced a new problem.",
+    [
+     "we faced",
+     "a problem",
+     "new"
+    ]
+   ]
+  ],
+  "312": [
+   [
+    "We found a solution to the problem.",
+    [
+     "we found",
+     "a solution",
+     "to the problem"
+    ]
+   ],
+   [
+    "There is no solution to this problem.",
+    [
+     "there is not",
+     "solution",
+     "to this",
+     "problem"
+    ]
+   ],
+   [
+    "The solution was simple.",
+    [
+     "was",
+     "the solution",
+     "simple"
+    ]
+   ]
+  ],
+  "313": [
+   [
+    "This question is difficult.",
+    [
+     "this",
+     "question",
+     "difficult"
+    ]
+   ],
+   [
+    "The journey was difficult.",
+    [
+     "was",
+     "the journey",
+     "difficult"
+    ]
+   ],
+   [
+    "The road is difficult in winter.",
+    [
+     "the road",
+     "difficult",
+     "in",
+     "winter"
+    ]
+   ]
+  ],
+  "314": [
+   [
+    "This matter is possible.",
+    [
+     "this",
+     "matter",
+     "possible"
+    ]
+   ],
+   [
+    "It is possible that he will succeed.",
+    [
+     "from",
+     "the possible",
+     "that",
+     "he succeeds"
+    ]
+   ],
+   [
+    "Is that possible?",
+    [
+     "(question particle)",
+     "this",
+     "possible"
+    ]
+   ]
+  ],
+  "315": [
+   [
+    "This matter is important.",
+    [
+     "this",
+     "matter",
+     "important"
+    ]
+   ],
+   [
+    "Health is more important than money.",
+    [
+     "health",
+     "more important",
+     "than",
+     "money"
+    ]
+   ],
+   [
+    "This is an important lesson.",
+    [
+     "this is",
+     "a lesson",
+     "important"
+    ]
+   ]
+  ],
+  "316": [
+   [
+    "This road is dangerous.",
+    [
+     "this",
+     "road",
+     "dangerous"
+    ]
+   ],
+   [
+    "The illness was dangerous.",
+    [
+     "was",
+     "the illness",
+     "dangerous"
+    ]
+   ],
+   [
+    "The sea is dangerous at this time.",
+    [
+     "the sea",
+     "dangerous",
+     "at",
+     "this",
+     "time"
+    ]
+   ]
+  ],
+  "317": [
+   [
+    "This country is safe.",
+    [
+     "this",
+     "country",
+     "safe"
+    ]
+   ],
+   [
+    "We lived in a safe place.",
+    [
+     "we lived",
+     "in",
+     "a place",
+     "safe"
+    ]
+   ],
+   [
+    "The road is safe now.",
+    [
+     "the road",
+     "safe",
+     "now"
+    ]
+   ]
+  ],
+  "318": [
+   [
+    "People have different opinions.",
+    [
+     "the people have",
+     "opinions",
+     "different"
+    ]
+   ],
+   [
+    "This book is different from that one.",
+    [
+     "this",
+     "book",
+     "different",
+     "from",
+     "that"
+    ]
+   ],
+   [
+    "People differ in their opinions.",
+    [
+     "the people",
+     "different",
+     "in",
+     "their opinions"
+    ]
+   ]
+  ],
+  "319": [
+   [
+    "This situation is similar to the first.",
+    [
+     "this",
+     "situation",
+     "similar",
+     "to the first"
+    ]
+   ],
+   [
+    "His voice is similar to his father’s voice.",
+    [
+     "his voice",
+     "similar",
+     "to the voice",
+     "of his father"
+    ]
+   ],
+   [
+    "We found a similar solution.",
+    [
+     "we found",
+     "a solution",
+     "similar"
+    ]
+   ]
+  ],
+  "320": [
+   [
+    "The answer is clear.",
+    [
+     "the answer",
+     "clear"
+    ]
+   ],
+   [
+    "His speech was clear.",
+    [
+     "was",
+     "his speech",
+     "clear"
+    ]
+   ],
+   [
+    "This matter is clear to everyone.",
+    [
+     "this",
+     "matter",
+     "clear",
+     "to everyone"
+    ]
+   ]
+  ],
+  "321": [
+   [
+    "The man hurried along the road.",
+    [
+     "hurried",
+     "the man",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "We hurried to arrive before nightfall.",
+    [
+     "we hurried",
+     "to arrive",
+     "before",
+     "the night"
+    ]
+   ],
+   [
+    "The horse raced toward the house.",
+    [
+     "hurried",
+     "the horse",
+     "toward",
+     "the house"
+    ]
+   ]
+  ],
+  "322": [
+   [
+    "The man was slow at his work.",
+    [
+     "was slow",
+     "the man",
+     "in",
+     "his work"
+    ]
+   ],
+   [
+    "The clock ran slowly.",
+    [
+     "ran slowly",
+     "the clock"
+    ]
+   ],
+   [
+    "The answer came late.",
+    [
+     "was slow",
+     "the answer"
+    ]
+   ]
+  ],
+  "323": [
+   [
+    "The evening drew near.",
+    [
+     "drew near",
+     "the evening"
+    ]
+   ],
+   [
+    "We approached the city.",
+    [
+     "we approached",
+     "-",
+     "the city"
+    ]
+   ],
+   [
+    "The time of prayer drew near.",
+    [
+     "drew near",
+     "the time",
+     "of prayer"
+    ]
+   ]
+  ],
+  "324": [
+   [
+    "The king sent a messenger to the people.",
+    [
+     "sent",
+     "the king",
+     "a messenger",
+     "to",
+     "the people"
+    ]
+   ],
+   [
+    "Allah sent the prophets to the people.",
+    [
+     "sent",
+     "Allah",
+     "the prophets",
+     "to the people"
+    ]
+   ],
+   [
+    "The prince dispatched an army.",
+    [
+     "dispatched",
+     "the prince",
+     "an army"
+    ]
+   ]
+  ],
+  "325": [
+   [
+    "The man reached the city.",
+    [
+     "reached",
+     "the man",
+     "the city"
+    ]
+   ],
+   [
+    "The boy reached adulthood.",
+    [
+     "reached",
+     "the boy",
+     "the age",
+     "of maturity"
+    ]
+   ],
+   [
+    "Good news reached us.",
+    [
+     "reached us",
+     "news",
+     "joyful"
+    ]
+   ]
+  ],
+  "326": [
+   [
+    "The man sealed the letter.",
+    [
+     "sealed",
+     "the man",
+     "the letter"
+    ]
+   ],
+   [
+    "The student completed the recitation of the Quran.",
+    [
+     "completed",
+     "the student",
+     "the Quran"
+    ]
+   ],
+   [
+    "We concluded the meeting with thanks.",
+    [
+     "we concluded",
+     "the meeting",
+     "with thanks"
+    ]
+   ]
+  ],
+  "327": [
+   [
+    "The boy fell to the ground.",
+    [
+     "fell",
+     "the boy",
+     "on",
+     "the ground"
+    ]
+   ],
+   [
+    "The leaves fell from the tree.",
+    [
+     "fell",
+     "the leaves",
+     "from",
+     "the tree"
+    ]
+   ],
+   [
+    "The rain fell at night.",
+    [
+     "fell",
+     "the rain",
+     "at night"
+    ]
+   ]
+  ],
+  "328": [
+   [
+    "The man tied up the horse.",
+    [
+     "tied up",
+     "the man",
+     "the horse"
+    ]
+   ],
+   [
+    "We tied the boat with the rope.",
+    [
+     "we tied up",
+     "the boat",
+     "with the rope"
+    ]
+   ],
+   [
+    "The woman tied back her hair.",
+    [
+     "tied back",
+     "the woman",
+     "her hair"
+    ]
+   ]
+  ],
+  "329": [
+   [
+    "The clouds covered the sky.",
+    [
+     "covered",
+     "the clouds",
+     "the sky"
+    ]
+   ],
+   [
+    "This cloud is black.",
+    [
+     "this",
+     "cloud",
+     "black"
+    ]
+   ],
+   [
+    "The rain came from the clouds.",
+    [
+     "came",
+     "the rain",
+     "from",
+     "the clouds"
+    ]
+   ]
+  ],
+  "330": [
+   [
+    "We saw the lightning in the sky.",
+    [
+     "we saw",
+     "the lightning",
+     "in",
+     "the sky"
+    ]
+   ],
+   [
+    "The lightning was strong.",
+    [
+     "was",
+     "the lightning",
+     "strong"
+    ]
+   ],
+   [
+    "We heard the thunder after the lightning.",
+    [
+     "we heard",
+     "the thunder",
+     "after",
+     "the lightning"
+    ]
+   ]
+  ],
+  "331": [
+   [
+    "The thunder was loud.",
+    [
+     "was",
+     "the thunder",
+     "loud"
+    ]
+   ],
+   [
+    "The thunder frightened us.",
+    [
+     "frightened us",
+     "the thunder"
+    ]
+   ],
+   [
+    "The thunder came with the rain.",
+    [
+     "came",
+     "the thunder",
+     "with",
+     "the rain"
+    ]
+   ]
+  ],
+  "332": [
+   [
+    "The snow covered the mountain.",
+    [
+     "covered",
+     "the snow",
+     "the mountain"
+    ]
+   ],
+   [
+    "This snow is white.",
+    [
+     "this",
+     "snow",
+     "white"
+    ]
+   ],
+   [
+    "The snow is very cold.",
+    [
+     "the snow",
+     "cold",
+     "very"
+    ]
+   ]
+  ],
+  "333": [
+   [
+    "We travelled to a distant island.",
+    [
+     "we travelled",
+     "to",
+     "an island",
+     "distant"
+    ]
+   ],
+   [
+    "This island is small.",
+    [
+     "this",
+     "island",
+     "small"
+    ]
+   ],
+   [
+    "The sea surrounded the island.",
+    [
+     "surrounded",
+     "the sea",
+     "the island"
+    ]
+   ]
+  ],
+  "334": [
+   [
+    "The man dug a well.",
+    [
+     "dug",
+     "the man",
+     "a well"
+    ]
+   ],
+   [
+    "We drank from the well.",
+    [
+     "we drank",
+     "from",
+     "the well"
+    ]
+   ],
+   [
+    "This well is deep.",
+    [
+     "this",
+     "well",
+     "deep"
+    ]
+   ]
+  ],
+  "335": [
+   [
+    "The man crossed the bridge.",
+    [
+     "crossed",
+     "the man",
+     "the bridge"
+    ]
+   ],
+   [
+    "This bridge is long.",
+    [
+     "this",
+     "bridge",
+     "long"
+    ]
+   ],
+   [
+    "The engineer built a new bridge.",
+    [
+     "built",
+     "the engineer",
+     "a bridge",
+     "new"
+    ]
+   ]
+  ],
+  "336": [
+   [
+    "The bone in his leg broke.",
+    [
+     "broke",
+     "the bone",
+     "of his leg"
+    ]
+   ],
+   [
+    "This bone is big.",
+    [
+     "this",
+     "bone",
+     "big"
+    ]
+   ],
+   [
+    "We found an old bone.",
+    [
+     "we found",
+     "a bone",
+     "old"
+    ]
+   ]
+  ],
+  "337": [
+   [
+    "Her hair is long.",
+    [
+     "her hair",
+     "long"
+    ]
+   ],
+   [
+    "The woman cut her hair.",
+    [
+     "cut",
+     "the woman",
+     "her hair"
+    ]
+   ],
+   [
+    "The man’s hair is white.",
+    [
+     "the hair",
+     "of the man",
+     "white"
+    ]
+   ]
+  ],
+  "338": [
+   [
+    "The mother cut her child’s fingernails.",
+    [
+     "cut",
+     "the mother",
+     "the fingernails",
+     "of her child"
+    ]
+   ],
+   [
+    "His fingernail is long.",
+    [
+     "his fingernail",
+     "long"
+    ]
+   ],
+   [
+    "The woman broke her fingernail.",
+    [
+     "broke",
+     "the woman",
+     "her fingernail"
+    ]
+   ]
+  ],
+  "339": [
+   [
+    "The hunter broke the bird’s wing.",
+    [
+     "broke",
+     "the hunter",
+     "the wing",
+     "of the bird"
+    ]
+   ],
+   [
+    "The bird’s wing is large.",
+    [
+     "the wing",
+     "of the bird",
+     "large"
+    ]
+   ],
+   [
+    "The bird spread its wing.",
+    [
+     "opened",
+     "the bird",
+     "its wing"
+    ]
+   ]
+  ],
+  "340": [
+   [
+    "The dust covered the road.",
+    [
+     "covered",
+     "the dust",
+     "the road"
+    ]
+   ],
+   [
+    "We planted the seeds in the soil.",
+    [
+     "we planted",
+     "the seeds",
+     "in",
+     "the soil"
+    ]
+   ],
+   [
+    "This soil is fertile.",
+    [
+     "this",
+     "soil",
+     "fertile"
+    ]
+   ]
+  ],
+  "341": [
+   [
+    "We walked on the sand.",
+    [
+     "we walked",
+     "on",
+     "the sand"
+    ]
+   ],
+   [
+    "This sand is hot.",
+    [
+     "this",
+     "sand",
+     "hot"
+    ]
+   ],
+   [
+    "The children built a house out of sand.",
+    [
+     "built",
+     "the children",
+     "a house",
+     "from",
+     "sand"
+    ]
+   ]
+  ],
+  "342": [
+   [
+    "The man entered the cave.",
+    [
+     "entered",
+     "the man",
+     "the cave"
+    ]
+   ],
+   [
+    "This cave is dark.",
+    [
+     "this",
+     "cave",
+     "dark"
+    ]
+   ],
+   [
+    "The boy hid in the cave.",
+    [
+     "hid",
+     "the boy",
+     "in",
+     "the cave"
+    ]
+   ]
+  ],
+  "343": [
+   [
+    "This road is wide.",
+    [
+     "this",
+     "road",
+     "wide"
+    ]
+   ],
+   [
+    "He has broad shoulders.",
+    [
+     "he has",
+     "a shoulder",
+     "broad"
+    ]
+   ],
+   [
+    "The river was wide.",
+    [
+     "was",
+     "the river",
+     "wide"
+    ]
+   ]
+  ],
+  "344": [
+   [
+    "The river was deep.",
+    [
+     "was",
+     "the river",
+     "deep"
+    ]
+   ],
+   [
+    "The well was deep.",
+    [
+     "was",
+     "the well",
+     "deep"
+    ]
+   ],
+   [
+    "We dug a deep pit.",
+    [
+     "we dug",
+     "a pit",
+     "deep"
+    ]
+   ]
+  ],
+  "345": [
+   [
+    "This stone is rough.",
+    [
+     "this",
+     "stone",
+     "rough"
+    ]
+   ],
+   [
+    "His voice is rough.",
+    [
+     "his voice",
+     "rough"
+    ]
+   ],
+   [
+    "The fabric was rough.",
+    [
+     "was",
+     "the fabric",
+     "rough"
+    ]
+   ]
+  ],
+  "346": [
+   [
+    "The house is dark at night.",
+    [
+     "the house",
+     "dark",
+     "at night"
+    ]
+   ],
+   [
+    "The room was dark.",
+    [
+     "was",
+     "the room",
+     "dark"
+    ]
+   ],
+   [
+    "The road is dark without a lamp.",
+    [
+     "the road",
+     "dark",
+     "without",
+     "a lamp"
+    ]
+   ]
+  ],
+  "347": [
+   [
+    "This man is short.",
+    [
+     "this",
+     "man",
+     "short"
+    ]
+   ],
+   [
+    "The road was short.",
+    [
+     "was",
+     "the road",
+     "short"
+    ]
+   ],
+   [
+    "Her hair is short.",
+    [
+     "her hair",
+     "short"
+    ]
+   ]
+  ],
+  "348": [
+   [
+    "This bread is dry.",
+    [
+     "this",
+     "bread",
+     "dry"
+    ]
+   ],
+   [
+    "The ground was dry.",
+    [
+     "was",
+     "the ground",
+     "dry"
+    ]
+   ],
+   [
+    "This twig is dry.",
+    [
+     "this",
+     "twig",
+     "dry"
+    ]
+   ]
+  ],
+  "349": [
+   [
+    "This food is soft.",
+    [
+     "this",
+     "food",
+     "soft"
+    ]
+   ],
+   [
+    "The ground was damp after the rain.",
+    [
+     "was",
+     "the ground",
+     "damp",
+     "after",
+     "the rain"
+    ]
+   ],
+   [
+    "This bread is soft.",
+    [
+     "this",
+     "bread",
+     "soft"
+    ]
+   ]
+  ],
+  "350": [
+   [
+    "We have little water.",
+    [
+     "we have",
+     "water",
+     "little"
+    ]
+   ],
+   [
+    "The food was scarce.",
+    [
+     "was",
+     "the food",
+     "little"
+    ]
+   ],
+   [
+    "His knowledge is slight.",
+    [
+     "his knowledge",
+     "slight"
+    ]
+   ]
+  ]
+ }
+}
