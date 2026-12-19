@@ -1,0 +1,1538 @@
+{
+ "words": {
+  "351": [
+   "go on pilgrimage",
+   "pilgrimage (Hajj)"
+  ],
+  "352": [
+   "fast",
+   "fasting"
+  ],
+  "353": [
+   "pray",
+   "prayer"
+  ],
+  "354": [
+   "grow / be blessed",
+   "growth / blessing"
+  ],
+  "355": [
+   "circle / go around",
+   "circling"
+  ],
+  "356": [
+   "prostrate",
+   "prostration"
+  ],
+  "357": [
+   "protect",
+   "protection"
+  ],
+  "358": [
+   "take charge / administer",
+   "charge / rule"
+  ],
+  "359": [
+   "mosque"
+  ],
+  "360": [
+   "spear"
+  ],
+  "361": [
+   "zakat (obligatory charity)"
+  ],
+  "362": [
+   "leader / imam"
+  ],
+  "363": [
+   "successor / caliph"
+  ],
+  "364": [
+   "soldier"
+  ],
+  "365": [
+   "weapon"
+  ],
+  "366": [
+   "crown"
+  ],
+  "367": [
+   "throne"
+  ],
+  "368": [
+   "palace"
+  ],
+  "369": [
+   "trade"
+  ],
+  "370": [
+   "silver"
+  ],
+  "371": [
+   "jewel / gem"
+  ],
+  "372": [
+   "holiness"
+  ],
+  "373": [
+   "forbearing / clement"
+  ],
+  "374": [
+   "merciful"
+  ],
+  "375": [
+   "oft-forgiving"
+  ],
+  "376": [
+   "patient"
+  ],
+  "377": [
+   "grateful"
+  ],
+  "378": [
+   "trustworthy"
+  ],
+  "379": [
+   "wise"
+  ],
+  "380": [
+   "all-knowing"
+  ],
+  "381": [
+   "string / arrange",
+   "arranging"
+  ],
+  "382": [
+   "be long / grow long",
+   "length"
+  ],
+  "383": [
+   "be heavy / grow heavy",
+   "heaviness"
+  ],
+  "384": [
+   "be light / grow light",
+   "lightness"
+  ],
+  "385": [
+   "be sweet / grow sweet",
+   "sweetness"
+  ],
+  "386": [
+   "help / assist",
+   "help"
+  ],
+  "387": [
+   "learn",
+   "learning"
+  ],
+  "388": [
+   "remember",
+   "remembering"
+  ],
+  "389": [
+   "ear"
+  ],
+  "390": [
+   "neck"
+  ],
+  "391": [
+   "back"
+  ],
+  "392": [
+   "belly / stomach"
+  ],
+  "393": [
+   "finger"
+  ],
+  "394": [
+   "mouth"
+  ],
+  "395": [
+   "nose"
+  ],
+  "396": [
+   "cheek"
+  ],
+  "397": [
+   "leg / shin"
+  ],
+  "398": [
+   "shoulder"
+  ],
+  "399": [
+   "husband / spouse"
+  ],
+  "400": [
+   "bride / groom"
+  ]
+ },
+ "sentences": {
+  "351": [
+   [
+    "The man went on pilgrimage to Mecca.",
+    [
+     "went on pilgrimage",
+     "the man",
+     "to",
+     "Mecca"
+    ]
+   ],
+   [
+    "We performed the pilgrimage this year.",
+    [
+     "we went on pilgrimage",
+     "in",
+     "this",
+     "year"
+    ]
+   ],
+   [
+    "The woman went on pilgrimage with her husband.",
+    [
+     "went on pilgrimage",
+     "the woman",
+     "with",
+     "her husband"
+    ]
+   ]
+  ],
+  "352": [
+   [
+    "The man fasted for a whole day.",
+    [
+     "fasted",
+     "the man",
+     "a day",
+     "whole"
+    ]
+   ],
+   [
+    "We fasted this month.",
+    [
+     "we fasted",
+     "in",
+     "this",
+     "month"
+    ]
+   ],
+   [
+    "The woman fasted out of gratitude to Allah.",
+    [
+     "fasted",
+     "the woman",
+     "out of gratitude",
+     "to Allah"
+    ]
+   ]
+  ],
+  "353": [
+   [
+    "The man prayed in the mosque.",
+    [
+     "prayed",
+     "the man",
+     "in",
+     "the mosque"
+    ]
+   ],
+   [
+    "We prayed before sunset.",
+    [
+     "we prayed",
+     "before",
+     "the setting"
+    ]
+   ],
+   [
+    "The woman prayed in her house.",
+    [
+     "prayed",
+     "the woman",
+     "in",
+     "her house"
+    ]
+   ]
+  ],
+  "354": [
+   [
+    "The crops flourished after the rain.",
+    [
+     "flourished",
+     "the crops",
+     "after",
+     "the rain"
+    ]
+   ],
+   [
+    "His wealth grew through charity.",
+    [
+     "grew",
+     "his wealth",
+     "through charity"
+    ]
+   ],
+   [
+    "His deed was blessed with Allah.",
+    [
+     "was blessed",
+     "his deed",
+     "with",
+     "Allah"
+    ]
+   ]
+  ],
+  "355": [
+   [
+    "The pilgrim circled the Kaaba.",
+    [
+     "circled",
+     "the pilgrim",
+     "around",
+     "the Kaaba"
+    ]
+   ],
+   [
+    "We walked around the city.",
+    [
+     "we went around",
+     "around",
+     "the city"
+    ]
+   ],
+   [
+    "The bird circled the mountain.",
+    [
+     "circled",
+     "the bird",
+     "around",
+     "the mountain"
+    ]
+   ]
+  ],
+  "356": [
+   [
+    "The man prostrated himself before Allah.",
+    [
+     "prostrated",
+     "the man",
+     "to Allah"
+    ]
+   ],
+   [
+    "We prostrated ourselves in gratitude.",
+    [
+     "we prostrated",
+     "in gratitude"
+    ]
+   ],
+   [
+    "The angels prostrated themselves before Adam.",
+    [
+     "prostrated",
+     "the angels",
+     "to Adam"
+    ]
+   ]
+  ],
+  "357": [
+   [
+    "The man protected his house.",
+    [
+     "protected",
+     "the man",
+     "his house"
+    ]
+   ],
+   [
+    "Allah protected us from evil.",
+    [
+     "protected us",
+     "Allah",
+     "from",
+     "evil"
+    ]
+   ],
+   [
+    "The soldier defended the city.",
+    [
+     "defended",
+     "the soldier",
+     "the city"
+    ]
+   ]
+  ],
+  "358": [
+   [
+    "The man took charge of the people’s affairs.",
+    [
+     "took charge",
+     "the man",
+     "the affair",
+     "of the people"
+    ]
+   ],
+   [
+    "The caliph took power.",
+    [
+     "took",
+     "the caliph",
+     "the rule"
+    ]
+   ],
+   [
+    "The man governed the city for ten years.",
+    [
+     "governed",
+     "the man",
+     "the city",
+     "ten",
+     "years"
+    ]
+   ]
+  ],
+  "359": [
+   [
+    "The Muslims built a mosque.",
+    [
+     "built",
+     "the Muslims",
+     "a mosque"
+    ]
+   ],
+   [
+    "This mosque is big.",
+    [
+     "this",
+     "mosque",
+     "big"
+    ]
+   ],
+   [
+    "The man entered the mosque.",
+    [
+     "entered",
+     "the man",
+     "the mosque"
+    ]
+   ]
+  ],
+  "360": [
+   [
+    "The soldier carried a spear.",
+    [
+     "carried",
+     "the soldier",
+     "a spear"
+    ]
+   ],
+   [
+    "This spear is long.",
+    [
+     "this",
+     "spear",
+     "long"
+    ]
+   ],
+   [
+    "The man threw the spear.",
+    [
+     "threw",
+     "the man",
+     "with the spear"
+    ]
+   ]
+  ],
+  "361": [
+   [
+    "The man gave the zakat on his wealth.",
+    [
+     "gave",
+     "the man",
+     "the zakat",
+     "of his wealth"
+    ]
+   ],
+   [
+    "Zakat is a right of the poor.",
+    [
+     "the zakat",
+     "a right",
+     "of the poor"
+    ]
+   ],
+   [
+    "We paid the zakat this month.",
+    [
+     "we paid",
+     "the zakat",
+     "in",
+     "this",
+     "month"
+    ]
+   ]
+  ],
+  "362": [
+   [
+    "The man was a leader of his people.",
+    [
+     "was",
+     "the man",
+     "a leader",
+     "of his people"
+    ]
+   ],
+   [
+    "This leader is wise.",
+    [
+     "this",
+     "leader",
+     "wise"
+    ]
+   ],
+   [
+    "The people prayed behind the imam.",
+    [
+     "prayed",
+     "the people",
+     "behind",
+     "the imam"
+    ]
+   ]
+  ],
+  "363": [
+   [
+    "The man was the successor of the king.",
+    [
+     "was",
+     "the man",
+     "the successor",
+     "of the king"
+    ]
+   ],
+   [
+    "The caliph ruled with justice.",
+    [
+     "ruled",
+     "the caliph",
+     "with justice"
+    ]
+   ],
+   [
+    "The caliph was just.",
+    [
+     "was",
+     "the caliph",
+     "just"
+    ]
+   ]
+  ],
+  "364": [
+   [
+    "The soldier fought bravely.",
+    [
+     "fought",
+     "the soldier",
+     "with bravery"
+    ]
+   ],
+   [
+    "The soldier was brave.",
+    [
+     "was",
+     "the soldier",
+     "brave"
+    ]
+   ],
+   [
+    "The soldier carried his weapon.",
+    [
+     "carried",
+     "the soldier",
+     "his weapon"
+    ]
+   ]
+  ],
+  "365": [
+   [
+    "The soldiers carried the weapons.",
+    [
+     "carried",
+     "the soldiers",
+     "the weapon"
+    ]
+   ],
+   [
+    "This weapon is dangerous.",
+    [
+     "this",
+     "weapon",
+     "dangerous"
+    ]
+   ],
+   [
+    "The man made a new weapon.",
+    [
+     "made",
+     "the man",
+     "a weapon",
+     "new"
+    ]
+   ]
+  ],
+  "366": [
+   [
+    "The king wore the crown.",
+    [
+     "wore",
+     "the king",
+     "the crown"
+    ]
+   ],
+   [
+    "This crown is made of gold.",
+    [
+     "this",
+     "crown",
+     "of",
+     "gold"
+    ]
+   ],
+   [
+    "The goldsmith made a beautiful crown.",
+    [
+     "made",
+     "the goldsmith",
+     "a crown",
+     "beautiful"
+    ]
+   ]
+  ],
+  "367": [
+   [
+    "The king sat on the throne.",
+    [
+     "sat",
+     "the king",
+     "on",
+     "the throne"
+    ]
+   ],
+   [
+    "This throne is mighty.",
+    [
+     "this",
+     "throne",
+     "mighty"
+    ]
+   ],
+   [
+    "The boy inherited the throne.",
+    [
+     "inherited",
+     "the boy",
+     "the throne"
+    ]
+   ]
+  ],
+  "368": [
+   [
+    "The king built a palace.",
+    [
+     "built",
+     "the king",
+     "a palace"
+    ]
+   ],
+   [
+    "This palace is big.",
+    [
+     "this",
+     "palace",
+     "big"
+    ]
+   ],
+   [
+    "The caliph lived in the palace.",
+    [
+     "lived",
+     "the caliph",
+     "in",
+     "the palace"
+    ]
+   ]
+  ],
+  "369": [
+   [
+    "The man worked in trade.",
+    [
+     "worked",
+     "the man",
+     "in",
+     "trade"
+    ]
+   ],
+   [
+    "This trade is profitable.",
+    [
+     "this",
+     "trade",
+     "profitable"
+    ]
+   ],
+   [
+    "The merchant travelled for trade.",
+    [
+     "travelled",
+     "the merchant",
+     "for trade"
+    ]
+   ]
+  ],
+  "370": [
+   [
+    "The woman bought a silver ring.",
+    [
+     "bought",
+     "the woman",
+     "a ring",
+     "of",
+     "silver"
+    ]
+   ],
+   [
+    "This silver is pure.",
+    [
+     "this",
+     "silver",
+     "pure"
+    ]
+   ],
+   [
+    "Silver is cheaper than gold.",
+    [
+     "silver",
+     "cheaper",
+     "than",
+     "gold"
+    ]
+   ]
+  ],
+  "371": [
+   [
+    "The man found a precious jewel.",
+    [
+     "found",
+     "the man",
+     "a jewel",
+     "precious"
+    ]
+   ],
+   [
+    "This jewel is rare.",
+    [
+     "this",
+     "jewel",
+     "rare"
+    ]
+   ],
+   [
+    "The merchant sold the jewels.",
+    [
+     "sold",
+     "the merchant",
+     "the jewels"
+    ]
+   ]
+  ],
+  "372": [
+   [
+    "The holiness of this place is well known.",
+    [
+     "the holiness",
+     "of this",
+     "place",
+     "known"
+    ]
+   ],
+   [
+    "This is a place of special holiness.",
+    [
+     "this is",
+     "a place",
+     "with",
+     "holiness",
+     "special"
+    ]
+   ],
+   [
+    "The imam spoke about the holiness of this place.",
+    [
+     "spoke",
+     "the imam",
+     "about",
+     "the holiness",
+     "of this",
+     "place"
+    ]
+   ]
+  ],
+  "373": [
+   [
+    "The man was patient with his children.",
+    [
+     "was",
+     "the man",
+     "forbearing",
+     "with",
+     "his children"
+    ]
+   ],
+   [
+    "Allah is forbearing with His servants.",
+    [
+     "Allah",
+     "forbearing",
+     "with",
+     "His servants"
+    ]
+   ],
+   [
+    "The teacher was patient with the students.",
+    [
+     "was",
+     "the teacher",
+     "forbearing",
+     "with",
+     "the students"
+    ]
+   ]
+  ],
+  "374": [
+   [
+    "Allah is merciful to His servants.",
+    [
+     "Allah",
+     "merciful",
+     "to His servants"
+    ]
+   ],
+   [
+    "The king was merciful to the poor.",
+    [
+     "was",
+     "the king",
+     "merciful",
+     "to the poor"
+    ]
+   ],
+   [
+    "Her heart is merciful.",
+    [
+     "her heart",
+     "merciful"
+    ]
+   ]
+  ],
+  "375": [
+   [
+    "Allah is Oft-Forgiving and Merciful.",
+    [
+     "Allah",
+     "Oft-Forgiving",
+     "Merciful"
+    ]
+   ],
+   [
+    "The father was very forgiving of his son’s mistakes.",
+    [
+     "was",
+     "the father",
+     "very forgiving",
+     "of the mistakes",
+     "of his son"
+    ]
+   ],
+   [
+    "Our Lord is Oft-Forgiving.",
+    [
+     "our Lord",
+     "Oft-Forgiving"
+    ]
+   ]
+  ],
+  "376": [
+   [
+    "The man was patient with the pain.",
+    [
+     "was",
+     "the man",
+     "patient",
+     "with",
+     "the pain"
+    ]
+   ],
+   [
+    "He is patient with problems.",
+    [
+     "he",
+     "patient",
+     "with",
+     "the problems"
+    ]
+   ],
+   [
+    "The mother was patient with her tiredness.",
+    [
+     "was",
+     "the mother",
+     "patient",
+     "with",
+     "her tiredness"
+    ]
+   ]
+  ],
+  "377": [
+   [
+    "The man was grateful to his Lord.",
+    [
+     "was",
+     "the man",
+     "grateful",
+     "to his Lord"
+    ]
+   ],
+   [
+    "She is grateful for the blessing of Allah.",
+    [
+     "she",
+     "grateful",
+     "for the blessing",
+     "of Allah"
+    ]
+   ],
+   [
+    "We were grateful to the guest.",
+    [
+     "we were",
+     "grateful",
+     "to the guest"
+    ]
+   ]
+  ],
+  "378": [
+   [
+    "This man is trustworthy.",
+    [
+     "this",
+     "man",
+     "trustworthy"
+    ]
+   ],
+   [
+    "The governor was trustworthy with the people’s money.",
+    [
+     "was",
+     "the governor",
+     "trustworthy",
+     "with",
+     "the money",
+     "of the people"
+    ]
+   ],
+   [
+    "My friend is a trustworthy man.",
+    [
+     "my friend",
+     "a man",
+     "trustworthy"
+    ]
+   ]
+  ],
+  "379": [
+   [
+    "The man was wise.",
+    [
+     "was",
+     "the man",
+     "wise"
+    ]
+   ],
+   [
+    "Allah is All-Knowing and Wise.",
+    [
+     "Allah",
+     "All-Knowing",
+     "Wise"
+    ]
+   ],
+   [
+    "This sheikh is wise.",
+    [
+     "this",
+     "sheikh",
+     "wise"
+    ]
+   ]
+  ],
+  "380": [
+   [
+    "Allah is All-Knowing of all things.",
+    [
+     "Allah",
+     "All-Knowing",
+     "of every",
+     "thing"
+    ]
+   ],
+   [
+    "Our Lord is All-Knowing.",
+    [
+     "our Lord",
+     "All-Knowing"
+    ]
+   ],
+   [
+    "Allah is All-Hearing and All-Knowing.",
+    [
+     "Allah",
+     "All-Hearing",
+     "All-Knowing"
+    ]
+   ]
+  ],
+  "381": [
+   [
+    "The woman strung the pearls.",
+    [
+     "strung",
+     "the woman",
+     "the pearls"
+    ]
+   ],
+   [
+    "The poet composed a poem.",
+    [
+     "composed",
+     "the poet",
+     "a poem"
+    ]
+   ],
+   [
+    "We arranged the books on the shelf.",
+    [
+     "we arranged",
+     "the books",
+     "on",
+     "the shelf"
+    ]
+   ]
+  ],
+  "382": [
+   [
+    "His hair grew long.",
+    [
+     "grew long",
+     "his hair"
+    ]
+   ],
+   [
+    "The road ahead of us grew long.",
+    [
+     "grew long",
+     "the road",
+     "ahead of us"
+    ]
+   ],
+   [
+    "The nights grew long for him.",
+    [
+     "grew long",
+     "the nights",
+     "for him"
+    ]
+   ]
+  ],
+  "383": [
+   [
+    "The stone was too heavy for him.",
+    [
+     "was too heavy",
+     "the stone",
+     "for him"
+    ]
+   ],
+   [
+    "The bag grew heavy.",
+    [
+     "grew heavy",
+     "the bag"
+    ]
+   ],
+   [
+    "The work was hard for him.",
+    [
+     "was heavy",
+     "for him",
+     "the work"
+    ]
+   ]
+  ],
+  "384": [
+   [
+    "The weight of the box became light.",
+    [
+     "became light",
+     "the weight",
+     "of the box"
+    ]
+   ],
+   [
+    "The wind died down.",
+    [
+     "eased",
+     "the wind"
+    ]
+   ],
+   [
+    "The pain eased after the medicine.",
+    [
+     "eased",
+     "the pain",
+     "after",
+     "the medicine"
+    ]
+   ]
+  ],
+  "385": [
+   [
+    "The food became sweet from the honey.",
+    [
+     "became sweet",
+     "the food",
+     "with honey"
+    ]
+   ],
+   [
+    "He found the speech very pleasing.",
+    [
+     "was sweet",
+     "to him",
+     "the speech"
+    ]
+   ],
+   [
+    "This water became sweet.",
+    [
+     "became sweet",
+     "this",
+     "water"
+    ]
+   ]
+  ],
+  "386": [
+   [
+    "The man helped his friend.",
+    [
+     "helped",
+     "the man",
+     "his friend"
+    ]
+   ],
+   [
+    "The woman helped us with the work.",
+    [
+     "helped us",
+     "the woman",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "We helped the poor.",
+    [
+     "we helped",
+     "the poor"
+    ]
+   ]
+  ],
+  "387": [
+   [
+    "The boy learned to read.",
+    [
+     "learned",
+     "the boy",
+     "reading"
+    ]
+   ],
+   [
+    "We learned the Arabic language.",
+    [
+     "we learned",
+     "the language",
+     "the Arabic"
+    ]
+   ],
+   [
+    "The woman learned a new craft.",
+    [
+     "learned",
+     "the woman",
+     "a craft",
+     "new"
+    ]
+   ]
+  ],
+  "388": [
+   [
+    "The man remembered his old friend.",
+    [
+     "remembered",
+     "the man",
+     "his friend",
+     "the old"
+    ]
+   ],
+   [
+    "We remembered the days of childhood.",
+    [
+     "we remembered",
+     "the days",
+     "of childhood"
+    ]
+   ],
+   [
+    "The woman did not remember his name.",
+    [
+     "not",
+     "remembered",
+     "the woman",
+     "his name"
+    ]
+   ]
+  ],
+  "389": [
+   [
+    "The man heard with his ear.",
+    [
+     "heard",
+     "the man",
+     "with his ear"
+    ]
+   ],
+   [
+    "The child’s ear is small.",
+    [
+     "the ear",
+     "of the child",
+     "small"
+    ]
+   ],
+   [
+    "He put his hand on his ear.",
+    [
+     "he put",
+     "his hand",
+     "on",
+     "his ear"
+    ]
+   ]
+  ],
+  "390": [
+   [
+    "His neck is long.",
+    [
+     "his neck",
+     "long"
+    ]
+   ],
+   [
+    "The woman wore a necklace around her neck.",
+    [
+     "wore",
+     "the woman",
+     "a necklace",
+     "around",
+     "her neck"
+    ]
+   ],
+   [
+    "A pain in my neck.",
+    [
+     "a pain",
+     "in",
+     "my neck"
+    ]
+   ]
+  ],
+  "391": [
+   [
+    "The man carried the bag on his back.",
+    [
+     "carried",
+     "the man",
+     "the bag",
+     "on",
+     "his back"
+    ]
+   ],
+   [
+    "A pain in his back.",
+    [
+     "a pain",
+     "in",
+     "his back"
+    ]
+   ],
+   [
+    "The man rode on the back of the horse.",
+    [
+     "rode",
+     "the man",
+     "on",
+     "the back",
+     "of the horse"
+    ]
+   ]
+  ],
+  "392": [
+   [
+    "A pain in his stomach.",
+    [
+     "a pain",
+     "in",
+     "his stomach"
+    ]
+   ],
+   [
+    "The child’s belly is small.",
+    [
+     "the belly",
+     "of the child",
+     "small"
+    ]
+   ],
+   [
+    "He ate until his stomach was full.",
+    [
+     "he ate",
+     "until",
+     "became full",
+     "his stomach"
+    ]
+   ]
+  ],
+  "393": [
+   [
+    "The man hurt his finger.",
+    [
+     "hurt",
+     "the man",
+     "his finger"
+    ]
+   ],
+   [
+    "He pointed at the door with his finger.",
+    [
+     "he pointed",
+     "with his finger",
+     "to",
+     "the door"
+    ]
+   ],
+   [
+    "His finger is long.",
+    [
+     "his finger",
+     "long"
+    ]
+   ]
+  ],
+  "394": [
+   [
+    "The child opened his mouth.",
+    [
+     "opened",
+     "the child",
+     "his mouth"
+    ]
+   ],
+   [
+    "His mouth is small.",
+    [
+     "his mouth",
+     "small"
+    ]
+   ],
+   [
+    "He spoke with his mouth full.",
+    [
+     "he spoke",
+     "with a mouth",
+     "full"
+    ]
+   ]
+  ],
+  "395": [
+   [
+    "His nose is long.",
+    [
+     "his nose",
+     "long"
+    ]
+   ],
+   [
+    "The child touched his nose.",
+    [
+     "touched",
+     "the child",
+     "his nose"
+    ]
+   ],
+   [
+    "He smelled the scent of the bread with his nose.",
+    [
+     "he smelled",
+     "with his nose",
+     "the scent",
+     "of the bread"
+    ]
+   ]
+  ],
+  "396": [
+   [
+    "The mother kissed her child’s cheek.",
+    [
+     "kissed",
+     "the mother",
+     "the cheek",
+     "of her child"
+    ]
+   ],
+   [
+    "Her cheek is red.",
+    [
+     "her cheek",
+     "red"
+    ]
+   ],
+   [
+    "A tear fell on his cheek.",
+    [
+     "fell",
+     "a tear",
+     "on",
+     "his cheek"
+    ]
+   ]
+  ],
+  "397": [
+   [
+    "His leg broke.",
+    [
+     "broke",
+     "his leg"
+    ]
+   ],
+   [
+    "The child’s leg is small.",
+    [
+     "the leg",
+     "of the child",
+     "small"
+    ]
+   ],
+   [
+    "He stood on one leg.",
+    [
+     "he stood",
+     "on",
+     "a leg",
+     "-"
+    ]
+   ]
+  ],
+  "398": [
+   [
+    "He put his hand on his shoulder.",
+    [
+     "he put",
+     "his hand",
+     "on",
+     "his shoulder"
+    ]
+   ],
+   [
+    "His shoulder is broad.",
+    [
+     "his shoulder",
+     "broad"
+    ]
+   ],
+   [
+    "The soldier carried the spear on his shoulder.",
+    [
+     "carried",
+     "the soldier",
+     "the spear",
+     "on",
+     "his shoulder"
+    ]
+   ]
+  ],
+  "399": [
+   [
+    "This is my husband.",
+    [
+     "this is",
+     "my husband"
+    ]
+   ],
+   [
+    "The woman travelled with her husband.",
+    [
+     "travelled",
+     "the woman",
+     "with",
+     "her husband"
+    ]
+   ],
+   [
+    "Her husband was a doctor.",
+    [
+     "was",
+     "her husband",
+     "a doctor"
+    ]
+   ]
+  ],
+  "400": [
+   [
+    "The bride was beautiful.",
+    [
+     "was",
+     "the bride",
+     "beautiful"
+    ]
+   ],
+   [
+    "The bride wore a white dress.",
+    [
+     "wore",
+     "the bride",
+     "a dress",
+     "white"
+    ]
+   ],
+   [
+    "The groom was happy on his wedding day.",
+    [
+     "was happy",
+     "the groom",
+     "on the day",
+     "of his wedding"
+    ]
+   ]
+  ]
+ }
+}
