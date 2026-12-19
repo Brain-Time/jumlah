@@ -12,6 +12,10 @@
 "definition": "récompenser, rémunérer, louer – أَجْر (aǧr) « récompense »"
 },
 {
+"root": "أ-ج-ل",
+"definition": "différer, remettre à plus tard – أَجَل (ʾaǧal) « délai, terme », أَجَّلَ « reporter »"
+},
+{
 "root": "أ-خ",
 "definition": "frère ; sœur – أَخ (aḫ) « frère » ; أُخْت (uḫt) « sœur »"
 },
@@ -20,16 +24,52 @@
 "definition": "prendre, saisir, s’emparer de ; contraire de donner – أَخْذ (akhdh) « le fait de prendre »"
 },
 {
+"root": "أ-خ-ر",
+"definition": "venir après, être le dernier – آخِر (āḫir) « dernier », تَأَخَّرَ « être en retard, rester en arrière »"
+},
+{
+"root": "أ-د-ب",
+"definition": "éduquer, rendre poli – أَدَب (ʾadab) « littérature, bienséance », أَدِيب (ʾadīb) « lettré »"
+},
+{
 "root": "أ-ذ-ن",
 "definition": "employé surtout comme nom – أُذُن (uḏun) « oreille »"
+},
+{
+"root": "أ-ر-خ",
+"definition": "dater ; consigner l’histoire – تَارِيخ (tārīḫ) « histoire, date »"
 },
 {
 "root": "أ-ر-ض",
 "definition": "terre, sol, pays – أَرْض (arḍ) « terre »"
 },
 {
+"root": "أ-ر-ن-ب",
+"definition": "être lièvre / lapin (racine nominale) – أَرْنَب (ʾarnab) « lièvre, lapin »"
+},
+{
+"root": "أ-س-ت-ذ",
+"definition": "être professeur / maître (mot emprunté au persan) – أُسْتَاذ (ustāḏ) « professeur, maître »"
+},
+{
+"root": "أ-س-د",
+"definition": "être lion (racine nominale) – أَسَد (ʾasad) « lion »"
+},
+{
+"root": "أ-س-ر",
+"definition": "lier, attacher, faire prisonnier – أُسْرَة (usra) « famille » (celle qui est liée)"
+},
+{
+"root": "أ-ص-ل",
+"definition": "avoir un fondement solide, être enraciné – أَصْل (ʾaṣl) « origine, racine », أَصْلِيّ (aṣliyy) « original, authentique »"
+},
+{
 "root": "أ-ك-ل",
 "definition": "manger, consommer – أَكْل (akl) « nourriture, le fait de manger »"
+},
+{
+"root": "أ-ل-ف",
+"definition": "familiariser, s’habituer – أَلْف (ʾalf) « mille », أَلِيف (ʾalīf) « familier »"
 },
 {
 "root": "أ-م",
@@ -40,6 +80,14 @@
 "definition": "ordonner, commander (mot de sens opposé à نهى interdire) – أَمْر (amr) « ordre, affaire »"
 },
 {
+"root": "أ-م-س",
+"definition": "hier (particule) – أَمْسِ (ʾamsi) « hier »"
+},
+{
+"root": "أ-م-ل",
+"definition": "espérer, attendre avec espoir – أَمَل (ʾamal) « espoir »"
+},
+{
 "root": "أ-م-م",
 "definition": "aller devant, mener (sens premier) ; d’où إِمَام (imām) « modèle, guide, celui qui dirige la prière » – quelqu’un dont on suit l’exemple"
 },
@@ -48,12 +96,24 @@
 "definition": "être en sécurité, faire confiance, croire – أَمْن (amn) « sécurité », إِيمَان (īmān) « foi »"
 },
 {
+"root": "أ-ن-س",
+"definition": "être familier, trouver compagnie – إِنْسَان (insān) « être humain », أُنْس (uns) « sociabilité, intimité »"
+},
+{
 "root": "أ-ن-ف",
 "definition": "employé surtout comme nom – أَنْف (anf) « nez »"
 },
 {
+"root": "أ-ن-ي",
+"definition": "tarder, attendre – إِنَاء (ināʾ) « récipient, vase »"
+},
+{
 "root": "أ-و",
 "definition": "conjonction : ou — mot-outil de la grammaire arabe"
+},
+{
+"root": "أ-ي-ض",
+"definition": "(rendre étranger), s’en aller ; particule – أَيْضًا (ayḍan) « aussi »"
 },
 {
 "root": "أ-ي-ن",
@@ -80,12 +140,32 @@
 "definition": "mer, grande étendue d’eau – بَحْر (baḥr) « mer »"
 },
 {
+"root": "ب-خ-ر",
+"definition": "exhaler de la vapeur, s’évaporer – بُخَار (buḫār) « vapeur », بَاخِرَة (bāḫira) « bateau à vapeur »"
+},
+{
 "root": "ب-خ-ل",
 "definition": "être avare – بُخْل (buḫl) « avarice »"
 },
 {
 "root": "ب-د-أ",
 "definition": "commencer, avoir la priorité, placer en premier – بَدْء (badʾ) « début, commencement »"
+},
+{
+"root": "ب-د-ل",
+"definition": "changer, remplacer – بَدِيل (badīl) « remplaçant, substitut », بَدَّلَ « échanger »"
+},
+{
+"root": "ب-د-ن",
+"definition": "être corps (racine nominale) – بَدَن (badan) « corps »"
+},
+{
+"root": "ب-ذ-ل",
+"definition": "dépenser, consacrer (un effort, de l’argent) – بَذْل (baḏl) « le fait de déployer, de dépenser »"
+},
+{
+"root": "ب-ر-ج",
+"definition": "être tour / constellation (racine nominale) – بُرْج (burǧ) « tour »"
 },
 {
 "root": "ب-ر-د",
@@ -96,8 +176,28 @@
 "definition": "briller, étinceler (sens premier) ; employé surtout comme nom – بَرْق (barq) « éclair, ce qui luit dans les nuages »"
 },
 {
+"root": "ب-ر-ي",
+"definition": "tailler, façonner ; libérer d’un mal – مُبَارَاة (mubārāh) « compétition, match »"
+},
+{
+"root": "ب-س-م",
+"definition": "sourire – اِبْتِسَام (ibtisām) « sourire », بَسْمَة (basma) « sourire »"
+},
+{
+"root": "ب-ص-ل",
+"definition": "être oignon (racine nominale) – بَصَل (baṣal) « oignon »"
+},
+{
 "root": "ب-ط-أ",
 "definition": "être lent, nonchalant, hésitant — contraire de أَسْرَعَ – بُطْء (buṭʾ) « lenteur »"
+},
+{
+"root": "ب-ط-ط",
+"definition": "être canard (racine nominale) – بَطّ (baṭṭ) « canard »"
+},
+{
+"root": "ب-ط-ل",
+"definition": "être nul, non avenu ; (être un héros) – بَطَل (baṭal) « héros », بَاطِل (bāṭil) « nul, faux »"
 },
 {
 "root": "ب-ط-ن",
@@ -112,6 +212,10 @@
 "definition": "préposition / adverbe : après, ensuite (temps) — mot-outil de la grammaire arabe ; même racine que بعيد « lointain, éloigné » (baʿīd) et بُعْد « éloignement, distance »"
 },
 {
+"root": "ب-ق-ر",
+"definition": "fendre, éventrer – بَقَرَة (baqara) « vache »"
+},
+{
 "root": "ب-ق-ي",
 "definition": "rester, subsister, demeurer – بَاقٍ (bāqin) « qui reste, qui subsiste »"
 },
@@ -120,8 +224,16 @@
 "definition": "pleurer – بُكَاء (bukāʾ) « les pleurs »"
 },
 {
+"root": "ب-ل-د",
+"definition": "habiter un pays, s’y établir – بَلَد (balad) « pays », بِلَاد (bilād) « pays (pluriel) »"
+},
+{
 "root": "ب-ل-غ",
 "definition": "atteindre, parvenir, arriver au but extrême de quelque chose – بُلُوغ (bulūġ) « l’atteinte »"
+},
+{
+"root": "ب-ن-و",
+"definition": "bâtir, édifier – اِبْن (ibn) « fils » (celui qui bâtit, le bâtisseur)"
 },
 {
 "root": "ب-ن-ي",
@@ -160,8 +272,16 @@
 "definition": "employé surtout comme nom – تُرَاب (turāb) « poussière, terre »"
 },
 {
+"root": "ت-ر-ج-م",
+"definition": "traduire – تَرْجَمَة (tarǧama) « traduction »"
+},
+{
 "root": "ت-ر-ك",
 "definition": "quitter, laisser derrière soi, abandonner – تَرْك (tark) « le fait de quitter »"
+},
+{
+"root": "ت-س-ع",
+"definition": "être neuf – تِسْعَة (tisʿa) « neuf »"
 },
 {
 "root": "ت-ع-ب",
@@ -172,6 +292,10 @@
 "definition": "employé surtout comme nom – تُفَّاح (tuffāḥ) « pomme »"
 },
 {
+"root": "ت-ل-م-ذ",
+"definition": "élève (mot emprunté) – تِلْمِيذ (tilmīḏ) « élève »"
+},
+{
 "root": "ت-م-ر",
 "definition": "employé surtout comme nom – تَمْر (tamr) « dattes »"
 },
@@ -180,8 +304,24 @@
 "definition": "employé surtout comme nom – تَاج (tāǧ) « couronne », parure de tête des rois, faite d’or et de pierres précieuses"
 },
 {
+"root": "ت-ي-ن",
+"definition": "être figue (racine nominale) – تِين (tīn) « figue »"
+},
+{
+"root": "ث-ع-ل-ب",
+"definition": "être renard (racine nominale) – ثَعْلَب (ṯaʿlab) « renard »"
+},
+{
+"root": "ث-ق-ف",
+"definition": "saisir avec habileté ; former à la culture – ثَقَافَة (ṯaqāfa) « culture »"
+},
+{
 "root": "ث-ق-ل",
 "definition": "être ou devenir lourd, pesant – ثِقَل (ṯiqal) « lourdeur »"
+},
+{
+"root": "ث-ل-ث",
+"definition": "être trois / le troisième – ثَلَاثَة (ṯalāṯa) « trois »"
 },
 {
 "root": "ث-ل-ج",
@@ -190,6 +330,30 @@
 {
 "root": "ث-م",
 "definition": "conjonction : puis, ensuite (avec un intervalle de temps) — mot-outil de la grammaire arabe"
+},
+{
+"root": "ث-م-ر",
+"definition": "porter du fruit, produire des fruits – ثَمَر (ṯamar) « fruit », اِسْتَثْمَرَ « investir, exploiter »"
+},
+{
+"root": "ث-م-ن",
+"definition": "être huit – ثَمَانِيَة (ṯamāniya) « huit », ثَمَن (ṯaman) « prix »"
+},
+{
+"root": "ث-ن-ي",
+"definition": "plier, courber ; être le deuxième – اِثْنَانِ (iṯnāni) « deux », ثَانِيَة (ṯāniya) « seconde »"
+},
+{
+"root": "ث-و-ب",
+"definition": "revenir ; (un vêtement) revêtir – ثَوْب (ṯawb) « vêtement, habit »"
+},
+{
+"root": "ث-و-ر",
+"definition": "s’emporter, s’agiter, se soulever – ثَوْرَة (ṯawra) « révolution, soulèvement », ثَوْر (ṯawr) « taureau »"
+},
+{
+"root": "ث-و-م",
+"definition": "être ail (racine nominale) – ثُوم (ṯūm) « ail »"
 },
 {
 "root": "ج-ب-ل",
@@ -208,12 +372,40 @@
 "definition": "être digne / apte (sens premier) ; aussi : entourer d’un mur – جِدَار (ǧidār) « paroi, mur »"
 },
 {
+"root": "ج-ذ-ب",
+"definition": "tirer, attirer – جَذْب (ǧaḏb) « le fait de tirer », جَذَّاب (ǧaḏḏāb) « attirant »"
+},
+{
+"root": "ج-ر-ب",
+"definition": "essayer, mettre à l’épreuve – تَجْرِبَة (taǧriba) « essai, expérience »"
+},
+{
+"root": "ج-ر-د",
+"definition": "dénuder, dépouiller ; lisser – جَرِيدَة (ǧarīda) « journal » (à l’origine, palme roulée)"
+},
+{
+"root": "ج-ر-س",
+"definition": "être cloche (racine nominale) – جَرَس (ǧaras) « cloche »"
+},
+{
+"root": "ج-ر-م",
+"definition": "commettre un crime ; couper – جَرِيمَة (ǧarīma) « crime »"
+},
+{
 "root": "ج-ر-ي",
 "definition": "courir, couler, s’écouler (de l’eau, des chevaux, des navires, des astres) – جَرْي (jary) « la course, l’écoulement »"
 },
 {
+"root": "ج-ز-أ",
+"definition": "suffire ; former une partie – جُزْء (ǧuzʾ) « partie »"
+},
+{
 "root": "ج-ز-ر",
 "definition": "couper, trancher (sens premier) ; d’où جَزِيرَة (ǧazīra) « île » (terre coupée du continent)"
+},
+{
+"root": "ج-س-د",
+"definition": "avoir un corps, prendre corps – جَسَد (ǧasad) « corps »"
 },
 {
 "root": "ج-س-ر",
@@ -236,12 +428,20 @@
 "definition": "être assis, s’asseoir – مَجْلِس (majlis) « séance, conseil, lieu de réunion »"
 },
 {
+"root": "ج-ل-ل",
+"definition": "être grand, sublime – جَلِيل (ǧalīl) « vénérable, grand », جَلَال (ǧalāl) « majesté »"
+},
+{
 "root": "ج-م-ع",
 "definition": "rassembler, réunir, mettre ensemble – جَمْع (ǧamʿ) « collecte, assemblée »"
 },
 {
 "root": "ج-م-ل",
 "definition": "être beau / bon ; aussi : chameau (même racine, autre orientation de sens) – جَمِيل (ǧamīl) « beau », جَمَال (ǧamāl) « beauté »"
+},
+{
+"root": "ج-ن-ب",
+"definition": "s’écarter, incliner de côté – جَنْب (ǧanb) « côté, flanc », جَنُوب (ǧanūb) « sud »"
 },
 {
 "root": "ج-ن-ح",
@@ -264,6 +464,10 @@
 "definition": "employé surtout comme nom – جَوْهَر (ǧawhar) « joyau, pierre précieuse » (toute pierre dont on tire quelque chose de précieux)"
 },
 {
+"root": "ج-ه-ز",
+"definition": "équiper, préparer – جَاهِز (ǧāhiz) « prêt »"
+},
+{
 "root": "ج-ه-ل",
 "definition": "être ignorant, ne pas savoir ; aussi : agir à la légère / impétueusement (sens premier) – جَهْل (ǧahl) « ignorance » (d’où الْجَاهِلِيَّة, al-ǧāhiliyya, la période préislamique)"
 },
@@ -276,6 +480,18 @@
 "definition": "être généreux / bon, être d’une grande qualité – جَيِّد (ǧayyid) « bon », جُود (ǧūd) « générosité »"
 },
 {
+"root": "ج-و-ر",
+"definition": "habiter à côté, être voisin – جَار (ǧār) « voisin », جِوَار (ǧiwār) « voisinage, protection »"
+},
+{
+"root": "ج-و-ر-ب",
+"definition": "être chaussette / bas (mot emprunté) – جَوْرَب (ǧawrab) « chaussette, bas »"
+},
+{
+"root": "ج-و-ز",
+"definition": "passer, franchir ; permettre – جَوَاز (ǧawāz) « permission, passeport », جَائِزَة (ǧāʾiza) « prix, récompense »"
+},
+{
 "root": "ج-و-ع",
 "definition": "avoir faim, avoir le ventre vide – جَائِع (ǧāʾiʿ) « affamé »"
 },
@@ -286,6 +502,10 @@
 {
 "root": "ج-ي-ش",
 "definition": "bouillonner, déferler (sens premier, p. ex. de la mer) ; employé surtout comme nom – جَيْش (ǧayš) « armée » (un flot d’hommes qui déferle et se met en mouvement)"
+},
+{
+"root": "ج-ي-ل",
+"definition": "être génération (racine nominale) – جِيل (ǧīl) « génération »"
 },
 {
 "root": "ح-ب-ب",
@@ -304,6 +524,10 @@
 "definition": "préposition / conjonction : jusqu’à, même — mot-outil de la grammaire arabe"
 },
 {
+"root": "ح-ج-ب",
+"definition": "empêcher, retenir ; former un sourcil – حَاجِب (ḥāǧib) « sourcil »"
+},
+{
 "root": "ح-ج-ج",
 "definition": "se diriger vers quelque chose, se rendre en un lieu / vers une chose vénérée – حَجّ (ḥajj) « le pèlerinage (à La Mecque) »"
 },
@@ -316,12 +540,24 @@
 "definition": "arriver, se produire, naître ; aussi : raconter, rapporter – حَدِيث (ḥadīṯ) « récit, parole »"
 },
 {
+"root": "ح-د-د",
+"definition": "aiguiser ; délimiter – حَدّ (ḥadd) « frontière, limite », حَدِيد (ḥadīd) « fer », حَدَّاد (ḥaddād) « forgeron »"
+},
+{
 "root": "ح-د-ق",
 "definition": "entourer, encercler ; حَدِيقَة (ḥadīqa) « jardin » (littéralement : « ce qui est clos »)"
 },
 {
 "root": "ح-ذ-ر",
 "definition": "être prudent ; forme II حَذَّرَ (ḥaḏḏara) « mettre en garde, mettre sur ses gardes » – تَحْذِير (taḥḏīr) « la mise en garde »"
+},
+{
+"root": "ح-ذ-ق",
+"definition": "être habile, compétent – حَاذِق (ḥāḏiq) « habile, compétent »"
+},
+{
+"root": "ح-ذ-و",
+"definition": "former une paire (fabriquer des chaussures) – حِذَاء (ḥiḏāʾ) « chaussure »"
 },
 {
 "root": "ح-ر-ب",
@@ -352,6 +588,10 @@
 "definition": "calculer, compter ; penser, tenir pour – حِسَاب (ḥisāb) « calcul, compte »"
 },
 {
+"root": "ح-س-ن",
+"definition": "être bon, beau – حَسَن (ḥasan) « bon, beau », حُسْن (ḥusn) « beauté », إِحْسَان (ʾiḥsān) « bienfaisance »"
+},
+{
 "root": "ح-ص-د",
 "definition": "(céréales, plantes) récolter, faucher – حَصَاد (ḥaṣād) « récolte »"
 },
@@ -368,6 +608,10 @@
 "definition": "être présent – حَاضِر (ḥāḍir) « présent » (contraire de غَائِبٌ)"
 },
 {
+"root": "ح-ط-ط",
+"definition": "descendre, se poser – مُحَطَّة (muḥaṭṭa) « station, gare »"
+},
+{
 "root": "ح-ف-د",
 "definition": "servir, travailler avec zèle pour quelqu’un (sens premier) ; d’où aussi : le petit-enfant, parce qu’il se tient (au figuré) comme un serviteur auprès de son grand-père – حَفِيد (ḥafīd) « petit-fils, petit-enfant »"
 },
@@ -376,12 +620,36 @@
 "definition": "garder, protéger ; aussi apprendre par cœur – حِفْظ (ḥifẓ) « garde, apprentissage par cœur »"
 },
 {
+"root": "ح-ف-ف",
+"definition": "entourer, encercler – حَافَّة (ḥāffa) « bord, arête »"
+},
+{
+"root": "ح-ف-ل",
+"definition": "célébrer, rassembler – حَفْل (ḥafl) « fête, cérémonie », اِحْتَفَلَ « célébrer »"
+},
+{
+"root": "ح-ق-ب",
+"definition": "embrasser une période ; (sac porté à la hanche) – حَقِيبَة (ḥaqība) « sac, valise »"
+},
+{
 "root": "ح-ق-ق",
 "definition": "vérité, droit, titre légitime (mot de sens opposé à باطل fausseté) – حَقّ (ḥaqq) « vérité, droit »"
 },
 {
+"root": "ح-ق-ل",
+"definition": "être champ / terre cultivée (racine nominale) – حَقْل (ḥaql) « champ, terre cultivée »"
+},
+{
 "root": "ح-ك-م",
 "definition": "juger, trancher, gouverner – حُكْم (ḥukm) « jugement, pouvoir » ; حِكْمَة (ḥikma) « sagesse »"
+},
+{
+"root": "ح-ك-ي",
+"definition": "raconter, imiter, rapporter – حِكَايَة (ḥikāya) « récit »"
+},
+{
+"root": "ح-ل-ق",
+"definition": "raser, couper (les cheveux) – حَلْق (ḥalq) « gorge, pharynx », حَلْقَة (ḥalqa) « anneau, cercle »"
 },
 {
 "root": "ح-ل-ل",
@@ -408,6 +676,10 @@
 "definition": "porter, transporter ; aussi être enceinte et assumer (une charge) – حَمْل (ḥaml) « le fait de porter, fardeau »"
 },
 {
+"root": "ح-م-م",
+"definition": "devenir chaud (l’eau), chauffer – حَمَام (ḥamām) « bain », حَمَّام (ḥammām) « salle de bain »"
+},
+{
 "root": "ح-م-ي",
 "definition": "interdire, défendre ; aussi : protéger, défendre – حِمَايَة (ḥimāya) « la protection »"
 },
@@ -416,8 +688,24 @@
 "definition": "avoir besoin, être dans la nécessité ; forme VIII احتاج « avoir besoin » – حَاجَة (ḥāǧa) « besoin »"
 },
 {
+"root": "ح-و-ل",
+"definition": "se tourner, changer ; pouvoir – حَال (ḥāl) « état, situation », حَوَّلَ « transformer, détourner », حَوْل (ḥawl) « force, année »"
+},
+{
+"root": "ح-و-ي",
+"definition": "contenir, comprendre, englober – مُحْتَوًى (muḥtawan) « contenu », اِحْتَوَى « contenir »"
+},
+{
+"root": "ح-ي-ط",
+"definition": "entourer, englober ; élever (un mur) – مُحِيط (muḥīṭ) « océan, celui qui embrasse tout »"
+},
+{
 "root": "ح-ي-ي",
 "definition": "vivre, être en vie ; aussi : saluer – حَيَاة (ḥayāh) « vie » ; تَحِيَّة (taḥiyya) « salutation »"
+},
+{
+"root": "خ-ب-ر",
+"definition": "avoir connaissance, éprouver ; annoncer – خَبَر (ḫabar) « nouvelle », أَخْبَرَ « informer »"
 },
 {
 "root": "خ-ب-ز",
@@ -432,6 +720,10 @@
 "definition": "creuser un sillon / une rigole dans la terre (sens premier) ; employé surtout comme nom – خَدّ (ḫadd) « joue »"
 },
 {
+"root": "خ-د-م",
+"definition": "servir – خِدْمَة (ḫidma) « service », خَادِم (ḫādim) « serviteur », اِسْتَخْدَمَ « utiliser »"
+},
+{
 "root": "خ-ر-ج",
 "definition": "sortir, venir au dehors – خُرُوج (khurūj) « sortie, départ » ; خَرَاج (kharāj) « rendement, redevance »"
 },
@@ -440,8 +732,16 @@
 "definition": "cueillir des fruits (sens premier) ; خَرِيف (ḫarīf) « l’automne » (la saison où les fruits mûrissent)"
 },
 {
+"root": "خ-ز-ن",
+"definition": "conserver, stocker – خِزَانَة (ḫizāna) « armoire », خَزِينَة (ḫazīna) « trésor, trésorerie »"
+},
+{
 "root": "خ-س-ر",
 "definition": "perdre, subir une perte (surtout dans le commerce) – خُسْرَان (khusrān) « perte »"
+},
+{
+"root": "خ-ش-ب",
+"definition": "être bois (racine nominale) – خَشَب (ḫašab) « bois »"
 },
 {
 "root": "خ-ش-ن",
@@ -456,6 +756,10 @@
 "definition": "être vert, couleur verte (ḫuḍra) – أَخْضَر (aḫḍar) « vert »"
 },
 {
+"root": "خ-ط-أ",
+"definition": "commettre une erreur, s’égarer – خَطَأ (ḫaṭaʾ) « erreur », أَخْطَأَ « se tromper »"
+},
+{
 "root": "خ-ط-ر",
 "definition": "venir à l’esprit (sens premier) ; aussi : être dangereux – خَطَر (ḫaṭar) « danger »"
 },
@@ -468,12 +772,36 @@
 "definition": "être ou devenir léger — contraire de ثَقُلَ – خِفَّة (ḫiffa) « légèreté »"
 },
 {
+"root": "خ-ف-ي",
+"definition": "être caché, secret – خَفِيّ (ḫafiyy) « caché », اِخْتَفَى « disparaître »"
+},
+{
+"root": "خ-ل-ج",
+"definition": "tirer en écartant, séparer – خَلِيج (ḫalīǧ) « golfe »"
+},
+{
+"root": "خ-ل-ع",
+"definition": "ôter (un vêtement), retirer – خَلْع (ḫalʿ) « le fait d’ôter »"
+},
+{
 "root": "خ-ل-ف",
 "definition": "rester derrière quelque chose, succéder, différer – خِلَاف (ḫilāf) « différence, désaccord »"
 },
 {
 "root": "خ-ل-ق",
 "definition": "créer, produire, façonner – خَلْق (khalq) « création » ; خُلُق (khuluq) « caractère, nature »"
+},
+{
+"root": "خ-م-س",
+"definition": "être cinq – خَمْسَة (ḫamsa) « cinq »"
+},
+{
+"root": "خ-م-ل",
+"definition": "être calme, inactif ; (une plante) dépérir – خَامِل (ḫāmil) « indolent, inactif », خُمُول (ḫumūl) « indolence »"
+},
+{
+"root": "خ-و-خ",
+"definition": "être pêche (racine nominale) – خَوْخ (ḫawḫ) « pêche »"
 },
 {
 "root": "خ-و-ف",
@@ -492,36 +820,100 @@
 "definition": "choisir, préférer le meilleur – خَيْر (ḫayr) « le bien, ce qui est excellent » (mot de sens opposé à شر le mal)"
 },
 {
+"root": "خ-ي-ط",
+"definition": "coudre, enfiler – خَيْط (ḫayṭ) « fil », خَيَّاط (ḫayyāṭ) « tailleur »"
+},
+{
+"root": "د-ج-ج",
+"definition": "être poule (racine nominale) – دَجَاجَة (daǧāǧa) « poule »"
+},
+{
 "root": "د-خ-ل",
 "definition": "entrer, pénétrer – دُخُول (dukhūl) « entrée » ; دَخْل (dakhl) « revenu »"
+},
+{
+"root": "د-ر-ج",
+"definition": "monter (peu à peu), avancer – دَرَجَة (daraǧa) « marche, degré », دُرْج (durǧ) « tiroir »"
 },
 {
 "root": "د-ر-س",
 "definition": "(une trace) s’effacer, disparaître ; forme II درّس « enseigner, instruire » – دَرْس (dars) « leçon, enseignement »"
 },
 {
+"root": "د-ر-ك",
+"definition": "rattraper, atteindre, comprendre – إِدْرَاك (idrāk) « fait d’atteindre, entendement », أَدْرَكَ « atteindre »"
+},
+{
+"root": "د-ر-ه-م",
+"definition": "être dirham / pièce (mot emprunté) – دِرْهَم (dirham) « dirham (monnaie) »"
+},
+{
 "root": "د-ع-و",
 "definition": "appeler, invoquer, prier, inviter – دُعَاء (duʿāʾ) « supplication, invocation »"
+},
+{
+"root": "د-ف-ت-ر",
+"definition": "être cahier (mot emprunté) – دَفْتَر (daftar) « cahier, carnet »"
 },
 {
 "root": "د-ف-ع",
 "definition": "pousser, repousser, repousser une attaque ; forme III دافع « défendre » – دِفَاع (difāʿ) « défense »"
 },
 {
+"root": "د-ق-ق",
+"definition": "broyer finement ; (une horloge) faire tic-tac – دَقِيقَة (daqīqa) « minute »"
+},
+{
+"root": "د-ك-ن",
+"definition": "être boutique / magasin (racine nominale) – دُكَّان (dukkān) « boutique, magasin »"
+},
+{
 "root": "د-م-ي",
 "definition": "saigner – دَم (dam) « sang »"
+},
+{
+"root": "د-ن-ر",
+"definition": "être dinar / pièce (mot emprunté) – دِينَار (dīnār) « dinar (monnaie) »"
 },
 {
 "root": "د-ن-و",
 "definition": "être proche, s’approcher – دُنُوّ (dunuww) « approche »"
 },
 {
+"root": "د-و-ل",
+"definition": "alterner (le temps), circuler – دَوْلَة (dawla) « État » (ce qui circule, passe de main en main)"
+},
+{
+"root": "د-و-ي",
+"definition": "retentir, résonner ; guérir (par un remède) – دَوَاء (dawāʾ) « médicament, remède »"
+},
+{
+"root": "د-ي-ك",
+"definition": "être coq (racine nominale) – دِيك (dīk) « coq »"
+},
+{
 "root": "د-ي-ن",
 "definition": "religion, foi ; aussi : dette, jugement (au Jour dernier) – دِين (dīn) « religion »"
 },
 {
+"root": "ذ-ئ-ب",
+"definition": "être loup (racine nominale) – ذِئْب (ḏiʾb) « loup »"
+},
+{
+"root": "ذ-ب-ب",
+"definition": "repousser, chasser (les mouches) – ذُبَاب (ḏubāb) « mouches (insectes) », ذُبَابَة (ḏubāba) « mouche »"
+},
+{
+"root": "ذ-ق-ن",
+"definition": "être menton (racine nominale) – ذَقَن (ḏaqan) « menton »"
+},
+{
 "root": "ذ-ك-ر",
 "definition": "se souvenir, mentionner, invoquer ; aussi renom, réputation – ذِكْر (ḏikr) « mention, invocation d’Allah »"
+},
+{
+"root": "ذ-ك-ي",
+"definition": "être intelligent, perspicace ; sentir (une odeur) – ذَكِيّ (ḏakiyy) « intelligent », ذَكَاء (ḏakāʾ) « perspicacité »"
 },
 {
 "root": "ذ-ل-ل",
@@ -534,6 +926,10 @@
 {
 "root": "ذ-ه-ب",
 "definition": "s’en aller, partir, s’éloigner ; en propre aussi ذَهَب (dhahab) « or » (même racine, autre orientation de sens)"
+},
+{
+"root": "ذ-ي-ع",
+"definition": "se répandre, faire connaître – إِذَاعَة (ʾiḏāʿa) « radio, diffusion »"
 },
 {
 "root": "ر-أ-س",
@@ -560,6 +956,10 @@
 "definition": "diviser en quatre, partager en quarts (sens premier) ; رَبِيع (rabīʿ) « le printemps » (la saison où sortent les herbes et les fleurs)"
 },
 {
+"root": "ر-ت-ب",
+"definition": "être stable, ordonné ; mettre en ordre – رُتْبَة (rutba) « rang, degré », رَتَّبَ « ranger »"
+},
+{
 "root": "ر-ج-ع",
 "definition": "revenir, retourner – رُجُوع (rujūʿ) « retour »"
 },
@@ -570,6 +970,10 @@
 {
 "root": "ر-ج-و",
 "definition": "espérer – رَجَاء (rajāʾ) « espoir »"
+},
+{
+"root": "ر-ح-ل",
+"definition": "partir, voyager, lever le camp – رِحْلَة (riḥla) « voyage »"
 },
 {
 "root": "ر-ح-م",
@@ -584,12 +988,24 @@
 "definition": "rendre, renvoyer, répondre – رَدّ (radd) « réponse, restitution »"
 },
 {
+"root": "ر-د-ي",
+"definition": "revêtir, jeter sur les épaules (un vêtement) – رِدَاء (ridāʾ) « manteau, habit », اِرْتَدَى « porter (un vêtement) »"
+},
+{
+"root": "ر-س-ب",
+"definition": "couler au fond, s’enfoncer ; échouer à un examen – رُسُوب (rusūb) « l’échec (à un examen) »"
+},
+{
 "root": "ر-س-ل",
 "definition": "envoyer, expédier ; se mouvoir avec calme / sans hâte (sens premier) – رَسُول (rasūl) « messager »"
 },
 {
 "root": "ر-س-م",
 "definition": "dessiner, esquisser, consigner (dans la même entrée de Lane aussi le sens premier plus ancien : laisser une trace / un plan) – رَسْم (rasm) « le dessin »"
+},
+{
+"root": "ر-ص-ف",
+"definition": "assembler (en rang / dans le sol) – رَصِيف (raṣīf) « quai, trottoir »"
 },
 {
 "root": "ر-ض-و",
@@ -608,8 +1024,32 @@
 "definition": "élever, lever, soulever (mot de sens opposé à وضع / خفض abaisser) – رَفْع (rafʿ) « le fait d’élever »"
 },
 {
+"root": "ر-ف-ق",
+"definition": "être compagnon ; être doux, indulgent – رَفِيق (rafīq) « compagnon », مُرَافَقَة (murāfaqa) « accompagnement »"
+},
+{
+"root": "ر-ق-ب",
+"definition": "observer, surveiller, guetter – رَقَبَة (raqaba) « nuque, cou »"
+},
+{
 "root": "ر-ق-ص",
 "definition": "danser, se mouvoir en jouant – رَقْص (raqṣ) « la danse »"
+},
+{
+"root": "ر-ق-ق",
+"definition": "être fin, délicat – رَقِيق (raqīq) « délicat, fin », رِقَّة (riqqa) « délicatesse »"
+},
+{
+"root": "ر-ك-ب",
+"definition": "monter (une monture), voyager, embarquer ; aussi : joindre, assembler – رَاكِب (rākib) « cavalier, passager », رُكْبَة (rukba) « genou »"
+},
+{
+"root": "ر-ك-ز",
+"definition": "planter, dresser, fixer – مَرْكَز (markaz) « centre, poste »"
+},
+{
+"root": "ر-ك-ض",
+"definition": "courir – رَكْض (rakḍ) « la course »"
 },
 {
 "root": "ر-م-ح",
@@ -618,6 +1058,10 @@
 {
 "root": "ر-م-ل",
 "definition": "employé surtout comme nom – رَمْل (raml) « sable »"
+},
+{
+"root": "ر-م-ن",
+"definition": "être grenade (racine nominale) – رُمَّان (rummān) « grenade »"
 },
 {
 "root": "ر-م-ي",
@@ -630,6 +1074,18 @@
 {
 "root": "ر-و-د",
 "definition": "vouloir, avoir l’intention de, courtiser ; aller et venir – إِرَادَة (irāda) « volonté, intention »"
+},
+{
+"root": "ر-و-ي",
+"definition": "abreuver, désaltérer ; transmettre / raconter – رِوَايَة (riwāya) « roman, transmission », رَاوِي (rāwī) « transmetteur, narrateur »"
+},
+{
+"root": "ز-ب-د",
+"definition": "mousser ; écrémer le beurre – زُبْدَة (zubda) « beurre », زَبَد (zabad) « écume »"
+},
+{
+"root": "ز-ج-ج",
+"definition": "être verre (racine nominale) – زُجَاج (zuǧāǧ) « verre (matière) », زُجَاجَة (zuǧāǧa) « bouteille »"
 },
 {
 "root": "ز-ح-ف",
@@ -648,6 +1104,14 @@
 "definition": "croître, augmenter ; prospérer par la bénédiction d’Allah – زَكَاة (zakāh) « croissance, bénédiction » ; aussi زَكَاة (zakāt) « l’aumône légale » (entrée nominale distincte)"
 },
 {
+"root": "ز-م-ن",
+"definition": "être temps (racine nominale) – زَمَن (zaman) « temps, époque »"
+},
+{
+"root": "ز-ه-ر",
+"definition": "fleurir, briller, être éclatant – زَهْرَة (zahra) « fleur », أَزْهَر « resplendissant »"
+},
+{
 "root": "ز-و-ج",
 "definition": "apparier, joindre (sens premier : l’un de deux éléments qui vont ensemble) ; d’où زَوْج (zawj) « conjoint »"
 },
@@ -664,12 +1128,24 @@
 "definition": "augmenter, s’accroître, ajouter – زِيَادَة (ziyāda) « augmentation, accroissement »"
 },
 {
+"root": "ز-ي-ن",
+"definition": "parer, orner – زِينَة (zīna) « parure, décoration »"
+},
+{
 "root": "س-أ-ل",
 "definition": "demander, interroger, solliciter – سُؤَال (suʾāl) « question »"
 },
 {
+"root": "س-ب-ب",
+"definition": "corde, lien ; constituer une cause – سَبَب (sabab) « raison, cause »"
+},
+{
 "root": "س-ب-ح",
 "definition": "nager – سِبَاحَة (sibāḥa) « la natation »"
+},
+{
+"root": "س-ب-ع",
+"definition": "être sept – سَبْعَة (sabʿa) « sept », أُسْبُوع (usbūʿ) « semaine »"
 },
 {
 "root": "س-ب-ق",
@@ -684,8 +1160,28 @@
 "definition": "s’incliner avec humilité, se courber jusqu’au sol – سُجُود (suǧūd) « la prosternation » ; مَسْجِد (masǧid) « lieu de prosternation, mosquée »"
 },
 {
+"root": "س-ج-ن",
+"definition": "emprisonner, enfermer – سِجْن (siǧn) « prison »"
+},
+{
 "root": "س-ح-ب",
 "definition": "tirer, traîner (sens premier) ; employé surtout comme nom collectif – سَحَاب (saḥāb) « nuage(s) »"
+},
+{
+"root": "س-ح-ل",
+"definition": "lisser, user ; (côte) – سَاحِل (sāḥil) « côte, littoral »"
+},
+{
+"root": "س-د-س",
+"definition": "être six – سِتَّة (sitta) « six »"
+},
+{
+"root": "س-ر-ح",
+"definition": "faire paître (le bétail) – مَسْرَح (masraḥ) « théâtre » (lieu de la scène), سَرْح (sarḥ) « le fait de faire paître »"
+},
+{
+"root": "س-ر-ر",
+"definition": "réjouir, rendre heureux ; (cacher) – سُرَّة (surra) « nombril », سِرّ (sirr) « secret »"
 },
 {
 "root": "س-ر-ع",
@@ -696,6 +1192,14 @@
 "definition": "voler (dérober) – سَرِقَة (sariqa) « vol »"
 },
 {
+"root": "س-ر-و-ل",
+"definition": "être pantalon (mot emprunté) – سِرْوَال (sirwāl) « pantalon »"
+},
+{
+"root": "س-ط-ح",
+"definition": "étendre, aplanir – سَطْح (saṭḥ) « toit, surface »"
+},
+{
 "root": "س-ع-د",
 "definition": "être heureux / comblé, prêter assistance – سَعَادَة (saʿāda) « bonheur »"
 },
@@ -704,8 +1208,16 @@
 "definition": "(sens premier : balayer, découvrir) ; forme III سافر « voyager, partir » – سَفَر (safar) « voyage »"
 },
 {
+"root": "س-ف-ن",
+"definition": "construire (un navire), écorcer – سَفِينَة (safīna) « navire »"
+},
+{
 "root": "س-ق-ط",
 "definition": "tomber, choir – سُقُوط (suqūṭ) « la chute »"
+},
+{
+"root": "س-ك-ت",
+"definition": "se taire – سُكُوت (sukūt) « le silence »"
 },
 {
 "root": "س-ك-ر",
@@ -720,6 +1232,26 @@
 "definition": "employé surtout comme nom – سِلَاح (silāḥ) « arme », l’instrument avec lequel on combat et on se défend à la guerre"
 },
 {
+"root": "س-ل-ح-ف",
+"definition": "être tortue (racine nominale) – سُلَحْفَاة (sulaḥfāh) « tortue »"
+},
+{
+"root": "س-ل-س-ل",
+"definition": "être chaîne (racine nominale) – سِلْسِلَة (silsila) « chaîne »"
+},
+{
+"root": "س-ل-ط",
+"definition": "exercer (le pouvoir), dominer – سُلْطَان (sulṭān) « souverain, sultan », سُلْطَة (sulṭa) « autorité, pouvoir »"
+},
+{
+"root": "س-ل-ع",
+"definition": "être marchandise (racine nominale) – سِلْعَة (silʿa) « marchandise »"
+},
+{
+"root": "س-ل-ل",
+"definition": "tirer (une épée) ; (tresser un panier) – سَلَّة (salla) « panier »"
+},
+{
 "root": "س-ل-م",
 "definition": "être sain et sauf / intact, se soumettre, faire la paix – سِلْم/سَلَام (silm/salām) « paix, intégrité » (même racine que إِسْلَام, islām « soumission »)"
 },
@@ -728,8 +1260,24 @@
 "definition": "entendre, percevoir, écouter – سَمْع (samʿ) « ouïe »"
 },
 {
+"root": "س-م-ك",
+"definition": "demeurer (dans la terre) ; devenir gras – سَمَك (samak) « poisson », سَمَّاك (sammāk) « poissonnier »"
+},
+{
+"root": "س-م-ن",
+"definition": "devenir gras, épais – سَمِين (samīn) « gras, gros », سِمَن (siman) « obésité »"
+},
+{
 "root": "س-م-و",
 "definition": "être haut, élevé ; ciel (littéralement « ce qui est élevé ») – سَمَاء (samāʾ) « ciel »"
+},
+{
+"root": "س-ن-د",
+"definition": "s’appuyer, s’adosser – سَنَد (sanad) « appui, preuve », اِسْتَنَدَ « s’appuyer sur »"
+},
+{
+"root": "س-ن-ن",
+"definition": "aiguiser, affûter ; dent – سِنّ (sinn) « dent », سُنَّة (sunna) « usage, norme »"
 },
 {
 "root": "س-ن-و",
@@ -740,8 +1288,24 @@
 "definition": "être facile / simple (mot de sens opposé à صعب être difficile) – سُهُولَة (suhūla) « facilité »"
 },
 {
+"root": "س-ه-م",
+"definition": "(en tant que part) – سَهْم (sahm) « flèche ; part, lot », سَاهَمَ « contribuer »"
+},
+{
+"root": "س-و-أ",
+"definition": "être mauvais, funeste – سَيِّئ (sayyiʾ) « mauvais », سُوء (sūʾ) « le mal », سَاءَ « être mauvais »"
+},
+{
+"root": "س-و-ح",
+"definition": "être vaste, spacieux ; s’étendre – سَاحَة (sāḥa) « place, cour »"
+},
+{
 "root": "س-و-د",
 "definition": "être noir, couleur noire (sawād), contraire de بَيَاض – أَسْوَد (aswad) « noir »"
+},
+{
+"root": "س-و-ر",
+"definition": "entourer, ceindre ; bâtir un mur – سُور (sūr) « mur (d’enceinte) »"
 },
 {
 "root": "س-و-ع",
@@ -750,6 +1314,18 @@
 {
 "root": "س-و-ق",
 "definition": "pousser, conduire ; سُوق (sūq) « marché » (lieu où l’on mène les marchandises)"
+},
+{
+"root": "س-و-ي",
+"definition": "être égal ; redresser – سَوَاء (sawāʾ) « égalité, ce qui est pareil », مُسَاوَاة (musāwāh) « égalité »"
+},
+{
+"root": "س-ي-ح",
+"definition": "parcourir, errer (à travers un pays) – سِيَاحَة (siyāḥa) « tourisme », سَيَّاح (sayyāḥ) « touriste »"
+},
+{
+"root": "س-ي-ر",
+"definition": "marcher, cheminer, avancer aussitôt – سَيْر (sayr) « la marche », سَيَّارَة (sayyāra) « voiture »"
 },
 {
 "root": "س-ي-ف",
@@ -772,6 +1348,14 @@
 "definition": "être courageux – شَجَاعَة (šaǧāʿa) « courage, vaillance »"
 },
 {
+"root": "ش-خ-ص",
+"definition": "être personne (individuelle) – شَخْص (šaḫṣ) « personne », شَخْصِيّ (šaḫṣiyy) « personnel »"
+},
+{
+"root": "ش-د-د",
+"definition": "serrer, tendre ; devenir violent – شِدَّة (šidda) « violence, intensité », شَدِيد (šadīd) « violent, fort »"
+},
+{
 "root": "ش-ر-ب",
 "definition": "boire – شَرَاب (sharāb) « boisson »"
 },
@@ -780,12 +1364,36 @@
 "definition": "expliquer, interpréter ; aussi : (la poitrine) élargir – شَرْح (šarḥ) « explication, commentaire »"
 },
 {
+"root": "ش-ر-ط",
+"definition": "conditionner, poser comme condition – شَرْط (šarṭ) « condition », شُرْطِيّ (šurṭiyy) « policier » (gardien de l’ordre)"
+},
+{
+"root": "ش-ر-ع",
+"definition": "s’engager sur un chemin ; établir (une loi) – شَارِع (šāriʿ) « rue », شَرِيعَة (šarīʿa) « loi »"
+},
+{
 "root": "ش-ر-ف",
 "definition": "être noble / éminent, avoir un rang élevé – شَرَف (šaraf) « honneur, rang élevé »"
 },
 {
+"root": "ش-ر-ق",
+"definition": "se lever (le soleil) ; être à l’est – شَرْق (šarq) « est », شَرْقِيّ (šarqiyy) « oriental »"
+},
+{
+"root": "ش-ر-ك",
+"definition": "partager, participer, être associé – شَرِيك (šarīk) « associé, partenaire », مُشْتَرَك (muštarak) « commun »"
+},
+{
 "root": "ش-ر-ي",
 "definition": "acheter (en arabe classique aussi, comme mot de sens opposé (aḍdād) : vendre) – شِرَاء (shirāʾ) « achat »"
+},
+{
+"root": "ش-ط-أ",
+"definition": "atteindre la rive / la plage – شَاطِئ (šāṭiʾ) « plage, rive »"
+},
+{
+"root": "ش-ع-ب",
+"definition": "se répandre, s’accumuler ; (former un peuple) – شَعْب (šaʿb) « peuple », شُعْبَة (šuʿba) « branche, section »"
 },
 {
 "root": "ش-ع-ر",
@@ -808,8 +1416,16 @@
 "definition": "former, façonner, ressembler – شَكْل (šakl) « forme, figure » (d’où مُشْكِلَة, muškila « problème », littéralement un cas de forme peu claire)"
 },
 {
+"root": "ش-ك-و",
+"definition": "se plaindre, se lamenter – شَكْوَى (šakwā) « plainte, doléance »"
+},
+{
 "root": "ش-م-س",
 "definition": "soleil (toujours avec l’article défini, car unique) – شَمْس (šams) « soleil »"
+},
+{
+"root": "ش-م-ل",
+"definition": "embrasser, tout englober – شَامِل (šāmil) « global, exhaustif », شَمَال (šamāl) « nord »"
 },
 {
 "root": "ش-ه-د",
@@ -844,6 +1460,10 @@
 "definition": "être sain / correct / authentique – صَحِيح (ṣaḥīḥ) « sain, correct, authentique (p. ex. hadith authentique) »"
 },
 {
+"root": "ص-ح-ف",
+"definition": "consigner par écrit ; (feuilles) – صَحِيفَة (ṣaḥīfa) « feuille, page », صَحَفِيّ (ṣaḥafiyy) « journaliste »"
+},
+{
 "root": "ص-ح-ن",
 "definition": "employé surtout comme nom – صَحْن (ṣaḥn) « plat, récipient », aujourd’hui aussi « assiette »"
 },
@@ -856,12 +1476,24 @@
 "definition": "employé surtout comme nom – صَدْر (ṣadr) « poitrine » (chez Lane aussi au figuré pour l’esprit / le sentiment)"
 },
 {
+"root": "ص-د-غ",
+"definition": "être tempe (racine nominale) – صُدْغ (ṣudġ) « tempe »"
+},
+{
 "root": "ص-د-ق",
 "definition": "être sincère, véridique (mot de sens opposé à كذب mentir) – صِدْق (ṣidq) « sincérité »"
 },
 {
+"root": "ص-ر-ح",
+"definition": "dire de façon claire et nette – صَرِيح (ṣarīḥ) « clair, franc »"
+},
+{
 "root": "ص-ر-خ",
 "definition": "crier ou hurler fort, surtout sous l’effet de la frayeur ou de la détresse – صُرَاخ (ṣurāḫ) « le cri »"
+},
+{
+"root": "ص-ر-ف",
+"definition": "détourner ; changer, échanger – صَرْف (ṣarf) « change, échange », مَصْرِف (maṣrif) « banque »"
 },
 {
 "root": "ص-ع-ب",
@@ -880,12 +1512,28 @@
 "definition": "être jaune, couleur jaune (ṣufra) – أَصْفَر (aṣfar) « jaune »"
 },
 {
+"root": "ص-ف-ف",
+"definition": "mettre en rang, aligner – صَفّ (ṣaff) « rang, classe »"
+},
+{
+"root": "ص-ف-و",
+"definition": "être clair, limpide ; choisir – صَافٍ (ṣāfin) « clair, pur », صَفْوَة (ṣafwa) « élite, fleur »"
+},
+{
+"root": "ص-ق-ر",
+"definition": "être faucon (racine nominale) – صَقْر (ṣaqr) « faucon »"
+},
+{
 "root": "ص-ل-ح",
 "definition": "être bon, correct, apte, en ordre (mot de sens opposé à فسد se corrompre) – صَلَاح (ṣalāḥ) « droiture, bon état »"
 },
 {
 "root": "ص-ل-و",
 "definition": "prier, supplier, accomplir la prière rituelle – صَلَاة (ṣalāh) « la prière (rituelle) »"
+},
+{
+"root": "ص-ن-د-ق",
+"definition": "être caisse (mot emprunté) – صُنْدُوق (ṣundūq) « caisse, coffre »"
 },
 {
 "root": "ص-ن-ع",
@@ -896,32 +1544,80 @@
 "definition": "retentir, résonner – صَوْت (ṣawt) « voix, son, ton »"
 },
 {
+"root": "ص-و-ر",
+"definition": "détourner ; former (une image) – صُورَة (ṣūra) « image, portrait »"
+},
+{
 "root": "ص-و-م",
 "definition": "s’abstenir (sens premier) ; dans l’usage religieux : observer une certaine forme d’abstinence – صَوْم (ṣawm) « le jeûne »"
+},
+{
+"root": "ص-ي-ح",
+"definition": "crier, appeler – صِيَاح (ṣiyāḥ) « cri, appel »"
+},
+{
+"root": "ص-ي-د",
+"definition": "chasser, capturer – صَيْد (ṣayd) « chasse, gibier », صَيَّاد (ṣayyād) « chasseur », اِصْطَادَ « chasser, attraper »"
+},
+{
+"root": "ص-ي-ر",
+"definition": "devenir, se transformer en – صَيْرُورَة (ṣayrūra) « le devenir », مَصِير (maṣīr) « fin, destin »"
 },
 {
 "root": "ص-ي-ف",
 "definition": "employé surtout comme nom – صَيْف (ṣayf) « l’été » (une des quatre saisons)"
 },
 {
+"root": "ض-ب-ب",
+"definition": "être brouillard / brume – ضَبَاب (ḍabāb) « brouillard », ضَبّ (ḍabb) « lézard (dab) »"
+},
+{
+"root": "ض-ب-ط",
+"definition": "saisir, régler (avec précision) – ضَبْط (ḍabṭ) « ordre, réglage », ضَابِط (ḍābiṭ) « officier, fonctionnaire »"
+},
+{
 "root": "ض-ح-ك",
 "definition": "rire – ضَحِك (ḍaḥik) « le rire » (mot de sens opposé à بكى pleurer)"
+},
+{
+"root": "ض-خ-م",
+"definition": "être grand, gros, imposant – ضَخْم (ḍaḫm) « énorme, imposant »"
 },
 {
 "root": "ض-ر-ب",
 "definition": "frapper, atteindre ; aussi voyager, se mettre en route, et (une monnaie) frapper – ضَرْب (ḍarb) « coup »"
 },
 {
+"root": "ض-ر-ر",
+"definition": "nuire, porter préjudice – ضَرَر (ḍarar) « dommage, préjudice »"
+},
+{
 "root": "ض-ع-ف",
 "definition": "être faible, manquer de force – ضَعْف (ḍaʿf) « faiblesse »"
+},
+{
+"root": "ض-ل-ع",
+"definition": "s’incliner, se courber ; (de côté) – ضِلْع (ḍilʿ) « côte, côté »"
 },
 {
 "root": "ض-ل-ل",
 "definition": "s’égarer, se perdre, faire fausse route – ضَلَال (ḍalāl) « erreur, égarement »"
 },
 {
+"root": "ض-م-م",
+"definition": "joindre, rassembler, inclure – ضَمّ (ḍamm) « jonction, inclusion »"
+},
+{
 "root": "ض-و-ء",
 "definition": "luire, rayonner (sens premier) ; ضَوْء (ḍawʾ) « la lumière » (synonyme de نُور)"
+},
+{
+"root": "ض-ي-ف",
+"definition": "accueillir en hôte, être l’hôte de – ضَيْف (ḍayf) « invité », اِسْتَضَافَ « recevoir en hôte »"
+},
+{
+"root": "ض-ي-ق",
+"definition": "être étroit, resserré – ضِيق (ḍīq) « étroitesse », ضَيِّق (ḍayyiq) « étroit »"
 },
 {
 "root": "ط-ب-ب",
@@ -952,6 +1648,10 @@
 "definition": "se lever, apparaître (soleil, lune, étoiles) – طُلُوع (ṭulūʿ) « lever »"
 },
 {
+"root": "ط-ل-ق",
+"definition": "lâcher, libérer ; s’en aller – اِنْطَلَقَ « partir, démarrer », طَلِيق (ṭalīq) « libre »"
+},
+{
 "root": "ط-ه-ر",
 "definition": "être pur, se purifier – طَهَارَة (ṭahāra) « pureté » (notion importante de la pureté rituelle islamique)"
 },
@@ -966,6 +1666,10 @@
 {
 "root": "ط-و-ل",
 "definition": "être / devenir long – طَوِيل (ṭawīl) « long », طُول (ṭūl) « longueur »"
+},
+{
+"root": "ط-ي-ب",
+"definition": "être bon, agréable (aussi : avoir bon goût) – طَيِّب (ṭayyib) « bon, agréable »"
 },
 {
 "root": "ط-ي-ر",
@@ -996,8 +1700,20 @@
 "definition": "servir, adorer, vénérer – عَبْد (ʿabd) « serviteur, esclave »"
 },
 {
+"root": "ع-ب-ر",
+"definition": "traverser, passer de l’autre côté ; (exprimer) – عُبُور (ʿubūr) « passage, traversée », عَبَّرَ « exprimer », اِعْتَبَرَ « considérer comme »"
+},
+{
 "root": "ع-ج-ب",
 "definition": "s’étonner, trouver quelque chose inhabituel – عَجَب (ʿaǧab) « étonnement » ; عَجِيب (ʿaǧīb) « étonnant, étrange »"
+},
+{
+"root": "ع-ج-ل",
+"definition": "être pressé, se hâter – عَجَلَة (ʿaǧala) « hâte », اِسْتَعْجَلَ « se dépêcher », عِجْل (ʿiǧl) « veau »"
+},
+{
+"root": "ع-د-د",
+"definition": "compter, préparer – عَدّ (ʿadd) « le comptage », مُسْتَعِدّ (mustaʿidd) « prêt »"
 },
 {
 "root": "ع-د-ل",
@@ -1010,6 +1726,10 @@
 {
 "root": "ع-ذ-ر",
 "definition": "s’excuser, avancer un prétexte ou une excuse pour soi – اِعْتِذَار (iʿtiḏār) « l’excuse »"
+},
+{
+"root": "ع-ر-ب",
+"definition": "parler clairement ; être arabe – عَرَبِيّ (ʿarabiyy) « arabe », عَرَبَة (ʿaraba) « chariot, voiture à cheval »"
 },
 {
 "root": "ع-ر-س",
@@ -1032,8 +1752,40 @@
 "definition": "être doux comme le miel, être pourvu de miel – عَسَل (ʿasal) « miel »"
 },
 {
+"root": "ع-ش-ب",
+"definition": "être herbe (racine nominale) – عُشْب (ʿušb) « herbe »"
+},
+{
+"root": "ع-ش-ر",
+"definition": "être dix ; être apparenté – عَشَرَة (ʿašara) « dix », عَشِيرَة (ʿašīra) « clan, tribu »"
+},
+{
+"root": "ع-ص-ر",
+"definition": "presser, exprimer ; traverser une période – عَصْر (ʿaṣr) « après-midi, époque »"
+},
+{
+"root": "ع-ص-ف",
+"definition": "souffler violemment, faire rage ; arracher (des feuilles) – عَاصِفَة (ʿāṣifa) « tempête »"
+},
+{
+"root": "ع-ص-ف-ر",
+"definition": "être moineau (racine nominale) – عُصْفُور (ʿuṣfūr) « moineau »"
+},
+{
+"root": "ع-ص-م",
+"definition": "protéger, préserver, retenir – عَاصِمَة (ʿāṣima) « capitale » (celle qui préserve)"
+},
+{
+"root": "ع-ض-ل",
+"definition": "être muscle (racine nominale) – عَضَلَة (ʿaḍala) « muscle »"
+},
+{
 "root": "ع-ط-ش",
 "definition": "employé surtout comme adjectif – عَطْشَان (ʿaṭšān) « assoiffé »"
+},
+{
+"root": "ع-ط-ف",
+"definition": "tourner, incliner ; inspirer de la compassion – عَطْف (ʿaṭf) « penchant, affection », مِعْطَف (miʿṭaf) « manteau »"
 },
 {
 "root": "ع-ط-و",
@@ -1044,8 +1796,24 @@
 "definition": "être grand / immense ; aussi : os (orientation de sens apparentée) – عَظَمَة (ʿaẓama) « grandeur » ; عَظْم (ʿaẓm) « os »"
 },
 {
+"root": "ع-ق-ب",
+"definition": "suivre, venir juste après – عُقُوبَة (ʿuqūba) « peine, punition », عَاقِبَة (ʿāqiba) « fin, conséquence »"
+},
+{
+"root": "ع-ق-د",
+"definition": "nouer, attacher solidement – عَقْد (ʿaqd) « contrat, nœud », عُقْدَة (ʿuqda) « nœud »"
+},
+{
+"root": "ع-ق-ر-ب",
+"definition": "être scorpion (racine nominale) – عَقْرَب (ʿaqrab) « scorpion »"
+},
+{
 "root": "ع-ق-ل",
 "definition": "comprendre, saisir, appréhender par la raison ; aussi : entraver (sens premier) – عَقْل (ʿaql) « intelligence, raison »"
+},
+{
+"root": "ع-ل-ج",
+"definition": "durcir ; soigner (une plaie) – عِلَاج (ʿilāǧ) « traitement, thérapie »"
 },
 {
 "root": "ع-ل-م",
@@ -1058,6 +1826,10 @@
 {
 "root": "ع-ل-ى",
 "definition": "préposition : sur, au-dessus de — mot-outil de la grammaire arabe"
+},
+{
+"root": "ع-م-د",
+"definition": "soutenir ; avoir l’intention – عَمْد (ʿamd) « intention », اِعْتَمَدَ « compter sur »"
 },
 {
 "root": "ع-م-ق",
@@ -1088,6 +1860,14 @@
 "definition": "employé surtout comme nom – عُنُق (ʿunuq) « cou »"
 },
 {
+"root": "ع-ن-و",
+"definition": "se soumettre ; (à propos d’un titre) – عُنْوَان (ʿunwān) « adresse, titre », مَعْنًى (maʿnā) « sens »"
+},
+{
+"root": "ع-ه-د",
+"definition": "bien traiter, confier ; conclure un pacte – عَهْد (ʿahd) « pacte, promesse », مَعْهَد (maʿhad) « institut »"
+},
+{
 "root": "ع-و-د",
 "definition": "revenir, répéter, prendre l’habitude – عَادَة (ʿāda) « habitude »"
 },
@@ -1100,8 +1880,16 @@
 "definition": "œil ; aussi : source – عَيْن (ʿayn) « œil »"
 },
 {
+"root": "غ-ب-ي",
+"definition": "être stupide, ignorant – غَبِيّ (ġabiyy) « stupide », غَبَاء (ġabāʾ) « stupidité »"
+},
+{
 "root": "غ-د-ر",
 "definition": "quitter, laisser derrière soi ; forme III غَادَرَ (ġādara) « quitter, partir » – مُغَادَرَة (muġādara) « le départ »"
+},
+{
+"root": "غ-د-و",
+"definition": "partir ou sortir le matin – غَدًا (ġadan) « demain »"
 },
 {
 "root": "غ-ر-ب",
@@ -1110,6 +1898,10 @@
 {
 "root": "غ-ر-ف",
 "definition": "puiser (de l’eau avec la main) ; غُرْفَة (ġurfa) comme notion d’espace dérivée « pièce » (un espace « puisé », délimité)"
+},
+{
+"root": "غ-ز-ل",
+"definition": "filer ; faire la cour – غَزَال (ġazāl) « gazelle », غَزْل (ġazl) « le filage »"
 },
 {
 "root": "غ-س-ل",
@@ -1124,8 +1916,16 @@
 "definition": "couvrir, voiler ; d’où pardonner – غُفْرَان (ghufrān) « pardon »"
 },
 {
+"root": "غ-ل-ظ",
+"definition": "être épais, grossier – غَلِيظ (ġalīẓ) « épais, grossier », غِلَظ (ġilaẓ) « grossièreté »"
+},
+{
 "root": "غ-ل-ق",
 "definition": "fermer, verrouiller – غَلْق (ghalq) « le fait de fermer à clé »"
+},
+{
+"root": "غ-ن-م",
+"definition": "posséder du petit bétail ; obtenir un butin – غَنَم (ġanam) « moutons (petit bétail) »"
 },
 {
 "root": "غ-ن-ي",
@@ -1156,8 +1956,16 @@
 "definition": "s’ouvrir, jaillir (sens premier) ; فَجْر (faǧr) « l’aube » (la lumière qui jaillit de l’obscurité)"
 },
 {
+"root": "ف-خ-ذ",
+"definition": "cuisse (racine nominale) – فَخِذ (faḫiḏ) « cuisse »"
+},
+{
 "root": "ف-ر-ح",
 "definition": "se réjouir, être joyeux – فَرَح (faraḥ) « joie »"
+},
+{
+"root": "ف-ر-س",
+"definition": "déchirer ; (posséder un étalon) – فَرَس (faras) « cheval (jument) »"
 },
 {
 "root": "ف-ر-ش",
@@ -1204,12 +2012,32 @@
 "definition": "réfléchir, méditer, considérer – فِكْر (fikr) « pensée »"
 },
 {
+"root": "ف-ك-ه",
+"definition": "être enjoué, plaisanter – فَاكِهَة (fākiha) « fruits », فُكَاهَة (fukāha) « plaisanterie »"
+},
+{
 "root": "ف-ل-ح",
 "definition": "labourer, cultiver, ouvrir la terre (sens premier) ; d’où فَلَّاح (fallāḥ) « paysan, agriculteur »"
 },
 {
+"root": "ف-ل-س-ف",
+"definition": "philosophie (mot emprunté au grec) – فَلْسَفَة (falsafa) « philosophie »"
+},
+{
+"root": "ف-ل-ف-ل",
+"definition": "être poivre (mot emprunté) – فُلْفُل (filfil) « poivre »"
+},
+{
 "root": "ف-م-م",
 "definition": "employé surtout comme nom – فَم (fam) « bouche » (à l’origine fawah, le و devient م)"
+},
+{
+"root": "ف-ن-د-ق",
+"definition": "auberge, hôtellerie (mot étranger) – فُنْدُق (funduq) « hôtel, auberge »"
+},
+{
+"root": "ف-ن-ن",
+"definition": "se ramifier (une branche) – فَنّ (fann) « art, discipline »"
 },
 {
 "root": "ف-ه-م",
@@ -1222,6 +2050,22 @@
 {
 "root": "ف-ي",
 "definition": "préposition : dans, à l’intérieur de — mot-outil de la grammaire arabe"
+},
+{
+"root": "ف-ي-د",
+"definition": "être utile, profiter – فَائِدَة (fāʾida) « utilité, avantage »"
+},
+{
+"root": "ف-ي-ل",
+"definition": "éléphant (mot emprunté) – فِيل (fīl) « éléphant »"
+},
+{
+"root": "ق-ب-ح",
+"definition": "être laid, mauvais – قَبِيح (qabīḥ) « laid »"
+},
+{
+"root": "ق-ب-ع",
+"definition": "être chapeau / bonnet (racine nominale) – قُبَّعَة (qubbaʿa) « chapeau, bonnet »"
 },
 {
 "root": "ق-ب-ل",
@@ -1252,12 +2096,60 @@
 "definition": "être proche, s’approcher (mot de sens opposé à بعد être éloigné) – قُرْب (qurb) « proximité »"
 },
 {
+"root": "ق-ر-د",
+"definition": "être singe (racine nominale) – قِرْد (qird) « singe »"
+},
+{
+"root": "ق-ر-ر",
+"definition": "être stable, calme ; s’installer – قَرَار (qarār) « repos, décision », اِسْتَقَرَّ « s’installer, demeurer »"
+},
+{
+"root": "ق-ر-ض",
+"definition": "mordiller ; accorder un prêt – قَرْض (qarḍ) « prêt, crédit »"
+},
+{
+"root": "ق-ر-ع",
+"definition": "frapper, marteler (à vide) – قَرْع (qarʿ) « citrouille, potiron » ; قَرْعَة (qarʿa) « coup »"
+},
+{
+"root": "ق-ر-ن",
+"definition": "attacher, joindre ; (corne / siècle) – قَرْن (qarn) « siècle, corne »"
+},
+{
+"root": "ق-ر-ي",
+"definition": "habiter un village – قَرْيَة (qarya) « village »"
+},
+{
+"root": "ق-س-م",
+"definition": "partager, diviser – قِسْم (qism) « section, part », قَسَم (qasam) « serment »"
+},
+{
+"root": "ق-س-و",
+"definition": "être dur, rude, sévère – قَاسٍ (qāsin) « dur, sévère »"
+},
+{
 "root": "ق-ص-د",
 "definition": "avoir l’intention de, viser, se diriger vers quelque chose – قَصْد (qaṣd) « intention »"
 },
 {
 "root": "ق-ص-ر",
 "definition": "être court (sens premier) ; d’où قَصِير (qaṣīr) « court » (contraire de طَوِيل, ṭawīl)"
+},
+{
+"root": "ق-ص-ص",
+"definition": "raconter, rapporter ; (couper) – قِصَّة (qiṣṣa) « histoire, récit », قَصَص (qaṣaṣ) « récits »"
+},
+{
+"root": "ق-ض-ي",
+"definition": "trancher (en droit), juger – قَاضٍ (qāḍin) « juge », قَضَاء (qaḍāʾ) « justice, jugement »"
+},
+{
+"root": "ق-ط-ر",
+"definition": "goutter, tomber goutte à goutte – قِطَار (qiṭār) « train » (sens moderne)"
+},
+{
+"root": "ق-ط-ط",
+"definition": "être chat (racine nominale) – قِطّ (qiṭṭ) « chat »"
 },
 {
 "root": "ق-ط-ع",
@@ -1268,8 +2160,20 @@
 "definition": "sauter, bondir, s’élancer – قَفْز (qafz) « le saut »"
 },
 {
+"root": "ق-ف-ل",
+"definition": "fermer, verrouiller ; revenir – قُفْل (qufl) « cadenas, serrure »"
+},
+{
 "root": "ق-ل-ب",
 "definition": "cœur ; comme verbe aussi : tourner, retourner – قَلْب (qalb) « cœur »"
+},
+{
+"root": "ق-ل-ع",
+"definition": "arracher, déraciner ; (bâtir une forteresse) – قَلْعَة (qalʿa) « château fort, forteresse »"
+},
+{
+"root": "ق-ل-ق",
+"definition": "être inquiet, agité – قَلَق (qalaq) « inquiétude, souci »"
 },
 {
 "root": "ق-ل-ل",
@@ -1288,6 +2192,18 @@
 "definition": "employé surtout comme nom – قَمِيص (qamīṣ) « chemise »"
 },
 {
+"root": "ق-ن-ن",
+"definition": "être loi (mot emprunté au grec) – قَانُون (qānūn) « loi »"
+},
+{
+"root": "ق-ه-ي",
+"definition": "café (mot emprunté) – قَهْوَة (qahwa) « café »"
+},
+{
+"root": "ق-و-د",
+"definition": "mener, diriger – قَائِد (qāʾid) « chef, guide », قِيَادَة (qiyāda) « direction »"
+},
+{
 "root": "ق-و-ل",
 "definition": "dire, parler, énoncer – قَوْل (qawl) « parole, énoncé »"
 },
@@ -1298,6 +2214,18 @@
 {
 "root": "ق-و-ي",
 "definition": "être fort / vigoureux – قُوَّة (quwwa) « force, puissance »"
+},
+{
+"root": "ق-ي-س",
+"definition": "mesurer, peser ; prendre pour modèle – قِيَاس (qiyās) « mesure, analogie »"
+},
+{
+"root": "ك-أ-س",
+"definition": "être verre / coupe (racine nominale) – كَأْس (kaʾs) « verre, coupe »"
+},
+{
+"root": "ك-ب-د",
+"definition": "être foie (racine nominale) – كَبِد (kabid) « foie »"
 },
 {
 "root": "ك-ب-ر",
@@ -1336,6 +2264,10 @@
 "definition": "haïr, détester, être réticent – كَرَاهِيَة (karāhiya) « aversion »"
 },
 {
+"root": "ك-س-ب",
+"definition": "acquérir, gagner – كَسْب (kasb) « acquisition, gain »"
+},
+{
 "root": "ك-س-ر",
 "definition": "briser, casser ; aussi (au combat) battre, vaincre – كَسْر (kasr) « cassure »"
 },
@@ -1344,8 +2276,24 @@
 "definition": "découvrir, dévoiler, révéler – كَشْف (kašf) « dévoilement, découverte »"
 },
 {
+"root": "ك-ع-ب",
+"definition": "être cheville / osselet (racine nominale) – كَعْب (kaʿb) « cheville »"
+},
+{
+"root": "ك-ع-ك",
+"definition": "être gâteau / pâtisserie (racine nominale) – كَعْك (kaʿk) « gâteau, pâtisserie »"
+},
+{
 "root": "ك-ف-ر",
 "definition": "couvrir, dissimuler ; renier, être ingrat ou mécréant – كُفْر (kufr) « mécréance »"
+},
+{
+"root": "ك-ف-ي",
+"definition": "suffire, être assez – كِفَايَة (kifāya) « suffisance », اِكْتَفَى « se contenter »"
+},
+{
+"root": "ك-ل-ب",
+"definition": "être chien (racine nominale) ; (être sur une digue) – كَلْب (kalb) « chien »"
 },
 {
 "root": "ك-ل-ل",
@@ -1354,6 +2302,10 @@
 {
 "root": "ك-ل-م",
 "definition": "mot, expression, énoncé – كَلِمَة (kalima) « mot »"
+},
+{
+"root": "ك-ل-ي",
+"definition": "être rein (racine nominale) – كُلْيَة (kulya) « rein »"
 },
 {
 "root": "ك-م-ل",
@@ -1368,8 +2320,16 @@
 "definition": "employé surtout comme nom – كُوب (kūb) « gobelet, récipient à boire sans anse »"
 },
 {
+"root": "ك-و-ك-ب",
+"definition": "être planète / astre (racine nominale) – كَوْكَب (kawkab) « planète, astre »"
+},
+{
 "root": "ك-و-ن",
 "definition": "être, exister, arriver, devenir – كَوْن (kawn) « être, existence »"
+},
+{
+"root": "ك-ي-س",
+"definition": "être intelligent, fin ; (sac) – كِيس (kīs) « sac, sachet »"
 },
 {
 "root": "ك-ي-ف",
@@ -1388,12 +2348,20 @@
 "definition": "(un vêtement) mettre, revêtir ; aussi mélanger, brouiller – لِبَاس (libās) « vêtement »"
 },
 {
+"root": "ل-ب-ن",
+"definition": "donner du lait (un animal), fournir du lait – لَبَن (laban) « lait »"
+},
+{
 "root": "ل-ح-ظ",
 "definition": "remarquer, jeter un coup d’œil – لَحْظَة (laḥẓa) « instant, regard »"
 },
 {
 "root": "ل-ح-م",
 "definition": "assembler, joindre (sens premier) ; aussi : viande – لَحْم (laḥm) « viande »"
+},
+{
+"root": "ل-ح-ي",
+"definition": "laisser pousser la barbe – لِحْيَة (liḥya) « barbe »"
 },
 {
 "root": "ل-س-ن",
@@ -1408,6 +2376,14 @@
 "definition": "jouer, plaisanter (mot de sens opposé à جدّ être sérieux) – لَعِب (laʿib) « jeu »"
 },
 {
+"root": "ل-ع-ق",
+"definition": "lécher, prendre (à la cuillère) – مِلْعَقَة (milʿaqa) « cuillère »"
+},
+{
+"root": "ل-غ-و",
+"definition": "s’égarer (dans la parole), dire des futilités – لُغَة (luġa) « langue »"
+},
+{
 "root": "ل-ق-ي",
 "definition": "rencontrer, croiser, trouver – لِقَاء (liqāʾ) « rencontre »"
 },
@@ -1420,16 +2396,52 @@
 "definition": "particule interrogative : pourquoi (composée de لِ + مَا + ذَا) — mot-outil de la grammaire arabe"
 },
 {
+"root": "ل-و-ح",
+"definition": "apparaître (à plusieurs reprises), flotter – لَوْح (lawḥ) « tablette », لَوْحَة (lawḥa) « tableau, planche »"
+},
+{
+"root": "ل-و-ز",
+"definition": "être amande (racine nominale) – لَوْز (lawz) « amande »"
+},
+{
+"root": "ل-و-ن",
+"definition": "teindre, avoir une couleur – لَوْن (lawn) « couleur »"
+},
+{
 "root": "ل-ي-ل",
 "definition": "nuit (mot de sens opposé à نهار jour) – لَيْل (layl) « nuit »"
+},
+{
+"root": "ل-ي-ن",
+"definition": "être mou, souple – لَيِّن (layyin) « mou, tendre »"
+},
+{
+"root": "م-ئ-ي",
+"definition": "être cent – مِئَة (miʾa) « cent »"
 },
 {
 "root": "م-ا-ذ-ا",
 "definition": "particule interrogative : quoi (composée de مَا + ذَا) — mot-outil de la grammaire arabe"
 },
 {
+"root": "م-ت-ع",
+"definition": "jouir, se réjouir – مَتَاع (matāʿ) « objet, équipement », أَمْتِعَة (amtiʿa) « bagages »"
+},
+{
 "root": "م-ت-ى",
 "definition": "particule interrogative / adverbiale : quand — mot-outil de la grammaire arabe"
+},
+{
+"root": "م-ث-ل",
+"definition": "ressembler ; se tenir debout (comme modèle) – مِثْل (miṯl) « semblable, exemple », تَمْثَال (timṯāl) « statue », مُمَثِّل (mumaṯṯil) « acteur »"
+},
+{
+"root": "م-ح-ن",
+"definition": "éprouver, mettre à l’épreuve, frapper d’une épreuve – اِمْتِحَان (imtiḥān) « examen »"
+},
+{
+"root": "م-د-د",
+"definition": "étendre, allonger – مَادَّة (mādda) « matière, substance, discipline »"
 },
 {
 "root": "م-د-ن",
@@ -1448,12 +2460,24 @@
 "definition": "être malade, avoir un état altéré – مَرِيض (marīḍ) « malade »"
 },
 {
+"root": "م-ر-ق",
+"definition": "(bouillon) sortir (dans la marmite) – مَرَق (maraq) « bouillon, soupe »"
+},
+{
 "root": "م-س-و",
 "definition": "employé surtout comme nom – مَسَاء (masāʾ) « le soir », contraire de صَبَاح"
 },
 {
+"root": "م-س-ي",
+"definition": "arriver au soir – مَسَاء (masāʾ) « soir », أَمْسَى « devenir (le soir) »"
+},
+{
 "root": "م-ش-ي",
 "definition": "marcher, aller, cheminer – مَشْي (mashy) « la marche »"
+},
+{
+"root": "م-ض-ي",
+"definition": "passer, s’écouler (le temps) – مَاضٍ (māḍin) « passé », أَمْضَى « passer (du temps) »"
 },
 {
 "root": "م-ط-ر",
@@ -1484,8 +2508,20 @@
 "definition": "préposition : de, hors de, depuis — n’est pas une racine verbale ou nominale au sens lexical, mais un mot-outil de la grammaire arabe"
 },
 {
+"root": "م-ن-ح",
+"definition": "donner, accorder – مَنِيحَة (manīḥa) « (animal laitier prêté) ; don », مَنْح (manḥ) « octroi »"
+},
+{
+"root": "م-ن-د-ل",
+"definition": "être mouchoir / linge (mot emprunté) – مِنْدِيل (mindīl) « mouchoir, foulard »"
+},
+{
 "root": "م-ن-ع",
 "definition": "empêcher, interdire, refuser (mot de sens opposé à أعطى donner) – مَنْع (manʿ) « empêchement »"
+},
+{
+"root": "م-ه-ن",
+"definition": "mépriser ; exercer un métier – مِهْنَة (mihna) « métier, artisanat »"
 },
 {
 "root": "م-و-ت",
@@ -1504,8 +2540,20 @@
 "definition": "employé surtout comme nom – مَائِدَة (māʾida) « table garnie de mets »"
 },
 {
+"root": "ن-ب-ه",
+"definition": "se réveiller, devenir attentif – نَبِيه (nabīh) « attentif, éveillé », اِنْتَبَهَ « faire attention »"
+},
+{
+"root": "ن-ت-ج",
+"definition": "produire, donner pour résultat – نَتِيجَة (natīǧa) « résultat »"
+},
+{
 "root": "ن-ج-ح",
 "definition": "réussir, atteindre un objectif – إِنْجَاح (inǧāḥ) « la réussite »"
+},
+{
+"root": "ن-ج-ر",
+"definition": "tailler, façonner (le bois) – نَجَّار (naǧǧār) « menuisier »"
 },
 {
 "root": "ن-ج-م",
@@ -1520,6 +2568,14 @@
 "definition": "sculpter, tailler, travailler dans le bois ou la pierre – نَحْت (naḥt) « la sculpture »"
 },
 {
+"root": "ن-ح-ف",
+"definition": "devenir maigre, mince – نَحِيف (naḥīf) « mince, svelte », نُحُوف « maigreur »"
+},
+{
+"root": "ن-ح-ل",
+"definition": "élever des abeilles ; dévoiler – نَحْلَة (naḥla) « abeille »"
+},
+{
 "root": "ن-د-و",
 "definition": "appeler, invoquer ; se rassembler – نَادِي (nādī) « lieu de réunion, club »"
 },
@@ -1532,12 +2588,32 @@
 "definition": "descendre, mettre pied à terre, s’arrêter comme hôte – مَنْزِل (manzil) « demeure, halte »"
 },
 {
+"root": "ن-س-ب",
+"definition": "mettre en relation, attribuer – نِسْبَة (nisba) « rapport, proportion », مُنَاسَبَة (munāsaba) « occasion »"
+},
+{
+"root": "ن-س-ر",
+"definition": "être aigle (racine nominale) – نَسْر (nasr) « aigle »"
+},
+{
+"root": "ن-س-م",
+"definition": "souffler doucement – نَسِيم (nasīm) « brise, vent léger »"
+},
+{
 "root": "ن-س-ي",
 "definition": "oublier ; aussi négliger (quelque chose) – نِسْيَان (nisyān) « l’oubli »"
 },
 {
+"root": "ن-ش-ر",
+"definition": "étendre, publier – نَشْر (našr) « publication », نَشْرَة (našra) « bulletin », اِنْتَشَرَ « se répandre »"
+},
+{
 "root": "ن-ش-ط",
 "definition": "être vif, alerte, plein d’énergie – نَشِيط (našīṭ) « actif, vif »"
+},
+{
+"root": "ن-ص-ح",
+"definition": "conseiller avec sincérité, bien conseiller – نَصِيحَة (naṣīḥa) « conseil »"
 },
 {
 "root": "ن-ص-ر",
@@ -1556,6 +2632,10 @@
 "definition": "percer et enfiler (p. ex. des perles sur un fil) ; d’où au figuré : ordonner, mettre en ordre – نَظْم (naẓm) « l’enfilage, l’ordonnancement »"
 },
 {
+"root": "ن-ع-ج",
+"definition": "être brebis (racine nominale) – نَعْجَة (naʿǧa) « brebis »"
+},
+{
 "root": "ن-ع-م",
 "definition": "se porter bien, vivre dans l’aisance / le confort ; comme particule de réponse : oui – نَعِيم (naʿīm) « vie aisée, béatitude » ; نِعْمَة (niʿma) « bienfait, faveur »"
 },
@@ -1566,6 +2646,30 @@
 {
 "root": "ن-ف-س",
 "definition": "âme, soi, personne, souffle – نَفْس (nafs) « âme, soi »"
+},
+{
+"root": "ن-ف-ق",
+"definition": "dépenser (de l’argent), consommer – نَفَقَة (nafaqa) « dépense, pension alimentaire », أَنْفَقَ « dépenser »"
+},
+{
+"root": "ن-ق-د",
+"definition": "compter (de l’argent) ; examiner (avec esprit critique) – نَقْد (naqd) « argent liquide, caisse », نُقُود (nuqūd) « argent »"
+},
+{
+"root": "ن-ق-ص",
+"definition": "diminuer, manquer, faire défaut – نَقْص (naqṣ) « manque, diminution »"
+},
+{
+"root": "ن-ق-ل",
+"definition": "transférer, transporter ; rapporter – نَقْل (naql) « transport, transmission »"
+},
+{
+"root": "ن-ق-ي",
+"definition": "être pur, propre – نَقَاء (naqāʾ) « pureté », نَقِيّ (naqiyy) « pur, propre »"
+},
+{
+"root": "ن-م-و",
+"definition": "croître, prospérer – نُمُوّ (numuww) « croissance »"
 },
 {
 "root": "ن-ه-ر",
@@ -1580,6 +2684,18 @@
 "definition": "feu ; même racine que نور « lumière » – نَار (nār) « feu »"
 },
 {
+"root": "ن-و-س",
+"definition": "bouger, osciller – نَاس (nās) « gens, êtres humains »"
+},
+{
+"root": "ن-و-ق",
+"definition": "être chamelle (racine nominale) – نَاقَة (nāqa) « chamelle »"
+},
+{
+"root": "ن-و-ل",
+"definition": "atteindre, obtenir ; donner, tendre – نَوَال (nawāl) « don, obtention », نَاوَلَ « tendre, passer »"
+},
+{
 "root": "ن-و-م",
 "definition": "dormir – نَوْم (nawm) « sommeil »"
 },
@@ -1588,12 +2704,24 @@
 "definition": "quitter, se détourner, émigrer – هِجْرَة (hiǧra) « émigration » (d’où le calendrier islamique, al-hiǧra)"
 },
 {
+"root": "ه-د-أ",
+"definition": "devenir calme, s’apaiser – هَادِئ (hādiʾ) « calme »"
+},
+{
+"root": "ه-د-ف",
+"definition": "viser, chercher à atteindre – هَدَف (hadaf) « but, cible »"
+},
+{
 "root": "ه-د-م",
 "definition": "démolir, abattre, détruire (un bâtiment) – هَدْم (hadm) « la démolition »"
 },
 {
 "root": "ه-د-ي",
 "definition": "conduire, guider, mettre sur la bonne voie – هُدًى (hudā) « bonne direction, guidance » ; هَدِيَّة (hadiyya) « cadeau »"
+},
+{
+"root": "ه-ذ-ب",
+"definition": "éduquer, purifier, enseigner les bonnes manières – مُهَذَّب (muhaḏḏab) « poli, bien élevé »"
 },
 {
 "root": "ه-ر-ب",
@@ -1624,6 +2752,18 @@
 "definition": "racine empruntée au persan (handāz, « prendre la mesure ») – مُهَنْدِس (muhandis) « ingénieur, architecte, géomètre »"
 },
 {
+"root": "ه-و-ن",
+"definition": "être facile, insignifiant – هَوْن (hawn) « douceur, calme », هَيِّن (hayyin) « facile, insignifiant »"
+},
+{
+"root": "ه-و-ي",
+"definition": "tomber (dans le vide) ; aimer, désirer – هَوَاء (hawāʾ) « air », هَوًى (hawā) « penchant, amour »"
+},
+{
+"root": "و-ث-ق",
+"definition": "être solide, sûr ; faire confiance – وَثِيق (waṯīq) « solide », وَاثِق (wāṯiq) « confiant »"
+},
+{
 "root": "و-ج-ب",
 "definition": "être obligatoire / nécessaire, être établi ; aussi : tomber, s’abattre (sens premier) – وَاجِب (wāǧib) « devoir, nécessaire »"
 },
@@ -1636,8 +2776,64 @@
 "definition": "visage, face ; aussi : direction, intention – وَجْه (waǧh) « visage »"
 },
 {
+"root": "و-ح-د",
+"definition": "être un, être seul – وَاحِد (wāḥid) « un, unique »"
+},
+{
+"root": "و-د-د",
+"definition": "aimer, avoir de l’affection – وَدَاد (wadād) « amour, affection », وَدُود (wadūd) « affectueux, aimable »"
+},
+{
+"root": "و-د-ع",
+"definition": "laisser en paix ; faire ses adieux – وَدَاع (wadāʿ) « adieu », وَدَّعَ « dire adieu »"
+},
+{
+"root": "و-ر-د",
+"definition": "arriver ; (roses) – وَرْد (ward) « roses », وَرْدَة (warda) « rose »"
+},
+{
+"root": "و-ر-ق",
+"definition": "pousser des feuilles ; (papier) – وَرَق (waraq) « feuilles, papier », وَرَقَة (waraqa) « feuille »"
+},
+{
+"root": "و-ر-ك",
+"definition": "être hanche (racine nominale) – وَرِك (warik) « hanche »"
+},
+{
+"root": "و-ز-ر",
+"definition": "porter (un lourd fardeau), soutenir – وَزِير (wazīr) « ministre, assistant »"
+},
+{
+"root": "و-ز-ع",
+"definition": "distribuer, répartir – وَزْع (wazʿ) « distribution », وَزَّعَ « distribuer »"
+},
+{
+"root": "و-ز-ن",
+"definition": "peser, évaluer – وَزْن (wazn) « poids », مِيزَان (mīzān) « balance, équilibre »"
+},
+{
 "root": "و-س-خ",
 "definition": "être sale, souillé (faute de soin) – وَسِخ (wasiḫ) « sale »"
+},
+{
+"root": "و-س-د",
+"definition": "coussin, oreiller – وَسَادَة (wasāda) « oreiller »"
+},
+{
+"root": "و-س-ط",
+"definition": "être au milieu – وَسَط (wasaṭ) « milieu », وَاسِط (wāsiṭ) « centre »"
+},
+{
+"root": "و-س-ع",
+"definition": "être vaste, spacieux ; contenir – وَاسِع (wāsiʿ) « vaste, large », اِتَّسَعَ « s’élargir », وُسْع (wusʿ) « capacité, pouvoir »"
+},
+{
+"root": "و-س-م",
+"definition": "marquer (au fer), signaler – وَسِيم (wasīm) « beau, bien marqué »"
+},
+{
+"root": "و-ص-ف",
+"definition": "décrire ; être juste / digne – وَصْف (waṣf) « description »"
 },
 {
 "root": "و-ص-ل",
@@ -1656,8 +2852,20 @@
 "definition": "promettre (annoncer du bien, ou aussi menacer de mal) – وَعْد (waʿd) « promesse »"
 },
 {
+"root": "و-ع-ي",
+"definition": "saisir, comprendre ; conserver – وِعَاء (wiʿāʾ) « récipient, vase »"
+},
+{
+"root": "و-ف-ق",
+"definition": "s’accorder, convenir, être conciliant – وَفْق (wafq) « conformité », اِتِّفَاق (ittifāq) « accord »"
+},
+{
 "root": "و-ق-ت",
 "definition": "temps, moment fixé – وَقْت (waqt) « temps »"
+},
+{
+"root": "و-ق-ع",
+"definition": "tomber, arriver, se produire ; frapper – وَقْع (waqʿ) « chute, événement », وَقَّعَ « signer »"
 },
 {
 "root": "و-ق-ف",
@@ -1674,6 +2882,10 @@
 {
 "root": "و-ه-ب",
 "definition": "donner, accorder (sans contrepartie) – هِبَة (hiba) « don »"
+},
+{
+"root": "ي-أ-س",
+"definition": "désespérer – يَأْس (yaʾs) « désespoir »"
 },
 {
 "root": "ي-ب-س",
