@@ -1,0 +1,922 @@
+{
+ "words": {
+  "1951": [
+   "la patrie"
+  ],
+  "1952": [
+   "la publication / l’édition"
+  ],
+  "1953": [
+   "l’économie"
+  ],
+  "1954": [
+   "l’objection"
+  ],
+  "1955": [
+   "l’utilisation / l’usage"
+  ],
+  "1956": [
+   "l’élection / le choix"
+  ],
+  "1957": [
+   "le conseiller"
+  ],
+  "1958": [
+   "le résumé"
+  ],
+  "1959": [
+   "la doctrine / la conviction"
+  ],
+  "1960": [
+   "la confiance"
+  ],
+  "1961": [
+   "l’enthousiasme"
+  ],
+  "1962": [
+   "l’étendue"
+  ],
+  "1963": [
+   "la blessure"
+  ],
+  "1964": [
+   "l’âge / la vie"
+  ],
+  "1965": [
+   "la bonté / la douceur"
+  ],
+  "1966": [
+   "la tentative"
+  ],
+  "1967": [
+   "la certitude"
+  ],
+  "1968": [
+   "le prestige"
+  ],
+  "1969": [
+   "le nœud"
+  ],
+  "1970": [
+   "le détail / l’élaboration"
+  ],
+  "1971": [
+   "le comportement"
+  ],
+  "1972": [
+   "la lecture / la récitation"
+  ],
+  "1973": [
+   "le rang / le grade"
+  ],
+  "1974": [
+   "la chaleur"
+  ],
+  "1975": [
+   "l’optimisme"
+  ]
+ },
+ "sentences": {
+  "1951": [
+   [
+    "La patrie de l’homme lui est chère à l’étranger.",
+    [
+     "la patrie",
+     "de l’homme",
+     "est chère",
+     "à lui",
+     "dans",
+     "l’exil"
+    ]
+   ],
+   [
+    "Le voyageur évoque souvent une belle patrie.",
+    [
+     "une patrie",
+     "belle",
+     "il l’évoque",
+     "le voyageur",
+     "souvent"
+    ]
+   ],
+   [
+    "La patrie des ancêtres est restée dans le cœur.",
+    [
+     "la patrie",
+     "des ancêtres",
+     "est restée",
+     "dans",
+     "le cœur"
+    ]
+   ]
+  ],
+  "1952": [
+   [
+    "La publication du livre a été retardée jusqu’au mois prochain.",
+    [
+     "la publication",
+     "du livre",
+     "a été retardée",
+     "jusqu’au",
+     "mois",
+     "prochain"
+    ]
+   ],
+   [
+    "Une nouvelle édition a été publiée sur le site.",
+    [
+     "une édition",
+     "nouvelle",
+     "a été publiée",
+     "sur",
+     "le site"
+    ]
+   ],
+   [
+    "Le journal paraît chaque jour dans la ville.",
+    [
+     "la parution",
+     "du journal",
+     "est quotidienne",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "1953": [
+   [
+    "L’économie du pays croît rapidement ces dernières années.",
+    [
+     "l’économie",
+     "du pays",
+     "croît",
+     "rapidement",
+     "dans",
+     "les années"
+    ]
+   ],
+   [
+    "Une économie forte élève le niveau des citoyens.",
+    [
+     "une économie",
+     "forte",
+     "élève",
+     "le niveau",
+     "des citoyens"
+    ]
+   ],
+   [
+    "L’économie de marché change à cause des crises.",
+    [
+     "l’économie",
+     "du marché",
+     "change",
+     "à cause",
+     "des crises"
+    ]
+   ]
+  ],
+  "1954": [
+   [
+    "L’objection de l’ouvrier a changé la décision à l’usine.",
+    [
+     "l’objection",
+     "de l’ouvrier",
+     "a changé",
+     "la décision",
+     "dans",
+     "l’usine"
+    ]
+   ],
+   [
+    "L’avocat a présenté une forte objection devant le tribunal.",
+    [
+     "une objection",
+     "forte",
+     "il l’a présentée",
+     "l’avocat",
+     "devant",
+     "le tribunal"
+    ]
+   ],
+   [
+    "L’opposition du voisin a annulé la fête la nuit.",
+    [
+     "l’opposition",
+     "du voisin",
+     "a annulé",
+     "la fête",
+     "dans",
+     "la nuit"
+    ]
+   ]
+  ],
+  "1955": [
+   [
+    "L’utilisation du téléphone est interdite en classe.",
+    [
+     "l’utilisation",
+     "du téléphone",
+     "est interdite",
+     "dans",
+     "la classe"
+    ]
+   ],
+   [
+    "Un bon usage des outils fait gagner du temps.",
+    [
+     "un usage",
+     "utile",
+     "des outils",
+     "fait gagner",
+     "le temps"
+    ]
+   ],
+   [
+    "La consommation d’énergie augmentera à l’avenir.",
+    [
+     "la consommation",
+     "de l’énergie",
+     "augmente",
+     "dans",
+     "l’avenir"
+    ]
+   ]
+  ],
+  "1956": [
+   [
+    "L’élection du président est nouvelle cette année dans le pays.",
+    [
+     "l’élection",
+     "du président",
+     "est nouvelle",
+     "dans",
+     "le pays",
+     "cette",
+     "année"
+    ]
+   ],
+   [
+    "Le centre a organisé une élection équitable dans les villes.",
+    [
+     "une élection",
+     "équitable",
+     "l’a organisée",
+     "le centre",
+     "dans",
+     "les villes"
+    ]
+   ],
+   [
+    "L’élection de l’assemblée s’est déroulée dans l’ordre dans la salle.",
+    [
+     "l’élection",
+     "de l’assemblée",
+     "s’est déroulée",
+     "dans l’ordre",
+     "dans",
+     "la salle"
+    ]
+   ]
+  ],
+  "1957": [
+   [
+    "Le conseiller du gouvernement a donné un conseil important.",
+    [
+     "le conseiller",
+     "du gouvernement",
+     "a donné",
+     "un conseil",
+     "important"
+    ]
+   ],
+   [
+    "Un conseiller expérimenté a aidé à résoudre le problème.",
+    [
+     "un conseiller",
+     "expérimenté",
+     "a aidé",
+     "dans",
+     "la résolution",
+     "du problème"
+    ]
+   ],
+   [
+    "Le conseiller en gestion travaille dans son bureau.",
+    [
+     "le conseiller",
+     "de la gestion",
+     "travaille",
+     "dans",
+     "son bureau"
+    ]
+   ]
+  ],
+  "1958": [
+   [
+    "Le résumé du livre est utile aux lecteurs.",
+    [
+     "le résumé",
+     "du livre",
+     "est utile",
+     "pour les lecteurs"
+    ]
+   ],
+   [
+    "Le chercheur a écrit un résumé clair dans la revue.",
+    [
+     "un résumé",
+     "clair",
+     "il l’a écrit",
+     "le chercheur",
+     "dans",
+     "la revue"
+    ]
+   ],
+   [
+    "Le résumé de l’actualité est diffusé chaque jour à la télévision.",
+    [
+     "le résumé",
+     "de l’actualité",
+     "est diffusé",
+     "dans",
+     "la télévision",
+     "chaque jour"
+    ]
+   ]
+  ],
+  "1959": [
+   [
+    "La conviction de l’homme influence son comportement.",
+    [
+     "la conviction",
+     "de l’homme",
+     "influence",
+     "sur",
+     "son comportement"
+    ]
+   ],
+   [
+    "Une doctrine solide apporte la paix au cœur.",
+    [
+     "une doctrine",
+     "solide",
+     "donne",
+     "le cœur",
+     "la paix"
+    ]
+   ],
+   [
+    "La foi du peuple est profondément enracinée dans la terre.",
+    [
+     "la foi",
+     "du peuple",
+     "est enracinée",
+     "dans",
+     "la terre"
+    ]
+   ]
+  ],
+  "1960": [
+   [
+    "La confiance du père en son fils est grande dans le travail.",
+    [
+     "la confiance",
+     "du père",
+     "en son fils",
+     "est grande",
+     "dans",
+     "le travail"
+    ]
+   ],
+   [
+    "Une confiance mutuelle existe entre les deux associés dans le projet.",
+    [
+     "une confiance",
+     "mutuelle",
+     "entre",
+     "les deux associés",
+     "dans",
+     "le projet"
+    ]
+   ],
+   [
+    "La confiance du public dans le gouvernement augmente.",
+    [
+     "la confiance",
+     "du public",
+     "dans",
+     "le gouvernement",
+     "augmente"
+    ]
+   ]
+  ],
+  "1961": [
+   [
+    "L’enthousiasme du public est grand pendant le match.",
+    [
+     "l’enthousiasme",
+     "du public",
+     "est grand",
+     "dans",
+     "le match"
+    ]
+   ],
+   [
+    "Un vif enthousiasme se lisait sur les visages des enfants.",
+    [
+     "un enthousiasme",
+     "vif",
+     "s’est montré",
+     "dans",
+     "les visages",
+     "des enfants"
+    ]
+   ],
+   [
+    "L’enthousiasme des employés se voit dans le travail quotidien.",
+    [
+     "l’enthousiasme",
+     "des employés",
+     "se montre",
+     "dans",
+     "le travail",
+     "quotidien"
+    ]
+   ]
+  ],
+  "1962": [
+   [
+    "L’étendue du désert est très vaste sur la terre.",
+    [
+     "l’étendue",
+     "du désert",
+     "est vaste",
+     "très",
+     "sur",
+     "la terre"
+    ]
+   ],
+   [
+    "Une longue étendue arrive jusqu’au bout du chemin.",
+    [
+     "une étendue",
+     "longue",
+     "arrive",
+     "jusqu’à",
+     "le bout",
+     "du chemin"
+    ]
+   ],
+   [
+    "L’étendue de la ville s’accroît chaque année vers l’extérieur.",
+    [
+     "l’étendue",
+     "de la ville",
+     "augmente",
+     "chaque",
+     "année",
+     "vers",
+     "l’extérieur"
+    ]
+   ]
+  ],
+  "1963": [
+   [
+    "La blessure du combattant est ancienne, mais elle fait mal.",
+    [
+     "la blessure",
+     "du combattant",
+     "est ancienne",
+     "mais elle",
+     "brûle",
+     "de douleur"
+    ]
+   ],
+   [
+    "Une légère blessure a touché la jambe du garçon pendant le jeu.",
+    [
+     "une blessure",
+     "légère",
+     "a touché",
+     "la jambe",
+     "du garçon",
+     "pendant",
+     "le jeu"
+    ]
+   ],
+   [
+    "La blessure du frère a soudain saigné à l’hôpital.",
+    [
+     "la blessure",
+     "du frère",
+     "a saigné",
+     "soudain",
+     "dans",
+     "l’hôpital"
+    ]
+   ]
+  ],
+  "1964": [
+   [
+    "La durée de vie de l’homme s’allonge grâce à une bonne santé.",
+    [
+     "la durée de vie",
+     "de l’homme",
+     "s’allonge",
+     "par la santé",
+     "bonne"
+    ]
+   ],
+   [
+    "Allah a accordé une vie bénie à la famille.",
+    [
+     "une vie",
+     "bénie",
+     "a accordé",
+     "Allah",
+     "elle",
+     "à",
+     "la famille"
+    ]
+   ],
+   [
+    "L’âge du bâtiment est très ancien dans la ville.",
+    [
+     "l’âge",
+     "du bâtiment",
+     "est ancien",
+     "très",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "1965": [
+   [
+    "La douceur du professeur envers les élèves est connue à l’école.",
+    [
+     "la douceur",
+     "du professeur",
+     "envers",
+     "les élèves",
+     "est connue",
+     "dans",
+     "l’école"
+    ]
+   ],
+   [
+    "L’invité a montré une grande bonté envers la famille.",
+    [
+     "une bonté",
+     "grande",
+     "il l’a montrée",
+     "l’invité",
+     "envers",
+     "la famille"
+    ]
+   ],
+   [
+    "La bonté du Seigneur englobe tout le monde dans ce monde.",
+    [
+     "la bonté",
+     "du Seigneur",
+     "englobe",
+     "tout le monde",
+     "dans",
+     "le monde"
+    ]
+   ]
+  ],
+  "1966": [
+   [
+    "La tentative de l’ouvrier a terminé le projet à temps.",
+    [
+     "la tentative",
+     "de l’ouvrier",
+     "a terminé",
+     "le projet",
+     "dans",
+     "le temps"
+    ]
+   ],
+   [
+    "Un nouvel essai a aidé à améliorer le résultat.",
+    [
+     "un essai",
+     "nouveau",
+     "a aidé",
+     "dans",
+     "l’amélioration",
+     "du résultat"
+    ]
+   ],
+   [
+    "La tentative du jeune homme de nager a réussi.",
+    [
+     "la tentative",
+     "du jeune homme",
+     "dans",
+     "la natation",
+     "a réussi"
+    ]
+   ]
+  ],
+  "1967": [
+   [
+    "La certitude du croyant est forte dans la prière.",
+    [
+     "la certitude",
+     "du croyant",
+     "est forte",
+     "dans",
+     "la prière"
+    ]
+   ],
+   [
+    "Une ferme certitude dans le cœur dissipe le doute.",
+    [
+     "une certitude",
+     "ferme",
+     "dans",
+     "le cœur",
+     "dissipe",
+     "le doute"
+    ]
+   ],
+   [
+    "La certitude du savant sur la vérité le pousse à travailler.",
+    [
+     "la certitude",
+     "du savant",
+     "sur la vérité",
+     "le pousse",
+     "au travail"
+    ]
+   ]
+  ],
+  "1968": [
+   [
+    "Le prestige de la ville a augmenté grâce aux monuments.",
+    [
+     "le prestige",
+     "de la ville",
+     "a augmenté",
+     "grâce à",
+     "les monuments"
+    ]
+   ],
+   [
+    "Le savant jouit d’un grand prestige parmi les gens.",
+    [
+     "un prestige",
+     "grand",
+     "du savant",
+     "parmi",
+     "les gens"
+    ]
+   ],
+   [
+    "L’honneur de la famille repose sur les bonnes actions.",
+    [
+     "l’honneur",
+     "de la famille",
+     "repose",
+     "sur",
+     "les actions",
+     "bonnes"
+    ]
+   ]
+  ],
+  "1969": [
+   [
+    "Le nœud de la corde est serré et ne se défait pas facilement.",
+    [
+     "le nœud",
+     "de la corde",
+     "est serré",
+     "ne … pas",
+     "se défait",
+     "facilement"
+    ]
+   ],
+   [
+    "Le savant a dénoué un nœud mystérieux dans la recherche.",
+    [
+     "un nœud",
+     "mystérieux",
+     "il l’a dénoué",
+     "le savant",
+     "dans",
+     "la recherche"
+    ]
+   ],
+   [
+    "Le nœud entre les deux frères s’est dénoué après la longue conversation.",
+    [
+     "le nœud",
+     "des deux frères",
+     "s’est dénoué",
+     "après",
+     "la conversation",
+     "longue"
+    ]
+   ]
+  ],
+  "1970": [
+   [
+    "Le détail du plan est clair lors de la réunion.",
+    [
+     "le détail",
+     "du plan",
+     "est clair",
+     "dans",
+     "la réunion"
+    ]
+   ],
+   [
+    "Un détail précis a fait réussir le projet.",
+    [
+     "un détail",
+     "précis",
+     "a rendu",
+     "le projet",
+     "réussi"
+    ]
+   ],
+   [
+    "L’élaboration de l’histoire a plu à tous dans l’assemblée.",
+    [
+     "l’élaboration",
+     "de l’histoire",
+     "a plu",
+     "à tous",
+     "dans",
+     "l’assemblée"
+    ]
+   ]
+  ],
+  "1971": [
+   [
+    "Le comportement de l’homme reflète son caractère.",
+    [
+     "le comportement",
+     "de l’homme",
+     "reflète",
+     "son caractère"
+    ]
+   ],
+   [
+    "Tout le monde aime un bon comportement.",
+    [
+     "un comportement",
+     "bon",
+     "l’aiment",
+     "tous"
+    ]
+   ],
+   [
+    "La conduite des employés s’est améliorée dans l’entreprise.",
+    [
+     "la conduite",
+     "des employés",
+     "s’est améliorée",
+     "dans",
+     "l’entreprise"
+    ]
+   ]
+  ],
+  "1972": [
+   [
+    "La lecture du livre est utile à l’esprit.",
+    [
+     "la lecture",
+     "du livre",
+     "est utile",
+     "pour l’esprit"
+    ]
+   ],
+   [
+    "Une lecture attentive aide le lecteur à comprendre.",
+    [
+     "une lecture",
+     "attentive",
+     "aide",
+     "le lecteur",
+     "dans",
+     "la compréhension"
+    ]
+   ],
+   [
+    "La lecture des nouvelles commence le matin.",
+    [
+     "la lecture",
+     "des nouvelles",
+     "commence",
+     "le",
+     "matin"
+    ]
+   ]
+  ],
+  "1973": [
+   [
+    "Le rang de l’ouvrier s’est élevé après l’effort.",
+    [
+     "le rang",
+     "de l’ouvrier",
+     "s’est élevé",
+     "après",
+     "l’effort"
+    ]
+   ],
+   [
+    "L’employé aspire à un rang élevé.",
+    [
+     "un rang",
+     "élevé",
+     "il le recherche",
+     "l’employé"
+    ]
+   ],
+   [
+    "Le rang du souverain est ancien dans l’État.",
+    [
+     "le rang",
+     "du souverain",
+     "est ancien",
+     "dans",
+     "l’État"
+    ]
+   ]
+  ],
+  "1974": [
+   [
+    "La chaleur du temps augmente chaque été d’année en année.",
+    [
+     "la chaleur",
+     "du temps",
+     "augmente",
+     "en",
+     "l’été",
+     "chaque",
+     "année"
+    ]
+   ],
+   [
+    "Une forte chaleur a touché la ferme.",
+    [
+     "une chaleur",
+     "forte",
+     "a touché",
+     "dans",
+     "la ferme"
+    ]
+   ],
+   [
+    "La température de l’eau dans le récipient est élevée.",
+    [
+     "la température",
+     "de l’eau",
+     "dans",
+     "le récipient",
+     "est élevée"
+    ]
+   ]
+  ],
+  "1975": [
+   [
+    "L’optimisme de l’homme a rendu la vie plus facile.",
+    [
+     "l’optimisme",
+     "de l’homme",
+     "a rendu",
+     "la vie",
+     "plus facile"
+    ]
+   ],
+   [
+    "Un bel optimisme éclaire le chemin dans l’obscurité.",
+    [
+     "un optimisme",
+     "beau",
+     "éclaire",
+     "le chemin",
+     "dans",
+     "l’obscurité"
+    ]
+   ],
+   [
+    "L’optimisme de l’ouvrier se reflète dans son rendement au travail.",
+    [
+     "l’optimisme",
+     "de l’ouvrier",
+     "se reflète",
+     "sur",
+     "son rendement",
+     "dans",
+     "le travail"
+    ]
+   ]
+  ]
+ }
+}
