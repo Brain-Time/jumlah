@@ -1,0 +1,1538 @@
+{
+ "words": {
+  "151": [
+   "with"
+  ],
+  "152": [
+   "after"
+  ],
+  "153": [
+   "before"
+  ],
+  "154": [
+   "at / with"
+  ],
+  "155": [
+   "between"
+  ],
+  "156": [
+   "until"
+  ],
+  "157": [
+   "when / if"
+  ],
+  "158": [
+   "rise / appear",
+   "rising"
+  ],
+  "159": [
+   "set (sun)",
+   "sunset"
+  ],
+  "160": [
+   "arrive",
+   "arrival"
+  ],
+  "161": [
+   "put / place",
+   "placing / position"
+  ],
+  "162": [
+   "raise / lift",
+   "raising"
+  ],
+  "163": [
+   "lower",
+   "lowering"
+  ],
+  "164": [
+   "clean",
+   "cleaning"
+  ],
+  "165": [
+   "think",
+   "thinking"
+  ],
+  "166": [
+   "point / indicate",
+   "sign / hint"
+  ],
+  "167": [
+   "visit",
+   "visit"
+  ],
+  "168": [
+   "defend",
+   "defence"
+  ],
+  "169": [
+   "gather",
+   "gathering"
+  ],
+  "170": [
+   "boy / child"
+  ],
+  "171": [
+   "child"
+  ],
+  "172": [
+   "friend"
+  ],
+  "173": [
+   "student"
+  ],
+  "174": [
+   "mother"
+  ],
+  "175": [
+   "father"
+  ],
+  "176": [
+   "brother"
+  ],
+  "177": [
+   "tree"
+  ],
+  "178": [
+   "garden"
+  ],
+  "179": [
+   "school"
+  ],
+  "180": [
+   "market"
+  ],
+  "181": [
+   "river"
+  ],
+  "182": [
+   "big"
+  ],
+  "183": [
+   "small"
+  ],
+  "184": [
+   "beautiful"
+  ],
+  "185": [
+   "long / tall"
+  ],
+  "186": [
+   "new"
+  ],
+  "187": [
+   "old"
+  ],
+  "188": [
+   "much / many"
+  ],
+  "189": [
+   "good"
+  ],
+  "190": [
+   "hot"
+  ],
+  "191": [
+   "cold"
+  ],
+  "192": [
+   "(question particle)"
+  ],
+  "193": [
+   "how"
+  ],
+  "194": [
+   "where"
+  ],
+  "195": [
+   "when"
+  ],
+  "196": [
+   "why"
+  ],
+  "197": [
+   "who"
+  ],
+  "198": [
+   "what"
+  ],
+  "199": [
+   "every / all / whole"
+  ],
+  "200": [
+   "not / no"
+  ]
+ },
+ "sentences": {
+  "151": [
+   [
+    "The boy played with his friends.",
+    [
+     "played",
+     "the boy",
+     "with",
+     "his friends"
+    ]
+   ],
+   [
+    "The woman sat with her mother.",
+    [
+     "sat",
+     "the woman",
+     "with",
+     "her mother"
+    ]
+   ],
+   [
+    "We travelled with the family.",
+    [
+     "we travelled",
+     "with",
+     "the family"
+    ]
+   ]
+  ],
+  "152": [
+   [
+    "The man returned after the trip.",
+    [
+     "returned",
+     "the man",
+     "after",
+     "the trip"
+    ]
+   ],
+   [
+    "We slept after dinner.",
+    [
+     "we slept",
+     "after",
+     "the dinner"
+    ]
+   ],
+   [
+    "We understood the lesson after the explanation.",
+    [
+     "we understood",
+     "the lesson",
+     "after",
+     "the explanation"
+    ]
+   ]
+  ],
+  "153": [
+   [
+    "The man woke up before dawn.",
+    [
+     "woke up",
+     "the man",
+     "before",
+     "dawn"
+    ]
+   ],
+   [
+    "We arrived before the appointment.",
+    [
+     "we arrived",
+     "before",
+     "the appointment"
+    ]
+   ],
+   [
+    "The man worked before sunrise.",
+    [
+     "worked",
+     "the man",
+     "before",
+     "the rising",
+     "of the sun"
+    ]
+   ]
+  ],
+  "154": [
+   [
+    "We sat by the river.",
+    [
+     "we sat",
+     "by",
+     "the river"
+    ]
+   ],
+   [
+    "The man has no money.",
+    [
+     "there is not",
+     "with",
+     "the man",
+     "money"
+    ]
+   ],
+   [
+    "We gathered at the mosque.",
+    [
+     "we gathered",
+     "at",
+     "the mosque"
+    ]
+   ]
+  ],
+  "155": [
+   [
+    "The man sat between his two sons.",
+    [
+     "sat",
+     "the man",
+     "between",
+     "his two sons"
+    ]
+   ],
+   [
+    "A dispute arose between the two neighbours.",
+    [
+     "arose",
+     "a dispute",
+     "between",
+     "the two neighbours"
+    ]
+   ],
+   [
+    "We separated the two brothers.",
+    [
+     "we separated",
+     "between",
+     "the two brothers"
+    ]
+   ]
+  ],
+  "156": [
+   [
+    "We waited until morning.",
+    [
+     "we waited",
+     "until",
+     "the morning"
+    ]
+   ],
+   [
+    "We walked as far as the city.",
+    [
+     "we walked",
+     "as far as",
+     "the city"
+    ]
+   ],
+   [
+    "The man was patient until the end.",
+    [
+     "was patient",
+     "the man",
+     "until",
+     "the end"
+    ]
+   ]
+  ],
+  "157": [
+   [
+    "When night came, we slept.",
+    [
+     "when",
+     "came",
+     "the night",
+     "we slept"
+    ]
+   ],
+   [
+    "When you travel, take water.",
+    [
+     "when",
+     "you travel",
+     "then take",
+     "water"
+    ]
+   ],
+   [
+    "When the sun rose, we woke up.",
+    [
+     "when",
+     "rose",
+     "the sun",
+     "we woke up"
+    ]
+   ]
+  ],
+  "158": [
+   [
+    "The sun rose behind the mountain.",
+    [
+     "rose",
+     "the sun",
+     "behind",
+     "the mountain"
+    ]
+   ],
+   [
+    "The moon rose over the sea.",
+    [
+     "rose",
+     "the moon",
+     "over",
+     "the sea"
+    ]
+   ],
+   [
+    "The stars came out in the evening.",
+    [
+     "came out",
+     "the stars",
+     "in the evening"
+    ]
+   ]
+  ],
+  "159": [
+   [
+    "The sun set behind the sea.",
+    [
+     "set",
+     "the sun",
+     "behind",
+     "the sea"
+    ]
+   ],
+   [
+    "When the sun set, we returned.",
+    [
+     "when",
+     "set",
+     "the sun",
+     "we returned"
+    ]
+   ],
+   [
+    "The star disappeared before dawn.",
+    [
+     "disappeared",
+     "the star",
+     "before",
+     "dawn"
+    ]
+   ]
+  ],
+  "160": [
+   [
+    "The man arrived in the city.",
+    [
+     "arrived",
+     "the man",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The letter arrived today.",
+    [
+     "arrived",
+     "the letter",
+     "today"
+    ]
+   ],
+   [
+    "We arrived before sunset.",
+    [
+     "we arrived",
+     "before",
+     "the setting",
+     "of the sun"
+    ]
+   ]
+  ],
+  "161": [
+   [
+    "The man put the key on the table.",
+    [
+     "put",
+     "the man",
+     "the key",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "The mother put the child in the bed.",
+    [
+     "put",
+     "the mother",
+     "the child",
+     "in",
+     "the bed"
+    ]
+   ],
+   [
+    "We made a new plan.",
+    [
+     "we made",
+     "a plan",
+     "new"
+    ]
+   ]
+  ],
+  "162": [
+   [
+    "The man lifted the stone.",
+    [
+     "lifted",
+     "the man",
+     "the stone"
+    ]
+   ],
+   [
+    "The student raised her hand.",
+    [
+     "raised",
+     "the student",
+     "her hand"
+    ]
+   ],
+   [
+    "We raised our voices.",
+    [
+     "we raised",
+     "our voice"
+    ]
+   ]
+  ],
+  "163": [
+   [
+    "The man lowered his voice.",
+    [
+     "lowered",
+     "the man",
+     "his voice"
+    ]
+   ],
+   [
+    "The company lowered the prices.",
+    [
+     "lowered",
+     "the company",
+     "the prices"
+    ]
+   ],
+   [
+    "We bowed our heads out of respect.",
+    [
+     "we lowered",
+     "our heads",
+     "out of respect"
+    ]
+   ]
+  ],
+  "164": [
+   [
+    "The man cleaned the house.",
+    [
+     "cleaned",
+     "the man",
+     "the house"
+    ]
+   ],
+   [
+    "The woman cleaned the kitchen.",
+    [
+     "cleaned",
+     "the woman",
+     "the kitchen"
+    ]
+   ],
+   [
+    "We cleaned the garden together.",
+    [
+     "we cleaned",
+     "the garden",
+     "together"
+    ]
+   ]
+  ],
+  "165": [
+   [
+    "The man thought about the problem.",
+    [
+     "thought",
+     "the man",
+     "about",
+     "the problem"
+    ]
+   ],
+   [
+    "The student thought for a long time.",
+    [
+     "thought",
+     "the student",
+     "for a long time"
+    ]
+   ],
+   [
+    "We thought about a new solution.",
+    [
+     "we thought",
+     "about",
+     "a solution",
+     "new"
+    ]
+   ]
+  ],
+  "166": [
+   [
+    "The man pointed at the door.",
+    [
+     "pointed",
+     "the man",
+     "at",
+     "the door"
+    ]
+   ],
+   [
+    "The teacher pointed at the map.",
+    [
+     "pointed",
+     "the teacher",
+     "at",
+     "the map"
+    ]
+   ],
+   [
+    "We pointed to the right path.",
+    [
+     "we pointed",
+     "to",
+     "the road",
+     "the right"
+    ]
+   ]
+  ],
+  "167": [
+   [
+    "The man visited his friend.",
+    [
+     "visited",
+     "the man",
+     "his friend"
+    ]
+   ],
+   [
+    "The family visited the museum.",
+    [
+     "visited",
+     "the family",
+     "the museum"
+    ]
+   ],
+   [
+    "We visited our grandmother in the village.",
+    [
+     "we visited",
+     "our grandmother",
+     "in",
+     "the village"
+    ]
+   ]
+  ],
+  "168": [
+   [
+    "The man defended his family.",
+    [
+     "defended",
+     "the man",
+     "for",
+     "his family"
+    ]
+   ],
+   [
+    "The lawyer defended the man.",
+    [
+     "defended",
+     "the lawyer",
+     "for",
+     "the man"
+    ]
+   ],
+   [
+    "We defended our opinions.",
+    [
+     "we defended",
+     "for",
+     "our opinions"
+    ]
+   ]
+  ],
+  "169": [
+   [
+    "The men gathered in the square.",
+    [
+     "gathered",
+     "the men",
+     "in",
+     "the square"
+    ]
+   ],
+   [
+    "The family gathered for dinner.",
+    [
+     "gathered",
+     "the family",
+     "for dinner"
+    ]
+   ],
+   [
+    "We gathered to discuss the problem.",
+    [
+     "we gathered",
+     "to discuss",
+     "the problem"
+    ]
+   ]
+  ],
+  "170": [
+   [
+    "This man has an only son.",
+    [
+     "for this",
+     "man",
+     "a son",
+     "only"
+    ]
+   ],
+   [
+    "This boy is clever.",
+    [
+     "this",
+     "the boy",
+     "clever"
+    ]
+   ],
+   [
+    "The mother carried her child.",
+    [
+     "carried",
+     "the mother",
+     "her child"
+    ]
+   ]
+  ],
+  "171": [
+   [
+    "The child cried in the night.",
+    [
+     "cried",
+     "the child",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "This child is beautiful.",
+    [
+     "this",
+     "the child",
+     "beautiful"
+    ]
+   ],
+   [
+    "The child played in the street.",
+    [
+     "played",
+     "the child",
+     "in",
+     "the street"
+    ]
+   ]
+  ],
+  "172": [
+   [
+    "The man visited his old friend.",
+    [
+     "visited",
+     "the man",
+     "his friend",
+     "old"
+    ]
+   ],
+   [
+    "This man is my friend.",
+    [
+     "this",
+     "the man",
+     "my friend"
+    ]
+   ],
+   [
+    "We wrote a letter to our friend.",
+    [
+     "we wrote",
+     "a letter",
+     "to our friend"
+    ]
+   ]
+  ],
+  "173": [
+   [
+    "The student studied in the library.",
+    [
+     "studied",
+     "the student",
+     "in",
+     "the library"
+    ]
+   ],
+   [
+    "This student is diligent.",
+    [
+     "this",
+     "the student",
+     "diligent"
+    ]
+   ],
+   [
+    "The student answered the question.",
+    [
+     "answered",
+     "the student",
+     "about",
+     "the question"
+    ]
+   ]
+  ],
+  "174": [
+   [
+    "The mother cooked the meal.",
+    [
+     "cooked",
+     "the mother",
+     "the food"
+    ]
+   ],
+   [
+    "This mother is patient.",
+    [
+     "this",
+     "the mother",
+     "patient"
+    ]
+   ],
+   [
+    "The boy thanked his mother.",
+    [
+     "thanked",
+     "the boy",
+     "his mother"
+    ]
+   ]
+  ],
+  "175": [
+   [
+    "The father worked at the market.",
+    [
+     "worked",
+     "the father",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "This father is generous.",
+    [
+     "this",
+     "the father",
+     "generous"
+    ]
+   ],
+   [
+    "The child loved his father.",
+    [
+     "loved",
+     "the child",
+     "his father"
+    ]
+   ]
+  ],
+  "176": [
+   [
+    "The man helped his brother.",
+    [
+     "helped",
+     "the man",
+     "his brother"
+    ]
+   ],
+   [
+    "This is my older brother.",
+    [
+     "this is",
+     "my brother",
+     "the older"
+    ]
+   ],
+   [
+    "The two boys played with their brothers.",
+    [
+     "played",
+     "the two boys",
+     "with",
+     "their brothers"
+    ]
+   ]
+  ],
+  "177": [
+   [
+    "The tree grew quickly.",
+    [
+     "grew",
+     "the tree",
+     "quickly"
+    ]
+   ],
+   [
+    "This tree is tall.",
+    [
+     "this",
+     "the tree",
+     "tall"
+    ]
+   ],
+   [
+    "The man cut down the tree.",
+    [
+     "cut down",
+     "the man",
+     "the tree"
+    ]
+   ]
+  ],
+  "178": [
+   [
+    "The children played in the garden.",
+    [
+     "played",
+     "the children",
+     "in",
+     "the garden"
+    ]
+   ],
+   [
+    "This garden is beautiful.",
+    [
+     "this",
+     "the garden",
+     "beautiful"
+    ]
+   ],
+   [
+    "We planted the roses in the garden.",
+    [
+     "we planted",
+     "the roses",
+     "in",
+     "the garden"
+    ]
+   ]
+  ],
+  "179": [
+   [
+    "The government built a new school.",
+    [
+     "built",
+     "the government",
+     "a school",
+     "new"
+    ]
+   ],
+   [
+    "This school is big.",
+    [
+     "this",
+     "the school",
+     "big"
+    ]
+   ],
+   [
+    "The man taught at this school.",
+    [
+     "taught",
+     "the man",
+     "in",
+     "this",
+     "school"
+    ]
+   ]
+  ],
+  "180": [
+   [
+    "The woman sold the vegetables at the market.",
+    [
+     "sold",
+     "the woman",
+     "the vegetables",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "This market is crowded.",
+    [
+     "this",
+     "the market",
+     "crowded"
+    ]
+   ],
+   [
+    "We bought the fruit from the market.",
+    [
+     "we bought",
+     "the fruit",
+     "from",
+     "the market"
+    ]
+   ]
+  ],
+  "181": [
+   [
+    "The sheep drank from the river.",
+    [
+     "drank",
+     "the sheep",
+     "from",
+     "the river"
+    ]
+   ],
+   [
+    "This river is long.",
+    [
+     "this",
+     "the river",
+     "long"
+    ]
+   ],
+   [
+    "The boys swam in the river.",
+    [
+     "swam",
+     "the boys",
+     "in",
+     "the river"
+    ]
+   ]
+  ],
+  "182": [
+   [
+    "This is a big house.",
+    [
+     "this is",
+     "a house",
+     "big"
+    ]
+   ],
+   [
+    "The elephant is a big animal.",
+    [
+     "the elephant",
+     "an animal",
+     "big"
+    ]
+   ],
+   [
+    "The boy became a grown man.",
+    [
+     "became",
+     "the boy",
+     "a man",
+     "grown"
+    ]
+   ]
+  ],
+  "183": [
+   [
+    "This is a small house.",
+    [
+     "this is",
+     "a house",
+     "small"
+    ]
+   ],
+   [
+    "The child is very small.",
+    [
+     "the child",
+     "small",
+     "very"
+    ]
+   ],
+   [
+    "We bought a small book.",
+    [
+     "we bought",
+     "a book",
+     "small"
+    ]
+   ]
+  ],
+  "184": [
+   [
+    "This is a beautiful sight.",
+    [
+     "this is",
+     "a sight",
+     "beautiful"
+    ]
+   ],
+   [
+    "Her voice is beautiful.",
+    [
+     "her voice",
+     "beautiful"
+    ]
+   ],
+   [
+    "We saw a beautiful view from the mountain.",
+    [
+     "we saw",
+     "a view",
+     "beautiful",
+     "from",
+     "the mountain"
+    ]
+   ]
+  ],
+  "185": [
+   [
+    "This is a tall man.",
+    [
+     "this is",
+     "a man",
+     "tall"
+    ]
+   ],
+   [
+    "The wait was long.",
+    [
+     "was",
+     "the waiting",
+     "long"
+    ]
+   ],
+   [
+    "We read a long book.",
+    [
+     "we read",
+     "a book",
+     "long"
+    ]
+   ]
+  ],
+  "186": [
+   [
+    "The man bought a new house.",
+    [
+     "bought",
+     "the man",
+     "a house",
+     "new"
+    ]
+   ],
+   [
+    "This book is new.",
+    [
+     "this",
+     "the book",
+     "new"
+    ]
+   ],
+   [
+    "We began a new life.",
+    [
+     "we began",
+     "a life",
+     "new"
+    ]
+   ]
+  ],
+  "187": [
+   [
+    "This is an old house.",
+    [
+     "this is",
+     "a house",
+     "old"
+    ]
+   ],
+   [
+    "We read an old book.",
+    [
+     "we read",
+     "a book",
+     "old"
+    ]
+   ],
+   [
+    "This road is very old.",
+    [
+     "this",
+     "the road",
+     "old",
+     "very"
+    ]
+   ]
+  ],
+  "188": [
+   [
+    "He has a lot of money.",
+    [
+     "he has",
+     "money",
+     "a lot"
+    ]
+   ],
+   [
+    "We drank a lot of water.",
+    [
+     "we drank",
+     "water",
+     "a lot"
+    ]
+   ],
+   [
+    "There are many people in this city.",
+    [
+     "in",
+     "this",
+     "city",
+     "people",
+     "many"
+    ]
+   ]
+  ],
+  "189": [
+   [
+    "This is good food.",
+    [
+     "this is",
+     "food",
+     "good"
+    ]
+   ],
+   [
+    "Your work is good.",
+    [
+     "your work",
+     "good"
+    ]
+   ],
+   [
+    "This student is good at his lessons.",
+    [
+     "this",
+     "the student",
+     "good",
+     "in",
+     "his lessons"
+    ]
+   ]
+  ],
+  "190": [
+   [
+    "The weather is hot today.",
+    [
+     "the weather",
+     "hot",
+     "today"
+    ]
+   ],
+   [
+    "The man drank hot tea.",
+    [
+     "drank",
+     "the man",
+     "tea",
+     "hot"
+    ]
+   ],
+   [
+    "This water is very hot.",
+    [
+     "this",
+     "the water",
+     "hot",
+     "very"
+    ]
+   ]
+  ],
+  "191": [
+   [
+    "The weather is cold in winter.",
+    [
+     "the weather",
+     "cold",
+     "in",
+     "winter"
+    ]
+   ],
+   [
+    "We drank cold water.",
+    [
+     "we drank",
+     "water",
+     "cold"
+    ]
+   ],
+   [
+    "This house is cold at night.",
+    [
+     "this",
+     "the house",
+     "cold",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "192": [
+   [
+    "Are you well?",
+    [
+     "(question particle)",
+     "you",
+     "well"
+    ]
+   ],
+   [
+    "Have you seen the man?",
+    [
+     "(question particle)",
+     "have you seen",
+     "the man"
+    ]
+   ],
+   [
+    "Do you have time?",
+    [
+     "(question particle)",
+     "do you have",
+     "time"
+    ]
+   ]
+  ],
+  "193": [
+   [
+    "How are you?",
+    [
+     "how",
+     "your state"
+    ]
+   ],
+   [
+    "How did you get here?",
+    [
+     "how",
+     "did you arrive",
+     "to",
+     "here"
+    ]
+   ],
+   [
+    "I don’t know how he did that.",
+    [
+     "not",
+     "I know",
+     "how",
+     "he did",
+     "that"
+    ]
+   ]
+  ],
+  "194": [
+   [
+    "Where is your house?",
+    [
+     "where",
+     "your house"
+    ]
+   ],
+   [
+    "Where did the woman go?",
+    [
+     "where",
+     "went",
+     "the woman"
+    ]
+   ],
+   [
+    "I don’t know where the school is.",
+    [
+     "not",
+     "I know",
+     "where",
+     "the school"
+    ]
+   ]
+  ],
+  "195": [
+   [
+    "When are you coming back?",
+    [
+     "when",
+     "are you returning"
+    ]
+   ],
+   [
+    "When did the lesson begin?",
+    [
+     "when",
+     "began",
+     "the lesson"
+    ]
+   ],
+   [
+    "I don’t know when he will arrive.",
+    [
+     "not",
+     "I know",
+     "when",
+     "he arrives"
+    ]
+   ]
+  ],
+  "196": [
+   [
+    "Why did you cry?",
+    [
+     "why",
+     "did you cry"
+    ]
+   ],
+   [
+    "Why did you leave the house?",
+    [
+     "why",
+     "did you leave",
+     "the house"
+    ]
+   ],
+   [
+    "Why is this road so long?",
+    [
+     "why",
+     "this",
+     "road",
+     "long"
+    ]
+   ]
+  ],
+  "197": [
+   [
+    "Who is this man?",
+    [
+     "who",
+     "this",
+     "man"
+    ]
+   ],
+   [
+    "Who wrote this book?",
+    [
+     "who",
+     "wrote",
+     "this",
+     "book"
+    ]
+   ],
+   [
+    "I don’t know who did that.",
+    [
+     "not",
+     "I know",
+     "who",
+     "did",
+     "that"
+    ]
+   ]
+  ],
+  "198": [
+   [
+    "What did you do today?",
+    [
+     "what",
+     "did you do",
+     "today"
+    ]
+   ],
+   [
+    "What do you want?",
+    [
+     "what",
+     "do you want"
+    ]
+   ],
+   [
+    "I don’t know what happened.",
+    [
+     "not",
+     "I know",
+     "what",
+     "happened"
+    ]
+   ]
+  ],
+  "199": [
+   [
+    "Every man has an opinion.",
+    [
+     "every",
+     "man",
+     "he has",
+     "an opinion"
+    ]
+   ],
+   [
+    "We read every book in the library.",
+    [
+     "we read",
+     "every",
+     "book",
+     "in",
+     "the library"
+    ]
+   ],
+   [
+    "All the people came.",
+    [
+     "came",
+     "all",
+     "the people"
+    ]
+   ]
+  ],
+  "200": [
+   [
+    "I don’t know the answer.",
+    [
+     "not",
+     "I know",
+     "the answer"
+    ]
+   ],
+   [
+    "No, I did not go.",
+    [
+     "no",
+     "I did not go"
+    ]
+   ],
+   [
+    "That is not enough.",
+    [
+     "this",
+     "not",
+     "is enough"
+    ]
+   ]
+  ]
+ }
+}
