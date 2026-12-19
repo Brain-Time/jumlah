@@ -1,0 +1,870 @@
+{
+ "words": {
+  "1476": [
+   "la copie / l’exemplaire"
+  ],
+  "1477": [
+   "le testament"
+  ],
+  "1478": [
+   "la conscience / la prise de conscience"
+  ],
+  "1479": [
+   "le représentant / l’avocat"
+  ],
+  "1480": [
+   "le document"
+  ],
+  "1481": [
+   "l’orphelin"
+  ],
+  "1482": [
+   "innocent"
+  ],
+  "1483": [
+   "lent"
+  ],
+  "1484": [
+   "tranchant / vif"
+  ],
+  "1485": [
+   "chaud / tiède"
+  ],
+  "1486": [
+   "foncé / sombre (couleur)"
+  ],
+  "1487": [
+   "épais"
+  ],
+  "1488": [
+   "nuisible"
+  ],
+  "1489": [
+   "frais"
+  ],
+  "1490": [
+   "pressé / impatient"
+  ],
+  "1491": [
+   "difficile / ardu"
+  ],
+  "1492": [
+   "têtu / obstiné"
+  ],
+  "1493": [
+   "en colère"
+  ],
+  "1494": [
+   "clair (couleur)"
+  ],
+  "1495": [
+   "gâté / corrompu"
+  ],
+  "1496": [
+   "sale"
+  ],
+  "1497": [
+   "nécessaire / obligatoire"
+  ],
+  "1498": [
+   "salé"
+  ],
+  "1499": [
+   "pessimiste"
+  ],
+  "1500": [
+   "optimiste"
+  ]
+ },
+ "sentences": {
+  "1476": [
+   [
+    "Un exemplaire du livre est à la bibliothèque.",
+    [
+     "un exemplaire",
+     "de",
+     "le livre",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "La copie du contrat est chez l’avocat.",
+    [
+     "la copie",
+     "du contrat",
+     "chez",
+     "l’avocat"
+    ]
+   ],
+   [
+    "Une nouvelle édition du journal paraît chaque matin.",
+    [
+     "une édition",
+     "nouvelle",
+     "de",
+     "le journal",
+     "chaque",
+     "matin"
+    ]
+   ]
+  ],
+  "1477": [
+   [
+    "Le testament du grand-père a été lu après sa mort.",
+    [
+     "le testament",
+     "du grand-père",
+     "a été lu",
+     "après",
+     "sa mort"
+    ]
+   ],
+   [
+    "Une recommandation du père pour prendre soin des enfants.",
+    [
+     "une recommandation",
+     "de",
+     "le père",
+     "pour le soin",
+     "des enfants"
+    ]
+   ],
+   [
+    "Le testament du malade est écrit chez l’avocat.",
+    [
+     "le testament",
+     "du malade",
+     "écrit",
+     "chez",
+     "l’avocat"
+    ]
+   ]
+  ],
+  "1478": [
+   [
+    "La conscience du danger chez les gens a augmenté cette année.",
+    [
+     "la conscience",
+     "des gens",
+     "du danger",
+     "a augmenté",
+     "dans",
+     "l’année"
+    ]
+   ],
+   [
+    "La conscience de l’enfant se forme par l’expérience.",
+    [
+     "la conscience",
+     "de l’enfant",
+     "se forme",
+     "par",
+     "l’expérience"
+    ]
+   ],
+   [
+    "Une pleine conscience de l’importance de la science dans la société.",
+    [
+     "une conscience",
+     "pleine",
+     "de l’importance",
+     "de la science",
+     "dans",
+     "la société"
+    ]
+   ]
+  ],
+  "1479": [
+   [
+    "Le représentant de l’entreprise est à la réunion officielle.",
+    [
+     "le représentant",
+     "de l’entreprise",
+     "dans",
+     "la réunion",
+     "officielle"
+    ]
+   ],
+   [
+    "L’avocat de l’accusé l’a défendu au tribunal.",
+    [
+     "l’avocat",
+     "de l’accusé",
+     "a défendu",
+     "lui",
+     "dans",
+     "le tribunal"
+    ]
+   ],
+   [
+    "Un représentant spécial s’occupe de l’administration à l’étranger.",
+    [
+     "un représentant",
+     "spécial",
+     "pour l’administration",
+     "de l’étranger"
+    ]
+   ]
+  ],
+  "1480": [
+   [
+    "Le contrat d’assurance est dans le tiroir.",
+    [
+     "le document",
+     "de l’assurance",
+     "dans",
+     "le tiroir"
+    ]
+   ],
+   [
+    "Un document officiel prouve la propriété.",
+    [
+     "un document",
+     "officiel",
+     "prouve",
+     "la propriété"
+    ]
+   ],
+   [
+    "L’acte de mariage est chez la famille.",
+    [
+     "l’acte",
+     "du mariage",
+     "chez",
+     "la famille"
+    ]
+   ]
+  ],
+  "1481": [
+   [
+    "Un petit orphelin vit chez sa grand-mère.",
+    [
+     "un orphelin",
+     "petit",
+     "vit",
+     "chez",
+     "sa grand-mère"
+    ]
+   ],
+   [
+    "L’orphelin de guerre est au foyer pour enfants.",
+    [
+     "l’orphelin",
+     "de la guerre",
+     "dans",
+     "le foyer",
+     "des enfants"
+    ]
+   ],
+   [
+    "Un nouvel orphelin a rejoint l’école.",
+    [
+     "un orphelin",
+     "nouveau",
+     "a rejoint",
+     "à",
+     "l’école"
+    ]
+   ]
+  ],
+  "1482": [
+   [
+    "L’accusé est enfin innocent de l’accusation.",
+    [
+     "innocent",
+     "l’accusé",
+     "de",
+     "l’accusation",
+     "enfin"
+    ]
+   ],
+   [
+    "Le garçon est innocent du bris de la fenêtre.",
+    [
+     "innocent",
+     "le garçon",
+     "de",
+     "le bris",
+     "de la fenêtre"
+    ]
+   ],
+   [
+    "L’homme est libre de toute faute.",
+    [
+     "innocent",
+     "l’homme",
+     "de",
+     "toute",
+     "faute"
+    ]
+   ]
+  ],
+  "1483": [
+   [
+    "L’escargot est lent à marcher.",
+    [
+     "lent",
+     "l’escargot",
+     "dans",
+     "la marche"
+    ]
+   ],
+   [
+    "Le train est lent tôt le matin.",
+    [
+     "lent",
+     "le train",
+     "dans",
+     "le matin",
+     "tôt"
+    ]
+   ],
+   [
+    "Lente est la compréhension de la leçon difficile par l’étudiant.",
+    [
+     "lente",
+     "la compréhension",
+     "de l’étudiant",
+     "de la leçon",
+     "difficile"
+    ]
+   ]
+  ],
+  "1484": [
+   [
+    "Le couteau est tranchant dans la cuisine.",
+    [
+     "tranchant",
+     "le couteau",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "Les dents du petit chat sont pointues.",
+    [
+     "pointues",
+     "les dents",
+     "chez",
+     "le chat",
+     "petit"
+    ]
+   ],
+   [
+    "La discussion est vive à la réunion d’aujourd’hui.",
+    [
+     "vive",
+     "la discussion",
+     "dans",
+     "la réunion",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "1485": [
+   [
+    "L’eau est tiède dans la salle de bain le matin.",
+    [
+     "tiède",
+     "l’eau",
+     "dans",
+     "la salle de bain",
+     "le matin"
+    ]
+   ],
+   [
+    "Les vêtements sont chauds en hiver.",
+    [
+     "chauds",
+     "les vêtements",
+     "dans",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Le cœur est chaleureux envers les pauvres.",
+    [
+     "chaleureux",
+     "le cœur",
+     "envers",
+     "les pauvres"
+    ]
+   ]
+  ],
+  "1486": [
+   [
+    "La couleur du tapis est foncée dans la pièce.",
+    [
+     "foncée",
+     "la couleur",
+     "du tapis",
+     "dans",
+     "la pièce"
+    ]
+   ],
+   [
+    "Le nuage est sombre dans le ciel aujourd’hui.",
+    [
+     "sombre",
+     "le nuage",
+     "dans",
+     "le ciel",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Le vêtement de l’homme est foncé au travail.",
+    [
+     "foncé",
+     "le vêtement",
+     "de l’homme",
+     "dans",
+     "le travail"
+    ]
+   ]
+  ],
+  "1487": [
+   [
+    "Le mur est épais dans la vieille maison.",
+    [
+     "épais",
+     "le mur",
+     "dans",
+     "la maison",
+     "vieille"
+    ]
+   ],
+   [
+    "Le livre est épais à la bibliothèque.",
+    [
+     "épais",
+     "le livre",
+     "dans",
+     "la bibliothèque"
+    ]
+   ],
+   [
+    "La corde est épaisse sur le bateau.",
+    [
+     "épaisse",
+     "la corde",
+     "dans",
+     "le bateau"
+    ]
+   ]
+  ],
+  "1488": [
+   [
+    "Fumer est nuisible pour la santé.",
+    [
+     "nuisible",
+     "le tabagisme",
+     "pour la santé"
+    ]
+   ],
+   [
+    "Ces médicaments sont nuisibles pour le corps.",
+    [
+     "nuisibles",
+     "ces",
+     "médicaments",
+     "pour le corps"
+    ]
+   ],
+   [
+    "Les fausses nouvelles sont nuisibles pour les gens.",
+    [
+     "nuisibles",
+     "les nouvelles",
+     "mensongères",
+     "pour les gens"
+    ]
+   ]
+  ],
+  "1489": [
+   [
+    "Le pain de la boulangerie est frais aujourd’hui.",
+    [
+     "frais",
+     "le pain",
+     "de",
+     "la boulangerie",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Les fruits sont frais au marché le matin.",
+    [
+     "frais",
+     "les fruits",
+     "dans",
+     "le marché",
+     "le matin"
+    ]
+   ],
+   [
+    "Cette nouvelle est fraîche dans le journal.",
+    [
+     "fraîche",
+     "cette",
+     "nouvelle",
+     "dans",
+     "le journal"
+    ]
+   ]
+  ],
+  "1490": [
+   [
+    "Le garçon est pressé de manger.",
+    [
+     "pressé",
+     "le garçon",
+     "dans",
+     "le repas"
+    ]
+   ],
+   [
+    "La décision est précipitée dans la grande affaire.",
+    [
+     "précipitée",
+     "la décision",
+     "dans",
+     "l’affaire",
+     "grande"
+    ]
+   ],
+   [
+    "La réponse de l’employé au bureau est hâtive.",
+    [
+     "hâtive",
+     "la réponse",
+     "de",
+     "l’employé",
+     "dans",
+     "le bureau"
+    ]
+   ]
+  ],
+  "1491": [
+   [
+    "L’examen de fin d’année est difficile.",
+    [
+     "difficile",
+     "l’examen",
+     "à",
+     "la fin",
+     "de l’année"
+    ]
+   ],
+   [
+    "La vie est dure dans le désert aride.",
+    [
+     "dure",
+     "la vie",
+     "dans",
+     "le désert",
+     "aride"
+    ]
+   ],
+   [
+    "Le problème est difficile pour le nouvel étudiant.",
+    [
+     "difficile",
+     "le problème",
+     "pour",
+     "l’étudiant",
+     "nouveau"
+    ]
+   ]
+  ],
+  "1492": [
+   [
+    "L’enfant est têtu quand il parle.",
+    [
+     "têtu",
+     "l’enfant",
+     "dans",
+     "la parole"
+    ]
+   ],
+   [
+    "L’ancienne opinion est obstinée dans les affaires.",
+    [
+     "obstiné",
+     "l’avis",
+     "ancien",
+     "dans",
+     "les affaires"
+    ]
+   ],
+   [
+    "L’homme est têtu, il n’accepte pas le conseil.",
+    [
+     "têtu",
+     "l’homme",
+     "ne",
+     "accepte",
+     "le conseil"
+    ]
+   ]
+  ],
+  "1493": [
+   [
+    "L’homme est en colère à cause du retard aujourd’hui.",
+    [
+     "en colère",
+     "l’homme",
+     "à cause de",
+     "le retard",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "La mère est en colère parce que l’enfant a cassé le récipient.",
+    [
+     "en colère",
+     "la mère",
+     "à cause de",
+     "le bris",
+     "de l’enfant",
+     "le récipient"
+    ]
+   ],
+   [
+    "Le directeur est en colère contre les ouvriers de l’usine.",
+    [
+     "en colère",
+     "le directeur",
+     "contre",
+     "les ouvriers",
+     "dans",
+     "l’usine"
+    ]
+   ]
+  ],
+  "1494": [
+   [
+    "La couleur de la pièce est claire dans la maison.",
+    [
+     "claire",
+     "la couleur",
+     "de la pièce",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "Le ciel est clair ce matin.",
+    [
+     "clair",
+     "le ciel",
+     "dans",
+     "le matin",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "L’espoir est lumineux après le travail constant.",
+    [
+     "lumineux",
+     "l’espoir",
+     "après",
+     "le travail",
+     "constant"
+    ]
+   ]
+  ],
+  "1495": [
+   [
+    "Le lait est gâté par la chaleur.",
+    [
+     "gâté",
+     "le lait",
+     "dans",
+     "la chaleur"
+    ]
+   ],
+   [
+    "Les mœurs sont corrompues chez certains jeunes.",
+    [
+     "corrompues",
+     "les mœurs",
+     "chez",
+     "certains",
+     "jeunes"
+    ]
+   ],
+   [
+    "Le fonctionnaire est corrompu dans le bureau du gouvernement.",
+    [
+     "corrompu",
+     "le fonctionnaire",
+     "dans",
+     "le bureau",
+     "gouvernemental"
+    ]
+   ]
+  ],
+  "1496": [
+   [
+    "L’endroit est sale après la fête.",
+    [
+     "sale",
+     "l’endroit",
+     "après",
+     "la fête"
+    ]
+   ],
+   [
+    "Les vêtements sont sales après le travail aux champs.",
+    [
+     "sales",
+     "les vêtements",
+     "après",
+     "le travail",
+     "dans",
+     "le champ"
+    ]
+   ],
+   [
+    "Le marché est sale à la fin de la journée.",
+    [
+     "sale",
+     "le marché",
+     "dans",
+     "la fin",
+     "du jour"
+    ]
+   ]
+  ],
+  "1497": [
+   [
+    "Le sommeil est nécessaire à la santé de l’être humain.",
+    [
+     "nécessaire",
+     "le sommeil",
+     "pour la santé",
+     "de l’être humain"
+    ]
+   ],
+   [
+    "La présence à la réunion est obligatoire pour tous.",
+    [
+     "obligatoire",
+     "la présence",
+     "à la réunion",
+     "pour tous"
+    ]
+   ],
+   [
+    "Il est nécessaire de lire l’ordre avant la signature.",
+    [
+     "nécessaire",
+     "la lecture",
+     "de l’ordre",
+     "avant",
+     "la signature"
+    ]
+   ]
+  ],
+  "1498": [
+   [
+    "La mer est salée dans la région froide.",
+    [
+     "salée",
+     "la mer",
+     "dans",
+     "la région",
+     "froide"
+    ]
+   ],
+   [
+    "Le repas est salé au restaurant aujourd’hui.",
+    [
+     "salé",
+     "le repas",
+     "dans",
+     "le restaurant",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "Les larmes sont salées dans une grande tristesse.",
+    [
+     "salées",
+     "les larmes",
+     "dans",
+     "la tristesse",
+     "grande"
+    ]
+   ]
+  ],
+  "1499": [
+   [
+    "L’étudiant est pessimiste face à l’examen final.",
+    [
+     "pessimiste",
+     "l’étudiant",
+     "dans",
+     "l’examen",
+     "final"
+    ]
+   ],
+   [
+    "L’avis est pessimiste après le résultat attendu.",
+    [
+     "pessimiste",
+     "l’avis",
+     "après",
+     "le résultat",
+     "attendu"
+    ]
+   ],
+   [
+    "L’ambiance est pessimiste au bureau avant le test.",
+    [
+     "pessimiste",
+     "l’ambiance",
+     "dans",
+     "le bureau",
+     "avant",
+     "le test"
+    ]
+   ]
+  ],
+  "1500": [
+   [
+    "L’ingénieur est optimiste quant au nouveau projet.",
+    [
+     "optimiste",
+     "l’ingénieur",
+     "dans",
+     "le projet",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le peuple est optimiste pour l’avenir du pays.",
+    [
+     "optimiste",
+     "le peuple",
+     "pour l’avenir",
+     "du pays"
+    ]
+   ],
+   [
+    "Le père est optimiste quant à la réussite de son fils l’année prochaine.",
+    [
+     "optimiste",
+     "le père",
+     "pour la réussite",
+     "de son fils",
+     "dans",
+     "l’année",
+     "prochaine"
+    ]
+   ]
+  ]
+ }
+}

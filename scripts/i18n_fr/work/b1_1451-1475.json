@@ -1,0 +1,868 @@
+{
+ "words": {
+  "1451": [
+   "la brosse"
+  ],
+  "1452": [
+   "la catégorie / le groupe"
+  ],
+  "1453": [
+   "le juge"
+  ],
+  "1454": [
+   "la chatte / le chat"
+  ],
+  "1455": [
+   "le morceau / la pièce"
+  ],
+  "1456": [
+   "la caution / la garantie"
+  ],
+  "1457": [
+   "la bouchée"
+  ],
+  "1458": [
+   "le voleur"
+  ],
+  "1459": [
+   "le musée"
+  ],
+  "1460": [
+   "la boulangerie"
+  ],
+  "1461": [
+   "l’avantage / le mérite"
+  ],
+  "1462": [
+   "le projet"
+  ],
+  "1463": [
+   "l’accusé"
+  ],
+  "1464": [
+   "le moteur"
+  ],
+  "1465": [
+   "le document / l’acte"
+  ],
+  "1466": [
+   "le peigne"
+  ],
+  "1467": [
+   "la serviette"
+  ],
+  "1468": [
+   "le chauffage / le poêle"
+  ],
+  "1469": [
+   "l’humeur / le tempérament"
+  ],
+  "1470": [
+   "la règle (instrument)"
+  ],
+  "1471": [
+   "la propriété"
+  ],
+  "1472": [
+   "l’héritage"
+  ],
+  "1473": [
+   "la naissance"
+  ],
+  "1474": [
+   "la région / le quartier"
+  ],
+  "1475": [
+   "la part"
+  ]
+ },
+ "sentences": {
+  "1451": [
+   [
+    "La brosse à dents est dans la salle de bain.",
+    [
+     "la brosse",
+     "des dents",
+     "dans",
+     "la salle de bain"
+    ]
+   ],
+   [
+    "La brosse à vêtements est propre sur l’étagère.",
+    [
+     "la brosse",
+     "des vêtements",
+     "propre",
+     "sur",
+     "l’étagère"
+    ]
+   ],
+   [
+    "Une nouvelle brosse sert à nettoyer le sol.",
+    [
+     "une brosse",
+     "neuve",
+     "pour le nettoyage",
+     "du sol"
+    ]
+   ]
+  ],
+  "1452": [
+   [
+    "Le groupe des enfants a besoin de soins.",
+    [
+     "le groupe",
+     "des enfants",
+     "a besoin",
+     "de",
+     "les soins"
+    ]
+   ],
+   [
+    "Le groupe des ouvriers est à la manifestation.",
+    [
+     "le groupe",
+     "des ouvriers",
+     "dans",
+     "la manifestation"
+    ]
+   ],
+   [
+    "Un petit groupe d’étudiants est en classe.",
+    [
+     "un groupe",
+     "petit",
+     "de",
+     "les étudiants",
+     "dans",
+     "la classe"
+    ]
+   ]
+  ],
+  "1453": [
+   [
+    "Un juge équitable rend la justice au tribunal.",
+    [
+     "un juge",
+     "équitable",
+     "juge",
+     "dans",
+     "le tribunal"
+    ]
+   ],
+   [
+    "Le juge de la ville est connu pour sa sagesse.",
+    [
+     "le juge",
+     "de la ville",
+     "connu",
+     "pour la sagesse"
+    ]
+   ],
+   [
+    "Un nouveau juge est au tribunal général.",
+    [
+     "un juge",
+     "nouveau",
+     "dans",
+     "le tribunal",
+     "général"
+    ]
+   ]
+  ],
+  "1454": [
+   [
+    "Une petite chatte joue dans la maison.",
+    [
+     "une chatte",
+     "petite",
+     "joue",
+     "dans",
+     "la maison"
+    ]
+   ],
+   [
+    "La chatte des voisins mange du lait chaque jour.",
+    [
+     "la chatte",
+     "des voisins",
+     "mange",
+     "le lait",
+     "chaque",
+     "jour"
+    ]
+   ],
+   [
+    "Une chatte blanche dort sur le lit.",
+    [
+     "une chatte",
+     "blanche",
+     "dort",
+     "sur",
+     "le lit"
+    ]
+   ]
+  ],
+  "1455": [
+   [
+    "Le morceau de sucrerie est sur l’assiette.",
+    [
+     "le morceau",
+     "de la sucrerie",
+     "dans",
+     "l’assiette"
+    ]
+   ],
+   [
+    "Le lopin de terre appartient au vieil agriculteur.",
+    [
+     "le morceau",
+     "de la terre",
+     "à l’agriculteur",
+     "vieux"
+    ]
+   ],
+   [
+    "Un gros morceau de gâteau est pour l’invité.",
+    [
+     "un morceau",
+     "gros",
+     "de",
+     "le gâteau",
+     "pour l’invité"
+    ]
+   ]
+  ],
+  "1456": [
+   [
+    "La tutelle du garçon incombe à son père devant la loi.",
+    [
+     "la garantie",
+     "du garçon",
+     "devant",
+     "la loi",
+     "à son père"
+    ]
+   ],
+   [
+    "Une garantie par des marchandises dont la valeur est grande.",
+    [
+     "une garantie",
+     "par des marchandises",
+     "leur valeur",
+     "grande"
+    ]
+   ],
+   [
+    "La garantie de l’employé assidu est bonne.",
+    [
+     "la garantie",
+     "de l’employé",
+     "assidu",
+     "bonne"
+    ]
+   ]
+  ],
+  "1457": [
+   [
+    "Une seule bouchée de pain avec le fromage.",
+    [
+     "une bouchée",
+     "seule",
+     "de",
+     "le pain",
+     "avec",
+     "le fromage"
+    ]
+   ],
+   [
+    "La bouchée du garçon a été rapide.",
+    [
+     "la bouchée",
+     "du garçon",
+     "a été",
+     "rapide"
+    ]
+   ],
+   [
+    "Une petite bouchée suffit au pauvre aujourd’hui.",
+    [
+     "une bouchée",
+     "petite",
+     "suffit",
+     "au pauvre",
+     "aujourd’hui"
+    ]
+   ]
+  ],
+  "1458": [
+   [
+    "Un voleur habile a dérobé l’argent pendant la nuit.",
+    [
+     "un voleur",
+     "habile",
+     "a volé",
+     "l’argent",
+     "dans",
+     "la nuit"
+    ]
+   ],
+   [
+    "Le voleur de sacs est dans le train.",
+    [
+     "le voleur",
+     "des sacs",
+     "dans",
+     "le train"
+    ]
+   ],
+   [
+    "Un voleur connu est chez la police.",
+    [
+     "un voleur",
+     "connu",
+     "chez",
+     "la police"
+    ]
+   ]
+  ],
+  "1459": [
+   [
+    "Un grand musée est au centre de la capitale.",
+    [
+     "un musée",
+     "grand",
+     "dans",
+     "le centre",
+     "de la capitale"
+    ]
+   ],
+   [
+    "Le musée d’histoire est connu dans la ville.",
+    [
+     "le musée",
+     "de l’histoire",
+     "connu",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Un nouveau musée a été ouvert l’année dernière.",
+    [
+     "un musée",
+     "nouveau",
+     "a été ouvert",
+     "dans",
+     "l’année",
+     "dernière"
+    ]
+   ]
+  ],
+  "1460": [
+   [
+    "Une boulangerie proche de la maison vend du pain frais.",
+    [
+     "une boulangerie",
+     "proche",
+     "de",
+     "la maison",
+     "vend",
+     "le pain",
+     "frais"
+    ]
+   ],
+   [
+    "La boulangerie du quartier est pleine de clients.",
+    [
+     "la boulangerie",
+     "du quartier",
+     "pleine",
+     "de clients"
+    ]
+   ],
+   [
+    "Une petite boulangerie ouvre tôt le matin.",
+    [
+     "une boulangerie",
+     "petite",
+     "ouvre",
+     "dans",
+     "le matin",
+     "tôt"
+    ]
+   ]
+  ],
+  "1461": [
+   [
+    "L’avantage de la voiture est sa solidité.",
+    [
+     "l’avantage",
+     "de la voiture",
+     "réside dans",
+     "sa solidité"
+    ]
+   ],
+   [
+    "Un grand avantage pour ce nouveau projet.",
+    [
+     "un avantage",
+     "grand",
+     "pour ce",
+     "projet",
+     "nouveau"
+    ]
+   ],
+   [
+    "Le mérite du produit est élevé sur le marché.",
+    [
+     "le mérite",
+     "du produit",
+     "élevé",
+     "dans",
+     "le marché"
+    ]
+   ]
+  ],
+  "1462": [
+   [
+    "Les ingénieurs construisent un grand projet en ville.",
+    [
+     "un projet",
+     "grand",
+     "le construisent",
+     "les ingénieurs",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "Le projet de barrage profite beaucoup aux agriculteurs.",
+    [
+     "le projet",
+     "du barrage",
+     "profite",
+     "aux agriculteurs",
+     "beaucoup"
+    ]
+   ],
+   [
+    "Un nouveau projet pour construire des écoles dans les villages.",
+    [
+     "un projet",
+     "nouveau",
+     "pour la construction",
+     "des écoles",
+     "dans",
+     "les villages"
+    ]
+   ]
+  ],
+  "1463": [
+   [
+    "Un accusé de vol se tient devant le juge.",
+    [
+     "un accusé",
+     "de vol",
+     "devant",
+     "le juge"
+    ]
+   ],
+   [
+    "L’accusé de l’affaire nie l’accusation.",
+    [
+     "l’accusé",
+     "de l’affaire",
+     "nie",
+     "l’accusation"
+    ]
+   ],
+   [
+    "Un accusé innocent est sorti du tribunal.",
+    [
+     "un accusé",
+     "innocent",
+     "est sorti",
+     "de",
+     "le tribunal"
+    ]
+   ]
+  ],
+  "1464": [
+   [
+    "Un puissant moteur est dans la nouvelle voiture.",
+    [
+     "un moteur",
+     "puissant",
+     "dans",
+     "la voiture",
+     "nouvelle"
+    ]
+   ],
+   [
+    "Le moteur de l’usine fonctionne à la vapeur.",
+    [
+     "le moteur",
+     "de l’usine",
+     "fonctionne",
+     "à la vapeur"
+    ]
+   ],
+   [
+    "Un petit moteur actionne la pompe du puits.",
+    [
+     "un moteur",
+     "petit",
+     "actionne",
+     "la pompe",
+     "dans",
+     "le puits"
+    ]
+   ]
+  ],
+  "1465": [
+   [
+    "L’acte de naissance est dans le dossier.",
+    [
+     "l’acte",
+     "de la naissance",
+     "dans",
+     "le dossier"
+    ]
+   ],
+   [
+    "Un document officiel est nécessaire pour obtenir le travail.",
+    [
+     "un document",
+     "officiel",
+     "pour l’obtention",
+     "de",
+     "le travail"
+    ]
+   ],
+   [
+    "Le titre de la maison est chez l’avocat.",
+    [
+     "le titre",
+     "de la maison",
+     "chez",
+     "l’avocat"
+    ]
+   ]
+  ],
+  "1466": [
+   [
+    "Un nouveau peigne sert à coiffer les cheveux.",
+    [
+     "un peigne",
+     "neuf",
+     "pour le peignage",
+     "des cheveux"
+    ]
+   ],
+   [
+    "Le petit peigne du sac est sur la table.",
+    [
+     "le peigne",
+     "du sac",
+     "petit",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "Un peigne en bois cassé est dans la salle de bain.",
+    [
+     "un peigne",
+     "en bois",
+     "cassé",
+     "dans",
+     "la salle de bain"
+    ]
+   ]
+  ],
+  "1467": [
+   [
+    "Une serviette propre est sur la corde.",
+    [
+     "une serviette",
+     "propre",
+     "sur",
+     "la corde"
+    ]
+   ],
+   [
+    "La serviette pour les mains est dans la cuisine.",
+    [
+     "la serviette",
+     "des mains",
+     "dans",
+     "la cuisine"
+    ]
+   ],
+   [
+    "Une nouvelle serviette est achetée au marché.",
+    [
+     "une serviette",
+     "neuve",
+     "achetée",
+     "de",
+     "le marché"
+    ]
+   ]
+  ],
+  "1468": [
+   [
+    "Il y a un chauffage dans chaque pièce en hiver.",
+    [
+     "un chauffage",
+     "dans",
+     "chaque",
+     "pièce",
+     "dans",
+     "l’hiver"
+    ]
+   ],
+   [
+    "Le chauffage de la pièce fonctionne à l’électricité.",
+    [
+     "le chauffage",
+     "de la pièce",
+     "fonctionne",
+     "à l’électricité"
+    ]
+   ],
+   [
+    "Un petit chauffage conserve la chaleur.",
+    [
+     "un chauffage",
+     "petit",
+     "conserve",
+     "sur",
+     "la chaleur"
+    ]
+   ]
+  ],
+  "1469": [
+   [
+    "L’humeur du malade est bonne aujourd’hui.",
+    [
+     "l’humeur",
+     "du malade",
+     "bonne",
+     "aujourd’hui"
+    ]
+   ],
+   [
+    "L’humeur des gens change avec le temps.",
+    [
+     "l’humeur",
+     "des gens",
+     "change",
+     "avec",
+     "le temps"
+    ]
+   ],
+   [
+    "Un tempérament équilibré est le meilleur pour la santé.",
+    [
+     "un tempérament",
+     "équilibré",
+     "le meilleur",
+     "pour la santé"
+    ]
+   ]
+  ],
+  "1470": [
+   [
+    "Une longue règle est sur la table.",
+    [
+     "une règle",
+     "longue",
+     "sur",
+     "la table"
+    ]
+   ],
+   [
+    "La règle de l’ingénieur sert à tracer les lignes.",
+    [
+     "la règle",
+     "de l’ingénieur",
+     "pour le tracé",
+     "des lignes"
+    ]
+   ],
+   [
+    "Une règle en bois est dans le sac de l’enfant.",
+    [
+     "une règle",
+     "en bois",
+     "dans",
+     "le sac",
+     "de l’enfant"
+    ]
+   ]
+  ],
+  "1471": [
+   [
+    "La propriété de la terre appartient au vieil agriculteur.",
+    [
+     "la propriété",
+     "de la terre",
+     "à l’agriculteur",
+     "vieux"
+    ]
+   ],
+   [
+    "Une propriété privée que personne d’autre ne possède en ville.",
+    [
+     "une propriété",
+     "privée",
+     "ne",
+     "la possède",
+     "un autre",
+     "dans",
+     "la ville"
+    ]
+   ],
+   [
+    "La propriété de la maison est attestée par l’acte.",
+    [
+     "la propriété",
+     "de la maison",
+     "attestée",
+     "par l’acte"
+    ]
+   ]
+  ],
+  "1472": [
+   [
+    "L’héritage du grand-père a été partagé entre les enfants.",
+    [
+     "l’héritage",
+     "du grand-père",
+     "a été partagé",
+     "entre",
+     "les enfants"
+    ]
+   ],
+   [
+    "Le père a laissé un grand héritage à sa famille.",
+    [
+     "un héritage",
+     "grand",
+     "l’a laissé",
+     "le père",
+     "à sa famille"
+    ]
+   ],
+   [
+    "Le legs de la civilisation est conservé au musée.",
+    [
+     "le legs",
+     "de la civilisation",
+     "est conservé",
+     "dans",
+     "le musée"
+    ]
+   ]
+  ],
+  "1473": [
+   [
+    "La naissance du garçon est au mois du printemps.",
+    [
+     "la naissance",
+     "du garçon",
+     "dans",
+     "le mois",
+     "du printemps"
+    ]
+   ],
+   [
+    "Une naissance heureuse pour le nouvel enfant.",
+    [
+     "une naissance",
+     "heureuse",
+     "pour l’enfant",
+     "nouveau"
+    ]
+   ],
+   [
+    "La naissance de Jésus est fêtée en hiver.",
+    [
+     "la naissance",
+     "de Jésus",
+     "est fêtée",
+     "d’elle",
+     "dans",
+     "l’hiver"
+    ]
+   ]
+  ],
+  "1474": [
+   [
+    "La région du bord de mer est belle en été.",
+    [
+     "la région",
+     "de la mer",
+     "belle",
+     "dans",
+     "l’été"
+    ]
+   ],
+   [
+    "Dans la région du nord, il y a beaucoup de cultures.",
+    [
+     "la région",
+     "du nord",
+     "il y a dedans",
+     "des cultures",
+     "beaucoup"
+    ]
+   ],
+   [
+    "Un quartier calme pour les familles de la ville.",
+    [
+     "un quartier",
+     "calme",
+     "pour les familles",
+     "dans",
+     "la ville"
+    ]
+   ]
+  ],
+  "1475": [
+   [
+    "La part du frère dans l’héritage est grande.",
+    [
+     "la part",
+     "du frère",
+     "dans",
+     "l’héritage",
+     "grande"
+    ]
+   ],
+   [
+    "La part de la mère dans la peine est très grande.",
+    [
+     "la part",
+     "de la mère",
+     "dans",
+     "la fatigue",
+     "grande",
+     "très"
+    ]
+   ],
+   [
+    "Une part généreuse du butin revient aux ouvriers.",
+    [
+     "une part",
+     "généreuse",
+     "de",
+     "le butin",
+     "pour les ouvriers"
+    ]
+   ]
+  ]
+ }
+}
