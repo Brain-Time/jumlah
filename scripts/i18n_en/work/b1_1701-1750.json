@@ -1,0 +1,1716 @@
+{
+ "words": {
+  "1701": [
+   "be astonished",
+   "the astonishment"
+  ],
+  "1702": [
+   "marvel",
+   "the amazement"
+  ],
+  "1703": [
+   "report"
+  ],
+  "1704": [
+   "claim / allegation"
+  ],
+  "1705": [
+   "merit / favor"
+  ],
+  "1706": [
+   "west / sunset"
+  ],
+  "1707": [
+   "east"
+  ],
+  "1708": [
+   "wave"
+  ],
+  "1709": [
+   "ice"
+  ],
+  "1710": [
+   "movement / traffic"
+  ],
+  "1711": [
+   "clothes"
+  ],
+  "1712": [
+   "glasses"
+  ],
+  "1713": [
+   "soap"
+  ],
+  "1714": [
+   "speech / address"
+  ],
+  "1715": [
+   "telegram"
+  ],
+  "1716": [
+   "text"
+  ],
+  "1717": [
+   "respect / honor"
+  ],
+  "1718": [
+   "quarter / district"
+  ],
+  "1719": [
+   "union / alliance"
+  ],
+  "1720": [
+   "team"
+  ],
+  "1721": [
+   "member"
+  ],
+  "1722": [
+   "deputy / representative"
+  ],
+  "1723": [
+   "livelihood"
+  ],
+  "1724": [
+   "quality"
+  ],
+  "1725": [
+   "notebook"
+  ],
+  "1726": [
+   "course / path"
+  ],
+  "1727": [
+   "tradition"
+  ],
+  "1728": [
+   "closeness / proximity"
+  ],
+  "1729": [
+   "depth"
+  ],
+  "1730": [
+   "length"
+  ],
+  "1731": [
+   "weight"
+  ],
+  "1732": [
+   "volume"
+  ],
+  "1733": [
+   "speed"
+  ],
+  "1734": [
+   "location / position"
+  ],
+  "1735": [
+   "side"
+  ],
+  "1736": [
+   "interior / inside"
+  ],
+  "1737": [
+   "exterior / outside"
+  ],
+  "1738": [
+   "independence"
+  ],
+  "1739": [
+   "demand / claim"
+  ],
+  "1740": [
+   "intention"
+  ],
+  "1741": [
+   "computer"
+  ],
+  "1742": [
+   "information"
+  ],
+  "1743": [
+   "celestial sphere / orbit"
+  ],
+  "1744": [
+   "service"
+  ],
+  "1745": [
+   "article"
+  ],
+  "1746": [
+   "example"
+  ],
+  "1747": [
+   "collection / group"
+  ],
+  "1748": [
+   "activity"
+  ],
+  "1749": [
+   "region"
+  ],
+  "1750": [
+   "fortress"
+  ]
+ },
+ "sentences": {
+  "1701": [
+   [
+    "The boy was astonished by the news.",
+    [
+     "was astonished",
+     "the boy",
+     "at",
+     "the news"
+    ]
+   ],
+   [
+    "Everyone was astonished by the surprise.",
+    [
+     "was astonished",
+     "everyone",
+     "at",
+     "the surprise"
+    ]
+   ],
+   [
+    "The woman was astonished on hearing the news.",
+    [
+     "was astonished",
+     "the woman",
+     "at",
+     "the hearing",
+     "of the news"
+    ]
+   ]
+  ],
+  "1702": [
+   [
+    "The guest marveled at the beauty of the house.",
+    [
+     "marveled",
+     "the guest",
+     "at",
+     "the beauty",
+     "of the house"
+    ]
+   ],
+   [
+    "The child marveled at the new story.",
+    [
+     "marveled",
+     "the child",
+     "at",
+     "the story",
+     "new"
+    ]
+   ],
+   [
+    "The people marveled at the speed of the computer.",
+    [
+     "marveled",
+     "the people",
+     "at",
+     "the speed",
+     "of the computer"
+    ]
+   ]
+  ],
+  "1703": [
+   [
+    "The director wrote a complete report in the office.",
+    [
+     "a report",
+     "complete",
+     "he wrote",
+     "the director",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "A detailed report was put on the table.",
+    [
+     "a report",
+     "detailed",
+     "was put",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "A newspaper report was published in the newspaper.",
+    [
+     "a report",
+     "newspaper",
+     "was published",
+     "in",
+     "the newspaper"
+    ]
+   ]
+  ],
+  "1704": [
+   [
+    "The judge rejected a false claim.",
+    [
+     "a claim",
+     "false",
+     "he rejected",
+     "the judge"
+    ]
+   ],
+   [
+    "A strong claim needs proof.",
+    [
+     "a claim",
+     "strong",
+     "needs",
+     "a",
+     "proof"
+    ]
+   ],
+   [
+    "A false claim angered the employees.",
+    [
+     "a claim",
+     "false",
+     "angered",
+     "the employees"
+    ]
+   ]
+  ],
+  "1705": [
+   [
+    "The teacher has great merit with the students.",
+    [
+     "a merit",
+     "great",
+     "of the teacher",
+     "with",
+     "the students"
+    ]
+   ],
+   [
+    "The parents' merit toward the children is great.",
+    [
+     "the merit",
+     "of the parents",
+     "toward",
+     "the children",
+     "great"
+    ]
+   ],
+   [
+    "The value of friendship shows in times of need.",
+    [
+     "the merit",
+     "of the friendship",
+     "shows",
+     "in",
+     "hardships"
+    ]
+   ]
+  ],
+  "1706": [
+   [
+    "The sunset is beautiful in summer.",
+    [
+     "the sunset",
+     "of the sun",
+     "beautiful",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "We saw a clear sunset from the mountain.",
+    [
+     "a sunset",
+     "clear",
+     "we saw",
+     "from",
+     "the mountain"
+    ]
+   ],
+   [
+    "The west of the continent lies close to the sea.",
+    [
+     "the west",
+     "of the continent",
+     "lies",
+     "near",
+     "the sea"
+    ]
+   ]
+  ],
+  "1707": [
+   [
+    "The east of the country is favorable for agriculture.",
+    [
+     "the east",
+     "of the country",
+     "favorable",
+     "for the agriculture"
+    ]
+   ],
+   [
+    "The sunrise begins after dawn.",
+    [
+     "the sunrise",
+     "of the sun",
+     "begins",
+     "after",
+     "the dawn"
+    ]
+   ],
+   [
+    "The eastern part of the city is built up with houses.",
+    [
+     "the east",
+     "of the city",
+     "built up",
+     "with houses"
+    ]
+   ]
+  ],
+  "1708": [
+   [
+    "A big wave hit the coast.",
+    [
+     "a wave",
+     "big",
+     "hit",
+     "the coast"
+    ]
+   ],
+   [
+    "The heat wave grew in summer.",
+    [
+     "the wave",
+     "of the heat",
+     "increased",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "A strong wave lifted the boat.",
+    [
+     "a wave",
+     "strong",
+     "lifted",
+     "the boat"
+    ]
+   ]
+  ],
+  "1709": [
+   [
+    "White ice covered the mountains.",
+    [
+     "ice",
+     "white",
+     "covered",
+     "the mountains"
+    ]
+   ],
+   [
+    "The polar ice melts quickly.",
+    [
+     "the ice",
+     "of the pole",
+     "melts",
+     "quickly"
+    ]
+   ],
+   [
+    "Hard ice fell on the road.",
+    [
+     "ice",
+     "hard",
+     "fell",
+     "on",
+     "the road"
+    ]
+   ]
+  ],
+  "1710": [
+   [
+    "The traffic is heavy in the city.",
+    [
+     "the traffic",
+     "of the cars",
+     "heavy",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "A quick movement saved the child.",
+    [
+     "a movement",
+     "quick",
+     "saved",
+     "the child"
+    ]
+   ],
+   [
+    "The body's movement increases during sports.",
+    [
+     "the movement",
+     "of the body",
+     "increases",
+     "during",
+     "the sport"
+    ]
+   ]
+  ],
+  "1711": [
+   [
+    "The man bought new clothes at the market.",
+    [
+     "clothes",
+     "new",
+     "he bought",
+     "the man",
+     "from",
+     "the market"
+    ]
+   ],
+   [
+    "The children's clothes are clean today.",
+    [
+     "the clothes",
+     "of the children",
+     "clean",
+     "today"
+    ]
+   ],
+   [
+    "Summer clothes are light and comfortable.",
+    [
+     "the clothes",
+     "of the summer",
+     "light",
+     "and comfortable"
+    ]
+   ]
+  ],
+  "1712": [
+   [
+    "The teacher wears prescription glasses.",
+    [
+     "glasses",
+     "medical",
+     "he wears them",
+     "the teacher"
+    ]
+   ],
+   [
+    "The sunglasses protected the eyes.",
+    [
+     "the glasses",
+     "of the sun",
+     "protected",
+     "the eyes"
+    ]
+   ],
+   [
+    "The doctor put a new pair of glasses on the table.",
+    [
+     "glasses",
+     "new",
+     "he put them",
+     "the doctor",
+     "on",
+     "the table"
+    ]
+   ]
+  ],
+  "1713": [
+   [
+    "The boy washes his hands with clean soap.",
+    [
+     "soap",
+     "clean",
+     "washes",
+     "with it",
+     "the boy",
+     "his hands"
+    ]
+   ],
+   [
+    "The bath soap has a lovely scent.",
+    [
+     "the soap",
+     "of the bath",
+     "its scent",
+     "beautiful"
+    ]
+   ],
+   [
+    "A liquid soap was placed next to the sink.",
+    [
+     "soap",
+     "liquid",
+     "was placed",
+     "next to",
+     "the sink"
+    ]
+   ]
+  ],
+  "1714": [
+   [
+    "The president's speech was short.",
+    [
+     "the speech",
+     "of the president",
+     "was",
+     "short"
+    ]
+   ],
+   [
+    "The director gave a clear address to the workers.",
+    [
+     "an address",
+     "clear",
+     "he gave it",
+     "the director",
+     "before",
+     "the workers"
+    ]
+   ],
+   [
+    "The teacher's address contained advice for the students.",
+    [
+     "the address",
+     "of the teacher",
+     "contained",
+     "advice",
+     "for the students"
+    ]
+   ]
+  ],
+  "1715": [
+   [
+    "An urgent telegram arrived at the office.",
+    [
+     "a telegram",
+     "urgent",
+     "arrived",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The congratulatory telegram delighted the family.",
+    [
+     "the telegram",
+     "of the congratulation",
+     "delighted",
+     "the family"
+    ]
+   ],
+   [
+    "The traveler sent a short telegram to his family.",
+    [
+     "a telegram",
+     "short",
+     "he sent it",
+     "the traveler",
+     "to",
+     "his family"
+    ]
+   ]
+  ],
+  "1716": [
+   [
+    "An old text was published in the magazine.",
+    [
+     "a text",
+     "old",
+     "was published",
+     "in",
+     "the magazine"
+    ]
+   ],
+   [
+    "The book's text is difficult for the beginner.",
+    [
+     "the text",
+     "of the book",
+     "difficult",
+     "for",
+     "the beginner"
+    ]
+   ],
+   [
+    "An understandable text after the second reading.",
+    [
+     "a text",
+     "understandable",
+     "after",
+     "the reading",
+     "second"
+    ]
+   ]
+  ],
+  "1717": [
+   [
+    "Respect for the neighbor is a duty for everyone.",
+    [
+     "the respect",
+     "for the neighbor",
+     "a duty",
+     "for",
+     "everyone"
+    ]
+   ],
+   [
+    "Respect for the teacher is great among the students.",
+    [
+     "the respect",
+     "for the teacher",
+     "among",
+     "the students",
+     "great"
+    ]
+   ],
+   [
+    "The honoring of women is well known in the village.",
+    [
+     "the honor",
+     "of the women",
+     "in",
+     "the village",
+     "known"
+    ]
+   ]
+  ],
+  "1718": [
+   [
+    "They built a beautiful neighborhood in the north of the city.",
+    [
+     "a quarter",
+     "beautiful",
+     "they built it",
+     "in",
+     "the north",
+     "of the city"
+    ]
+   ],
+   [
+    "The workers' quarter lies near the factory.",
+    [
+     "the quarter",
+     "of the workers",
+     "lies",
+     "near",
+     "the factory"
+    ]
+   ],
+   [
+    "The residents loved a quiet neighborhood.",
+    [
+     "a quarter",
+     "quiet",
+     "they loved it",
+     "the residents"
+    ]
+   ]
+  ],
+  "1719": [
+   [
+    "The workers’ union defended the rights.",
+    [
+     "the union",
+     "of the workers",
+     "defended",
+     "the",
+     "rights"
+    ]
+   ],
+   [
+    "A strong union led the negotiations.",
+    [
+     "a union",
+     "strong",
+     "led",
+     "the negotiations"
+    ]
+   ],
+   [
+    "The countries' union strengthened the economy.",
+    [
+     "the union",
+     "of the countries",
+     "strengthened",
+     "the economy"
+    ]
+   ]
+  ],
+  "1720": [
+   [
+    "The football team won the game.",
+    [
+     "the team",
+     "of the ball",
+     "won",
+     "the",
+     "game"
+    ]
+   ],
+   [
+    "A united team works diligently.",
+    [
+     "a team",
+     "united",
+     "works",
+     "diligently"
+    ]
+   ],
+   [
+    "The rescue team came quickly.",
+    [
+     "the team",
+     "of the rescue",
+     "came",
+     "quickly"
+    ]
+   ]
+  ],
+  "1721": [
+   [
+    "A new member joined the club.",
+    [
+     "a member",
+     "new",
+     "joined",
+     "the",
+     "club"
+    ]
+   ],
+   [
+    "The committee member attended the meeting.",
+    [
+     "the member",
+     "of the committee",
+     "attended",
+     "the meeting"
+    ]
+   ],
+   [
+    "An active member helped with the organization.",
+    [
+     "a member",
+     "active",
+     "helped",
+     "in",
+     "the organization"
+    ]
+   ]
+  ],
+  "1722": [
+   [
+    "The director's deputy chaired the meeting.",
+    [
+     "the deputy",
+     "of the director",
+     "chaired",
+     "the meeting"
+    ]
+   ],
+   [
+    "A strong representative represented the village.",
+    [
+     "a representative",
+     "strong",
+     "represented",
+     "the village"
+    ]
+   ],
+   [
+    "The people’s representative spoke in parliament.",
+    [
+     "the representative",
+     "of the people",
+     "spoke",
+     "in",
+     "the parliament"
+    ]
+   ]
+  ],
+  "1723": [
+   [
+    "The worker's livelihood improved after the work.",
+    [
+     "the livelihood",
+     "of the worker",
+     "improved",
+     "after",
+     "the work"
+    ]
+   ],
+   [
+    "A peaceful living is what a person wishes for.",
+    [
+     "a living",
+     "calm",
+     "he wishes it",
+     "the human"
+    ]
+   ],
+   [
+    "The family's livelihood depends on the income.",
+    [
+     "the livelihood",
+     "of the family",
+     "depends",
+     "on",
+     "the income"
+    ]
+   ]
+  ],
+  "1724": [
+   [
+    "The product quality is high at the factory.",
+    [
+     "the quality",
+     "of the product",
+     "high",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "Air quality drops in winter.",
+    [
+     "the quality",
+     "of the air",
+     "drops",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "Excellent quality distinguished the goods.",
+    [
+     "a quality",
+     "excellent",
+     "distinguished",
+     "the goods"
+    ]
+   ]
+  ],
+  "1725": [
+   [
+    "The pupil brought a small notebook to school.",
+    [
+     "a notebook",
+     "small",
+     "he brought it",
+     "the pupil",
+     "to",
+     "the school"
+    ]
+   ],
+   [
+    "The notes filled the employee's notebook.",
+    [
+     "the notebook",
+     "of the employee",
+     "filled it",
+     "the notes"
+    ]
+   ],
+   [
+    "The writer bought himself a new notebook.",
+    [
+     "a notebook",
+     "new",
+     "he bought it",
+     "the writer"
+    ]
+   ]
+  ],
+  "1726": [
+   [
+    "The course of events was surprising.",
+    [
+     "the course",
+     "of the events",
+     "was",
+     "surprising"
+    ]
+   ],
+   [
+    "The course of the rivers will change in the future.",
+    [
+     "the course",
+     "of the rivers",
+     "changes",
+     "in",
+     "the future"
+    ]
+   ],
+   [
+    "A difficult career path led to success.",
+    [
+     "a path",
+     "difficult",
+     "led",
+     "to",
+     "the success"
+    ]
+   ]
+  ],
+  "1727": [
+   [
+    "The ancestors' tradition is preserved in the village.",
+    [
+     "the tradition",
+     "of the ancestors",
+     "preserved",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "An old tradition shows itself on festival days.",
+    [
+     "a tradition",
+     "old",
+     "shows itself",
+     "on",
+     "the days of the festival"
+    ]
+   ],
+   [
+    "The tradition of hospitality is famous in the east.",
+    [
+     "the tradition",
+     "of hospitality",
+     "famous",
+     "in",
+     "the east"
+    ]
+   ]
+  ],
+  "1728": [
+   [
+    "The city's closeness to the sea made it touristy.",
+    [
+     "the closeness",
+     "of the city",
+     "to",
+     "the sea",
+     "made it",
+     "touristic"
+    ]
+   ],
+   [
+    "The house's proximity to the school is convenient for the children.",
+    [
+     "the proximity",
+     "of the house",
+     "to",
+     "the school",
+     "convenient",
+     "for the children"
+    ]
+   ],
+   [
+    "Being close to friends made life beautiful.",
+    [
+     "the closeness",
+     "of the friends",
+     "made",
+     "the life",
+     "beautiful"
+    ]
+   ]
+  ],
+  "1729": [
+   [
+    "The depth of the well is great in the desert.",
+    [
+     "the depth",
+     "of the well",
+     "great",
+     "in",
+     "the desert"
+    ]
+   ],
+   [
+    "The depth of the sea extends far.",
+    [
+     "the depth",
+     "of the sea",
+     "extends",
+     "far"
+    ]
+   ],
+   [
+    "A great depth was opened in the earth.",
+    [
+     "a depth",
+     "great",
+     "was opened",
+     "in",
+     "the earth"
+    ]
+   ]
+  ],
+  "1730": [
+   [
+    "The length of the Nile is very great.",
+    [
+     "the length",
+     "of the Nile",
+     "great",
+     "very"
+    ]
+   ],
+   [
+    "The fabric's length is enough for the dress.",
+    [
+     "the length",
+     "of the fabric",
+     "suffices",
+     "for the dress"
+    ]
+   ],
+   [
+    "The builder chose a suitable length for the wall.",
+    [
+     "a length",
+     "suitable",
+     "he chose it",
+     "the builder",
+     "for the wall"
+    ]
+   ]
+  ],
+  "1731": [
+   [
+    "The suitcase's weight is heavy for the traveler.",
+    [
+     "the weight",
+     "of the suitcase",
+     "heavy",
+     "for",
+     "the traveler"
+    ]
+   ],
+   [
+    "The weight of the food is written on the can.",
+    [
+     "the weight",
+     "of the food",
+     "is written",
+     "on",
+     "the can"
+    ]
+   ],
+   [
+    "Excess weight is harmful to health.",
+    [
+     "a weight",
+     "excessive",
+     "harmful",
+     "for the health"
+    ]
+   ]
+  ],
+  "1732": [
+   [
+    "The volume of the box is very large.",
+    [
+     "the volume",
+     "of the box",
+     "large",
+     "very"
+    ]
+   ],
+   [
+    "The volume of water increases when freezing.",
+    [
+     "the volume",
+     "of the water",
+     "increases",
+     "during",
+     "the freezing"
+    ]
+   ],
+   [
+    "The engineer chose a suitable volume for the tank.",
+    [
+     "a volume",
+     "suitable",
+     "he chose it",
+     "the engineer",
+     "for the tank"
+    ]
+   ]
+  ],
+  "1733": [
+   [
+    "The car's speed increased on the road.",
+    [
+     "the speed",
+     "of the car",
+     "increased",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The internet speed improved at home.",
+    [
+     "the speed",
+     "of the internet",
+     "improved",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "High speed shortened the time.",
+    [
+     "a speed",
+     "high",
+     "shortened",
+     "the time"
+    ]
+   ]
+  ],
+  "1734": [
+   [
+    "The city's location is important for trade.",
+    [
+     "the location",
+     "of the city",
+     "important",
+     "for trade"
+    ]
+   ],
+   [
+    "The house's location by the river is beautiful.",
+    [
+     "the location",
+     "of the house",
+     "beautiful",
+     "on",
+     "the river"
+    ]
+   ],
+   [
+    "The museum took a central position.",
+    [
+     "a position",
+     "central",
+     "it occupied",
+     "the museum"
+    ]
+   ]
+  ],
+  "1735": [
+   [
+    "The east side of the house is sunny.",
+    [
+     "the side",
+     "of the house",
+     "eastern",
+     "sunny"
+    ]
+   ],
+   [
+    "One part of the story remained unclear.",
+    [
+     "a side",
+     "of",
+     "the story",
+     "remained",
+     "unclear"
+    ]
+   ],
+   [
+    "The riverside is green in spring.",
+    [
+     "the side",
+     "of the river",
+     "green",
+     "in",
+     "the spring"
+    ]
+   ]
+  ],
+  "1736": [
+   [
+    "The inside of the house is clean and tidy.",
+    [
+     "the interior",
+     "of the house",
+     "clean",
+     "and tidy"
+    ]
+   ],
+   [
+    "The inside of the box is full of books.",
+    [
+     "the interior",
+     "of the box",
+     "full",
+     "of books"
+    ]
+   ],
+   [
+    "The interior of the mosque is quiet during prayer.",
+    [
+     "the interior",
+     "of the mosque",
+     "quiet",
+     "during",
+     "the prayer"
+    ]
+   ]
+  ],
+  "1737": [
+   [
+    "The city's surroundings are quiet in the morning.",
+    [
+     "the outside",
+     "of the city",
+     "quiet",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The name is written on the outside of the box.",
+    [
+     "the outside",
+     "of the box",
+     "is written",
+     "on it",
+     "the name"
+    ]
+   ],
+   [
+    "A clean exterior shows care.",
+    [
+     "an exterior",
+     "clean",
+     "shows",
+     "the",
+     "care"
+    ]
+   ]
+  ],
+  "1738": [
+   [
+    "The country's independence was achieved after the struggle.",
+    [
+     "the independence",
+     "of the country",
+     "was achieved",
+     "after",
+     "the struggle"
+    ]
+   ],
+   [
+    "The independence of the judiciary is important for justice.",
+    [
+     "the independence",
+     "of the judiciary",
+     "important",
+     "for",
+     "the justice"
+    ]
+   ],
+   [
+    "Full independence strengthened the state's power.",
+    [
+     "an independence",
+     "complete",
+     "strengthened",
+     "the",
+     "power",
+     "of the state"
+    ]
+   ]
+  ],
+  "1739": [
+   [
+    "The workers' demand for wages is clear.",
+    [
+     "the demand",
+     "of the workers",
+     "for wages",
+     "clear"
+    ]
+   ],
+   [
+    "The students presented a new demand to the director.",
+    [
+     "a demand",
+     "new",
+     "they presented it",
+     "the students",
+     "to the director"
+    ]
+   ],
+   [
+    "The demand for rights continues in society.",
+    [
+     "the demand",
+     "for rights",
+     "continues",
+     "in",
+     "the society"
+    ]
+   ]
+  ],
+  "1740": [
+   [
+    "The man's intention is good toward everyone.",
+    [
+     "the intention",
+     "of the man",
+     "good",
+     "toward",
+     "everyone"
+    ]
+   ],
+   [
+    "A sincere intention showed in the work.",
+    [
+     "an intention",
+     "sincere",
+     "showed itself",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The travel plan changed at the last moment.",
+    [
+     "the intention",
+     "of the travel",
+     "changed",
+     "at",
+     "the moment",
+     "last"
+    ]
+   ]
+  ],
+  "1741": [
+   [
+    "The employee bought himself a new computer.",
+    [
+     "a computer",
+     "new",
+     "he bought it",
+     "the employee"
+    ]
+   ],
+   [
+    "The office's computer works fast.",
+    [
+     "the computer",
+     "of the office",
+     "works",
+     "fast"
+    ]
+   ],
+   [
+    "A powerful computer needs cooling.",
+    [
+     "a computer",
+     "powerful",
+     "needs",
+     "cooling",
+     "cooling"
+    ]
+   ]
+  ],
+  "1742": [
+   [
+    "A lot of information was collected at the center.",
+    [
+     "information",
+     "much",
+     "was collected",
+     "in",
+     "the center"
+    ]
+   ],
+   [
+    "The travel information can be found on the website.",
+    [
+     "the information",
+     "of the travel",
+     "can be found",
+     "on",
+     "the website"
+    ]
+   ],
+   [
+    "The expert gave correct information.",
+    [
+     "information",
+     "correct",
+     "he gave it",
+     "the expert"
+    ]
+   ]
+  ],
+  "1743": [
+   [
+    "A wide celestial sphere adorned the night sky.",
+    [
+     "a sphere",
+     "wide",
+     "adorned",
+     "the sky",
+     "of the night"
+    ]
+   ],
+   [
+    "The sphere of the planets rotates regularly.",
+    [
+     "the sphere",
+     "of the planets",
+     "rotates",
+     "regularly"
+    ]
+   ],
+   [
+    "A famous astronomer studied the stars.",
+    [
+     "an astronomer",
+     "famous",
+     "studied",
+     "the stars"
+    ]
+   ]
+  ],
+  "1744": [
+   [
+    "The guest service is good at the hotel.",
+    [
+     "the service",
+     "for the guests",
+     "good",
+     "in",
+     "the hotel"
+    ]
+   ],
+   [
+    "Serving society is an honor for the young man.",
+    [
+     "the service",
+     "to the society",
+     "an honor",
+     "for the young man"
+    ]
+   ],
+   [
+    "The seller provided quick service.",
+    [
+     "a service",
+     "quick",
+     "he rendered it",
+     "the seller"
+    ]
+   ]
+  ],
+  "1745": [
+   [
+    "The writer's article was published in the newspaper.",
+    [
+     "the article",
+     "of the writer",
+     "was published",
+     "in",
+     "the newspaper"
+    ]
+   ],
+   [
+    "The doctor recommended a useful article.",
+    [
+     "an article",
+     "useful",
+     "recommended",
+     "it",
+     "the doctor"
+    ]
+   ],
+   [
+    "The economic article aroused interest.",
+    [
+     "the article",
+     "of the economy",
+     "aroused",
+     "the interest"
+    ]
+   ]
+  ],
+  "1746": [
+   [
+    "The teacher explained a clear example.",
+    [
+     "an example",
+     "clear",
+     "he explained it",
+     "the teacher"
+    ]
+   ],
+   [
+    "The example of success encourages everyone.",
+    [
+     "the example",
+     "of the success",
+     "encourages",
+     "everyone"
+    ]
+   ],
+   [
+    "The researcher mentioned a good example in the book.",
+    [
+     "an example",
+     "good",
+     "he mentioned it",
+     "the researcher",
+     "in",
+     "the book"
+    ]
+   ]
+  ],
+  "1747": [
+   [
+    "The collection of books is large in the library.",
+    [
+     "the collection",
+     "of the books",
+     "large",
+     "in",
+     "the library"
+    ]
+   ],
+   [
+    "The group of students gathered in the classroom.",
+    [
+     "the group",
+     "of the students",
+     "gathered",
+     "in",
+     "the classroom"
+    ]
+   ],
+   [
+    "A new group was formed for the work.",
+    [
+     "a group",
+     "new",
+     "was formed",
+     "for the work"
+    ]
+   ]
+  ],
+  "1748": [
+   [
+    "The employees' activity is visible in the factory.",
+    [
+     "the activity",
+     "of the employees",
+     "visible",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "A sports activity is organized at the club.",
+    [
+     "an activity",
+     "sporting",
+     "is organized",
+     "in",
+     "the club"
+    ]
+   ],
+   [
+    "The market's bustle increased in the morning.",
+    [
+     "the activity",
+     "of the market",
+     "increased",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1749": [
+   [
+    "The southern region is rich in oranges.",
+    [
+     "the region",
+     "of the south",
+     "rich",
+     "in oranges"
+    ]
+   ],
+   [
+    "A wide region extends to the sea.",
+    [
+     "a region",
+     "wide",
+     "extends",
+     "to",
+     "the sea"
+    ]
+   ],
+   [
+    "The northern region is famous for tourism.",
+    [
+     "the region",
+     "of the north",
+     "famous",
+     "for tourism"
+    ]
+   ]
+  ],
+  "1750": [
+   [
+    "An old fortress stands on top of the mountain.",
+    [
+     "a fortress",
+     "old",
+     "stands",
+     "on top of",
+     "the mountain"
+    ]
+   ],
+   [
+    "The city's fortress was defended in the war.",
+    [
+     "the fortress",
+     "of the city",
+     "was defended",
+     "in",
+     "the war"
+    ]
+   ],
+   [
+    "A strong fortress protected the inhabitants from danger.",
+    [
+     "a fortress",
+     "strong",
+     "protected",
+     "the inhabitants",
+     "from",
+     "the danger"
+    ]
+   ]
+  ]
+ }
+}
