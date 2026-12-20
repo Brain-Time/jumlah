@@ -1,0 +1,1809 @@
+{
+ "words": {
+  "1951": [
+   "homeland"
+  ],
+  "1952": [
+   "issue / publication"
+  ],
+  "1953": [
+   "economy"
+  ],
+  "1954": [
+   "objection"
+  ],
+  "1955": [
+   "use"
+  ],
+  "1956": [
+   "election / selection"
+  ],
+  "1957": [
+   "advisor"
+  ],
+  "1958": [
+   "summary"
+  ],
+  "1959": [
+   "creed / conviction"
+  ],
+  "1960": [
+   "trust"
+  ],
+  "1961": [
+   "enthusiasm"
+  ],
+  "1962": [
+   "extent / expanse"
+  ],
+  "1963": [
+   "wound"
+  ],
+  "1964": [
+   "lifespan / age"
+  ],
+  "1965": [
+   "kindness / gentleness"
+  ],
+  "1966": [
+   "attempt"
+  ],
+  "1967": [
+   "certainty"
+  ],
+  "1968": [
+   "standing / prestige"
+  ],
+  "1969": [
+   "knot"
+  ],
+  "1970": [
+   "detail / elaboration"
+  ],
+  "1971": [
+   "behavior"
+  ],
+  "1972": [
+   "reading / recitation"
+  ],
+  "1973": [
+   "rank / level"
+  ],
+  "1974": [
+   "heat"
+  ],
+  "1975": [
+   "optimism"
+  ],
+  "1976": [
+   "just"
+  ],
+  "1977": [
+   "bold"
+  ],
+  "1978": [
+   "patient"
+  ],
+  "1979": [
+   "grateful"
+  ],
+  "1980": [
+   "fertile"
+  ],
+  "1981": [
+   "content"
+  ],
+  "1982": [
+   "difficult"
+  ],
+  "1983": [
+   "enthusiastic"
+  ],
+  "1984": [
+   "modest"
+  ],
+  "1985": [
+   "envious"
+  ],
+  "1986": [
+   "lazy"
+  ],
+  "1987": [
+   "radiant / cheerful"
+  ],
+  "1988": [
+   "witty / refined"
+  ],
+  "1989": [
+   "hospitable / spacious"
+  ],
+  "1990": [
+   "perceptive / seeing"
+  ],
+  "1991": [
+   "hospitable"
+  ],
+  "1992": [
+   "in front"
+  ],
+  "1993": [
+   "early"
+  ],
+  "1994": [
+   "publicly"
+  ],
+  "1995": [
+   "secretly"
+  ],
+  "1996": [
+   "there"
+  ],
+  "1997": [
+   "perhaps"
+  ],
+  "1998": [
+   "soon / urgently"
+  ],
+  "1999": [
+   "during"
+  ],
+  "2000": [
+   "despite"
+  ]
+ },
+ "sentences": {
+  "1951": [
+   [
+    "A person’s homeland is dear to him in a foreign land.",
+    [
+     "the homeland",
+     "of the person",
+     "is dear",
+     "to him",
+     "in",
+     "the foreign land"
+    ]
+   ],
+   [
+    "The traveler often mentions a beautiful homeland.",
+    [
+     "a homeland",
+     "beautiful",
+     "mentions it",
+     "the traveler",
+     "often"
+    ]
+   ],
+   [
+    "The ancestors’ homeland remained in the heart.",
+    [
+     "the homeland",
+     "of the ancestors",
+     "remained",
+     "in the",
+     "heart"
+    ]
+   ]
+  ],
+  "1952": [
+   [
+    "The publication of the book was delayed until next month.",
+    [
+     "the publication",
+     "of the book",
+     "was delayed",
+     "until",
+     "the month",
+     "next"
+    ]
+   ],
+   [
+    "A new edition was published on the website.",
+    [
+     "an edition",
+     "new",
+     "was published",
+     "on",
+     "the website"
+    ]
+   ],
+   [
+    "The newspaper is issued daily in the city.",
+    [
+     "the issuing",
+     "of the newspaper",
+     "is daily",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "1953": [
+   [
+    "The country’s economy is growing fast in recent years.",
+    [
+     "the economy",
+     "of the country",
+     "grows",
+     "fast",
+     "in",
+     "the years"
+    ]
+   ],
+   [
+    "A strong economy raises the citizens’ standard of living.",
+    [
+     "an economy",
+     "strong",
+     "raises",
+     "the level",
+     "of the citizens"
+    ]
+   ],
+   [
+    "The market economy changes because of the crises.",
+    [
+     "the economy",
+     "of the market",
+     "changes",
+     "because of",
+     "the crises"
+    ]
+   ]
+  ],
+  "1954": [
+   [
+    "The worker’s objection changed the decision in the factory.",
+    [
+     "the objection",
+     "of the worker",
+     "changed",
+     "the decision",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The lawyer raised a strong objection in court.",
+    [
+     "an objection",
+     "strong",
+     "raised",
+     "the lawyer",
+     "in",
+     "court"
+    ]
+   ],
+   [
+    "The neighbor’s objection called off the party at night.",
+    [
+     "the objection",
+     "of the neighbor",
+     "called off",
+     "the party",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "1955": [
+   [
+    "Using the phone is forbidden in the classroom.",
+    [
+     "the use",
+     "of the phone",
+     "is forbidden",
+     "in the",
+     "classroom"
+    ]
+   ],
+   [
+    "A useful use of the tools saves time.",
+    [
+     "a use",
+     "useful",
+     "of the tools",
+     "saves",
+     "time"
+    ]
+   ],
+   [
+    "Energy consumption rises in the future.",
+    [
+     "the consumption",
+     "of energy",
+     "rises",
+     "in",
+     "the future"
+    ]
+   ]
+  ],
+  "1956": [
+   [
+    "The election of the president is new in the country this year.",
+    [
+     "the election",
+     "of the president",
+     "is new",
+     "in the",
+     "country",
+     "this",
+     "year"
+    ]
+   ],
+   [
+    "A fair election was held by the center in the cities.",
+    [
+     "an election",
+     "fair",
+     "carried out",
+     "the center",
+     "in",
+     "the cities"
+    ]
+   ],
+   [
+    "The assembly’s election proceeded in an orderly way in the hall.",
+    [
+     "the election",
+     "of the assembly",
+     "proceeded",
+     "in an orderly way",
+     "in",
+     "the hall"
+    ]
+   ]
+  ],
+  "1957": [
+   [
+    "The government’s advisor gave important advice.",
+    [
+     "the advisor",
+     "of the government",
+     "gave",
+     "advice",
+     "important"
+    ]
+   ],
+   [
+    "An experienced advisor helped solve the problem.",
+    [
+     "an advisor",
+     "experienced",
+     "helped",
+     "in",
+     "the solution",
+     "of the problem"
+    ]
+   ],
+   [
+    "The administrative advisor works in his office.",
+    [
+     "the advisor",
+     "of the administration",
+     "works",
+     "in",
+     "his office"
+    ]
+   ]
+  ],
+  "1958": [
+   [
+    "The summary of the book is useful for the readers.",
+    [
+     "the summary",
+     "of the book",
+     "is useful",
+     "for the readers"
+    ]
+   ],
+   [
+    "The researcher wrote a clear summary in the journal.",
+    [
+     "a summary",
+     "clear",
+     "wrote it",
+     "the researcher",
+     "in",
+     "the journal"
+    ]
+   ],
+   [
+    "The news summary is broadcast daily on television.",
+    [
+     "the summary",
+     "of the news",
+     "is broadcast",
+     "on",
+     "television",
+     "daily"
+    ]
+   ]
+  ],
+  "1959": [
+   [
+    "A person’s conviction influences his behavior.",
+    [
+     "the conviction",
+     "of the person",
+     "influences",
+     "his",
+     "behavior"
+    ]
+   ],
+   [
+    "A strong creed gives the heart peace.",
+    [
+     "a creed",
+     "strong",
+     "gives",
+     "to the heart",
+     "peace"
+    ]
+   ],
+   [
+    "The people’s faith is firmly rooted in the land.",
+    [
+     "the faith",
+     "of the people",
+     "is firmly rooted",
+     "in",
+     "the land"
+    ]
+   ]
+  ],
+  "1960": [
+   [
+    "The father’s trust in his son is great at work.",
+    [
+     "the trust",
+     "of the father",
+     "in his son",
+     "is great",
+     "at",
+     "work"
+    ]
+   ],
+   [
+    "Mutual trust between the two partners in the project.",
+    [
+     "a trust",
+     "mutual",
+     "between",
+     "the two partners",
+     "in the",
+     "project"
+    ]
+   ],
+   [
+    "The public’s trust in the government is growing.",
+    [
+     "the trust",
+     "of the public",
+     "in",
+     "the government",
+     "is growing"
+    ]
+   ]
+  ],
+  "1961": [
+   [
+    "The audience’s enthusiasm is high in the game.",
+    [
+     "the enthusiasm",
+     "of the audience",
+     "is high",
+     "in the",
+     "game"
+    ]
+   ],
+   [
+    "Strong enthusiasm showed on the children’s faces.",
+    [
+     "an enthusiasm",
+     "strong",
+     "showed itself",
+     "in",
+     "the faces",
+     "of the children"
+    ]
+   ],
+   [
+    "The employees’ enthusiasm shows in their daily work.",
+    [
+     "the enthusiasm",
+     "of the employees",
+     "shows itself",
+     "in",
+     "the work",
+     "daily"
+    ]
+   ]
+  ],
+  "1962": [
+   [
+    "The expanse of the desert is very wide on the earth.",
+    [
+     "the expanse",
+     "of the desert",
+     "is wide",
+     "very",
+     "on",
+     "the earth"
+    ]
+   ],
+   [
+    "A long stretch extends to the end of the road.",
+    [
+     "a stretch",
+     "long",
+     "extends",
+     "up",
+     "to the end",
+     "of the road"
+    ]
+   ],
+   [
+    "The city’s expansion grows outward every year.",
+    [
+     "the expansion",
+     "of the city",
+     "grows",
+     "every",
+     "year",
+     "toward",
+     "the outside"
+    ]
+   ]
+  ],
+  "1963": [
+   [
+    "The fighter’s wound is old, but it hurts.",
+    [
+     "the wound",
+     "of the fighter",
+     "is old",
+     "but it",
+     "hurts",
+     "painfully"
+    ]
+   ],
+   [
+    "A slight wound struck the boy’s leg during the game.",
+    [
+     "a wound",
+     "slight",
+     "struck",
+     "the leg",
+     "of the boy",
+     "during",
+     "the game"
+    ]
+   ],
+   [
+    "The brother’s wound suddenly bled in the hospital.",
+    [
+     "the wound",
+     "of the brother",
+     "bled",
+     "suddenly",
+     "in the",
+     "hospital"
+    ]
+   ]
+  ],
+  "1964": [
+   [
+    "A person’s lifespan is lengthened by good health.",
+    [
+     "the lifespan",
+     "of the person",
+     "is lengthened",
+     "through health",
+     "good"
+    ]
+   ],
+   [
+    "Allah gave the family a blessed life.",
+    [
+     "a life",
+     "blessed",
+     "gave",
+     "Allah",
+     "it",
+     "to the",
+     "family"
+    ]
+   ],
+   [
+    "The age of the building is very old in the city.",
+    [
+     "the age",
+     "of the building",
+     "is old",
+     "very",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "1965": [
+   [
+    "The teacher’s gentleness with the pupils is well known at school.",
+    [
+     "the gentleness",
+     "of the teacher",
+     "with",
+     "the pupils",
+     "is known",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "The guest showed great kindness to the family.",
+    [
+     "a kindness",
+     "great",
+     "showed it",
+     "the guest",
+     "toward",
+     "the family"
+    ]
+   ],
+   [
+    "The Lord’s gentleness embraces everyone in the world.",
+    [
+     "the gentleness",
+     "of the Lord",
+     "embraces",
+     "everyone",
+     "in",
+     "the world"
+    ]
+   ]
+  ],
+  "1966": [
+   [
+    "The worker’s attempt finished the project on time.",
+    [
+     "the attempt",
+     "of the worker",
+     "finished",
+     "the project",
+     "in",
+     "time"
+    ]
+   ],
+   [
+    "A new attempt helped improve the result.",
+    [
+     "an attempt",
+     "new",
+     "helped",
+     "in",
+     "the improvement",
+     "of the result"
+    ]
+   ],
+   [
+    "The young man’s attempt at swimming succeeded.",
+    [
+     "the attempt",
+     "of the young man",
+     "at",
+     "swimming",
+     "succeeded"
+    ]
+   ]
+  ],
+  "1967": [
+   [
+    "The believer’s certainty is strong in prayer.",
+    [
+     "the certainty",
+     "of the believer",
+     "is strong",
+     "in the",
+     "prayer"
+    ]
+   ],
+   [
+    "A firm certainty in the heart removes doubt.",
+    [
+     "a certainty",
+     "firm",
+     "in the",
+     "heart",
+     "removes",
+     "the doubt"
+    ]
+   ],
+   [
+    "The scientist’s certainty about the truth drives him to work.",
+    [
+     "the certainty",
+     "of the scientist",
+     "about the truth",
+     "drives him",
+     "to work"
+    ]
+   ]
+  ],
+  "1968": [
+   [
+    "The city’s prestige grew thanks to the monuments.",
+    [
+     "the prestige",
+     "of the city",
+     "grew",
+     "through",
+     "the monuments"
+    ]
+   ],
+   [
+    "The scholar has great standing among the people.",
+    [
+     "a standing",
+     "great",
+     "of the scholar",
+     "among",
+     "the people"
+    ]
+   ],
+   [
+    "The family’s honor rests on good deeds.",
+    [
+     "the honor",
+     "of the family",
+     "rests",
+     "on",
+     "the deeds",
+     "good"
+    ]
+   ]
+  ],
+  "1969": [
+   [
+    "The rope’s knot is tight and does not come loose easily.",
+    [
+     "the knot",
+     "of the rope",
+     "is tight",
+     "not",
+     "comes loose",
+     "easily"
+    ]
+   ],
+   [
+    "The scientist solved a puzzling knot in the research.",
+    [
+     "a knot",
+     "puzzling",
+     "solved it",
+     "the scientist",
+     "in",
+     "the research"
+    ]
+   ],
+   [
+    "The knot between the two brothers loosened after the long talk.",
+    [
+     "the knot",
+     "of the two brothers",
+     "loosened",
+     "after",
+     "the talk",
+     "long"
+    ]
+   ]
+  ],
+  "1970": [
+   [
+    "The elaboration of the plan is clear in the meeting.",
+    [
+     "the elaboration",
+     "of the plan",
+     "is clear",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "A precise detail made the project successful.",
+    [
+     "a detail",
+     "precise",
+     "made",
+     "the project",
+     "successful"
+    ]
+   ],
+   [
+    "The elaboration of the story pleased everyone in the circle.",
+    [
+     "the elaboration",
+     "of the story",
+     "pleased",
+     "everyone",
+     "in",
+     "the circle"
+    ]
+   ]
+  ],
+  "1971": [
+   [
+    "A person’s behavior reflects his character.",
+    [
+     "the behavior",
+     "of the person",
+     "reflects",
+     "his character"
+    ]
+   ],
+   [
+    "Everyone loves good behavior.",
+    [
+     "a behavior",
+     "good",
+     "love it",
+     "everyone"
+    ]
+   ],
+   [
+    "The employees’ conduct improved in the company.",
+    [
+     "the conduct",
+     "of the employees",
+     "improved",
+     "in",
+     "the company"
+    ]
+   ]
+  ],
+  "1972": [
+   [
+    "Reading the book is good for the mind.",
+    [
+     "the reading",
+     "of the book",
+     "is useful",
+     "for the mind"
+    ]
+   ],
+   [
+    "Careful reading helps the reader understand.",
+    [
+     "a reading",
+     "careful",
+     "helps",
+     "the reader",
+     "in",
+     "understanding"
+    ]
+   ],
+   [
+    "Reading the news begins in the morning.",
+    [
+     "the reading",
+     "of the news",
+     "begins",
+     "in the",
+     "morning"
+    ]
+   ]
+  ],
+  "1973": [
+   [
+    "The worker’s rank rose after his effort.",
+    [
+     "the rank",
+     "of the worker",
+     "rose",
+     "after",
+     "the effort"
+    ]
+   ],
+   [
+    "The employee strives for a high rank.",
+    [
+     "a rank",
+     "high",
+     "strives for",
+     "the employee"
+    ]
+   ],
+   [
+    "The ruler’s standing is old in the state.",
+    [
+     "the standing",
+     "of the ruler",
+     "is old",
+     "in the",
+     "state"
+    ]
+   ]
+  ],
+  "1974": [
+   [
+    "The heat of the weather increases every year in summer.",
+    [
+     "the heat",
+     "of the weather",
+     "increases",
+     "in the",
+     "summer",
+     "every",
+     "year"
+    ]
+   ],
+   [
+    "Intense heat affected the farm.",
+    [
+     "a heat",
+     "intense",
+     "affected",
+     "on",
+     "the farm"
+    ]
+   ],
+   [
+    "The water temperature in the vessel is high.",
+    [
+     "the temperature",
+     "of the water",
+     "in the",
+     "vessel",
+     "is high"
+    ]
+   ]
+  ],
+  "1975": [
+   [
+    "The man’s optimism made life easier.",
+    [
+     "the optimism",
+     "of the man",
+     "made",
+     "the life",
+     "easier"
+    ]
+   ],
+   [
+    "Beautiful optimism lights the way in the darkness.",
+    [
+     "an optimism",
+     "beautiful",
+     "lights up",
+     "the way",
+     "in",
+     "the darkness"
+    ]
+   ],
+   [
+    "The worker’s optimism affects his performance at work.",
+    [
+     "the optimism",
+     "of the worker",
+     "affects",
+     "on",
+     "his performance",
+     "at",
+     "the work"
+    ]
+   ]
+  ],
+  "1976": [
+   [
+    "The judge is just in his ruling between the people.",
+    [
+     "just",
+     "the judge",
+     "in the",
+     "ruling",
+     "between",
+     "the people"
+    ]
+   ],
+   [
+    "The administration is just in distributing the resources.",
+    [
+     "just",
+     "the administration",
+     "in",
+     "the distribution",
+     "of the resources"
+    ]
+   ],
+   [
+    "The ruler is just in his daily decisions.",
+    [
+     "just",
+     "the ruler",
+     "in",
+     "his decisions",
+     "daily"
+    ]
+   ]
+  ],
+  "1977": [
+   [
+    "The soldier is bold in battle.",
+    [
+     "bold",
+     "the soldier",
+     "in",
+     "the battle"
+    ]
+   ],
+   [
+    "The woman is bold in demanding her rights.",
+    [
+     "bold",
+     "the woman",
+     "in the",
+     "demanding",
+     "of the right"
+    ]
+   ],
+   [
+    "The researcher is bold in the new discovery.",
+    [
+     "bold",
+     "the researcher",
+     "in",
+     "the discovery",
+     "new"
+    ]
+   ]
+  ],
+  "1978": [
+   [
+    "The worker is patient in the face of hardship.",
+    [
+     "patient",
+     "the worker",
+     "in the face of",
+     "the",
+     "hardships"
+    ]
+   ],
+   [
+    "The mother is patient in raising the children.",
+    [
+     "patient",
+     "the mother",
+     "in",
+     "the upbringing",
+     "of the children"
+    ]
+   ],
+   [
+    "The old man is patient in prayer for a long time.",
+    [
+     "patient",
+     "the old man",
+     "in the",
+     "prayer",
+     "long"
+    ]
+   ]
+  ],
+  "1979": [
+   [
+    "The man is grateful for the small help.",
+    [
+     "grateful",
+     "the man",
+     "for the help",
+     "small"
+    ]
+   ],
+   [
+    "The family is grateful for the good neighbors.",
+    [
+     "grateful",
+     "the family",
+     "for the neighbors",
+     "good"
+    ]
+   ],
+   [
+    "The employee is grateful for the chance to learn.",
+    [
+     "grateful",
+     "the employee",
+     "for the opportunity",
+     "of learning"
+    ]
+   ]
+  ],
+  "1980": [
+   [
+    "The field is fertile in the season.",
+    [
+     "fertile",
+     "the field",
+     "in",
+     "the season"
+    ]
+   ],
+   [
+    "The soil is fertile in the fertile valley.",
+    [
+     "fertile",
+     "the soil",
+     "in the",
+     "valley",
+     "fertile"
+    ]
+   ],
+   [
+    "The climate is fertile in spring for cultivation.",
+    [
+     "fertile",
+     "the climate",
+     "in the",
+     "spring",
+     "for cultivation"
+    ]
+   ]
+  ],
+  "1981": [
+   [
+    "The poor man is content with the little he has to live on.",
+    [
+     "content",
+     "the poor man",
+     "with the little",
+     "of",
+     "sustenance"
+    ]
+   ],
+   [
+    "The woman is content with the money she has.",
+    [
+     "content",
+     "the woman",
+     "with the",
+     "what she has",
+     "of",
+     "money"
+    ]
+   ],
+   [
+    "The old man is content with the simple life.",
+    [
+     "content",
+     "the old man",
+     "with the life",
+     "simple"
+    ]
+   ]
+  ],
+  "1982": [
+   [
+    "The road is difficult in the high mountains.",
+    [
+     "difficult",
+     "the road",
+     "in",
+     "the mountains",
+     "high"
+    ]
+   ],
+   [
+    "The task is difficult for the workers in the factory.",
+    [
+     "difficult",
+     "the task",
+     "for",
+     "the workers",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "Reaching the village is difficult in winter.",
+    [
+     "difficult",
+     "the reaching",
+     "of",
+     "the village",
+     "in",
+     "winter"
+    ]
+   ]
+  ],
+  "1983": [
+   [
+    "The young man is enthusiastic about sports in the club.",
+    [
+     "enthusiastic",
+     "the young man",
+     "about sports",
+     "in the",
+     "club"
+    ]
+   ],
+   [
+    "The workers are enthusiastic about the new project.",
+    [
+     "enthusiastic",
+     "the workers",
+     "about the project",
+     "new"
+    ]
+   ],
+   [
+    "The group is enthusiastic about the innovative idea.",
+    [
+     "enthusiastic",
+     "the group",
+     "about the idea",
+     "innovative"
+    ]
+   ]
+  ],
+  "1984": [
+   [
+    "The scholar is modest despite his vast knowledge.",
+    [
+     "modest",
+     "the scholar",
+     "despite",
+     "his knowledge",
+     "vast"
+    ]
+   ],
+   [
+    "The woman is modest in her dress and her speech.",
+    [
+     "modest",
+     "the woman",
+     "in",
+     "her dress",
+     "and her speech"
+    ]
+   ],
+   [
+    "The director is modest with the workers in the factory.",
+    [
+     "modest",
+     "the director",
+     "with",
+     "the workers",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "1985": [
+   [
+    "The neighbor is envious of his successful neighbor.",
+    [
+     "envious",
+     "the neighbor",
+     "of",
+     "his neighbor",
+     "successful"
+    ]
+   ],
+   [
+    "The sister is envious of her sister’s happiness.",
+    [
+     "envious",
+     "the sister",
+     "of",
+     "the happiness",
+     "of her sister"
+    ]
+   ],
+   [
+    "The worker is envious of his friend’s promotion.",
+    [
+     "envious",
+     "the worker",
+     "of",
+     "the rise",
+     "of his friend"
+    ]
+   ]
+  ],
+  "1986": [
+   [
+    "The pupil is lazy about doing his duties.",
+    [
+     "lazy",
+     "the pupil",
+     "in",
+     "doing",
+     "of the duties"
+    ]
+   ],
+   [
+    "The maid is lazy about cleaning the house.",
+    [
+     "lazy",
+     "the maid",
+     "in",
+     "cleaning",
+     "of the house"
+    ]
+   ],
+   [
+    "The worker is lazy in the workshop every day.",
+    [
+     "lazy",
+     "the worker",
+     "in",
+     "the workshop",
+     "every",
+     "day"
+    ]
+   ]
+  ],
+  "1987": [
+   [
+    "The face is radiant at seeing friends.",
+    [
+     "radiant",
+     "the face",
+     "at",
+     "seeing",
+     "of the friends"
+    ]
+   ],
+   [
+    "The garden is radiant in spring with flowers.",
+    [
+     "radiant",
+     "the garden",
+     "in the",
+     "spring",
+     "with the flowers"
+    ]
+   ],
+   [
+    "The day is cheerful on the feast day with the family.",
+    [
+     "cheerful",
+     "the day",
+     "on the",
+     "feast",
+     "with",
+     "the family"
+    ]
+   ]
+  ],
+  "1988": [
+   [
+    "The boy is witty in his conversation with the guests.",
+    [
+     "witty",
+     "the boy",
+     "in",
+     "his conversation",
+     "with",
+     "the guests"
+    ]
+   ],
+   [
+    "The story the grandfather told is charming.",
+    [
+     "charming",
+     "the story",
+     "that",
+     "he told it",
+     "the grandfather"
+    ]
+   ],
+   [
+    "The situation in the comedy is funny.",
+    [
+     "funny",
+     "the situation",
+     "in",
+     "the comedy",
+     "of the comedy"
+    ]
+   ]
+  ],
+  "1989": [
+   [
+    "The place is welcoming in the new club.",
+    [
+     "welcoming",
+     "the place",
+     "in the",
+     "club",
+     "new"
+    ]
+   ],
+   [
+    "The hall is spacious with its wide seats.",
+    [
+     "spacious",
+     "the hall",
+     "with the seats",
+     "wide"
+    ]
+   ],
+   [
+    "The hotel is roomy with its many rooms.",
+    [
+     "roomy",
+     "the hotel",
+     "with the rooms",
+     "many"
+    ]
+   ]
+  ],
+  "1990": [
+   [
+    "The father is perceptive of his sons’ needs.",
+    [
+     "perceptive",
+     "the father",
+     "of the needs",
+     "of his sons"
+    ]
+   ],
+   [
+    "The woman is farsighted in the family’s affairs.",
+    [
+     "farsighted",
+     "the woman",
+     "in the affairs",
+     "of the family"
+    ]
+   ],
+   [
+    "The director is farsighted about the company’s future.",
+    [
+     "farsighted",
+     "the director",
+     "about the future",
+     "of the company"
+    ]
+   ]
+  ],
+  "1991": [
+   [
+    "The man is hospitable; he receives guests with joy.",
+    [
+     "hospitable",
+     "the man",
+     "receives",
+     "the guests",
+     "with joy"
+    ]
+   ],
+   [
+    "The family is hospitable; it honors the visitors in its home.",
+    [
+     "hospitable",
+     "the family",
+     "honors",
+     "the visitors",
+     "in",
+     "its home"
+    ]
+   ],
+   [
+    "The villagers are hospitable to strangers.",
+    [
+     "hospitable",
+     "the people",
+     "of the village",
+     "to the strangers"
+    ]
+   ]
+  ],
+  "1992": [
+   [
+    "The boy stood waiting in front of the door.",
+    [
+     "in front of",
+     "the door",
+     "stood",
+     "the boy",
+     "waited"
+    ]
+   ],
+   [
+    "The teacher sat at the front of the row.",
+    [
+     "at the front of",
+     "the row",
+     "sat",
+     "the teacher"
+    ]
+   ],
+   [
+    "The seats were placed in front of the office.",
+    [
+     "in front of",
+     "the office",
+     "were placed",
+     "the seats"
+    ]
+   ]
+  ],
+  "1993": [
+   [
+    "The farmer wakes up early to work in the field.",
+    [
+     "early",
+     "wakes up",
+     "the farmer",
+     "for work",
+     "in the",
+     "field"
+    ]
+   ],
+   [
+    "The pupils go to school early.",
+    [
+     "early",
+     "go",
+     "the pupils",
+     "to",
+     "school"
+    ]
+   ],
+   [
+    "The markets in the city open early.",
+    [
+     "early",
+     "are opened",
+     "the markets",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "1994": [
+   [
+    "The president announced his decision publicly before the people.",
+    [
+     "publicly",
+     "announced",
+     "the president",
+     "his decision",
+     "before",
+     "the people"
+    ]
+   ],
+   [
+    "The goods were displayed openly in the shop window.",
+    [
+     "openly",
+     "were displayed",
+     "the goods",
+     "in",
+     "the window",
+     "of the shop"
+    ]
+   ],
+   [
+    "The news was published openly in the newspaper.",
+    [
+     "openly",
+     "was published",
+     "the news",
+     "in",
+     "the newspaper"
+    ]
+   ]
+  ],
+  "1995": [
+   [
+    "The employee spoke secretly with his friend at work.",
+    [
+     "secretly",
+     "spoke",
+     "the employee",
+     "with",
+     "his friend",
+     "at",
+     "work"
+    ]
+   ],
+   [
+    "The meeting between the two leaders took place secretly at night.",
+    [
+     "secretly",
+     "took place",
+     "the meeting",
+     "between",
+     "the two leaders",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The boy secretly hid the gift under the bed.",
+    [
+     "secretly",
+     "hid",
+     "the boy",
+     "the gift",
+     "under",
+     "the bed"
+    ]
+   ]
+  ],
+  "1996": [
+   [
+    "There is a beautiful house at the end of the street.",
+    [
+     "there",
+     "a house",
+     "beautiful",
+     "at the",
+     "end",
+     "of the street"
+    ]
+   ],
+   [
+    "The friends met there after a long time.",
+    [
+     "there",
+     "met",
+     "the friends",
+     "after",
+     "time",
+     "long"
+    ]
+   ],
+   [
+    "The big shop is located there near the square.",
+    [
+     "there",
+     "is located",
+     "the shop",
+     "big",
+     "near",
+     "the square"
+    ]
+   ]
+  ],
+  "1997": [
+   [
+    "Perhaps the rain will come this evening.",
+    [
+     "perhaps",
+     "comes",
+     "the rain",
+     "in the",
+     "evening",
+     "today"
+    ]
+   ],
+   [
+    "Perhaps the project will succeed after the great effort.",
+    [
+     "perhaps",
+     "succeeds",
+     "the project",
+     "after",
+     "the effort",
+     "great"
+    ]
+   ],
+   [
+    "Perhaps the family will travel next month.",
+    [
+     "perhaps",
+     "travels",
+     "the family",
+     "in the",
+     "month",
+     "next"
+    ]
+   ]
+  ],
+  "1998": [
+   [
+    "Soon the director gave the answer to the question.",
+    [
+     "soon",
+     "gave",
+     "the director",
+     "the answer",
+     "to",
+     "the question"
+    ]
+   ],
+   [
+    "Soon the road in the city center will be repaired.",
+    [
+     "soon",
+     "is repaired",
+     "the road",
+     "in",
+     "the center",
+     "of the city"
+    ]
+   ],
+   [
+    "Soon the traveler returns to his house.",
+    [
+     "soon",
+     "returns",
+     "the traveler",
+     "to",
+     "his house"
+    ]
+   ]
+  ],
+  "1999": [
+   [
+    "During work the employee sat in his office.",
+    [
+     "during",
+     "the work",
+     "sat",
+     "the employee",
+     "in",
+     "his office"
+    ]
+   ],
+   [
+    "During the conversation everyone understood the idea.",
+    [
+     "during",
+     "the conversation",
+     "understood",
+     "everyone",
+     "the idea"
+    ]
+   ],
+   [
+    "During the trip the tourists photographed the landscapes.",
+    [
+     "during",
+     "the trip",
+     "photographed",
+     "the tourists",
+     "the landscapes"
+    ]
+   ]
+  ],
+  "2000": [
+   [
+    "Despite the rain the boy went to school.",
+    [
+     "despite",
+     "the rain",
+     "went",
+     "the boy",
+     "to",
+     "school"
+    ]
+   ],
+   [
+    "Despite the tiredness the worker finished the work.",
+    [
+     "despite",
+     "the tiredness",
+     "finished",
+     "the worker",
+     "the work"
+    ]
+   ],
+   [
+    "Despite the difficulties the traveler reached the house.",
+    [
+     "despite",
+     "the difficulties",
+     "reached",
+     "the traveler",
+     "the",
+     "house"
+    ]
+   ]
+  ]
+ }
+}
