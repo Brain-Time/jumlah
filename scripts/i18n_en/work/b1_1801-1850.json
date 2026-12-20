@@ -1,0 +1,1698 @@
+{
+ "words": {
+  "1801": [
+   "social"
+  ],
+  "1802": [
+   "economic"
+  ],
+  "1803": [
+   "political"
+  ],
+  "1804": [
+   "exceptional"
+  ],
+  "1805": [
+   "main / principal"
+  ],
+  "1806": [
+   "global / worldwide"
+  ],
+  "1807": [
+   "historic / archaeological"
+  ],
+  "1808": [
+   "lying / false"
+  ],
+  "1809": [
+   "bright / radiant"
+  ],
+  "1810": [
+   "hard / solid"
+  ],
+  "1811": [
+   "unharmed / safe"
+  ],
+  "1812": [
+   "last"
+  ],
+  "1813": [
+   "following / subsequent"
+  ],
+  "1814": [
+   "remaining"
+  ],
+  "1815": [
+   "complete / total"
+  ],
+  "1816": [
+   "exciting"
+  ],
+  "1817": [
+   "material"
+  ],
+  "1818": [
+   "moderate / mild"
+  ],
+  "1819": [
+   "visible / apparent"
+  ],
+  "1820": [
+   "wide / spacious"
+  ],
+  "1821": [
+   "similar"
+  ],
+  "1822": [
+   "changeable / variable"
+  ],
+  "1823": [
+   "independent"
+  ],
+  "1824": [
+   "comprehensive"
+  ],
+  "1825": [
+   "abundant / ample"
+  ],
+  "1826": [
+   "copious / abundant"
+  ],
+  "1827": [
+   "sturdy / stable"
+  ],
+  "1828": [
+   "firmly rooted / established"
+  ],
+  "1829": [
+   "incapable / helpless"
+  ],
+  "1830": [
+   "illiterate / uneducated"
+  ],
+  "1831": [
+   "first / firstly"
+  ],
+  "1832": [
+   "secondly"
+  ],
+  "1833": [
+   "thirdly"
+  ],
+  "1834": [
+   "fourthly"
+  ],
+  "1835": [
+   "currently"
+  ],
+  "1836": [
+   "recently"
+  ],
+  "1837": [
+   "very"
+  ],
+  "1838": [
+   "in the morning"
+  ],
+  "1839": [
+   "daily"
+  ],
+  "1840": [
+   "little"
+  ],
+  "1841": [
+   "partially"
+  ],
+  "1842": [
+   "completely / totally"
+  ],
+  "1843": [
+   "actually / in fact"
+  ],
+  "1844": [
+   "overall / in total"
+  ],
+  "1845": [
+   "regarding / concerning"
+  ],
+  "1846": [
+   "opposite / facing"
+  ],
+  "1847": [
+   "in the middle of"
+  ],
+  "1848": [
+   "carry out / execute",
+   "the execution"
+  ],
+  "1849": [
+   "make lawful / dissolve",
+   "the dissolution"
+  ],
+  "1850": [
+   "take out / produce",
+   "the removal / production"
+  ]
+ },
+ "sentences": {
+  "1801": [
+   [
+    "The work at the club is social.",
+    [
+     "social",
+     "the work",
+     "in",
+     "the club"
+    ]
+   ],
+   [
+    "The help in the village is social.",
+    [
+     "social",
+     "the help",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The activity at school is social.",
+    [
+     "social",
+     "the activity",
+     "in",
+     "the school"
+    ]
+   ]
+  ],
+  "1802": [
+   [
+    "Growth in the country is economic.",
+    [
+     "economic",
+     "the growth",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "The new project in the city is economic.",
+    [
+     "economic",
+     "the project",
+     "new",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The decisions at the bank are economic.",
+    [
+     "economic",
+     "the decisions",
+     "in",
+     "the bank"
+    ]
+   ]
+  ],
+  "1803": [
+   [
+    "The speech in parliament is political.",
+    [
+     "political",
+     "the speech",
+     "in",
+     "the parliament"
+    ]
+   ],
+   [
+    "The negotiations between the states are political.",
+    [
+     "political",
+     "the negotiations",
+     "between",
+     "the states"
+    ]
+   ],
+   [
+    "The activity in the party is political.",
+    [
+     "political",
+     "the activity",
+     "in",
+     "the party"
+    ]
+   ]
+  ],
+  "1804": [
+   [
+    "The success in this competition is exceptional.",
+    [
+     "exceptional",
+     "the success",
+     "in",
+     "this",
+     "competition"
+    ]
+   ],
+   [
+    "The strength in sport is exceptional.",
+    [
+     "exceptional",
+     "the strength",
+     "in",
+     "the sport"
+    ]
+   ],
+   [
+    "Last year's allowance is exceptional.",
+    [
+     "exceptional",
+     "the grant",
+     "in",
+     "the year",
+     "past"
+    ]
+   ]
+  ],
+  "1805": [
+   [
+    "The main posts in the government.",
+    [
+     "main",
+     "the posts",
+     "in",
+     "the government"
+    ]
+   ],
+   [
+    "The main topic in the meeting.",
+    [
+     "main",
+     "the topic",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The main task at work today.",
+    [
+     "main",
+     "the task",
+     "in",
+     "the work",
+     "today"
+    ]
+   ]
+  ],
+  "1806": [
+   [
+    "The spread in the future is global.",
+    [
+     "global",
+     "the spread",
+     "in",
+     "the future"
+    ]
+   ],
+   [
+    "The problem in the modern age is global.",
+    [
+     "global",
+     "the problem",
+     "in",
+     "the age",
+     "modern"
+    ]
+   ],
+   [
+    "The interest in the environment is global.",
+    [
+     "global",
+     "the interest",
+     "in the environment"
+    ]
+   ]
+  ],
+  "1807": [
+   [
+    "The old house in the city is historic.",
+    [
+     "historic",
+     "the house",
+     "old",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The buildings in Sanaa are historic.",
+    [
+     "historic",
+     "the buildings",
+     "in",
+     "Sanaa"
+    ]
+   ],
+   [
+    "The palace in the middle of the country is historic.",
+    [
+     "historic",
+     "the palace",
+     "in",
+     "the middle",
+     "of the country"
+    ]
+   ]
+  ],
+  "1808": [
+   [
+    "The news we heard is false.",
+    [
+     "false",
+     "the news",
+     "which",
+     "we heard"
+    ]
+   ],
+   [
+    "The promises in the campaign are false.",
+    [
+     "false",
+     "the promises",
+     "in",
+     "the campaign"
+    ]
+   ],
+   [
+    "The man is lying in his answer.",
+    [
+     "lying",
+     "the man",
+     "in",
+     "his answer"
+    ]
+   ]
+  ],
+  "1809": [
+   [
+    "The light is bright early in the morning.",
+    [
+     "bright",
+     "the light",
+     "in",
+     "the morning",
+     "early"
+    ]
+   ],
+   [
+    "The colors in the picture are radiant.",
+    [
+     "radiant",
+     "the colors",
+     "in",
+     "the picture"
+    ]
+   ],
+   [
+    "The light is bright in the new room.",
+    [
+     "bright",
+     "the light",
+     "in",
+     "the room",
+     "new"
+    ]
+   ]
+  ],
+  "1810": [
+   [
+    "The iron is hard in the old structure.",
+    [
+     "hard",
+     "the iron",
+     "in",
+     "the building",
+     "old"
+    ]
+   ],
+   [
+    "The will is firm in the face of difficulties.",
+    [
+     "hard",
+     "the will",
+     "facing",
+     "the",
+     "difficulties"
+    ]
+   ],
+   [
+    "The wood in this piece of furniture is hard.",
+    [
+     "hard",
+     "the wood",
+     "in",
+     "this",
+     "furniture"
+    ]
+   ]
+  ],
+  "1811": [
+   [
+    "The boy is unharmed after the accident.",
+    [
+     "unharmed",
+     "the boy",
+     "after",
+     "the accident"
+    ]
+   ],
+   [
+    "The goods are intact in the warehouse.",
+    [
+     "intact",
+     "the goods",
+     "in",
+     "the storehouse"
+    ]
+   ],
+   [
+    "The place is free of dangers.",
+    [
+     "free",
+     "the place",
+     "from",
+     "dangers"
+    ]
+   ]
+  ],
+  "1812": [
+   [
+    "This lesson is the last in the book.",
+    [
+     "last",
+     "this",
+     "lesson",
+     "in",
+     "the book"
+    ]
+   ],
+   [
+    "That day is the last of the month.",
+    [
+     "last",
+     "that",
+     "day",
+     "in",
+     "the month"
+    ]
+   ],
+   [
+    "This night is the last of winter.",
+    [
+     "last",
+     "this",
+     "night",
+     "in",
+     "the winter"
+    ]
+   ]
+  ],
+  "1813": [
+   [
+    "The news following the introduction.",
+    [
+     "following",
+     "the news",
+     "after",
+     "the introduction"
+    ]
+   ],
+   [
+    "The door following the entrance.",
+    [
+     "following",
+     "the door",
+     "after",
+     "the entrance"
+    ]
+   ],
+   [
+    "The days after the festival.",
+    [
+     "following",
+     "the days",
+     "after",
+     "the festival"
+    ]
+   ]
+  ],
+  "1814": [
+   [
+    "Little food is left in the container.",
+    [
+     "remaining",
+     "little",
+     "of",
+     "food",
+     "in",
+     "the vessel"
+    ]
+   ],
+   [
+    "The water is left in the cup.",
+    [
+     "remaining",
+     "the water",
+     "in",
+     "the cup"
+    ]
+   ],
+   [
+    "There is time left for the work in the evening.",
+    [
+     "remaining",
+     "the time",
+     "for the work",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1815": [
+   [
+    "Attendance in class is complete.",
+    [
+     "complete",
+     "the attendance",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "The accounting is complete at the end of the month.",
+    [
+     "complete",
+     "the accounting",
+     "at",
+     "the end",
+     "of the month"
+    ]
+   ],
+   [
+    "Health is complete after the treatment.",
+    [
+     "complete",
+     "the health",
+     "after",
+     "the treatment"
+    ]
+   ]
+  ],
+  "1816": [
+   [
+    "The scene in the city is exciting.",
+    [
+     "exciting",
+     "the scene",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The story in the book is exciting.",
+    [
+     "exciting",
+     "the story",
+     "in",
+     "the book"
+    ]
+   ],
+   [
+    "The news in the newspaper is exciting.",
+    [
+     "exciting",
+     "the news",
+     "in",
+     "the newspaper"
+    ]
+   ]
+  ],
+  "1817": [
+   [
+    "The support in the project is material.",
+    [
+     "material",
+     "the support",
+     "in",
+     "the project"
+    ]
+   ],
+   [
+    "The needs in the house are material.",
+    [
+     "material",
+     "the needs",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The interest in profit is material.",
+    [
+     "material",
+     "the interest",
+     "in profit"
+    ]
+   ]
+  ],
+  "1818": [
+   [
+    "The weather is mild in spring.",
+    [
+     "mild",
+     "the weather",
+     "in",
+     "the spring"
+    ]
+   ],
+   [
+    "The temperature is moderate in the evening.",
+    [
+     "moderate",
+     "the temperature",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The opinion in the discussion is moderate.",
+    [
+     "moderate",
+     "the opinion",
+     "in",
+     "the discussion"
+    ]
+   ]
+  ],
+  "1819": [
+   [
+    "The effect is visible on the face.",
+    [
+     "visible",
+     "the effect",
+     "in",
+     "the face"
+    ]
+   ],
+   [
+    "The advantages are apparent at the beginning.",
+    [
+     "visible",
+     "the advantages",
+     "in",
+     "the beginning"
+    ]
+   ],
+   [
+    "The star is visible in the sky.",
+    [
+     "visible",
+     "the star",
+     "in",
+     "the sky"
+    ]
+   ]
+  ],
+  "1820": [
+   [
+    "The square in the city center is wide.",
+    [
+     "wide",
+     "the square",
+     "in",
+     "the center",
+     "of the city"
+    ]
+   ],
+   [
+    "The fields around the village are wide.",
+    [
+     "wide",
+     "the fields",
+     "around",
+     "the village"
+    ]
+   ],
+   [
+    "The office in the new building is spacious.",
+    [
+     "spacious",
+     "the office",
+     "in",
+     "the building",
+     "new"
+    ]
+   ]
+  ],
+  "1821": [
+   [
+    "The two brothers are similar in appearance.",
+    [
+     "similar",
+     "the two brothers",
+     "in",
+     "the appearance"
+    ]
+   ],
+   [
+    "The stories in the books are similar.",
+    [
+     "similar",
+     "the stories",
+     "in",
+     "the books"
+    ]
+   ],
+   [
+    "The two opinions in the meeting are similar.",
+    [
+     "similar",
+     "the two opinions",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1822": [
+   [
+    "The weather is changeable in winter.",
+    [
+     "changeable",
+     "the weather",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The prices on the market are variable.",
+    [
+     "variable",
+     "the prices",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The patient's mood is changeable.",
+    [
+     "changeable",
+     "the mood",
+     "with",
+     "the sick"
+    ]
+   ]
+  ],
+  "1823": [
+   [
+    "The opinion in the decision is independent.",
+    [
+     "independent",
+     "the opinion",
+     "in",
+     "the decision"
+    ]
+   ],
+   [
+    "The authority is independent in its work.",
+    [
+     "independent",
+     "the authority",
+     "in",
+     "its work"
+    ]
+   ],
+   [
+    "The research at the university is independent.",
+    [
+     "independent",
+     "the research",
+     "at",
+     "the university"
+    ]
+   ]
+  ],
+  "1824": [
+   [
+    "The report in the meeting is comprehensive.",
+    [
+     "comprehensive",
+     "the report",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The treatment in the hospital is comprehensive.",
+    [
+     "comprehensive",
+     "the treatment",
+     "in",
+     "the hospital"
+    ]
+   ],
+   [
+    "The reform at the school is comprehensive.",
+    [
+     "comprehensive",
+     "the reform",
+     "in",
+     "the school"
+    ]
+   ]
+  ],
+  "1825": [
+   [
+    "The money in the household kitty is plentiful.",
+    [
+     "plentiful",
+     "the money",
+     "in",
+     "the box",
+     "of the house"
+    ]
+   ],
+   [
+    "The opportunities in the big city are plentiful.",
+    [
+     "plentiful",
+     "the opportunities",
+     "in",
+     "the city",
+     "big"
+    ]
+   ],
+   [
+    "The time for reading on vacation is ample.",
+    [
+     "ample",
+     "the time",
+     "for the reading",
+     "in",
+     "the vacation"
+    ]
+   ]
+  ],
+  "1826": [
+   [
+    "The rain is abundant in autumn.",
+    [
+     "abundant",
+     "the rain",
+     "in",
+     "the autumn"
+    ]
+   ],
+   [
+    "The waters in the big river are plentiful.",
+    [
+     "plentiful",
+     "the waters",
+     "in",
+     "the river",
+     "big"
+    ]
+   ],
+   [
+    "The production in the factory is prolific.",
+    [
+     "abundant",
+     "the production",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "1827": [
+   [
+    "The building is sturdy in earthquakes.",
+    [
+     "sturdy",
+     "the building",
+     "in",
+     "earthquakes"
+    ]
+   ],
+   [
+    "The relationship between the friends is stable.",
+    [
+     "stable",
+     "the relationship",
+     "between",
+     "the friends"
+    ]
+   ],
+   [
+    "The rope on the ship is sturdy.",
+    [
+     "sturdy",
+     "the rope",
+     "on",
+     "the ship"
+    ]
+   ]
+  ],
+  "1828": [
+   [
+    "The knowledge is firmly rooted in the heart.",
+    [
+     "established",
+     "the knowledge",
+     "in",
+     "the heart"
+    ]
+   ],
+   [
+    "The value is established in society.",
+    [
+     "established",
+     "the value",
+     "in",
+     "the society"
+    ]
+   ],
+   [
+    "The root is deeply anchored in the earth.",
+    [
+     "deeply rooted",
+     "the root",
+     "in",
+     "the earth"
+    ]
+   ]
+  ],
+  "1829": [
+   [
+    "The poor man is unable to buy.",
+    [
+     "incapable",
+     "the poor man",
+     "of",
+     "the buying"
+    ]
+   ],
+   [
+    "The woman is unable to carry the heavy load.",
+    [
+     "incapable",
+     "the woman",
+     "of",
+     "the load",
+     "heavy"
+    ]
+   ],
+   [
+    "The sick man is unable to walk much.",
+    [
+     "incapable",
+     "the sick man",
+     "of",
+     "the walking",
+     "much"
+    ]
+   ]
+  ],
+  "1830": [
+   [
+    "The old man is illiterate; he does not read the book.",
+    [
+     "illiterate",
+     "the old man",
+     "not",
+     "reads",
+     "the book"
+    ]
+   ],
+   [
+    "The woman in the faraway village is illiterate.",
+    [
+     "illiterate",
+     "the woman",
+     "in",
+     "the village",
+     "faraway"
+    ]
+   ],
+   [
+    "The farmer is uneducated; he works in the field.",
+    [
+     "uneducated",
+     "the farmer",
+     "works",
+     "in",
+     "the field"
+    ]
+   ]
+  ],
+  "1831": [
+   [
+    "First we go to school, then we return.",
+    [
+     "first",
+     "we go",
+     "to",
+     "the school",
+     "then",
+     "we return"
+    ]
+   ],
+   [
+    "First read the question, then answer.",
+    [
+     "first",
+     "read",
+     "the question",
+     "then",
+     "answer"
+    ]
+   ],
+   [
+    "First the train arrived, then the passengers.",
+    [
+     "first",
+     "arrived",
+     "the train",
+     "then",
+     "the passengers"
+    ]
+   ]
+  ],
+  "1832": [
+   [
+    "Secondly the guest visits the museum after lunch.",
+    [
+     "secondly",
+     "visits",
+     "the guest",
+     "the museum",
+     "after",
+     "the lunch"
+    ]
+   ],
+   [
+    "Secondly we learned the rules in class.",
+    [
+     "secondly",
+     "we learned",
+     "the rules",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "Secondly the engineer attended the meeting at noon.",
+    [
+     "secondly",
+     "attended",
+     "the engineer",
+     "the meeting",
+     "at",
+     "the noon"
+    ]
+   ]
+  ],
+  "1833": [
+   [
+    "Thirdly the workers gather in the hall.",
+    [
+     "thirdly",
+     "gather",
+     "the workers",
+     "in",
+     "the hall"
+    ]
+   ],
+   [
+    "Thirdly we read the story in a loud voice.",
+    [
+     "thirdly",
+     "we read",
+     "the story",
+     "with a voice",
+     "loud"
+    ]
+   ],
+   [
+    "Thirdly the door is closed at ten o’clock.",
+    [
+     "thirdly",
+     "is closed",
+     "the door",
+     "at",
+     "ten o’clock"
+    ]
+   ]
+  ],
+  "1834": [
+   [
+    "Fourthly the tourist returns to the hotel.",
+    [
+     "fourthly",
+     "returns",
+     "the tourist",
+     "to",
+     "the hotel"
+    ]
+   ],
+   [
+    "Fourthly the lecture ends at five o’clock.",
+    [
+     "fourthly",
+     "ends",
+     "the lecture",
+     "at",
+     "five o’clock"
+    ]
+   ],
+   [
+    "Fourthly the questions were collected at the end of the page.",
+    [
+     "fourthly",
+     "were collected",
+     "the questions",
+     "at",
+     "the end",
+     "of the page"
+    ]
+   ]
+  ],
+  "1835": [
+   [
+    "At present the father lives in a new city.",
+    [
+     "currently",
+     "lives",
+     "the father",
+     "in",
+     "a city",
+     "new"
+    ]
+   ],
+   [
+    "The game is currently taking place in the stadium.",
+    [
+     "currently",
+     "takes place",
+     "the match",
+     "in",
+     "the stadium"
+    ]
+   ],
+   [
+    "Prices are currently low.",
+    [
+     "currently",
+     "are",
+     "the prices",
+     "low"
+    ]
+   ]
+  ],
+  "1836": [
+   [
+    "Recently the guest visited us in our house.",
+    [
+     "recently",
+     "visited us",
+     "the guest",
+     "in",
+     "our house"
+    ]
+   ],
+   [
+    "Recently the shop was opened at the market.",
+    [
+     "recently",
+     "was opened",
+     "the shop",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The weather in the city recently changed.",
+    [
+     "recently",
+     "changed",
+     "the weather",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "1837": [
+   [
+    "The river in the country is very long.",
+    [
+     "very",
+     "long",
+     "the river",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "The weather in winter is very cold.",
+    [
+     "very",
+     "cold",
+     "the weather",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The place is very far from the city.",
+    [
+     "very",
+     "far",
+     "the place",
+     "from",
+     "the city"
+    ]
+   ]
+  ],
+  "1838": [
+   [
+    "In the morning the farmer wakes up early.",
+    [
+     "in the morning",
+     "wakes up",
+     "the farmer",
+     "early"
+    ]
+   ],
+   [
+    "In the morning the shops at the market are opened.",
+    [
+     "in the morning",
+     "are opened",
+     "the shops",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "In the morning the employee goes out to work.",
+    [
+     "in the morning",
+     "goes out",
+     "the employee",
+     "to",
+     "the work"
+    ]
+   ]
+  ],
+  "1839": [
+   [
+    "Every day the man reads the newspaper.",
+    [
+     "daily",
+     "reads",
+     "the man",
+     "the newspaper"
+    ]
+   ],
+   [
+    "Every day the woman exercises.",
+    [
+     "daily",
+     "does",
+     "the woman",
+     "sport"
+    ]
+   ],
+   [
+    "Every day the workers gather before work.",
+    [
+     "daily",
+     "gather",
+     "the workers",
+     "before",
+     "the work"
+    ]
+   ]
+  ],
+  "1840": [
+   [
+    "There is little water in the cup today.",
+    [
+     "little",
+     "water",
+     "in",
+     "the cup",
+     "today"
+    ]
+   ],
+   [
+    "Little time remained until the end.",
+    [
+     "little",
+     "time",
+     "remained",
+     "until the end"
+    ]
+   ],
+   [
+    "The boy speaks little in front of people.",
+    [
+     "little",
+     "speaks",
+     "the boy",
+     "in front of",
+     "the people"
+    ]
+   ]
+  ],
+  "1841": [
+   [
+    "The wall partly collapsed in the earthquake.",
+    [
+     "partially",
+     "collapsed",
+     "the wall",
+     "in",
+     "the earthquake"
+    ]
+   ],
+   [
+    "The plan partly changed during the work.",
+    [
+     "partially",
+     "changed",
+     "the plan",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The cup is partly filled with water.",
+    [
+     "partially",
+     "filled",
+     "the cup",
+     "with water"
+    ]
+   ]
+  ],
+  "1842": [
+   [
+    "The computer in the office completely broke down.",
+    [
+     "completely",
+     "broke down",
+     "the computer",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The man's attitude changed completely after the conversation.",
+    [
+     "completely",
+     "changed",
+     "the attitude",
+     "of the man",
+     "after",
+     "the conversation"
+    ]
+   ],
+   [
+    "The team gathered completely in the hall.",
+    [
+     "completely",
+     "gathered",
+     "the team",
+     "in",
+     "the hall"
+    ]
+   ]
+  ],
+  "1843": [
+   [
+    "In fact success came after the effort.",
+    [
+     "actually",
+     "came",
+     "the success",
+     "after",
+     "the effort"
+    ]
+   ],
+   [
+    "In fact the meeting takes place in the room.",
+    [
+     "actually",
+     "takes place",
+     "the meeting",
+     "in",
+     "the room"
+    ]
+   ],
+   [
+    "In fact the class started at eight o’clock.",
+    [
+     "actually",
+     "began",
+     "the lesson",
+     "at",
+     "eight o’clock"
+    ]
+   ]
+  ],
+  "1844": [
+   [
+    "Overall the employees worked a lot in the office.",
+    [
+     "overall",
+     "worked",
+     "the employees",
+     "in",
+     "the office",
+     "a lot"
+    ]
+   ],
+   [
+    "In total the money was spent on the project.",
+    [
+     "overall",
+     "was spent",
+     "the money",
+     "in",
+     "the project"
+    ]
+   ],
+   [
+    "Overall everyone accepted the decision in the meeting.",
+    [
+     "overall",
+     "accepted",
+     "everyone",
+     "the decision",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1845": [
+   [
+    "Regarding the project the director met with the experts.",
+    [
+     "regarding",
+     "the project",
+     "met",
+     "the director",
+     "with the experts"
+    ]
+   ],
+   [
+    "Regarding the trip the father spoke with his son.",
+    [
+     "regarding",
+     "the trip",
+     "spoke",
+     "the father",
+     "with",
+     "his son"
+    ]
+   ],
+   [
+    "Regarding the prices the seller at the market was asked.",
+    [
+     "regarding",
+     "the prices",
+     "was asked",
+     "the seller",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "1846": [
+   [
+    "Opposite the mosque is the big shop.",
+    [
+     "opposite",
+     "the mosque",
+     "lies",
+     "the shop",
+     "big"
+    ]
+   ],
+   [
+    "Opposite the house the neighbors sat in the evening.",
+    [
+     "opposite",
+     "the house",
+     "sat",
+     "the neighbors",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The table was placed opposite the office.",
+    [
+     "opposite",
+     "the office",
+     "was placed",
+     "the table"
+    ]
+   ]
+  ],
+  "1847": [
+   [
+    "In the middle of the city stands the old monument.",
+    [
+     "in the middle of",
+     "the city",
+     "stands",
+     "the monument",
+     "old"
+    ]
+   ],
+   [
+    "In the middle of the desert the traveler found water.",
+    [
+     "in the middle of",
+     "the desert",
+     "found",
+     "the traveler",
+     "water"
+    ]
+   ],
+   [
+    "In the middle of the field the trees grew.",
+    [
+     "in the middle of",
+     "the field",
+     "grew",
+     "the trees"
+    ]
+   ]
+  ],
+  "1848": [
+   [
+    "The worker carried out the order in the factory.",
+    [
+     "carried out",
+     "the worker",
+     "the order",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The government carried out the plan successfully.",
+    [
+     "carried out",
+     "the government",
+     "the plan",
+     "successfully"
+    ]
+   ],
+   [
+    "The director carried out the decision on the same day.",
+    [
+     "carried out",
+     "the director",
+     "the decision",
+     "on",
+     "the same",
+     "day"
+    ]
+   ]
+  ],
+  "1849": [
+   [
+    "The director dissolved the meeting after an hour.",
+    [
+     "dissolved",
+     "the director",
+     "the meeting",
+     "after",
+     "an hour"
+    ]
+   ],
+   [
+    "The administration solved the problem quickly.",
+    [
+     "solved",
+     "the administration",
+     "the problem",
+     "quickly"
+    ]
+   ],
+   [
+    "The judge dissolved the company after the bankruptcy.",
+    [
+     "dissolved",
+     "the judge",
+     "the company",
+     "after",
+     "the bankruptcy"
+    ]
+   ]
+  ],
+  "1850": [
+   [
+    "The boy took the book out of the bag.",
+    [
+     "took out",
+     "the boy",
+     "the book",
+     "from",
+     "the bag"
+    ]
+   ],
+   [
+    "The principal took the files out of the drawer.",
+    [
+     "took out",
+     "the principal",
+     "the files",
+     "from",
+     "the drawer"
+    ]
+   ],
+   [
+    "The doctor pulled out the rotten tooth.",
+    [
+     "pulled out",
+     "the doctor",
+     "the tooth",
+     "rotten"
+    ]
+   ]
+  ]
+ }
+}
