@@ -1,0 +1,1787 @@
+{
+ "words": {
+  "1301": [
+   "mobile / movable"
+  ],
+  "1302": [
+   "fixed / stable"
+  ],
+  "1303": [
+   "reserve / emergency (adj.)"
+  ],
+  "1304": [
+   "abundant"
+  ],
+  "1305": [
+   "rare"
+  ],
+  "1306": [
+   "constant / permanent"
+  ],
+  "1307": [
+   "mostly / usually"
+  ],
+  "1308": [
+   "finally / lastly"
+  ],
+  "1309": [
+   "approximately"
+  ],
+  "1310": [
+   "immediately"
+  ],
+  "1311": [
+   "absolutely / at all"
+  ],
+  "1312": [
+   "relatively"
+  ],
+  "1313": [
+   "therefore"
+  ],
+  "1314": [
+   "when / as (conj.)"
+  ],
+  "1315": [
+   "without"
+  ],
+  "1316": [
+   "express / show",
+   "the expression"
+  ],
+  "1317": [
+   "annul / abolish",
+   "the annulment"
+  ],
+  "1318": [
+   "hide / conceal",
+   "the concealment"
+  ],
+  "1319": [
+   "broadcast",
+   "the broadcast"
+  ],
+  "1320": [
+   "issue / publish",
+   "the issuing"
+  ],
+  "1321": [
+   "illuminate / light up",
+   "the lighting"
+  ],
+  "1322": [
+   "return / give back",
+   "the return / repetition"
+  ],
+  "1323": [
+   "approach",
+   "the approach"
+  ],
+  "1324": [
+   "confirm",
+   "the confirmation"
+  ],
+  "1325": [
+   "cancel",
+   "the cancellation"
+  ],
+  "1326": [
+   "found / establish",
+   "the founding"
+  ],
+  "1327": [
+   "give (as a gift)",
+   "the gifting"
+  ],
+  "1328": [
+   "stop / halt",
+   "the stopping"
+  ],
+  "1329": [
+   "follow",
+   "the following / compliance"
+  ],
+  "1330": [
+   "accuse",
+   "the accusation"
+  ],
+  "1331": [
+   "strive / make an effort",
+   "the effort / diligence"
+  ],
+  "1332": [
+   "invent",
+   "the invention"
+  ],
+  "1333": [
+   "shorten / abridge",
+   "the shortening"
+  ],
+  "1334": [
+   "mix / get mixed up",
+   "the mixing"
+  ],
+  "1335": [
+   "save / put aside",
+   "the saving"
+  ],
+  "1336": [
+   "be connected / tied",
+   "the connection"
+  ],
+  "1337": [
+   "commit (a mistake)",
+   "the commission"
+  ],
+  "1338": [
+   "replace / exchange",
+   "the replacement / exchange"
+  ],
+  "1339": [
+   "exclude / make an exception",
+   "the exception"
+  ],
+  "1340": [
+   "surrender",
+   "the surrender"
+  ],
+  "1341": [
+   "prepare oneself / get ready",
+   "the preparation / readiness"
+  ],
+  "1342": [
+   "import",
+   "the import"
+  ],
+  "1343": [
+   "borrow",
+   "the borrowing"
+  ],
+  "1344": [
+   "turn around / pay attention",
+   "the turning / attention"
+  ],
+  "1345": [
+   "praise",
+   "the praising"
+  ],
+  "1346": [
+   "withdraw / pull out",
+   "the withdrawal"
+  ],
+  "1347": [
+   "turn off / bend",
+   "the turning"
+  ],
+  "1348": [
+   "be reflected",
+   "the reflection"
+  ],
+  "1349": [
+   "separate",
+   "the separation"
+  ],
+  "1350": [
+   "vibrate / shake",
+   "the vibration"
+  ]
+ },
+ "sentences": {
+  "1301": [
+   [
+    "This small device is mobile.",
+    [
+     "mobile",
+     "this",
+     "the device",
+     "the small"
+    ]
+   ],
+   [
+    "The cart is moving in the street.",
+    [
+     "moving",
+     "the cart",
+     "in",
+     "the street"
+    ]
+   ],
+   [
+    "The new door is very movable.",
+    [
+     "movable",
+     "very",
+     "the door",
+     "the new"
+    ]
+   ]
+  ],
+  "1302": [
+   [
+    "The price of the goods is stable today.",
+    [
+     "stable",
+     "the price of",
+     "the goods",
+     "today"
+    ]
+   ],
+   [
+    "The value of the currency is stable on the market.",
+    [
+     "stable",
+     "the value of",
+     "the currency",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The man's opinion is firm in the matter.",
+    [
+     "firm",
+     "the opinion of",
+     "the man",
+     "in",
+     "the matter"
+    ]
+   ]
+  ],
+  "1303": [
+   [
+    "Reserve money is for hard times.",
+    [
+     "reserve",
+     "the money",
+     "for the times",
+     "the hard"
+    ]
+   ],
+   [
+    "An emergency plan is there for all cases.",
+    [
+     "backup",
+     "a plan",
+     "for every",
+     "the cases"
+    ]
+   ],
+   [
+    "The reserve entrance is in the evening.",
+    [
+     "reserve",
+     "the entrance",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1304": [
+   [
+    "Water is abundant in the old well.",
+    [
+     "abundant",
+     "the water",
+     "in",
+     "the well",
+     "the old"
+    ]
+   ],
+   [
+    "Fruit is abundant in this season.",
+    [
+     "abundant",
+     "the fruits",
+     "in",
+     "this",
+     "the season"
+    ]
+   ],
+   [
+    "The family's income is abundant after the work.",
+    [
+     "abundant",
+     "the income of",
+     "the family",
+     "after",
+     "the work"
+    ]
+   ]
+  ],
+  "1305": [
+   [
+    "This metal is rare in the earth.",
+    [
+     "rare",
+     "this",
+     "the metal",
+     "in",
+     "the earth"
+    ]
+   ],
+   [
+    "His visits are rare this year.",
+    [
+     "rare",
+     "his visits",
+     "in",
+     "this",
+     "the year"
+    ]
+   ],
+   [
+    "It is rare for it to rain in the desert.",
+    [
+     "rare",
+     "that",
+     "rains",
+     "in",
+     "the desert"
+    ]
+   ]
+  ],
+  "1306": [
+   [
+    "The work is constant in the big factory.",
+    [
+     "constant",
+     "the work",
+     "in",
+     "the factory",
+     "the big"
+    ]
+   ],
+   [
+    "The director's supervision of the workers is constant.",
+    [
+     "constant",
+     "the supervision of",
+     "the director",
+     "the workers"
+    ]
+   ],
+   [
+    "The student's attendance in class is constant.",
+    [
+     "constant",
+     "the attendance of",
+     "the student",
+     "in",
+     "the class"
+    ]
+   ]
+  ],
+  "1307": [
+   [
+    "The weather is usually nice in spring.",
+    [
+     "mostly",
+     "is",
+     "the weather",
+     "beautiful",
+     "in",
+     "the spring"
+    ]
+   ],
+   [
+    "The workers usually go to the factory in the morning.",
+    [
+     "mostly",
+     "go",
+     "the workers",
+     "to",
+     "the factory",
+     "in the morning"
+    ]
+   ],
+   [
+    "I usually read the newspaper after breakfast.",
+    [
+     "mostly",
+     "I read",
+     "the newspaper",
+     "after",
+     "the breakfast"
+    ]
+   ]
+  ],
+  "1308": [
+   [
+    "Finally the train arrived at the station.",
+    [
+     "finally",
+     "arrived",
+     "the train",
+     "to",
+     "the station"
+    ]
+   ],
+   [
+    "Finally the student understood the hard lesson.",
+    [
+     "finally",
+     "understood",
+     "the student",
+     "the lesson",
+     "the hard"
+    ]
+   ],
+   [
+    "Finally we finished the work in the office.",
+    [
+     "finally",
+     "we finished",
+     "the work",
+     "in",
+     "the office"
+    ]
+   ]
+  ],
+  "1309": [
+   [
+    "About fifty students are in the class.",
+    [
+     "approximately",
+     "fifty",
+     "students",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "The way took about an hour.",
+    [
+     "approximately",
+     "an hour",
+     "took it",
+     "the road"
+    ]
+   ],
+   [
+    "Almost all the workers are at the meeting.",
+    [
+     "approximately",
+     "all",
+     "the workers",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1310": [
+   [
+    "Immediately the boy left the house.",
+    [
+     "immediately",
+     "left",
+     "the boy",
+     "from",
+     "the house"
+    ]
+   ],
+   [
+    "Immediately the woman opened the door for the guest.",
+    [
+     "immediately",
+     "opened",
+     "the woman",
+     "the door",
+     "for the guest"
+    ]
+   ],
+   [
+    "Immediately the expert answered the question.",
+    [
+     "immediately",
+     "answered",
+     "the expert",
+     "to",
+     "the question"
+    ]
+   ]
+  ],
+  "1311": [
+   [
+    "I do not know this man at all.",
+    [
+     "absolutely",
+     "not",
+     "I know",
+     "this",
+     "the man"
+    ]
+   ],
+   [
+    "The city is not at all like the village.",
+    [
+     "at all",
+     "not",
+     "resembles",
+     "the city",
+     "the village"
+    ]
+   ],
+   [
+    "The opinion did not change at all after the discussion.",
+    [
+     "at all",
+     "not",
+     "changed",
+     "the opinion",
+     "after",
+     "the discussion"
+    ]
+   ]
+  ],
+  "1312": [
+   [
+    "Relatively speaking, the answer is correct in this case.",
+    [
+     "relatively",
+     "the answer",
+     "correct",
+     "in",
+     "this",
+     "the case"
+    ]
+   ],
+   [
+    "Happiness is relative in a person’s life.",
+    [
+     "relative",
+     "the happiness",
+     "in",
+     "the life of",
+     "the human"
+    ]
+   ],
+   [
+    "The weather changes relatively in the region.",
+    [
+     "relatively",
+     "changes",
+     "the weather",
+     "in",
+     "the region"
+    ]
+   ]
+  ],
+  "1313": [
+   [
+    "Therefore the train was late today.",
+    [
+     "therefore",
+     "was late",
+     "the train",
+     "today"
+    ]
+   ],
+   [
+    "Therefore we repeated the lesson at home.",
+    [
+     "therefore",
+     "we repeated",
+     "the lesson",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "Therefore we study the language every day.",
+    [
+     "therefore",
+     "we study",
+     "the language",
+     "every",
+     "day"
+    ]
+   ]
+  ],
+  "1314": [
+   [
+    "When it rained, we took the umbrella.",
+    [
+     "when",
+     "rained",
+     "the sky",
+     "we took",
+     "the umbrella"
+    ]
+   ],
+   [
+    "When the sun sets, the fisherman returns.",
+    [
+     "when",
+     "sets",
+     "the sun",
+     "returns",
+     "the fisherman"
+    ]
+   ],
+   [
+    "When the boy grew up, he traveled abroad.",
+    [
+     "when",
+     "grew up",
+     "the boy",
+     "traveled",
+     "he",
+     "abroad"
+    ]
+   ]
+  ],
+  "1315": [
+   [
+    "Without water we cannot live in the desert.",
+    [
+     "without",
+     "the water",
+     "not",
+     "we can",
+     "the living",
+     "in",
+     "the desert"
+    ]
+   ],
+   [
+    "Without help the worker does not finish the work.",
+    [
+     "without",
+     "help",
+     "not",
+     "completes",
+     "the worker",
+     "the work"
+    ]
+   ],
+   [
+    "Without thinking the student answered the question.",
+    [
+     "without",
+     "thinking",
+     "answered",
+     "the student",
+     "to",
+     "the question"
+    ]
+   ]
+  ],
+  "1316": [
+   [
+    "The director expressed his opinion in the meeting.",
+    [
+     "expressed",
+     "the director",
+     "his opinion",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The guest showed his admiration for the house.",
+    [
+     "showed",
+     "the guest",
+     "his admiration",
+     "for the house"
+    ]
+   ],
+   [
+    "The woman expressed her wish to travel.",
+    [
+     "expressed",
+     "the woman",
+     "her wish",
+     "in",
+     "the travel"
+    ]
+   ]
+  ],
+  "1317": [
+   [
+    "The judge annulled the old decision.",
+    [
+     "annulled",
+     "the judge",
+     "the decision",
+     "the old"
+    ]
+   ],
+   [
+    "The director terminated the work agreement in the factory.",
+    [
+     "canceled",
+     "the director",
+     "the agreement of",
+     "the work",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The government repealed the old law.",
+    [
+     "repealed",
+     "the government",
+     "the law",
+     "the old"
+    ]
+   ]
+  ],
+  "1318": [
+   [
+    "The boy hid the secret from his father.",
+    [
+     "hid",
+     "the boy",
+     "the secret",
+     "from",
+     "his father"
+    ]
+   ],
+   [
+    "The woman hid her tears from the people.",
+    [
+     "hid",
+     "the woman",
+     "her tears",
+     "in front of",
+     "the people"
+    ]
+   ],
+   [
+    "The soldier hid his name from the director.",
+    [
+     "hid",
+     "the soldier",
+     "his name",
+     "from",
+     "the director"
+    ]
+   ]
+  ],
+  "1319": [
+   [
+    "The radio broadcast the news in the morning.",
+    [
+     "broadcast",
+     "the radio",
+     "the news",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The announcer broadcast the game's result in the evening.",
+    [
+     "broadcast",
+     "the announcer",
+     "the result of",
+     "the match",
+     "in the evening"
+    ]
+   ],
+   [
+    "The company aired a new advertisement on television.",
+    [
+     "aired",
+     "the company",
+     "an advertisement",
+     "new",
+     "on",
+     "the television"
+    ]
+   ]
+  ],
+  "1320": [
+   [
+    "The government issued a new law this year.",
+    [
+     "issued",
+     "the government",
+     "a law",
+     "new",
+     "in",
+     "the year"
+    ]
+   ],
+   [
+    "The director issued an order to close the factory.",
+    [
+     "issued",
+     "the director",
+     "an order",
+     "to close",
+     "the factory"
+    ]
+   ],
+   [
+    "The newspaper published a special issue for the festival.",
+    [
+     "published",
+     "the newspaper",
+     "an issue",
+     "special",
+     "for",
+     "the festival"
+    ]
+   ]
+  ],
+  "1321": [
+   [
+    "The man lit the room with the lamp.",
+    [
+     "lit",
+     "the man",
+     "the room",
+     "with the lamp"
+    ]
+   ],
+   [
+    "The moon lit the sky on the clear night.",
+    [
+     "lit",
+     "the moon",
+     "the sky",
+     "in",
+     "the night",
+     "the clear"
+    ]
+   ],
+   [
+    "The sun lit the fields in the early morning.",
+    [
+     "lit",
+     "the sun",
+     "the fields",
+     "in",
+     "the morning",
+     "early"
+    ]
+   ]
+  ],
+  "1322": [
+   [
+    "The student returned the book to the library.",
+    [
+     "returned",
+     "the student",
+     "the book",
+     "to",
+     "the library"
+    ]
+   ],
+   [
+    "The woman gave the money back to its owner.",
+    [
+     "returned",
+     "the woman",
+     "the money",
+     "to",
+     "its owner"
+    ]
+   ],
+   [
+    "The coach repeated the players' exercises at the club.",
+    [
+     "repeated",
+     "the coach",
+     "the exercises of",
+     "the players",
+     "in",
+     "the club"
+    ]
+   ]
+  ],
+  "1323": [
+   [
+    "The guest approached the door in the evening.",
+    [
+     "approached",
+     "the guest",
+     "to",
+     "the door",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The ship approached the port in the morning.",
+    [
+     "approached",
+     "the ship",
+     "to",
+     "the port",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "Winter approached, so the farmer prepared for sowing.",
+    [
+     "approached",
+     "the winter",
+     "so prepared",
+     "the farmer",
+     "for the sowing"
+    ]
+   ]
+  ],
+  "1324": [
+   [
+    "The president confirmed the news to the journalists.",
+    [
+     "confirmed",
+     "the president",
+     "the news",
+     "to the journalists"
+    ]
+   ],
+   [
+    "The doctor confirmed the report's accuracy.",
+    [
+     "confirmed",
+     "the doctor",
+     "the correctness of",
+     "the report"
+    ]
+   ],
+   [
+    "The employee confirmed his attendance at the meeting.",
+    [
+     "confirmed",
+     "the employee",
+     "his attendance",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1325": [
+   [
+    "The director canceled the meeting at the last moment.",
+    [
+     "canceled",
+     "the director",
+     "the meeting",
+     "in",
+     "the last",
+     "the moment"
+    ]
+   ],
+   [
+    "The government canceled the official visit.",
+    [
+     "canceled",
+     "the government",
+     "the visit",
+     "the official"
+    ]
+   ],
+   [
+    "The guide canceled the trip because of the rain.",
+    [
+     "canceled",
+     "the guide",
+     "the trip",
+     "because of",
+     "the rain"
+    ]
+   ]
+  ],
+  "1326": [
+   [
+    "The director founded a new company in the city.",
+    [
+     "founded",
+     "the director",
+     "a company",
+     "new",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The government established a school in the village.",
+    [
+     "established",
+     "the government",
+     "a school",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The young man set up a website on the internet.",
+    [
+     "created",
+     "the young man",
+     "a website",
+     "on",
+     "the internet"
+    ]
+   ]
+  ],
+  "1327": [
+   [
+    "The boy gave his mother a rose.",
+    [
+     "gave",
+     "the boy",
+     "a rose",
+     "to his mother"
+    ]
+   ],
+   [
+    "The woman gave her friend a book.",
+    [
+     "gave",
+     "the woman",
+     "a book",
+     "to her friend"
+    ]
+   ],
+   [
+    "The president presented the hero with a medal.",
+    [
+     "presented",
+     "the president",
+     "a medal",
+     "to the hero"
+    ]
+   ]
+  ],
+  "1328": [
+   [
+    "The policeman stopped the car at the bus stop.",
+    [
+     "stopped",
+     "the policeman",
+     "the car",
+     "at",
+     "the stop",
+     "the bus"
+    ]
+   ],
+   [
+    "The director kept the workers from working.",
+    [
+     "stopped",
+     "the director",
+     "the workers",
+     "from",
+     "the work"
+    ]
+   ],
+   [
+    "The government halted the big project in the country.",
+    [
+     "halted",
+     "the government",
+     "the project",
+     "the big",
+     "in",
+     "the country"
+    ]
+   ]
+  ],
+  "1329": [
+   [
+    "The student followed the teacher's advice.",
+    [
+     "followed",
+     "the student",
+     "the advice of",
+     "the teacher"
+    ]
+   ],
+   [
+    "The driver followed the short road.",
+    [
+     "followed",
+     "the driver",
+     "the road",
+     "the short"
+    ]
+   ],
+   [
+    "We followed the orders in the emergency.",
+    [
+     "we followed",
+     "the orders",
+     "in",
+     "the time of",
+     "the emergency"
+    ]
+   ]
+  ],
+  "1330": [
+   [
+    "The judge accused the thief of theft.",
+    [
+     "accused",
+     "the judge",
+     "the thief",
+     "of the theft"
+    ]
+   ],
+   [
+    "The director accused the employee of laziness.",
+    [
+     "accused",
+     "the director",
+     "the employee",
+     "of the laziness"
+    ]
+   ],
+   [
+    "The woman accused the neighbor of breaking the door.",
+    [
+     "accused",
+     "the woman",
+     "the neighbor",
+     "of the breaking of",
+     "the door"
+    ]
+   ]
+  ],
+  "1331": [
+   [
+    "The student made an effort in his studies.",
+    [
+     "strove",
+     "the student",
+     "in",
+     "his lessons"
+    ]
+   ],
+   [
+    "The worker strove to finish the work.",
+    [
+     "strove",
+     "the worker",
+     "in",
+     "the completing of",
+     "the work"
+    ]
+   ],
+   [
+    "The coach worked hard on the players' training.",
+    [
+     "strove",
+     "the coach",
+     "in",
+     "the training of",
+     "the players"
+    ]
+   ]
+  ],
+  "1332": [
+   [
+    "The scientist invented a new machine.",
+    [
+     "invented",
+     "the scientist",
+     "a machine",
+     "new"
+    ]
+   ],
+   [
+    "The inventor invented a small phone.",
+    [
+     "invented",
+     "the inventor",
+     "a phone",
+     "small"
+    ]
+   ],
+   [
+    "The technician devised a plan for saving water.",
+    [
+     "invented",
+     "the technician",
+     "a plan",
+     "for the saving of",
+     "the water"
+    ]
+   ]
+  ],
+  "1333": [
+   [
+    "The writers shortened the long story.",
+    [
+     "shortened",
+     "the writers",
+     "the story",
+     "the long"
+    ]
+   ],
+   [
+    "The teacher summarized the lesson briefly in class.",
+    [
+     "summarized",
+     "the teacher",
+     "the lesson",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "We shortened the distance by taking the short road.",
+    [
+     "we shortened",
+     "the distance",
+     "in",
+     "the road",
+     "the short"
+    ]
+   ]
+  ],
+  "1334": [
+   [
+    "The water mixed with the oil in the container.",
+    [
+     "mixed",
+     "the water",
+     "with the oil",
+     "in",
+     "the container"
+    ]
+   ],
+   [
+    "The voices mingled in the crowded market.",
+    [
+     "mingled",
+     "the voices",
+     "in",
+     "the market",
+     "the full"
+    ]
+   ],
+   [
+    "The matter confused the people in the street.",
+    [
+     "confused",
+     "the matter",
+     "on",
+     "the people",
+     "in",
+     "the street"
+    ]
+   ]
+  ],
+  "1335": [
+   [
+    "The man saved money for the long trip.",
+    [
+     "saved",
+     "the man",
+     "the money",
+     "for the travel",
+     "the far"
+    ]
+   ],
+   [
+    "The family stored food for the winter.",
+    [
+     "stored",
+     "the family",
+     "the food",
+     "for the winter"
+    ]
+   ],
+   [
+    "The worker saved part of his salary every month.",
+    [
+     "saved",
+     "the worker",
+     "a part",
+     "of",
+     "the salary",
+     "every",
+     "month"
+    ]
+   ]
+  ],
+  "1336": [
+   [
+    "Success is tied to serious work.",
+    [
+     "is tied",
+     "the success",
+     "to the work",
+     "the serious"
+    ]
+   ],
+   [
+    "The train was connected to the device at the station.",
+    [
+     "was connected",
+     "the train",
+     "to the device",
+     "in",
+     "the station"
+    ]
+   ],
+   [
+    "The boy has been attached to his friend since childhood.",
+    [
+     "is attached",
+     "the boy",
+     "to his friend",
+     "since",
+     "the childhood"
+    ]
+   ]
+  ],
+  "1337": [
+   [
+    "The thief made a mistake at night.",
+    [
+     "committed",
+     "the thief",
+     "a mistake",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The driver committed an offense on the road.",
+    [
+     "committed",
+     "the driver",
+     "an offense",
+     "in",
+     "the road"
+    ]
+   ],
+   [
+    "The young man made a calculation error.",
+    [
+     "made",
+     "the young man",
+     "a mistake",
+     "in",
+     "the calculation"
+    ]
+   ]
+  ],
+  "1338": [
+   [
+    "The director replaced the old machine with a new one.",
+    [
+     "replaced",
+     "the director",
+     "the machine",
+     "the old",
+     "with a new one"
+    ]
+   ],
+   [
+    "The player replaced the broken shoe.",
+    [
+     "replaced",
+     "the player",
+     "the shoe",
+     "the broken"
+    ]
+   ],
+   [
+    "We replaced the broken piece in the office.",
+    [
+     "we replaced",
+     "the piece",
+     "the broken",
+     "in",
+     "the office"
+    ]
+   ]
+  ],
+  "1339": [
+   [
+    "The director excluded the employee from the meeting.",
+    [
+     "excluded",
+     "the director",
+     "the employee",
+     "from",
+     "the meeting"
+    ]
+   ],
+   [
+    "The government exempted the children from the law.",
+    [
+     "exempted",
+     "the government",
+     "the children",
+     "from",
+     "the law"
+    ]
+   ],
+   [
+    "We excluded the last day from the vacation.",
+    [
+     "we excluded",
+     "the day",
+     "the last",
+     "from",
+     "the vacation"
+    ]
+   ]
+  ],
+  "1340": [
+   [
+    "The soldier surrendered to the enemy in the battle.",
+    [
+     "surrendered",
+     "the soldier",
+     "to the enemy",
+     "in",
+     "the battle"
+    ]
+   ],
+   [
+    "The thief finally surrendered to the police.",
+    [
+     "surrendered",
+     "the thief",
+     "to the police",
+     "in",
+     "the end"
+    ]
+   ],
+   [
+    "After the defeat the man surrendered to fate.",
+    [
+     "surrendered",
+     "the man",
+     "to fate",
+     "after",
+     "the defeat"
+    ]
+   ]
+  ],
+  "1341": [
+   [
+    "The student prepared for the final exam.",
+    [
+     "prepared",
+     "the student",
+     "for the exam",
+     "the final"
+    ]
+   ],
+   [
+    "The army prepared for the coming battle.",
+    [
+     "prepared",
+     "the army",
+     "for the battle",
+     "the coming"
+    ]
+   ],
+   [
+    "The family prepared for the trip during the holidays.",
+    [
+     "prepared",
+     "the family",
+     "for the travel",
+     "in",
+     "the holidays"
+    ]
+   ]
+  ],
+  "1342": [
+   [
+    "The government imported wheat from abroad.",
+    [
+     "imported",
+     "the government",
+     "the wheat",
+     "from",
+     "abroad"
+    ]
+   ],
+   [
+    "The trader imported the goods from China.",
+    [
+     "imported",
+     "the trader",
+     "the goods",
+     "from",
+     "China"
+    ]
+   ],
+   [
+    "The company imported modern machines for the factory.",
+    [
+     "imported",
+     "the company",
+     "machines",
+     "modern",
+     "for the factory"
+    ]
+   ]
+  ],
+  "1343": [
+   [
+    "The man borrowed money from the bank.",
+    [
+     "borrowed",
+     "the man",
+     "money",
+     "from",
+     "the bank"
+    ]
+   ],
+   [
+    "The family borrowed a book from the library.",
+    [
+     "borrowed",
+     "the family",
+     "a book",
+     "from",
+     "the library"
+    ]
+   ],
+   [
+    "The merchant borrowed a sum to expand the business.",
+    [
+     "borrowed",
+     "the merchant",
+     "a sum",
+     "for the expanding of",
+     "the shop"
+    ]
+   ]
+  ],
+  "1344": [
+   [
+    "The boy turned toward a noise in the street.",
+    [
+     "turned",
+     "the boy",
+     "to",
+     "a sound",
+     "in",
+     "the street"
+    ]
+   ],
+   [
+    "The teacher turned to the student in class.",
+    [
+     "turned",
+     "the teacher",
+     "to",
+     "the student",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "The driver turned to the map in the car.",
+    [
+     "turned",
+     "the driver",
+     "to",
+     "the map",
+     "in",
+     "the car"
+    ]
+   ]
+  ],
+  "1345": [
+   [
+    "The director praised the diligent worker.",
+    [
+     "praised",
+     "the director",
+     "the worker",
+     "the diligent"
+    ]
+   ],
+   [
+    "The teacher praised the student's answer.",
+    [
+     "praised",
+     "the teacher",
+     "the answer of",
+     "the student"
+    ]
+   ],
+   [
+    "The newspaper praised the new book.",
+    [
+     "praised",
+     "the newspaper",
+     "the book",
+     "the new"
+    ]
+   ]
+  ],
+  "1346": [
+   [
+    "The soldier withdrew from the battle at night.",
+    [
+     "withdrew",
+     "the soldier",
+     "from",
+     "the battle",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The ambulance pulled away from the place.",
+    [
+     "withdrew",
+     "the car of",
+     "the ambulance",
+     "from",
+     "the place"
+    ]
+   ],
+   [
+    "The candidate withdrew from the elections.",
+    [
+     "withdrew",
+     "the candidate",
+     "from",
+     "the elections"
+    ]
+   ]
+  ],
+  "1347": [
+   [
+    "The road turned toward the mountain at the end.",
+    [
+     "turned",
+     "the road",
+     "toward",
+     "the mountain",
+     "in",
+     "the end"
+    ]
+   ],
+   [
+    "The man turned into the narrow alley.",
+    [
+     "turned",
+     "the man",
+     "in",
+     "the alley",
+     "the narrow"
+    ]
+   ],
+   [
+    "The ship turned toward the east.",
+    [
+     "turned",
+     "the ship",
+     "to",
+     "the east"
+    ]
+   ]
+  ],
+  "1348": [
+   [
+    "The image of the mountain was reflected in the water.",
+    [
+     "was reflected",
+     "the image of",
+     "the mountain",
+     "in",
+     "the water"
+    ]
+   ],
+   [
+    "The light was reflected on the glass.",
+    [
+     "was reflected",
+     "the light",
+     "on",
+     "the glass"
+    ]
+   ],
+   [
+    "The news was reflected in the newspaper in the morning.",
+    [
+     "was reflected",
+     "the news",
+     "in",
+     "the newspaper",
+     "in the morning"
+    ]
+   ]
+  ],
+  "1349": [
+   [
+    "The train pulled out of the station on time.",
+    [
+     "separated",
+     "the train",
+     "from",
+     "the station",
+     "in",
+     "the time"
+    ]
+   ],
+   [
+    "The boy got separated from his friend in the market.",
+    [
+     "separated",
+     "the boy",
+     "from",
+     "his friend",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The party split from the government last year.",
+    [
+     "separated",
+     "the party",
+     "from",
+     "the government",
+     "in",
+     "the year",
+     "the last"
+    ]
+   ]
+  ],
+  "1350": [
+   [
+    "The place shook from the force of the earthquake.",
+    [
+     "shook",
+     "the place",
+     "from",
+     "the force of",
+     "the earthquake"
+    ]
+   ],
+   [
+    "The bridge vibrated as the train passed.",
+    [
+     "vibrated",
+     "the bridge",
+     "at",
+     "the passing of",
+     "the train"
+    ]
+   ],
+   [
+    "The phone suddenly vibrated in the man's pocket.",
+    [
+     "vibrated",
+     "the phone",
+     "suddenly",
+     "in",
+     "the pocket of",
+     "the man"
+    ]
+   ]
+  ]
+ }
+}
