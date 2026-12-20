@@ -57,8 +57,10 @@ void main() {
       });
 
       // Frische DB (onboarding_seen nicht gesetzt): nach dem Splash erscheint
-      // der Erklär-Screen, noch nicht die Startseite.
-      expect(find.text('Willkommen bei Jumlah'), findsOneWidget);
+      // zuerst die Sprachwahl, dann (nach „Weiter“) der Erklär-Screen.
+      expect(find.text('Wähle deine Sprache'), findsOneWidget);
+      expect(find.text('Choose your language'), findsOneWidget);
+      expect(find.text('Willkommen bei Jumlah'), findsNothing);
       expect(find.text('Sprachniveau A1 · Grundstufe'), findsNothing);
 
       // DB-Abfragen zwingend in runAsync (echte SQLite-I/O hängt sonst im
@@ -73,6 +75,20 @@ void main() {
           isNotEmpty,
         );
       });
+
+      await tester.runAsync(() async {
+        await tester.tap(find.text('Français'));
+        await tester.pump();
+        await Future<void>.delayed(const Duration(milliseconds: 300));
+        await tester.pump();
+        await tester.ensureVisible(find.byType(FilledButton));
+        await tester.pump();
+        await tester.tap(find.byType(FilledButton));
+        await tester.pump();
+        await Future<void>.delayed(const Duration(milliseconds: 300));
+        await tester.pump(const Duration(milliseconds: 400));
+      });
+      expect(find.text('Willkommen bei Jumlah'), findsOneWidget);
 
       // Abschluss des Onboardings → Startseite. Der CTA liegt im Test-Viewport
       // unterhalb des Folds → erst hinscrollen, dann tappen (HomeScreen löst

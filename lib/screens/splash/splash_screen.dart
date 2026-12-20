@@ -4,7 +4,7 @@ import '../../core/database/database_helper.dart';
 import '../../core/theme/app_theme.dart';
 import '../../l10n/l10n.dart';
 import '../home/home_screen.dart';
-import '../onboarding/onboarding_screen.dart';
+import '../language/language_select_screen.dart';
 
 /// Splash Screen (Task E2): Logo mit Fade-in auf dunklem Hintergrund,
 /// während im Hintergrund die Asset-Daten importiert werden
@@ -62,7 +62,7 @@ class _SplashScreenState extends State<SplashScreen>
     if (!mounted) {
       return;
     }
-    final next = onboardingSeen ? const HomeScreen() : const OnboardingScreen();
+    final next = onboardingSeen ? const HomeScreen() : const LanguageSelectScreen();
     Navigator.of(
       context,
     ).pushReplacement(MaterialPageRoute(builder: (_) => next));
