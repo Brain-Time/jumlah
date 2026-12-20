@@ -4310,5 +4310,4432 @@
 {
 "id": 1000,
 "translation": "straight / upright"
+},
+{
+"id": 1001,
+"translation": "try",
+"masdar_translation": "the attempt"
+},
+{
+"id": 1002,
+"translation": "offer / present",
+"masdar_translation": "the offer / presentation"
+},
+{
+"id": 1003,
+"translation": "decide / intend",
+"masdar_translation": "the decision / resolve"
+},
+{
+"id": 1004,
+"translation": "wish / desire",
+"masdar_translation": "the wish / desire"
+},
+{
+"id": 1005,
+"translation": "explode",
+"masdar_translation": "the explosion"
+},
+{
+"id": 1006,
+"translation": "drown / sink",
+"masdar_translation": "the drowning"
+},
+{
+"id": 1007,
+"translation": "perform / carry out",
+"masdar_translation": "the performance / fulfillment"
+},
+{
+"id": 1008,
+"translation": "prepare",
+"masdar_translation": "the preparation"
+},
+{
+"id": 1009,
+"translation": "allow / permit",
+"masdar_translation": "the permission"
+},
+{
+"id": 1010,
+"translation": "differ",
+"masdar_translation": "the difference"
+},
+{
+"id": 1011,
+"translation": "spend (money)",
+"masdar_translation": "the spending (of money)"
+},
+{
+"id": 1012,
+"translation": "watch",
+"masdar_translation": "the watching"
+},
+{
+"id": 1013,
+"translation": "confess / admit",
+"masdar_translation": "the confession"
+},
+{
+"id": 1014,
+"translation": "begin",
+"masdar_translation": "the beginning"
+},
+{
+"id": 1015,
+"translation": "announce",
+"masdar_translation": "the announcement"
+},
+{
+"id": 1016,
+"translation": "suggest / propose",
+"masdar_translation": "the suggestion"
+},
+{
+"id": 1017,
+"translation": "participate",
+"masdar_translation": "the participation"
+},
+{
+"id": 1018,
+"translation": "add",
+"masdar_translation": "the addition"
+},
+{
+"id": 1019,
+"translation": "benefit",
+"masdar_translation": "the benefit"
+},
+{
+"id": 1020,
+"translation": "descend",
+"masdar_translation": "the descent"
+},
+{
+"id": 1021,
+"translation": "dry / dry up",
+"masdar_translation": "the drying / dryness"
+},
+{
+"id": 1022,
+"translation": "fill up",
+"masdar_translation": "the filling up"
+},
+{
+"id": 1023,
+"translation": "deserve",
+"masdar_translation": "the deserving"
+},
+{
+"id": 1024,
+"translation": "break off / end",
+"masdar_translation": "the breaking off / end"
+},
+{
+"id": 1025,
+"translation": "change",
+"masdar_translation": "the change"
+},
+{
+"id": 1026,
+"translation": "refuse / reject",
+"masdar_translation": "the refusal"
+},
+{
+"id": 1027,
+"translation": "break",
+"masdar_translation": "the breaking"
+},
+{
+"id": 1028,
+"translation": "take care",
+"masdar_translation": "the care"
+},
+{
+"id": 1029,
+"translation": "threaten",
+"masdar_translation": "the threat"
+},
+{
+"id": 1030,
+"translation": "accomplish / complete",
+"masdar_translation": "the accomplishment"
+},
+{
+"id": 1031,
+"translation": "complete / round off",
+"masdar_translation": "the completion"
+},
+{
+"id": 1032,
+"translation": "influence / affect",
+"masdar_translation": "the influence"
+},
+{
+"id": 1033,
+"translation": "treat",
+"masdar_translation": "the treatment"
+},
+{
+"id": 1034,
+"translation": "test / examine",
+"masdar_translation": "the examination"
+},
+{
+"id": 1035,
+"translation": "clarify / explain",
+"masdar_translation": "the clarification / explanation"
+},
+{
+"id": 1036,
+"translation": "fate / destiny"
+},
+{
+"id": 1037,
+"translation": "wealth"
+},
+{
+"id": 1038,
+"translation": "job / position"
+},
+{
+"id": 1039,
+"translation": "borders"
+},
+{
+"id": 1040,
+"translation": "competition"
+},
+{
+"id": 1041,
+"translation": "guide / proof"
+},
+{
+"id": 1042,
+"translation": "ambassador"
+},
+{
+"id": 1043,
+"translation": "opinion"
+},
+{
+"id": 1044,
+"translation": "police"
+},
+{
+"id": 1045,
+"translation": "employee"
+},
+{
+"id": 1046,
+"translation": "nature"
+},
+{
+"id": 1047,
+"translation": "animal"
+},
+{
+"id": 1048,
+"translation": "plant"
+},
+{
+"id": 1049,
+"translation": "hospital"
+},
+{
+"id": 1050,
+"translation": "means / way"
+},
+{
+"id": 1051,
+"translation": "method / way"
+},
+{
+"id": 1052,
+"translation": "relationship"
+},
+{
+"id": 1053,
+"translation": "friendship"
+},
+{
+"id": 1054,
+"translation": "enmity"
+},
+{
+"id": 1055,
+"translation": "product"
+},
+{
+"id": 1056,
+"translation": "telephone"
+},
+{
+"id": 1057,
+"translation": "test / exam"
+},
+{
+"id": 1058,
+"translation": "advice"
+},
+{
+"id": 1059,
+"translation": "newspaper"
+},
+{
+"id": 1060,
+"translation": "council / assembly"
+},
+{
+"id": 1061,
+"translation": "meeting / gathering"
+},
+{
+"id": 1062,
+"translation": "citizen"
+},
+{
+"id": 1063,
+"translation": "invitation"
+},
+{
+"id": 1064,
+"translation": "dinner"
+},
+{
+"id": 1065,
+"translation": "breakfast"
+},
+{
+"id": 1066,
+"translation": "party / celebration"
+},
+{
+"id": 1067,
+"translation": "wedding"
+},
+{
+"id": 1068,
+"translation": "knife"
+},
+{
+"id": 1069,
+"translation": "fork"
+},
+{
+"id": 1070,
+"translation": "plate / dish"
+},
+{
+"id": 1071,
+"translation": "fan"
+},
+{
+"id": 1072,
+"translation": "meal"
+},
+{
+"id": 1073,
+"translation": "cup"
+},
+{
+"id": 1074,
+"translation": "milk"
+},
+{
+"id": 1075,
+"translation": "juice"
+},
+{
+"id": 1076,
+"translation": "concept"
+},
+{
+"id": 1077,
+"translation": "piece of information"
+},
+{
+"id": 1078,
+"translation": "experience"
+},
+{
+"id": 1079,
+"translation": "rule / base"
+},
+{
+"id": 1080,
+"translation": "principle"
+},
+{
+"id": 1081,
+"translation": "theory"
+},
+{
+"id": 1082,
+"translation": "experiment / experience"
+},
+{
+"id": 1083,
+"translation": "step / degree"
+},
+{
+"id": 1084,
+"translation": "phase / stage"
+},
+{
+"id": 1085,
+"translation": "unit / unity"
+},
+{
+"id": 1086,
+"translation": "kind / type"
+},
+{
+"id": 1087,
+"translation": "amount / quantity"
+},
+{
+"id": 1088,
+"translation": "number"
+},
+{
+"id": 1089,
+"translation": "source"
+},
+{
+"id": 1090,
+"translation": "value"
+},
+{
+"id": 1091,
+"translation": "ceiling / roof"
+},
+{
+"id": 1092,
+"translation": "floor / storey"
+},
+{
+"id": 1093,
+"translation": "direction"
+},
+{
+"id": 1094,
+"translation": "height / altitude"
+},
+{
+"id": 1095,
+"translation": "horizon"
+},
+{
+"id": 1096,
+"translation": "space"
+},
+{
+"id": 1097,
+"translation": "stomach"
+},
+{
+"id": 1098,
+"translation": "strength / power"
+},
+{
+"id": 1099,
+"translation": "pain"
+},
+{
+"id": 1100,
+"translation": "sleep"
+},
+{
+"id": 1101,
+"translation": "ministry"
+},
+{
+"id": 1102,
+"translation": "matter / affair"
+},
+{
+"id": 1103,
+"translation": "attribute / quality"
+},
+{
+"id": 1104,
+"translation": "hall"
+},
+{
+"id": 1105,
+"translation": "bucket"
+},
+{
+"id": 1106,
+"translation": "broom"
+},
+{
+"id": 1107,
+"translation": "hail"
+},
+{
+"id": 1108,
+"translation": "flood"
+},
+{
+"id": 1109,
+"translation": "earthquake"
+},
+{
+"id": 1110,
+"translation": "merchant"
+},
+{
+"id": 1111,
+"translation": "butcher"
+},
+{
+"id": 1112,
+"translation": "neighbors"
+},
+{
+"id": 1113,
+"translation": "companion"
+},
+{
+"id": 1114,
+"translation": "colleague"
+},
+{
+"id": 1115,
+"translation": "partner"
+},
+{
+"id": 1116,
+"translation": "tourist"
+},
+{
+"id": 1117,
+"translation": "traveler"
+},
+{
+"id": 1118,
+"translation": "passport"
+},
+{
+"id": 1119,
+"translation": "port / harbor"
+},
+{
+"id": 1120,
+"translation": "half"
+},
+{
+"id": 1121,
+"translation": "third"
+},
+{
+"id": 1122,
+"translation": "useful"
+},
+{
+"id": 1123,
+"translation": "necessary"
+},
+{
+"id": 1124,
+"translation": "suitable / appropriate"
+},
+{
+"id": 1125,
+"translation": "modern / new"
+},
+{
+"id": 1126,
+"translation": "entertaining / enjoyable"
+},
+{
+"id": 1127,
+"translation": "wonderful / splendid"
+},
+{
+"id": 1128,
+"translation": "capable / able"
+},
+{
+"id": 1129,
+"translation": "wrong / mistaken"
+},
+{
+"id": 1130,
+"translation": "high / raised"
+},
+{
+"id": 1131,
+"translation": "sufficient / enough"
+},
+{
+"id": 1132,
+"translation": "incomplete / deficient"
+},
+{
+"id": 1133,
+"translation": "late / delayed"
+},
+{
+"id": 1134,
+"translation": "unclear / mysterious"
+},
+{
+"id": 1135,
+"translation": "alone / only"
+},
+{
+"id": 1136,
+"translation": "specific / definite"
+},
+{
+"id": 1137,
+"translation": "general"
+},
+{
+"id": 1138,
+"translation": "external / foreign"
+},
+{
+"id": 1139,
+"translation": "official"
+},
+{
+"id": 1140,
+"translation": "lazy / sluggish"
+},
+{
+"id": 1141,
+"translation": "valuable / precious"
+},
+{
+"id": 1142,
+"translation": "impossible"
+},
+{
+"id": 1143,
+"translation": "final / definitive"
+},
+{
+"id": 1144,
+"translation": "last"
+},
+{
+"id": 1145,
+"translation": "first"
+},
+{
+"id": 1146,
+"translation": "always"
+},
+{
+"id": 1147,
+"translation": "sometimes"
+},
+{
+"id": 1148,
+"translation": "rarely"
+},
+{
+"id": 1149,
+"translation": "behind"
+},
+{
+"id": 1150,
+"translation": "behind / beyond"
+},
+{
+"id": 1151,
+"translation": "inquire / ask",
+"masdar_translation": "the inquiry"
+},
+{
+"id": 1152,
+"translation": "summon / call in",
+"masdar_translation": "the summoning"
+},
+{
+"id": 1153,
+"translation": "move away",
+"masdar_translation": "the distance"
+},
+{
+"id": 1154,
+"translation": "be thrifty / economize",
+"masdar_translation": "the thrift / economizing"
+},
+{
+"id": 1155,
+"translation": "take place (meeting)",
+"masdar_translation": "the taking place"
+},
+{
+"id": 1156,
+"translation": "become famous",
+"masdar_translation": "the becoming famous"
+},
+{
+"id": 1157,
+"translation": "refuse / abstain",
+"masdar_translation": "the refusal"
+},
+{
+"id": 1158,
+"translation": "endure / bear",
+"masdar_translation": "the endurance / possibility"
+},
+{
+"id": 1159,
+"translation": "enjoy",
+"masdar_translation": "the enjoyment"
+},
+{
+"id": 1160,
+"translation": "be attached / cling",
+"masdar_translation": "the attachment"
+},
+{
+"id": 1161,
+"translation": "triumph / win",
+"masdar_translation": "the victory"
+},
+{
+"id": 1162,
+"translation": "contain / accommodate",
+"masdar_translation": "the capacity / absorption"
+},
+{
+"id": 1163,
+"translation": "ask for help",
+"masdar_translation": "the request for help"
+},
+{
+"id": 1164,
+"translation": "seize / take possession",
+"masdar_translation": "the seizure"
+},
+{
+"id": 1165,
+"translation": "take revenge",
+"masdar_translation": "the revenge"
+},
+{
+"id": 1166,
+"translation": "bend / curve",
+"masdar_translation": "the bending"
+},
+{
+"id": 1167,
+"translation": "calm down / trust",
+"masdar_translation": "the calm / reassurance"
+},
+{
+"id": 1168,
+"translation": "get used to",
+"masdar_translation": "the habituation"
+},
+{
+"id": 1169,
+"translation": "imagine",
+"masdar_translation": "the imagination"
+},
+{
+"id": 1170,
+"translation": "avoid / dodge",
+"masdar_translation": "the avoidance"
+},
+{
+"id": 1171,
+"translation": "gather / assemble",
+"masdar_translation": "the gathering"
+},
+{
+"id": 1172,
+"translation": "be distributed",
+"masdar_translation": "the distribution"
+},
+{
+"id": 1173,
+"translation": "own / possess",
+"masdar_translation": "the possession"
+},
+{
+"id": 1174,
+"translation": "believe / be convinced",
+"masdar_translation": "the conviction"
+},
+{
+"id": 1175,
+"translation": "join",
+"masdar_translation": "the joining"
+},
+{
+"id": 1176,
+"translation": "keep / preserve",
+"masdar_translation": "the keeping"
+},
+{
+"id": 1177,
+"translation": "be annoyed",
+"masdar_translation": "the annoyance"
+},
+{
+"id": 1178,
+"translation": "get back / recover",
+"masdar_translation": "the recovery"
+},
+{
+"id": 1179,
+"translation": "withdraw",
+"masdar_translation": "the withdrawal"
+},
+{
+"id": 1180,
+"translation": "underestimate",
+"masdar_translation": "the underestimation"
+},
+{
+"id": 1181,
+"translation": "be cautious",
+"masdar_translation": "the caution"
+},
+{
+"id": 1182,
+"translation": "extend / stretch",
+"masdar_translation": "the extension"
+},
+{
+"id": 1183,
+"translation": "overturn / flip",
+"masdar_translation": "the overthrow / flipping"
+},
+{
+"id": 1184,
+"translation": "burn / catch fire",
+"masdar_translation": "the burning"
+},
+{
+"id": 1185,
+"translation": "wash oneself / bathe",
+"masdar_translation": "the washing"
+},
+{
+"id": 1186,
+"translation": "cooperate",
+"masdar_translation": "the cooperation"
+},
+{
+"id": 1187,
+"translation": "retreat / decline",
+"masdar_translation": "the retreat / decline"
+},
+{
+"id": 1188,
+"translation": "act / behave",
+"masdar_translation": "the action"
+},
+{
+"id": 1189,
+"translation": "be imprinted",
+"masdar_translation": "the imprint"
+},
+{
+"id": 1190,
+"translation": "investigate",
+"masdar_translation": "the investigation"
+},
+{
+"id": 1191,
+"translation": "appeal to / arbitrate",
+"masdar_translation": "the arbitration"
+},
+{
+"id": 1192,
+"translation": "join",
+"masdar_translation": "the joining"
+},
+{
+"id": 1193,
+"translation": "exploit",
+"masdar_translation": "the exploitation / yield"
+},
+{
+"id": 1194,
+"translation": "be amazed",
+"masdar_translation": "the admiration"
+},
+{
+"id": 1195,
+"translation": "be proud / feel strong",
+"masdar_translation": "the pride"
+},
+{
+"id": 1196,
+"translation": "relax",
+"masdar_translation": "the relaxation"
+},
+{
+"id": 1197,
+"translation": "be alone / stand apart",
+"masdar_translation": "the solitude"
+},
+{
+"id": 1198,
+"translation": "come to / wake up",
+"masdar_translation": "the awakening"
+},
+{
+"id": 1199,
+"translation": "resolve / firmly intend",
+"masdar_translation": "the intention"
+},
+{
+"id": 1200,
+"translation": "approve / think good",
+"masdar_translation": "the approval"
+},
+{
+"id": 1201,
+"translation": "open (intrans.)",
+"masdar_translation": "the opening"
+},
+{
+"id": 1202,
+"translation": "count / take into account",
+"masdar_translation": "the counting / consideration"
+},
+{
+"id": 1203,
+"translation": "be surprised",
+"masdar_translation": "the surprise"
+},
+{
+"id": 1204,
+"translation": "arrest",
+"masdar_translation": "the arrest"
+},
+{
+"id": 1205,
+"translation": "leave / depart",
+"masdar_translation": "the departure"
+},
+{
+"id": 1206,
+"translation": "object",
+"masdar_translation": "the objection"
+},
+{
+"id": 1207,
+"translation": "be absorbed / take (time)",
+"masdar_translation": "the absorption"
+},
+{
+"id": 1208,
+"translation": "population / inhabitants"
+},
+{
+"id": 1209,
+"translation": "reality"
+},
+{
+"id": 1210,
+"translation": "queen"
+},
+{
+"id": 1211,
+"translation": "prince / emir"
+},
+{
+"id": 1212,
+"translation": "battle"
+},
+{
+"id": 1213,
+"translation": "defeat"
+},
+{
+"id": 1214,
+"translation": "danger"
+},
+{
+"id": 1215,
+"translation": "company"
+},
+{
+"id": 1216,
+"translation": "goods / belongings"
+},
+{
+"id": 1217,
+"translation": "goods"
+},
+{
+"id": 1218,
+"translation": "loss"
+},
+{
+"id": 1219,
+"translation": "rent"
+},
+{
+"id": 1220,
+"translation": "merchandise / ware"
+},
+{
+"id": 1221,
+"translation": "budget"
+},
+{
+"id": 1222,
+"translation": "tax"
+},
+{
+"id": 1223,
+"translation": "wallet"
+},
+{
+"id": 1224,
+"translation": "prayer beads / necklace"
+},
+{
+"id": 1225,
+"translation": "field / scope"
+},
+{
+"id": 1226,
+"translation": "system / order"
+},
+{
+"id": 1227,
+"translation": "institution / foundation"
+},
+{
+"id": 1228,
+"translation": "body / authority"
+},
+{
+"id": 1229,
+"translation": "embassy"
+},
+{
+"id": 1230,
+"translation": "association"
+},
+{
+"id": 1231,
+"translation": "trade union"
+},
+{
+"id": 1232,
+"translation": "party"
+},
+{
+"id": 1233,
+"translation": "elections"
+},
+{
+"id": 1234,
+"translation": "vote"
+},
+{
+"id": 1235,
+"translation": "candidate"
+},
+{
+"id": 1236,
+"translation": "politics / policy"
+},
+{
+"id": 1237,
+"translation": "case / cause / lawsuit"
+},
+{
+"id": 1238,
+"translation": "province / governorate"
+},
+{
+"id": 1239,
+"translation": "neighborhood / proximity"
+},
+{
+"id": 1240,
+"translation": "quarter / district"
+},
+{
+"id": 1241,
+"translation": "period"
+},
+{
+"id": 1242,
+"translation": "duration / period"
+},
+{
+"id": 1243,
+"translation": "confirmation / proof"
+},
+{
+"id": 1244,
+"translation": "role / turn"
+},
+{
+"id": 1245,
+"translation": "responsibility"
+},
+{
+"id": 1246,
+"translation": "possibility"
+},
+{
+"id": 1247,
+"translation": "ability / capacity"
+},
+{
+"id": 1248,
+"translation": "capacity / capability"
+},
+{
+"id": 1249,
+"translation": "talents"
+},
+{
+"id": 1250,
+"translation": "talent / gift"
+},
+{
+"id": 1251,
+"translation": "skill"
+},
+{
+"id": 1252,
+"translation": "knowledge"
+},
+{
+"id": 1253,
+"translation": "discussion"
+},
+{
+"id": 1254,
+"translation": "dialogue"
+},
+{
+"id": 1255,
+"translation": "decision / resolution"
+},
+{
+"id": 1256,
+"translation": "proposal / suggestion"
+},
+{
+"id": 1257,
+"translation": "proposal / draft"
+},
+{
+"id": 1258,
+"translation": "implementation / execution"
+},
+{
+"id": 1259,
+"translation": "organization"
+},
+{
+"id": 1260,
+"translation": "administration / management"
+},
+{
+"id": 1261,
+"translation": "director / manager"
+},
+{
+"id": 1262,
+"translation": "chairmanship / presidency"
+},
+{
+"id": 1263,
+"translation": "post / office"
+},
+{
+"id": 1264,
+"translation": "point / dot"
+},
+{
+"id": 1265,
+"translation": "foundation / basis"
+},
+{
+"id": 1266,
+"translation": "ratio / percentage"
+},
+{
+"id": 1267,
+"translation": "development / expansion"
+},
+{
+"id": 1268,
+"translation": "improvement"
+},
+{
+"id": 1269,
+"translation": "necessity"
+},
+{
+"id": 1270,
+"translation": "benefit / interest"
+},
+{
+"id": 1271,
+"translation": "aim / purpose"
+},
+{
+"id": 1272,
+"translation": "desire / wish"
+},
+{
+"id": 1273,
+"translation": "need"
+},
+{
+"id": 1274,
+"translation": "benefit / advantage"
+},
+{
+"id": 1275,
+"translation": "harm / disadvantage"
+},
+{
+"id": 1276,
+"translation": "circumstance / condition"
+},
+{
+"id": 1277,
+"translation": "treaty / pact"
+},
+{
+"id": 1278,
+"translation": "companion / mate"
+},
+{
+"id": 1279,
+"translation": "elite"
+},
+{
+"id": 1280,
+"translation": "layer / class"
+},
+{
+"id": 1281,
+"translation": "stock / supply"
+},
+{
+"id": 1282,
+"translation": "storehouse / depot"
+},
+{
+"id": 1283,
+"translation": "standing / existing"
+},
+{
+"id": 1284,
+"translation": "united"
+},
+{
+"id": 1285,
+"translation": "single / alone"
+},
+{
+"id": 1286,
+"translation": "former / previous"
+},
+{
+"id": 1287,
+"translation": "following"
+},
+{
+"id": 1288,
+"translation": "coming / next"
+},
+{
+"id": 1289,
+"translation": "coming / upcoming"
+},
+{
+"id": 1290,
+"translation": "absent"
+},
+{
+"id": 1291,
+"translation": "accustomed / usual"
+},
+{
+"id": 1292,
+"translation": "ordinary"
+},
+{
+"id": 1293,
+"translation": "secondary"
+},
+{
+"id": 1294,
+"translation": "university-related"
+},
+{
+"id": 1295,
+"translation": "governmental"
+},
+{
+"id": 1296,
+"translation": "local"
+},
+{
+"id": 1297,
+"translation": "international"
+},
+{
+"id": 1298,
+"translation": "internal"
+},
+{
+"id": 1299,
+"translation": "contemporary"
+},
+{
+"id": 1300,
+"translation": "prominent / outstanding"
+},
+{
+"id": 1301,
+"translation": "mobile / movable"
+},
+{
+"id": 1302,
+"translation": "fixed / stable"
+},
+{
+"id": 1303,
+"translation": "reserve / emergency (adj.)"
+},
+{
+"id": 1304,
+"translation": "abundant"
+},
+{
+"id": 1305,
+"translation": "rare"
+},
+{
+"id": 1306,
+"translation": "constant / permanent"
+},
+{
+"id": 1307,
+"translation": "mostly / usually"
+},
+{
+"id": 1308,
+"translation": "finally / lastly"
+},
+{
+"id": 1309,
+"translation": "approximately"
+},
+{
+"id": 1310,
+"translation": "immediately"
+},
+{
+"id": 1311,
+"translation": "absolutely / at all"
+},
+{
+"id": 1312,
+"translation": "relatively"
+},
+{
+"id": 1313,
+"translation": "therefore"
+},
+{
+"id": 1314,
+"translation": "when / as (conj.)"
+},
+{
+"id": 1315,
+"translation": "without"
+},
+{
+"id": 1316,
+"translation": "express / show",
+"masdar_translation": "the expression"
+},
+{
+"id": 1317,
+"translation": "annul / abolish",
+"masdar_translation": "the annulment"
+},
+{
+"id": 1318,
+"translation": "hide / conceal",
+"masdar_translation": "the concealment"
+},
+{
+"id": 1319,
+"translation": "broadcast",
+"masdar_translation": "the broadcast"
+},
+{
+"id": 1320,
+"translation": "issue / publish",
+"masdar_translation": "the issuing"
+},
+{
+"id": 1321,
+"translation": "illuminate / light up",
+"masdar_translation": "the lighting"
+},
+{
+"id": 1322,
+"translation": "return / give back",
+"masdar_translation": "the return / repetition"
+},
+{
+"id": 1323,
+"translation": "approach",
+"masdar_translation": "the approach"
+},
+{
+"id": 1324,
+"translation": "confirm",
+"masdar_translation": "the confirmation"
+},
+{
+"id": 1325,
+"translation": "cancel",
+"masdar_translation": "the cancellation"
+},
+{
+"id": 1326,
+"translation": "found / establish",
+"masdar_translation": "the founding"
+},
+{
+"id": 1327,
+"translation": "give (as a gift)",
+"masdar_translation": "the gifting"
+},
+{
+"id": 1328,
+"translation": "stop / halt",
+"masdar_translation": "the stopping"
+},
+{
+"id": 1329,
+"translation": "follow",
+"masdar_translation": "the following / compliance"
+},
+{
+"id": 1330,
+"translation": "accuse",
+"masdar_translation": "the accusation"
+},
+{
+"id": 1331,
+"translation": "strive / make an effort",
+"masdar_translation": "the effort / diligence"
+},
+{
+"id": 1332,
+"translation": "invent",
+"masdar_translation": "the invention"
+},
+{
+"id": 1333,
+"translation": "shorten / abridge",
+"masdar_translation": "the shortening"
+},
+{
+"id": 1334,
+"translation": "mix / get mixed up",
+"masdar_translation": "the mixing"
+},
+{
+"id": 1335,
+"translation": "save / put aside",
+"masdar_translation": "the saving"
+},
+{
+"id": 1336,
+"translation": "be connected / tied",
+"masdar_translation": "the connection"
+},
+{
+"id": 1337,
+"translation": "commit (a mistake)",
+"masdar_translation": "the commission"
+},
+{
+"id": 1338,
+"translation": "replace / exchange",
+"masdar_translation": "the replacement / exchange"
+},
+{
+"id": 1339,
+"translation": "exclude / make an exception",
+"masdar_translation": "the exception"
+},
+{
+"id": 1340,
+"translation": "surrender",
+"masdar_translation": "the surrender"
+},
+{
+"id": 1341,
+"translation": "prepare oneself / get ready",
+"masdar_translation": "the preparation / readiness"
+},
+{
+"id": 1342,
+"translation": "import",
+"masdar_translation": "the import"
+},
+{
+"id": 1343,
+"translation": "borrow",
+"masdar_translation": "the borrowing"
+},
+{
+"id": 1344,
+"translation": "turn around / pay attention",
+"masdar_translation": "the turning / attention"
+},
+{
+"id": 1345,
+"translation": "praise",
+"masdar_translation": "the praising"
+},
+{
+"id": 1346,
+"translation": "withdraw / pull out",
+"masdar_translation": "the withdrawal"
+},
+{
+"id": 1347,
+"translation": "turn off / bend",
+"masdar_translation": "the turning"
+},
+{
+"id": 1348,
+"translation": "be reflected",
+"masdar_translation": "the reflection"
+},
+{
+"id": 1349,
+"translation": "separate",
+"masdar_translation": "the separation"
+},
+{
+"id": 1350,
+"translation": "vibrate / shake",
+"masdar_translation": "the vibration"
+},
+{
+"id": 1351,
+"translation": "congratulate / bless",
+"masdar_translation": "the blessing / congratulation"
+},
+{
+"id": 1352,
+"translation": "suffer pain",
+"masdar_translation": "the suffering"
+},
+{
+"id": 1353,
+"translation": "follow / continue",
+"masdar_translation": "the continued pursuit"
+},
+{
+"id": 1354,
+"translation": "exchange",
+"masdar_translation": "the exchange"
+},
+{
+"id": 1355,
+"translation": "challenge",
+"masdar_translation": "the challenge"
+},
+{
+"id": 1356,
+"translation": "control / master",
+"masdar_translation": "the control / mastery"
+},
+{
+"id": 1357,
+"translation": "lag behind / stay behind",
+"masdar_translation": "the lagging behind"
+},
+{
+"id": 1358,
+"translation": "taste (food)",
+"masdar_translation": "the tasting"
+},
+{
+"id": 1359,
+"translation": "recover",
+"masdar_translation": "the recovery"
+},
+{
+"id": 1360,
+"translation": "deal with / treat",
+"masdar_translation": "the dealing"
+},
+{
+"id": 1361,
+"translation": "get used to",
+"masdar_translation": "the habituation"
+},
+{
+"id": 1362,
+"translation": "wish for",
+"masdar_translation": "the wish"
+},
+{
+"id": 1363,
+"translation": "compete",
+"masdar_translation": "the competition"
+},
+{
+"id": 1364,
+"translation": "handle / consume",
+"masdar_translation": "the handling"
+},
+{
+"id": 1365,
+"translation": "get ready",
+"masdar_translation": "the preparation"
+},
+{
+"id": 1366,
+"translation": "agree / match",
+"masdar_translation": "the agreement / match"
+},
+{
+"id": 1367,
+"translation": "head toward / turn to",
+"masdar_translation": "the direction / heading"
+},
+{
+"id": 1368,
+"translation": "take over",
+"masdar_translation": "the takeover"
+},
+{
+"id": 1369,
+"translation": "determine / set",
+"masdar_translation": "the determination"
+},
+{
+"id": 1370,
+"translation": "compose / free",
+"masdar_translation": "the composing / liberation"
+},
+{
+"id": 1371,
+"translation": "achieve / realize",
+"masdar_translation": "the realization / achievement"
+},
+{
+"id": 1372,
+"translation": "deceive",
+"masdar_translation": "the deception"
+},
+{
+"id": 1373,
+"translation": "revolve / turn",
+"masdar_translation": "the turning"
+},
+{
+"id": 1374,
+"translation": "melt",
+"masdar_translation": "the melting"
+},
+{
+"id": 1375,
+"translation": "blame / censure",
+"masdar_translation": "the censure"
+},
+{
+"id": 1376,
+"translation": "review / check",
+"masdar_translation": "the review"
+},
+{
+"id": 1377,
+"translation": "record / register",
+"masdar_translation": "the recording / registration"
+},
+{
+"id": 1378,
+"translation": "rob / deprive",
+"masdar_translation": "the robbery"
+},
+{
+"id": 1379,
+"translation": "encourage",
+"masdar_translation": "the encouragement"
+},
+{
+"id": 1380,
+"translation": "fold",
+"masdar_translation": "the folding"
+},
+{
+"id": 1381,
+"translation": "punish",
+"masdar_translation": "the punishment"
+},
+{
+"id": 1382,
+"translation": "dismiss / remove",
+"masdar_translation": "the dismissal"
+},
+{
+"id": 1383,
+"translation": "compensate",
+"masdar_translation": "the compensation"
+},
+{
+"id": 1384,
+"translation": "explain / interpret",
+"masdar_translation": "the explanation / interpretation"
+},
+{
+"id": 1385,
+"translation": "loosen / undo",
+"masdar_translation": "the loosening / undoing"
+},
+{
+"id": 1386,
+"translation": "compare",
+"masdar_translation": "the comparison"
+},
+{
+"id": 1387,
+"translation": "estimate / appreciate",
+"masdar_translation": "the estimate"
+},
+{
+"id": 1388,
+"translation": "reward",
+"masdar_translation": "the reward"
+},
+{
+"id": 1389,
+"translation": "catch up with",
+"masdar_translation": "the catching up"
+},
+{
+"id": 1390,
+"translation": "wrap",
+"masdar_translation": "the wrapping"
+},
+{
+"id": 1391,
+"translation": "shine / glitter",
+"masdar_translation": "the shine"
+},
+{
+"id": 1392,
+"translation": "obtain / win",
+"masdar_translation": "the attainment"
+},
+{
+"id": 1393,
+"translation": "regret",
+"masdar_translation": "the regret"
+},
+{
+"id": 1394,
+"translation": "defeat",
+"masdar_translation": "the defeat"
+},
+{
+"id": 1395,
+"translation": "shake",
+"masdar_translation": "the shaking"
+},
+{
+"id": 1396,
+"translation": "congratulate",
+"masdar_translation": "the congratulation"
+},
+{
+"id": 1397,
+"translation": "weigh up / balance",
+"masdar_translation": "the weighing"
+},
+{
+"id": 1398,
+"translation": "agree",
+"masdar_translation": "the agreement"
+},
+{
+"id": 1399,
+"translation": "save / economize",
+"masdar_translation": "the saving"
+},
+{
+"id": 1400,
+"translation": "tool"
+},
+{
+"id": 1401,
+"translation": "wage / fee"
+},
+{
+"id": 1402,
+"translation": "style"
+},
+{
+"id": 1403,
+"translation": "feeling / sensation"
+},
+{
+"id": 1404,
+"translation": "advertisement"
+},
+{
+"id": 1405,
+"translation": "advantage / privilege"
+},
+{
+"id": 1406,
+"translation": "attention"
+},
+{
+"id": 1407,
+"translation": "interest"
+},
+{
+"id": 1408,
+"translation": "effect / influence"
+},
+{
+"id": 1409,
+"translation": "insurance"
+},
+{
+"id": 1410,
+"translation": "training / exercise"
+},
+{
+"id": 1411,
+"translation": "expression"
+},
+{
+"id": 1412,
+"translation": "twin"
+},
+{
+"id": 1413,
+"translation": "heritage"
+},
+{
+"id": 1414,
+"translation": "refrigerator"
+},
+{
+"id": 1415,
+"translation": "punishment / retribution"
+},
+{
+"id": 1416,
+"translation": "ignorance"
+},
+{
+"id": 1417,
+"translation": "little garden"
+},
+{
+"id": 1418,
+"translation": "device / apparatus"
+},
+{
+"id": 1419,
+"translation": "side / direction"
+},
+{
+"id": 1420,
+"translation": "civilization"
+},
+{
+"id": 1421,
+"translation": "basin / pool"
+},
+{
+"id": 1422,
+"translation": "share / portion"
+},
+{
+"id": 1423,
+"translation": "wisdom"
+},
+{
+"id": 1424,
+"translation": "lamb / sheep"
+},
+{
+"id": 1425,
+"translation": "summary"
+},
+{
+"id": 1426,
+"translation": "plan"
+},
+{
+"id": 1427,
+"translation": "bicycle"
+},
+{
+"id": 1428,
+"translation": "bear"
+},
+{
+"id": 1429,
+"translation": "intelligence"
+},
+{
+"id": 1430,
+"translation": "salary"
+},
+{
+"id": 1431,
+"translation": "infant / baby"
+},
+{
+"id": 1432,
+"translation": "shelf"
+},
+{
+"id": 1433,
+"translation": "livelihood / sustenance"
+},
+{
+"id": 1434,
+"translation": "alley"
+},
+{
+"id": 1435,
+"translation": "theft"
+},
+{
+"id": 1436,
+"translation": "candle"
+},
+{
+"id": 1437,
+"translation": "balcony"
+},
+{
+"id": 1438,
+"translation": "department / branch"
+},
+{
+"id": 1439,
+"translation": "guarantee"
+},
+{
+"id": 1440,
+"translation": "conscience"
+},
+{
+"id": 1441,
+"translation": "end / side"
+},
+{
+"id": 1442,
+"translation": "emotion / affection"
+},
+{
+"id": 1443,
+"translation": "consequence"
+},
+{
+"id": 1444,
+"translation": "phrase / expression"
+},
+{
+"id": 1445,
+"translation": "building"
+},
+{
+"id": 1446,
+"translation": "stupidity"
+},
+{
+"id": 1447,
+"translation": "fine"
+},
+{
+"id": 1448,
+"translation": "washing machine"
+},
+{
+"id": 1449,
+"translation": "branch"
+},
+{
+"id": 1450,
+"translation": "virtue"
+},
+{
+"id": 1451,
+"translation": "brush"
+},
+{
+"id": 1452,
+"translation": "category / group"
+},
+{
+"id": 1453,
+"translation": "judge"
+},
+{
+"id": 1454,
+"translation": "cat"
+},
+{
+"id": 1455,
+"translation": "piece"
+},
+{
+"id": 1456,
+"translation": "guarantee / sponsorship"
+},
+{
+"id": 1457,
+"translation": "morsel / bite"
+},
+{
+"id": 1458,
+"translation": "thief"
+},
+{
+"id": 1459,
+"translation": "museum"
+},
+{
+"id": 1460,
+"translation": "bakery"
+},
+{
+"id": 1461,
+"translation": "advantage"
+},
+{
+"id": 1462,
+"translation": "project"
+},
+{
+"id": 1463,
+"translation": "accused"
+},
+{
+"id": 1464,
+"translation": "engine / motor"
+},
+{
+"id": 1465,
+"translation": "document / certificate"
+},
+{
+"id": 1466,
+"translation": "comb"
+},
+{
+"id": 1467,
+"translation": "towel"
+},
+{
+"id": 1468,
+"translation": "heater"
+},
+{
+"id": 1469,
+"translation": "mood / temperament"
+},
+{
+"id": 1470,
+"translation": "ruler"
+},
+{
+"id": 1471,
+"translation": "ownership"
+},
+{
+"id": 1472,
+"translation": "inheritance"
+},
+{
+"id": 1473,
+"translation": "birth / birthday"
+},
+{
+"id": 1474,
+"translation": "area / region"
+},
+{
+"id": 1475,
+"translation": "share / portion"
+},
+{
+"id": 1476,
+"translation": "copy"
+},
+{
+"id": 1477,
+"translation": "will / testament"
+},
+{
+"id": 1478,
+"translation": "awareness / consciousness"
+},
+{
+"id": 1479,
+"translation": "representative / agent"
+},
+{
+"id": 1480,
+"translation": "document"
+},
+{
+"id": 1481,
+"translation": "orphan"
+},
+{
+"id": 1482,
+"translation": "innocent"
+},
+{
+"id": 1483,
+"translation": "slow"
+},
+{
+"id": 1484,
+"translation": "sharp"
+},
+{
+"id": 1485,
+"translation": "warm"
+},
+{
+"id": 1486,
+"translation": "dark (color)"
+},
+{
+"id": 1487,
+"translation": "thick"
+},
+{
+"id": 1488,
+"translation": "harmful"
+},
+{
+"id": 1489,
+"translation": "fresh"
+},
+{
+"id": 1490,
+"translation": "hasty / rash"
+},
+{
+"id": 1491,
+"translation": "difficult"
+},
+{
+"id": 1492,
+"translation": "stubborn"
+},
+{
+"id": 1493,
+"translation": "angry"
+},
+{
+"id": 1494,
+"translation": "light (color)"
+},
+{
+"id": 1495,
+"translation": "spoiled / corrupt"
+},
+{
+"id": 1496,
+"translation": "dirty"
+},
+{
+"id": 1497,
+"translation": "necessary / required"
+},
+{
+"id": 1498,
+"translation": "salty"
+},
+{
+"id": 1499,
+"translation": "pessimistic"
+},
+{
+"id": 1500,
+"translation": "optimistic"
+},
+{
+"id": 1501,
+"translation": "triangular"
+},
+{
+"id": 1502,
+"translation": "guilty"
+},
+{
+"id": 1503,
+"translation": "square / rectangular"
+},
+{
+"id": 1504,
+"translation": "comfortable"
+},
+{
+"id": 1505,
+"translation": "crowded"
+},
+{
+"id": 1506,
+"translation": "round"
+},
+{
+"id": 1507,
+"translation": "level / flat"
+},
+{
+"id": 1508,
+"translation": "complicated"
+},
+{
+"id": 1509,
+"translation": "worrying"
+},
+{
+"id": 1510,
+"translation": "ripe / mature"
+},
+{
+"id": 1511,
+"translation": "beneficial"
+},
+{
+"id": 1512,
+"translation": "easy"
+},
+{
+"id": 1513,
+"translation": "at all"
+},
+{
+"id": 1514,
+"translation": "while (conj.)"
+},
+{
+"id": 1515,
+"translation": "consequently"
+},
+{
+"id": 1516,
+"translation": "completely / exactly"
+},
+{
+"id": 1517,
+"translation": "where (rel. adv.)"
+},
+{
+"id": 1518,
+"translation": "especially"
+},
+{
+"id": 1519,
+"translation": "very / intensely"
+},
+{
+"id": 1520,
+"translation": "conversely / contrary"
+},
+{
+"id": 1521,
+"translation": "practically"
+},
+{
+"id": 1522,
+"translation": "in general"
+},
+{
+"id": 1523,
+"translation": "temporarily"
+},
+{
+"id": 1524,
+"translation": "directly"
+},
+{
+"id": 1525,
+"translation": "finally / definitively"
+},
+{
+"id": 1526,
+"translation": "opposite / regarding"
+},
+{
+"id": 1527,
+"translation": "about / approximately"
+},
+{
+"id": 1528,
+"translation": "during / in the course of"
+},
+{
+"id": 1529,
+"translation": "against"
+},
+{
+"id": 1530,
+"translation": "at / possessing"
+},
+{
+"id": 1531,
+"translation": "toward"
+},
+{
+"id": 1532,
+"translation": "surround / encompass",
+"masdar_translation": "the surrounding"
+},
+{
+"id": 1533,
+"translation": "look into / peruse",
+"masdar_translation": "the perusal"
+},
+{
+"id": 1534,
+"translation": "fight / combat",
+"masdar_translation": "the fight"
+},
+{
+"id": 1535,
+"translation": "manage / run",
+"masdar_translation": "the management"
+},
+{
+"id": 1536,
+"translation": "search / examine",
+"masdar_translation": "the search"
+},
+{
+"id": 1537,
+"translation": "check on / inspect",
+"masdar_translation": "the inspection"
+},
+{
+"id": 1538,
+"translation": "monitor / observe",
+"masdar_translation": "the monitoring"
+},
+{
+"id": 1539,
+"translation": "decide / spend (time)",
+"masdar_translation": "the decision"
+},
+{
+"id": 1540,
+"translation": "defeat / overcome",
+"masdar_translation": "the victory"
+},
+{
+"id": 1541,
+"translation": "cross / pass",
+"masdar_translation": "the crossing / passing"
+},
+{
+"id": 1542,
+"translation": "accompany",
+"masdar_translation": "the accompaniment"
+},
+{
+"id": 1543,
+"translation": "consult one another",
+"masdar_translation": "the consultation"
+},
+{
+"id": 1544,
+"translation": "keep / leave behind",
+"masdar_translation": "the keeping"
+},
+{
+"id": 1545,
+"translation": "entrust / appoint",
+"masdar_translation": "the entrusting"
+},
+{
+"id": 1546,
+"translation": "be able / succeed",
+"masdar_translation": "the ability / power"
+},
+{
+"id": 1547,
+"translation": "drop / let fall",
+"masdar_translation": "the dropping"
+},
+{
+"id": 1548,
+"translation": "prove",
+"masdar_translation": "the proof"
+},
+{
+"id": 1549,
+"translation": "carry out / conduct",
+"masdar_translation": "the carrying out"
+},
+{
+"id": 1550,
+"translation": "be straight / upright",
+"masdar_translation": "the straightness / integrity"
+},
+{
+"id": 1551,
+"translation": "dodge / evade",
+"masdar_translation": "the evasion"
+},
+{
+"id": 1552,
+"translation": "match / harmonize",
+"masdar_translation": "the harmony"
+},
+{
+"id": 1553,
+"translation": "work / be busy",
+"masdar_translation": "the working"
+},
+{
+"id": 1554,
+"translation": "fear",
+"masdar_translation": "the fear"
+},
+{
+"id": 1555,
+"translation": "last / continue",
+"masdar_translation": "the duration"
+},
+{
+"id": 1556,
+"translation": "do well",
+"masdar_translation": "the doing well / good deed"
+},
+{
+"id": 1557,
+"translation": "adopt (a path)",
+"masdar_translation": "the adopting (of a path)"
+},
+{
+"id": 1558,
+"translation": "occupy / keep busy",
+"masdar_translation": "the occupation"
+},
+{
+"id": 1559,
+"translation": "decide",
+"masdar_translation": "the decision / report"
+},
+{
+"id": 1560,
+"translation": "rise / ascend",
+"masdar_translation": "the rise"
+},
+{
+"id": 1561,
+"translation": "flow / pour",
+"masdar_translation": "the flowing"
+},
+{
+"id": 1562,
+"translation": "glide / flow smoothly",
+"masdar_translation": "the gliding"
+},
+{
+"id": 1563,
+"translation": "take off / pull out",
+"masdar_translation": "the takeoff"
+},
+{
+"id": 1564,
+"translation": "repeat / echo",
+"masdar_translation": "the repetition"
+},
+{
+"id": 1565,
+"translation": "repeat",
+"masdar_translation": "the repetition"
+},
+{
+"id": 1566,
+"translation": "boil",
+"masdar_translation": "the boiling"
+},
+{
+"id": 1567,
+"translation": "wonder / ask oneself",
+"masdar_translation": "the wondering"
+},
+{
+"id": 1568,
+"translation": "infer / conclude",
+"masdar_translation": "the inference"
+},
+{
+"id": 1569,
+"translation": "analyze",
+"masdar_translation": "the analysis"
+},
+{
+"id": 1570,
+"translation": "decide / settle",
+"masdar_translation": "the decision / settling"
+},
+{
+"id": 1571,
+"translation": "destroy",
+"masdar_translation": "the destruction"
+},
+{
+"id": 1572,
+"translation": "draw inspiration / take from",
+"masdar_translation": "the inspiration"
+},
+{
+"id": 1573,
+"translation": "fail",
+"masdar_translation": "the failure"
+},
+{
+"id": 1574,
+"translation": "stumble",
+"masdar_translation": "the stumbling"
+},
+{
+"id": 1575,
+"translation": "collapse",
+"masdar_translation": "the collapse"
+},
+{
+"id": 1576,
+"translation": "be agitated / sway",
+"masdar_translation": "the unrest / swaying"
+},
+{
+"id": 1577,
+"translation": "bequeath / recommend",
+"masdar_translation": "the bequest"
+},
+{
+"id": 1578,
+"translation": "hold fast / take refuge",
+"masdar_translation": "the clinging"
+},
+{
+"id": 1579,
+"translation": "preserve / safeguard",
+"masdar_translation": "the preservation"
+},
+{
+"id": 1580,
+"translation": "calm down / subside",
+"masdar_translation": "the calm"
+},
+{
+"id": 1581,
+"translation": "collapse / fall down",
+"masdar_translation": "the collapse"
+},
+{
+"id": 1582,
+"translation": "dig",
+"masdar_translation": "the digging"
+},
+{
+"id": 1583,
+"translation": "descend / slope down",
+"masdar_translation": "the descent"
+},
+{
+"id": 1584,
+"translation": "scatter",
+"masdar_translation": "the scattering"
+},
+{
+"id": 1585,
+"translation": "disperse",
+"masdar_translation": "the dispersal"
+},
+{
+"id": 1586,
+"translation": "seize / grasp",
+"masdar_translation": "the seizure / grip"
+},
+{
+"id": 1587,
+"translation": "inhale",
+"masdar_translation": "the inhalation"
+},
+{
+"id": 1588,
+"translation": "sneeze",
+"masdar_translation": "the sneezing"
+},
+{
+"id": 1589,
+"translation": "cough",
+"masdar_translation": "the cough"
+},
+{
+"id": 1590,
+"translation": "pull / drag",
+"masdar_translation": "the pulling"
+},
+{
+"id": 1591,
+"translation": "wake up",
+"masdar_translation": "the waking up"
+},
+{
+"id": 1592,
+"translation": "close",
+"masdar_translation": "the closing"
+},
+{
+"id": 1593,
+"translation": "freeze",
+"masdar_translation": "the freezing"
+},
+{
+"id": 1594,
+"translation": "freeze / solidify",
+"masdar_translation": "the solidifying"
+},
+{
+"id": 1595,
+"translation": "evaporate",
+"masdar_translation": "the evaporation"
+},
+{
+"id": 1596,
+"translation": "return / come back",
+"masdar_translation": "the return"
+},
+{
+"id": 1597,
+"translation": "tear up",
+"masdar_translation": "the tearing"
+},
+{
+"id": 1598,
+"translation": "ravage / ruin",
+"masdar_translation": "the ravaging"
+},
+{
+"id": 1599,
+"translation": "lift / carry",
+"masdar_translation": "the lifting"
+},
+{
+"id": 1600,
+"translation": "plunge / fall down",
+"masdar_translation": "the plunge"
+},
+{
+"id": 1601,
+"translation": "haggle / bargain",
+"masdar_translation": "the haggling"
+},
+{
+"id": 1602,
+"translation": "follow in succession",
+"masdar_translation": "the succession"
+},
+{
+"id": 1603,
+"translation": "split / cleave",
+"masdar_translation": "the splitting"
+},
+{
+"id": 1604,
+"translation": "strengthen",
+"masdar_translation": "the strengthening"
+},
+{
+"id": 1605,
+"translation": "widen / expand",
+"masdar_translation": "the expansion"
+},
+{
+"id": 1606,
+"translation": "give up / renounce",
+"masdar_translation": "the renunciation"
+},
+{
+"id": 1607,
+"translation": "aim at / target",
+"masdar_translation": "the targeting"
+},
+{
+"id": 1608,
+"translation": "continue / stay in touch",
+"masdar_translation": "the continuity / communication"
+},
+{
+"id": 1609,
+"translation": "continue",
+"masdar_translation": "the continuation"
+},
+{
+"id": 1610,
+"translation": "stop / refrain",
+"masdar_translation": "the stopping"
+},
+{
+"id": 1611,
+"translation": "do without",
+"masdar_translation": "the doing without"
+},
+{
+"id": 1612,
+"translation": "present / review",
+"masdar_translation": "the presentation / review"
+},
+{
+"id": 1613,
+"translation": "employ / put to use",
+"masdar_translation": "the employment"
+},
+{
+"id": 1614,
+"translation": "urge / spur on",
+"masdar_translation": "the urging"
+},
+{
+"id": 1615,
+"translation": "urge / encourage",
+"masdar_translation": "the urging"
+},
+{
+"id": 1616,
+"translation": "erect / build",
+"masdar_translation": "the erection"
+},
+{
+"id": 1617,
+"translation": "request / beg",
+"masdar_translation": "the request"
+},
+{
+"id": 1618,
+"translation": "ask permission",
+"masdar_translation": "the asking of permission"
+},
+{
+"id": 1619,
+"translation": "permit / authorize",
+"masdar_translation": "the authorization"
+},
+{
+"id": 1620,
+"translation": "license",
+"masdar_translation": "the licensing"
+},
+{
+"id": 1621,
+"translation": "permit / make lawful",
+"masdar_translation": "the permission"
+},
+{
+"id": 1622,
+"translation": "make obligatory",
+"masdar_translation": "the making obligatory"
+},
+{
+"id": 1623,
+"translation": "be necessary",
+"masdar_translation": "the necessity"
+},
+{
+"id": 1624,
+"translation": "deserve / require",
+"masdar_translation": "the deserving / requiring"
+},
+{
+"id": 1625,
+"translation": "reject / consider unlikely",
+"masdar_translation": "the rejection"
+},
+{
+"id": 1626,
+"translation": "deny / dispute",
+"masdar_translation": "the denial"
+},
+{
+"id": 1627,
+"translation": "deny / disavow",
+"masdar_translation": "the denial"
+},
+{
+"id": 1628,
+"translation": "justify",
+"masdar_translation": "the justification"
+},
+{
+"id": 1629,
+"translation": "excuse",
+"masdar_translation": "the excuse"
+},
+{
+"id": 1630,
+"translation": "forgive",
+"masdar_translation": "the forgiveness"
+},
+{
+"id": 1631,
+"translation": "reconcile",
+"masdar_translation": "the reconciliation"
+},
+{
+"id": 1632,
+"translation": "deposit",
+"masdar_translation": "the depositing"
+},
+{
+"id": 1633,
+"translation": "become independent",
+"masdar_translation": "the independence"
+},
+{
+"id": 1634,
+"translation": "found",
+"masdar_translation": "the founding"
+},
+{
+"id": 1635,
+"translation": "fix / secure",
+"masdar_translation": "the fixing"
+},
+{
+"id": 1636,
+"translation": "confirm / admit",
+"masdar_translation": "the confirmation / admission"
+},
+{
+"id": 1637,
+"translation": "authenticate / document",
+"masdar_translation": "the authentication / documentation"
+},
+{
+"id": 1638,
+"translation": "classify / sort",
+"masdar_translation": "the classification"
+},
+{
+"id": 1639,
+"translation": "innovate / create anew",
+"masdar_translation": "the innovation"
+},
+{
+"id": 1640,
+"translation": "develop",
+"masdar_translation": "the development"
+},
+{
+"id": 1641,
+"translation": "control / regulate",
+"masdar_translation": "the control / regulation"
+},
+{
+"id": 1642,
+"translation": "correct",
+"masdar_translation": "the correction"
+},
+{
+"id": 1643,
+"translation": "deviate",
+"masdar_translation": "the deviation"
+},
+{
+"id": 1644,
+"translation": "narrate / relate",
+"masdar_translation": "the narration / transmission"
+},
+{
+"id": 1645,
+"translation": "converse / talk with",
+"masdar_translation": "the dialogue"
+},
+{
+"id": 1646,
+"translation": "negotiate",
+"masdar_translation": "the negotiation"
+},
+{
+"id": 1647,
+"translation": "exchange / swap",
+"masdar_translation": "the exchange"
+},
+{
+"id": 1648,
+"translation": "meet",
+"masdar_translation": "the meeting"
+},
+{
+"id": 1649,
+"translation": "get to know one another",
+"masdar_translation": "the getting acquainted"
+},
+{
+"id": 1650,
+"translation": "get to know / become acquainted with",
+"masdar_translation": "the acquaintance"
+},
+{
+"id": 1651,
+"translation": "verify / double-check",
+"masdar_translation": "the verification"
+},
+{
+"id": 1652,
+"translation": "examine",
+"masdar_translation": "the examination"
+},
+{
+"id": 1653,
+"translation": "claim / allege",
+"masdar_translation": "the claim"
+},
+{
+"id": 1654,
+"translation": "swear",
+"masdar_translation": "the oath"
+},
+{
+"id": 1655,
+"translation": "swear / take an oath",
+"masdar_translation": "the swearing"
+},
+{
+"id": 1656,
+"translation": "implement / carry out",
+"masdar_translation": "the implementation / execution"
+},
+{
+"id": 1657,
+"translation": "exaggerate",
+"masdar_translation": "the exaggeration"
+},
+{
+"id": 1658,
+"translation": "greet",
+"masdar_translation": "the greeting"
+},
+{
+"id": 1659,
+"translation": "welcome",
+"masdar_translation": "the welcome"
+},
+{
+"id": 1660,
+"translation": "press / push",
+"masdar_translation": "the pressure"
+},
+{
+"id": 1661,
+"translation": "get stuck / cling",
+"masdar_translation": "the getting stuck / attachment"
+},
+{
+"id": 1662,
+"translation": "hide",
+"masdar_translation": "the hiding"
+},
+{
+"id": 1663,
+"translation": "pour",
+"masdar_translation": "the pouring"
+},
+{
+"id": 1664,
+"translation": "pour",
+"masdar_translation": "the pouring"
+},
+{
+"id": 1665,
+"translation": "consult",
+"masdar_translation": "the consultation"
+},
+{
+"id": 1666,
+"translation": "swallow",
+"masdar_translation": "the swallowing"
+},
+{
+"id": 1667,
+"translation": "count / tally",
+"masdar_translation": "the counting / census"
+},
+{
+"id": 1668,
+"translation": "equip / prepare",
+"masdar_translation": "the equipment / preparation"
+},
+{
+"id": 1669,
+"translation": "avoid",
+"masdar_translation": "the avoidance"
+},
+{
+"id": 1670,
+"translation": "guard against / prevent",
+"masdar_translation": "the prevention / caution"
+},
+{
+"id": 1671,
+"translation": "beware / guard oneself",
+"masdar_translation": "the guarding oneself"
+},
+{
+"id": 1672,
+"translation": "alert / remind",
+"masdar_translation": "the warning / admonition"
+},
+{
+"id": 1673,
+"translation": "warn",
+"masdar_translation": "the warning"
+},
+{
+"id": 1674,
+"translation": "risk",
+"masdar_translation": "the risk"
+},
+{
+"id": 1675,
+"translation": "fire / release",
+"masdar_translation": "the release / firing"
+},
+{
+"id": 1676,
+"translation": "lend",
+"masdar_translation": "the lending"
+},
+{
+"id": 1677,
+"translation": "borrow money / go into debt",
+"masdar_translation": "the borrowing"
+},
+{
+"id": 1678,
+"translation": "fulfill / keep",
+"masdar_translation": "the fulfillment"
+},
+{
+"id": 1679,
+"translation": "fulfill / honor",
+"masdar_translation": "the fulfillment / redemption"
+},
+{
+"id": 1680,
+"translation": "rush / surge",
+"masdar_translation": "the rush / momentum"
+},
+{
+"id": 1681,
+"translation": "stay up at night",
+"masdar_translation": "the staying up"
+},
+{
+"id": 1682,
+"translation": "close (intrans.)",
+"masdar_translation": "the closing"
+},
+{
+"id": 1683,
+"translation": "lock",
+"masdar_translation": "the locking"
+},
+{
+"id": 1684,
+"translation": "take shelter",
+"masdar_translation": "the taking shelter"
+},
+{
+"id": 1685,
+"translation": "double",
+"masdar_translation": "the doubling"
+},
+{
+"id": 1686,
+"translation": "grow weak",
+"masdar_translation": "the weakness"
+},
+{
+"id": 1687,
+"translation": "go out / be extinguished",
+"masdar_translation": "the going out"
+},
+{
+"id": 1688,
+"translation": "extinguish",
+"masdar_translation": "the extinguishing"
+},
+{
+"id": 1689,
+"translation": "light / ignite",
+"masdar_translation": "the lighting"
+},
+{
+"id": 1690,
+"translation": "burn / catch fire",
+"masdar_translation": "the burning / blaze"
+},
+{
+"id": 1691,
+"translation": "warm oneself",
+"masdar_translation": "the warming oneself"
+},
+{
+"id": 1692,
+"translation": "seek shade",
+"masdar_translation": "the seeking of shade"
+},
+{
+"id": 1693,
+"translation": "slip",
+"masdar_translation": "the slipping"
+},
+{
+"id": 1694,
+"translation": "slide / slip",
+"masdar_translation": "the sliding"
+},
+{
+"id": 1695,
+"translation": "stumble / come across",
+"masdar_translation": "the stumbling"
+},
+{
+"id": 1696,
+"translation": "become clear",
+"masdar_translation": "the clarity"
+},
+{
+"id": 1697,
+"translation": "depict / photograph",
+"masdar_translation": "the depiction / photography"
+},
+{
+"id": 1698,
+"translation": "be optimistic",
+"masdar_translation": "the optimism"
+},
+{
+"id": 1699,
+"translation": "be pessimistic",
+"masdar_translation": "the pessimism"
+},
+{
+"id": 1700,
+"translation": "long for",
+"masdar_translation": "the longing"
+},
+{
+"id": 1701,
+"translation": "be astonished",
+"masdar_translation": "the astonishment"
+},
+{
+"id": 1702,
+"translation": "marvel",
+"masdar_translation": "the amazement"
+},
+{
+"id": 1703,
+"translation": "report"
+},
+{
+"id": 1704,
+"translation": "claim / allegation"
+},
+{
+"id": 1705,
+"translation": "merit / favor"
+},
+{
+"id": 1706,
+"translation": "west / sunset"
+},
+{
+"id": 1707,
+"translation": "east"
+},
+{
+"id": 1708,
+"translation": "wave"
+},
+{
+"id": 1709,
+"translation": "ice"
+},
+{
+"id": 1710,
+"translation": "movement / traffic"
+},
+{
+"id": 1711,
+"translation": "clothes"
+},
+{
+"id": 1712,
+"translation": "glasses"
+},
+{
+"id": 1713,
+"translation": "soap"
+},
+{
+"id": 1714,
+"translation": "speech / address"
+},
+{
+"id": 1715,
+"translation": "telegram"
+},
+{
+"id": 1716,
+"translation": "text"
+},
+{
+"id": 1717,
+"translation": "respect / honor"
+},
+{
+"id": 1718,
+"translation": "quarter / district"
+},
+{
+"id": 1719,
+"translation": "union / alliance"
+},
+{
+"id": 1720,
+"translation": "team"
+},
+{
+"id": 1721,
+"translation": "member"
+},
+{
+"id": 1722,
+"translation": "deputy / representative"
+},
+{
+"id": 1723,
+"translation": "livelihood"
+},
+{
+"id": 1724,
+"translation": "quality"
+},
+{
+"id": 1725,
+"translation": "notebook"
+},
+{
+"id": 1726,
+"translation": "course / path"
+},
+{
+"id": 1727,
+"translation": "tradition"
+},
+{
+"id": 1728,
+"translation": "closeness / proximity"
+},
+{
+"id": 1729,
+"translation": "depth"
+},
+{
+"id": 1730,
+"translation": "length"
+},
+{
+"id": 1731,
+"translation": "weight"
+},
+{
+"id": 1732,
+"translation": "volume"
+},
+{
+"id": 1733,
+"translation": "speed"
+},
+{
+"id": 1734,
+"translation": "location / position"
+},
+{
+"id": 1735,
+"translation": "side"
+},
+{
+"id": 1736,
+"translation": "interior / inside"
+},
+{
+"id": 1737,
+"translation": "exterior / outside"
+},
+{
+"id": 1738,
+"translation": "independence"
+},
+{
+"id": 1739,
+"translation": "demand / claim"
+},
+{
+"id": 1740,
+"translation": "intention"
+},
+{
+"id": 1741,
+"translation": "computer"
+},
+{
+"id": 1742,
+"translation": "information"
+},
+{
+"id": 1743,
+"translation": "celestial sphere / orbit"
+},
+{
+"id": 1744,
+"translation": "service"
+},
+{
+"id": 1745,
+"translation": "article"
+},
+{
+"id": 1746,
+"translation": "example"
+},
+{
+"id": 1747,
+"translation": "collection / group"
+},
+{
+"id": 1748,
+"translation": "activity"
+},
+{
+"id": 1749,
+"translation": "region"
+},
+{
+"id": 1750,
+"translation": "fortress"
+},
+{
+"id": 1751,
+"translation": "fruit"
+},
+{
+"id": 1752,
+"translation": "branch / twig"
+},
+{
+"id": 1753,
+"translation": "leaf / paper"
+},
+{
+"id": 1754,
+"translation": "hill"
+},
+{
+"id": 1755,
+"translation": "soil / earth"
+},
+{
+"id": 1756,
+"translation": "map"
+},
+{
+"id": 1757,
+"translation": "song"
+},
+{
+"id": 1758,
+"translation": "melody / tune"
+},
+{
+"id": 1759,
+"translation": "noise"
+},
+{
+"id": 1760,
+"translation": "calm / quiet"
+},
+{
+"id": 1761,
+"translation": "scream / cry"
+},
+{
+"id": 1762,
+"translation": "wound / surgery"
+},
+{
+"id": 1763,
+"translation": "cup / mug"
+},
+{
+"id": 1764,
+"translation": "button"
+},
+{
+"id": 1765,
+"translation": "thread"
+},
+{
+"id": 1766,
+"translation": "scissors"
+},
+{
+"id": 1767,
+"translation": "bus"
+},
+{
+"id": 1768,
+"translation": "vacation / holiday"
+},
+{
+"id": 1769,
+"translation": "leave / permit"
+},
+{
+"id": 1770,
+"translation": "season"
+},
+{
+"id": 1771,
+"translation": "tour / round"
+},
+{
+"id": 1772,
+"translation": "outing / excursion"
+},
+{
+"id": 1773,
+"translation": "mosque"
+},
+{
+"id": 1774,
+"translation": "church"
+},
+{
+"id": 1775,
+"translation": "temple"
+},
+{
+"id": 1776,
+"translation": "craft / trade"
+},
+{
+"id": 1777,
+"translation": "customer"
+},
+{
+"id": 1778,
+"translation": "owner"
+},
+{
+"id": 1779,
+"translation": "leader"
+},
+{
+"id": 1780,
+"translation": "kingdom"
+},
+{
+"id": 1781,
+"translation": "caliphate"
+},
+{
+"id": 1782,
+"translation": "constitution"
+},
+{
+"id": 1783,
+"translation": "decree"
+},
+{
+"id": 1784,
+"translation": "prose"
+},
+{
+"id": 1785,
+"translation": "play (theater)"
+},
+{
+"id": 1786,
+"translation": "film"
+},
+{
+"id": 1787,
+"translation": "lecture"
+},
+{
+"id": 1788,
+"translation": "seminar / symposium"
+},
+{
+"id": 1789,
+"translation": "conference"
+},
+{
+"id": 1790,
+"translation": "meeting / encounter"
+},
+{
+"id": 1791,
+"translation": "anthem"
+},
+{
+"id": 1792,
+"translation": "smoke"
+},
+{
+"id": 1793,
+"translation": "flame"
+},
+{
+"id": 1794,
+"translation": "fire / blaze"
+},
+{
+"id": 1795,
+"translation": "ash"
+},
+{
+"id": 1796,
+"translation": "steam / vapor"
+},
+{
+"id": 1797,
+"translation": "metal"
+},
+{
+"id": 1798,
+"translation": "area / region"
+},
+{
+"id": 1799,
+"translation": "importance"
+},
+{
+"id": 1800,
+"translation": "cultural"
+},
+{
+"id": 1801,
+"translation": "social"
+},
+{
+"id": 1802,
+"translation": "economic"
+},
+{
+"id": 1803,
+"translation": "political"
+},
+{
+"id": 1804,
+"translation": "exceptional"
+},
+{
+"id": 1805,
+"translation": "main / principal"
+},
+{
+"id": 1806,
+"translation": "global / worldwide"
+},
+{
+"id": 1807,
+"translation": "historic / archaeological"
+},
+{
+"id": 1808,
+"translation": "lying / false"
+},
+{
+"id": 1809,
+"translation": "bright / radiant"
+},
+{
+"id": 1810,
+"translation": "hard / solid"
+},
+{
+"id": 1811,
+"translation": "unharmed / safe"
+},
+{
+"id": 1812,
+"translation": "last"
+},
+{
+"id": 1813,
+"translation": "following / subsequent"
+},
+{
+"id": 1814,
+"translation": "remaining"
+},
+{
+"id": 1815,
+"translation": "complete / total"
+},
+{
+"id": 1816,
+"translation": "exciting"
+},
+{
+"id": 1817,
+"translation": "material"
+},
+{
+"id": 1818,
+"translation": "moderate / mild"
+},
+{
+"id": 1819,
+"translation": "visible / apparent"
+},
+{
+"id": 1820,
+"translation": "wide / spacious"
+},
+{
+"id": 1821,
+"translation": "similar"
+},
+{
+"id": 1822,
+"translation": "changeable / variable"
+},
+{
+"id": 1823,
+"translation": "independent"
+},
+{
+"id": 1824,
+"translation": "comprehensive"
+},
+{
+"id": 1825,
+"translation": "abundant / ample"
+},
+{
+"id": 1826,
+"translation": "copious / abundant"
+},
+{
+"id": 1827,
+"translation": "sturdy / stable"
+},
+{
+"id": 1828,
+"translation": "firmly rooted / established"
+},
+{
+"id": 1829,
+"translation": "incapable / helpless"
+},
+{
+"id": 1830,
+"translation": "illiterate / uneducated"
+},
+{
+"id": 1831,
+"translation": "first / firstly"
+},
+{
+"id": 1832,
+"translation": "secondly"
+},
+{
+"id": 1833,
+"translation": "thirdly"
+},
+{
+"id": 1834,
+"translation": "fourthly"
+},
+{
+"id": 1835,
+"translation": "currently"
+},
+{
+"id": 1836,
+"translation": "recently"
+},
+{
+"id": 1837,
+"translation": "very"
+},
+{
+"id": 1838,
+"translation": "in the morning"
+},
+{
+"id": 1839,
+"translation": "daily"
+},
+{
+"id": 1840,
+"translation": "little"
+},
+{
+"id": 1841,
+"translation": "partially"
+},
+{
+"id": 1842,
+"translation": "completely / totally"
+},
+{
+"id": 1843,
+"translation": "actually / in fact"
+},
+{
+"id": 1844,
+"translation": "overall / in total"
+},
+{
+"id": 1845,
+"translation": "regarding / concerning"
+},
+{
+"id": 1846,
+"translation": "opposite / facing"
+},
+{
+"id": 1847,
+"translation": "in the middle of"
+},
+{
+"id": 1848,
+"translation": "carry out / execute",
+"masdar_translation": "the execution"
+},
+{
+"id": 1849,
+"translation": "make lawful / dissolve",
+"masdar_translation": "the dissolution"
+},
+{
+"id": 1850,
+"translation": "take out / produce",
+"masdar_translation": "the removal / production"
+},
+{
+"id": 1851,
+"translation": "make taste",
+"masdar_translation": "letting taste"
+},
+{
+"id": 1852,
+"translation": "satisfy",
+"masdar_translation": "satisfying"
+},
+{
+"id": 1853,
+"translation": "squander",
+"masdar_translation": "squandering"
+},
+{
+"id": 1854,
+"translation": "hit / be right",
+"masdar_translation": "hitting/injury"
+},
+{
+"id": 1855,
+"translation": "harm",
+"masdar_translation": "harming"
+},
+{
+"id": 1856,
+"translation": "feed",
+"masdar_translation": "feeding"
+},
+{
+"id": 1857,
+"translation": "help",
+"masdar_translation": "help/support"
+},
+{
+"id": 1858,
+"translation": "drown",
+"masdar_translation": "drowning/sinking"
+},
+{
+"id": 1859,
+"translation": "convince",
+"masdar_translation": "conviction"
+},
+{
+"id": 1860,
+"translation": "oblige",
+"masdar_translation": "obligation"
+},
+{
+"id": 1861,
+"translation": "make possible",
+"masdar_translation": "making possible/possibility"
+},
+{
+"id": 1862,
+"translation": "cause pain",
+"masdar_translation": "causing pain"
+},
+{
+"id": 1863,
+"translation": "widen",
+"masdar_translation": "widening"
+},
+{
+"id": 1864,
+"translation": "argue / object",
+"masdar_translation": "objection/arguing"
+},
+{
+"id": 1865,
+"translation": "return / reject",
+"masdar_translation": "turning back/rejection"
+},
+{
+"id": 1866,
+"translation": "become clear / show",
+"masdar_translation": "clarity/becoming evident"
+},
+{
+"id": 1867,
+"translation": "prefer",
+"masdar_translation": "preferring/preference"
+},
+{
+"id": 1868,
+"translation": "ask for advice",
+"masdar_translation": "asking for guidance/consulting"
+},
+{
+"id": 1869,
+"translation": "force",
+"masdar_translation": "compulsion/necessity"
+},
+{
+"id": 1870,
+"translation": "be busy",
+"masdar_translation": "occupation"
+},
+{
+"id": 1871,
+"translation": "drag on / arise",
+"masdar_translation": "dragging on"
+},
+{
+"id": 1872,
+"translation": "be limited",
+"masdar_translation": "limitation"
+},
+{
+"id": 1873,
+"translation": "drop / decrease",
+"masdar_translation": "dropping/lowering"
+},
+{
+"id": 1874,
+"translation": "be led",
+"masdar_translation": "being led along"
+},
+{
+"id": 1875,
+"translation": "be led / submit",
+"masdar_translation": "submission/docility"
+},
+{
+"id": 1876,
+"translation": "be revealed",
+"masdar_translation": "revelation/becoming evident"
+},
+{
+"id": 1877,
+"translation": "be defeated",
+"masdar_translation": "defeat"
+},
+{
+"id": 1878,
+"translation": "be rightly guided",
+"masdar_translation": "being rightly guided/guidance"
+},
+{
+"id": 1879,
+"translation": "regret / apologize",
+"masdar_translation": "regret/apology"
+},
+{
+"id": 1880,
+"translation": "contemplate / reflect",
+"masdar_translation": "contemplation/reflection"
+},
+{
+"id": 1881,
+"translation": "adopt",
+"masdar_translation": "adoption"
+},
+{
+"id": 1882,
+"translation": "be proud / boast",
+"masdar_translation": "pride/boasting"
+},
+{
+"id": 1883,
+"translation": "donate",
+"masdar_translation": "donating/donation"
+},
+{
+"id": 1884,
+"translation": "ignore / disregard",
+"masdar_translation": "ignoring/indifference"
+},
+{
+"id": 1885,
+"translation": "be renewed",
+"masdar_translation": "renewal"
+},
+{
+"id": 1886,
+"translation": "come true / verify",
+"masdar_translation": "realization/verification"
+},
+{
+"id": 1887,
+"translation": "bear / take on",
+"masdar_translation": "bearing/taking on"
+},
+{
+"id": 1888,
+"translation": "surpass",
+"masdar_translation": "surpassing"
+},
+{
+"id": 1889,
+"translation": "get rid of",
+"masdar_translation": "getting rid of/elimination"
+},
+{
+"id": 1890,
+"translation": "exchange / take turns",
+"masdar_translation": "exchange"
+},
+{
+"id": 1891,
+"translation": "hesitate",
+"masdar_translation": "hesitation/wavering"
+},
+{
+"id": 1892,
+"translation": "marry",
+"masdar_translation": "marriage"
+},
+{
+"id": 1893,
+"translation": "do together",
+"masdar_translation": "sharing/participation"
+},
+{
+"id": 1894,
+"translation": "thank",
+"masdar_translation": "thanking"
+},
+{
+"id": 1895,
+"translation": "give alms",
+"masdar_translation": "almsgiving/charity"
+},
+{
+"id": 1896,
+"translation": "speak frankly",
+"masdar_translation": "speaking frankly"
+},
+{
+"id": 1897,
+"translation": "worship / serve devoutly",
+"masdar_translation": "worship/devotion"
+},
+{
+"id": 1898,
+"translation": "be impossible",
+"masdar_translation": "impossibility/difficulty"
+},
+{
+"id": 1899,
+"translation": "do on purpose",
+"masdar_translation": "intention/deliberateness"
+},
+{
+"id": 1900,
+"translation": "delve deeply",
+"masdar_translation": "delving deeply"
+},
+{
+"id": 1901,
+"translation": "feed on",
+"masdar_translation": "nourishment"
+},
+{
+"id": 1902,
+"translation": "boast",
+"masdar_translation": "boasting/vainglory"
+},
+{
+"id": 1903,
+"translation": "differ",
+"masdar_translation": "difference/disparity"
+},
+{
+"id": 1904,
+"translation": "repeat (itself)",
+"masdar_translation": "repetition"
+},
+{
+"id": 1905,
+"translation": "form / consist",
+"masdar_translation": "formation"
+},
+{
+"id": 1906,
+"translation": "fade / vanish",
+"masdar_translation": "fading/vanishing"
+},
+{
+"id": 1907,
+"translation": "neglect",
+"masdar_translation": "negligence/neglect"
+},
+{
+"id": 1908,
+"translation": "overtake / exceed",
+"masdar_translation": "exceeding/transition"
+},
+{
+"id": 1909,
+"translation": "settle accounts",
+"masdar_translation": "settlement/accounting"
+},
+{
+"id": 1910,
+"translation": "reserve",
+"masdar_translation": "reservation"
+},
+{
+"id": 1911,
+"translation": "rescue / redeem",
+"masdar_translation": "rescue/redemption"
+},
+{
+"id": 1912,
+"translation": "continue",
+"masdar_translation": "continuing/perseverance"
+},
+{
+"id": 1913,
+"translation": "plan / manage",
+"masdar_translation": "planning/management"
+},
+{
+"id": 1914,
+"translation": "nominate",
+"masdar_translation": "nomination"
+},
+{
+"id": 1915,
+"translation": "name",
+"masdar_translation": "naming"
+},
+{
+"id": 1916,
+"translation": "diagnose / identify",
+"masdar_translation": "diagnosis/identification"
+},
+{
+"id": 1917,
+"translation": "honor",
+"masdar_translation": "honoring"
+},
+{
+"id": 1918,
+"translation": "declare / announce",
+"masdar_translation": "declaration/announcement"
+},
+{
+"id": 1919,
+"translation": "raise / put forward",
+"masdar_translation": "raising/submission"
+},
+{
+"id": 1920,
+"translation": "embrace",
+"masdar_translation": "embrace"
+},
+{
+"id": 1921,
+"translation": "pledge / agree",
+"masdar_translation": "agreement/pact"
+},
+{
+"id": 1922,
+"translation": "meet / compare",
+"masdar_translation": "meeting/comparison"
+},
+{
+"id": 1923,
+"translation": "practice",
+"masdar_translation": "practice"
+},
+{
+"id": 1924,
+"translation": "mix",
+"masdar_translation": "mixture/mixing"
+},
+{
+"id": 1925,
+"translation": "produce / result",
+"masdar_translation": "production/result"
+},
+{
+"id": 1926,
+"translation": "bequeath",
+"masdar_translation": "bequeathing/inheritance"
+},
+{
+"id": 1927,
+"translation": "despair",
+"masdar_translation": "despair/hopelessness"
+},
+{
+"id": 1928,
+"translation": "people / family"
+},
+{
+"id": 1929,
+"translation": "specialty"
+},
+{
+"id": 1930,
+"translation": "waiting"
+},
+{
+"id": 1931,
+"translation": "education / teaching"
+},
+{
+"id": 1932,
+"translation": "application"
+},
+{
+"id": 1933,
+"translation": "interpretation"
+},
+{
+"id": 1934,
+"translation": "audience"
+},
+{
+"id": 1935,
+"translation": "study"
+},
+{
+"id": 1936,
+"translation": "care"
+},
+{
+"id": 1937,
+"translation": "price"
+},
+{
+"id": 1938,
+"translation": "law / sharia"
+},
+{
+"id": 1939,
+"translation": "worship"
+},
+{
+"id": 1940,
+"translation": "high prices"
+},
+{
+"id": 1941,
+"translation": "quantity"
+},
+{
+"id": 1942,
+"translation": "success"
+},
+{
+"id": 1943,
+"translation": "ambition"
+},
+{
+"id": 1944,
+"translation": "time / age"
+},
+{
+"id": 1945,
+"translation": "taste"
+},
+{
+"id": 1946,
+"translation": "feeling"
+},
+{
+"id": 1947,
+"translation": "victim"
+},
+{
+"id": 1948,
+"translation": "lesson / admonition"
+},
+{
+"id": 1949,
+"translation": "speech / language"
+},
+{
+"id": 1950,
+"translation": "building"
+},
+{
+"id": 1951,
+"translation": "homeland"
+},
+{
+"id": 1952,
+"translation": "issue / publication"
+},
+{
+"id": 1953,
+"translation": "economy"
+},
+{
+"id": 1954,
+"translation": "objection"
+},
+{
+"id": 1955,
+"translation": "use"
+},
+{
+"id": 1956,
+"translation": "election / selection"
+},
+{
+"id": 1957,
+"translation": "advisor"
+},
+{
+"id": 1958,
+"translation": "summary"
+},
+{
+"id": 1959,
+"translation": "creed / conviction"
+},
+{
+"id": 1960,
+"translation": "trust"
+},
+{
+"id": 1961,
+"translation": "enthusiasm"
+},
+{
+"id": 1962,
+"translation": "extent / expanse"
+},
+{
+"id": 1963,
+"translation": "wound"
+},
+{
+"id": 1964,
+"translation": "lifespan / age"
+},
+{
+"id": 1965,
+"translation": "kindness / gentleness"
+},
+{
+"id": 1966,
+"translation": "attempt"
+},
+{
+"id": 1967,
+"translation": "certainty"
+},
+{
+"id": 1968,
+"translation": "standing / prestige"
+},
+{
+"id": 1969,
+"translation": "knot"
+},
+{
+"id": 1970,
+"translation": "detail / elaboration"
+},
+{
+"id": 1971,
+"translation": "behavior"
+},
+{
+"id": 1972,
+"translation": "reading / recitation"
+},
+{
+"id": 1973,
+"translation": "rank / level"
+},
+{
+"id": 1974,
+"translation": "heat"
+},
+{
+"id": 1975,
+"translation": "optimism"
+},
+{
+"id": 1976,
+"translation": "just"
+},
+{
+"id": 1977,
+"translation": "bold"
+},
+{
+"id": 1978,
+"translation": "patient"
+},
+{
+"id": 1979,
+"translation": "grateful"
+},
+{
+"id": 1980,
+"translation": "fertile"
+},
+{
+"id": 1981,
+"translation": "content"
+},
+{
+"id": 1982,
+"translation": "difficult"
+},
+{
+"id": 1983,
+"translation": "enthusiastic"
+},
+{
+"id": 1984,
+"translation": "modest"
+},
+{
+"id": 1985,
+"translation": "envious"
+},
+{
+"id": 1986,
+"translation": "lazy"
+},
+{
+"id": 1987,
+"translation": "radiant / cheerful"
+},
+{
+"id": 1988,
+"translation": "witty / refined"
+},
+{
+"id": 1989,
+"translation": "hospitable / spacious"
+},
+{
+"id": 1990,
+"translation": "perceptive / seeing"
+},
+{
+"id": 1991,
+"translation": "hospitable"
+},
+{
+"id": 1992,
+"translation": "in front"
+},
+{
+"id": 1993,
+"translation": "early"
+},
+{
+"id": 1994,
+"translation": "publicly"
+},
+{
+"id": 1995,
+"translation": "secretly"
+},
+{
+"id": 1996,
+"translation": "there"
+},
+{
+"id": 1997,
+"translation": "perhaps"
+},
+{
+"id": 1998,
+"translation": "soon / urgently"
+},
+{
+"id": 1999,
+"translation": "during"
+},
+{
+"id": 2000,
+"translation": "despite"
 }
 ]
