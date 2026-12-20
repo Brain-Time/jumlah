@@ -1,0 +1,1723 @@
+{
+ "words": {
+  "1751": [
+   "fruit"
+  ],
+  "1752": [
+   "branch / twig"
+  ],
+  "1753": [
+   "leaf / paper"
+  ],
+  "1754": [
+   "hill"
+  ],
+  "1755": [
+   "soil / earth"
+  ],
+  "1756": [
+   "map"
+  ],
+  "1757": [
+   "song"
+  ],
+  "1758": [
+   "melody / tune"
+  ],
+  "1759": [
+   "noise"
+  ],
+  "1760": [
+   "calm / quiet"
+  ],
+  "1761": [
+   "scream / cry"
+  ],
+  "1762": [
+   "wound / surgery"
+  ],
+  "1763": [
+   "cup / mug"
+  ],
+  "1764": [
+   "button"
+  ],
+  "1765": [
+   "thread"
+  ],
+  "1766": [
+   "scissors"
+  ],
+  "1767": [
+   "bus"
+  ],
+  "1768": [
+   "vacation / holiday"
+  ],
+  "1769": [
+   "leave / permit"
+  ],
+  "1770": [
+   "season"
+  ],
+  "1771": [
+   "tour / round"
+  ],
+  "1772": [
+   "outing / excursion"
+  ],
+  "1773": [
+   "mosque"
+  ],
+  "1774": [
+   "church"
+  ],
+  "1775": [
+   "temple"
+  ],
+  "1776": [
+   "craft / trade"
+  ],
+  "1777": [
+   "customer"
+  ],
+  "1778": [
+   "owner"
+  ],
+  "1779": [
+   "leader"
+  ],
+  "1780": [
+   "kingdom"
+  ],
+  "1781": [
+   "caliphate"
+  ],
+  "1782": [
+   "constitution"
+  ],
+  "1783": [
+   "decree"
+  ],
+  "1784": [
+   "prose"
+  ],
+  "1785": [
+   "play (theater)"
+  ],
+  "1786": [
+   "film"
+  ],
+  "1787": [
+   "lecture"
+  ],
+  "1788": [
+   "seminar / symposium"
+  ],
+  "1789": [
+   "conference"
+  ],
+  "1790": [
+   "meeting / encounter"
+  ],
+  "1791": [
+   "anthem"
+  ],
+  "1792": [
+   "smoke"
+  ],
+  "1793": [
+   "flame"
+  ],
+  "1794": [
+   "fire / blaze"
+  ],
+  "1795": [
+   "ash"
+  ],
+  "1796": [
+   "steam / vapor"
+  ],
+  "1797": [
+   "metal"
+  ],
+  "1798": [
+   "area / region"
+  ],
+  "1799": [
+   "importance"
+  ],
+  "1800": [
+   "cultural"
+  ]
+ },
+ "sentences": {
+  "1751": [
+   [
+    "This year's seasonal fruit is plentiful.",
+    [
+     "the fruit",
+     "of the season",
+     "plentiful",
+     "this",
+     "the year"
+    ]
+   ],
+   [
+    "A ripe fruit fell from the tree.",
+    [
+     "a fruit",
+     "ripe",
+     "fell",
+     "from",
+     "the tree"
+    ]
+   ],
+   [
+    "The fruit of good work endures.",
+    [
+     "the fruit",
+     "of the work",
+     "good",
+     "remains"
+    ]
+   ]
+  ],
+  "1752": [
+   [
+    "A new branch grew in spring.",
+    [
+     "a branch",
+     "new",
+     "grew",
+     "in",
+     "the spring"
+    ]
+   ],
+   [
+    "The tree's branch broke in the wind.",
+    [
+     "the branch",
+     "of the tree",
+     "broke",
+     "in",
+     "the wind"
+    ]
+   ],
+   [
+    "A dry branch was cut from the garden.",
+    [
+     "a branch",
+     "dry",
+     "was cut",
+     "from",
+     "the garden"
+    ]
+   ]
+  ],
+  "1753": [
+   [
+    "The employee bought white paper for printing.",
+    [
+     "paper",
+     "white",
+     "he bought it",
+     "the employee",
+     "for the printing"
+    ]
+   ],
+   [
+    "The tree's foliage falls in autumn.",
+    [
+     "the leaves",
+     "of the tree",
+     "fall",
+     "in",
+     "the autumn"
+    ]
+   ],
+   [
+    "An important paper was put on the desk.",
+    [
+     "a paper",
+     "important",
+     "was put",
+     "on",
+     "the desk"
+    ]
+   ]
+  ],
+  "1754": [
+   [
+    "A green hill rises near the village.",
+    [
+     "a hill",
+     "green",
+     "rises",
+     "near",
+     "the village"
+    ]
+   ],
+   [
+    "The sand dune moves in the wind.",
+    [
+     "the hill",
+     "of the sand",
+     "moves",
+     "in",
+     "the wind"
+    ]
+   ],
+   [
+    "We saw a high hill from the plane.",
+    [
+     "a hill",
+     "high",
+     "we saw it",
+     "from",
+     "the plane"
+    ]
+   ]
+  ],
+  "1755": [
+   [
+    "The garden's soil is fertile for farming.",
+    [
+     "the soil",
+     "of the garden",
+     "fertile",
+     "for the cultivation"
+    ]
+   ],
+   [
+    "Soft soil was placed around the flower.",
+    [
+     "soil",
+     "soft",
+     "was put",
+     "around",
+     "the flower"
+    ]
+   ],
+   [
+    "The soil of the homeland is dear to the traveler.",
+    [
+     "the soil",
+     "of the homeland",
+     "dear",
+     "to",
+     "the traveler"
+    ]
+   ]
+  ],
+  "1756": [
+   [
+    "A big map was hung on the wall.",
+    [
+     "a map",
+     "big",
+     "was hung",
+     "on",
+     "the wall"
+    ]
+   ],
+   [
+    "The city map helps the traveler.",
+    [
+     "the map",
+     "of the cities",
+     "helps",
+     "the traveler"
+    ]
+   ],
+   [
+    "The sailor bought an accurate map.",
+    [
+     "a map",
+     "accurate",
+     "he bought it",
+     "the sailor"
+    ]
+   ]
+  ],
+  "1757": [
+   [
+    "The singer sang a beautiful song.",
+    [
+     "a song",
+     "beautiful",
+     "he sang it",
+     "the singer"
+    ]
+   ],
+   [
+    "The child's song is known at school.",
+    [
+     "the song",
+     "of the child",
+     "known",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "An old song reminded us of the past.",
+    [
+     "a song",
+     "old",
+     "reminded us",
+     "of the past"
+    ]
+   ]
+  ],
+  "1758": [
+   [
+    "The lute's melody is calm at night.",
+    [
+     "the melody",
+     "of the lute",
+     "calm",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "A beautiful tune sounded in the room.",
+    [
+     "a melody",
+     "beautiful",
+     "sounded",
+     "in",
+     "the room"
+    ]
+   ],
+   [
+    "The morning melody delights the heart.",
+    [
+     "the melody",
+     "of the morning",
+     "delights",
+     "the heart"
+    ]
+   ]
+  ],
+  "1759": [
+   [
+    "The noise of the cars grows in the city.",
+    [
+     "the noise",
+     "of the cars",
+     "increases",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "A loud noise prevented sleep.",
+    [
+     "noise",
+     "loud",
+     "prevented",
+     "the sleep"
+    ]
+   ],
+   [
+    "The street noise disturbed the residents.",
+    [
+     "the noise",
+     "of the street",
+     "disturbed",
+     "the residents"
+    ]
+   ]
+  ],
+  "1760": [
+   [
+    "The morning calm is lovely in the village.",
+    [
+     "the calm",
+     "of the morning",
+     "beautiful",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "Complete calm set in after the storm.",
+    [
+     "calm",
+     "complete",
+     "set in",
+     "after",
+     "the storm"
+    ]
+   ],
+   [
+    "The sea's calm helped the fishermen.",
+    [
+     "the calm",
+     "of the sea",
+     "helped",
+     "the fishermen"
+    ]
+   ]
+  ],
+  "1761": [
+   [
+    "The woman's scream was heard in the street.",
+    [
+     "the scream",
+     "of the woman",
+     "was heard",
+     "in",
+     "the street"
+    ]
+   ],
+   [
+    "A loud scream alarmed the family.",
+    [
+     "a scream",
+     "loud",
+     "alarmed",
+     "the family"
+    ]
+   ],
+   [
+    "The cry of joy spread through the house.",
+    [
+     "the cry",
+     "of the joy",
+     "spread",
+     "in",
+     "the house"
+    ]
+   ]
+  ],
+  "1762": [
+   [
+    "The wound on the leg heals quickly.",
+    [
+     "the wound",
+     "on the leg",
+     "heals",
+     "quickly"
+    ]
+   ],
+   [
+    "The doctor treated a minor wound.",
+    [
+     "a wound",
+     "slight",
+     "he treated it",
+     "the doctor"
+    ]
+   ],
+   [
+    "Heart surgery needs an expert.",
+    [
+     "the surgery",
+     "of the heart",
+     "needs",
+     "an",
+     "expert"
+    ]
+   ]
+  ],
+  "1763": [
+   [
+    "The milk cup is filled on the table.",
+    [
+     "the cup",
+     "of the milk",
+     "filled",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "A glass cup broke in the kitchen.",
+    [
+     "a cup",
+     "glass",
+     "broke",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "The tea cup is hot in the guest's hand.",
+    [
+     "the cup",
+     "of the tea",
+     "hot",
+     "in",
+     "the hand",
+     "of the guest"
+    ]
+   ]
+  ],
+  "1764": [
+   [
+    "The coat's button fell off the dress.",
+    [
+     "the button",
+     "of the coat",
+     "fell",
+     "from",
+     "the dress"
+    ]
+   ],
+   [
+    "A small button was sewn on the shirt.",
+    [
+     "a button",
+     "small",
+     "was sewn",
+     "on",
+     "the shirt"
+    ]
+   ],
+   [
+    "A new button was installed in the elevator.",
+    [
+     "a button",
+     "new",
+     "was installed",
+     "in",
+     "the elevator"
+    ]
+   ]
+  ],
+  "1765": [
+   [
+    "A thin thread was enough for the sewing.",
+    [
+     "a thread",
+     "thin",
+     "was",
+     "sufficient",
+     "for the sewing"
+    ]
+   ],
+   [
+    "The seamstress bought a white thread.",
+    [
+     "a thread",
+     "white",
+     "she bought it",
+     "the seamstress"
+    ]
+   ],
+   [
+    "The silver thread glitters in the light.",
+    [
+     "the thread",
+     "of the silver",
+     "glitters",
+     "in",
+     "the light"
+    ]
+   ]
+  ],
+  "1766": [
+   [
+    "The garden shears cut the branch quickly.",
+    [
+     "the scissors",
+     "of the garden",
+     "cut",
+     "the branch",
+     "quickly"
+    ]
+   ],
+   [
+    "Sharp scissors cut the paper cleanly.",
+    [
+     "scissors",
+     "sharp",
+     "cut",
+     "the paper",
+     "cleanly"
+    ]
+   ],
+   [
+    "The sewing scissors are small for fine work.",
+    [
+     "the scissors",
+     "of the sewing",
+     "small",
+     "for the work",
+     "fine"
+    ]
+   ]
+  ],
+  "1767": [
+   [
+    "The school bus arrives at seven o’clock.",
+    [
+     "the bus",
+     "of the school",
+     "arrives",
+     "at",
+     "seven o’clock"
+    ]
+   ],
+   [
+    "A full bus drove past on the road.",
+    [
+     "a bus",
+     "full",
+     "passed",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The tourist bus arrived at the museum.",
+    [
+     "the bus",
+     "of the tourists",
+     "arrived",
+     "at",
+     "the museum"
+    ]
+   ]
+  ],
+  "1768": [
+   [
+    "The summer vacation is long this year.",
+    [
+     "the vacation",
+     "of the summer",
+     "long",
+     "this",
+     "the year"
+    ]
+   ],
+   [
+    "Everyone spent a happy holiday by the sea.",
+    [
+     "a vacation",
+     "happy",
+     "they spent it",
+     "everyone",
+     "by",
+     "the sea"
+    ]
+   ],
+   [
+    "The winter holiday is short for the employees.",
+    [
+     "the vacation",
+     "of the winter",
+     "short",
+     "for",
+     "the employees"
+    ]
+   ]
+  ],
+  "1769": [
+   [
+    "Work leave is approved by the director.",
+    [
+     "the leave",
+     "of the work",
+     "approved",
+     "by",
+     "the director"
+    ]
+   ],
+   [
+    "The employee took paid leave in summer.",
+    [
+     "a leave",
+     "paid",
+     "he took it",
+     "the employee",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "The building permit was issued by the municipality.",
+    [
+     "the permit",
+     "of the building",
+     "was issued",
+     "by",
+     "the municipality"
+    ]
+   ]
+  ],
+  "1770": [
+   [
+    "The harvest season begins in summer.",
+    [
+     "the season",
+     "of the harvest",
+     "begins",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "The rainy season is productive this year.",
+    [
+     "the season",
+     "of the rain",
+     "productive",
+     "this",
+     "the year"
+    ]
+   ],
+   [
+    "The merchants opened a new season with good prices.",
+    [
+     "a season",
+     "new",
+     "they opened it",
+     "the merchants",
+     "with prices",
+     "good"
+    ]
+   ]
+  ],
+  "1771": [
+   [
+    "The city tour began in the morning.",
+    [
+     "the tour",
+     "of the city",
+     "began",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The students took an educational tour of the museum.",
+    [
+     "a tour",
+     "educational",
+     "they took",
+     "it",
+     "the students",
+     "in",
+     "the museum"
+    ]
+   ],
+   [
+    "The border patrol is long in winter.",
+    [
+     "the round",
+     "of the border",
+     "long",
+     "in",
+     "the winter"
+    ]
+   ]
+  ],
+  "1772": [
+   [
+    "The family outing was in the park.",
+    [
+     "the outing",
+     "of the family",
+     "was",
+     "in",
+     "the park"
+    ]
+   ],
+   [
+    "The friends planned a nice outing.",
+    [
+     "an outing",
+     "beautiful",
+     "they planned",
+     "it",
+     "the friends"
+    ]
+   ],
+   [
+    "The morning outing refreshes the soul.",
+    [
+     "the outing",
+     "of the morning",
+     "refreshes",
+     "the soul"
+    ]
+   ]
+  ],
+  "1773": [
+   [
+    "The village mosque is big and beautiful.",
+    [
+     "the mosque",
+     "of the village",
+     "big",
+     "and beautiful"
+    ]
+   ],
+   [
+    "A new mosque was built near the market.",
+    [
+     "a mosque",
+     "new",
+     "was built",
+     "near",
+     "the market"
+    ]
+   ],
+   [
+    "The city mosque fills up on Friday.",
+    [
+     "the mosque",
+     "of the city",
+     "fills",
+     "on",
+     "the Friday"
+    ]
+   ]
+  ],
+  "1774": [
+   [
+    "The neighborhood church is old and famous.",
+    [
+     "the church",
+     "of the quarter",
+     "old",
+     "and famous"
+    ]
+   ],
+   [
+    "I visited a beautiful church with my friends.",
+    [
+     "a church",
+     "beautiful",
+     "I visited it",
+     "with",
+     "the friends"
+    ]
+   ],
+   [
+    "The city church is open to visitors.",
+    [
+     "the church",
+     "of the city",
+     "open",
+     "for the visitors"
+    ]
+   ]
+  ],
+  "1775": [
+   [
+    "An old temple stood in the middle of the forest.",
+    [
+     "a temple",
+     "old",
+     "stood",
+     "in",
+     "the middle",
+     "of the forest"
+    ]
+   ],
+   [
+    "The temple of art attracted the tourists.",
+    [
+     "the temple",
+     "of the art",
+     "attracted",
+     "the tourists"
+    ]
+   ],
+   [
+    "The people honored a holy temple.",
+    [
+     "a temple",
+     "holy",
+     "they honored it",
+     "the people"
+    ]
+   ]
+  ],
+  "1776": [
+   [
+    "The carpenter's craft is old in the village.",
+    [
+     "the craft",
+     "of the carpenter",
+     "old",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The young man is learning a useful trade.",
+    [
+     "a craft",
+     "useful",
+     "he learns it",
+     "the young man"
+    ]
+   ],
+   [
+    "Blacksmithing needs patience.",
+    [
+     "the craft",
+     "of the iron",
+     "needs",
+     "patience",
+     "patience"
+    ]
+   ]
+  ],
+  "1777": [
+   [
+    "The shop's customer was satisfied with the goods.",
+    [
+     "the customer",
+     "of the shop",
+     "was satisfied",
+     "with",
+     "the goods"
+    ]
+   ],
+   [
+    "A new customer enters the shop every day.",
+    [
+     "a customer",
+     "new",
+     "enters",
+     "the shop",
+     "every",
+     "day"
+    ]
+   ],
+   [
+    "The juice customer ordered a cold cup.",
+    [
+     "the customer",
+     "of the juice",
+     "ordered",
+     "a cup",
+     "cold"
+    ]
+   ]
+  ],
+  "1778": [
+   [
+    "The shop owner opened his door in the morning.",
+    [
+     "the owner",
+     "of the shop",
+     "opened",
+     "his door",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "A generous owner received the guests.",
+    [
+     "an owner",
+     "generous",
+     "received",
+     "the guests"
+    ]
+   ],
+   [
+    "The master of the house repaired the roof.",
+    [
+     "the owner",
+     "of the house",
+     "repaired",
+     "the roof"
+    ]
+   ]
+  ],
+  "1779": [
+   [
+    "The tribe's leader ruled with justice.",
+    [
+     "the leader",
+     "of the tribe",
+     "ruled",
+     "with justice"
+    ]
+   ],
+   [
+    "A strong leader led the people to safety.",
+    [
+     "a leader",
+     "strong",
+     "led",
+     "the people",
+     "to",
+     "the safety"
+    ]
+   ],
+   [
+    "The party leader addressed the audience in the evening.",
+    [
+     "the leader",
+     "of the party",
+     "addressed",
+     "the audience",
+     "in the evening"
+    ]
+   ]
+  ],
+  "1780": [
+   [
+    "The sultan's kingdom is wide and rich.",
+    [
+     "the kingdom",
+     "of the sultan",
+     "wide",
+     "and rich"
+    ]
+   ],
+   [
+    "Many kings ruled an old kingdom.",
+    [
+     "a kingdom",
+     "old",
+     "they ruled it",
+     "kings",
+     "many"
+    ]
+   ],
+   [
+    "The animal kingdom covers the whole forest.",
+    [
+     "the kingdom",
+     "of the animals",
+     "covers",
+     "the forest",
+     "the whole"
+    ]
+   ]
+  ],
+  "1781": [
+   [
+    "The Umayyad caliphate lasted centuries.",
+    [
+     "the caliphate",
+     "of the Umayyads",
+     "lasted",
+     "centuries"
+    ]
+   ],
+   [
+    "The Abbasid caliphate knew science.",
+    [
+     "the caliphate",
+     "of the Abbasids",
+     "knew",
+     "the science"
+    ]
+   ],
+   [
+    "A strong caliphate protected the borders.",
+    [
+     "a caliphate",
+     "strong",
+     "protected",
+     "the borders"
+    ]
+   ]
+  ],
+  "1782": [
+   [
+    "The country's constitution determines the rights.",
+    [
+     "the constitution",
+     "of the country",
+     "determines",
+     "the rights"
+    ]
+   ],
+   [
+    "A new constitution was adopted in parliament.",
+    [
+     "a constitution",
+     "new",
+     "was adopted",
+     "on it",
+     "in",
+     "the parliament"
+    ]
+   ],
+   [
+    "The club's statutes protect the members.",
+    [
+     "the statute",
+     "of the club",
+     "protects",
+     "the members"
+    ]
+   ]
+  ],
+  "1783": [
+   [
+    "A presidential decree was published in the newspaper.",
+    [
+     "a decree",
+     "presidential",
+     "was published",
+     "in",
+     "the newspaper"
+    ]
+   ],
+   [
+    "The government decree regulated trade.",
+    [
+     "the decree",
+     "of the government",
+     "regulated",
+     "the trade"
+    ]
+   ],
+   [
+    "A new decree came into force.",
+    [
+     "a decree",
+     "new",
+     "came",
+     "into",
+     "force"
+    ]
+   ]
+  ],
+  "1784": [
+   [
+    "The writer's prose is clear and beautiful.",
+    [
+     "the prose",
+     "of the writer",
+     "clear",
+     "and beautiful"
+    ]
+   ],
+   [
+    "Everyone reads simple prose easily.",
+    [
+     "prose",
+     "simple",
+     "they read it",
+     "everyone",
+     "easily"
+    ]
+   ],
+   [
+    "The novel's prose stands out for its style.",
+    [
+     "the prose",
+     "of the novel",
+     "stands out",
+     "through the style"
+    ]
+   ]
+  ],
+  "1785": [
+   [
+    "The students performed a beautiful play at the club.",
+    [
+     "a play",
+     "beautiful",
+     "they performed it",
+     "the students",
+     "in",
+     "the club"
+    ]
+   ],
+   [
+    "A demanding play aroused admiration.",
+    [
+     "a play",
+     "demanding",
+     "aroused",
+     "admiration"
+    ]
+   ],
+   [
+    "The Arabic play was staged in the big theater.",
+    [
+     "the play",
+     "of the Arabs",
+     "was staged",
+     "in",
+     "the theater",
+     "big"
+    ]
+   ]
+  ],
+  "1786": [
+   [
+    "We watched an exciting film at the cinema.",
+    [
+     "a film",
+     "exciting",
+     "we watched it",
+     "in",
+     "the cinema"
+    ]
+   ],
+   [
+    "The history film teaches everyone.",
+    [
+     "the film",
+     "of the history",
+     "teaches",
+     "everyone"
+    ]
+   ],
+   [
+    "A short film was shown at the festival.",
+    [
+     "a film",
+     "short",
+     "was shown",
+     "in",
+     "the festival"
+    ]
+   ]
+  ],
+  "1787": [
+   [
+    "The university lecture began at eight o’clock.",
+    [
+     "the lecture",
+     "of the university",
+     "began",
+     "at",
+     "eight o’clock"
+    ]
+   ],
+   [
+    "The engineers attended a useful lecture.",
+    [
+     "a lecture",
+     "useful",
+     "they attended it",
+     "the engineers"
+    ]
+   ],
+   [
+    "The language lecturer explained the rules clearly.",
+    [
+     "the lecturer",
+     "of the language",
+     "explained",
+     "the rules",
+     "clearly"
+    ]
+   ]
+  ],
+  "1788": [
+   [
+    "The literature seminar was held in the library.",
+    [
+     "the seminar",
+     "of the literature",
+     "was held",
+     "in",
+     "the library"
+    ]
+   ],
+   [
+    "An important seminar discussed the youth's issues.",
+    [
+     "a seminar",
+     "important",
+     "discussed",
+     "the issues",
+     "of the youth"
+    ]
+   ],
+   [
+    "The health seminar invited the doctors to the meeting.",
+    [
+     "the seminar",
+     "of the health",
+     "invited",
+     "the doctors",
+     "to",
+     "the gathering"
+    ]
+   ]
+  ],
+  "1789": [
+   [
+    "The peace conference was held in the capital.",
+    [
+     "the conference",
+     "of the peace",
+     "was held",
+     "in",
+     "the capital"
+    ]
+   ],
+   [
+    "An international conference gathered the experts.",
+    [
+     "a conference",
+     "international",
+     "gathered",
+     "the experts"
+    ]
+   ],
+   [
+    "The journalists’ conference ended with resolutions.",
+    [
+     "the conference",
+     "of the journalism",
+     "ended",
+     "with resolutions"
+    ]
+   ]
+  ],
+  "1790": [
+   [
+    "The friends' meeting at the café was cheerful.",
+    [
+     "the meeting",
+     "of the friends",
+     "was",
+     "cheerful",
+     "in",
+     "the café"
+    ]
+   ],
+   [
+    "An important meeting brought the president together with the ministers.",
+    [
+     "a meeting",
+     "important",
+     "brought together",
+     "the president",
+     "with the ministers"
+    ]
+   ],
+   [
+    "The family gathering repeats every month.",
+    [
+     "the gathering",
+     "of the family",
+     "repeats",
+     "every",
+     "month"
+    ]
+   ]
+  ],
+  "1791": [
+   [
+    "The students sing the national anthem at school.",
+    [
+     "the anthem",
+     "of the homeland",
+     "they sing it",
+     "the students",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "The children recited a beautiful anthem at the festival.",
+    [
+     "an anthem",
+     "beautiful",
+     "they recited it",
+     "the children",
+     "at",
+     "the festival"
+    ]
+   ],
+   [
+    "The victory anthem strengthens hearts.",
+    [
+     "the anthem",
+     "of the victory",
+     "strengthens",
+     "the hearts"
+    ]
+   ]
+  ],
+  "1792": [
+   [
+    "The factory smoke rises into the sky.",
+    [
+     "the smoke",
+     "of the factory",
+     "rises",
+     "into",
+     "the sky"
+    ]
+   ],
+   [
+    "Thick smoke filled the room.",
+    [
+     "smoke",
+     "thick",
+     "filled",
+     "the room"
+    ]
+   ],
+   [
+    "The smoke of the fire bothered the neighbors.",
+    [
+     "the smoke",
+     "of the fire",
+     "bothered",
+     "the neighbors"
+    ]
+   ]
+  ],
+  "1793": [
+   [
+    "The flame of the fire is high at night.",
+    [
+     "the flame",
+     "of the fire",
+     "high",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "A strong flame lit the place.",
+    [
+     "a flame",
+     "strong",
+     "lit",
+     "the place"
+    ]
+   ],
+   [
+    "The candle flame flickers in the wind.",
+    [
+     "the flame",
+     "of the candle",
+     "flickers",
+     "in",
+     "the wind"
+    ]
+   ]
+  ],
+  "1794": [
+   [
+    "The forest fire burned many trees.",
+    [
+     "the fire",
+     "of the forest",
+     "burned",
+     "trees",
+     "many"
+    ]
+   ],
+   [
+    "The firefighters put out a big fire.",
+    [
+     "a fire",
+     "big",
+     "they extinguished it",
+     "the men",
+     "of the fire brigade"
+    ]
+   ],
+   [
+    "The kitchen fire started suddenly.",
+    [
+     "the fire",
+     "of the kitchen",
+     "began",
+     "suddenly"
+    ]
+   ]
+  ],
+  "1795": [
+   [
+    "The fire's ashes are cold in the morning.",
+    [
+     "the ash",
+     "of the fire",
+     "cold",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "Light ash swirled in the air.",
+    [
+     "ash",
+     "light",
+     "swirled",
+     "in",
+     "the air"
+    ]
+   ],
+   [
+    "The volcano’s ash covered the villages.",
+    [
+     "the ash",
+     "of the volcano",
+     "covered",
+     "the villages"
+    ]
+   ]
+  ],
+  "1796": [
+   [
+    "Water vapor rises from the pot.",
+    [
+     "the steam",
+     "of the water",
+     "rises",
+     "from",
+     "pot"
+    ]
+   ],
+   [
+    "Hot steam filled the bathroom.",
+    [
+     "steam",
+     "hot",
+     "filled",
+     "the bath"
+    ]
+   ],
+   [
+    "The factory steam escapes from the pipe.",
+    [
+     "the steam",
+     "of the factory",
+     "escapes",
+     "from",
+     "the pipe"
+    ]
+   ]
+  ],
+  "1797": [
+   [
+    "The metal gold is expensive on the market.",
+    [
+     "the metal",
+     "of the gold",
+     "expensive",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "A rare metal is found in the mountains.",
+    [
+     "a metal",
+     "rare",
+     "there is",
+     "in",
+     "the mountains"
+    ]
+   ],
+   [
+    "The metal silver is used in industry.",
+    [
+     "the metal",
+     "of the silver",
+     "is used",
+     "in",
+     "the industry"
+    ]
+   ]
+  ],
+  "1798": [
+   [
+    "The Gulf region is famous for oil.",
+    [
+     "the region",
+     "of the Gulf",
+     "famous",
+     "for the oil"
+    ]
+   ],
+   [
+    "A mountain region lies in the east of the country.",
+    [
+     "a region",
+     "mountain",
+     "lies",
+     "in the east",
+     "of the country"
+    ]
+   ],
+   [
+    "The residential area is quiet at night.",
+    [
+     "the area",
+     "of the houses",
+     "quiet",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "1799": [
+   [
+    "The importance of education is great in life.",
+    [
+     "the importance",
+     "of the education",
+     "great",
+     "in",
+     "the life"
+    ]
+   ],
+   [
+    "The importance of health shows in illness.",
+    [
+     "the importance",
+     "of the health",
+     "shows itself",
+     "in",
+     "the illness"
+    ]
+   ],
+   [
+    "Great importance was given to security.",
+    [
+     "an importance",
+     "great",
+     "was given",
+     "to the security"
+    ]
+   ]
+  ],
+  "1800": [
+   [
+    "The festival in the city is cultural.",
+    [
+     "cultural",
+     "the festival",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The activities in the center are cultural.",
+    [
+     "cultural",
+     "the activities",
+     "in",
+     "the center"
+    ]
+   ],
+   [
+    "The program that we presented is cultural.",
+    [
+     "cultural",
+     "the program",
+     "that",
+     "we presented"
+    ]
+   ]
+  ]
+ }
+}
