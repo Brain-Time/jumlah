@@ -1,0 +1,1825 @@
+{
+ "words": {
+  "1901": [
+   "feed on",
+   "nourishment"
+  ],
+  "1902": [
+   "boast",
+   "boasting/vainglory"
+  ],
+  "1903": [
+   "differ",
+   "difference/disparity"
+  ],
+  "1904": [
+   "repeat (itself)",
+   "repetition"
+  ],
+  "1905": [
+   "form / consist",
+   "formation"
+  ],
+  "1906": [
+   "fade / vanish",
+   "fading/vanishing"
+  ],
+  "1907": [
+   "neglect",
+   "negligence/neglect"
+  ],
+  "1908": [
+   "overtake / exceed",
+   "exceeding/transition"
+  ],
+  "1909": [
+   "settle accounts",
+   "settlement/accounting"
+  ],
+  "1910": [
+   "reserve",
+   "reservation"
+  ],
+  "1911": [
+   "rescue / redeem",
+   "rescue/redemption"
+  ],
+  "1912": [
+   "continue",
+   "continuing/perseverance"
+  ],
+  "1913": [
+   "plan / manage",
+   "planning/management"
+  ],
+  "1914": [
+   "nominate",
+   "nomination"
+  ],
+  "1915": [
+   "name",
+   "naming"
+  ],
+  "1916": [
+   "diagnose / identify",
+   "diagnosis/identification"
+  ],
+  "1917": [
+   "honor",
+   "honoring"
+  ],
+  "1918": [
+   "declare / announce",
+   "declaration/announcement"
+  ],
+  "1919": [
+   "raise / put forward",
+   "raising/submission"
+  ],
+  "1920": [
+   "embrace",
+   "embrace"
+  ],
+  "1921": [
+   "pledge / agree",
+   "agreement/pact"
+  ],
+  "1922": [
+   "meet / compare",
+   "meeting/comparison"
+  ],
+  "1923": [
+   "practice",
+   "practice"
+  ],
+  "1924": [
+   "mix",
+   "mixture/mixing"
+  ],
+  "1925": [
+   "produce / result",
+   "production/result"
+  ],
+  "1926": [
+   "bequeath",
+   "bequeathing/inheritance"
+  ],
+  "1927": [
+   "despair",
+   "despair/hopelessness"
+  ],
+  "1928": [
+   "people / family"
+  ],
+  "1929": [
+   "specialty"
+  ],
+  "1930": [
+   "waiting"
+  ],
+  "1931": [
+   "education / teaching"
+  ],
+  "1932": [
+   "application"
+  ],
+  "1933": [
+   "interpretation"
+  ],
+  "1934": [
+   "audience"
+  ],
+  "1935": [
+   "study"
+  ],
+  "1936": [
+   "care"
+  ],
+  "1937": [
+   "price"
+  ],
+  "1938": [
+   "law / sharia"
+  ],
+  "1939": [
+   "worship"
+  ],
+  "1940": [
+   "high prices"
+  ],
+  "1941": [
+   "quantity"
+  ],
+  "1942": [
+   "success"
+  ],
+  "1943": [
+   "ambition"
+  ],
+  "1944": [
+   "time / age"
+  ],
+  "1945": [
+   "taste"
+  ],
+  "1946": [
+   "feeling"
+  ],
+  "1947": [
+   "victim"
+  ],
+  "1948": [
+   "lesson / admonition"
+  ],
+  "1949": [
+   "speech / language"
+  ],
+  "1950": [
+   "building"
+  ]
+ },
+ "sentences": {
+  "1901": [
+   [
+    "The child fed on milk in the morning.",
+    [
+     "fed on",
+     "the child",
+     "on milk",
+     "in the",
+     "morning"
+    ]
+   ],
+   [
+    "The body feeds on fresh vegetables.",
+    [
+     "feeds on",
+     "the body",
+     "on vegetables",
+     "fresh"
+    ]
+   ],
+   [
+    "The plants fed on the water in the garden.",
+    [
+     "fed on",
+     "the plants",
+     "from",
+     "the water",
+     "in the",
+     "garden"
+    ]
+   ]
+  ],
+  "1902": [
+   [
+    "The man boasted of his wealth in front of the neighbors.",
+    [
+     "boasted",
+     "the man",
+     "of his wealth",
+     "in front of",
+     "the neighbors"
+    ]
+   ],
+   [
+    "The young men boasted of their strength in the stadium.",
+    [
+     "boasted",
+     "the young men",
+     "of their strength",
+     "in the",
+     "stadium"
+    ]
+   ],
+   [
+    "The city boasted of its ancient history.",
+    [
+     "boasted",
+     "the city",
+     "of its history",
+     "ancient"
+    ]
+   ]
+  ],
+  "1903": [
+   [
+    "Prices differed between the shops in the market.",
+    [
+     "differed",
+     "the prices",
+     "between",
+     "the shops",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "Effort differed among the pupils when studying.",
+    [
+     "differed",
+     "the efforts",
+     "among",
+     "the pupils",
+     "in",
+     "studying"
+    ]
+   ],
+   [
+    "The level differed among the players on the team.",
+    [
+     "differed",
+     "the level",
+     "among",
+     "the players",
+     "on the",
+     "team"
+    ]
+   ]
+  ],
+  "1904": [
+   [
+    "The mistake repeated itself twice in the calculation.",
+    [
+     "repeated itself",
+     "the mistake",
+     "in",
+     "the calculation",
+     "twice"
+    ]
+   ],
+   [
+    "The meeting was repeated in the same place.",
+    [
+     "repeated itself",
+     "the meeting",
+     "in the",
+     "same",
+     "place"
+    ]
+   ],
+   [
+    "The newcomer’s question was repeated in the classroom.",
+    [
+     "repeated itself",
+     "the question",
+     "of the newcomer",
+     "in the",
+     "classroom"
+    ]
+   ]
+  ],
+  "1905": [
+   [
+    "Snow formed on the mountains in winter.",
+    [
+     "formed",
+     "the snow",
+     "on",
+     "the mountains",
+     "in",
+     "winter"
+    ]
+   ],
+   [
+    "The association consisted of twenty members.",
+    [
+     "consisted",
+     "the association",
+     "of",
+     "twenty",
+     "members"
+    ]
+   ],
+   [
+    "The mountain was formed by the old volcano.",
+    [
+     "formed",
+     "the mountain",
+     "from",
+     "the volcano",
+     "old"
+    ]
+   ]
+  ],
+  "1906": [
+   [
+    "The picture faded in the strong light.",
+    [
+     "faded",
+     "the picture",
+     "in",
+     "the light",
+     "strong"
+    ]
+   ],
+   [
+    "Hope vanished after repeated failure.",
+    [
+     "vanished",
+     "the hope",
+     "after",
+     "the failure",
+     "repeated"
+    ]
+   ],
+   [
+    "The smoke dissolved quickly in the air.",
+    [
+     "dissolved",
+     "the smoke",
+     "in",
+     "the air",
+     "quickly"
+    ]
+   ]
+  ],
+  "1907": [
+   [
+    "The employee neglected to carry out the work.",
+    [
+     "neglected",
+     "the employee",
+     "the",
+     "carrying out",
+     "of the work"
+    ]
+   ],
+   [
+    "The driver disregarded the traffic rules.",
+    [
+     "disregarded",
+     "the driver",
+     "the rules",
+     "traffic"
+    ]
+   ],
+   [
+    "The boy neglected to take care of the book.",
+    [
+     "neglected",
+     "the boy",
+     "the",
+     "care",
+     "for",
+     "the book"
+    ]
+   ]
+  ],
+  "1908": [
+   [
+    "The driver overtook the car in front on the road.",
+    [
+     "overtook",
+     "the driver",
+     "the car",
+     "front",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The employee exceeded the set working hours.",
+    [
+     "exceeded",
+     "the employee",
+     "the hours",
+     "of work",
+     "set"
+    ]
+   ],
+   [
+    "The runner crossed the finish line in the race.",
+    [
+     "crossed",
+     "the runner",
+     "the line",
+     "of the finish",
+     "in the",
+     "race"
+    ]
+   ]
+  ],
+  "1909": [
+   [
+    "The seller settled accounts with his customer at the end of the month.",
+    [
+     "settled accounts",
+     "the seller",
+     "with his customer",
+     "at the",
+     "end",
+     "of the month"
+    ]
+   ],
+   [
+    "The director called the employee to account for the delay.",
+    [
+     "called to account",
+     "the director",
+     "the employee",
+     "because of",
+     "the delay"
+    ]
+   ],
+   [
+    "The worker blamed himself for the defeat.",
+    [
+     "blamed",
+     "the worker",
+     "himself",
+     "because of",
+     "the defeat"
+    ]
+   ]
+  ],
+  "1910": [
+   [
+    "The traveler reserved a room in the big hotel.",
+    [
+     "reserved",
+     "the traveler",
+     "a room",
+     "in the",
+     "hotel",
+     "big"
+    ]
+   ],
+   [
+    "The man reserved a seat on the plane.",
+    [
+     "reserved",
+     "the man",
+     "a seat",
+     "on the",
+     "plane"
+    ]
+   ],
+   [
+    "The woman reserved a table in the restaurant.",
+    [
+     "reserved",
+     "the woman",
+     "a table",
+     "in the",
+     "restaurant"
+    ]
+   ]
+  ],
+  "1911": [
+   [
+    "The diver rescued the drowning person from the water.",
+    [
+     "rescued",
+     "the diver",
+     "the drowning person",
+     "from",
+     "the water"
+    ]
+   ],
+   [
+    "The doctor saved the patient from danger.",
+    [
+     "saved",
+     "the doctor",
+     "the patient",
+     "from",
+     "the danger"
+    ]
+   ],
+   [
+    "The sensible man freed himself from the problem.",
+    [
+     "freed",
+     "the sensible man",
+     "himself",
+     "from",
+     "the problem"
+    ]
+   ]
+  ],
+  "1912": [
+   [
+    "The worker continued the work despite his tiredness.",
+    [
+     "continued",
+     "the worker",
+     "with",
+     "the work",
+     "despite",
+     "the tiredness"
+    ]
+   ],
+   [
+    "The pupil continued studying at night.",
+    [
+     "continued",
+     "the pupil",
+     "with",
+     "the studying",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The director continued the meetings every week.",
+    [
+     "continued",
+     "the director",
+     "with",
+     "the meetings",
+     "in",
+     "every",
+     "week"
+    ]
+   ]
+  ],
+  "1913": [
+   [
+    "The director managed the company’s affairs wisely.",
+    [
+     "managed",
+     "the director",
+     "the affairs",
+     "of the company",
+     "wisely"
+    ]
+   ],
+   [
+    "The woman prepared the dinner in a short time.",
+    [
+     "prepared",
+     "the woman",
+     "the dinner",
+     "in",
+     "time",
+     "short"
+    ]
+   ],
+   [
+    "The young man arranged the travel matter easily.",
+    [
+     "arranged",
+     "the young man",
+     "the matter",
+     "of the trip",
+     "easily"
+    ]
+   ]
+  ],
+  "1914": [
+   [
+    "The party nominated the candidate for the presidency.",
+    [
+     "nominated",
+     "the party",
+     "the candidate",
+     "for the presidency"
+    ]
+   ],
+   [
+    "The teacher nominated a pupil for the competition.",
+    [
+     "nominated",
+     "the teacher",
+     "a pupil",
+     "for the competition"
+    ]
+   ],
+   [
+    "The club nominated a new player for the team.",
+    [
+     "nominated",
+     "the club",
+     "a player",
+     "new",
+     "for the team"
+    ]
+   ]
+  ],
+  "1915": [
+   [
+    "The father named his son Ali.",
+    [
+     "named",
+     "the father",
+     "his son",
+     "Ali"
+    ]
+   ],
+   [
+    "The director gave the project a new name.",
+    [
+     "named",
+     "the director",
+     "the project",
+     "with a name",
+     "new"
+    ]
+   ],
+   [
+    "The villagers named the new street.",
+    [
+     "named",
+     "the residents",
+     "of the village",
+     "the street",
+     "new"
+    ]
+   ]
+  ],
+  "1916": [
+   [
+    "The doctor diagnosed the illness precisely in the hospital.",
+    [
+     "diagnosed",
+     "the doctor",
+     "the illness",
+     "precisely",
+     "in the",
+     "hospital"
+    ]
+   ],
+   [
+    "The engineer identified the defect in the computer.",
+    [
+     "identified",
+     "the engineer",
+     "the defect",
+     "in the",
+     "computer"
+    ]
+   ],
+   [
+    "The expert diagnosed the problem after the examination.",
+    [
+     "diagnosed",
+     "the expert",
+     "the problem",
+     "after",
+     "the examination"
+    ]
+   ]
+  ],
+  "1917": [
+   [
+    "The president honored the festival with his presence.",
+    [
+     "honored",
+     "the president",
+     "the festival",
+     "with his presence"
+    ]
+   ],
+   [
+    "The guest honored the city with his visit.",
+    [
+     "honored",
+     "the guest",
+     "the city",
+     "with his visit"
+    ]
+   ],
+   [
+    "The university honored the scholar with a prize.",
+    [
+     "honored",
+     "the university",
+     "the scholar",
+     "with a prize"
+    ]
+   ]
+  ],
+  "1918": [
+   [
+    "The official spokesman announced the news on television.",
+    [
+     "announced",
+     "the spokesman",
+     "official",
+     "the news",
+     "on",
+     "television"
+    ]
+   ],
+   [
+    "The employee stated his opinion in the meeting.",
+    [
+     "stated",
+     "the employee",
+     "his opinion",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The tourist declared his admiration for the monuments.",
+    [
+     "declared",
+     "the tourist",
+     "his admiration",
+     "for the monuments"
+    ]
+   ]
+  ],
+  "1919": [
+   [
+    "The lecturer raised an important question for the pupils.",
+    [
+     "raised",
+     "the lecturer",
+     "a question",
+     "important",
+     "to the",
+     "pupils"
+    ]
+   ],
+   [
+    "The engineer put forward the idea in the meeting.",
+    [
+     "put forward",
+     "the engineer",
+     "the idea",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The merchants brought the new goods to the market.",
+    [
+     "brought out",
+     "the merchants",
+     "the goods",
+     "new",
+     "to",
+     "the market"
+    ]
+   ]
+  ],
+  "1920": [
+   [
+    "The mother embraced her son after the long trip.",
+    [
+     "embraced",
+     "the mother",
+     "her son",
+     "after",
+     "the trip",
+     "long"
+    ]
+   ],
+   [
+    "The two friends embraced at the station.",
+    [
+     "embraced",
+     "the two friends",
+     "each other",
+     "at the",
+     "station"
+    ]
+   ],
+   [
+    "The father embraced his daughter on the feast day.",
+    [
+     "embraced",
+     "the father",
+     "his daughter",
+     "on the",
+     "feast"
+    ]
+   ]
+  ],
+  "1921": [
+   [
+    "The man pledged himself to serious work.",
+    [
+     "pledged",
+     "the man",
+     "himself",
+     "to",
+     "work",
+     "serious"
+    ]
+   ],
+   [
+    "The two states agreed on peace in the capital.",
+    [
+     "agreed on",
+     "the two states",
+     "the",
+     "peace",
+     "in",
+     "the capital"
+    ]
+   ],
+   [
+    "The young man swore loyalty to his friend.",
+    [
+     "swore",
+     "the young man",
+     "to his friend",
+     "the",
+     "loyalty"
+    ]
+   ]
+  ],
+  "1922": [
+   [
+    "The director received the guests in the large office.",
+    [
+     "received",
+     "the director",
+     "the guests",
+     "in the",
+     "office",
+     "large"
+    ]
+   ],
+   [
+    "The researcher compared the two results in the study.",
+    [
+     "compared",
+     "the researcher",
+     "the two results",
+     "in",
+     "the study"
+    ]
+   ],
+   [
+    "The ruler received the delegation in the palace.",
+    [
+     "received",
+     "the ruler",
+     "the delegation",
+     "in the",
+     "palace"
+    ]
+   ]
+  ],
+  "1923": [
+   [
+    "The man practiced swimming in the sea.",
+    [
+     "practiced",
+     "the man",
+     "the sport",
+     "of swimming",
+     "in the",
+     "sea"
+    ]
+   ],
+   [
+    "The doctors practiced the profession sincerely in the hospital.",
+    [
+     "practiced",
+     "the doctors",
+     "the profession",
+     "sincerely",
+     "in the",
+     "hospital"
+    ]
+   ],
+   [
+    "The students pursued serious study at the university.",
+    [
+     "pursued",
+     "the students",
+     "the study",
+     "serious",
+     "at",
+     "the university"
+    ]
+   ]
+  ],
+  "1924": [
+   [
+    "The baker mixed the flour with the water.",
+    [
+     "mixed",
+     "the baker",
+     "the flour",
+     "with the water"
+    ]
+   ],
+   [
+    "The woman mixed the sugar with the milk in the cup.",
+    [
+     "mixed",
+     "the woman",
+     "the sugar",
+     "with the milk",
+     "in the",
+     "cup"
+    ]
+   ],
+   [
+    "The pharmacist mixed the medicines carefully.",
+    [
+     "mixed",
+     "the pharmacist",
+     "the medicines",
+     "carefully"
+    ]
+   ]
+  ],
+  "1925": [
+   [
+    "Trade produced a large profit in the year.",
+    [
+     "produced",
+     "the trade",
+     "a profit",
+     "large",
+     "in the",
+     "year"
+    ]
+   ],
+   [
+    "An important decision resulted from the meeting.",
+    [
+     "resulted",
+     "from",
+     "the meeting",
+     "a decision",
+     "important"
+    ]
+   ],
+   [
+    "A great success resulted from the effort.",
+    [
+     "resulted",
+     "from",
+     "the effort",
+     "a success",
+     "great"
+    ]
+   ]
+  ],
+  "1926": [
+   [
+    "The father left his son the old house.",
+    [
+     "bequeathed",
+     "the father",
+     "his son",
+     "the house",
+     "old"
+    ]
+   ],
+   [
+    "The grandfather left the land to his grandchildren.",
+    [
+     "bequeathed",
+     "the grandfather",
+     "the land",
+     "to his grandchildren"
+    ]
+   ],
+   [
+    "The woman left her money to the charity.",
+    [
+     "bequeathed",
+     "the woman",
+     "her money",
+     "to the association",
+     "of charity"
+    ]
+   ]
+  ],
+  "1927": [
+   [
+    "The patient despaired of recovery after a long time.",
+    [
+     "despaired",
+     "the patient",
+     "of",
+     "the recovery",
+     "after",
+     "time",
+     "long"
+    ]
+   ],
+   [
+    "The pupil despaired of solving the hard task.",
+    [
+     "despaired",
+     "the pupil",
+     "of",
+     "the solution",
+     "of the task",
+     "hard"
+    ]
+   ],
+   [
+    "The worker despaired of progress at work.",
+    [
+     "despaired",
+     "the worker",
+     "of",
+     "the progress",
+     "in",
+     "the work"
+    ]
+   ]
+  ],
+  "1928": [
+   [
+    "The people of the village are helpful at work.",
+    [
+     "the people",
+     "of the village",
+     "are helpful",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The man’s family lives in a big city.",
+    [
+     "the family",
+     "of the man",
+     "lives",
+     "in",
+     "city",
+     "big"
+    ]
+   ],
+   [
+    "Noble people received the guests with joy.",
+    [
+     "people",
+     "noble",
+     "received",
+     "the guests",
+     "with joy"
+    ]
+   ]
+  ],
+  "1929": [
+   [
+    "The doctor’s specialty is heart surgery.",
+    [
+     "the specialty",
+     "of the doctor",
+     "the surgery",
+     "of the heart"
+    ]
+   ],
+   [
+    "The modern center requires a rare specialty.",
+    [
+     "a specialty",
+     "rare",
+     "requires it",
+     "the center",
+     "modern"
+    ]
+   ],
+   [
+    "The teacher’s specialty in the language benefits the pupils.",
+    [
+     "the specialty",
+     "of the teacher",
+     "in",
+     "the language",
+     "benefits",
+     "the pupils"
+    ]
+   ]
+  ],
+  "1930": [
+   [
+    "The travelers’ wait at the station is long.",
+    [
+     "the waiting",
+     "of the travelers",
+     "is long",
+     "at the",
+     "station"
+    ]
+   ],
+   [
+    "Patient waiting is better than haste.",
+    [
+     "waiting",
+     "patient",
+     "is better",
+     "than",
+     "the haste"
+    ]
+   ],
+   [
+    "Waiting for the result worries the pupils.",
+    [
+     "the waiting",
+     "for the result",
+     "worries",
+     "the pupils"
+    ]
+   ]
+  ],
+  "1931": [
+   [
+    "Children’s education is necessary in school.",
+    [
+     "the education",
+     "of the children",
+     "is necessary",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "A high level of education benefits the whole society.",
+    [
+     "an education",
+     "high",
+     "benefits",
+     "the society",
+     "whole"
+    ]
+   ],
+   [
+    "Language teaching opens horizons.",
+    [
+     "the teaching",
+     "of languages",
+     "opens",
+     "the horizons"
+    ]
+   ]
+  ],
+  "1932": [
+   [
+    "The application of the law protects the citizens.",
+    [
+     "the application",
+     "of the law",
+     "protects",
+     "the citizens"
+    ]
+   ],
+   [
+    "A new application made the work in the office easier.",
+    [
+     "an application",
+     "new",
+     "made easier",
+     "the work",
+     "in the",
+     "office"
+    ]
+   ],
+   [
+    "Applying science in life promotes progress.",
+    [
+     "the application",
+     "of science",
+     "in the",
+     "life",
+     "promotes",
+     "progress"
+    ]
+   ]
+  ],
+  "1933": [
+   [
+    "The interpretation of the text is clear in the book.",
+    [
+     "the interpretation",
+     "of the text",
+     "is clear",
+     "in the",
+     "book"
+    ]
+   ],
+   [
+    "A scientific interpretation helped the researchers.",
+    [
+     "an interpretation",
+     "scientific",
+     "helped",
+     "the researchers"
+    ]
+   ],
+   [
+    "Dream interpretation is old in the culture.",
+    [
+     "the interpretation",
+     "of dreams",
+     "is old",
+     "in",
+     "the culture"
+    ]
+   ]
+  ],
+  "1934": [
+   [
+    "The audience of the play applauded at the end.",
+    [
+     "the audience",
+     "of the play",
+     "applauded",
+     "at the",
+     "end"
+    ]
+   ],
+   [
+    "A large audience attended the annual celebration.",
+    [
+     "an audience",
+     "large",
+     "attended",
+     "the celebration",
+     "annual"
+    ]
+   ],
+   [
+    "The crowd of fans rejoiced at the team’s victory.",
+    [
+     "the crowd",
+     "of the fans",
+     "rejoiced",
+     "at the victory",
+     "of the team"
+    ]
+   ]
+  ],
+  "1935": [
+   [
+    "Studying the language takes a long time.",
+    [
+     "the study",
+     "of the language",
+     "takes",
+     "time",
+     "long"
+    ]
+   ],
+   [
+    "University study trains the experts.",
+    [
+     "a study",
+     "university",
+     "trains",
+     "the experts"
+    ]
+   ],
+   [
+    "Children’s learning begins at a young age.",
+    [
+     "the learning",
+     "of the children",
+     "begins",
+     "at",
+     "an age",
+     "young"
+    ]
+   ]
+  ],
+  "1936": [
+   [
+    "Caring for the poor is a duty of society.",
+    [
+     "the care",
+     "for the poor",
+     "is a duty",
+     "of the",
+     "society"
+    ]
+   ],
+   [
+    "Advanced medical care is available in the hospital.",
+    [
+     "care",
+     "medical",
+     "advanced",
+     "in the",
+     "hospital"
+    ]
+   ],
+   [
+    "Childcare takes a lot of patience.",
+    [
+     "the care",
+     "of the children",
+     "requires",
+     "a lot of",
+     "patience",
+     "a lot"
+    ]
+   ]
+  ],
+  "1937": [
+   [
+    "The price of bread is high in the market today.",
+    [
+     "the price",
+     "of bread",
+     "is high",
+     "in",
+     "the market",
+     "today"
+    ]
+   ],
+   [
+    "A reasonable price attracted the customers.",
+    [
+     "a price",
+     "reasonable",
+     "attracted",
+     "the customers"
+    ]
+   ],
+   [
+    "The price of the medicine is expensive at the pharmacy.",
+    [
+     "the price",
+     "of the medicine",
+     "is expensive",
+     "at",
+     "the pharmacy"
+    ]
+   ]
+  ],
+  "1938": [
+   [
+    "Sharia is the source of legislation in the country.",
+    [
+     "the sharia",
+     "of Islam",
+     "the source",
+     "of the legislation",
+     "in the",
+     "country"
+    ]
+   ],
+   [
+    "An ancient law governs the lives of the people.",
+    [
+     "a law",
+     "ancient",
+     "governs",
+     "the life",
+     "of the people"
+    ]
+   ],
+   [
+    "The legal order must be obeyed in the state.",
+    [
+     "the legal order",
+     "of the command",
+     "is a duty",
+     "of the obedience",
+     "in the",
+     "state"
+    ]
+   ]
+  ],
+  "1939": [
+   [
+    "The individual’s worship in the temple is sincere.",
+    [
+     "the worship",
+     "of the individual",
+     "is sincere",
+     "in the",
+     "temple"
+    ]
+   ],
+   [
+    "Spiritual worship fills the heart with peace.",
+    [
+     "a worship",
+     "spiritual",
+     "fills",
+     "the heart",
+     "with peace"
+    ]
+   ],
+   [
+    "Worshipping Allah is the highest goal in this world.",
+    [
+     "the worship",
+     "of Allah",
+     "is the highest",
+     "goal",
+     "in the",
+     "this world"
+    ]
+   ]
+  ],
+  "1940": [
+   [
+    "The rise in food prices affected the family.",
+    [
+     "the high prices",
+     "of food",
+     "affected",
+     "on",
+     "the family"
+    ]
+   ],
+   [
+    "A sudden price increase angered the people.",
+    [
+     "a price rise",
+     "sudden",
+     "in the",
+     "price",
+     "angered",
+     "the people"
+    ]
+   ],
+   [
+    "The cost of electricity rose last winter.",
+    [
+     "the high cost",
+     "of electricity",
+     "rose",
+     "in the",
+     "winter",
+     "last"
+    ]
+   ]
+  ],
+  "1941": [
+   [
+    "The amount of water is sufficient for everyone in the house.",
+    [
+     "the quantity",
+     "of water",
+     "is sufficient",
+     "for everyone",
+     "in the",
+     "house"
+    ]
+   ],
+   [
+    "A large quantity of food was put on the table.",
+    [
+     "a quantity",
+     "large",
+     "of",
+     "food",
+     "was put",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "The number of employees grows every year.",
+    [
+     "the number",
+     "of employees",
+     "grows",
+     "every",
+     "year"
+    ]
+   ]
+  ],
+  "1942": [
+   [
+    "The success of the project is clear at the end of the year.",
+    [
+     "the success",
+     "of the project",
+     "is clear",
+     "at the",
+     "end",
+     "of the year"
+    ]
+   ],
+   [
+    "A great success was achieved in the worldwide competition.",
+    [
+     "a success",
+     "great",
+     "was achieved",
+     "in the",
+     "competition",
+     "worldwide"
+    ]
+   ],
+   [
+    "The pupils’ success delights the teachers.",
+    [
+     "the success",
+     "of the pupils",
+     "delights",
+     "the teachers"
+    ]
+   ]
+  ],
+  "1943": [
+   [
+    "The young man’s ambition is high in acquiring knowledge.",
+    [
+     "the ambition",
+     "of the young man",
+     "is high",
+     "in",
+     "the acquisition",
+     "of knowledge"
+    ]
+   ],
+   [
+    "Strong ambition drives a person to work.",
+    [
+     "an ambition",
+     "strong",
+     "drives",
+     "the person",
+     "to",
+     "work"
+    ]
+   ],
+   [
+    "The worker’s drive shows in every project.",
+    [
+     "the drive",
+     "of the worker",
+     "shows itself",
+     "in",
+     "every",
+     "project"
+    ]
+   ]
+  ],
+  "1944": [
+   [
+    "A person’s time is short in this world.",
+    [
+     "the time",
+     "of the person",
+     "is short",
+     "in",
+     "this",
+     "world"
+    ]
+   ],
+   [
+    "A long time has passed since the building of the pyramid.",
+    [
+     "a time",
+     "long",
+     "passed",
+     "since",
+     "the building",
+     "of the pyramid"
+    ]
+   ],
+   [
+    "The time of peace remains in the people’s memory.",
+    [
+     "the time",
+     "of peace",
+     "remains",
+     "in",
+     "the memory",
+     "of the people"
+    ]
+   ]
+  ],
+  "1945": [
+   [
+    "The artist’s taste is refined in his works.",
+    [
+     "the taste",
+     "of the artist",
+     "is refined",
+     "in",
+     "his works"
+    ]
+   ],
+   [
+    "Good taste shows in the decoration of the house.",
+    [
+     "a taste",
+     "good",
+     "shows itself",
+     "in",
+     "the decoration",
+     "of the house"
+    ]
+   ],
+   [
+    "The group’s taste differed in the choice of clothes.",
+    [
+     "the taste",
+     "of the group",
+     "differed",
+     "in",
+     "the choice",
+     "of the clothes"
+    ]
+   ]
+  ],
+  "1946": [
+   [
+    "The feeling of joy filled the hearts on the feast day.",
+    [
+     "the feeling",
+     "of joy",
+     "filled",
+     "the hearts",
+     "on the",
+     "feast"
+    ]
+   ],
+   [
+    "A deep feeling of gratitude united the friends.",
+    [
+     "a feeling",
+     "deep",
+     "of gratitude",
+     "united",
+     "the friends"
+    ]
+   ],
+   [
+    "A sense of security fills the country after peace.",
+    [
+     "the feeling",
+     "of security",
+     "fills",
+     "the country",
+     "after",
+     "the peace"
+    ]
+   ]
+  ],
+  "1947": [
+   [
+    "The victim of the war lost everything.",
+    [
+     "the victim",
+     "of the war",
+     "lost",
+     "everything",
+     "each"
+    ]
+   ],
+   [
+    "An innocent victim fell in the accident.",
+    [
+     "a victim",
+     "innocent",
+     "fell",
+     "in the",
+     "accident"
+    ]
+   ],
+   [
+    "The fire victim received help from the neighbors.",
+    [
+     "the victim",
+     "of the fire",
+     "received",
+     "help",
+     "from",
+     "the neighbors"
+    ]
+   ]
+  ],
+  "1948": [
+   [
+    "The lesson of life is written in the old stories.",
+    [
+     "the lesson",
+     "of life",
+     "is written",
+     "in",
+     "the stories",
+     "old"
+    ]
+   ],
+   [
+    "Everyone drew a deep lesson from it in the end.",
+    [
+     "a lesson",
+     "deep",
+     "drew benefit",
+     "from it",
+     "everyone",
+     "at the",
+     "end"
+    ]
+   ],
+   [
+    "The lesson from the past benefits the future.",
+    [
+     "the lesson",
+     "from the past",
+     "benefits",
+     "the future"
+    ]
+   ]
+  ],
+  "1949": [
+   [
+    "The director’s speech is powerful in the meeting.",
+    [
+     "the speech",
+     "of the director",
+     "is powerful",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "A clear speech conveys the topic to everyone.",
+    [
+     "a speech",
+     "clear",
+     "conveys",
+     "to everyone",
+     "the topic"
+    ]
+   ],
+   [
+    "The poet’s poetry is beautiful and effective.",
+    [
+     "the poetry",
+     "of the poet",
+     "is beautiful",
+     "and effective"
+    ]
+   ]
+  ],
+  "1950": [
+   [
+    "The school building is new in the middle of the village.",
+    [
+     "the building",
+     "of the school",
+     "is new",
+     "in",
+     "the middle",
+     "of the village"
+    ]
+   ],
+   [
+    "A large building was built near the coast.",
+    [
+     "a building",
+     "large",
+     "was built",
+     "near",
+     "the coast"
+    ]
+   ],
+   [
+    "The government building looks old but is sturdy.",
+    [
+     "the building",
+     "of the government",
+     "looks",
+     "old",
+     "but is",
+     "sturdy"
+    ]
+   ]
+  ]
+ }
+}
