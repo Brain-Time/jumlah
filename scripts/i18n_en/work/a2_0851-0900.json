@@ -1,0 +1,1538 @@
+{
+ "words": {
+  "851": [
+   "hat / cap"
+  ],
+  "852": [
+   "umbrella"
+  ],
+  "853": [
+   "liver"
+  ],
+  "854": [
+   "kidney"
+  ],
+  "855": [
+   "muscle"
+  ],
+  "856": [
+   "navel"
+  ],
+  "857": [
+   "throat"
+  ],
+  "858": [
+   "chin"
+  ],
+  "859": [
+   "eyebrow"
+  ],
+  "860": [
+   "handkerchief / cloth"
+  ],
+  "861": [
+   "horse (mare)"
+  ],
+  "862": [
+   "she-camel"
+  ],
+  "863": [
+   "bull / ox"
+  ],
+  "864": [
+   "calf"
+  ],
+  "865": [
+   "ewe"
+  ],
+  "866": [
+   "duck"
+  ],
+  "867": [
+   "ostrich"
+  ],
+  "868": [
+   "falcon"
+  ],
+  "869": [
+   "eagle"
+  ],
+  "870": [
+   "scorpion"
+  ],
+  "871": [
+   "turtle"
+  ],
+  "872": [
+   "fly (insect)"
+  ],
+  "873": [
+   "flower"
+  ],
+  "874": [
+   "rose"
+  ],
+  "875": [
+   "grass"
+  ],
+  "876": [
+   "east"
+  ],
+  "877": [
+   "north"
+  ],
+  "878": [
+   "south"
+  ],
+  "879": [
+   "platform / sidewalk"
+  ],
+  "880": [
+   "shop / store"
+  ],
+  "881": [
+   "shop"
+  ],
+  "882": [
+   "nurse"
+  ],
+  "883": [
+   "journalist"
+  ],
+  "884": [
+   "driver"
+  ],
+  "885": [
+   "officer"
+  ],
+  "886": [
+   "policeman"
+  ],
+  "887": [
+   "lawyer"
+  ],
+  "888": [
+   "actor"
+  ],
+  "889": [
+   "singer"
+  ],
+  "890": [
+   "professor / teacher"
+  ],
+  "891": [
+   "faculty / college"
+  ],
+  "892": [
+   "institute"
+  ],
+  "893": [
+   "sheet (of paper)"
+  ],
+  "894": [
+   "cart / carriage"
+  ],
+  "895": [
+   "sentence / phrase / sum"
+  ],
+  "896": [
+   "growth"
+  ],
+  "897": [
+   "accompaniment / escort"
+  ],
+  "898": [
+   "diligent / hardworking"
+  ],
+  "899": [
+   "smart / intelligent"
+  ],
+  "900": [
+   "stupid / foolish"
+  ]
+ },
+ "sentences": {
+  "851": [
+   [
+    "The hat is nice.",
+    [
+     "the hat",
+     "beautiful"
+    ]
+   ],
+   [
+    "The man wears the hat in summer.",
+    [
+     "wears",
+     "the man",
+     "the hat",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "The boy put a hat on his head.",
+    [
+     "put",
+     "the boy",
+     "a hat",
+     "on",
+     "his head"
+    ]
+   ]
+  ],
+  "852": [
+   [
+    "The umbrella is broken.",
+    [
+     "the umbrella",
+     "broken"
+    ]
+   ],
+   [
+    "The man carried the umbrella in the rain.",
+    [
+     "carried",
+     "the man",
+     "the umbrella",
+     "in",
+     "the rain"
+    ]
+   ],
+   [
+    "We bought a big umbrella.",
+    [
+     "we bought",
+     "an umbrella",
+     "big"
+    ]
+   ]
+  ],
+  "853": [
+   [
+    "A person's liver is important for the body.",
+    [
+     "the liver of",
+     "the human",
+     "important",
+     "for the body"
+    ]
+   ],
+   [
+    "The man felt pain in his liver.",
+    [
+     "felt",
+     "the man",
+     "pain",
+     "in",
+     "the liver"
+    ]
+   ],
+   [
+    "The liver cleans the blood.",
+    [
+     "the liver",
+     "cleans",
+     "the blood"
+    ]
+   ]
+  ],
+  "854": [
+   [
+    "The kidney is in the human body.",
+    [
+     "the kidney",
+     "in",
+     "the body of",
+     "the human"
+    ]
+   ],
+   [
+    "The kidney cleans the blood.",
+    [
+     "the kidney",
+     "cleans",
+     "the blood"
+    ]
+   ],
+   [
+    "The doctor said: the kidney is healthy.",
+    [
+     "said",
+     "the doctor",
+     "the kidney",
+     "healthy"
+    ]
+   ]
+  ],
+  "855": [
+   [
+    "The muscle is strong.",
+    [
+     "the muscle",
+     "strong"
+    ]
+   ],
+   [
+    "Sports strengthen the muscles.",
+    [
+     "the sport",
+     "strengthens",
+     "the muscles"
+    ]
+   ],
+   [
+    "The man felt pain in the muscle.",
+    [
+     "felt",
+     "the man",
+     "pain",
+     "in",
+     "the muscle"
+    ]
+   ]
+  ],
+  "856": [
+   [
+    "The navel is in the middle of the belly.",
+    [
+     "the navel",
+     "in",
+     "the middle of",
+     "the belly"
+    ]
+   ],
+   [
+    "The navel is visible on the belly.",
+    [
+     "the navel",
+     "visible",
+     "on",
+     "the belly"
+    ]
+   ],
+   [
+    "The man cleaned his navel in the bath.",
+    [
+     "cleaned",
+     "the man",
+     "his navel",
+     "in",
+     "the bath"
+    ]
+   ]
+  ],
+  "857": [
+   [
+    "The sick man’s throat is sore.",
+    [
+     "the throat",
+     "painful",
+     "with",
+     "the sick man"
+    ]
+   ],
+   [
+    "The man felt pain in his throat.",
+    [
+     "felt",
+     "the man",
+     "pain",
+     "in",
+     "his throat"
+    ]
+   ],
+   [
+    "Food passes through the throat.",
+    [
+     "passes",
+     "the food",
+     "through",
+     "the throat"
+    ]
+   ]
+  ],
+  "858": [
+   [
+    "The chin is small.",
+    [
+     "the chin",
+     "small"
+    ]
+   ],
+   [
+    "The beard is on the chin.",
+    [
+     "the beard",
+     "on",
+     "the chin"
+    ]
+   ],
+   [
+    "The man looked at his chin in the mirror.",
+    [
+     "looked",
+     "the man",
+     "at",
+     "his chin",
+     "in",
+     "the mirror"
+    ]
+   ]
+  ],
+  "859": [
+   [
+    "The eyebrow is above the eye.",
+    [
+     "the eyebrow",
+     "above",
+     "the eye"
+    ]
+   ],
+   [
+    "The man's eyebrows are thick.",
+    [
+     "the eyebrow",
+     "thick",
+     "on",
+     "the man"
+    ]
+   ],
+   [
+    "The man raised his eyebrow in surprise.",
+    [
+     "raised",
+     "the man",
+     "his eyebrow",
+     "out of",
+     "amazement"
+    ]
+   ]
+  ],
+  "860": [
+   [
+    "The handkerchief is clean.",
+    [
+     "the handkerchief",
+     "clean"
+    ]
+   ],
+   [
+    "The man wiped his face with the handkerchief.",
+    [
+     "wiped",
+     "the man",
+     "his face",
+     "with the handkerchief"
+    ]
+   ],
+   [
+    "We bought a nice cloth.",
+    [
+     "we bought",
+     "a cloth",
+     "nice"
+    ]
+   ]
+  ],
+  "861": [
+   [
+    "The horse is beautiful.",
+    [
+     "the horse",
+     "beautiful"
+    ]
+   ],
+   [
+    "The man rode the horse.",
+    [
+     "rode",
+     "the man",
+     "the horse"
+    ]
+   ],
+   [
+    "The horse runs fast.",
+    [
+     "the horse",
+     "runs",
+     "quickly"
+    ]
+   ]
+  ],
+  "862": [
+   [
+    "The she-camel is in the desert.",
+    [
+     "the she-camel",
+     "in",
+     "the desert"
+    ]
+   ],
+   [
+    "The she-camel gives milk.",
+    [
+     "the she-camel",
+     "gives",
+     "milk"
+    ]
+   ],
+   [
+    "The Bedouin traveled on the she-camel.",
+    [
+     "traveled",
+     "the Bedouin",
+     "on",
+     "the she-camel"
+    ]
+   ]
+  ],
+  "863": [
+   [
+    "The bull is big and strong.",
+    [
+     "the bull",
+     "big",
+     "and strong"
+    ]
+   ],
+   [
+    "The ox plows the land.",
+    [
+     "the ox",
+     "plows",
+     "the land"
+    ]
+   ],
+   [
+    "We saw a bull on the farm.",
+    [
+     "we saw",
+     "a bull",
+     "on",
+     "the farm"
+    ]
+   ]
+  ],
+  "864": [
+   [
+    "The calf is small.",
+    [
+     "the calf",
+     "small"
+    ]
+   ],
+   [
+    "The calf eats the grass.",
+    [
+     "the calf",
+     "eats",
+     "the grass"
+    ]
+   ],
+   [
+    "The farmer bought a calf.",
+    [
+     "bought",
+     "the farmer",
+     "a calf"
+    ]
+   ]
+  ],
+  "865": [
+   [
+    "The ewe is white.",
+    [
+     "the ewe",
+     "white"
+    ]
+   ],
+   [
+    "The ewe gives wool.",
+    [
+     "the ewe",
+     "gives",
+     "wool"
+    ]
+   ],
+   [
+    "The shepherd tended the ewe in the field.",
+    [
+     "tended",
+     "the shepherd",
+     "the ewe",
+     "in",
+     "the field"
+    ]
+   ]
+  ],
+  "866": [
+   [
+    "The duck is in the lake.",
+    [
+     "the duck",
+     "in",
+     "the lake"
+    ]
+   ],
+   [
+    "The duck swims in the water.",
+    [
+     "swims",
+     "the duck",
+     "in",
+     "the water"
+    ]
+   ],
+   [
+    "We saw a duck in the garden.",
+    [
+     "we saw",
+     "a duck",
+     "in",
+     "the garden"
+    ]
+   ]
+  ],
+  "867": [
+   [
+    "The ostrich is a big bird.",
+    [
+     "the ostrich",
+     "a bird",
+     "big"
+    ]
+   ],
+   [
+    "The ostrich runs fast.",
+    [
+     "the ostrich",
+     "runs",
+     "quickly"
+    ]
+   ],
+   [
+    "We saw an ostrich in the garden.",
+    [
+     "we saw",
+     "an ostrich",
+     "in",
+     "the garden"
+    ]
+   ]
+  ],
+  "868": [
+   [
+    "The falcon flies high.",
+    [
+     "the falcon",
+     "flies",
+     "high"
+    ]
+   ],
+   [
+    "The falcon is a strong bird.",
+    [
+     "the falcon",
+     "a bird",
+     "strong"
+    ]
+   ],
+   [
+    "We saw a falcon above the mountain.",
+    [
+     "we saw",
+     "a falcon",
+     "above",
+     "the mountain"
+    ]
+   ]
+  ],
+  "869": [
+   [
+    "The eagle is big.",
+    [
+     "the eagle",
+     "big"
+    ]
+   ],
+   [
+    "The eagle lives in the mountains.",
+    [
+     "lives",
+     "the eagle",
+     "in",
+     "the mountains"
+    ]
+   ],
+   [
+    "The eagle flies on wide wings.",
+    [
+     "the eagle",
+     "flies",
+     "with wings",
+     "wide"
+    ]
+   ]
+  ],
+  "870": [
+   [
+    "The scorpion is dangerous.",
+    [
+     "the scorpion",
+     "dangerous"
+    ]
+   ],
+   [
+    "The scorpion stung the man.",
+    [
+     "stung",
+     "the scorpion",
+     "the man"
+    ]
+   ],
+   [
+    "The scorpion lives in the desert.",
+    [
+     "the scorpion",
+     "lives",
+     "in",
+     "the desert"
+    ]
+   ]
+  ],
+  "871": [
+   [
+    "The turtle is slow.",
+    [
+     "the turtle",
+     "slow"
+    ]
+   ],
+   [
+    "The turtle lives a long time.",
+    [
+     "the turtle",
+     "lives",
+     "long"
+    ]
+   ],
+   [
+    "We saw a turtle on the beach.",
+    [
+     "we saw",
+     "a turtle",
+     "on",
+     "the beach"
+    ]
+   ]
+  ],
+  "872": [
+   [
+    "The fly is small.",
+    [
+     "the fly",
+     "small"
+    ]
+   ],
+   [
+    "The fly flew over the food.",
+    [
+     "flew",
+     "the fly",
+     "over",
+     "the food"
+    ]
+   ],
+   [
+    "The fly annoys people.",
+    [
+     "the fly",
+     "annoys",
+     "the people"
+    ]
+   ]
+  ],
+  "873": [
+   [
+    "The flower is beautiful.",
+    [
+     "the flower",
+     "beautiful"
+    ]
+   ],
+   [
+    "The girl picked a flower from the garden.",
+    [
+     "picked",
+     "the girl",
+     "a flower",
+     "from",
+     "the garden"
+    ]
+   ],
+   [
+    "The flower blooms in spring.",
+    [
+     "the flower",
+     "blooms",
+     "in",
+     "the spring"
+    ]
+   ]
+  ],
+  "874": [
+   [
+    "The rose is red.",
+    [
+     "the rose",
+     "red"
+    ]
+   ],
+   [
+    "The man gave his friend a rose.",
+    [
+     "gave",
+     "the man",
+     "a rose",
+     "to his friend"
+    ]
+   ],
+   [
+    "The scent of the rose is lovely.",
+    [
+     "the scent of",
+     "the rose",
+     "beautiful"
+    ]
+   ]
+  ],
+  "875": [
+   [
+    "The grass is green in spring.",
+    [
+     "the grass",
+     "green",
+     "in",
+     "the spring"
+    ]
+   ],
+   [
+    "The horse eats the grass.",
+    [
+     "eats",
+     "the horse",
+     "the grass"
+    ]
+   ],
+   [
+    "We sit on the grass in the garden.",
+    [
+     "we sit",
+     "on",
+     "the grass",
+     "in",
+     "the garden"
+    ]
+   ]
+  ],
+  "876": [
+   [
+    "The sun rises in the east.",
+    [
+     "the sun",
+     "rises",
+     "from",
+     "the east"
+    ]
+   ],
+   [
+    "The east is beautiful in the morning.",
+    [
+     "the east",
+     "beautiful",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The sailor looks toward the east.",
+    [
+     "looks",
+     "the sailor",
+     "toward",
+     "the east"
+    ]
+   ]
+  ],
+  "877": [
+   [
+    "The north is cold.",
+    [
+     "the north",
+     "cold"
+    ]
+   ],
+   [
+    "The wind comes from the north.",
+    [
+     "the wind",
+     "comes",
+     "from",
+     "the north"
+    ]
+   ],
+   [
+    "We traveled to the north of the country.",
+    [
+     "we traveled",
+     "to",
+     "the north of",
+     "the country"
+    ]
+   ]
+  ],
+  "878": [
+   [
+    "The south is hot in summer.",
+    [
+     "the south",
+     "hot",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "We live in the south of the city.",
+    [
+     "we live",
+     "in",
+     "the south of",
+     "the city"
+    ]
+   ],
+   [
+    "Birds fly south in winter.",
+    [
+     "the birds",
+     "fly",
+     "to",
+     "the south",
+     "in",
+     "the winter"
+    ]
+   ]
+  ],
+  "879": [
+   [
+    "The platform is wide.",
+    [
+     "the platform",
+     "wide"
+    ]
+   ],
+   [
+    "The people are standing on the platform.",
+    [
+     "stand",
+     "the people",
+     "on",
+     "the platform"
+    ]
+   ],
+   [
+    "We walked on the sidewalk beside the street.",
+    [
+     "we walked",
+     "on",
+     "the sidewalk",
+     "beside",
+     "the street"
+    ]
+   ]
+  ],
+  "880": [
+   [
+    "The store is big.",
+    [
+     "the store",
+     "big"
+    ]
+   ],
+   [
+    "The man opened a new store.",
+    [
+     "opened",
+     "the man",
+     "a store",
+     "new"
+    ]
+   ],
+   [
+    "The store sells fabrics.",
+    [
+     "sells",
+     "the store",
+     "fabrics"
+    ]
+   ]
+  ],
+  "881": [
+   [
+    "The shop is near the house.",
+    [
+     "the shop",
+     "near",
+     "to",
+     "the house"
+    ]
+   ],
+   [
+    "We bought the bread from the shop.",
+    [
+     "we bought",
+     "the bread",
+     "from",
+     "the shop"
+    ]
+   ],
+   [
+    "The shop is full of goods.",
+    [
+     "the shop",
+     "full",
+     "of goods"
+    ]
+   ]
+  ],
+  "882": [
+   [
+    "The nurse works at the hospital.",
+    [
+     "the nurse",
+     "works",
+     "in",
+     "the hospital"
+    ]
+   ],
+   [
+    "The nurse helps the sick.",
+    [
+     "the nurse",
+     "helps",
+     "the sick"
+    ]
+   ],
+   [
+    "The nurse is kind to the children.",
+    [
+     "the nurse",
+     "kind",
+     "to",
+     "the children"
+    ]
+   ]
+  ],
+  "883": [
+   [
+    "The journalist writes the news.",
+    [
+     "the journalist",
+     "writes",
+     "the news"
+    ]
+   ],
+   [
+    "The journalist asks about the truth.",
+    [
+     "the journalist",
+     "asks",
+     "about",
+     "the truth"
+    ]
+   ],
+   [
+    "We met the journalist at the office.",
+    [
+     "we met",
+     "the journalist",
+     "in",
+     "the office"
+    ]
+   ]
+  ],
+  "884": [
+   [
+    "The driver drives the car.",
+    [
+     "the driver",
+     "drives",
+     "the car"
+    ]
+   ],
+   [
+    "The driver is careful on the road.",
+    [
+     "the driver",
+     "careful",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The driver stopped at the traffic light.",
+    [
+     "stopped",
+     "the driver",
+     "at",
+     "the traffic light"
+    ]
+   ]
+  ],
+  "885": [
+   [
+    "The officer maintains order.",
+    [
+     "the officer",
+     "maintains",
+     "the",
+     "order"
+    ]
+   ],
+   [
+    "The officer is in the army.",
+    [
+     "the officer",
+     "in",
+     "the army"
+    ]
+   ],
+   [
+    "We saw the officer in the street.",
+    [
+     "we saw",
+     "the officer",
+     "in",
+     "the street"
+    ]
+   ]
+  ],
+  "886": [
+   [
+    "The policeman protects the people.",
+    [
+     "the policeman",
+     "protects",
+     "the people"
+    ]
+   ],
+   [
+    "The policeman works on the street.",
+    [
+     "the policeman",
+     "works",
+     "on",
+     "the street"
+    ]
+   ],
+   [
+    "We asked the policeman about the way.",
+    [
+     "we asked",
+     "the policeman",
+     "about",
+     "the way"
+    ]
+   ]
+  ],
+  "887": [
+   [
+    "The lawyer defends the accused.",
+    [
+     "the lawyer",
+     "defends",
+     "the",
+     "accused"
+    ]
+   ],
+   [
+    "The man went to the lawyer.",
+    [
+     "went",
+     "the man",
+     "to",
+     "the lawyer"
+    ]
+   ],
+   [
+    "The lawyer is in court.",
+    [
+     "the lawyer",
+     "in",
+     "the court"
+    ]
+   ]
+  ],
+  "888": [
+   [
+    "The actor is good at acting.",
+    [
+     "the actor",
+     "good",
+     "in",
+     "the acting"
+    ]
+   ],
+   [
+    "The actor works in the theater.",
+    [
+     "the actor",
+     "works",
+     "in",
+     "the theater"
+    ]
+   ],
+   [
+    "The actor played a big role.",
+    [
+     "played",
+     "the actor",
+     "a role",
+     "big"
+    ]
+   ]
+  ],
+  "889": [
+   [
+    "The singer sings beautifully.",
+    [
+     "the singer",
+     "sings",
+     "beautifully"
+    ]
+   ],
+   [
+    "The singer is famous in the country.",
+    [
+     "the singer",
+     "famous",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "We heard the singer on the radio.",
+    [
+     "we heard",
+     "the singer",
+     "on",
+     "the radio"
+    ]
+   ]
+  ],
+  "890": [
+   [
+    "The professor teaches the students.",
+    [
+     "the professor",
+     "teaches",
+     "the students"
+    ]
+   ],
+   [
+    "The professor is experienced in his field.",
+    [
+     "the professor",
+     "experienced",
+     "in",
+     "his field"
+    ]
+   ],
+   [
+    "We asked the professor a question.",
+    [
+     "we asked",
+     "the professor",
+     "a question"
+    ]
+   ]
+  ],
+  "891": [
+   [
+    "The faculty is large.",
+    [
+     "the faculty",
+     "large"
+    ]
+   ],
+   [
+    "The student studied at the faculty.",
+    [
+     "studied",
+     "the student",
+     "at",
+     "the faculty"
+    ]
+   ],
+   [
+    "The faculty is near the city.",
+    [
+     "the faculty",
+     "near",
+     "to",
+     "the city"
+    ]
+   ]
+  ],
+  "892": [
+   [
+    "The institute is new.",
+    [
+     "the institute",
+     "new"
+    ]
+   ],
+   [
+    "The teachers work at the institute.",
+    [
+     "work",
+     "the teachers",
+     "in",
+     "the institute"
+    ]
+   ],
+   [
+    "The institute is well known in the country.",
+    [
+     "the institute",
+     "known",
+     "in",
+     "the country"
+    ]
+   ]
+  ],
+  "893": [
+   [
+    "The sheet is white.",
+    [
+     "the sheet",
+     "white"
+    ]
+   ],
+   [
+    "The student wrote on the sheet.",
+    [
+     "wrote",
+     "the student",
+     "on",
+     "the sheet"
+    ]
+   ],
+   [
+    "We cut the sheet into two parts.",
+    [
+     "we cut",
+     "the sheet",
+     "into",
+     "two parts"
+    ]
+   ]
+  ],
+  "894": [
+   [
+    "The cart is on the road.",
+    [
+     "the cart",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "We took the cart to the village.",
+    [
+     "we rode",
+     "the cart",
+     "to",
+     "the village"
+    ]
+   ],
+   [
+    "The cart is old.",
+    [
+     "the cart",
+     "old"
+    ]
+   ]
+  ],
+  "895": [
+   [
+    "The sentence is short.",
+    [
+     "the sentence",
+     "short"
+    ]
+   ],
+   [
+    "The teacher formed a sentence in the lesson.",
+    [
+     "formed",
+     "the teacher",
+     "a sentence",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "This sentence is correct.",
+    [
+     "this",
+     "sentence",
+     "correct"
+    ]
+   ]
+  ],
+  "896": [
+   [
+    "Plant growth is fast in spring.",
+    [
+     "the growth of",
+     "the plants",
+     "fast",
+     "in",
+     "the spring"
+    ]
+   ],
+   [
+    "Nutrition helps the body grow.",
+    [
+     "the nutrition",
+     "helps",
+     "with",
+     "the growth of",
+     "the body"
+    ]
+   ],
+   [
+    "Growth is important for children.",
+    [
+     "the growth",
+     "important",
+     "for the children"
+    ]
+   ]
+  ],
+  "897": [
+   [
+    "Having company on the trip is useful.",
+    [
+     "the company",
+     "on",
+     "the trip",
+     "useful"
+    ]
+   ],
+   [
+    "The man went to the market accompanied by his son.",
+    [
+     "went",
+     "the man",
+     "to",
+     "the market",
+     "in company of",
+     "his son"
+    ]
+   ],
+   [
+    "Company helps the sick.",
+    [
+     "the company",
+     "helps",
+     "the sick"
+    ]
+   ]
+  ],
+  "898": [
+   [
+    "The student is diligent in class.",
+    [
+     "the student",
+     "diligent",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "The worker is hardworking in his work.",
+    [
+     "the worker",
+     "hardworking",
+     "in",
+     "his work"
+    ]
+   ],
+   [
+    "We are diligent at school.",
+    [
+     "we",
+     "diligent",
+     "in",
+     "the school"
+    ]
+   ]
+  ],
+  "899": [
+   [
+    "The boy is smart.",
+    [
+     "the boy",
+     "smart"
+    ]
+   ],
+   [
+    "The student is good at math.",
+    [
+     "the student",
+     "smart",
+     "in",
+     "math"
+    ]
+   ],
+   [
+    "The smart student understands the lesson quickly.",
+    [
+     "understands",
+     "the student",
+     "the smart",
+     "the lesson",
+     "quickly"
+    ]
+   ]
+  ],
+  "900": [
+   [
+    "The boy is not stupid.",
+    [
+     "the boy",
+     "is not",
+     "stupid"
+    ]
+   ],
+   [
+    "The foolish decision is harmful.",
+    [
+     "the decision",
+     "foolish",
+     "harmful"
+    ]
+   ],
+   [
+    "The answer was foolish.",
+    [
+     "was",
+     "the answer",
+     "foolish"
+    ]
+   ]
+  ]
+ }
+}
