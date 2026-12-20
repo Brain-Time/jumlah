@@ -1,0 +1,1570 @@
+{
+ "words": {
+  "801": [
+   "confident"
+  ],
+  "802": [
+   "polite / well-mannered"
+  ],
+  "803": [
+   "pure / clean"
+  ],
+  "804": [
+   "clear / pure"
+  ],
+  "805": [
+   "free"
+  ],
+  "806": [
+   "love",
+   "love"
+  ],
+  "807": [
+   "increase",
+   "increase"
+  ],
+  "808": [
+   "disappear",
+   "disappearance"
+  ],
+  "809": [
+   "hurry",
+   "haste"
+  ],
+  "810": [
+   "run",
+   "running"
+  ],
+  "811": [
+   "walk / travel along",
+   "walking"
+  ],
+  "812": [
+   "become (in the morning)",
+   "becoming"
+  ],
+  "813": [
+   "stay / reside",
+   "stay"
+  ],
+  "814": [
+   "hand over / give",
+   "handing over"
+  ],
+  "815": [
+   "receive",
+   "receipt"
+  ],
+  "816": [
+   "use",
+   "use"
+  ],
+  "817": [
+   "serve",
+   "service"
+  ],
+  "818": [
+   "advise",
+   "advice"
+  ],
+  "819": [
+   "show / reveal",
+   "showing"
+  ],
+  "820": [
+   "distribute",
+   "distribution"
+  ],
+  "821": [
+   "become (in the evening)",
+   "becoming (evening)"
+  ],
+  "822": [
+   "yesterday"
+  ],
+  "823": [
+   "second (time)"
+  ],
+  "824": [
+   "future"
+  ],
+  "825": [
+   "past"
+  ],
+  "826": [
+   "condition / state"
+  ],
+  "827": [
+   "time / era"
+  ],
+  "828": [
+   "sadness"
+  ],
+  "829": [
+   "unease / worry"
+  ],
+  "830": [
+   "worry / concern"
+  ],
+  "831": [
+   "despair"
+  ],
+  "832": [
+   "adornment / decoration"
+  ],
+  "833": [
+   "money (pl.)"
+  ],
+  "834": [
+   "cash"
+  ],
+  "835": [
+   "arithmetic / account"
+  ],
+  "836": [
+   "bank"
+  ],
+  "837": [
+   "notebook"
+  ],
+  "838": [
+   "cupboard"
+  ],
+  "839": [
+   "drawer"
+  ],
+  "840": [
+   "rug / prayer mat"
+  ],
+  "841": [
+   "curtain"
+  ],
+  "842": [
+   "glass / cup"
+  ],
+  "843": [
+   "bottle"
+  ],
+  "844": [
+   "chest / box"
+  ],
+  "845": [
+   "basket"
+  ],
+  "846": [
+   "bag / sack"
+  ],
+  "847": [
+   "bottle / vial"
+  ],
+  "848": [
+   "coat"
+  ],
+  "849": [
+   "trousers"
+  ],
+  "850": [
+   "sock"
+  ]
+ },
+ "sentences": {
+  "801": [
+   [
+    "The man is self-confident.",
+    [
+     "the man",
+     "confident",
+     "in",
+     "himself"
+    ]
+   ],
+   [
+    "We are confident of success.",
+    [
+     "we are",
+     "confident",
+     "of",
+     "the success"
+    ]
+   ],
+   [
+    "The woman was sure of the answer.",
+    [
+     "was",
+     "the woman",
+     "sure",
+     "of",
+     "the answer"
+    ]
+   ]
+  ],
+  "802": [
+   [
+    "The boy is polite.",
+    [
+     "the boy",
+     "polite"
+    ]
+   ],
+   [
+    "The child is polite to the guests.",
+    [
+     "the child",
+     "polite",
+     "with",
+     "the guests"
+    ]
+   ],
+   [
+    "People liked the polite young man.",
+    [
+     "liked",
+     "the people",
+     "the young man",
+     "the polite"
+    ]
+   ]
+  ],
+  "803": [
+   [
+    "The water is pure.",
+    [
+     "the water",
+     "pure"
+    ]
+   ],
+   [
+    "The air is pure in the mountains.",
+    [
+     "the air",
+     "pure",
+     "in",
+     "the mountains"
+    ]
+   ],
+   [
+    "We drink pure water.",
+    [
+     "we drink",
+     "water",
+     "pure"
+    ]
+   ]
+  ],
+  "804": [
+   [
+    "The water is clear.",
+    [
+     "the water",
+     "clear"
+    ]
+   ],
+   [
+    "The sky is clear today.",
+    [
+     "the sky",
+     "clear",
+     "today"
+    ]
+   ],
+   [
+    "The air is clear after the rain.",
+    [
+     "the air",
+     "clear",
+     "after",
+     "the rain"
+    ]
+   ]
+  ],
+  "805": [
+   [
+    "The human being is free.",
+    [
+     "the human being",
+     "free"
+    ]
+   ],
+   [
+    "We live in a free country.",
+    [
+     "we live",
+     "in",
+     "a country",
+     "free"
+    ]
+   ],
+   [
+    "The people are free in their opinion.",
+    [
+     "the people",
+     "free",
+     "in",
+     "their opinion"
+    ]
+   ]
+  ],
+  "806": [
+   [
+    "The man loved his children.",
+    [
+     "loved",
+     "the man",
+     "his children"
+    ]
+   ],
+   [
+    "The mother loved her son.",
+    [
+     "loved",
+     "the mother",
+     "her son"
+    ]
+   ],
+   [
+    "The boy loved his friend very much.",
+    [
+     "loved",
+     "the boy",
+     "his friend",
+     "very much"
+    ]
+   ]
+  ],
+  "807": [
+   [
+    "The rain increased in winter.",
+    [
+     "increased",
+     "the rain",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "Prices rose this year.",
+    [
+     "increased",
+     "the prices",
+     "this",
+     "year"
+    ]
+   ],
+   [
+    "The work at the factory increased.",
+    [
+     "increased",
+     "the work",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "808": [
+   [
+    "The moon disappeared behind the clouds.",
+    [
+     "disappeared",
+     "the moon",
+     "behind",
+     "the clouds"
+    ]
+   ],
+   [
+    "The sun disappeared in the evening.",
+    [
+     "disappeared",
+     "the sun",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The thief disappeared from the city.",
+    [
+     "disappeared",
+     "the thief",
+     "from",
+     "the city"
+    ]
+   ]
+  ],
+  "809": [
+   [
+    "The man hurried at work.",
+    [
+     "hurried",
+     "the man",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The woman hurried to arrive on time.",
+    [
+     "hurried",
+     "the woman",
+     "to arrive",
+     "in",
+     "the time"
+    ]
+   ],
+   [
+    "We hurried on our way out.",
+    [
+     "we hurried",
+     "in",
+     "the going out"
+    ]
+   ]
+  ],
+  "810": [
+   [
+    "The boy ran on the field.",
+    [
+     "ran",
+     "the boy",
+     "on",
+     "the field"
+    ]
+   ],
+   [
+    "The horse ran fast.",
+    [
+     "ran",
+     "the horse",
+     "with speed"
+    ]
+   ],
+   [
+    "We ran to the station.",
+    [
+     "we ran",
+     "to",
+     "the station"
+    ]
+   ]
+  ],
+  "811": [
+   [
+    "The man walked along the road.",
+    [
+     "walked",
+     "the man",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The caravan moved through the desert.",
+    [
+     "moved",
+     "the caravan",
+     "through",
+     "the desert"
+    ]
+   ],
+   [
+    "We walked home at night.",
+    [
+     "we walked",
+     "to",
+     "the house",
+     "on foot",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "812": [
+   [
+    "The weather turned cold in winter.",
+    [
+     "became",
+     "the weather",
+     "cold",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The city became big.",
+    [
+     "became",
+     "the city",
+     "big"
+    ]
+   ],
+   [
+    "The man became rich.",
+    [
+     "became",
+     "the man",
+     "rich"
+    ]
+   ]
+  ],
+  "813": [
+   [
+    "The man lived in the city.",
+    [
+     "stayed",
+     "the man",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The family stayed in the hotel.",
+    [
+     "stayed",
+     "the family",
+     "in",
+     "the hotel"
+    ]
+   ],
+   [
+    "We stayed with our brother for a week.",
+    [
+     "we stayed",
+     "at",
+     "our brother",
+     "a week"
+    ]
+   ]
+  ],
+  "814": [
+   [
+    "The man handed the bread to the poor man.",
+    [
+     "handed",
+     "the man",
+     "the bread",
+     "to the poor man"
+    ]
+   ],
+   [
+    "The woman handed the water to the child.",
+    [
+     "handed",
+     "the woman",
+     "the child",
+     "the water"
+    ]
+   ],
+   [
+    "We handed the tea to the guests.",
+    [
+     "we handed",
+     "the guests",
+     "the tea"
+    ]
+   ]
+  ],
+  "815": [
+   [
+    "The man received the letter.",
+    [
+     "received",
+     "the man",
+     "the letter"
+    ]
+   ],
+   [
+    "The girl received the prize.",
+    [
+     "received",
+     "the girl",
+     "the prize"
+    ]
+   ],
+   [
+    "We received the money at the bank.",
+    [
+     "we received",
+     "the money",
+     "in",
+     "the bank"
+    ]
+   ]
+  ],
+  "816": [
+   [
+    "The man used the pen.",
+    [
+     "used",
+     "the man",
+     "the pen"
+    ]
+   ],
+   [
+    "The woman used the computer at work.",
+    [
+     "used",
+     "the woman",
+     "the computer",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "We used the key to open the door.",
+    [
+     "we used",
+     "the key",
+     "to open",
+     "the door"
+    ]
+   ]
+  ],
+  "817": [
+   [
+    "The man served society.",
+    [
+     "served",
+     "the man",
+     "the society"
+    ]
+   ],
+   [
+    "The woman took care of her mother.",
+    [
+     "served",
+     "the woman",
+     "her mother"
+    ]
+   ],
+   [
+    "We served the neighbors with kindness.",
+    [
+     "we served",
+     "the neighbors",
+     "with kindness"
+    ]
+   ]
+  ],
+  "818": [
+   [
+    "The doctor advised the patient.",
+    [
+     "advised",
+     "the doctor",
+     "the patient"
+    ]
+   ],
+   [
+    "The teacher advised the students.",
+    [
+     "advised",
+     "the teacher",
+     "the students"
+    ]
+   ],
+   [
+    "We advised our brother to pursue knowledge.",
+    [
+     "we advised",
+     "our brother",
+     "to knowledge"
+    ]
+   ]
+  ],
+  "819": [
+   [
+    "The director showed the result.",
+    [
+     "showed",
+     "the director",
+     "the result"
+    ]
+   ],
+   [
+    "The woman showed her love for her children.",
+    [
+     "showed",
+     "the woman",
+     "her love",
+     "for her children"
+    ]
+   ],
+   [
+    "We showed the tourist the way.",
+    [
+     "we showed",
+     "the way",
+     "to the tourist"
+    ]
+   ]
+  ],
+  "820": [
+   [
+    "The teacher handed out the books to the students.",
+    [
+     "distributed",
+     "the teacher",
+     "the books",
+     "to",
+     "the students"
+    ]
+   ],
+   [
+    "The woman distributed the food to the poor.",
+    [
+     "distributed",
+     "the woman",
+     "the food",
+     "to",
+     "the poor"
+    ]
+   ],
+   [
+    "We distributed the water in the village.",
+    [
+     "we distributed",
+     "the water",
+     "in",
+     "the village"
+    ]
+   ]
+  ],
+  "821": [
+   [
+    "Toward evening the man fell ill.",
+    [
+     "became in the evening",
+     "the man",
+     "sick"
+    ]
+   ],
+   [
+    "Toward evening the sky became clear.",
+    [
+     "became in the evening",
+     "the sky",
+     "clear"
+    ]
+   ],
+   [
+    "We were in the old city in the evening.",
+    [
+     "we were in the evening",
+     "in",
+     "the city",
+     "old"
+    ]
+   ]
+  ],
+  "822": [
+   [
+    "We traveled to the mountain yesterday.",
+    [
+     "we traveled",
+     "yesterday",
+     "to",
+     "the mountain"
+    ]
+   ],
+   [
+    "The boy went to school yesterday.",
+    [
+     "went",
+     "the boy",
+     "to",
+     "the school",
+     "yesterday"
+    ]
+   ],
+   [
+    "The weather was beautiful yesterday.",
+    [
+     "was",
+     "the weather",
+     "beautiful",
+     "yesterday"
+    ]
+   ]
+  ],
+  "823": [
+   [
+    "The second is short.",
+    [
+     "the second",
+     "short"
+    ]
+   ],
+   [
+    "A minute has sixty seconds.",
+    [
+     "in",
+     "the minute",
+     "sixty",
+     "seconds"
+    ]
+   ],
+   [
+    "We waited a few seconds before entering.",
+    [
+     "we waited",
+     "a few",
+     "seconds",
+     "before",
+     "the entering"
+    ]
+   ]
+  ],
+  "824": [
+   [
+    "The future is bright.",
+    [
+     "the future",
+     "bright"
+    ]
+   ],
+   [
+    "We think about the future.",
+    [
+     "we think",
+     "about",
+     "the future"
+    ]
+   ],
+   [
+    "We study for the future.",
+    [
+     "we learn",
+     "for the future"
+    ]
+   ]
+  ],
+  "825": [
+   [
+    "The past is beautiful.",
+    [
+     "the past",
+     "beautiful"
+    ]
+   ],
+   [
+    "We remember the past fondly.",
+    [
+     "we remember",
+     "the past",
+     "with goodness"
+    ]
+   ],
+   [
+    "The past was important for the people.",
+    [
+     "was",
+     "the past",
+     "important",
+     "for the people"
+    ]
+   ]
+  ],
+  "826": [
+   [
+    "The man's condition is good.",
+    [
+     "the condition of",
+     "the man",
+     "good"
+    ]
+   ],
+   [
+    "The situation changed in the city.",
+    [
+     "changed",
+     "the situation",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "We ask about how our friends are doing.",
+    [
+     "we ask",
+     "about",
+     "the condition of",
+     "the friends"
+    ]
+   ]
+  ],
+  "827": [
+   [
+    "The rainy season is in winter.",
+    [
+     "the time of",
+     "the rain",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "That was in a distant time.",
+    [
+     "was",
+     "this",
+     "in",
+     "a time",
+     "distant"
+    ]
+   ],
+   [
+    "Time is always changing.",
+    [
+     "changes",
+     "the time",
+     "always"
+    ]
+   ]
+  ],
+  "828": [
+   [
+    "Sadness is in the man's heart.",
+    [
+     "the sadness",
+     "in",
+     "the heart of",
+     "the man"
+    ]
+   ],
+   [
+    "The sadness was great after the event.",
+    [
+     "was",
+     "the sadness",
+     "great",
+     "after",
+     "the event"
+    ]
+   ],
+   [
+    "Sadness is unavoidable in life.",
+    [
+     "it is unavoidable",
+     "from",
+     "the sadness",
+     "in",
+     "the life"
+    ]
+   ]
+  ],
+  "829": [
+   [
+    "The man has little anxiety.",
+    [
+     "the anxiety",
+     "little",
+     "with",
+     "the man"
+    ]
+   ],
+   [
+    "The worry disappeared after the success.",
+    [
+     "went away",
+     "the worry",
+     "after",
+     "the success"
+    ]
+   ],
+   [
+    "We were worried about the exam.",
+    [
+     "was",
+     "we have",
+     "worry",
+     "about",
+     "the exam"
+    ]
+   ]
+  ],
+  "830": [
+   [
+    "The poor man has many worries.",
+    [
+     "the worry",
+     "great",
+     "with",
+     "the poor man"
+    ]
+   ],
+   [
+    "The worry eased after the meeting.",
+    [
+     "eased",
+     "the worry",
+     "after",
+     "the meeting"
+    ]
+   ],
+   [
+    "Work makes worry disappear.",
+    [
+     "with",
+     "the work",
+     "goes away",
+     "the worry"
+    ]
+   ]
+  ],
+  "831": [
+   [
+    "The sick man’s despair is great.",
+    [
+     "the despair",
+     "great",
+     "with",
+     "the sick man"
+    ]
+   ],
+   [
+    "With work there is no despair.",
+    [
+     "there is not",
+     "despair",
+     "with",
+     "the work"
+    ]
+   ],
+   [
+    "After despair came relief.",
+    [
+     "after",
+     "the despair",
+     "came",
+     "the relief"
+    ]
+   ]
+  ],
+  "832": [
+   [
+    "The decoration in the house is beautiful.",
+    [
+     "the decoration",
+     "beautiful",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The woman hung the decoration on the wall.",
+    [
+     "put",
+     "the woman",
+     "the decoration",
+     "on",
+     "the wall"
+    ]
+   ],
+   [
+    "The wedding decorations were wonderful.",
+    [
+     "the decoration of",
+     "the wedding",
+     "was",
+     "wonderful"
+    ]
+   ]
+  ],
+  "833": [
+   [
+    "The merchant has a lot of money.",
+    [
+     "the money",
+     "a lot",
+     "with",
+     "the merchant"
+    ]
+   ],
+   [
+    "The man put the money in the bank.",
+    [
+     "put",
+     "the man",
+     "the money",
+     "in",
+     "the bank"
+    ]
+   ],
+   [
+    "We need money for the trip.",
+    [
+     "we need",
+     "money",
+     "for the travel"
+    ]
+   ]
+  ],
+  "834": [
+   [
+    "The cash is in the till.",
+    [
+     "the cash",
+     "available",
+     "in",
+     "the cash box"
+    ]
+   ],
+   [
+    "The man paid the seller in cash.",
+    [
+     "paid",
+     "the man",
+     "the cash",
+     "to the seller"
+    ]
+   ],
+   [
+    "We bought the book in cash.",
+    [
+     "we bought",
+     "the book",
+     "with cash"
+    ]
+   ]
+  ],
+  "835": [
+   [
+    "The math problem is easy.",
+    [
+     "the arithmetic",
+     "easy"
+    ]
+   ],
+   [
+    "The boy solved the math problem quickly.",
+    [
+     "solved",
+     "the boy",
+     "the arithmetic",
+     "quickly"
+    ]
+   ],
+   [
+    "The accountant wrote the bill in the notebook.",
+    [
+     "wrote",
+     "the accountant",
+     "the account",
+     "in",
+     "the notebook"
+    ]
+   ]
+  ],
+  "836": [
+   [
+    "The bank is near the market.",
+    [
+     "the bank",
+     "near",
+     "to",
+     "the market"
+    ]
+   ],
+   [
+    "The man went to the bank.",
+    [
+     "went",
+     "the man",
+     "to",
+     "the bank"
+    ]
+   ],
+   [
+    "My brother works at the bank.",
+    [
+     "works",
+     "my brother",
+     "in",
+     "the bank"
+    ]
+   ]
+  ],
+  "837": [
+   [
+    "The notebook is new.",
+    [
+     "the notebook",
+     "new"
+    ]
+   ],
+   [
+    "The student wrote in the notebook.",
+    [
+     "wrote",
+     "the student",
+     "in",
+     "the notebook"
+    ]
+   ],
+   [
+    "We bought a big notebook.",
+    [
+     "we bought",
+     "a notebook",
+     "big"
+    ]
+   ]
+  ],
+  "838": [
+   [
+    "The cupboard is big.",
+    [
+     "the cupboard",
+     "big"
+    ]
+   ],
+   [
+    "The woman put the clothes in the cupboard.",
+    [
+     "put",
+     "the woman",
+     "the clothes",
+     "in",
+     "the cupboard"
+    ]
+   ],
+   [
+    "The cupboard is full of books.",
+    [
+     "the cupboard",
+     "full",
+     "of books"
+    ]
+   ]
+  ],
+  "839": [
+   [
+    "The drawer is in the desk.",
+    [
+     "the drawer",
+     "in",
+     "the desk"
+    ]
+   ],
+   [
+    "The man put the tools in the drawer.",
+    [
+     "put",
+     "the man",
+     "the tools",
+     "in",
+     "the drawer"
+    ]
+   ],
+   [
+    "The drawer was opened with the key.",
+    [
+     "was opened",
+     "the drawer",
+     "with the key"
+    ]
+   ]
+  ],
+  "840": [
+   [
+    "The rug is beautiful.",
+    [
+     "the rug",
+     "beautiful"
+    ]
+   ],
+   [
+    "The woman spread the rug in the room.",
+    [
+     "spread",
+     "the woman",
+     "the rug",
+     "in",
+     "the room"
+    ]
+   ],
+   [
+    "The rug is made of wool.",
+    [
+     "the rug",
+     "from",
+     "the wool"
+    ]
+   ]
+  ],
+  "841": [
+   [
+    "The curtain is red.",
+    [
+     "the curtain",
+     "red"
+    ]
+   ],
+   [
+    "The man opened the curtain in the morning.",
+    [
+     "opened",
+     "the man",
+     "the curtain",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The curtain is in front of the window.",
+    [
+     "the curtain",
+     "in front of",
+     "the window"
+    ]
+   ]
+  ],
+  "842": [
+   [
+    "The glass is on the table.",
+    [
+     "the glass",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "The man drank water from the glass.",
+    [
+     "drank",
+     "the man",
+     "water",
+     "from",
+     "the glass"
+    ]
+   ],
+   [
+    "We bought a new glass.",
+    [
+     "we bought",
+     "a glass",
+     "new"
+    ]
+   ]
+  ],
+  "843": [
+   [
+    "The bottle is in the fridge.",
+    [
+     "the bottle",
+     "in",
+     "the fridge"
+    ]
+   ],
+   [
+    "We drank the juice from the bottle.",
+    [
+     "we drank",
+     "the juice",
+     "from",
+     "the bottle"
+    ]
+   ],
+   [
+    "The woman bought a bottle of oil.",
+    [
+     "bought",
+     "the woman",
+     "a bottle of",
+     "oil"
+    ]
+   ]
+  ],
+  "844": [
+   [
+    "The chest is big and heavy.",
+    [
+     "the chest",
+     "big",
+     "and heavy"
+    ]
+   ],
+   [
+    "We opened the chest with a key.",
+    [
+     "we opened",
+     "the chest",
+     "with a key"
+    ]
+   ],
+   [
+    "The man put the clothes in the chest.",
+    [
+     "put",
+     "the man",
+     "the clothes",
+     "in",
+     "the chest"
+    ]
+   ]
+  ],
+  "845": [
+   [
+    "The basket is full of fruit.",
+    [
+     "the basket",
+     "full",
+     "of fruit"
+    ]
+   ],
+   [
+    "The woman put the bread in the basket.",
+    [
+     "put",
+     "the woman",
+     "the bread",
+     "in",
+     "the basket"
+    ]
+   ],
+   [
+    "The basket was light.",
+    [
+     "was",
+     "the basket",
+     "light"
+    ]
+   ]
+  ],
+  "846": [
+   [
+    "The bag is in the boy's hand.",
+    [
+     "the bag",
+     "in",
+     "the hand of",
+     "the boy"
+    ]
+   ],
+   [
+    "The woman bought a bag of rice.",
+    [
+     "bought",
+     "the woman",
+     "a bag of",
+     "rice"
+    ]
+   ],
+   [
+    "The man put the things in the bag.",
+    [
+     "put",
+     "the man",
+     "the things",
+     "in",
+     "the bag"
+    ]
+   ]
+  ],
+  "847": [
+   [
+    "The bottle is in the kitchen.",
+    [
+     "the bottle",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "The man opened the bottle with the opener.",
+    [
+     "opened",
+     "the man",
+     "the bottle",
+     "with the opener"
+    ]
+   ],
+   [
+    "We bought a bottle of water.",
+    [
+     "we bought",
+     "a bottle of",
+     "water"
+    ]
+   ]
+  ],
+  "848": [
+   [
+    "The coat is new.",
+    [
+     "the coat",
+     "new"
+    ]
+   ],
+   [
+    "The man wore the coat in winter.",
+    [
+     "wore",
+     "the man",
+     "the coat",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The coat is heavy and warm.",
+    [
+     "the coat",
+     "heavy",
+     "and warm"
+    ]
+   ]
+  ],
+  "849": [
+   [
+    "The trousers are black.",
+    [
+     "the trousers",
+     "black"
+    ]
+   ],
+   [
+    "The man bought new trousers.",
+    [
+     "bought",
+     "the man",
+     "trousers",
+     "new"
+    ]
+   ],
+   [
+    "The boy wears short trousers.",
+    [
+     "the boy",
+     "wears",
+     "trousers",
+     "short"
+    ]
+   ]
+  ],
+  "850": [
+   [
+    "The sock is white.",
+    [
+     "the sock",
+     "white"
+    ]
+   ],
+   [
+    "We washed the sock in the water.",
+    [
+     "we washed",
+     "the sock",
+     "in",
+     "the water"
+    ]
+   ],
+   [
+    "We bought two new socks.",
+    [
+     "we bought",
+     "two socks",
+     "new"
+    ]
+   ]
+  ]
+ }
+}
