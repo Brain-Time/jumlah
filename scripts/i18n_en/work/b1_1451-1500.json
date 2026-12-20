@@ -1,0 +1,1732 @@
+{
+ "words": {
+  "1451": [
+   "brush"
+  ],
+  "1452": [
+   "category / group"
+  ],
+  "1453": [
+   "judge"
+  ],
+  "1454": [
+   "cat"
+  ],
+  "1455": [
+   "piece"
+  ],
+  "1456": [
+   "guarantee / sponsorship"
+  ],
+  "1457": [
+   "morsel / bite"
+  ],
+  "1458": [
+   "thief"
+  ],
+  "1459": [
+   "museum"
+  ],
+  "1460": [
+   "bakery"
+  ],
+  "1461": [
+   "advantage"
+  ],
+  "1462": [
+   "project"
+  ],
+  "1463": [
+   "accused"
+  ],
+  "1464": [
+   "engine / motor"
+  ],
+  "1465": [
+   "document / certificate"
+  ],
+  "1466": [
+   "comb"
+  ],
+  "1467": [
+   "towel"
+  ],
+  "1468": [
+   "heater"
+  ],
+  "1469": [
+   "mood / temperament"
+  ],
+  "1470": [
+   "ruler"
+  ],
+  "1471": [
+   "ownership"
+  ],
+  "1472": [
+   "inheritance"
+  ],
+  "1473": [
+   "birth / birthday"
+  ],
+  "1474": [
+   "area / region"
+  ],
+  "1475": [
+   "share / portion"
+  ],
+  "1476": [
+   "copy"
+  ],
+  "1477": [
+   "will / testament"
+  ],
+  "1478": [
+   "awareness / consciousness"
+  ],
+  "1479": [
+   "representative / agent"
+  ],
+  "1480": [
+   "document"
+  ],
+  "1481": [
+   "orphan"
+  ],
+  "1482": [
+   "innocent"
+  ],
+  "1483": [
+   "slow"
+  ],
+  "1484": [
+   "sharp"
+  ],
+  "1485": [
+   "warm"
+  ],
+  "1486": [
+   "dark (color)"
+  ],
+  "1487": [
+   "thick"
+  ],
+  "1488": [
+   "harmful"
+  ],
+  "1489": [
+   "fresh"
+  ],
+  "1490": [
+   "hasty / rash"
+  ],
+  "1491": [
+   "difficult"
+  ],
+  "1492": [
+   "stubborn"
+  ],
+  "1493": [
+   "angry"
+  ],
+  "1494": [
+   "light (color)"
+  ],
+  "1495": [
+   "spoiled / corrupt"
+  ],
+  "1496": [
+   "dirty"
+  ],
+  "1497": [
+   "necessary / required"
+  ],
+  "1498": [
+   "salty"
+  ],
+  "1499": [
+   "pessimistic"
+  ],
+  "1500": [
+   "optimistic"
+  ]
+ },
+ "sentences": {
+  "1451": [
+   [
+    "The toothbrush is in the bathroom.",
+    [
+     "the brush",
+     "of the teeth",
+     "in",
+     "the bathroom"
+    ]
+   ],
+   [
+    "The clothes brush is clean on the shelf.",
+    [
+     "the brush",
+     "of the clothes",
+     "clean",
+     "on",
+     "the shelf"
+    ]
+   ],
+   [
+    "A new brush is for cleaning the floor.",
+    [
+     "a brush",
+     "new",
+     "for the cleaning",
+     "of the floor"
+    ]
+   ]
+  ],
+  "1452": [
+   [
+    "The group of children needs care.",
+    [
+     "the category",
+     "of the children",
+     "needs",
+     "the",
+     "care"
+    ]
+   ],
+   [
+    "The group of workers is at the demonstration.",
+    [
+     "the group",
+     "of the workers",
+     "at",
+     "the demonstration"
+    ]
+   ],
+   [
+    "A small group of the students is in the class.",
+    [
+     "a group",
+     "small",
+     "of",
+     "students",
+     "in",
+     "the class"
+    ]
+   ]
+  ],
+  "1453": [
+   [
+    "A just judge rules in court.",
+    [
+     "a judge",
+     "just",
+     "rules",
+     "in",
+     "the court"
+    ]
+   ],
+   [
+    "The city's judge is known for his wisdom.",
+    [
+     "the judge",
+     "of the city",
+     "known",
+     "for the wisdom"
+    ]
+   ],
+   [
+    "A new judge is in the general court.",
+    [
+     "a judge",
+     "new",
+     "in",
+     "the court",
+     "general"
+    ]
+   ]
+  ],
+  "1454": [
+   [
+    "A little cat plays in the house.",
+    [
+     "a cat",
+     "little",
+     "plays",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The neighbors' cat drinks milk every day.",
+    [
+     "the cat",
+     "of the neighbors",
+     "drinks",
+     "the milk",
+     "every",
+     "day"
+    ]
+   ],
+   [
+    "A white cat sleeps on the bed.",
+    [
+     "a cat",
+     "white",
+     "sleeps",
+     "on",
+     "the bed"
+    ]
+   ]
+  ],
+  "1455": [
+   [
+    "The piece of candy is on the plate.",
+    [
+     "the piece",
+     "of sweets",
+     "on",
+     "the plate"
+    ]
+   ],
+   [
+    "The plot of land belongs to the old farmer.",
+    [
+     "the piece",
+     "of land",
+     "to the farmer",
+     "old"
+    ]
+   ],
+   [
+    "A big piece of the cake is for the guest.",
+    [
+     "a piece",
+     "big",
+     "of",
+     "the cake",
+     "for the guest"
+    ]
+   ]
+  ],
+  "1456": [
+   [
+    "Under the law, the boy's guardianship lies with the father.",
+    [
+     "the guarantee",
+     "for the boy",
+     "before",
+     "the law",
+     "with the father"
+    ]
+   ],
+   [
+    "A guarantee with goods whose value is large.",
+    [
+     "a guarantee",
+     "with goods",
+     "whose value",
+     "is large"
+    ]
+   ],
+   [
+    "The diligent employee's guarantee is good.",
+    [
+     "the guarantee",
+     "of the employee",
+     "diligent",
+     "good"
+    ]
+   ]
+  ],
+  "1457": [
+   [
+    "A single bite of bread with the cheese.",
+    [
+     "a bite",
+     "single",
+     "of",
+     "the bread",
+     "with",
+     "the cheese"
+    ]
+   ],
+   [
+    "The boy's bite was quick.",
+    [
+     "the bite",
+     "of the boy",
+     "was",
+     "quick"
+    ]
+   ],
+   [
+    "A small bite is enough for the poor man today.",
+    [
+     "a bite",
+     "small",
+     "suffices",
+     "the poor man",
+     "today"
+    ]
+   ]
+  ],
+  "1458": [
+   [
+    "A skilled thief stole the money at night.",
+    [
+     "a thief",
+     "skilled",
+     "stole",
+     "the money",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The pickpocket is on the train.",
+    [
+     "the thief",
+     "of the pockets",
+     "in",
+     "the train"
+    ]
+   ],
+   [
+    "A well-known thief is with the police.",
+    [
+     "a thief",
+     "known",
+     "with",
+     "the police"
+    ]
+   ]
+  ],
+  "1459": [
+   [
+    "A big museum is in the center of the capital.",
+    [
+     "a museum",
+     "big",
+     "in",
+     "the center",
+     "of the capital"
+    ]
+   ],
+   [
+    "The history museum is well known in the city.",
+    [
+     "the museum",
+     "of the history",
+     "known",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "A new museum was opened last year.",
+    [
+     "a museum",
+     "new",
+     "was opened",
+     "in",
+     "the year",
+     "last"
+    ]
+   ]
+  ],
+  "1460": [
+   [
+    "A bakery near the house sells fresh bread.",
+    [
+     "a bakery",
+     "near",
+     "to",
+     "the house",
+     "sells",
+     "the bread",
+     "fresh"
+    ]
+   ],
+   [
+    "The neighborhood bakery is full of customers.",
+    [
+     "the bakery",
+     "of the neighborhood",
+     "full",
+     "of customers"
+    ]
+   ],
+   [
+    "A small bakery opens early in the morning.",
+    [
+     "a bakery",
+     "small",
+     "opens",
+     "in",
+     "the morning",
+     "early"
+    ]
+   ]
+  ],
+  "1461": [
+   [
+    "The car's advantage lies in its sturdiness.",
+    [
+     "the advantage",
+     "of the car",
+     "lies in",
+     "its sturdiness"
+    ]
+   ],
+   [
+    "A great advantage for this new project.",
+    [
+     "an advantage",
+     "great",
+     "for this",
+     "project",
+     "new"
+    ]
+   ],
+   [
+    "The product's advantage is high on the market.",
+    [
+     "the advantage",
+     "of the product",
+     "high",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "1462": [
+   [
+    "The engineers are building a big project in the city.",
+    [
+     "a project",
+     "big",
+     "build it",
+     "the engineers",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The dam project helps the farmers a lot.",
+    [
+     "the project",
+     "of the dam",
+     "benefits",
+     "the farmers",
+     "much"
+    ]
+   ],
+   [
+    "A new project for building schools in the villages.",
+    [
+     "a project",
+     "new",
+     "for the building",
+     "of schools",
+     "in",
+     "the villages"
+    ]
+   ]
+  ],
+  "1463": [
+   [
+    "A man accused of theft stands before the judge.",
+    [
+     "an accused",
+     "because of the theft",
+     "before",
+     "the judge"
+    ]
+   ],
+   [
+    "The case's defendant rejects the accusation.",
+    [
+     "the accused",
+     "of the case",
+     "rejects",
+     "the accusation"
+    ]
+   ],
+   [
+    "An innocent defendant left the court.",
+    [
+     "an accused",
+     "innocent",
+     "left",
+     "the",
+     "court"
+    ]
+   ]
+  ],
+  "1464": [
+   [
+    "A strong engine is in the new car.",
+    [
+     "an engine",
+     "strong",
+     "in",
+     "the car",
+     "new"
+    ]
+   ],
+   [
+    "The factory's engine runs on steam.",
+    [
+     "the engine",
+     "of the factory",
+     "works",
+     "with steam"
+    ]
+   ],
+   [
+    "A small motor drives the pump in the well.",
+    [
+     "an engine",
+     "small",
+     "drives",
+     "the pump",
+     "in",
+     "the well"
+    ]
+   ]
+  ],
+  "1465": [
+   [
+    "The birth certificate is in the file.",
+    [
+     "the document",
+     "of the birth",
+     "in",
+     "the file"
+    ]
+   ],
+   [
+    "An official document is for getting the job.",
+    [
+     "a document",
+     "official",
+     "for the obtaining",
+     "of",
+     "work"
+    ]
+   ],
+   [
+    "The house's deed is with the lawyer.",
+    [
+     "the document",
+     "of the house",
+     "with",
+     "the lawyer"
+    ]
+   ]
+  ],
+  "1466": [
+   [
+    "A new comb is for combing the hair.",
+    [
+     "a comb",
+     "new",
+     "for the combing",
+     "of the hair"
+    ]
+   ],
+   [
+    "The small bag comb is on the table.",
+    [
+     "the comb",
+     "of the bag",
+     "small",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "A broken wooden comb is in the bathroom.",
+    [
+     "a comb",
+     "wooden",
+     "broken",
+     "in",
+     "the bathroom"
+    ]
+   ]
+  ],
+  "1467": [
+   [
+    "A clean towel is on the line.",
+    [
+     "a towel",
+     "clean",
+     "on",
+     "the line"
+    ]
+   ],
+   [
+    "The hand towel is in the kitchen.",
+    [
+     "the towel",
+     "for the hands",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "A new towel was bought at the market.",
+    [
+     "a towel",
+     "new",
+     "bought",
+     "at",
+     "the market"
+    ]
+   ]
+  ],
+  "1468": [
+   [
+    "A heater is in every room in winter.",
+    [
+     "a heater",
+     "in",
+     "every",
+     "room",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The room heater runs on electricity.",
+    [
+     "the heater",
+     "of the room",
+     "works",
+     "with electricity"
+    ]
+   ],
+   [
+    "A small heater keeps the warmth.",
+    [
+     "a heater",
+     "small",
+     "keeps",
+     "the",
+     "warmth"
+    ]
+   ]
+  ],
+  "1469": [
+   [
+    "The patient's mood is good today.",
+    [
+     "the mood",
+     "of the patient",
+     "good",
+     "today"
+    ]
+   ],
+   [
+    "People's mood changes with the weather.",
+    [
+     "the mood",
+     "of the people",
+     "changes",
+     "with",
+     "the weather"
+    ]
+   ],
+   [
+    "A balanced temperament is best for health.",
+    [
+     "a temperament",
+     "balanced",
+     "best",
+     "for health"
+    ]
+   ]
+  ],
+  "1470": [
+   [
+    "A long ruler is on the table.",
+    [
+     "a ruler",
+     "long",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "The engineer's ruler is for drawing lines.",
+    [
+     "the ruler",
+     "of the engineer",
+     "for the drawing",
+     "of the lines"
+    ]
+   ],
+   [
+    "A wooden ruler is in the child's bag.",
+    [
+     "a ruler",
+     "wooden",
+     "in",
+     "the bag",
+     "of the child"
+    ]
+   ]
+  ],
+  "1471": [
+   [
+    "Ownership of the land belongs to the old farmer.",
+    [
+     "the ownership",
+     "of the land",
+     "belongs to the farmer",
+     "old"
+    ]
+   ],
+   [
+    "A special property that no one else in the city owns.",
+    [
+     "a property",
+     "special",
+     "not",
+     "owns it",
+     "another",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "Ownership of the house is proven by the deed.",
+    [
+     "the ownership",
+     "of the house",
+     "is proven",
+     "by the document"
+    ]
+   ]
+  ],
+  "1472": [
+   [
+    "The grandfather's inheritance was divided among the children.",
+    [
+     "the inheritance",
+     "of the grandfather",
+     "was divided",
+     "among",
+     "the children"
+    ]
+   ],
+   [
+    "The father left his family a large inheritance.",
+    [
+     "an inheritance",
+     "large",
+     "left it",
+     "the father",
+     "to his family"
+    ]
+   ],
+   [
+    "The civilization's legacy is preserved in the museum.",
+    [
+     "the legacy",
+     "of the civilization",
+     "is preserved",
+     "in",
+     "the museum"
+    ]
+   ]
+  ],
+  "1473": [
+   [
+    "The boy's birth is in the spring month.",
+    [
+     "the birth",
+     "of the boy",
+     "in",
+     "the month",
+     "of the spring"
+    ]
+   ],
+   [
+    "A happy birth for the new child.",
+    [
+     "a birth",
+     "happy",
+     "for the child",
+     "new"
+    ]
+   ],
+   [
+    "The birth of Jesus is celebrated in winter.",
+    [
+     "the birth",
+     "of Jesus",
+     "is celebrated",
+     "it",
+     "in",
+     "the winter"
+    ]
+   ]
+  ],
+  "1474": [
+   [
+    "The seaside area is beautiful in summer.",
+    [
+     "the area",
+     "by the sea",
+     "beautiful",
+     "in",
+     "summer"
+    ]
+   ],
+   [
+    "There is a lot of farming in the northern area.",
+    [
+     "the area",
+     "of the north",
+     "there is in it",
+     "cultivation",
+     "much"
+    ]
+   ],
+   [
+    "A quiet district is for families in the city.",
+    [
+     "a district",
+     "quiet",
+     "for the families",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "1475": [
+   [
+    "The brother's share of the inheritance is large.",
+    [
+     "the share",
+     "of the brother",
+     "of",
+     "the inheritance",
+     "large"
+    ]
+   ],
+   [
+    "The mother's share of the effort is very big.",
+    [
+     "the share",
+     "of the mother",
+     "in",
+     "the effort",
+     "big",
+     "very"
+    ]
+   ],
+   [
+    "A generous share of the spoils is for the workers.",
+    [
+     "a share",
+     "generous",
+     "of",
+     "the spoils",
+     "for the workers"
+    ]
+   ]
+  ],
+  "1476": [
+   [
+    "A copy of the book is in the library.",
+    [
+     "a copy",
+     "of",
+     "the book",
+     "in",
+     "the library"
+    ]
+   ],
+   [
+    "The contract's copy is with the lawyer.",
+    [
+     "the copy",
+     "of the contract",
+     "with",
+     "the lawyer"
+    ]
+   ],
+   [
+    "A new edition of the newspaper comes out every morning.",
+    [
+     "an edition",
+     "new",
+     "of",
+     "the newspaper",
+     "every",
+     "morning"
+    ]
+   ]
+  ],
+  "1477": [
+   [
+    "The grandfather's will was read after his death.",
+    [
+     "the will",
+     "of the grandfather",
+     "was read",
+     "after",
+     "his death"
+    ]
+   ],
+   [
+    "A bequest from the father for caring for the children.",
+    [
+     "a bequest",
+     "from",
+     "the father",
+     "for the care",
+     "for the children"
+    ]
+   ],
+   [
+    "The patient's will is deposited in writing with the lawyer.",
+    [
+     "the will",
+     "of the patient",
+     "is written",
+     "with",
+     "the lawyer"
+    ]
+   ]
+  ],
+  "1478": [
+   [
+    "People's awareness of the danger grew during the year.",
+    [
+     "the awareness",
+     "of the people",
+     "of the danger",
+     "increased",
+     "in",
+     "the year"
+    ]
+   ],
+   [
+    "The child's awareness forms through experience.",
+    [
+     "the awareness",
+     "of the child",
+     "forms",
+     "through",
+     "the experience"
+    ]
+   ],
+   [
+    "Full awareness of the importance of science in society.",
+    [
+     "an awareness",
+     "full",
+     "of the importance",
+     "of science",
+     "in",
+     "the society"
+    ]
+   ]
+  ],
+  "1479": [
+   [
+    "The company's representative is at the official meeting.",
+    [
+     "the representative",
+     "of the company",
+     "in",
+     "the meeting",
+     "official"
+    ]
+   ],
+   [
+    "The defendant's lawyer defended him in court.",
+    [
+     "the lawyer",
+     "of the accused",
+     "defended",
+     "him",
+     "in",
+     "the court"
+    ]
+   ],
+   [
+    "A special agent is for managing foreign affairs.",
+    [
+     "an agent",
+     "special",
+     "for the administration",
+     "of abroad"
+    ]
+   ]
+  ],
+  "1480": [
+   [
+    "The insurance document is in the drawer.",
+    [
+     "the document",
+     "of the insurance",
+     "in",
+     "the drawer"
+    ]
+   ],
+   [
+    "An official document proves ownership.",
+    [
+     "a document",
+     "official",
+     "proves",
+     "the ownership"
+    ]
+   ],
+   [
+    "The marriage certificate is with the family.",
+    [
+     "the document",
+     "of the marriage",
+     "with",
+     "the family"
+    ]
+   ]
+  ],
+  "1481": [
+   [
+    "A little orphan lives with his grandmother.",
+    [
+     "an orphan",
+     "little",
+     "lives",
+     "with",
+     "his grandmother"
+    ]
+   ],
+   [
+    "The war orphan is in the children’s home.",
+    [
+     "the orphan",
+     "of the war",
+     "in",
+     "the home",
+     "of the children"
+    ]
+   ],
+   [
+    "A new orphan joined the school.",
+    [
+     "an orphan",
+     "new",
+     "joined",
+     "the",
+     "school"
+    ]
+   ]
+  ],
+  "1482": [
+   [
+    "The accused is finally free of the accusation.",
+    [
+     "innocent",
+     "the accused",
+     "of",
+     "the accusation",
+     "finally"
+    ]
+   ],
+   [
+    "The boy is innocent of breaking the window.",
+    [
+     "is innocent",
+     "the boy",
+     "of",
+     "the breaking",
+     "of the window"
+    ]
+   ],
+   [
+    "The man is free of any guilt.",
+    [
+     "is free",
+     "the man",
+     "of",
+     "every",
+     "guilt"
+    ]
+   ]
+  ],
+  "1483": [
+   [
+    "The snail is slow when walking.",
+    [
+     "is slow",
+     "the snail",
+     "in",
+     "the walking"
+    ]
+   ],
+   [
+    "The train is slow early in the morning.",
+    [
+     "is slow",
+     "the train",
+     "in",
+     "the morning",
+     "early"
+    ]
+   ],
+   [
+    "The student's understanding of the difficult material is slow.",
+    [
+     "slow",
+     "the understanding",
+     "of the student",
+     "of the material",
+     "difficult"
+    ]
+   ]
+  ],
+  "1484": [
+   [
+    "The knife is sharp in the kitchen.",
+    [
+     "is sharp",
+     "the knife",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "The little cat's teeth are sharp.",
+    [
+     "are sharp",
+     "the teeth",
+     "of",
+     "the cat",
+     "little"
+    ]
+   ],
+   [
+    "The discussion is sharp in today’s meeting.",
+    [
+     "is sharp",
+     "the discussion",
+     "in",
+     "the meeting",
+     "today"
+    ]
+   ]
+  ],
+  "1485": [
+   [
+    "The water is warm in the bathroom in the morning.",
+    [
+     "is warm",
+     "the water",
+     "in",
+     "the bathroom",
+     "in the morning"
+    ]
+   ],
+   [
+    "The clothing is warm in winter.",
+    [
+     "warm",
+     "the clothing",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The heart is warm toward the poor.",
+    [
+     "warm",
+     "the heart",
+     "toward",
+     "the poor"
+    ]
+   ]
+  ],
+  "1486": [
+   [
+    "The color of the room's carpet is dark.",
+    [
+     "dark",
+     "the color",
+     "of the carpet",
+     "in",
+     "the room"
+    ]
+   ],
+   [
+    "The cloud in the sky is dark today.",
+    [
+     "dark",
+     "the cloud",
+     "in",
+     "the sky",
+     "today"
+    ]
+   ],
+   [
+    "The man's clothing is dark at work.",
+    [
+     "dark",
+     "the clothing",
+     "of the man",
+     "at",
+     "the work"
+    ]
+   ]
+  ],
+  "1487": [
+   [
+    "The wall in the old house is thick.",
+    [
+     "thick",
+     "the wall",
+     "in",
+     "the house",
+     "old"
+    ]
+   ],
+   [
+    "The book in the library is thick.",
+    [
+     "thick",
+     "the book",
+     "in",
+     "the library"
+    ]
+   ],
+   [
+    "The rope on the ship is thick.",
+    [
+     "thick",
+     "the rope",
+     "in",
+     "the ship"
+    ]
+   ]
+  ],
+  "1488": [
+   [
+    "Smoking is harmful to health.",
+    [
+     "harmful",
+     "the smoking",
+     "for health"
+    ]
+   ],
+   [
+    "These medicines are harmful to the body.",
+    [
+     "harmful",
+     "these",
+     "the medicines",
+     "the body"
+    ]
+   ],
+   [
+    "False reports are harmful to people.",
+    [
+     "harmful",
+     "the reports",
+     "lying",
+     "for the people"
+    ]
+   ]
+  ],
+  "1489": [
+   [
+    "The bread from the bakery is fresh today.",
+    [
+     "fresh",
+     "the bread",
+     "from",
+     "the bakery",
+     "today"
+    ]
+   ],
+   [
+    "The fruit at the market is fresh in the morning.",
+    [
+     "fresh",
+     "the fruit",
+     "in",
+     "the market",
+     "in the morning"
+    ]
+   ],
+   [
+    "This news in the newspaper is fresh.",
+    [
+     "fresh",
+     "this",
+     "the news",
+     "in",
+     "the newspaper"
+    ]
+   ]
+  ],
+  "1490": [
+   [
+    "The boy is hasty when eating.",
+    [
+     "is hasty",
+     "the boy",
+     "in",
+     "the eating"
+    ]
+   ],
+   [
+    "The decision in the big matter is hasty.",
+    [
+     "hasty",
+     "the decision",
+     "in",
+     "the matter",
+     "big"
+    ]
+   ],
+   [
+    "The employee's answer in the office is hasty.",
+    [
+     "hasty",
+     "the answer",
+     "from",
+     "the employee",
+     "in",
+     "the office"
+    ]
+   ]
+  ],
+  "1491": [
+   [
+    "The exam is hard at the end of the year.",
+    [
+     "difficult",
+     "the exam",
+     "at",
+     "the end",
+     "of the year"
+    ]
+   ],
+   [
+    "Life is hard in the dry desert.",
+    [
+     "hard",
+     "the life",
+     "in",
+     "the desert",
+     "dry"
+    ]
+   ],
+   [
+    "The task is difficult for the new student.",
+    [
+     "difficult",
+     "the task",
+     "for",
+     "the student",
+     "new"
+    ]
+   ]
+  ],
+  "1492": [
+   [
+    "The child is stubborn when speaking.",
+    [
+     "stubborn",
+     "the child",
+     "in",
+     "the speaking"
+    ]
+   ],
+   [
+    "The old opinion is stubborn in the matters.",
+    [
+     "stubborn",
+     "the opinion",
+     "old",
+     "in",
+     "the matters"
+    ]
+   ],
+   [
+    "The man is stubborn; he does not accept advice.",
+    [
+     "is stubborn",
+     "the man",
+     "not",
+     "accepts",
+     "the advice"
+    ]
+   ]
+  ],
+  "1493": [
+   [
+    "The man is angry because of the delay today.",
+    [
+     "angry",
+     "the man",
+     "because of",
+     "the delay",
+     "today"
+    ]
+   ],
+   [
+    "The mother is angry because the child broke the vessel.",
+    [
+     "angry",
+     "the mother",
+     "because",
+     "the breaking",
+     "of the child",
+     "of the vessel"
+    ]
+   ],
+   [
+    "The director is angry at the workers in the factory.",
+    [
+     "angry",
+     "the director",
+     "at",
+     "the workers",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "1494": [
+   [
+    "The color of the room in the house is light.",
+    [
+     "light",
+     "the color",
+     "of the room",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The sky is bright this morning.",
+    [
+     "bright",
+     "the sky",
+     "in",
+     "the morning",
+     "today"
+    ]
+   ],
+   [
+    "Hope is bright after constant work.",
+    [
+     "bright",
+     "the hope",
+     "after",
+     "the work",
+     "constant"
+    ]
+   ]
+  ],
+  "1495": [
+   [
+    "The milk is spoiled in the heat.",
+    [
+     "spoiled",
+     "the milk",
+     "in",
+     "the heat"
+    ]
+   ],
+   [
+    "The morals of some young people are corrupt.",
+    [
+     "corrupt",
+     "the morals",
+     "among",
+     "some",
+     "young people"
+    ]
+   ],
+   [
+    "The official in the government office is corrupt.",
+    [
+     "corrupt",
+     "the official",
+     "in",
+     "the office",
+     "governmental"
+    ]
+   ]
+  ],
+  "1496": [
+   [
+    "The place is dirty after the party.",
+    [
+     "dirty",
+     "the place",
+     "after",
+     "the party"
+    ]
+   ],
+   [
+    "The clothes are dirty after the work in the field.",
+    [
+     "dirty",
+     "the clothing",
+     "after",
+     "the work",
+     "in",
+     "the field"
+    ]
+   ],
+   [
+    "The market is dirty at the end of the day.",
+    [
+     "dirty",
+     "the market",
+     "at",
+     "the end",
+     "of the day"
+    ]
+   ]
+  ],
+  "1497": [
+   [
+    "Sleep is necessary for a person's health.",
+    [
+     "necessary",
+     "the sleep",
+     "for the health",
+     "of the human"
+    ]
+   ],
+   [
+    "Attendance at the meeting is mandatory for everyone.",
+    [
+     "mandatory",
+     "the attendance",
+     "at the meeting",
+     "for everyone"
+    ]
+   ],
+   [
+    "Reading the order before signing is necessary.",
+    [
+     "necessary",
+     "the reading",
+     "of the order",
+     "before",
+     "the signature"
+    ]
+   ]
+  ],
+  "1498": [
+   [
+    "The sea in the cold region is salty.",
+    [
+     "salty",
+     "the sea",
+     "in",
+     "the region",
+     "cold"
+    ]
+   ],
+   [
+    "The food in the restaurant is salty today.",
+    [
+     "salty",
+     "the food",
+     "in",
+     "the restaurant",
+     "today"
+    ]
+   ],
+   [
+    "Tears are salty in great sorrow.",
+    [
+     "salty",
+     "the tears",
+     "in",
+     "the sorrow",
+     "great"
+    ]
+   ]
+  ],
+  "1499": [
+   [
+    "The student is pessimistic about the final exam.",
+    [
+     "pessimistic",
+     "the student",
+     "in",
+     "the exam",
+     "final"
+    ]
+   ],
+   [
+    "The opinion is pessimistic after the expected result.",
+    [
+     "pessimistic",
+     "the opinion",
+     "after",
+     "the result",
+     "expected"
+    ]
+   ],
+   [
+    "The mood in the office is pessimistic before the test.",
+    [
+     "pessimistic",
+     "the mood",
+     "in",
+     "the office",
+     "before",
+     "the test"
+    ]
+   ]
+  ],
+  "1500": [
+   [
+    "The engineer is optimistic about the new project.",
+    [
+     "optimistic",
+     "the engineer",
+     "about",
+     "the project",
+     "new"
+    ]
+   ],
+   [
+    "The people are optimistic about the country's future.",
+    [
+     "optimistic",
+     "the people",
+     "about the future",
+     "of the country"
+    ]
+   ],
+   [
+    "The father is optimistic about his son's success next year.",
+    [
+     "optimistic",
+     "the father",
+     "about the success",
+     "of his son",
+     "in",
+     "the year",
+     "coming"
+    ]
+   ]
+  ]
+ }
+}
