@@ -1,0 +1,1762 @@
+{
+ "words": {
+  "1401": [
+   "wage / fee"
+  ],
+  "1402": [
+   "style"
+  ],
+  "1403": [
+   "feeling / sensation"
+  ],
+  "1404": [
+   "advertisement"
+  ],
+  "1405": [
+   "advantage / privilege"
+  ],
+  "1406": [
+   "attention"
+  ],
+  "1407": [
+   "interest"
+  ],
+  "1408": [
+   "effect / influence"
+  ],
+  "1409": [
+   "insurance"
+  ],
+  "1410": [
+   "training / exercise"
+  ],
+  "1411": [
+   "expression"
+  ],
+  "1412": [
+   "twin"
+  ],
+  "1413": [
+   "heritage"
+  ],
+  "1414": [
+   "refrigerator"
+  ],
+  "1415": [
+   "punishment / retribution"
+  ],
+  "1416": [
+   "ignorance"
+  ],
+  "1417": [
+   "little garden"
+  ],
+  "1418": [
+   "device / apparatus"
+  ],
+  "1419": [
+   "side / direction"
+  ],
+  "1420": [
+   "civilization"
+  ],
+  "1421": [
+   "basin / pool"
+  ],
+  "1422": [
+   "share / portion"
+  ],
+  "1423": [
+   "wisdom"
+  ],
+  "1424": [
+   "lamb / sheep"
+  ],
+  "1425": [
+   "summary"
+  ],
+  "1426": [
+   "plan"
+  ],
+  "1427": [
+   "bicycle"
+  ],
+  "1428": [
+   "bear"
+  ],
+  "1429": [
+   "intelligence"
+  ],
+  "1430": [
+   "salary"
+  ],
+  "1431": [
+   "infant / baby"
+  ],
+  "1432": [
+   "shelf"
+  ],
+  "1433": [
+   "livelihood / sustenance"
+  ],
+  "1434": [
+   "alley"
+  ],
+  "1435": [
+   "theft"
+  ],
+  "1436": [
+   "candle"
+  ],
+  "1437": [
+   "balcony"
+  ],
+  "1438": [
+   "department / branch"
+  ],
+  "1439": [
+   "guarantee"
+  ],
+  "1440": [
+   "conscience"
+  ],
+  "1441": [
+   "end / side"
+  ],
+  "1442": [
+   "emotion / affection"
+  ],
+  "1443": [
+   "consequence"
+  ],
+  "1444": [
+   "phrase / expression"
+  ],
+  "1445": [
+   "building"
+  ],
+  "1446": [
+   "stupidity"
+  ],
+  "1447": [
+   "fine"
+  ],
+  "1448": [
+   "washing machine"
+  ],
+  "1449": [
+   "branch"
+  ],
+  "1450": [
+   "virtue"
+  ]
+ },
+ "sentences": {
+  "1401": [
+   [
+    "The worker's wage is paid at the end of the month.",
+    [
+     "the wage",
+     "of the worker",
+     "is paid",
+     "at",
+     "the end",
+     "of the month"
+    ]
+   ],
+   [
+    "The fare for the car is expensive in the city.",
+    [
+     "the fee",
+     "for the car",
+     "expensive",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The fee for private lessons is moderate.",
+    [
+     "the fee",
+     "for the lesson",
+     "private",
+     "moderate"
+    ]
+   ]
+  ],
+  "1402": [
+   [
+    "The style of the book is clear and simple.",
+    [
+     "the style",
+     "of the book",
+     "clear",
+     "and simple"
+    ]
+   ],
+   [
+    "The lifestyle in the village is calm.",
+    [
+     "the style",
+     "of life",
+     "in",
+     "the village",
+     "calm"
+    ]
+   ],
+   [
+    "The teacher's way of explaining is useful.",
+    [
+     "the manner",
+     "of the teacher",
+     "in",
+     "the explaining",
+     "useful"
+    ]
+   ]
+  ],
+  "1403": [
+   [
+    "A strange feeling is in my heart today.",
+    [
+     "a feeling",
+     "strange",
+     "in",
+     "my heart",
+     "today"
+    ]
+   ],
+   [
+    "Tiredness showed itself after the long work.",
+    [
+     "the feeling",
+     "of tiredness",
+     "appeared",
+     "after",
+     "the work",
+     "the long"
+    ]
+   ],
+   [
+    "The feeling of happiness fills the family at the festival.",
+    [
+     "the feeling",
+     "of happiness",
+     "fills",
+     "the family",
+     "in",
+     "the festival"
+    ]
+   ]
+  ],
+  "1404": [
+   [
+    "A big advertisement is on the city wall.",
+    [
+     "an advertisement",
+     "big",
+     "on",
+     "the wall",
+     "of the city"
+    ]
+   ],
+   [
+    "The shop's ad is in the daily newspaper.",
+    [
+     "the advertisement",
+     "of the shop",
+     "in",
+     "the newspaper",
+     "the daily"
+    ]
+   ],
+   [
+    "The job advertisement attracted the people’s attention.",
+    [
+     "the advertisement",
+     "of the job",
+     "attracted",
+     "the attention",
+     "of the people"
+    ]
+   ]
+  ],
+  "1405": [
+   [
+    "A great advantage is in this school.",
+    [
+     "an advantage",
+     "great",
+     "in",
+     "this",
+     "school"
+    ]
+   ],
+   [
+    "The employee's advantage at work is clear.",
+    [
+     "the advantage",
+     "of the employee",
+     "in",
+     "the work",
+     "clear"
+    ]
+   ],
+   [
+    "The advantage of this car lies in its speed.",
+    [
+     "the advantage",
+     "of this",
+     "car",
+     "lies in",
+     "the speed"
+    ]
+   ]
+  ],
+  "1406": [
+   [
+    "Full attention is expected from the students in class.",
+    [
+     "attention",
+     "full",
+     "from",
+     "the students",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "The attention of the driver is important on the road.",
+    [
+     "the attention",
+     "of the driver",
+     "important",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The reader's attention to detail is necessary.",
+    [
+     "the attention",
+     "of the reader",
+     "to",
+     "the details",
+     "necessary"
+    ]
+   ]
+  ],
+  "1407": [
+   [
+    "Great interest in science exists in this country.",
+    [
+     "interest",
+     "great",
+     "in science",
+     "in",
+     "this",
+     "country"
+    ]
+   ],
+   [
+    "People's interest in health is growing.",
+    [
+     "the interest",
+     "of the people",
+     "in health",
+     "increases"
+    ]
+   ],
+   [
+    "The director's interest in the workers is clear.",
+    [
+     "the interest",
+     "of the director",
+     "in the workers",
+     "clear"
+    ]
+   ]
+  ],
+  "1408": [
+   [
+    "The effect of the moon on the tide is clear.",
+    [
+     "the effect",
+     "of the moon",
+     "on",
+     "the tide",
+     "clear"
+    ]
+   ],
+   [
+    "The teacher's influence on the students is great.",
+    [
+     "the influence",
+     "of the teacher",
+     "on",
+     "the students",
+     "great"
+    ]
+   ],
+   [
+    "The medicine's effect showed on the third day.",
+    [
+     "the effect",
+     "of the medicine",
+     "appeared",
+     "on",
+     "the day",
+     "the third"
+    ]
+   ]
+  ],
+  "1409": [
+   [
+    "Car insurance is mandatory in the country.",
+    [
+     "the insurance",
+     "of the car",
+     "mandatory",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "The house insurance is paid annually.",
+    [
+     "the insurance",
+     "of the house",
+     "is paid",
+     "annually"
+    ]
+   ],
+   [
+    "Health insurance helps the sick.",
+    [
+     "the insurance",
+     "of health",
+     "helps",
+     "the sick"
+    ]
+   ]
+  ],
+  "1410": [
+   [
+    "The soldier's training in the camp is hard.",
+    [
+     "the training",
+     "of the soldier",
+     "in",
+     "the camp",
+     "hard"
+    ]
+   ],
+   [
+    "The players' training at the club is daily.",
+    [
+     "the training",
+     "of the players",
+     "in",
+     "the club",
+     "daily"
+    ]
+   ],
+   [
+    "Training the workers on the machines is necessary.",
+    [
+     "the training",
+     "of the workers",
+     "on",
+     "the machines",
+     "necessary"
+    ]
+   ]
+  ],
+  "1411": [
+   [
+    "The expression on the face shows joy clearly.",
+    [
+     "the expression",
+     "of the face",
+     "of",
+     "the joy",
+     "clear"
+    ]
+   ],
+   [
+    "The writers' freedom of expression of opinion is guaranteed.",
+    [
+     "the expression",
+     "of the writers",
+     "of",
+     "the opinion",
+     "free"
+    ]
+   ],
+   [
+    "A beautiful expression is in the new poem.",
+    [
+     "an expression",
+     "beautiful",
+     "in",
+     "the poem",
+     "new"
+    ]
+   ]
+  ],
+  "1412": [
+   [
+    "Two twins are playing in the garden.",
+    [
+     "two twins",
+     "play",
+     "in",
+     "the garden"
+    ]
+   ],
+   [
+    "The twin brother lives in the city.",
+    [
+     "the twin",
+     "of the brother",
+     "lives",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "A new twin is in the neighbors' family.",
+    [
+     "a twin",
+     "new",
+     "in",
+     "the family",
+     "of the neighbors"
+    ]
+   ]
+  ],
+  "1413": [
+   [
+    "The heritage of the Arab people is very rich.",
+    [
+     "the heritage",
+     "of the people",
+     "Arab",
+     "rich",
+     "very"
+    ]
+   ],
+   [
+    "The village's heritage is preserved in the museum.",
+    [
+     "the heritage",
+     "of the village",
+     "is preserved",
+     "in",
+     "the museum"
+    ]
+   ],
+   [
+    "The ancestors' heritage is a legacy for the descendants.",
+    [
+     "the heritage",
+     "of the ancestors",
+     "a legacy",
+     "among",
+     "the descendants"
+    ]
+   ]
+  ],
+  "1414": [
+   [
+    "A new refrigerator is in the kitchen.",
+    [
+     "a refrigerator",
+     "new",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "The house's refrigerator is full of food.",
+    [
+     "the refrigerator",
+     "of the house",
+     "full",
+     "with food"
+    ]
+   ],
+   [
+    "The shop's refrigerator is sold at a good price.",
+    [
+     "the refrigerator",
+     "of the shop",
+     "is sold",
+     "at a price",
+     "good"
+    ]
+   ]
+  ],
+  "1415": [
+   [
+    "The punishment for theft is harsh in the law.",
+    [
+     "the punishment",
+     "for the theft",
+     "in",
+     "the law",
+     "harsh"
+    ]
+   ],
+   [
+    "The reward for the diligent worker is a bonus.",
+    [
+     "the recompense",
+     "for the worker",
+     "diligent",
+     "a reward"
+    ]
+   ],
+   [
+    "A just punishment comes from the judge in court.",
+    [
+     "a punishment",
+     "just",
+     "from",
+     "the judge",
+     "in",
+     "the court"
+    ]
+   ]
+  ],
+  "1416": [
+   [
+    "Great ignorance about the causes of the disease exists among the people.",
+    [
+     "ignorance",
+     "great",
+     "about the causes",
+     "of the illness",
+     "among",
+     "the people"
+    ]
+   ],
+   [
+    "The child's ignorance of the danger causes problems.",
+    [
+     "the ignorance",
+     "of the child",
+     "of the danger",
+     "causes",
+     "problems"
+    ]
+   ],
+   [
+    "Ignorance of the foreign language does not harm at work.",
+    [
+     "ignorance",
+     "of the language",
+     "foreign",
+     "not",
+     "harms",
+     "in",
+     "the work"
+    ]
+   ]
+  ],
+  "1417": [
+   [
+    "A small garden is behind the house.",
+    [
+     "a little garden",
+     "small",
+     "behind",
+     "the house"
+    ]
+   ],
+   [
+    "The grandmother's little garden is full of roses in spring.",
+    [
+     "the little garden",
+     "of the grandmother",
+     "full",
+     "of roses",
+     "in",
+     "the spring"
+    ]
+   ],
+   [
+    "The bean garden is in the farmer's possession.",
+    [
+     "the little garden",
+     "of the beans",
+     "in",
+     "the possession",
+     "of the farmer"
+    ]
+   ]
+  ],
+  "1418": [
+   [
+    "The television set is in the living room.",
+    [
+     "the device",
+     "of the television",
+     "in",
+     "the living room"
+    ]
+   ],
+   [
+    "The computer is modern in the office.",
+    [
+     "the device",
+     "of the computer",
+     "modern",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The factory's machine runs on electricity.",
+    [
+     "the machine",
+     "of the factory",
+     "works",
+     "with electricity"
+    ]
+   ]
+  ],
+  "1419": [
+   [
+    "The direction to the village is from here.",
+    [
+     "the direction",
+     "to the village",
+     "from",
+     "here"
+    ]
+   ],
+   [
+    "The wind direction changes in the evening.",
+    [
+     "the direction",
+     "of the wind",
+     "changes",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The government's side agreed to the project.",
+    [
+     "the side",
+     "of the government",
+     "agreed",
+     "to the",
+     "project"
+    ]
+   ]
+  ],
+  "1420": [
+   [
+    "The Arab civilization is ancient and magnificent.",
+    [
+     "the civilization",
+     "of the Arabs",
+     "ancient",
+     "and magnificent"
+    ]
+   ],
+   [
+    "The city's civilization develops quickly.",
+    [
+     "the civilization",
+     "of the city",
+     "develops",
+     "quickly"
+    ]
+   ],
+   [
+    "A high civilization exists in that distant land.",
+    [
+     "a civilization",
+     "high",
+     "in",
+     "that",
+     "country",
+     "distant"
+    ]
+   ]
+  ],
+  "1421": [
+   [
+    "A big pool for the fish is in the garden.",
+    [
+     "a basin",
+     "big",
+     "for the fish",
+     "in",
+     "the garden"
+    ]
+   ],
+   [
+    "The bathtub is full of warm water.",
+    [
+     "the basin",
+     "of the bath",
+     "full",
+     "with water",
+     "warm"
+    ]
+   ],
+   [
+    "The irrigation basin is in the east of the village.",
+    [
+     "the basin",
+     "of the cultivation",
+     "in",
+     "the east",
+     "of the village"
+    ]
+   ]
+  ],
+  "1422": [
+   [
+    "The boy's share of the sweet is big.",
+    [
+     "the share",
+     "of the boy",
+     "of",
+     "the sweet",
+     "big"
+    ]
+   ],
+   [
+    "The worker's share of the profit is calculated monthly.",
+    [
+     "the share",
+     "of the worker",
+     "of",
+     "the profit",
+     "is calculated",
+     "monthly"
+    ]
+   ],
+   [
+    "A generous portion of food is for the guests.",
+    [
+     "a portion",
+     "generous",
+     "of",
+     "food",
+     "for the guests"
+    ]
+   ]
+  ],
+  "1423": [
+   [
+    "The old sheikh's wisdom is known in the village.",
+    [
+     "the wisdom",
+     "of the sheikh",
+     "old",
+     "known",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The director's wisdom in solving the problem is clear.",
+    [
+     "the wisdom",
+     "of the director",
+     "in",
+     "the solving",
+     "of the problem",
+     "clear"
+    ]
+   ],
+   [
+    "Deep wisdom is in the words of the wise man.",
+    [
+     "a wisdom",
+     "deep",
+     "in",
+     "the words",
+     "of the wise man"
+    ]
+   ]
+  ],
+  "1424": [
+   [
+    "A little lamb plays in the field.",
+    [
+     "a lamb",
+     "little",
+     "plays",
+     "in",
+     "the field"
+    ]
+   ],
+   [
+    "The neighbor's sheep is known for its good milk.",
+    [
+     "the sheep",
+     "of the neighbor",
+     "known",
+     "for its milk",
+     "good"
+    ]
+   ],
+   [
+    "The farmer bought a lamb from the market.",
+    [
+     "a lamb",
+     "bought",
+     "the farmer",
+     "from",
+     "the market"
+    ]
+   ]
+  ],
+  "1425": [
+   [
+    "The summary of the book is on the last page.",
+    [
+     "the summary",
+     "of the book",
+     "on",
+     "the page",
+     "the last"
+    ]
+   ],
+   [
+    "The summary of the meeting was written in the report.",
+    [
+     "the summary",
+     "of the meeting",
+     "was written",
+     "in",
+     "the report"
+    ]
+   ],
+   [
+    "The summary of the story is simple and clear.",
+    [
+     "the summary",
+     "of the story",
+     "simple",
+     "and clear"
+    ]
+   ]
+  ],
+  "1426": [
+   [
+    "The work plan is ready in the office.",
+    [
+     "the plan",
+     "of the work",
+     "ready",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The study plan in the new year is clear.",
+    [
+     "the plan",
+     "of the studies",
+     "in",
+     "the year",
+     "new",
+     "clear"
+    ]
+   ],
+   [
+    "A new plan for the summer trip.",
+    [
+     "a plan",
+     "new",
+     "for the trip",
+     "in",
+     "the summer"
+    ]
+   ]
+  ],
+  "1427": [
+   [
+    "The boy's bicycle is new on the road.",
+    [
+     "the bicycle",
+     "of the boy",
+     "new",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "A fast bicycle is in the crowded market.",
+    [
+     "a bicycle",
+     "fast",
+     "in",
+     "the market",
+     "crowded"
+    ]
+   ],
+   [
+    "The postal bicycle arrives every day.",
+    [
+     "the bicycle",
+     "of the post",
+     "arrives",
+     "every",
+     "day"
+    ]
+   ]
+  ],
+  "1428": [
+   [
+    "A big bear lives in the forest.",
+    [
+     "a bear",
+     "big",
+     "lives",
+     "in",
+     "the forest"
+    ]
+   ],
+   [
+    "The polar bear is white in color.",
+    [
+     "the bear",
+     "of the pole",
+     "white",
+     "in color"
+    ]
+   ],
+   [
+    "A stuffed bear is on the child's bed.",
+    [
+     "a bear",
+     "stuffed",
+     "on",
+     "the bed",
+     "of the child"
+    ]
+   ]
+  ],
+  "1429": [
+   [
+    "The child's intelligence surprises the teachers.",
+    [
+     "the intelligence",
+     "of the child",
+     "surprises",
+     "the teachers"
+    ]
+   ],
+   [
+    "A rare intelligence is in that scientist.",
+    [
+     "an intelligence",
+     "rare",
+     "in",
+     "that",
+     "scientist"
+    ]
+   ],
+   [
+    "The director's intelligence in solving problems is known.",
+    [
+     "the intelligence",
+     "of the director",
+     "in",
+     "the solving",
+     "of the problems",
+     "known"
+    ]
+   ]
+  ],
+  "1430": [
+   [
+    "The worker's salary is paid on the first of the month.",
+    [
+     "the salary",
+     "of the worker",
+     "is paid",
+     "on",
+     "the first",
+     "of the",
+     "month"
+    ]
+   ],
+   [
+    "The employee's salary rose in the new year.",
+    [
+     "the salary",
+     "of the employee",
+     "rose",
+     "in",
+     "the year",
+     "new"
+    ]
+   ],
+   [
+    "A good salary is for work in the factory.",
+    [
+     "a salary",
+     "good",
+     "for the work",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "1431": [
+   [
+    "A beautiful baby is in its mother's arms.",
+    [
+     "a baby",
+     "beautiful",
+     "in",
+     "the arm",
+     "of its mother"
+    ]
+   ],
+   [
+    "The neighbor's baby cries a lot at night.",
+    [
+     "the baby",
+     "of the neighbor",
+     "cries",
+     "in",
+     "the night",
+     "a lot"
+    ]
+   ],
+   [
+    "A baby needs milk every two hours.",
+    [
+     "a baby",
+     "needs",
+     "every",
+     "milk",
+     "every",
+     "two hours"
+    ]
+   ]
+  ],
+  "1432": [
+   [
+    "A big bookshelf is in the library.",
+    [
+     "a shelf",
+     "big",
+     "for the books",
+     "in",
+     "the library"
+    ]
+   ],
+   [
+    "The kitchen shelf is full of containers.",
+    [
+     "the shelf",
+     "of the kitchen",
+     "full",
+     "with containers"
+    ]
+   ],
+   [
+    "A short wooden shelf is in the shop.",
+    [
+     "a shelf",
+     "wooden",
+     "short",
+     "in",
+     "the shop"
+    ]
+   ]
+  ],
+  "1433": [
+   [
+    "The poor man's livelihood is meager in winter.",
+    [
+     "the livelihood",
+     "of the poor man",
+     "meager",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The worker's livelihood comes from hard work.",
+    [
+     "the livelihood",
+     "of the worker",
+     "comes from",
+     "the work",
+     "hard"
+    ]
+   ],
+   [
+    "A provision comes from where one does not expect it.",
+    [
+     "a provision",
+     "comes",
+     "from",
+     "where",
+     "not",
+     "one expects it"
+    ]
+   ]
+  ],
+  "1434": [
+   [
+    "A narrow alley is between the old houses.",
+    [
+     "an alley",
+     "narrow",
+     "between",
+     "the houses",
+     "old"
+    ]
+   ],
+   [
+    "The market alley is full of people in the morning.",
+    [
+     "the alley",
+     "of the market",
+     "full",
+     "of people",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "A deserted alley is at the end of the neighborhood.",
+    [
+     "an alley",
+     "deserted",
+     "at",
+     "the end",
+     "of the neighborhood"
+    ]
+   ]
+  ],
+  "1435": [
+   [
+    "The bank theft happened at night.",
+    [
+     "the theft",
+     "of the bank",
+     "happened",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "A big theft was uncovered by the policeman.",
+    [
+     "a theft",
+     "big",
+     "uncovered it",
+     "the policeman"
+    ]
+   ],
+   [
+    "The theft of the bag happened on the train.",
+    [
+     "the theft",
+     "of the bag",
+     "in",
+     "the train"
+    ]
+   ]
+  ],
+  "1436": [
+   [
+    "A glowing candle is on the table.",
+    [
+     "a candle",
+     "shining",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "The festival candle is lit on the evening of the celebrations.",
+    [
+     "the candle",
+     "of the festival",
+     "is lit",
+     "in",
+     "the evening",
+     "of the celebrations"
+    ]
+   ],
+   [
+    "A small candle is on the cake today.",
+    [
+     "a candle",
+     "small",
+     "on",
+     "the cake",
+     "today"
+    ]
+   ]
+  ],
+  "1437": [
+   [
+    "The house's balcony overlooks the garden.",
+    [
+     "the balcony",
+     "of the house",
+     "overlooks",
+     "on",
+     "the garden"
+    ]
+   ],
+   [
+    "A wide balcony is on the second floor.",
+    [
+     "a balcony",
+     "wide",
+     "on",
+     "the floor",
+     "second"
+    ]
+   ],
+   [
+    "The hotel's balcony sees the sea from afar.",
+    [
+     "the balcony",
+     "of the hotel",
+     "sees",
+     "the sea",
+     "from",
+     "afar"
+    ]
+   ]
+  ],
+  "1438": [
+   [
+    "The reading department is in the public library.",
+    [
+     "the department",
+     "of the reading",
+     "in",
+     "the library",
+     "public"
+    ]
+   ],
+   [
+    "The bank's branch is in the city center.",
+    [
+     "the branch",
+     "of the bank",
+     "in",
+     "the center",
+     "of the city"
+    ]
+   ],
+   [
+    "A new department was opened in the institution.",
+    [
+     "a department",
+     "new",
+     "was opened",
+     "in",
+     "the institution"
+    ]
+   ]
+  ],
+  "1439": [
+   [
+    "The car's warranty covers the damages.",
+    [
+     "the guarantee",
+     "of the car",
+     "covers",
+     "the damages"
+    ]
+   ],
+   [
+    "A guarantee for goods bought from the shop.",
+    [
+     "a guarantee",
+     "for the goods",
+     "bought",
+     "from",
+     "the shop"
+    ]
+   ],
+   [
+    "The neighbor's guarantee helped the poor man with the loan.",
+    [
+     "the guarantee",
+     "of the neighbor",
+     "helped",
+     "the poor man",
+     "in",
+     "the loan"
+    ]
+   ]
+  ],
+  "1440": [
+   [
+    "The sincere man's conscience is clear.",
+    [
+     "the conscience",
+     "of the man",
+     "sincere",
+     "clean"
+    ]
+   ],
+   [
+    "A wakeful conscience keeps a person from lying.",
+    [
+     "a conscience",
+     "awake",
+     "prevents",
+     "the person",
+     "from",
+     "the lying"
+    ]
+   ],
+   [
+    "Her conscience is at ease after the good deed.",
+    [
+     "her conscience",
+     "at ease",
+     "after",
+     "the deed",
+     "good"
+    ]
+   ]
+  ],
+  "1441": [
+   [
+    "The end of the thread hangs on the door.",
+    [
+     "the end",
+     "of the thread",
+     "hangs",
+     "on",
+     "the door"
+    ]
+   ],
+   [
+    "There are green fields on the edge of the city.",
+    [
+     "the edge",
+     "of the city",
+     "in it",
+     "fields",
+     "green"
+    ]
+   ],
+   [
+    "Some of the prices rose in the market.",
+    [
+     "a part",
+     "of",
+     "the prices",
+     "rose",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "1442": [
+   [
+    "The mother's affection for her children is strong.",
+    [
+     "the affection",
+     "of the mother",
+     "for",
+     "her children",
+     "strong"
+    ]
+   ],
+   [
+    "A beautiful feeling exists between the siblings in the family.",
+    [
+     "a feeling",
+     "beautiful",
+     "between",
+     "the siblings",
+     "in",
+     "the family"
+    ]
+   ],
+   [
+    "The heart's feeling shows in hard times.",
+    [
+     "the feeling",
+     "of the heart",
+     "appears",
+     "in",
+     "the time",
+     "hard"
+    ]
+   ]
+  ],
+  "1443": [
+   [
+    "The result of the exhausting trip was good.",
+    [
+     "the outcome",
+     "of the trip",
+     "exhausting",
+     "was",
+     "good"
+    ]
+   ],
+   [
+    "The consequence of laziness in studies is failing.",
+    [
+     "the consequence",
+     "of the laziness",
+     "in",
+     "the studies",
+     "the failing"
+    ]
+   ],
+   [
+    "A bad consequence for the one who neglects the danger.",
+    [
+     "a consequence",
+     "bad",
+     "for the one who",
+     "neglects",
+     "the danger"
+    ]
+   ]
+  ],
+  "1444": [
+   [
+    "A short sentence sums up the idea.",
+    [
+     "a phrase",
+     "short",
+     "sums up",
+     "the idea"
+    ]
+   ],
+   [
+    "The book's wording is clear to the reader.",
+    [
+     "the wording",
+     "of the book",
+     "clear",
+     "to the reader"
+    ]
+   ],
+   [
+    "A beautiful expression is in the official speech.",
+    [
+     "an expression",
+     "beautiful",
+     "in",
+     "the speech",
+     "official"
+    ]
+   ]
+  ],
+  "1445": [
+   [
+    "A tall building is in the city center.",
+    [
+     "a building",
+     "tall",
+     "in",
+     "the center",
+     "of the city"
+    ]
+   ],
+   [
+    "The residential building has a hundred apartments in it.",
+    [
+     "the building",
+     "of the housing",
+     "has it inside",
+     "a hundred",
+     "apartments"
+    ]
+   ],
+   [
+    "The municipality is demolishing an old building.",
+    [
+     "a building",
+     "old",
+     "demolishes it",
+     "the municipality"
+    ]
+   ]
+  ],
+  "1446": [
+   [
+    "The player's stupidity in observation is clear.",
+    [
+     "the stupidity",
+     "of the player",
+     "in",
+     "the observation",
+     "clear"
+    ]
+   ],
+   [
+    "An unforgivable stupidity is in this matter.",
+    [
+     "a stupidity",
+     "not",
+     "is forgiven",
+     "in",
+     "this",
+     "matter"
+    ]
+   ],
+   [
+    "The stupidity in the accounting caused the loss in trade.",
+    [
+     "the stupidity",
+     "of the accounting",
+     "caused",
+     "the loss",
+     "in",
+     "the trade"
+    ]
+   ]
+  ],
+  "1447": [
+   [
+    "The speeding fine is high in this country.",
+    [
+     "the fine",
+     "for the speed",
+     "high",
+     "in",
+     "this",
+     "country"
+    ]
+   ],
+   [
+    "A financial penalty for the one who pollutes the street.",
+    [
+     "a fine",
+     "monetary",
+     "for",
+     "the one who",
+     "pollutes",
+     "the street"
+    ]
+   ],
+   [
+    "The penalty for late payment of the rent.",
+    [
+     "the penalty",
+     "for the delay",
+     "in",
+     "the payment",
+     "of the rent"
+    ]
+   ]
+  ],
+  "1448": [
+   [
+    "A new washing machine is in the laundry room.",
+    [
+     "a washing machine",
+     "new",
+     "in",
+     "the laundry room"
+    ]
+   ],
+   [
+    "The clothes washer uses little electricity.",
+    [
+     "the washing machine",
+     "for clothes",
+     "works",
+     "with electricity",
+     "little"
+    ]
+   ],
+   [
+    "The dishwasher is in the new kitchen.",
+    [
+     "the machine",
+     "of the dishes",
+     "in",
+     "the kitchen",
+     "new"
+    ]
+   ]
+  ],
+  "1449": [
+   [
+    "The company branch is in the big city.",
+    [
+     "the branch",
+     "of the company",
+     "in",
+     "the city",
+     "big"
+    ]
+   ],
+   [
+    "The tree branch breaks in the wind.",
+    [
+     "the branch",
+     "of the tree",
+     "breaks",
+     "in",
+     "the wind"
+    ]
+   ],
+   [
+    "The new branch of science develops quickly.",
+    [
+     "the branch",
+     "of the science",
+     "new",
+     "develops",
+     "quickly"
+    ]
+   ]
+  ],
+  "1450": [
+   [
+    "The virtue of truthfulness is known in society.",
+    [
+     "the virtue",
+     "of truthfulness",
+     "known",
+     "in",
+     "the society"
+    ]
+   ],
+   [
+    "A rare virtue is in our righteous friend.",
+    [
+     "a virtue",
+     "rare",
+     "in",
+     "our friend",
+     "righteous"
+    ]
+   ],
+   [
+    "The father's virtue influences the children.",
+    [
+     "the virtue",
+     "of the father",
+     "affects",
+     "on",
+     "the children"
+    ]
+   ]
+  ]
+ }
+}
