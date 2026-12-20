@@ -1,0 +1,1572 @@
+{
+ "words": {
+  "951": [
+   "kindness / charity"
+  ],
+  "952": [
+   "dinar (currency)"
+  ],
+  "953": [
+   "dirham (currency)"
+  ],
+  "954": [
+   "culture"
+  ],
+  "955": [
+   "art"
+  ],
+  "956": [
+   "singing"
+  ],
+  "957": [
+   "board / painting"
+  ],
+  "958": [
+   "theater"
+  ],
+  "959": [
+   "statue"
+  ],
+  "960": [
+   "bell"
+  ],
+  "961": [
+   "magazine"
+  ],
+  "962": [
+   "bulletin / circular"
+  ],
+  "963": [
+   "radio / broadcasting"
+  ],
+  "964": [
+   "article"
+  ],
+  "965": [
+   "part"
+  ],
+  "966": [
+   "question / problem"
+  ],
+  "967": [
+   "commodity / goods"
+  ],
+  "968": [
+   "treatment / transaction"
+  ],
+  "969": [
+   "authority / power"
+  ],
+  "970": [
+   "view / scene"
+  ],
+  "971": [
+   "scene"
+  ],
+  "972": [
+   "player"
+  ],
+  "973": [
+   "team / troupe"
+  ],
+  "974": [
+   "playing field"
+  ],
+  "975": [
+   "club"
+  ],
+  "976": [
+   "hero"
+  ],
+  "977": [
+   "prize / award"
+  ],
+  "978": [
+   "poet"
+  ],
+  "979": [
+   "literature / manners"
+  ],
+  "980": [
+   "story / tale"
+  ],
+  "981": [
+   "novel"
+  ],
+  "982": [
+   "butter"
+  ],
+  "983": [
+   "cake / pastry"
+  ],
+  "984": [
+   "fig"
+  ],
+  "985": [
+   "pomegranate"
+  ],
+  "986": [
+   "peach"
+  ],
+  "987": [
+   "carrot"
+  ],
+  "988": [
+   "pepper"
+  ],
+  "989": [
+   "pumpkin"
+  ],
+  "990": [
+   "body"
+  ],
+  "991": [
+   "ankle"
+  ],
+  "992": [
+   "temple"
+  ],
+  "993": [
+   "hip"
+  ],
+  "994": [
+   "side / flank"
+  ],
+  "995": [
+   "steamship"
+  ],
+  "996": [
+   "exhibition"
+  ],
+  "997": [
+   "scale / balance"
+  ],
+  "998": [
+   "beloved"
+  ],
+  "999": [
+   "shared / joint"
+  ],
+  "1000": [
+   "straight / upright"
+  ]
+ },
+ "sentences": {
+  "951": [
+   [
+    "Kindness toward the poor is a good deed.",
+    [
+     "the kindness",
+     "to",
+     "the poor",
+     "a deed",
+     "good"
+    ]
+   ],
+   [
+    "We love kindness in all matters.",
+    [
+     "we love",
+     "the kindness",
+     "in",
+     "all",
+     "the matters"
+    ]
+   ],
+   [
+    "Kindness increases love among people.",
+    [
+     "the kindness",
+     "increases",
+     "the love",
+     "among",
+     "the people"
+    ]
+   ]
+  ],
+  "952": [
+   [
+    "The dinar is in the man's pocket.",
+    [
+     "the dinar",
+     "in",
+     "the pocket of",
+     "the man"
+    ]
+   ],
+   [
+    "We bought the book for twenty dinars.",
+    [
+     "we bought",
+     "the book",
+     "for twenty",
+     "dinars"
+    ]
+   ],
+   [
+    "The dinar is valuable on the market.",
+    [
+     "the dinar",
+     "valuable",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "953": [
+   [
+    "The dirham is in the cupboard.",
+    [
+     "the dirham",
+     "in",
+     "the cupboard"
+    ]
+   ],
+   [
+    "The man gave the seller a few dirhams.",
+    [
+     "gave",
+     "the man",
+     "the seller",
+     "dirhams",
+     "few"
+    ]
+   ],
+   [
+    "The currency in our country is the dirham.",
+    [
+     "the currency",
+     "in",
+     "our country",
+     "is",
+     "the dirham"
+    ]
+   ]
+  ],
+  "954": [
+   [
+    "Culture is important for a people.",
+    [
+     "the culture",
+     "important",
+     "for the people"
+    ]
+   ],
+   [
+    "We learn culture from books.",
+    [
+     "we learn",
+     "the culture",
+     "from",
+     "the books"
+    ]
+   ],
+   [
+    "Culture is spreading in the city.",
+    [
+     "the culture",
+     "spreads",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "955": [
+   [
+    "Art is beautiful in every age.",
+    [
+     "the art",
+     "beautiful",
+     "in",
+     "every",
+     "time"
+    ]
+   ],
+   [
+    "We love Arab art.",
+    [
+     "we love",
+     "the art",
+     "Arab"
+    ]
+   ],
+   [
+    "Art teaches people beauty.",
+    [
+     "the art",
+     "teaches",
+     "the people",
+     "the beauty"
+    ]
+   ]
+  ],
+  "956": [
+   [
+    "Singing delights the hearts.",
+    [
+     "the singing",
+     "delights",
+     "the hearts"
+    ]
+   ],
+   [
+    "Singing is on the radio every day.",
+    [
+     "the singing",
+     "on",
+     "the radio",
+     "every",
+     "day"
+    ]
+   ],
+   [
+    "We love singing at celebrations.",
+    [
+     "we love",
+     "the singing",
+     "on",
+     "the occasions"
+    ]
+   ]
+  ],
+  "957": [
+   [
+    "The painting is on the wall.",
+    [
+     "the painting",
+     "on",
+     "the wall"
+    ]
+   ],
+   [
+    "The artist painted a beautiful picture.",
+    [
+     "painted",
+     "the artist",
+     "a painting",
+     "beautiful"
+    ]
+   ],
+   [
+    "The painting hangs in the museum.",
+    [
+     "the painting",
+     "hangs",
+     "in",
+     "the museum"
+    ]
+   ]
+  ],
+  "958": [
+   [
+    "The theater is near the city.",
+    [
+     "the theater",
+     "near",
+     "to",
+     "the city"
+    ]
+   ],
+   [
+    "We went to the theater in the evening.",
+    [
+     "we went",
+     "to",
+     "the theater",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The actors work in the theater.",
+    [
+     "the actors",
+     "work",
+     "in",
+     "the theater"
+    ]
+   ]
+  ],
+  "959": [
+   [
+    "The statue is old.",
+    [
+     "the statue",
+     "old"
+    ]
+   ],
+   [
+    "The statue is in the center of the city.",
+    [
+     "the statue",
+     "in",
+     "the middle of",
+     "the city"
+    ]
+   ],
+   [
+    "The artist made a statue out of stone.",
+    [
+     "made",
+     "the artist",
+     "a statue",
+     "from",
+     "the stone"
+    ]
+   ]
+  ],
+  "960": [
+   [
+    "The bell rings in the morning.",
+    [
+     "the bell",
+     "rings",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "We heard the school bell.",
+    [
+     "we heard",
+     "the bell of",
+     "the school"
+    ]
+   ],
+   [
+    "The bell is made of metal.",
+    [
+     "the bell",
+     "metal"
+    ]
+   ]
+  ],
+  "961": [
+   [
+    "The magazine is new.",
+    [
+     "the magazine",
+     "new"
+    ]
+   ],
+   [
+    "We read an article in the magazine.",
+    [
+     "we read",
+     "an article",
+     "in",
+     "the magazine"
+    ]
+   ],
+   [
+    "The magazine comes out every month.",
+    [
+     "the magazine",
+     "is published",
+     "every",
+     "month"
+    ]
+   ]
+  ],
+  "962": [
+   [
+    "The bulletin comes every day.",
+    [
+     "the bulletin",
+     "comes",
+     "every",
+     "day"
+    ]
+   ],
+   [
+    "We heard the bulletin on the radio.",
+    [
+     "we heard",
+     "the bulletin",
+     "on",
+     "the radio"
+    ]
+   ],
+   [
+    "The new bulletin is clear.",
+    [
+     "the bulletin",
+     "new",
+     "clear"
+    ]
+   ]
+  ],
+  "963": [
+   [
+    "The radio broadcasts the news in the morning.",
+    [
+     "the radio",
+     "broadcasts",
+     "the news",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "We listen to the radio at home.",
+    [
+     "we listen",
+     "to the radio",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The radio is well known around the world.",
+    [
+     "the radio",
+     "known",
+     "in",
+     "the world"
+    ]
+   ]
+  ],
+  "964": [
+   [
+    "The article is good today.",
+    [
+     "the article",
+     "good",
+     "today"
+    ]
+   ],
+   [
+    "The author wrote an important article.",
+    [
+     "wrote",
+     "the author",
+     "an article",
+     "important"
+    ]
+   ],
+   [
+    "We read the article in the newspaper.",
+    [
+     "we read",
+     "the article",
+     "in",
+     "the newspaper"
+    ]
+   ]
+  ],
+  "965": [
+   [
+    "The first part of the book is beautiful.",
+    [
+     "the part",
+     "the first",
+     "of",
+     "the book",
+     "beautiful"
+    ]
+   ],
+   [
+    "We read a part of the Quran.",
+    [
+     "we read",
+     "a part",
+     "of",
+     "the Quran"
+    ]
+   ],
+   [
+    "This is a part of the work.",
+    [
+     "this",
+     "a part",
+     "of",
+     "the work"
+    ]
+   ]
+  ],
+  "966": [
+   [
+    "The question is hard.",
+    [
+     "the question",
+     "hard"
+    ]
+   ],
+   [
+    "The student solved the problem in class.",
+    [
+     "solved",
+     "the student",
+     "the problem",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "The matter requires thought.",
+    [
+     "the matter",
+     "needs",
+     "to",
+     "thought"
+    ]
+   ]
+  ],
+  "967": [
+   [
+    "The product is expensive.",
+    [
+     "the product",
+     "expensive"
+    ]
+   ],
+   [
+    "The merchant bought a new product.",
+    [
+     "bought",
+     "the merchant",
+     "a product",
+     "new"
+    ]
+   ],
+   [
+    "The product is sold in the shop.",
+    [
+     "the product",
+     "is sold",
+     "in",
+     "the shop"
+    ]
+   ]
+  ],
+  "968": [
+   [
+    "We like the good treatment of people.",
+    [
+     "we like",
+     "the treatment",
+     "good",
+     "with",
+     "the people"
+    ]
+   ],
+   [
+    "The transaction at the market is fast.",
+    [
+     "the transaction",
+     "in",
+     "the market",
+     "fast"
+    ]
+   ],
+   [
+    "The dealings between the friends were pleasant.",
+    [
+     "was",
+     "the dealing",
+     "between",
+     "the friends",
+     "pleasant"
+    ]
+   ]
+  ],
+  "969": [
+   [
+    "Power rests in the president's hand.",
+    [
+     "the authority",
+     "in",
+     "the hand of",
+     "the president"
+    ]
+   ],
+   [
+    "The authority protects the rights.",
+    [
+     "the authority",
+     "protects",
+     "the rights"
+    ]
+   ],
+   [
+    "The judge has authority in the verdict.",
+    [
+     "the judge has",
+     "an authority",
+     "in",
+     "the judgment"
+    ]
+   ]
+  ],
+  "970": [
+   [
+    "The view is beautiful from the mountain.",
+    [
+     "the view",
+     "beautiful",
+     "from",
+     "the mountain"
+    ]
+   ],
+   [
+    "We looked at the distant view.",
+    [
+     "we looked",
+     "at",
+     "the view",
+     "distant"
+    ]
+   ],
+   [
+    "The view from the window was wide.",
+    [
+     "was",
+     "the view",
+     "from",
+     "the window",
+     "wide"
+    ]
+   ]
+  ],
+  "971": [
+   [
+    "The scene in the film is beautiful.",
+    [
+     "the scene",
+     "in",
+     "the film",
+     "beautiful"
+    ]
+   ],
+   [
+    "We remembered the scene from the story.",
+    [
+     "we remembered",
+     "the scene",
+     "from",
+     "the story"
+    ]
+   ],
+   [
+    "The scene is famous in the theater.",
+    [
+     "the scene",
+     "famous",
+     "in",
+     "the theater"
+    ]
+   ]
+  ],
+  "972": [
+   [
+    "The player is good at football.",
+    [
+     "the player",
+     "good",
+     "in",
+     "the ball game"
+    ]
+   ],
+   [
+    "The player scored a goal in the match.",
+    [
+     "scored",
+     "the player",
+     "a goal",
+     "in",
+     "the match"
+    ]
+   ],
+   [
+    "The players train every day.",
+    [
+     "the players",
+     "train",
+     "every",
+     "day"
+    ]
+   ]
+  ],
+  "973": [
+   [
+    "The team is strong.",
+    [
+     "the team",
+     "strong"
+    ]
+   ],
+   [
+    "The team won the match.",
+    [
+     "won",
+     "the team",
+     "in",
+     "the match"
+    ]
+   ],
+   [
+    "The team plays on the field.",
+    [
+     "the team",
+     "plays",
+     "in",
+     "the field"
+    ]
+   ]
+  ],
+  "974": [
+   [
+    "The field is spacious.",
+    [
+     "the field",
+     "spacious"
+    ]
+   ],
+   [
+    "The boys play on the field.",
+    [
+     "play",
+     "the boys",
+     "on",
+     "the field"
+    ]
+   ],
+   [
+    "The field is near the school.",
+    [
+     "the field",
+     "near",
+     "to",
+     "the school"
+    ]
+   ]
+  ],
+  "975": [
+   [
+    "The club is new in the city.",
+    [
+     "the club",
+     "new",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The members meet at the club every week.",
+    [
+     "meet",
+     "the members",
+     "in",
+     "the club",
+     "every",
+     "week"
+    ]
+   ],
+   [
+    "The player is at the well-known club.",
+    [
+     "the player",
+     "in",
+     "the club",
+     "well known"
+    ]
+   ]
+  ],
+  "976": [
+   [
+    "The hero is strong and brave.",
+    [
+     "the hero",
+     "strong",
+     "and brave"
+    ]
+   ],
+   [
+    "The hero defended the country in the war.",
+    [
+     "the hero",
+     "defended",
+     "the country",
+     "in",
+     "the war"
+    ]
+   ],
+   [
+    "The man was a hero in the village.",
+    [
+     "was",
+     "the man",
+     "a hero",
+     "in",
+     "the village"
+    ]
+   ]
+  ],
+  "977": [
+   [
+    "The prize is big.",
+    [
+     "the prize",
+     "big"
+    ]
+   ],
+   [
+    "The student won the prize in the competition.",
+    [
+     "took",
+     "the student",
+     "the prize",
+     "in",
+     "the competition"
+    ]
+   ],
+   [
+    "The prize goes to the first winner.",
+    [
+     "the prize",
+     "to the winner",
+     "the first"
+    ]
+   ]
+  ],
+  "978": [
+   [
+    "The poet writes poetry.",
+    [
+     "the poet",
+     "writes",
+     "the poetry"
+    ]
+   ],
+   [
+    "The poet is famous in the country.",
+    [
+     "the poet",
+     "famous",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "We read poetry by the great poet.",
+    [
+     "we read",
+     "poetry",
+     "of the poet",
+     "great"
+    ]
+   ]
+  ],
+  "979": [
+   [
+    "Good manners are important in life.",
+    [
+     "the manners",
+     "important",
+     "in",
+     "the life"
+    ]
+   ],
+   [
+    "The boy learns manners from his father.",
+    [
+     "the boy",
+     "learns",
+     "the manners",
+     "from",
+     "his father"
+    ]
+   ],
+   [
+    "We read literature books at school.",
+    [
+     "we read",
+     "the books of",
+     "the literature",
+     "in",
+     "the school"
+    ]
+   ]
+  ],
+  "980": [
+   [
+    "The story is beautiful and short.",
+    [
+     "the story",
+     "beautiful",
+     "and short"
+    ]
+   ],
+   [
+    "The grandmother told the children a story.",
+    [
+     "told",
+     "the grandmother",
+     "a story",
+     "to the children"
+    ]
+   ],
+   [
+    "The story in the book is famous.",
+    [
+     "the story",
+     "in",
+     "the book",
+     "famous"
+    ]
+   ]
+  ],
+  "981": [
+   [
+    "The novel is long.",
+    [
+     "the novel",
+     "long"
+    ]
+   ],
+   [
+    "We read the novel on vacation.",
+    [
+     "we read",
+     "the novel",
+     "in",
+     "the vacation"
+    ]
+   ],
+   [
+    "The novel is famous around the world.",
+    [
+     "the novel",
+     "famous",
+     "in",
+     "the world"
+    ]
+   ]
+  ],
+  "982": [
+   [
+    "The butter is in the fridge.",
+    [
+     "the butter",
+     "in",
+     "the fridge"
+    ]
+   ],
+   [
+    "We spread the butter on the bread.",
+    [
+     "we put",
+     "the butter",
+     "on",
+     "the bread"
+    ]
+   ],
+   [
+    "Butter comes from milk.",
+    [
+     "the butter",
+     "from",
+     "the milk"
+    ]
+   ]
+  ],
+  "983": [
+   [
+    "The cake is delicious.",
+    [
+     "the cake",
+     "delicious"
+    ]
+   ],
+   [
+    "The mother baked a cake on the holiday.",
+    [
+     "baked",
+     "the mother",
+     "a cake",
+     "on",
+     "the holiday"
+    ]
+   ],
+   [
+    "We bought pastries from the bakery.",
+    [
+     "we bought",
+     "pastries",
+     "from",
+     "the bakery"
+    ]
+   ]
+  ],
+  "984": [
+   [
+    "The fig is sweet.",
+    [
+     "the fig",
+     "sweet"
+    ]
+   ],
+   [
+    "The fig grows in hot countries.",
+    [
+     "the fig",
+     "grows",
+     "in",
+     "the countries",
+     "hot"
+    ]
+   ],
+   [
+    "We ate a sweet fig.",
+    [
+     "we ate",
+     "a fig",
+     "sweet"
+    ]
+   ]
+  ],
+  "985": [
+   [
+    "The pomegranate is red.",
+    [
+     "the pomegranate",
+     "red"
+    ]
+   ],
+   [
+    "The pomegranate is good for the body.",
+    [
+     "the pomegranate",
+     "good",
+     "for the body"
+    ]
+   ],
+   [
+    "We bought pomegranates at the market.",
+    [
+     "we bought",
+     "pomegranates",
+     "from",
+     "the market"
+    ]
+   ]
+  ],
+  "986": [
+   [
+    "The peach is ripe.",
+    [
+     "the peach",
+     "ripe"
+    ]
+   ],
+   [
+    "The peach is sweet in summer.",
+    [
+     "the peach",
+     "sweet",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "The mother brought peaches for the children.",
+    [
+     "brought",
+     "the mother",
+     "peaches",
+     "for the children"
+    ]
+   ]
+  ],
+  "987": [
+   [
+    "The carrot is orange.",
+    [
+     "the carrot",
+     "orange"
+    ]
+   ],
+   [
+    "The rabbit eats the carrot.",
+    [
+     "the rabbit",
+     "eats",
+     "the carrot"
+    ]
+   ],
+   [
+    "We cut the carrots for the meal.",
+    [
+     "we cut",
+     "the carrots",
+     "for the meal"
+    ]
+   ]
+  ],
+  "988": [
+   [
+    "The pepper is hot.",
+    [
+     "the pepper",
+     "hot"
+    ]
+   ],
+   [
+    "We put the pepper in the food.",
+    [
+     "we put",
+     "the pepper",
+     "in",
+     "the food"
+    ]
+   ],
+   [
+    "Pepper is beneficial in moderation.",
+    [
+     "the pepper",
+     "beneficial",
+     "in moderation"
+    ]
+   ]
+  ],
+  "989": [
+   [
+    "The pumpkin is big.",
+    [
+     "the pumpkin",
+     "big"
+    ]
+   ],
+   [
+    "The pumpkin is yellow.",
+    [
+     "the pumpkin",
+     "yellow"
+    ]
+   ],
+   [
+    "We ate pumpkin soup in winter.",
+    [
+     "we ate",
+     "the soup",
+     "of the pumpkin",
+     "in",
+     "the winter"
+    ]
+   ]
+  ],
+  "990": [
+   [
+    "The body is healthy.",
+    [
+     "the body",
+     "healthy"
+    ]
+   ],
+   [
+    "Sports strengthen the body.",
+    [
+     "the sport",
+     "strengthens",
+     "the body"
+    ]
+   ],
+   [
+    "A person washes his body every day.",
+    [
+     "the human being",
+     "washes",
+     "his body",
+     "every",
+     "day"
+    ]
+   ]
+  ],
+  "991": [
+   [
+    "The ankle is at the foot.",
+    [
+     "the ankle",
+     "in",
+     "the foot"
+    ]
+   ],
+   [
+    "The ankle moves when walking.",
+    [
+     "the ankle",
+     "moves",
+     "when",
+     "the walking"
+    ]
+   ],
+   [
+    "The man felt pain in his ankle.",
+    [
+     "felt",
+     "the man",
+     "pain",
+     "in",
+     "his ankle"
+    ]
+   ]
+  ],
+  "992": [
+   [
+    "The temple is at the side of the head.",
+    [
+     "the temple",
+     "at",
+     "the side of",
+     "the head"
+    ]
+   ],
+   [
+    "The man felt pain in his temple.",
+    [
+     "felt",
+     "the man",
+     "pain",
+     "in",
+     "his temple"
+    ]
+   ],
+   [
+    "The man stroked his temple with his hand.",
+    [
+     "stroked",
+     "the man",
+     "his temple",
+     "with his hand"
+    ]
+   ]
+  ],
+  "993": [
+   [
+    "The hip is near the belly.",
+    [
+     "the hip",
+     "near",
+     "to",
+     "the belly"
+    ]
+   ],
+   [
+    "The hip moves when walking.",
+    [
+     "moves",
+     "the hip",
+     "when",
+     "the walking"
+    ]
+   ],
+   [
+    "The man felt pain in his hip.",
+    [
+     "felt",
+     "the man",
+     "pain",
+     "in",
+     "the hip"
+    ]
+   ]
+  ],
+  "994": [
+   [
+    "The side is on the human body.",
+    [
+     "the side",
+     "in",
+     "the body of",
+     "the human"
+    ]
+   ],
+   [
+    "The man slept on his right side.",
+    [
+     "slept",
+     "the man",
+     "on",
+     "his side",
+     "the right"
+    ]
+   ],
+   [
+    "The man felt pain in his side.",
+    [
+     "felt",
+     "the man",
+     "pain",
+     "in",
+     "the side"
+    ]
+   ]
+  ],
+  "995": [
+   [
+    "The steamship is big.",
+    [
+     "the steamship",
+     "big"
+    ]
+   ],
+   [
+    "We traveled by ship to the island.",
+    [
+     "we traveled",
+     "by the ship",
+     "to",
+     "the island"
+    ]
+   ],
+   [
+    "The steamship stops in the harbor.",
+    [
+     "the steamship",
+     "stops",
+     "in",
+     "the harbor"
+    ]
+   ]
+  ],
+  "996": [
+   [
+    "The exhibition is big in the city.",
+    [
+     "the exhibition",
+     "big",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "We went to the exhibition in the morning.",
+    [
+     "we went",
+     "to",
+     "the exhibition",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The exhibition shows beautiful paintings.",
+    [
+     "the exhibition",
+     "shows",
+     "paintings",
+     "beautiful"
+    ]
+   ]
+  ],
+  "997": [
+   [
+    "The scale is accurate.",
+    [
+     "the scale",
+     "correct"
+    ]
+   ],
+   [
+    "The man weighed the goods with the scale.",
+    [
+     "weighed",
+     "the man",
+     "the goods",
+     "with the scale"
+    ]
+   ],
+   [
+    "The scale measures the heavy and the light.",
+    [
+     "the scale",
+     "measures",
+     "the heavy",
+     "and the light"
+    ]
+   ]
+  ],
+  "998": [
+   [
+    "The beloved is absent today.",
+    [
+     "the beloved",
+     "absent",
+     "today"
+    ]
+   ],
+   [
+    "The father loves his dear one.",
+    [
+     "loves",
+     "the father",
+     "his beloved"
+    ]
+   ],
+   [
+    "The beloved returned home.",
+    [
+     "returned",
+     "the beloved",
+     "to",
+     "the house"
+    ]
+   ]
+  ],
+  "999": [
+   [
+    "The joint work is successful.",
+    [
+     "the work",
+     "the joint",
+     "successful"
+    ]
+   ],
+   [
+    "This is a joint project between us.",
+    [
+     "this is",
+     "a project",
+     "joint",
+     "between us"
+    ]
+   ],
+   [
+    "We live in a shared house.",
+    [
+     "we live",
+     "in",
+     "a house",
+     "shared"
+    ]
+   ]
+  ],
+  "1000": [
+   [
+    "The road is straight.",
+    [
+     "the road",
+     "straight"
+    ]
+   ],
+   [
+    "The line is straight in the notebook.",
+    [
+     "the line",
+     "straight",
+     "in",
+     "the notebook"
+    ]
+   ],
+   [
+    "We walk on a straight path.",
+    [
+     "we walk",
+     "on",
+     "a road",
+     "straight"
+    ]
+   ]
+  ]
+ }
+}
