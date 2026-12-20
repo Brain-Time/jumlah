@@ -1,0 +1,1797 @@
+{
+ "words": {
+  "1501": [
+   "triangular"
+  ],
+  "1502": [
+   "guilty"
+  ],
+  "1503": [
+   "square / rectangular"
+  ],
+  "1504": [
+   "comfortable"
+  ],
+  "1505": [
+   "crowded"
+  ],
+  "1506": [
+   "round"
+  ],
+  "1507": [
+   "level / flat"
+  ],
+  "1508": [
+   "complicated"
+  ],
+  "1509": [
+   "worrying"
+  ],
+  "1510": [
+   "ripe / mature"
+  ],
+  "1511": [
+   "beneficial"
+  ],
+  "1512": [
+   "easy"
+  ],
+  "1513": [
+   "at all"
+  ],
+  "1514": [
+   "while (conj.)"
+  ],
+  "1515": [
+   "consequently"
+  ],
+  "1516": [
+   "completely / exactly"
+  ],
+  "1517": [
+   "where (rel. adv.)"
+  ],
+  "1518": [
+   "especially"
+  ],
+  "1519": [
+   "very / intensely"
+  ],
+  "1520": [
+   "conversely / contrary"
+  ],
+  "1521": [
+   "practically"
+  ],
+  "1522": [
+   "in general"
+  ],
+  "1523": [
+   "temporarily"
+  ],
+  "1524": [
+   "directly"
+  ],
+  "1525": [
+   "finally / definitively"
+  ],
+  "1526": [
+   "opposite / regarding"
+  ],
+  "1527": [
+   "about / approximately"
+  ],
+  "1528": [
+   "during / in the course of"
+  ],
+  "1529": [
+   "against"
+  ],
+  "1530": [
+   "at / possessing"
+  ],
+  "1531": [
+   "toward"
+  ],
+  "1532": [
+   "surround / encompass",
+   "the surrounding"
+  ],
+  "1533": [
+   "look into / peruse",
+   "the perusal"
+  ],
+  "1534": [
+   "fight / combat",
+   "the fight"
+  ],
+  "1535": [
+   "manage / run",
+   "the management"
+  ],
+  "1536": [
+   "search / examine",
+   "the search"
+  ],
+  "1537": [
+   "check on / inspect",
+   "the inspection"
+  ],
+  "1538": [
+   "monitor / observe",
+   "the monitoring"
+  ],
+  "1539": [
+   "decide / spend (time)",
+   "the decision"
+  ],
+  "1540": [
+   "defeat / overcome",
+   "the victory"
+  ],
+  "1541": [
+   "cross / pass",
+   "the crossing / passing"
+  ],
+  "1542": [
+   "accompany",
+   "the accompaniment"
+  ],
+  "1543": [
+   "consult one another",
+   "the consultation"
+  ],
+  "1544": [
+   "keep / leave behind",
+   "the keeping"
+  ],
+  "1545": [
+   "entrust / appoint",
+   "the entrusting"
+  ],
+  "1546": [
+   "be able / succeed",
+   "the ability / power"
+  ],
+  "1547": [
+   "drop / let fall",
+   "the dropping"
+  ],
+  "1548": [
+   "prove",
+   "the proof"
+  ],
+  "1549": [
+   "carry out / conduct",
+   "the carrying out"
+  ],
+  "1550": [
+   "be straight / upright",
+   "the straightness / integrity"
+  ]
+ },
+ "sentences": {
+  "1501": [
+   [
+    "The shape in the drawing is triangular.",
+    [
+     "triangular",
+     "the shape",
+     "in",
+     "the drawing"
+    ]
+   ],
+   [
+    "The piece in the box is triangular.",
+    [
+     "triangular",
+     "the piece",
+     "in",
+     "the box"
+    ]
+   ],
+   [
+    "The sign on the road map is triangular.",
+    [
+     "triangular",
+     "the sign",
+     "on",
+     "the map",
+     "of the road"
+    ]
+   ]
+  ],
+  "1502": [
+   [
+    "The driver is guilty of the road accident.",
+    [
+     "guilty",
+     "the driver",
+     "in",
+     "the accident",
+     "of the road"
+    ]
+   ],
+   [
+    "The accused is guilty in court.",
+    [
+     "guilty",
+     "the accused",
+     "in",
+     "the court"
+    ]
+   ],
+   [
+    "Whoever breaks a promise to people is guilty.",
+    [
+     "guilty",
+     "whoever",
+     "breaks",
+     "the promise",
+     "to",
+     "the people"
+    ]
+   ]
+  ],
+  "1503": [
+   [
+    "The frame in the picture is square.",
+    [
+     "square",
+     "the frame",
+     "in",
+     "the picture"
+    ]
+   ],
+   [
+    "The room on the second floor is square.",
+    [
+     "square",
+     "the room",
+     "on",
+     "the floor",
+     "second"
+    ]
+   ],
+   [
+    "The pool in the middle of the garden is rectangular.",
+    [
+     "square",
+     "the pool",
+     "in",
+     "the middle",
+     "of the garden"
+    ]
+   ]
+  ],
+  "1504": [
+   [
+    "The new bed in the room is comfortable.",
+    [
+     "comfortable",
+     "the bed",
+     "new",
+     "in",
+     "the room"
+    ]
+   ],
+   [
+    "The chair in the office is comfortable.",
+    [
+     "comfortable",
+     "the chair",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The director's answer to the question is reassuring.",
+    [
+     "reassuring",
+     "the answer",
+     "from",
+     "the director",
+     "to",
+     "the question"
+    ]
+   ]
+  ],
+  "1505": [
+   [
+    "The market is crowded on the morning of the festival.",
+    [
+     "crowded",
+     "the market",
+     "in",
+     "the morning",
+     "of the festival"
+    ]
+   ],
+   [
+    "The car is packed on the main road.",
+    [
+     "crowded",
+     "the car",
+     "on",
+     "the road",
+     "main"
+    ]
+   ],
+   [
+    "The restaurant is crowded every evening.",
+    [
+     "crowded",
+     "the restaurant",
+     "in",
+     "the evening",
+     "every",
+     "day"
+    ]
+   ]
+  ],
+  "1506": [
+   [
+    "The bowl in the kitchen is round.",
+    [
+     "round",
+     "the bowl",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "The clock on the wall is round.",
+    [
+     "round",
+     "the clock",
+     "on",
+     "the wall"
+    ]
+   ],
+   [
+    "The entrance of the old house is round.",
+    [
+     "round",
+     "the entrance",
+     "of the house",
+     "old"
+    ]
+   ]
+  ],
+  "1507": [
+   [
+    "The roof of the new building is flat.",
+    [
+     "flat",
+     "the roof",
+     "in",
+     "the building",
+     "new"
+    ]
+   ],
+   [
+    "The land for farming in the village is level.",
+    [
+     "level",
+     "the land",
+     "for the farming",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The road in this area is flat.",
+    [
+     "flat",
+     "the road",
+     "in",
+     "this",
+     "area"
+    ]
+   ]
+  ],
+  "1508": [
+   [
+    "The question in the exam is complicated.",
+    [
+     "complicated",
+     "the question",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "The matter in the meeting is complicated.",
+    [
+     "complicated",
+     "the matter",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The relationship between the two neighbors is complicated today.",
+    [
+     "complicated",
+     "the relationship",
+     "between",
+     "the two neighbors",
+     "today"
+    ]
+   ]
+  ],
+  "1509": [
+   [
+    "The news is worrying for the people in the city.",
+    [
+     "worrying",
+     "the news",
+     "for the people",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The result in the final exam is worrying.",
+    [
+     "worrying",
+     "the result",
+     "in",
+     "the exam",
+     "final"
+    ]
+   ],
+   [
+    "The situation on the western border is worrying.",
+    [
+     "worrying",
+     "the situation",
+     "on",
+     "the border",
+     "western"
+    ]
+   ]
+  ],
+  "1510": [
+   [
+    "The fruit at the market is ripe today.",
+    [
+     "ripe",
+     "the fruit",
+     "in",
+     "the market",
+     "today"
+    ]
+   ],
+   [
+    "The idea is mature after the long discussion.",
+    [
+     "mature",
+     "the idea",
+     "after",
+     "the discussion",
+     "long"
+    ]
+   ],
+   [
+    "The young man is mature in his behavior today.",
+    [
+     "mature",
+     "the young man",
+     "in",
+     "his behavior",
+     "today"
+    ]
+   ]
+  ],
+  "1511": [
+   [
+    "This medicine is beneficial for the sick.",
+    [
+     "beneficial",
+     "this",
+     "medicine",
+     "for the sick"
+    ]
+   ],
+   [
+    "Reading is beneficial for young students.",
+    [
+     "beneficial",
+     "the reading",
+     "for the students",
+     "small"
+    ]
+   ],
+   [
+    "The expert's advice on the matter is helpful.",
+    [
+     "helpful",
+     "the advice",
+     "from",
+     "the expert",
+     "in",
+     "the matter"
+    ]
+   ]
+  ],
+  "1512": [
+   [
+    "This question in the exam is easy.",
+    [
+     "easy",
+     "this",
+     "question",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "The task is simple for the diligent student.",
+    [
+     "simple",
+     "the task",
+     "for",
+     "the student",
+     "diligent"
+    ]
+   ],
+   [
+    "The way to the village is easy in summer.",
+    [
+     "easy",
+     "the road",
+     "to",
+     "the village",
+     "in",
+     "the summer"
+    ]
+   ]
+  ],
+  "1513": [
+   [
+    "I do not know this place at all.",
+    [
+     "at all",
+     "not",
+     "I know",
+     "this",
+     "place"
+    ]
+   ],
+   [
+    "I have not seen the new neighbor at all so far.",
+    [
+     "at all",
+     "not",
+     "I saw",
+     "the neighbor",
+     "new",
+     "until",
+     "now"
+    ]
+   ],
+   [
+    "This behavior is not acceptable in the office at all.",
+    [
+     "at all",
+     "not",
+     "acceptable",
+     "this",
+     "behavior",
+     "in",
+     "the office"
+    ]
+   ]
+  ],
+  "1514": [
+   [
+    "While he was reading, the phone rang.",
+    [
+     "while",
+     "he was",
+     "reading",
+     "rang",
+     "the phone"
+    ]
+   ],
+   [
+    "While we were eating, the guest came in.",
+    [
+     "while",
+     "we",
+     "eat",
+     "entered",
+     "the guest"
+    ]
+   ],
+   [
+    "While he was walking in the street, the rain fell.",
+    [
+     "while",
+     "he walked",
+     "in",
+     "the street",
+     "fell",
+     "the rain"
+    ]
+   ]
+  ],
+  "1515": [
+   [
+    "Consequently the train is late compared to the schedule.",
+    [
+     "consequently",
+     "is late",
+     "the train",
+     "compared to",
+     "the time"
+    ]
+   ],
+   [
+    "Consequently the diligent student passes the exam.",
+    [
+     "consequently",
+     "passes",
+     "the student",
+     "diligent",
+     "the",
+     "exam"
+    ]
+   ],
+   [
+    "Consequently the project needs a lot of money.",
+    [
+     "consequently",
+     "needs",
+     "the project",
+     "much",
+     "money",
+     "many"
+    ]
+   ]
+  ],
+  "1516": [
+   [
+    "I completely understood the meaning of the sentence.",
+    [
+     "completely",
+     "I understood",
+     "the meaning",
+     "of the sentence"
+    ]
+   ],
+   [
+    "We reached the appointment exactly on time.",
+    [
+     "exactly",
+     "we reached",
+     "the",
+     "appointment",
+     "in",
+     "the time"
+    ]
+   ],
+   [
+    "The answer in the exam was completely correct.",
+    [
+     "completely",
+     "was",
+     "the answer",
+     "correct",
+     "in",
+     "the exam"
+    ]
+   ]
+  ],
+  "1517": [
+   [
+    "Where the fisherman lives, the people of the sea dwell.",
+    [
+     "where",
+     "lives",
+     "the fisherman",
+     "live",
+     "the people",
+     "of the sea"
+    ]
+   ],
+   [
+    "Where the trees multiply, the bird finds refuge.",
+    [
+     "where",
+     "multiply",
+     "the trees",
+     "finds refuge",
+     "the bird"
+    ]
+   ],
+   [
+    "Where people flock together, markets arise.",
+    [
+     "where",
+     "flock",
+     "the people",
+     "arise",
+     "the markets"
+    ]
+   ]
+  ],
+  "1518": [
+   [
+    "Especially in winter the climate is cold.",
+    [
+     "especially",
+     "in",
+     "the winter",
+     "is",
+     "the climate",
+     "cold"
+    ]
+   ],
+   [
+    "The students especially work hard before the exam.",
+    [
+     "especially",
+     "work hard",
+     "the students",
+     "before",
+     "the exam"
+    ]
+   ],
+   [
+    "Especially in the evening the restaurant fills with people.",
+    [
+     "especially",
+     "in",
+     "the evening",
+     "fills",
+     "the restaurant",
+     "with people"
+    ]
+   ]
+  ],
+  "1519": [
+   [
+    "The people were deeply affected by the sad news.",
+    [
+     "very",
+     "were affected",
+     "the people",
+     "by the news",
+     "sad"
+    ]
+   ],
+   [
+    "Everyone thanked the director warmly for the work.",
+    [
+     "very",
+     "thanked",
+     "everyone",
+     "the director",
+     "for",
+     "the work"
+    ]
+   ],
+   [
+    "The newspaper harshly criticized the criticism in the article.",
+    [
+     "harshly",
+     "criticized",
+     "the criticism",
+     "the newspaper",
+     "in",
+     "the article"
+    ]
+   ]
+  ],
+  "1520": [
+   [
+    "Contrary to expectation the small team won.",
+    [
+     "contrary to",
+     "the expectation",
+     "won",
+     "the team",
+     "small"
+    ]
+   ],
+   [
+    "On the contrary, the answer in the exam was wrong.",
+    [
+     "on the contrary",
+     "was",
+     "the answer",
+     "wrong",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "Contrary to habit the boy woke up early.",
+    [
+     "contrary to",
+     "the habit",
+     "woke up",
+     "the boy",
+     "early"
+    ]
+   ]
+  ],
+  "1521": [
+   [
+    "Practically the project is successful on the market.",
+    [
+     "practically",
+     "the project",
+     "successful",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "In practice the solution is simpler than people think.",
+    [
+     "practically",
+     "the solution",
+     "simpler",
+     "than",
+     "think",
+     "the people"
+    ]
+   ],
+   [
+    "The car practically needs maintenance every year.",
+    [
+     "practically",
+     "needs",
+     "the car",
+     "a",
+     "maintenance",
+     "every",
+     "year"
+    ]
+   ]
+  ],
+  "1522": [
+   [
+    "In general the weather in this country is mild.",
+    [
+     "in general",
+     "the weather",
+     "mild",
+     "in",
+     "this",
+     "country"
+    ]
+   ],
+   [
+    "In general the people in this city are friendly.",
+    [
+     "in general",
+     "the people",
+     "friendly",
+     "in",
+     "this",
+     "city"
+    ]
+   ],
+   [
+    "In general success comes after constant work.",
+    [
+     "in general",
+     "comes",
+     "the success",
+     "after",
+     "the work",
+     "constant"
+    ]
+   ]
+  ],
+  "1523": [
+   [
+    "The employee is in the office temporarily until summer.",
+    [
+     "temporarily",
+     "the employee",
+     "in",
+     "the office",
+     "until",
+     "the summer"
+    ]
+   ],
+   [
+    "The road is temporarily closed because of the work.",
+    [
+     "temporarily",
+     "was closed",
+     "the road",
+     "because of",
+     "the work"
+    ]
+   ],
+   [
+    "The rain stopped for a while in the evening.",
+    [
+     "temporarily",
+     "stopped",
+     "the rain",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1524": [
+   [
+    "The director went directly to the factory.",
+    [
+     "directly",
+     "went",
+     "the director",
+     "to",
+     "the factory"
+    ]
+   ],
+   [
+    "Right after class the student went home.",
+    [
+     "directly",
+     "after",
+     "the lesson",
+     "went",
+     "the student",
+     "to",
+     "the house"
+    ]
+   ],
+   [
+    "The workers started work immediately in the morning.",
+    [
+     "immediately",
+     "began",
+     "the workers",
+     "the work",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1525": [
+   [
+    "The judge ruled definitively in the case.",
+    [
+     "definitively",
+     "ruled",
+     "the judge",
+     "in",
+     "the case"
+    ]
+   ],
+   [
+    "The contract between the two companies was finally signed.",
+    [
+     "finally",
+     "was signed",
+     "the contract",
+     "between",
+     "the two companies"
+    ]
+   ],
+   [
+    "We finally ended the long trip.",
+    [
+     "finally",
+     "we ended",
+     "the",
+     "trip",
+     "long"
+    ]
+   ]
+  ],
+  "1526": [
+   [
+    "An important school stands opposite the house.",
+    [
+     "opposite",
+     "the house",
+     "stands",
+     "a school",
+     "important"
+    ]
+   ],
+   [
+    "Regarding the matter, the solution must emerge in time.",
+    [
+     "regarding",
+     "the matter",
+     "must emerge",
+     "the solution",
+     "in",
+     "the time"
+    ]
+   ],
+   [
+    "Everyone was silent regarding this stance.",
+    [
+     "regarding",
+     "this",
+     "stance",
+     "were silent",
+     "everyone"
+    ]
+   ]
+  ],
+  "1527": [
+   [
+    "About a hundred of the guests came to the wedding.",
+    [
+     "about",
+     "a hundred",
+     "of",
+     "the guests",
+     "came",
+     "to the wedding"
+    ]
+   ],
+   [
+    "We stayed in the city for about a week.",
+    [
+     "about",
+     "a week",
+     "we stayed",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The train arrives around ten o’clock.",
+    [
+     "around",
+     "the hour",
+     "the tenth",
+     "arrives",
+     "the train"
+    ]
+   ]
+  ],
+  "1528": [
+   [
+    "We will finish the project within the week.",
+    [
+     "during",
+     "the week",
+     "we will complete",
+     "the project"
+    ]
+   ],
+   [
+    "During the trip we got to know new friends.",
+    [
+     "during",
+     "the trip",
+     "we got to know",
+     "the",
+     "friends",
+     "new"
+    ]
+   ],
+   [
+    "During the night snow fell on the mountains.",
+    [
+     "during",
+     "the night",
+     "fell",
+     "the snow",
+     "on",
+     "the mountains"
+    ]
+   ]
+  ],
+  "1529": [
+   [
+    "The man traveled against the law without a visa.",
+    [
+     "against",
+     "the law",
+     "traveled",
+     "the man",
+     "without",
+     "visa"
+    ]
+   ],
+   [
+    "The fisherman walked against the wind to the shore.",
+    [
+     "against",
+     "the wind",
+     "walked",
+     "the fisherman",
+     "to",
+     "the shore"
+    ]
+   ],
+   [
+    "Against the advice the young man carried out the experiment.",
+    [
+     "against",
+     "the advice",
+     "completed",
+     "the young man",
+     "the experiment"
+    ]
+   ]
+  ],
+  "1530": [
+   [
+    "The director has much evidence in the case.",
+    [
+     "with",
+     "the director",
+     "evidence",
+     "many",
+     "in",
+     "the case"
+    ]
+   ],
+   [
+    "The family has a big house on the edge of the city.",
+    [
+     "with",
+     "the family",
+     "a house",
+     "big",
+     "on",
+     "the edge of the city"
+    ]
+   ],
+   [
+    "The child has a talent for drawing.",
+    [
+     "with",
+     "the child",
+     "a talent",
+     "in",
+     "the drawing"
+    ]
+   ]
+  ],
+  "1531": [
+   [
+    "The last train headed toward the country.",
+    [
+     "toward",
+     "of the country",
+     "traveled",
+     "the train",
+     "the last"
+    ]
+   ],
+   [
+    "The diligent student strives toward success.",
+    [
+     "toward",
+     "the success",
+     "aims",
+     "the student",
+     "diligent"
+    ]
+   ],
+   [
+    "The plants turn toward the sun in the morning.",
+    [
+     "toward",
+     "the sun",
+     "turn",
+     "the plants",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1532": [
+   [
+    "A wide garden surrounds the house.",
+    [
+     "surrounds",
+     "the house",
+     "a garden",
+     "wide"
+    ]
+   ],
+   [
+    "The policeman quickly cordoned off the place.",
+    [
+     "surrounded",
+     "the policeman",
+     "the place",
+     "quickly"
+    ]
+   ],
+   [
+    "The director took note of the new news.",
+    [
+     "took note",
+     "the director",
+     "the knowledge",
+     "of the news",
+     "new"
+    ]
+   ]
+  ],
+  "1533": [
+   [
+    "The judge looked through the documents.",
+    [
+     "looked into",
+     "the judge",
+     "at",
+     "the documents"
+    ]
+   ],
+   [
+    "The student glanced at the result on the notice board.",
+    [
+     "glanced",
+     "the student",
+     "at",
+     "the result",
+     "on",
+     "the board"
+    ]
+   ],
+   [
+    "The engineer glanced at the map before construction.",
+    [
+     "glanced",
+     "the engineer",
+     "at",
+     "the map",
+     "before",
+     "the building"
+    ]
+   ]
+  ],
+  "1534": [
+   [
+    "The army fought the enemy all night.",
+    [
+     "fought",
+     "the army",
+     "the enemy",
+     "the whole",
+     "night"
+    ]
+   ],
+   [
+    "The doctor fought the disease with medicines.",
+    [
+     "fought",
+     "the doctor",
+     "the illness",
+     "with medicines"
+    ]
+   ],
+   [
+    "The people fought ignorance with education.",
+    [
+     "fought",
+     "the people",
+     "the ignorance",
+     "with education"
+    ]
+   ]
+  ],
+  "1535": [
+   [
+    "The director ran the company wisely.",
+    [
+     "managed",
+     "the director",
+     "the company",
+     "wisely"
+    ]
+   ],
+   [
+    "The teacher led the discussion in class.",
+    [
+     "led",
+     "the teacher",
+     "the discussion",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "The driver turned the steering wheel carefully.",
+    [
+     "turned",
+     "the driver",
+     "the steering wheel",
+     "of the car",
+     "carefully"
+    ]
+   ]
+  ],
+  "1536": [
+   [
+    "The policeman searched the house yesterday.",
+    [
+     "searched",
+     "the policeman",
+     "the house",
+     "yesterday"
+    ]
+   ],
+   [
+    "The doctor examined the patient's body closely.",
+    [
+     "examined",
+     "the doctor",
+     "the body",
+     "of the patient",
+     "carefully"
+    ]
+   ],
+   [
+    "The investigator went through the documents in the office.",
+    [
+     "searched",
+     "the investigator",
+     "the documents",
+     "in",
+     "the office"
+    ]
+   ]
+  ],
+  "1537": [
+   [
+    "The director checked on the employees' conditions.",
+    [
+     "checked on",
+     "the director",
+     "the conditions",
+     "of the employees"
+    ]
+   ],
+   [
+    "The engineer inspected the bridge before the opening.",
+    [
+     "inspected",
+     "the engineer",
+     "the bridge",
+     "before",
+     "the opening"
+    ]
+   ],
+   [
+    "The doctor visited the patient in the hospital for a check-up.",
+    [
+     "visited for a check",
+     "the doctor",
+     "the patient",
+     "in",
+     "the hospital"
+    ]
+   ]
+  ],
+  "1538": [
+   [
+    "The guard watched the entrance all night.",
+    [
+     "watched",
+     "the guard",
+     "the entrance",
+     "the whole",
+     "night"
+    ]
+   ],
+   [
+    "The teacher supervised the students in the exam.",
+    [
+     "supervised",
+     "the teacher",
+     "the students",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "The doctor attentively observed the patient's movement.",
+    [
+     "observed",
+     "the doctor",
+     "the movement",
+     "of the patient",
+     "attentively"
+    ]
+   ]
+  ],
+  "1539": [
+   [
+    "The judge ruled justly in the case.",
+    [
+     "ruled",
+     "the judge",
+     "in",
+     "the case",
+     "justly"
+    ]
+   ],
+   [
+    "The family spent the vacation in the mountains.",
+    [
+     "spent",
+     "the family",
+     "the vacation",
+     "in",
+     "the mountains"
+    ]
+   ],
+   [
+    "The engineer spent most of his time at the factory.",
+    [
+     "spent",
+     "the engineer",
+     "the most",
+     "time",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "1540": [
+   [
+    "The army defeated the enemy in the decisive battle.",
+    [
+     "defeated",
+     "the army",
+     "the enemy",
+     "in",
+     "the battle",
+     "decisive"
+    ]
+   ],
+   [
+    "The woman overcame her fear at night.",
+    [
+     "overcame",
+     "the woman",
+     "the fear",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The doctor overcame the doubt with strong evidence.",
+    [
+     "overcame",
+     "the doctor",
+     "the doubt",
+     "with the evidence",
+     "strong"
+    ]
+   ]
+  ],
+  "1541": [
+   [
+    "The traveler crossed the border in the morning.",
+    [
+     "crossed",
+     "the traveler",
+     "the border",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The bird flew over the mountains on its journey.",
+    [
+     "crossed",
+     "the bird",
+     "the mountains",
+     "on",
+     "its journey"
+    ]
+   ],
+   [
+    "Time passed quickly and much changed.",
+    [
+     "passed",
+     "the time",
+     "quickly",
+     "and changed",
+     "much"
+    ]
+   ]
+  ],
+  "1542": [
+   [
+    "The boy accompanied his father to the market.",
+    [
+     "accompanied",
+     "the boy",
+     "his father",
+     "to",
+     "the market"
+    ]
+   ],
+   [
+    "The teacher accompanied the students on the trip.",
+    [
+     "accompanied",
+     "the teacher",
+     "the students",
+     "on",
+     "the trip"
+    ]
+   ],
+   [
+    "The woman accompanied her friend on the trip.",
+    [
+     "accompanied",
+     "the woman",
+     "her friend",
+     "on",
+     "the trip"
+    ]
+   ]
+  ],
+  "1543": [
+   [
+    "The two directors consulted before the decision.",
+    [
+     "consulted",
+     "the two directors",
+     "before",
+     "the decision"
+    ]
+   ],
+   [
+    "The students consulted about the new plan.",
+    [
+     "consulted",
+     "the students",
+     "about",
+     "the plan",
+     "new"
+    ]
+   ],
+   [
+    "The doctors consulted about the patient's condition.",
+    [
+     "consulted",
+     "the doctors",
+     "about",
+     "the condition",
+     "of the patient"
+    ]
+   ]
+  ],
+  "1544": [
+   [
+    "The director kept the employee in his post.",
+    [
+     "kept",
+     "the director",
+     "the employee",
+     "in",
+     "his post"
+    ]
+   ],
+   [
+    "The teacher kept the students in the classroom after class.",
+    [
+     "kept",
+     "the teacher",
+     "the students",
+     "in",
+     "the class",
+     "after",
+     "the lesson"
+    ]
+   ],
+   [
+    "The farmer left part of the wheat for the winter.",
+    [
+     "left",
+     "the farmer",
+     "a part",
+     "of the",
+     "wheat",
+     "for the winter"
+    ]
+   ]
+  ],
+  "1545": [
+   [
+    "The director entrusted the employee with the hard task.",
+    [
+     "entrusted",
+     "the director",
+     "the employee",
+     "with the task",
+     "hard"
+    ]
+   ],
+   [
+    "The father sent his son to buy the bread.",
+    [
+     "entrusted",
+     "the father",
+     "his son",
+     "with the buying",
+     "of the bread"
+    ]
+   ],
+   [
+    "The man appointed the lawyer for his case.",
+    [
+     "entrusted",
+     "the man",
+     "the lawyer",
+     "with his case"
+    ]
+   ]
+  ],
+  "1546": [
+   [
+    "The student was able to solve the task.",
+    [
+     "was able",
+     "the student",
+     "the",
+     "solving",
+     "of the task"
+    ]
+   ],
+   [
+    "The thief managed to escape in the dark.",
+    [
+     "managed",
+     "the thief",
+     "the",
+     "escape",
+     "in",
+     "the dark"
+    ]
+   ],
+   [
+    "The scientist was able to prove the theory.",
+    [
+     "was able",
+     "the scientist",
+     "the",
+     "proof",
+     "of the theory"
+    ]
+   ]
+  ],
+  "1547": [
+   [
+    "The boy dropped the book on the floor.",
+    [
+     "dropped",
+     "the boy",
+     "the book",
+     "on",
+     "the floor"
+    ]
+   ],
+   [
+    "The government struck down some old laws.",
+    [
+     "abolished",
+     "the government",
+     "some",
+     "laws",
+     "old"
+    ]
+   ],
+   [
+    "The merchant lowered the price to attract customers.",
+    [
+     "lowered",
+     "the merchant",
+     "the price",
+     "to attract",
+     "the customers"
+    ]
+   ]
+  ],
+  "1548": [
+   [
+    "The scientist proved the theory with the experiment.",
+    [
+     "proved",
+     "the scientist",
+     "the theory",
+     "with the experiment"
+    ]
+   ],
+   [
+    "The investigator proved the thief's guilt with the evidence.",
+    [
+     "proved",
+     "the investigator",
+     "the guilt",
+     "of the thief",
+     "with the evidence"
+    ]
+   ],
+   [
+    "The student confirmed his presence at school.",
+    [
+     "confirmed",
+     "the student",
+     "his presence",
+     "in",
+     "the school"
+    ]
+   ]
+  ],
+  "1549": [
+   [
+    "The doctor carried out the examination at the hospital.",
+    [
+     "carried out",
+     "the doctor",
+     "the examination",
+     "in",
+     "the hospital"
+    ]
+   ],
+   [
+    "The company held the discussion in the meeting.",
+    [
+     "conducted",
+     "the company",
+     "the discussion",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The researcher conducted the experiments in the lab.",
+    [
+     "conducted",
+     "the researcher",
+     "the experiments",
+     "in",
+     "the laboratory"
+    ]
+   ]
+  ],
+  "1550": [
+   [
+    "The road became straight after the bridge.",
+    [
+     "became straight",
+     "the road",
+     "after",
+     "the bridge"
+    ]
+   ],
+   [
+    "The company's position improved after the reform.",
+    [
+     "straightened",
+     "the situation",
+     "of the company",
+     "after",
+     "the reform"
+    ]
+   ],
+   [
+    "The worker became correct in his work after the advice.",
+    [
+     "became upright",
+     "the worker",
+     "in",
+     "his work",
+     "after",
+     "the advice"
+    ]
+   ]
+  ]
+ }
+}
