@@ -1,0 +1,1826 @@
+{
+ "words": {
+  "1601": [
+   "haggle / bargain",
+   "the haggling"
+  ],
+  "1602": [
+   "follow in succession",
+   "the succession"
+  ],
+  "1603": [
+   "split / cleave",
+   "the splitting"
+  ],
+  "1604": [
+   "strengthen",
+   "the strengthening"
+  ],
+  "1605": [
+   "widen / expand",
+   "the expansion"
+  ],
+  "1606": [
+   "give up / renounce",
+   "the renunciation"
+  ],
+  "1607": [
+   "aim at / target",
+   "the targeting"
+  ],
+  "1608": [
+   "continue / stay in touch",
+   "the continuity / communication"
+  ],
+  "1609": [
+   "continue",
+   "the continuation"
+  ],
+  "1610": [
+   "stop / refrain",
+   "the stopping"
+  ],
+  "1611": [
+   "do without",
+   "the doing without"
+  ],
+  "1612": [
+   "present / review",
+   "the presentation / review"
+  ],
+  "1613": [
+   "employ / put to use",
+   "the employment"
+  ],
+  "1614": [
+   "urge / spur on",
+   "the urging"
+  ],
+  "1615": [
+   "urge / encourage",
+   "the urging"
+  ],
+  "1616": [
+   "erect / build",
+   "the erection"
+  ],
+  "1617": [
+   "request / beg",
+   "the request"
+  ],
+  "1618": [
+   "ask permission",
+   "the asking of permission"
+  ],
+  "1619": [
+   "permit / authorize",
+   "the authorization"
+  ],
+  "1620": [
+   "license",
+   "the licensing"
+  ],
+  "1621": [
+   "permit / make lawful",
+   "the permission"
+  ],
+  "1622": [
+   "make obligatory",
+   "the making obligatory"
+  ],
+  "1623": [
+   "be necessary",
+   "the necessity"
+  ],
+  "1624": [
+   "deserve / require",
+   "the deserving / requiring"
+  ],
+  "1625": [
+   "reject / consider unlikely",
+   "the rejection"
+  ],
+  "1626": [
+   "deny / dispute",
+   "the denial"
+  ],
+  "1627": [
+   "deny / disavow",
+   "the denial"
+  ],
+  "1628": [
+   "justify",
+   "the justification"
+  ],
+  "1629": [
+   "excuse",
+   "the excuse"
+  ],
+  "1630": [
+   "forgive",
+   "the forgiveness"
+  ],
+  "1631": [
+   "reconcile",
+   "the reconciliation"
+  ],
+  "1632": [
+   "deposit",
+   "the depositing"
+  ],
+  "1633": [
+   "become independent",
+   "the independence"
+  ],
+  "1634": [
+   "found",
+   "the founding"
+  ],
+  "1635": [
+   "fix / secure",
+   "the fixing"
+  ],
+  "1636": [
+   "confirm / admit",
+   "the confirmation / admission"
+  ],
+  "1637": [
+   "authenticate / document",
+   "the authentication / documentation"
+  ],
+  "1638": [
+   "classify / sort",
+   "the classification"
+  ],
+  "1639": [
+   "innovate / create anew",
+   "the innovation"
+  ],
+  "1640": [
+   "develop",
+   "the development"
+  ],
+  "1641": [
+   "control / regulate",
+   "the control / regulation"
+  ],
+  "1642": [
+   "correct",
+   "the correction"
+  ],
+  "1643": [
+   "deviate",
+   "the deviation"
+  ],
+  "1644": [
+   "narrate / relate",
+   "the narration / transmission"
+  ],
+  "1645": [
+   "converse / talk with",
+   "the dialogue"
+  ],
+  "1646": [
+   "negotiate",
+   "the negotiation"
+  ],
+  "1647": [
+   "exchange / swap",
+   "the exchange"
+  ],
+  "1648": [
+   "meet",
+   "the meeting"
+  ],
+  "1649": [
+   "get to know one another",
+   "the getting acquainted"
+  ],
+  "1650": [
+   "get to know / become acquainted with",
+   "the acquaintance"
+  ]
+ },
+ "sentences": {
+  "1601": [
+   [
+    "The merchant haggled with the customer over the price of the goods.",
+    [
+     "haggled",
+     "the merchant",
+     "with the customer",
+     "over",
+     "the price",
+     "of the goods"
+    ]
+   ],
+   [
+    "The woman haggled over the price of the sweet.",
+    [
+     "haggled",
+     "the woman",
+     "over",
+     "the price",
+     "of the sweet"
+    ]
+   ],
+   [
+    "The buyer bargained for new goods from the shop.",
+    [
+     "bargained for",
+     "the buyer",
+     "goods",
+     "new",
+     "from",
+     "the shop"
+    ]
+   ]
+  ],
+  "1602": [
+   [
+    "The rain fell continuously in the village all week.",
+    [
+     "followed in succession",
+     "the rain",
+     "in",
+     "the village",
+     "the whole",
+     "week"
+    ]
+   ],
+   [
+    "The news about the event followed one another in the newspaper.",
+    [
+     "followed in succession",
+     "the news",
+     "about",
+     "the event",
+     "in",
+     "the newspaper"
+    ]
+   ],
+   [
+    "The soldiers followed one after another entering the camp.",
+    [
+     "followed in succession",
+     "the soldiers",
+     "in the entering",
+     "into",
+     "the camp"
+    ]
+   ]
+  ],
+  "1603": [
+   [
+    "The woodcutter split the wood with the axe.",
+    [
+     "split",
+     "the woodcutter",
+     "the wood",
+     "with the axe"
+    ]
+   ],
+   [
+    "The engineer cut through the ground for the pipe.",
+    [
+     "cut through",
+     "the engineer",
+     "the ground",
+     "for the pipe"
+    ]
+   ],
+   [
+    "The news divided hearts in the city.",
+    [
+     "split",
+     "the news",
+     "the hearts",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "1604": [
+   [
+    "The director strengthened the position of the workers in the factory.",
+    [
+     "strengthened",
+     "the director",
+     "the position",
+     "of the workers",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The team consolidated its victory with new training.",
+    [
+     "strengthened",
+     "the team",
+     "its victory",
+     "with training",
+     "new"
+    ]
+   ],
+   [
+    "Success strengthened confidence in the students’ souls.",
+    [
+     "strengthened",
+     "the success",
+     "the confidence",
+     "in",
+     "the souls",
+     "of the students"
+    ]
+   ]
+  ],
+  "1605": [
+   [
+    "The engineer widened the road in the city.",
+    [
+     "widened",
+     "the engineer",
+     "the road",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The company expanded its factory during the year.",
+    [
+     "expanded",
+     "the company",
+     "its factory",
+     "in",
+     "the year"
+    ]
+   ],
+   [
+    "The director enlarged the hall for receiving the guests.",
+    [
+     "enlarged",
+     "the director",
+     "the hall",
+     "for the reception",
+     "of the guests"
+    ]
+   ]
+  ],
+  "1606": [
+   [
+    "The director gave up the old project.",
+    [
+     "gave up",
+     "the director",
+     "on",
+     "the project",
+     "old"
+    ]
+   ],
+   [
+    "The worker waived his right to vacation.",
+    [
+     "gave up",
+     "the worker",
+     "on",
+     "his right",
+     "to",
+     "vacation"
+    ]
+   ],
+   [
+    "The soldier finally abandoned his position.",
+    [
+     "abandoned",
+     "the soldier",
+     "his",
+     "position",
+     "in",
+     "the end"
+    ]
+   ]
+  ],
+  "1607": [
+   [
+    "The marksman aimed at the target in the center.",
+    [
+     "aimed at",
+     "the marksman",
+     "the target",
+     "in",
+     "the center"
+    ]
+   ],
+   [
+    "The legislator aimed at improving conditions.",
+    [
+     "aimed at",
+     "the legislator",
+     "the improvement",
+     "of the conditions"
+    ]
+   ],
+   [
+    "The enemy's attack targeted the fortress.",
+    [
+     "targeted",
+     "the attack",
+     "of the enemy",
+     "the fortress"
+    ]
+   ]
+  ],
+  "1608": [
+   [
+    "The rain kept falling all night.",
+    [
+     "continued",
+     "the rain",
+     "in",
+     "the falling",
+     "the whole",
+     "night"
+    ]
+   ],
+   [
+    "Work on the project continued without interruption.",
+    [
+     "continued",
+     "the work",
+     "on",
+     "the project",
+     "without",
+     "interruption"
+    ]
+   ],
+   [
+    "The neighbors stayed in touch after the move.",
+    [
+     "stayed in touch",
+     "the neighbors",
+     "with visits",
+     "after",
+     "the move"
+    ]
+   ]
+  ],
+  "1609": [
+   [
+    "The worker continued the work in the factory.",
+    [
+     "continued",
+     "the worker",
+     "the work",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The bird continued its flight over the mountains.",
+    [
+     "continued",
+     "the bird",
+     "the flight",
+     "over",
+     "the mountains"
+    ]
+   ],
+   [
+    "The student kept reading late into the night.",
+    [
+     "continued",
+     "the student",
+     "the reading",
+     "until",
+     "late",
+     "of the night"
+    ]
+   ]
+  ],
+  "1610": [
+   [
+    "The man stopped smoking during the year.",
+    [
+     "stopped",
+     "the man",
+     "from",
+     "the smoking",
+     "in",
+     "the year"
+    ]
+   ],
+   [
+    "The child stopped crying after the milk.",
+    [
+     "stopped",
+     "the child",
+     "from",
+     "the crying",
+     "after",
+     "the milk"
+    ]
+   ],
+   [
+    "The policeman silenced the offender.",
+    [
+     "silenced",
+     "the policeman",
+     "the offender",
+     "in his",
+     "speaking"
+    ]
+   ]
+  ],
+  "1611": [
+   [
+    "The director could do without the helper in the office.",
+    [
+     "did without",
+     "the director",
+     "of",
+     "the helper",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The country could do without foreign wheat.",
+    [
+     "did without",
+     "the country",
+     "of",
+     "the wheat",
+     "foreign"
+    ]
+   ],
+   [
+    "The woman no longer needed the broom in the house.",
+    [
+     "no longer needed",
+     "the woman",
+     "the",
+     "broom",
+     "in",
+     "the house"
+    ]
+   ]
+  ],
+  "1612": [
+   [
+    "The engineer presented the project to the director.",
+    [
+     "presented",
+     "the engineer",
+     "the project",
+     "to",
+     "the director"
+    ]
+   ],
+   [
+    "The soldier displayed the weapons in the parade.",
+    [
+     "displayed",
+     "the soldier",
+     "the weapons",
+     "in",
+     "the parade"
+    ]
+   ],
+   [
+    "The researcher presented the results in the meeting.",
+    [
+     "presented",
+     "the researcher",
+     "the results",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1613": [
+   [
+    "The director hired the qualified man at the factory.",
+    [
+     "employed",
+     "the director",
+     "the qualified one",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The company hired new engineers in the office.",
+    [
+     "employed",
+     "the company",
+     "engineers",
+     "new",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The contractor deployed the workers on the project.",
+    [
+     "employed",
+     "the contractor",
+     "the workers",
+     "in",
+     "the project"
+    ]
+   ]
+  ],
+  "1614": [
+   [
+    "The coach urged the players on to victory.",
+    [
+     "urged",
+     "the coach",
+     "the players",
+     "to",
+     "the victory"
+    ]
+   ],
+   [
+    "The teacher urged the students to diligence.",
+    [
+     "urged",
+     "the teacher",
+     "the students",
+     "to",
+     "the diligence"
+    ]
+   ],
+   [
+    "The speaker urged the audience to patience.",
+    [
+     "urged",
+     "the speaker",
+     "the audience",
+     "to",
+     "the patience"
+    ]
+   ]
+  ],
+  "1615": [
+   [
+    "The author encouraged the readers to read.",
+    [
+     "encouraged",
+     "the author",
+     "the readers",
+     "to",
+     "the reading"
+    ]
+   ],
+   [
+    "The director urged the workers to produce.",
+    [
+     "urged",
+     "the director",
+     "the workers",
+     "to",
+     "the production"
+    ]
+   ],
+   [
+    "The man urged himself to keep going in his work.",
+    [
+     "urged",
+     "the man",
+     "himself",
+     "to",
+     "the continuation",
+     "in",
+     "the work"
+    ]
+   ]
+  ],
+  "1616": [
+   [
+    "The contractor erected a tall building in the city.",
+    [
+     "erected",
+     "the contractor",
+     "a building",
+     "tall",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The soldier built the wall around the city.",
+    [
+     "built",
+     "the soldier",
+     "the wall",
+     "around",
+     "the city"
+    ]
+   ],
+   [
+    "The people built a tower in the middle of the market.",
+    [
+     "built",
+     "the people",
+     "a tower",
+     "in",
+     "the middle",
+     "of the market"
+    ]
+   ]
+  ],
+  "1617": [
+   [
+    "The poor man asked for the help of the rich.",
+    [
+     "requested",
+     "the poor man",
+     "the help",
+     "of the rich"
+    ]
+   ],
+   [
+    "The candidate sought the votes of the voters.",
+    [
+     "sought",
+     "the candidate",
+     "the votes",
+     "of the voters"
+    ]
+   ],
+   [
+    "The student asked the teacher for forgiveness.",
+    [
+     "asked",
+     "the student",
+     "the apology",
+     "from",
+     "the teacher"
+    ]
+   ]
+  ],
+  "1618": [
+   [
+    "The boy asked his father for permission to go out.",
+    [
+     "asked permission",
+     "the boy",
+     "his father",
+     "for",
+     "the going out"
+    ]
+   ],
+   [
+    "The employee asked the director for permission to leave.",
+    [
+     "asked permission",
+     "the employee",
+     "the director",
+     "for the",
+     "departure"
+    ]
+   ],
+   [
+    "The guest asked permission to enter the house.",
+    [
+     "asked permission",
+     "the guest",
+     "for the",
+     "entrance",
+     "into the house"
+    ]
+   ]
+  ],
+  "1619": [
+   [
+    "The director granted the employee a day of absence.",
+    [
+     "permitted",
+     "the director",
+     "to the employee",
+     "the absence",
+     "a day"
+    ]
+   ],
+   [
+    "The doctor allowed the patient to leave the hospital.",
+    [
+     "permitted",
+     "the doctor",
+     "to the patient",
+     "the leaving",
+     "from",
+     "the hospital"
+    ]
+   ],
+   [
+    "The teacher admitted the student to the special exam.",
+    [
+     "admitted",
+     "the teacher",
+     "the student",
+     "to",
+     "the exam",
+     "special"
+    ]
+   ]
+  ],
+  "1620": [
+   [
+    "The authority granted the merchant a license to sell the medicine.",
+    [
+     "licensed",
+     "the authority",
+     "to the merchant",
+     "for the",
+     "selling",
+     "of the medicine"
+    ]
+   ],
+   [
+    "The municipality granted the café a license to open.",
+    [
+     "licensed",
+     "the municipality",
+     "to the café",
+     "for the opening"
+    ]
+   ],
+   [
+    "The director permitted the citizen to build his house.",
+    [
+     "permitted",
+     "the director",
+     "to the citizen",
+     "the",
+     "building",
+     "of his house"
+    ]
+   ]
+  ],
+  "1621": [
+   [
+    "The director allowed entry at the set time.",
+    [
+     "permitted",
+     "the director",
+     "the entrance",
+     "at",
+     "the time",
+     "set"
+    ]
+   ],
+   [
+    "The law permitted some jobs in the market.",
+    [
+     "permitted",
+     "the law",
+     "some",
+     "jobs",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The government allowed walks in the parks.",
+    [
+     "permitted",
+     "the government",
+     "the walks",
+     "in",
+     "the parks"
+    ]
+   ]
+  ],
+  "1622": [
+   [
+    "The law made taxes obligatory for the citizens.",
+    [
+     "made obligatory",
+     "the law",
+     "on",
+     "the citizens",
+     "the taxes"
+    ]
+   ],
+   [
+    "The doctor prescribed complete rest for the patient.",
+    [
+     "made obligatory",
+     "the doctor",
+     "on the",
+     "patient",
+     "the rest",
+     "complete"
+    ]
+   ],
+   [
+    "The director made order in the factory obligatory for the workers.",
+    [
+     "made obligatory",
+     "the director",
+     "on the",
+     "workers",
+     "the order",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "1623": [
+   [
+    "Attendance at the official meeting is necessary.",
+    [
+     "is necessary",
+     "the attendance",
+     "in",
+     "the meeting",
+     "official"
+    ]
+   ],
+   [
+    "Reading is necessary for success in the exam.",
+    [
+     "is necessary",
+     "the reading",
+     "for the success",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "Money is needed to complete the big project.",
+    [
+     "is needed",
+     "the money",
+     "for the completion",
+     "of the project",
+     "big"
+    ]
+   ]
+  ],
+  "1624": [
+   [
+    "His work deserved success in the competition.",
+    [
+     "deserved",
+     "his work",
+     "the success",
+     "in",
+     "the competition"
+    ]
+   ],
+   [
+    "The victory deserved everyone's thanks.",
+    [
+     "deserved",
+     "the victory",
+     "the thanks",
+     "of everyone"
+    ]
+   ],
+   [
+    "The negligence required the director's warning.",
+    [
+     "required",
+     "the negligence",
+     "the warning",
+     "of the director"
+    ]
+   ]
+  ],
+  "1625": [
+   [
+    "The director rejected the idea in the discussion.",
+    [
+     "rejected",
+     "the director",
+     "the idea",
+     "in",
+     "the discussion"
+    ]
+   ],
+   [
+    "The scientist considered the old theory unlikely.",
+    [
+     "considered unlikely",
+     "the scientist",
+     "the theory",
+     "old"
+    ]
+   ],
+   [
+    "The doctor rejected the modern treatment at first.",
+    [
+     "rejected",
+     "the doctor",
+     "the treatment",
+     "modern",
+     "in",
+     "the beginning"
+    ]
+   ]
+  ],
+  "1626": [
+   [
+    "The thief denied the theft in front of the judge.",
+    [
+     "denied",
+     "the thief",
+     "the theft",
+     "before",
+     "the judge"
+    ]
+   ],
+   [
+    "The director denied the news in the newspaper.",
+    [
+     "denied",
+     "the director",
+     "the news",
+     "in",
+     "the newspaper"
+    ]
+   ],
+   [
+    "The student denied knowing the answer.",
+    [
+     "denied",
+     "the student",
+     "the knowing",
+     "of the answer"
+    ]
+   ]
+  ],
+  "1627": [
+   [
+    "The employee denied taking the money from the office.",
+    [
+     "denied",
+     "the employee",
+     "the taking",
+     "of the money",
+     "from",
+     "the office"
+    ]
+   ],
+   [
+    "The man denied the debt to its owner.",
+    [
+     "denied",
+     "the man",
+     "the debt",
+     "to its owner"
+    ]
+   ],
+   [
+    "The witness denied having seen the event.",
+    [
+     "denied",
+     "the witness",
+     "the seeing",
+     "of the event"
+    ]
+   ]
+  ],
+  "1628": [
+   [
+    "The employee justified his lateness by the crowd.",
+    [
+     "justified",
+     "the employee",
+     "his lateness",
+     "by the crowding"
+    ]
+   ],
+   [
+    "The director justified his decision by the public benefit.",
+    [
+     "justified",
+     "the director",
+     "his decision",
+     "by the interest",
+     "public"
+    ]
+   ],
+   [
+    "The merchant justified the price rise by the increase.",
+    [
+     "justified",
+     "the merchant",
+     "the rising",
+     "of the price",
+     "by the increase"
+    ]
+   ]
+  ],
+  "1629": [
+   [
+    "The teacher excused the student for his lateness.",
+    [
+     "excused",
+     "the teacher",
+     "the student",
+     "because of",
+     "his lateness"
+    ]
+   ],
+   [
+    "The director excused the worker for his first mistake.",
+    [
+     "excused",
+     "the director",
+     "the worker",
+     "for",
+     "his mistake",
+     "first"
+    ]
+   ],
+   [
+    "The friend finally forgave her friend.",
+    [
+     "excused",
+     "the friend",
+     "her friend",
+     "in",
+     "the end"
+    ]
+   ]
+  ],
+  "1630": [
+   [
+    "The father forgave his son the mistake.",
+    [
+     "forgave",
+     "the father",
+     "his son",
+     "the",
+     "mistake"
+    ]
+   ],
+   [
+    "The woman forgave her neighbor the annoyance.",
+    [
+     "forgave",
+     "the woman",
+     "her neighbor",
+     "the",
+     "nuisance"
+    ]
+   ],
+   [
+    "The director forgave the employee the last time.",
+    [
+     "forgave",
+     "the director",
+     "the employee",
+     "in",
+     "the time",
+     "last"
+    ]
+   ]
+  ],
+  "1631": [
+   [
+    "The two friends made up after the long quarrel.",
+    [
+     "reconciled",
+     "the two friends",
+     "after",
+     "the quarrel",
+     "long"
+    ]
+   ],
+   [
+    "The two neighbors reconciled at the end of the week.",
+    [
+     "reconciled",
+     "the two neighbors",
+     "at",
+     "the end",
+     "of the week"
+    ]
+   ],
+   [
+    "The workers and the director reconciled with a new contract.",
+    [
+     "reconciled",
+     "the workers",
+     "and the director",
+     "with a contract",
+     "new"
+    ]
+   ]
+  ],
+  "1632": [
+   [
+    "The man deposited his money in the bank.",
+    [
+     "deposited",
+     "the man",
+     "his money",
+     "in",
+     "the bank"
+    ]
+   ],
+   [
+    "The woman left her bag with the neighbor.",
+    [
+     "deposited",
+     "the woman",
+     "her bag",
+     "with",
+     "the neighbor"
+    ]
+   ],
+   [
+    "The scientist deposited his books in the library.",
+    [
+     "deposited",
+     "the scientist",
+     "his books",
+     "in",
+     "the library"
+    ]
+   ]
+  ],
+  "1633": [
+   [
+    "The colony became independent of colonial rule.",
+    [
+     "became independent",
+     "the colony",
+     "from",
+     "the colonial rule"
+    ]
+   ],
+   [
+    "The employee held his own opinion in the meeting.",
+    [
+     "held independently",
+     "the employee",
+     "his opinion",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The country became self-reliant in its farming during the year.",
+    [
+     "became independent",
+     "the country",
+     "with its agriculture",
+     "in",
+     "the year"
+    ]
+   ]
+  ],
+  "1634": [
+   [
+    "The director founded an institution for charitable works.",
+    [
+     "founded",
+     "the director",
+     "an institution",
+     "for the works",
+     "charitable"
+    ]
+   ],
+   [
+    "The scientist founded an institute for research.",
+    [
+     "founded",
+     "the scientist",
+     "an institute",
+     "for the research"
+    ]
+   ],
+   [
+    "The company founded a factory on the outskirts.",
+    [
+     "founded",
+     "the company",
+     "a factory",
+     "on",
+     "the outskirts"
+    ]
+   ]
+  ],
+  "1635": [
+   [
+    "The engineer fixed the board to the wall.",
+    [
+     "fixed",
+     "the engineer",
+     "the board",
+     "to",
+     "the wall"
+    ]
+   ],
+   [
+    "The scientist confirmed the results in the report.",
+    [
+     "confirmed",
+     "the scientist",
+     "the results",
+     "in",
+     "the report"
+    ]
+   ],
+   [
+    "The player planted his feet in the ground.",
+    [
+     "anchored",
+     "the player",
+     "his feet",
+     "in",
+     "the ground"
+    ]
+   ]
+  ],
+  "1636": [
+   [
+    "The director approved the new plan in the meeting.",
+    [
+     "confirmed",
+     "the director",
+     "the plan",
+     "new",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The judge finally upheld the court's verdict.",
+    [
+     "upheld",
+     "the judge",
+     "the verdict",
+     "of the court",
+     "finally"
+    ]
+   ],
+   [
+    "The accused admitted his guilt in front of everyone.",
+    [
+     "admitted",
+     "the accused",
+     "his guilt",
+     "before",
+     "everyone"
+    ]
+   ]
+  ],
+  "1637": [
+   [
+    "The lawyer notarized the contract in the office.",
+    [
+     "notarized",
+     "the lawyer",
+     "the contract",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The researcher verified the information from several sources.",
+    [
+     "verified",
+     "the researcher",
+     "the information",
+     "from",
+     "sources",
+     "several"
+    ]
+   ],
+   [
+    "The doctor documented the report with the examinations.",
+    [
+     "documented",
+     "the doctor",
+     "the report",
+     "with the examinations"
+    ]
+   ]
+  ],
+  "1638": [
+   [
+    "The librarian arranged the books by topic.",
+    [
+     "classified",
+     "the keeper",
+     "of the library",
+     "the books",
+     "by",
+     "the topic"
+    ]
+   ],
+   [
+    "The scientist classified the animals into groups.",
+    [
+     "classified",
+     "the scientist",
+     "the animals",
+     "into",
+     "groups"
+    ]
+   ],
+   [
+    "The director ranked the employees by experience.",
+    [
+     "classified",
+     "the director",
+     "the employees",
+     "by",
+     "the experience"
+    ]
+   ]
+  ],
+  "1639": [
+   [
+    "The engineer came up with a new idea for the factory.",
+    [
+     "created",
+     "the engineer",
+     "an idea",
+     "new",
+     "for the factory"
+    ]
+   ],
+   [
+    "The poet created a new style in the poem.",
+    [
+     "created anew",
+     "the poet",
+     "a style",
+     "in",
+     "the poem"
+    ]
+   ],
+   [
+    "The expert developed a method for saving energy.",
+    [
+     "developed",
+     "the expert",
+     "a method",
+     "for the saving",
+     "of the energy"
+    ]
+   ]
+  ],
+  "1640": [
+   [
+    "The engineer developed the machine in the factory.",
+    [
+     "developed",
+     "the engineer",
+     "the machine",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The city developed its markets during the year.",
+    [
+     "developed",
+     "the city",
+     "its markets",
+     "in",
+     "the year"
+    ]
+   ],
+   [
+    "The researcher developed a new medicine against the disease.",
+    [
+     "developed",
+     "the researcher",
+     "a medicine",
+     "new",
+     "against the disease"
+    ]
+   ]
+  ],
+  "1641": [
+   [
+    "The engineer precisely adjusted the machine in the factory.",
+    [
+     "adjusted",
+     "the engineer",
+     "the machine",
+     "precisely",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The policeman kept security under control in the city.",
+    [
+     "controlled",
+     "the policeman",
+     "the security",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The accountant checked the calculations in the office.",
+    [
+     "checked",
+     "the accountant",
+     "the calculations",
+     "in",
+     "the office"
+    ]
+   ]
+  ],
+  "1642": [
+   [
+    "The teacher corrected the mistakes in the notebooks.",
+    [
+     "corrected",
+     "the teacher",
+     "the mistakes",
+     "in",
+     "the notebooks"
+    ]
+   ],
+   [
+    "The physicist corrected the measurements in the lab.",
+    [
+     "corrected",
+     "the physicist",
+     "the measurements",
+     "in",
+     "the laboratory"
+    ]
+   ],
+   [
+    "The editor corrected the article before publication.",
+    [
+     "corrected",
+     "the editor",
+     "the article",
+     "before",
+     "the publication"
+    ]
+   ]
+  ],
+  "1643": [
+   [
+    "The driver turned off the main road.",
+    [
+     "deviated",
+     "the driver",
+     "from",
+     "the road",
+     "main"
+    ]
+   ],
+   [
+    "The opinion deviated from the truth in the discussion.",
+    [
+     "deviated",
+     "the opinion",
+     "from",
+     "the truth",
+     "in",
+     "the discussion"
+    ]
+   ],
+   [
+    "The train derailed at night.",
+    [
+     "deviated",
+     "the train",
+     "from",
+     "the rails",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "1644": [
+   [
+    "The journalist narrated the event in detail.",
+    [
+     "narrated",
+     "the journalist",
+     "the event",
+     "in detail"
+    ]
+   ],
+   [
+    "The grandfather told the story to the grandchildren.",
+    [
+     "narrated",
+     "the grandfather",
+     "the story",
+     "to the grandchildren"
+    ]
+   ],
+   [
+    "The scientist transmitted the news from related sources.",
+    [
+     "transmitted",
+     "the scientist",
+     "the news",
+     "from",
+     "sources",
+     "related"
+    ]
+   ]
+  ],
+  "1645": [
+   [
+    "The teacher held a discussion with the students about the topic.",
+    [
+     "held a dialogue",
+     "the teacher",
+     "with the students",
+     "about",
+     "the topic"
+    ]
+   ],
+   [
+    "The investigator spoke with the witness in court.",
+    [
+     "spoke",
+     "the investigator",
+     "with the witness",
+     "in",
+     "the court"
+    ]
+   ],
+   [
+    "The director discussed the work matter with the employee.",
+    [
+     "held a dialogue",
+     "the director",
+     "with the employee",
+     "about",
+     "the matter",
+     "of the work"
+    ]
+   ]
+  ],
+  "1646": [
+   [
+    "The merchant negotiated with the supplier about the price.",
+    [
+     "negotiated",
+     "the merchant",
+     "with the supplier",
+     "about",
+     "the price"
+    ]
+   ],
+   [
+    "The workers negotiated with the director about the wage.",
+    [
+     "negotiated",
+     "the workers",
+     "with the director",
+     "about",
+     "the wage"
+    ]
+   ],
+   [
+    "The two states negotiated about the borders.",
+    [
+     "negotiated",
+     "the two states",
+     "about",
+     "the borders"
+    ]
+   ]
+  ],
+  "1647": [
+   [
+    "The two men traded the goods at the market.",
+    [
+     "exchanged",
+     "the two men",
+     "the goods",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The student swapped books with his friend.",
+    [
+     "exchanged",
+     "the student",
+     "the books",
+     "with",
+     "his friend"
+    ]
+   ],
+   [
+    "The two companies exchanged experiences at the conference.",
+    [
+     "exchanged",
+     "the two companies",
+     "the experiences",
+     "at",
+     "the conference"
+    ]
+   ]
+  ],
+  "1648": [
+   [
+    "The two friends met in the café in the evening.",
+    [
+     "met",
+     "the two friends",
+     "in",
+     "the café",
+     "in the evening"
+    ]
+   ],
+   [
+    "The two presidents met in the capital.",
+    [
+     "met",
+     "the two presidents",
+     "in",
+     "the capital"
+    ]
+   ],
+   [
+    "The boy met his friend in the garden.",
+    [
+     "met",
+     "the boy",
+     "his friend",
+     "in",
+     "the garden"
+    ]
+   ]
+  ],
+  "1649": [
+   [
+    "The neighbors got to know each other in the first year.",
+    [
+     "got acquainted",
+     "the neighbors",
+     "in",
+     "the year",
+     "first"
+    ]
+   ],
+   [
+    "The students got to know each other at the summer camp.",
+    [
+     "got acquainted",
+     "the students",
+     "in",
+     "the camp",
+     "summer"
+    ]
+   ],
+   [
+    "The workers quickly got to know each other in the factory.",
+    [
+     "got acquainted",
+     "the workers",
+     "in",
+     "the factory",
+     "quickly"
+    ]
+   ]
+  ],
+  "1650": [
+   [
+    "The guest got to know the people of the house.",
+    [
+     "got to know",
+     "the guest",
+     "the",
+     "people",
+     "of the house"
+    ]
+   ],
+   [
+    "The boy familiarized himself with the way to school.",
+    [
+     "got acquainted",
+     "the boy",
+     "with",
+     "the road",
+     "to the school"
+    ]
+   ],
+   [
+    "The woman got to know the new customs.",
+    [
+     "got to know",
+     "the woman",
+     "the",
+     "customs",
+     "new"
+    ]
+   ]
+  ]
+ }
+}
