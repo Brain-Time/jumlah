@@ -1,0 +1,1849 @@
+{
+ "words": {
+  "1351": [
+   "congratulate / bless",
+   "the blessing / congratulation"
+  ],
+  "1352": [
+   "suffer pain",
+   "the suffering"
+  ],
+  "1353": [
+   "follow / continue",
+   "the continued pursuit"
+  ],
+  "1354": [
+   "exchange",
+   "the exchange"
+  ],
+  "1355": [
+   "challenge",
+   "the challenge"
+  ],
+  "1356": [
+   "control / master",
+   "the control / mastery"
+  ],
+  "1357": [
+   "lag behind / stay behind",
+   "the lagging behind"
+  ],
+  "1358": [
+   "taste (food)",
+   "the tasting"
+  ],
+  "1359": [
+   "recover",
+   "the recovery"
+  ],
+  "1360": [
+   "deal with / treat",
+   "the dealing"
+  ],
+  "1361": [
+   "get used to",
+   "the habituation"
+  ],
+  "1362": [
+   "wish for",
+   "the wish"
+  ],
+  "1363": [
+   "compete",
+   "the competition"
+  ],
+  "1364": [
+   "handle / consume",
+   "the handling"
+  ],
+  "1365": [
+   "get ready",
+   "the preparation"
+  ],
+  "1366": [
+   "agree / match",
+   "the agreement / match"
+  ],
+  "1367": [
+   "head toward / turn to",
+   "the direction / heading"
+  ],
+  "1368": [
+   "take over",
+   "the takeover"
+  ],
+  "1369": [
+   "determine / set",
+   "the determination"
+  ],
+  "1370": [
+   "compose / free",
+   "the composing / liberation"
+  ],
+  "1371": [
+   "achieve / realize",
+   "the realization / achievement"
+  ],
+  "1372": [
+   "deceive",
+   "the deception"
+  ],
+  "1373": [
+   "revolve / turn",
+   "the turning"
+  ],
+  "1374": [
+   "melt",
+   "the melting"
+  ],
+  "1375": [
+   "blame / censure",
+   "the censure"
+  ],
+  "1376": [
+   "review / check",
+   "the review"
+  ],
+  "1377": [
+   "record / register",
+   "the recording / registration"
+  ],
+  "1378": [
+   "rob / deprive",
+   "the robbery"
+  ],
+  "1379": [
+   "encourage",
+   "the encouragement"
+  ],
+  "1380": [
+   "fold",
+   "the folding"
+  ],
+  "1381": [
+   "punish",
+   "the punishment"
+  ],
+  "1382": [
+   "dismiss / remove",
+   "the dismissal"
+  ],
+  "1383": [
+   "compensate",
+   "the compensation"
+  ],
+  "1384": [
+   "explain / interpret",
+   "the explanation / interpretation"
+  ],
+  "1385": [
+   "loosen / undo",
+   "the loosening / undoing"
+  ],
+  "1386": [
+   "compare",
+   "the comparison"
+  ],
+  "1387": [
+   "estimate / appreciate",
+   "the estimate"
+  ],
+  "1388": [
+   "reward",
+   "the reward"
+  ],
+  "1389": [
+   "catch up with",
+   "the catching up"
+  ],
+  "1390": [
+   "wrap",
+   "the wrapping"
+  ],
+  "1391": [
+   "shine / glitter",
+   "the shine"
+  ],
+  "1392": [
+   "obtain / win",
+   "the attainment"
+  ],
+  "1393": [
+   "regret",
+   "the regret"
+  ],
+  "1394": [
+   "defeat",
+   "the defeat"
+  ],
+  "1395": [
+   "shake",
+   "the shaking"
+  ],
+  "1396": [
+   "congratulate",
+   "the congratulation"
+  ],
+  "1397": [
+   "weigh up / balance",
+   "the weighing"
+  ],
+  "1398": [
+   "agree",
+   "the agreement"
+  ],
+  "1399": [
+   "save / economize",
+   "the saving"
+  ],
+  "1400": [
+   "tool"
+  ]
+ },
+ "sentences": {
+  "1351": [
+   [
+    "The director congratulated the worker on his success.",
+    [
+     "congratulated",
+     "the director",
+     "the worker",
+     "on",
+     "his success"
+    ]
+   ],
+   [
+    "The father blessed his son on the festival day.",
+    [
+     "blessed",
+     "the father",
+     "his son",
+     "in",
+     "the day of",
+     "the festival"
+    ]
+   ],
+   [
+    "Everyone blessed the new marriage.",
+    [
+     "blessed",
+     "everyone",
+     "the marriage",
+     "the new"
+    ]
+   ]
+  ],
+  "1352": [
+   [
+    "The patient suffered pain in the stomach.",
+    [
+     "suffered",
+     "the patient",
+     "from",
+     "a pain",
+     "in",
+     "the stomach"
+    ]
+   ],
+   [
+    "The man suffered from the loss of his old friend.",
+    [
+     "suffered",
+     "the man",
+     "from the loss of",
+     "his friend",
+     "the old"
+    ]
+   ],
+   [
+    "The mother suffered from her son's absence.",
+    [
+     "suffered",
+     "the mother",
+     "from",
+     "the absence of",
+     "her son"
+    ]
+   ]
+  ],
+  "1353": [
+   [
+    "The boy followed the program on television.",
+    [
+     "followed",
+     "the boy",
+     "the program",
+     "in",
+     "the television"
+    ]
+   ],
+   [
+    "The worker carefully continued his work in the factory.",
+    [
+     "continued",
+     "the worker",
+     "his work",
+     "in",
+     "the factory",
+     "with precision"
+    ]
+   ],
+   [
+    "The investigator pursued the thief in the street.",
+    [
+     "followed",
+     "the investigator",
+     "the thief",
+     "in",
+     "the street"
+    ]
+   ]
+  ],
+  "1354": [
+   [
+    "The two friends exchanged gifts at the festival.",
+    [
+     "exchanged",
+     "the two friends",
+     "the gifts",
+     "in",
+     "the festival"
+    ]
+   ],
+   [
+    "The two companies exchanged experiences in the meeting.",
+    [
+     "exchanged",
+     "the two companies",
+     "the experiences",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The two men exchanged addresses at the market.",
+    [
+     "exchanged",
+     "the two men",
+     "the addresses",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "1355": [
+   [
+    "The player challenged his opponent in the stadium.",
+    [
+     "challenged",
+     "the player",
+     "his opponent",
+     "in",
+     "the stadium"
+    ]
+   ],
+   [
+    "The student challenged himself to study more.",
+    [
+     "challenged",
+     "the student",
+     "himself",
+     "to",
+     "studying more"
+    ]
+   ],
+   [
+    "The engineer defied the difficulties in construction.",
+    [
+     "defied",
+     "the engineer",
+     "the difficulties",
+     "in",
+     "the building"
+    ]
+   ]
+  ],
+  "1356": [
+   [
+    "The director kept the situation under control calmly.",
+    [
+     "controlled",
+     "the director",
+     "the",
+     "situation",
+     "calmly"
+    ]
+   ],
+   [
+    "The driver had the car under control on the road.",
+    [
+     "had under control",
+     "the driver",
+     "the",
+     "car",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The teacher had the full class under control.",
+    [
+     "had under control",
+     "the teacher",
+     "the",
+     "class",
+     "the full"
+    ]
+   ]
+  ],
+  "1357": [
+   [
+    "The boy fell behind his companions on the trip.",
+    [
+     "stayed behind",
+     "the boy",
+     "behind",
+     "his companions",
+     "in",
+     "the travel"
+    ]
+   ],
+   [
+    "The country fell behind the world in industry.",
+    [
+     "lagged behind",
+     "the country",
+     "in",
+     "the industry",
+     "behind",
+     "the world"
+    ]
+   ],
+   [
+    "The injured bird fell behind the flock.",
+    [
+     "stayed behind",
+     "the bird",
+     "the injured",
+     "behind",
+     "the flock"
+    ]
+   ]
+  ],
+  "1358": [
+   [
+    "The guest tasted the food in the house.",
+    [
+     "tasted",
+     "the guest",
+     "the food",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The boy tasted the new milk in the morning.",
+    [
+     "tasted",
+     "the boy",
+     "the milk",
+     "the new",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The cook tasted the salt in the soup.",
+    [
+     "tasted",
+     "the cook",
+     "the salt",
+     "in",
+     "the soup"
+    ]
+   ]
+  ],
+  "1359": [
+   [
+    "The patient recovered from the illness after a week.",
+    [
+     "recovered",
+     "the patient",
+     "from",
+     "the illness",
+     "after",
+     "a week"
+    ]
+   ],
+   [
+    "The wound on the hand healed quickly.",
+    [
+     "healed",
+     "the wound",
+     "in",
+     "the hand",
+     "quickly"
+    ]
+   ],
+   [
+    "The economy recovered from the crisis during the year.",
+    [
+     "recovered",
+     "the economy",
+     "from",
+     "the crisis",
+     "in",
+     "the year"
+    ]
+   ]
+  ],
+  "1360": [
+   [
+    "The employee dealt kindly with the customer.",
+    [
+     "dealt",
+     "the employee",
+     "with",
+     "the customer",
+     "kindly"
+    ]
+   ],
+   [
+    "The teacher dealt wisely with the difficult student.",
+    [
+     "dealt",
+     "the teacher",
+     "with",
+     "wisdom",
+     "with the student",
+     "the difficult"
+    ]
+   ],
+   [
+    "The company has worked with the supplier for years.",
+    [
+     "dealt",
+     "the company",
+     "with",
+     "the supplier",
+     "for",
+     "years"
+    ]
+   ]
+  ],
+  "1361": [
+   [
+    "The boy got used to waking up early.",
+    [
+     "got used",
+     "the boy",
+     "to",
+     "the waking",
+     "early"
+    ]
+   ],
+   [
+    "The woman got used to the work in the factory.",
+    [
+     "got used",
+     "the woman",
+     "to",
+     "the work",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The people got used to freedom after the wars.",
+    [
+     "got used",
+     "the people",
+     "after",
+     "the wars",
+     "to",
+     "the freedom"
+    ]
+   ]
+  ],
+  "1362": [
+   [
+    "The student wished for success in the exam.",
+    [
+     "wished",
+     "the student",
+     "the success",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "The mother wished her children good every day.",
+    [
+     "wished",
+     "the mother",
+     "for her children",
+     "every",
+     "day",
+     "the good"
+    ]
+   ],
+   [
+    "We wished our neighbors peace at the festival.",
+    [
+     "we wished",
+     "to our neighbors",
+     "the peace",
+     "in",
+     "the festival"
+    ]
+   ]
+  ],
+  "1363": [
+   [
+    "The two men competed for the first prize.",
+    [
+     "competed",
+     "the two men",
+     "on",
+     "the prize",
+     "the first"
+    ]
+   ],
+   [
+    "The companies competed in the new industry.",
+    [
+     "competed",
+     "the companies",
+     "in",
+     "the industry",
+     "the new"
+    ]
+   ],
+   [
+    "The players competed in the big stadium.",
+    [
+     "competed",
+     "the players",
+     "in",
+     "the stadium",
+     "the big"
+    ]
+   ]
+  ],
+  "1364": [
+   [
+    "The investigator dealt with the topic in the report.",
+    [
+     "handled",
+     "the investigator",
+     "the topic",
+     "in",
+     "the report"
+    ]
+   ],
+   [
+    "The worker ate lunch during the break.",
+    [
+     "took",
+     "the worker",
+     "the lunch",
+     "in",
+     "the break"
+    ]
+   ],
+   [
+    "The newspaper covered the day’s news in detail.",
+    [
+     "handled",
+     "the newspaper",
+     "the news of",
+     "the day",
+     "in detail"
+    ]
+   ]
+  ],
+  "1365": [
+   [
+    "The guest got ready for the trip early in the morning.",
+    [
+     "got ready",
+     "the guest",
+     "in",
+     "the morning",
+     "early",
+     "for the travel"
+    ]
+   ],
+   [
+    "The soldier got ready for the fight at the front.",
+    [
+     "got ready",
+     "the soldier",
+     "at",
+     "the front",
+     "for the combat"
+    ]
+   ],
+   [
+    "I got ready for the interview in elegant clothes.",
+    [
+     "I got ready",
+     "for the interview",
+     "with clothes",
+     "elegant"
+    ]
+   ]
+  ],
+  "1366": [
+   [
+    "The answer matched the question in the exam.",
+    [
+     "matched",
+     "the answer",
+     "to",
+     "the question",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "The two opinions finally agreed in the meeting.",
+    [
+     "agreed",
+     "the two opinions",
+     "in",
+     "the meeting",
+     "finally"
+    ]
+   ],
+   [
+    "The clocks agreed in all the rooms.",
+    [
+     "agreed",
+     "the clocks",
+     "in",
+     "all",
+     "the rooms"
+    ]
+   ]
+  ],
+  "1367": [
+   [
+    "The man headed to the market in the morning.",
+    [
+     "headed",
+     "the man",
+     "in",
+     "the morning",
+     "to",
+     "the market"
+    ]
+   ],
+   [
+    "The car headed toward the city.",
+    [
+     "headed for",
+     "the car",
+     "toward",
+     "the city"
+    ]
+   ],
+   [
+    "The student went to the library after class.",
+    [
+     "headed",
+     "the student",
+     "after",
+     "the lesson",
+     "to",
+     "the library"
+    ]
+   ]
+  ],
+  "1368": [
+   [
+    "The new director took over the management of the company.",
+    [
+     "took over",
+     "the director",
+     "the new",
+     "the management of",
+     "the company"
+    ]
+   ],
+   [
+    "The accountant took over the factory’s calculations.",
+    [
+     "took over",
+     "the accountant",
+     "the calculations of",
+     "the factory"
+    ]
+   ],
+   [
+    "The woman took responsibility for the big house.",
+    [
+     "took over",
+     "the woman",
+     "the responsibility",
+     "for the house",
+     "the big"
+    ]
+   ]
+  ],
+  "1369": [
+   [
+    "The teacher set the date of the exam in class.",
+    [
+     "set",
+     "the teacher",
+     "the date of",
+     "the exam",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "The doctor determined the cause of the illness precisely.",
+    [
+     "determined",
+     "the doctor",
+     "the cause of",
+     "the illness",
+     "with precision"
+    ]
+   ],
+   [
+    "The law set the rights of the workers in the factory.",
+    [
+     "set",
+     "the law",
+     "the rights of",
+     "the workers",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "1370": [
+   [
+    "The writer wrote a new book about civilization.",
+    [
+     "wrote",
+     "the writer",
+     "a book",
+     "new",
+     "about",
+     "the civilization"
+    ]
+   ],
+   [
+    "The lawyer freed the accused from the accusation.",
+    [
+     "freed",
+     "the lawyer",
+     "the accused",
+     "from",
+     "the accusation"
+    ]
+   ],
+   [
+    "The journalist wrote the article in the office.",
+    [
+     "wrote",
+     "the journalist",
+     "the article",
+     "in",
+     "the office"
+    ]
+   ]
+  ],
+  "1371": [
+   [
+    "The team achieved success in the competition.",
+    [
+     "achieved",
+     "the team",
+     "the success",
+     "in",
+     "the competition"
+    ]
+   ],
+   [
+    "The student realized his dream with seriousness and diligence.",
+    [
+     "realized",
+     "the student",
+     "his dream",
+     "with seriousness",
+     "and diligence"
+    ]
+   ],
+   [
+    "The investigator examined the case in the court.",
+    [
+     "investigated",
+     "the investigator",
+     "the",
+     "case",
+     "in",
+     "the court"
+    ]
+   ]
+  ],
+  "1372": [
+   [
+    "The thief deceived the people with beautiful words.",
+    [
+     "deceived",
+     "the thief",
+     "the people",
+     "with words",
+     "beautiful"
+    ]
+   ],
+   [
+    "The merchant cheated the customers with the high price.",
+    [
+     "deceived",
+     "the merchant",
+     "the customers",
+     "with the price",
+     "the high"
+    ]
+   ],
+   [
+    "The woman deceived her neighbor with the false promise.",
+    [
+     "deceived",
+     "the woman",
+     "her neighbor",
+     "with the promise",
+     "the false"
+    ]
+   ]
+  ],
+  "1373": [
+   [
+    "The moon revolved around the earth at night.",
+    [
+     "revolved",
+     "the moon",
+     "around",
+     "the earth",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The boy circled around the house quickly.",
+    [
+     "circled",
+     "the boy",
+     "around",
+     "the house",
+     "quickly"
+    ]
+   ],
+   [
+    "The conversation turned to the new project.",
+    [
+     "turned",
+     "the conversation",
+     "around",
+     "the project",
+     "the new"
+    ]
+   ]
+  ],
+  "1374": [
+   [
+    "The snow melted quickly in the sun.",
+    [
+     "melted",
+     "the snow",
+     "in",
+     "the sun",
+     "quickly"
+    ]
+   ],
+   [
+    "The butter melted on the hot bread.",
+    [
+     "melted",
+     "the butter",
+     "on",
+     "the bread",
+     "the hot"
+    ]
+   ],
+   [
+    "The father's heart melted when he saw his son.",
+    [
+     "melted",
+     "the heart of",
+     "the father",
+     "when",
+     "he saw",
+     "his son"
+    ]
+   ]
+  ],
+  "1375": [
+   [
+    "The director reprimanded the lazy worker in front of everyone.",
+    [
+     "blamed",
+     "the director",
+     "the worker",
+     "the lazy",
+     "in front of",
+     "everyone"
+    ]
+   ],
+   [
+    "The teacher criticized the mistakes in the notebook.",
+    [
+     "blamed",
+     "the teacher",
+     "the mistakes",
+     "in",
+     "the notebook"
+    ]
+   ],
+   [
+    "People disapproved of this behavior in society.",
+    [
+     "blamed",
+     "the people",
+     "this",
+     "the behavior",
+     "in",
+     "the society"
+    ]
+   ]
+  ],
+  "1376": [
+   [
+    "The student reviewed the lesson before the exam.",
+    [
+     "reviewed",
+     "the student",
+     "the lesson",
+     "before",
+     "the exam"
+    ]
+   ],
+   [
+    "The accountant checked the calculations in the office.",
+    [
+     "reviewed",
+     "the accountant",
+     "the calculations",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The author revised the book before publication.",
+    [
+     "revised",
+     "the author",
+     "the book",
+     "before",
+     "the publication"
+    ]
+   ]
+  ],
+  "1377": [
+   [
+    "The announcer recorded the news on the device.",
+    [
+     "recorded",
+     "the announcer",
+     "the news",
+     "on",
+     "the device"
+    ]
+   ],
+   [
+    "The student noted his absence in the notebook.",
+    [
+     "registered",
+     "the student",
+     "his absence",
+     "in",
+     "the notebook"
+    ]
+   ],
+   [
+    "The company recorded the agreement in the deed.",
+    [
+     "recorded",
+     "the company",
+     "the agreement",
+     "in",
+     "the document"
+    ]
+   ]
+  ],
+  "1378": [
+   [
+    "The thief stole the merchant's money at night.",
+    [
+     "robbed",
+     "the thief",
+     "the money of",
+     "the merchant",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The lawyer robbed the people of confidence.",
+    [
+     "robbed",
+     "the lawyer",
+     "the trust",
+     "of",
+     "the people"
+    ]
+   ],
+   [
+    "The war deprived the people of freedom.",
+    [
+     "robbed",
+     "the war",
+     "the freedom",
+     "of",
+     "the people"
+    ]
+   ]
+  ],
+  "1379": [
+   [
+    "The coach encouraged the players before the game.",
+    [
+     "encouraged",
+     "the coach",
+     "the players",
+     "before",
+     "the game"
+    ]
+   ],
+   [
+    "The teacher encouraged the student to continue.",
+    [
+     "encouraged",
+     "the teacher",
+     "the student",
+     "to",
+     "continuing"
+    ]
+   ],
+   [
+    "The audience encouraged the team with applause.",
+    [
+     "encouraged",
+     "the audience",
+     "the team",
+     "with applause"
+    ]
+   ]
+  ],
+  "1380": [
+   [
+    "The man folded the clothes into the suitcase.",
+    [
+     "folded",
+     "the man",
+     "the clothes",
+     "in",
+     "the suitcase"
+    ]
+   ],
+   [
+    "The woman folded the paper and put it in the bag.",
+    [
+     "folded",
+     "the woman",
+     "the paper",
+     "and put it",
+     "in",
+     "the bag"
+    ]
+   ],
+   [
+    "The traveler folded the road map after arriving.",
+    [
+     "folded",
+     "the traveler",
+     "the map of",
+     "the road",
+     "after",
+     "the arrival"
+    ]
+   ]
+  ],
+  "1381": [
+   [
+    "The teacher punished the student for being late.",
+    [
+     "punished",
+     "the teacher",
+     "the student",
+     "because of",
+     "the delay"
+    ]
+   ],
+   [
+    "The judge punished the thief with a fine.",
+    [
+     "punished",
+     "the judge",
+     "the thief",
+     "with the fine"
+    ]
+   ],
+   [
+    "The father punished his son for laziness.",
+    [
+     "punished",
+     "the father",
+     "his son",
+     "because of",
+     "the laziness"
+    ]
+   ]
+  ],
+  "1382": [
+   [
+    "The director dismissed the worker from his post.",
+    [
+     "dismissed",
+     "the director",
+     "the worker",
+     "from",
+     "his post"
+    ]
+   ],
+   [
+    "The government dismissed the corrupt official.",
+    [
+     "dismissed",
+     "the government",
+     "the official",
+     "the corrupt"
+    ]
+   ],
+   [
+    "The club removed the referee from the match.",
+    [
+     "removed",
+     "the club",
+     "the referee",
+     "from",
+     "the game",
+     "in",
+     "the match"
+    ]
+   ]
+  ],
+  "1383": [
+   [
+    "The director compensated the worker with money for his absence.",
+    [
+     "compensated",
+     "the director",
+     "the worker",
+     "for",
+     "the absence",
+     "with money"
+    ]
+   ],
+   [
+    "The company compensated the customer for the damage.",
+    [
+     "compensated",
+     "the company",
+     "the customer",
+     "for",
+     "the damage"
+    ]
+   ],
+   [
+    "In the end, time made up for the loss with success.",
+    [
+     "compensated",
+     "the time",
+     "in",
+     "the end",
+     "the loss",
+     "with the success"
+    ]
+   ]
+  ],
+  "1384": [
+   [
+    "The teacher explained the task to the students.",
+    [
+     "explained",
+     "the teacher",
+     "to the students",
+     "the task"
+    ]
+   ],
+   [
+    "The doctor interpreted the test result simply.",
+    [
+     "interpreted",
+     "the doctor",
+     "the result of",
+     "the examination",
+     "simply"
+    ]
+   ],
+   [
+    "The scientist explained the phenomenon in the report.",
+    [
+     "explained",
+     "the scientist",
+     "the phenomenon",
+     "in",
+     "the report"
+    ]
+   ]
+  ],
+  "1385": [
+   [
+    "The engineer loosened the screw on the machine.",
+    [
+     "loosened",
+     "the engineer",
+     "the screw",
+     "on",
+     "the machine"
+    ]
+   ],
+   [
+    "The boy slowly untied the knot of the rope.",
+    [
+     "untied",
+     "the boy",
+     "the knot of",
+     "the rope",
+     "slowly"
+    ]
+   ],
+   [
+    "After the peace the king freed the prisoner's shackles.",
+    [
+     "released",
+     "the king",
+     "the chain of",
+     "the prisoner",
+     "after",
+     "the peace"
+    ]
+   ]
+  ],
+  "1386": [
+   [
+    "The researcher compared the two results in the study.",
+    [
+     "compared",
+     "the researcher",
+     "the two results",
+     "in",
+     "the study"
+    ]
+   ],
+   [
+    "The teacher compared the prices at the market.",
+    [
+     "compared",
+     "the teacher",
+     "the prices",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The expert compared the two work plans precisely.",
+    [
+     "compared",
+     "the expert",
+     "the two plans",
+     "of the work",
+     "precisely"
+    ]
+   ]
+  ],
+  "1387": [
+   [
+    "The engineer estimated the cost of the construction roughly.",
+    [
+     "estimated",
+     "the engineer",
+     "the cost of",
+     "the building",
+     "approximately"
+    ]
+   ],
+   [
+    "The director appreciated the workers' effort in the factory.",
+    [
+     "appreciated",
+     "the director",
+     "the effort of",
+     "the workers",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The people appreciated the value of freedom after the experience.",
+    [
+     "appreciated",
+     "the people",
+     "the value of",
+     "the freedom",
+     "after",
+     "the experience"
+    ]
+   ]
+  ],
+  "1388": [
+   [
+    "The director rewarded the diligent worker with a prize.",
+    [
+     "rewarded",
+     "the director",
+     "the worker",
+     "the diligent",
+     "with a prize"
+    ]
+   ],
+   [
+    "The company rewarded the employees for the success.",
+    [
+     "rewarded",
+     "the company",
+     "the employees",
+     "for",
+     "the success"
+    ]
+   ],
+   [
+    "The father rewarded his son for the good work.",
+    [
+     "rewarded",
+     "the father",
+     "his son",
+     "for",
+     "the work",
+     "the good"
+    ]
+   ]
+  ],
+  "1389": [
+   [
+    "The guest caught the train before departure.",
+    [
+     "caught up with",
+     "the guest",
+     "the train",
+     "before",
+     "the departure"
+    ]
+   ],
+   [
+    "The hunter caught up with the bird in the sky.",
+    [
+     "caught up with",
+     "the hunter",
+     "the bird",
+     "in",
+     "the sky"
+    ]
+   ],
+   [
+    "The boy caught up with his companions after an hour.",
+    [
+     "caught up with",
+     "the boy",
+     "his companions",
+     "after",
+     "an hour"
+    ]
+   ]
+  ],
+  "1390": [
+   [
+    "The man wrapped the paper around the camera.",
+    [
+     "wrapped",
+     "the man",
+     "the paper",
+     "around",
+     "the camera"
+    ]
+   ],
+   [
+    "The mother wrapped the boy in the warm blanket.",
+    [
+     "wrapped",
+     "the mother",
+     "the boy",
+     "in the blanket",
+     "the warm"
+    ]
+   ],
+   [
+    "The seller wrapped the bread in paper.",
+    [
+     "wrapped",
+     "the seller",
+     "the bread",
+     "in",
+     "the paper"
+    ]
+   ]
+  ],
+  "1391": [
+   [
+    "The moon shone in the clear sky.",
+    [
+     "shone",
+     "the moon",
+     "in",
+     "the sky",
+     "the clear"
+    ]
+   ],
+   [
+    "The gold glittered in the sun.",
+    [
+     "glittered",
+     "the gold",
+     "in",
+     "the sun"
+    ]
+   ],
+   [
+    "The idea suddenly flashed in the engineer's mind.",
+    [
+     "flashed",
+     "the idea",
+     "suddenly",
+     "in",
+     "the head of",
+     "the engineer"
+    ]
+   ]
+  ],
+  "1392": [
+   [
+    "The student won first prize in the competition.",
+    [
+     "won",
+     "the student",
+     "the prize",
+     "the first",
+     "in",
+     "the competition"
+    ]
+   ],
+   [
+    "The worker gained the director's satisfaction through constant work.",
+    [
+     "gained",
+     "the worker",
+     "the satisfaction of",
+     "the director",
+     "through the work",
+     "the constant"
+    ]
+   ],
+   [
+    "The citizen finally got his right.",
+    [
+     "obtained",
+     "the citizen",
+     "his right",
+     "in",
+     "the end"
+    ]
+   ]
+  ],
+  "1393": [
+   [
+    "The driver regretted the speeding on the road.",
+    [
+     "regretted",
+     "the driver",
+     "the",
+     "speed",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The merchant regretted selling the goods at a low price.",
+    [
+     "regretted",
+     "the merchant",
+     "the",
+     "selling",
+     "of the goods",
+     "for a price",
+     "low"
+    ]
+   ],
+   [
+    "The young man regretted his angry words.",
+    [
+     "regretted",
+     "the young man",
+     "his",
+     "words",
+     "angry"
+    ]
+   ]
+  ],
+  "1394": [
+   [
+    "The team defeated its opponent in the final.",
+    [
+     "defeated",
+     "the team",
+     "its opponent",
+     "in",
+     "the game",
+     "final"
+    ]
+   ],
+   [
+    "The army defeated the enemy in the battle.",
+    [
+     "defeated",
+     "the army",
+     "the enemy",
+     "in",
+     "the battle"
+    ]
+   ],
+   [
+    "The player beat his friends at chess.",
+    [
+     "defeated",
+     "the player",
+     "his friends",
+     "in",
+     "the game",
+     "of chess"
+    ]
+   ]
+  ],
+  "1395": [
+   [
+    "The man shook the tree to make the fruit fall.",
+    [
+     "shook",
+     "the man",
+     "the tree",
+     "to make fall",
+     "the fruit"
+    ]
+   ],
+   [
+    "The boy shook his head in amazement.",
+    [
+     "shook",
+     "the boy",
+     "his head",
+     "from",
+     "the amazement"
+    ]
+   ],
+   [
+    "The wind shook the house's doors at night.",
+    [
+     "shook",
+     "the wind",
+     "the doors of",
+     "the house",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "1396": [
+   [
+    "The director congratulated the worker on the great success.",
+    [
+     "congratulated",
+     "the director",
+     "the worker",
+     "on",
+     "the success",
+     "the great"
+    ]
+   ],
+   [
+    "The friends congratulated the two brides on their wedding day.",
+    [
+     "congratulated",
+     "the friends",
+     "the two brides",
+     "in",
+     "the day of",
+     "the wedding"
+    ]
+   ],
+   [
+    "Our neighbor congratulated us on the festival day with good wishes.",
+    [
+     "congratulated us",
+     "our neighbor",
+     "on",
+     "the day",
+     "of the festival",
+     "with a wish",
+     "good"
+    ]
+   ]
+  ],
+  "1397": [
+   [
+    "The accountant balanced the expenses against the income.",
+    [
+     "weighed up",
+     "the accountant",
+     "the expenses",
+     "with",
+     "the income"
+    ]
+   ],
+   [
+    "The doctor weighed the two results carefully.",
+    [
+     "weighed up",
+     "the doctor",
+     "the two",
+     "results",
+     "carefully"
+    ]
+   ],
+   [
+    "The director weighed the advantages and the disadvantages.",
+    [
+     "weighed up",
+     "the director",
+     "the",
+     "advantages",
+     "and the disadvantages"
+    ]
+   ]
+  ],
+  "1398": [
+   [
+    "The director agreed to the new project.",
+    [
+     "agreed",
+     "the director",
+     "to the",
+     "project",
+     "new"
+    ]
+   ],
+   [
+    "The father agreed to his son's trip abroad.",
+    [
+     "agreed",
+     "the father",
+     "to",
+     "the trip of",
+     "his son",
+     "to",
+     "abroad"
+    ]
+   ],
+   [
+    "The workers agreed to the proposal in the meeting.",
+    [
+     "agreed",
+     "the workers",
+     "to the",
+     "proposal",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1399": [
+   [
+    "The director saved money on the project.",
+    [
+     "saved",
+     "the director",
+     "the money",
+     "in",
+     "the project"
+    ]
+   ],
+   [
+    "The family saved energy at home.",
+    [
+     "saved",
+     "the family",
+     "the energy",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The merchant saved part of the profit every year.",
+    [
+     "saved",
+     "the merchant",
+     "every",
+     "year",
+     "a part",
+     "of",
+     "the profit"
+    ]
+   ]
+  ],
+  "1400": [
+   [
+    "A new tool is in the toolbox.",
+    [
+     "a tool",
+     "new",
+     "in",
+     "the box of",
+     "the tools"
+    ]
+   ],
+   [
+    "The blacksmith’s tool is very sharp.",
+    [
+     "the tool of",
+     "the blacksmith",
+     "very",
+     "sharp"
+    ]
+   ],
+   [
+    "The writing tool is on the table.",
+    [
+     "the tool of",
+     "the writing",
+     "on",
+     "the table"
+    ]
+   ]
+  ]
+ }
+}
