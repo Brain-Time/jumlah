@@ -53,7 +53,20 @@ void main() {
         await Future<void>.delayed(const Duration(milliseconds: 200));
         await tester.pump();
 
-        // Frische DB → erst der einmalige Erklär-Screen (First-Run-Onboarding).
+        // Frische DB → erst die Sprachwahl; Deutsch wählen, dann „Weiter“.
+        expect(find.text('Choose your language'), findsOneWidget);
+        await tester.tap(find.text('Deutsch'));
+        await tester.pump();
+        await Future<void>.delayed(const Duration(milliseconds: 300));
+        await tester.pump();
+        await tester.ensureVisible(find.byType(FilledButton));
+        await tester.pump();
+        await tester.tap(find.byType(FilledButton));
+        await tester.pump();
+        await Future<void>.delayed(const Duration(milliseconds: 300));
+        await tester.pump(const Duration(milliseconds: 400));
+
+        // Danach der einmalige Erklär-Screen (First-Run-Onboarding).
         expect(find.text('Willkommen bei Jumlah'), findsOneWidget);
 
         // Onboarding abschließen → Startseite. CTA liegt im Test-Viewport
