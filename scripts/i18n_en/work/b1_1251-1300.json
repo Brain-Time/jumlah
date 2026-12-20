@@ -1,0 +1,1599 @@
+{
+ "words": {
+  "1251": [
+   "skill"
+  ],
+  "1252": [
+   "knowledge"
+  ],
+  "1253": [
+   "discussion"
+  ],
+  "1254": [
+   "dialogue"
+  ],
+  "1255": [
+   "decision / resolution"
+  ],
+  "1256": [
+   "proposal / suggestion"
+  ],
+  "1257": [
+   "proposal / draft"
+  ],
+  "1258": [
+   "implementation / execution"
+  ],
+  "1259": [
+   "organization"
+  ],
+  "1260": [
+   "administration / management"
+  ],
+  "1261": [
+   "director / manager"
+  ],
+  "1262": [
+   "chairmanship / presidency"
+  ],
+  "1263": [
+   "post / office"
+  ],
+  "1264": [
+   "point / dot"
+  ],
+  "1265": [
+   "foundation / basis"
+  ],
+  "1266": [
+   "ratio / percentage"
+  ],
+  "1267": [
+   "development / expansion"
+  ],
+  "1268": [
+   "improvement"
+  ],
+  "1269": [
+   "necessity"
+  ],
+  "1270": [
+   "benefit / interest"
+  ],
+  "1271": [
+   "aim / purpose"
+  ],
+  "1272": [
+   "desire / wish"
+  ],
+  "1273": [
+   "need"
+  ],
+  "1274": [
+   "benefit / advantage"
+  ],
+  "1275": [
+   "harm / disadvantage"
+  ],
+  "1276": [
+   "circumstance / condition"
+  ],
+  "1277": [
+   "treaty / pact"
+  ],
+  "1278": [
+   "companion / mate"
+  ],
+  "1279": [
+   "elite"
+  ],
+  "1280": [
+   "layer / class"
+  ],
+  "1281": [
+   "stock / supply"
+  ],
+  "1282": [
+   "storehouse / depot"
+  ],
+  "1283": [
+   "standing / existing"
+  ],
+  "1284": [
+   "united"
+  ],
+  "1285": [
+   "single / alone"
+  ],
+  "1286": [
+   "former / previous"
+  ],
+  "1287": [
+   "following"
+  ],
+  "1288": [
+   "coming / next"
+  ],
+  "1289": [
+   "coming / upcoming"
+  ],
+  "1290": [
+   "absent"
+  ],
+  "1291": [
+   "accustomed / usual"
+  ],
+  "1292": [
+   "ordinary"
+  ],
+  "1293": [
+   "secondary"
+  ],
+  "1294": [
+   "university-related"
+  ],
+  "1295": [
+   "governmental"
+  ],
+  "1296": [
+   "local"
+  ],
+  "1297": [
+   "international"
+  ],
+  "1298": [
+   "internal"
+  ],
+  "1299": [
+   "contemporary"
+  ],
+  "1300": [
+   "prominent / outstanding"
+  ]
+ },
+ "sentences": {
+  "1251": [
+   [
+    "Skill is important at work.",
+    [
+     "the skill",
+     "important",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The writing skill is clear.",
+    [
+     "the skill of",
+     "the writing",
+     "clear"
+    ]
+   ],
+   [
+    "He acquired the skill through constant training.",
+    [
+     "he acquired",
+     "the skill",
+     "through the training",
+     "the constant"
+    ]
+   ]
+  ],
+  "1252": [
+   [
+    "The scholar has great knowledge.",
+    [
+     "the knowledge",
+     "great",
+     "with",
+     "the scholar"
+    ]
+   ],
+   [
+    "Knowing the language makes dealing with people easier.",
+    [
+     "the knowledge of",
+     "the language",
+     "makes easy",
+     "the dealing"
+    ]
+   ],
+   [
+    "We increased our knowledge through reading.",
+    [
+     "we increased",
+     "the knowledge",
+     "through the reading"
+    ]
+   ]
+  ],
+  "1253": [
+   [
+    "The discussion is useful in the lesson.",
+    [
+     "the discussion",
+     "useful",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "The discussion of the topic is clear.",
+    [
+     "the discussion of",
+     "the topic",
+     "clear"
+    ]
+   ],
+   [
+    "We held the discussion in the meeting.",
+    [
+     "we discussed",
+     "the discussion",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1254": [
+   [
+    "The dialogue between the two groups is calm.",
+    [
+     "the dialogue",
+     "between",
+     "the two groups",
+     "calm"
+    ]
+   ],
+   [
+    "The family's dialogue strengthens the relationship.",
+    [
+     "the dialogue of",
+     "the family",
+     "strengthens",
+     "the relationship"
+    ]
+   ],
+   [
+    "We liked the dialogue in the class.",
+    [
+     "we liked",
+     "the dialogue",
+     "in",
+     "the class"
+    ]
+   ]
+  ],
+  "1255": [
+   [
+    "The decision is important in the council.",
+    [
+     "the decision",
+     "important",
+     "in",
+     "the council"
+    ]
+   ],
+   [
+    "The judge's decision is final.",
+    [
+     "the decision of",
+     "the judge",
+     "final"
+    ]
+   ],
+   [
+    "The council made the decision in the morning.",
+    [
+     "made",
+     "the council",
+     "the decision",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1256": [
+   [
+    "The proposal is suitable for the work.",
+    [
+     "the proposal",
+     "suitable",
+     "for the work"
+    ]
+   ],
+   [
+    "The worker's proposal is good.",
+    [
+     "the proposal of",
+     "the worker",
+     "good"
+    ]
+   ],
+   [
+    "The director accepted the proposal.",
+    [
+     "accepted",
+     "the director",
+     "the proposal"
+    ]
+   ]
+  ],
+  "1257": [
+   [
+    "The draft is written on the sheet.",
+    [
+     "the draft",
+     "written",
+     "on",
+     "the sheet"
+    ]
+   ],
+   [
+    "The bill is new.",
+    [
+     "the draft of",
+     "the law",
+     "new"
+    ]
+   ],
+   [
+    "We discussed the draft in the meeting.",
+    [
+     "we discussed",
+     "the draft",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1258": [
+   [
+    "The execution is precise in the project.",
+    [
+     "the execution",
+     "precise",
+     "in",
+     "the project"
+    ]
+   ],
+   [
+    "The implementation of the decision is fast.",
+    [
+     "the implementation of",
+     "the decision",
+     "fast"
+    ]
+   ],
+   [
+    "We started the implementation in the morning.",
+    [
+     "we began",
+     "the implementation",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1259": [
+   [
+    "The organization is good at the party.",
+    [
+     "the organization",
+     "good",
+     "in",
+     "the party"
+    ]
+   ],
+   [
+    "The organization of time is important.",
+    [
+     "the organization of",
+     "the time",
+     "important"
+    ]
+   ],
+   [
+    "We finished the organization during the day.",
+    [
+     "we completed",
+     "the organization",
+     "in",
+     "the day"
+    ]
+   ]
+  ],
+  "1260": [
+   [
+    "The management is strong in the company.",
+    [
+     "the management",
+     "strong",
+     "in",
+     "the company"
+    ]
+   ],
+   [
+    "The municipal administration is well known.",
+    [
+     "the administration of",
+     "the municipality",
+     "known"
+    ]
+   ],
+   [
+    "We followed the administration closely.",
+    [
+     "we followed",
+     "the administration",
+     "with precision"
+    ]
+   ]
+  ],
+  "1261": [
+   [
+    "The director is new in the company.",
+    [
+     "the director",
+     "new",
+     "in",
+     "the company"
+    ]
+   ],
+   [
+    "The factory director is diligent.",
+    [
+     "the director of",
+     "the factory",
+     "diligent"
+    ]
+   ],
+   [
+    "The director met with the workers.",
+    [
+     "met",
+     "the director",
+     "with the workers"
+    ]
+   ]
+  ],
+  "1262": [
+   [
+    "The chairmanship is important in the council.",
+    [
+     "the chairmanship",
+     "important",
+     "in",
+     "the council"
+    ]
+   ],
+   [
+    "The party's leadership is strong.",
+    [
+     "the leadership of",
+     "the party",
+     "strong"
+    ]
+   ],
+   [
+    "He took over the chairmanship in the meeting.",
+    [
+     "he took over",
+     "the chairmanship",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1263": [
+   [
+    "The office is important in the state.",
+    [
+     "the post",
+     "important",
+     "in",
+     "the state"
+    ]
+   ],
+   [
+    "The director's post is high.",
+    [
+     "the post of",
+     "the director",
+     "high"
+    ]
+   ],
+   [
+    "The man held the post for years.",
+    [
+     "held",
+     "the man",
+     "the post",
+     "years"
+    ]
+   ]
+  ],
+  "1264": [
+   [
+    "The point is clear on the map.",
+    [
+     "the point",
+     "clear",
+     "on",
+     "the map"
+    ]
+   ],
+   [
+    "The starting point is known.",
+    [
+     "the point of",
+     "the beginning",
+     "known"
+    ]
+   ],
+   [
+    "He mentioned the point in the speech.",
+    [
+     "he mentioned",
+     "the point",
+     "in",
+     "the speech"
+    ]
+   ]
+  ],
+  "1265": [
+   [
+    "The foundation is strong in the building.",
+    [
+     "the foundation",
+     "strong",
+     "in",
+     "the building"
+    ]
+   ],
+   [
+    "The basis of the decision is clear.",
+    [
+     "the basis of",
+     "the decision",
+     "clear"
+    ]
+   ],
+   [
+    "The worker laid the foundation for the project.",
+    [
+     "laid",
+     "the worker",
+     "the foundation",
+     "for the project"
+    ]
+   ]
+  ],
+  "1266": [
+   [
+    "The percentage is clear in the statistics.",
+    [
+     "the percentage",
+     "clear",
+     "in",
+     "the statistics"
+    ]
+   ],
+   [
+    "The success rate is high.",
+    [
+     "the rate of",
+     "the success",
+     "high"
+    ]
+   ],
+   [
+    "We calculated the percentage precisely.",
+    [
+     "we calculated",
+     "the percentage",
+     "with precision"
+    ]
+   ]
+  ],
+  "1267": [
+   [
+    "The development is fast in the city.",
+    [
+     "the development",
+     "fast",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The development of the project is continuous.",
+    [
+     "the development of",
+     "the project",
+     "continuous"
+    ]
+   ],
+   [
+    "We began developing the program in summer.",
+    [
+     "we began",
+     "the development of",
+     "the program",
+     "in",
+     "the summer"
+    ]
+   ]
+  ],
+  "1268": [
+   [
+    "The improvement is clear in the result.",
+    [
+     "the improvement",
+     "clear",
+     "in",
+     "the result"
+    ]
+   ],
+   [
+    "Improving the work is important.",
+    [
+     "the improvement of",
+     "the work",
+     "important"
+    ]
+   ],
+   [
+    "We achieved the improvement during the year.",
+    [
+     "we achieved",
+     "the improvement",
+     "in",
+     "the year"
+    ]
+   ]
+  ],
+  "1269": [
+   [
+    "Necessity drove us to work.",
+    [
+     "the necessity",
+     "drove us",
+     "to",
+     "the work"
+    ]
+   ],
+   [
+    "The necessity of water in life is clear.",
+    [
+     "the necessity of",
+     "the water",
+     "clear",
+     "in",
+     "the life"
+    ]
+   ],
+   [
+    "We understood the necessity at the beginning.",
+    [
+     "we understood",
+     "the necessity",
+     "in",
+     "the beginning"
+    ]
+   ]
+  ],
+  "1270": [
+   [
+    "The benefit is important in the decision.",
+    [
+     "the interest",
+     "important",
+     "in",
+     "the decision"
+    ]
+   ],
+   [
+    "The country's interest stands above everything.",
+    [
+     "the interest of",
+     "the country",
+     "above",
+     "everything",
+     "thing"
+    ]
+   ],
+   [
+    "We looked at the public interest.",
+    [
+     "we looked",
+     "at",
+     "the interest",
+     "the public"
+    ]
+   ]
+  ],
+  "1271": [
+   [
+    "The aim is clear in the speech.",
+    [
+     "the aim",
+     "clear",
+     "in",
+     "the speech"
+    ]
+   ],
+   [
+    "The purpose of the trip is known.",
+    [
+     "the purpose of",
+     "the travel",
+     "known"
+    ]
+   ],
+   [
+    "We understood the purpose of the speech.",
+    [
+     "we understood",
+     "the purpose",
+     "of",
+     "the speech"
+    ]
+   ]
+  ],
+  "1272": [
+   [
+    "The desire to learn is great.",
+    [
+     "the desire",
+     "great",
+     "in",
+     "the learning"
+    ]
+   ],
+   [
+    "The boy's wish to play is clear.",
+    [
+     "the desire of",
+     "the boy",
+     "in",
+     "the playing",
+     "clear"
+    ]
+   ],
+   [
+    "The man expressed his wish to live in the city.",
+    [
+     "presented",
+     "the man",
+     "his desire",
+     "in",
+     "living in",
+     "the city"
+    ]
+   ]
+  ],
+  "1273": [
+   [
+    "Need is important in life.",
+    [
+     "the need",
+     "important",
+     "in",
+     "the life"
+    ]
+   ],
+   [
+    "The patient's need for the doctor is clear.",
+    [
+     "the need of",
+     "the patient",
+     "for",
+     "the doctor",
+     "clear"
+    ]
+   ],
+   [
+    "He informed us in time about the need.",
+    [
+     "he informed us",
+     "of the need",
+     "in",
+     "the time"
+    ]
+   ]
+  ],
+  "1274": [
+   [
+    "The benefit is great in the project.",
+    [
+     "the benefit",
+     "great",
+     "in",
+     "the project"
+    ]
+   ],
+   [
+    "The benefit of the medicine is known.",
+    [
+     "the benefit of",
+     "the medicine",
+     "known"
+    ]
+   ],
+   [
+    "He mentioned the benefit in the speech.",
+    [
+     "he mentioned",
+     "the benefit",
+     "in",
+     "the speech"
+    ]
+   ]
+  ],
+  "1275": [
+   [
+    "The harm is clear in the decision.",
+    [
+     "the harm",
+     "clear",
+     "in",
+     "the decision"
+    ]
+   ],
+   [
+    "The harm of smoking is known.",
+    [
+     "the harm of",
+     "the smoking",
+     "known"
+    ]
+   ],
+   [
+    "We avoided the harm in the project.",
+    [
+     "we avoided",
+     "the harm",
+     "in",
+     "the project"
+    ]
+   ]
+  ],
+  "1276": [
+   [
+    "The circumstance is important in the decision.",
+    [
+     "the circumstance",
+     "important",
+     "in",
+     "the decision"
+    ]
+   ],
+   [
+    "The worker's situation is hard.",
+    [
+     "the circumstance of",
+     "the worker",
+     "hard"
+    ]
+   ],
+   [
+    "We looked at the circumstance in the verdict.",
+    [
+     "we looked",
+     "at",
+     "the circumstance",
+     "in",
+     "the judgment"
+    ]
+   ]
+  ],
+  "1277": [
+   [
+    "The treaty is important between the two countries.",
+    [
+     "the treaty",
+     "important",
+     "between",
+     "the two countries"
+    ]
+   ],
+   [
+    "The charter of nations is old.",
+    [
+     "the charter of",
+     "the nations",
+     "old"
+    ]
+   ],
+   [
+    "They signed the treaty at the conference.",
+    [
+     "they signed",
+     "the treaty",
+     "in",
+     "the conference"
+    ]
+   ]
+  ],
+  "1278": [
+   [
+    "The companion is loyal on the journey.",
+    [
+     "the companion",
+     "loyal",
+     "in",
+     "the travel"
+    ]
+   ],
+   [
+    "The man's work companion is diligent.",
+    [
+     "the companion of",
+     "the man",
+     "in",
+     "the work",
+     "diligent"
+    ]
+   ],
+   [
+    "The companion accompanied the traveler to the city.",
+    [
+     "accompanied",
+     "the companion",
+     "the traveler",
+     "to",
+     "the city"
+    ]
+   ]
+  ],
+  "1279": [
+   [
+    "The elite is small in society.",
+    [
+     "the elite",
+     "small",
+     "in",
+     "the society"
+    ]
+   ],
+   [
+    "The elite of the writers is well known.",
+    [
+     "the elite of",
+     "the writers",
+     "known"
+    ]
+   ],
+   [
+    "They chose the elite for the task.",
+    [
+     "they chose",
+     "the elite",
+     "for the mission"
+    ]
+   ]
+  ],
+  "1280": [
+   [
+    "The modern class is important in the country.",
+    [
+     "the class",
+     "the modern",
+     "important",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "The working class is large.",
+    [
+     "the class of",
+     "the workers",
+     "large"
+    ]
+   ],
+   [
+    "We studied the class in society.",
+    [
+     "we studied",
+     "the class",
+     "in",
+     "the society"
+    ]
+   ]
+  ],
+  "1281": [
+   [
+    "The stock is large in the warehouse.",
+    [
+     "the stock",
+     "large",
+     "in",
+     "the warehouse"
+    ]
+   ],
+   [
+    "This year's wheat stock is good.",
+    [
+     "the stock of",
+     "the wheat",
+     "good",
+     "this",
+     "the year"
+    ]
+   ],
+   [
+    "We kept the stock in the storehouse.",
+    [
+     "we kept",
+     "the stock",
+     "in",
+     "the storehouse"
+    ]
+   ]
+  ],
+  "1282": [
+   [
+    "The warehouse is spacious in the factory.",
+    [
+     "the warehouse",
+     "spacious",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The goods depot is full.",
+    [
+     "the depot of",
+     "the goods",
+     "full"
+    ]
+   ],
+   [
+    "We closed the warehouse in the evening.",
+    [
+     "we closed",
+     "the warehouse",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1283": [
+   [
+    "The one standing is firm in the place.",
+    [
+     "the standing one",
+     "firm",
+     "in",
+     "the place"
+    ]
+   ],
+   [
+    "The existing work is clear.",
+    [
+     "the existing",
+     "the work",
+     "clear"
+    ]
+   ],
+   [
+    "The one standing stood in front of the door.",
+    [
+     "stood",
+     "the standing one",
+     "in front of",
+     "the door"
+    ]
+   ]
+  ],
+  "1284": [
+   [
+    "The team is united in the work.",
+    [
+     "the team",
+     "united",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The united one works for the good of all.",
+    [
+     "the united",
+     "works",
+     "for the good of",
+     "everyone"
+    ]
+   ],
+   [
+    "The united ones gathered at the conference.",
+    [
+     "gathered",
+     "the united",
+     "in",
+     "the conference"
+    ]
+   ]
+  ],
+  "1285": [
+   [
+    "The house stands alone in the village.",
+    [
+     "the house",
+     "isolated",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "A scholar is alone in his research.",
+    [
+     "a scholar",
+     "alone",
+     "in",
+     "his research"
+    ]
+   ],
+   [
+    "The man lived alone in the mountains.",
+    [
+     "lived",
+     "the man",
+     "alone",
+     "in",
+     "the mountains"
+    ]
+   ]
+  ],
+  "1286": [
+   [
+    "The newspaper appeared earlier.",
+    [
+     "the newspaper",
+     "earlier",
+     "in",
+     "the appearing"
+    ]
+   ],
+   [
+    "The decision was earlier in the council.",
+    [
+     "was",
+     "the decision",
+     "previously",
+     "in",
+     "the council"
+    ]
+   ],
+   [
+    "We learned the earlier from the news.",
+    [
+     "we knew",
+     "the former",
+     "from",
+     "the news"
+    ]
+   ]
+  ],
+  "1287": [
+   [
+    "The day follows the festival.",
+    [
+     "the day",
+     "following",
+     "to the festival"
+    ]
+   ],
+   [
+    "The season followed summer.",
+    [
+     "was",
+     "the season",
+     "following",
+     "to the summer"
+    ]
+   ],
+   [
+    "The next one came from the students.",
+    [
+     "came",
+     "the next",
+     "from",
+     "the students"
+    ]
+   ]
+  ],
+  "1288": [
+   [
+    "The coming semester is important.",
+    [
+     "the semester",
+     "the coming",
+     "important"
+    ]
+   ],
+   [
+    "The coming year was full of work.",
+    [
+     "was",
+     "the year",
+     "the coming",
+     "busy",
+     "with the works"
+    ]
+   ],
+   [
+    "We expect what is coming in the future.",
+    [
+     "we expect",
+     "the coming",
+     "in",
+     "the future"
+    ]
+   ]
+  ],
+  "1289": [
+   [
+    "The newcomer is new at school.",
+    [
+     "the newcomer",
+     "new",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "The upcoming trip was long.",
+    [
+     "was",
+     "the trip",
+     "the upcoming",
+     "long"
+    ]
+   ],
+   [
+    "The arrival stood at the door.",
+    [
+     "stood",
+     "the arriving one",
+     "at",
+     "the door"
+    ]
+   ]
+  ],
+  "1290": [
+   [
+    "The director is absent today.",
+    [
+     "the director",
+     "absent",
+     "today"
+    ]
+   ],
+   [
+    "The student was absent from the lesson.",
+    [
+     "was",
+     "the student",
+     "absent",
+     "from",
+     "the lesson"
+    ]
+   ],
+   [
+    "The absentee came in the evening.",
+    [
+     "came",
+     "the absentee",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1291": [
+   [
+    "The work is usual in the factory.",
+    [
+     "the work",
+     "customary",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The usual trip was in winter.",
+    [
+     "was",
+     "the trip",
+     "the usual",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "He has the usual tools with him.",
+    [
+     "with him",
+     "the usual",
+     "of",
+     "the tools"
+    ]
+   ]
+  ],
+  "1292": [
+   [
+    "The thing is ordinary in life.",
+    [
+     "the matter",
+     "ordinary",
+     "in",
+     "the life"
+    ]
+   ],
+   [
+    "The day was ordinary at work.",
+    [
+     "was",
+     "the day",
+     "ordinary",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "We do the ordinary every morning.",
+    [
+     "we do",
+     "the ordinary",
+     "in",
+     "every",
+     "morning"
+    ]
+   ]
+  ],
+  "1293": [
+   [
+    "Life is secondary in the lesson.",
+    [
+     "the life",
+     "secondary",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "The matter was secondary in the meeting.",
+    [
+     "was",
+     "the matter",
+     "secondary",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "We mentioned the secondary in the research.",
+    [
+     "we mentioned",
+     "the secondary",
+     "in",
+     "the research"
+    ]
+   ]
+  ],
+  "1294": [
+   [
+    "Education is at university level in the city.",
+    [
+     "the education",
+     "university",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The lesson was a university one in the class.",
+    [
+     "was",
+     "the lesson",
+     "university",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "We studied the university material in the books.",
+    [
+     "we studied",
+     "the university",
+     "in",
+     "the books"
+    ]
+   ]
+  ],
+  "1295": [
+   [
+    "The decision is governmental in the country.",
+    [
+     "the decision",
+     "governmental",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "The project was governmental in the city.",
+    [
+     "was",
+     "the project",
+     "governmental",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "He mentioned the governmental in the speech.",
+    [
+     "he mentioned",
+     "the governmental",
+     "in",
+     "the speech"
+    ]
+   ]
+  ],
+  "1296": [
+   [
+    "The news is local in the newspaper.",
+    [
+     "the news",
+     "local",
+     "in",
+     "the newspaper"
+    ]
+   ],
+   [
+    "The employee was local at the café.",
+    [
+     "was",
+     "the employee",
+     "local",
+     "in",
+     "the café"
+    ]
+   ],
+   [
+    "We like the local side of the food.",
+    [
+     "we like",
+     "the local",
+     "of",
+     "the food"
+    ]
+   ]
+  ],
+  "1297": [
+   [
+    "The agreement is international between the countries.",
+    [
+     "the agreement",
+     "international",
+     "between",
+     "the countries"
+    ]
+   ],
+   [
+    "The conference was international in the capital.",
+    [
+     "was",
+     "the conference",
+     "international",
+     "in",
+     "the capital"
+    ]
+   ],
+   [
+    "He mentioned the international in the report.",
+    [
+     "he mentioned",
+     "the international",
+     "in",
+     "the report"
+    ]
+   ]
+  ],
+  "1298": [
+   [
+    "The matter is internal to the company.",
+    [
+     "the matter",
+     "internal",
+     "in",
+     "the company"
+    ]
+   ],
+   [
+    "The door was inside the building.",
+    [
+     "was",
+     "the door",
+     "internal",
+     "in",
+     "the building"
+    ]
+   ],
+   [
+    "We discussed the internal matters in the meeting.",
+    [
+     "we discussed",
+     "the internal",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1299": [
+   [
+    "The art is contemporary in the museum.",
+    [
+     "the art",
+     "contemporary",
+     "in",
+     "the museum"
+    ]
+   ],
+   [
+    "The poetry was contemporary in the magazine.",
+    [
+     "was",
+     "the poetry",
+     "contemporary",
+     "in",
+     "the magazine"
+    ]
+   ],
+   [
+    "We appreciate the contemporary in art.",
+    [
+     "we appreciate",
+     "the contemporary",
+     "of",
+     "the art"
+    ]
+   ]
+  ],
+  "1300": [
+   [
+    "The student is outstanding in the class.",
+    [
+     "the student",
+     "outstanding",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "The scholar was prominent in science.",
+    [
+     "was",
+     "the scholar",
+     "prominent",
+     "in",
+     "the science"
+    ]
+   ],
+   [
+    "He mentioned the outstanding in the report.",
+    [
+     "he mentioned",
+     "the outstanding",
+     "in",
+     "the report"
+    ]
+   ]
+  ]
+ }
+}
