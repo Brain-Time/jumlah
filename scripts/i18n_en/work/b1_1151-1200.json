@@ -1,0 +1,1705 @@
+{
+ "words": {
+  "1151": [
+   "inquire / ask",
+   "the inquiry"
+  ],
+  "1152": [
+   "summon / call in",
+   "the summoning"
+  ],
+  "1153": [
+   "move away",
+   "the distance"
+  ],
+  "1154": [
+   "be thrifty / economize",
+   "the thrift / economizing"
+  ],
+  "1155": [
+   "take place (meeting)",
+   "the taking place"
+  ],
+  "1156": [
+   "become famous",
+   "the becoming famous"
+  ],
+  "1157": [
+   "refuse / abstain",
+   "the refusal"
+  ],
+  "1158": [
+   "endure / bear",
+   "the endurance / possibility"
+  ],
+  "1159": [
+   "enjoy",
+   "the enjoyment"
+  ],
+  "1160": [
+   "be attached / cling",
+   "the attachment"
+  ],
+  "1161": [
+   "triumph / win",
+   "the victory"
+  ],
+  "1162": [
+   "contain / accommodate",
+   "the capacity / absorption"
+  ],
+  "1163": [
+   "ask for help",
+   "the request for help"
+  ],
+  "1164": [
+   "seize / take possession",
+   "the seizure"
+  ],
+  "1165": [
+   "take revenge",
+   "the revenge"
+  ],
+  "1166": [
+   "bend / curve",
+   "the bending"
+  ],
+  "1167": [
+   "calm down / trust",
+   "the calm / reassurance"
+  ],
+  "1168": [
+   "get used to",
+   "the habituation"
+  ],
+  "1169": [
+   "imagine",
+   "the imagination"
+  ],
+  "1170": [
+   "avoid / dodge",
+   "the avoidance"
+  ],
+  "1171": [
+   "gather / assemble",
+   "the gathering"
+  ],
+  "1172": [
+   "be distributed",
+   "the distribution"
+  ],
+  "1173": [
+   "own / possess",
+   "the possession"
+  ],
+  "1174": [
+   "believe / be convinced",
+   "the conviction"
+  ],
+  "1175": [
+   "join",
+   "the joining"
+  ],
+  "1176": [
+   "keep / preserve",
+   "the keeping"
+  ],
+  "1177": [
+   "be annoyed",
+   "the annoyance"
+  ],
+  "1178": [
+   "get back / recover",
+   "the recovery"
+  ],
+  "1179": [
+   "withdraw",
+   "the withdrawal"
+  ],
+  "1180": [
+   "underestimate",
+   "the underestimation"
+  ],
+  "1181": [
+   "be cautious",
+   "the caution"
+  ],
+  "1182": [
+   "extend / stretch",
+   "the extension"
+  ],
+  "1183": [
+   "overturn / flip",
+   "the overthrow / flipping"
+  ],
+  "1184": [
+   "burn / catch fire",
+   "the burning"
+  ],
+  "1185": [
+   "wash oneself / bathe",
+   "the washing"
+  ],
+  "1186": [
+   "cooperate",
+   "the cooperation"
+  ],
+  "1187": [
+   "retreat / decline",
+   "the retreat / decline"
+  ],
+  "1188": [
+   "act / behave",
+   "the action"
+  ],
+  "1189": [
+   "be imprinted",
+   "the imprint"
+  ],
+  "1190": [
+   "investigate",
+   "the investigation"
+  ],
+  "1191": [
+   "appeal to / arbitrate",
+   "the arbitration"
+  ],
+  "1192": [
+   "join",
+   "the joining"
+  ],
+  "1193": [
+   "exploit",
+   "the exploitation / yield"
+  ],
+  "1194": [
+   "be amazed",
+   "the admiration"
+  ],
+  "1195": [
+   "be proud / feel strong",
+   "the pride"
+  ],
+  "1196": [
+   "relax",
+   "the relaxation"
+  ],
+  "1197": [
+   "be alone / stand apart",
+   "the solitude"
+  ],
+  "1198": [
+   "come to / wake up",
+   "the awakening"
+  ],
+  "1199": [
+   "resolve / firmly intend",
+   "the intention"
+  ],
+  "1200": [
+   "approve / think good",
+   "the approval"
+  ]
+ },
+ "sentences": {
+  "1151": [
+   [
+    "The student asked about the time.",
+    [
+     "inquired",
+     "the student",
+     "about",
+     "the time"
+    ]
+   ],
+   [
+    "The man asked about the neighbors’ well-being.",
+    [
+     "inquired",
+     "the man",
+     "about",
+     "the condition of",
+     "the neighbors"
+    ]
+   ],
+   [
+    "We inquired about the location of the market.",
+    [
+     "we inquired",
+     "about",
+     "the place of",
+     "the market"
+    ]
+   ]
+  ],
+  "1152": [
+   [
+    "The director summoned the employees to the meeting.",
+    [
+     "summoned",
+     "the director",
+     "the employees",
+     "to",
+     "the meeting"
+    ]
+   ],
+   [
+    "The woman called the doctor to the house.",
+    [
+     "called",
+     "the woman",
+     "the doctor",
+     "to",
+     "the house"
+    ]
+   ],
+   [
+    "The judge summoned the witnesses to court.",
+    [
+     "summoned",
+     "the judge",
+     "the witnesses",
+     "to",
+     "the court"
+    ]
+   ]
+  ],
+  "1153": [
+   [
+    "The boy moved away from the fire.",
+    [
+     "moved away",
+     "the boy",
+     "from",
+     "the fire"
+    ]
+   ],
+   [
+    "The ship moved away from the coast.",
+    [
+     "moved away",
+     "the ship",
+     "from",
+     "the coast"
+    ]
+   ],
+   [
+    "We drifted away from the topic in the discussion.",
+    [
+     "we moved away",
+     "from",
+     "the topic",
+     "in",
+     "the discussion"
+    ]
+   ]
+  ],
+  "1154": [
+   [
+    "The man was thrifty in his spending.",
+    [
+     "was thrifty",
+     "the man",
+     "in",
+     "his spending"
+    ]
+   ],
+   [
+    "The woman economized when buying necessities.",
+    [
+     "economized",
+     "the woman",
+     "in",
+     "the buying of",
+     "the necessities"
+    ]
+   ],
+   [
+    "We saved water in the summer.",
+    [
+     "we economized",
+     "in",
+     "the water",
+     "in",
+     "the summer"
+    ]
+   ]
+  ],
+  "1155": [
+   [
+    "The meeting took place in the city.",
+    [
+     "took place",
+     "the meeting",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The conference took place in Cairo.",
+    [
+     "took place",
+     "the conference",
+     "in",
+     "Cairo"
+    ]
+   ],
+   [
+    "The council session took place in the big hall.",
+    [
+     "took place",
+     "the council",
+     "in",
+     "the hall",
+     "the big"
+    ]
+   ]
+  ],
+  "1156": [
+   [
+    "The singer became famous in all countries.",
+    [
+     "became famous",
+     "the singer",
+     "in",
+     "all",
+     "the countries"
+    ]
+   ],
+   [
+    "The book became well known at the university.",
+    [
+     "became famous",
+     "the book",
+     "at",
+     "the university"
+    ]
+   ],
+   [
+    "The city became famous for the beautiful mountain.",
+    [
+     "became famous",
+     "the city",
+     "for the mountain",
+     "the beautiful"
+    ]
+   ]
+  ],
+  "1157": [
+   [
+    "The man refused to smoke.",
+    [
+     "refused",
+     "the man",
+     "from",
+     "the smoking"
+    ]
+   ],
+   [
+    "The woman refused to answer.",
+    [
+     "refused",
+     "the woman",
+     "from",
+     "the answering"
+    ]
+   ],
+   [
+    "We refrained from traveling in the storm.",
+    [
+     "we refrained",
+     "from",
+     "the travel",
+     "in",
+     "the storm"
+    ]
+   ]
+  ],
+  "1158": [
+   [
+    "The soldier endured the heat in the desert.",
+    [
+     "endured",
+     "the soldier",
+     "the heat",
+     "in",
+     "the desert"
+    ]
+   ],
+   [
+    "The man bore the pain with patience.",
+    [
+     "bore",
+     "the man",
+     "the pain",
+     "with patience"
+    ]
+   ],
+   [
+    "We endured the waiting at the station.",
+    [
+     "we endured",
+     "the waiting",
+     "in",
+     "the station"
+    ]
+   ]
+  ],
+  "1159": [
+   [
+    "The man enjoyed reading in the evening.",
+    [
+     "enjoyed",
+     "the man",
+     "the reading",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The children enjoyed the trip.",
+    [
+     "enjoyed",
+     "the children",
+     "the trip"
+    ]
+   ],
+   [
+    "We enjoyed the view from the mountain.",
+    [
+     "we enjoyed",
+     "the view",
+     "from",
+     "the mountain"
+    ]
+   ]
+  ],
+  "1160": [
+   [
+    "The boy was attached to his mother.",
+    [
+     "was attached",
+     "the boy",
+     "to his mother"
+    ]
+   ],
+   [
+    "The man clung to the new idea.",
+    [
+     "clung",
+     "the man",
+     "to the idea",
+     "the new"
+    ]
+   ],
+   [
+    "The woman clung to her old life.",
+    [
+     "clung",
+     "the woman",
+     "to her life",
+     "the old"
+    ]
+   ]
+  ],
+  "1161": [
+   [
+    "The army triumphed in the battle.",
+    [
+     "triumphed",
+     "the army",
+     "in",
+     "the battle"
+    ]
+   ],
+   [
+    "The team won the game.",
+    [
+     "won",
+     "the team",
+     "in",
+     "the match"
+    ]
+   ],
+   [
+    "The truth prevailed in the end.",
+    [
+     "prevailed",
+     "the truth",
+     "in",
+     "the end"
+    ]
+   ]
+  ],
+  "1162": [
+   [
+    "The house held all the guests.",
+    [
+     "held",
+     "the house",
+     "all",
+     "the guests"
+    ]
+   ],
+   [
+    "The book covered the topic fully.",
+    [
+     "covered",
+     "the book",
+     "the topic",
+     "completely"
+    ]
+   ],
+   [
+    "The hall accommodated a hundred people.",
+    [
+     "accommodated",
+     "the hall",
+     "the hundred",
+     "individual"
+    ]
+   ]
+  ],
+  "1163": [
+   [
+    "The man asked his friend for help with the work.",
+    [
+     "asked for help",
+     "the man",
+     "his friend",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The company called on the experts for help.",
+    [
+     "asked for help",
+     "the company",
+     "the experts"
+    ]
+   ],
+   [
+    "We used the book for help in the lesson.",
+    [
+     "we used",
+     "the book",
+     "in",
+     "the lesson"
+    ]
+   ]
+  ],
+  "1164": [
+   [
+    "The army seized the city.",
+    [
+     "seized",
+     "the army",
+     "over",
+     "the city"
+    ]
+   ],
+   [
+    "Fear gripped the people.",
+    [
+     "gripped",
+     "the fear",
+     "over",
+     "the people"
+    ]
+   ],
+   [
+    "The man took hold of the bag.",
+    [
+     "seized",
+     "the man",
+     "over",
+     "the bag"
+    ]
+   ]
+  ],
+  "1165": [
+   [
+    "The man took revenge on the thief.",
+    [
+     "took revenge",
+     "the man",
+     "on",
+     "the thief"
+    ]
+   ],
+   [
+    "The woman took revenge on the oppressor.",
+    [
+     "took revenge",
+     "the woman",
+     "on",
+     "the oppressor"
+    ]
+   ],
+   [
+    "The brother took revenge on his enemy.",
+    [
+     "took revenge",
+     "the brother",
+     "on",
+     "his enemy"
+    ]
+   ]
+  ],
+  "1166": [
+   [
+    "The man bent down to pick up the pen.",
+    [
+     "bent down",
+     "the man",
+     "to pick up",
+     "the pen"
+    ]
+   ],
+   [
+    "The tree bent in the storm.",
+    [
+     "bent",
+     "the tree",
+     "in",
+     "the storm"
+    ]
+   ],
+   [
+    "The student bent over the notebook.",
+    [
+     "bent",
+     "the student",
+     "over",
+     "the notebook"
+    ]
+   ]
+  ],
+  "1167": [
+   [
+    "The man calmed down after the good news.",
+    [
+     "calmed down",
+     "the man",
+     "after",
+     "the news",
+     "the good"
+    ]
+   ],
+   [
+    "The heart was at ease at the meeting.",
+    [
+     "calmed down",
+     "the heart",
+     "at",
+     "the meeting"
+    ]
+   ],
+   [
+    "The people trusted the decision.",
+    [
+     "trusted",
+     "the people",
+     "in",
+     "the decision"
+    ]
+   ]
+  ],
+  "1168": [
+   [
+    "The man got used to getting up early.",
+    [
+     "got used",
+     "the man",
+     "to",
+     "the getting up",
+     "early"
+    ]
+   ],
+   [
+    "The boy got used to reading at night.",
+    [
+     "got used",
+     "the boy",
+     "to",
+     "the reading",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The woman got used to the daily work.",
+    [
+     "got used",
+     "the woman",
+     "to",
+     "the work",
+     "the daily"
+    ]
+   ]
+  ],
+  "1169": [
+   [
+    "The child imagined a beautiful story.",
+    [
+     "imagined",
+     "the child",
+     "a story",
+     "beautiful"
+    ]
+   ],
+   [
+    "The man imagined a better life.",
+    [
+     "imagined",
+     "the man",
+     "a life",
+     "better"
+    ]
+   ],
+   [
+    "We imagined the future on the trip.",
+    [
+     "we imagined",
+     "the future",
+     "during",
+     "the travel"
+    ]
+   ]
+  ],
+  "1170": [
+   [
+    "The man avoided the problem wisely.",
+    [
+     "avoided",
+     "the man",
+     "the problem",
+     "with wisdom"
+    ]
+   ],
+   [
+    "The car avoided the obstacle on the road.",
+    [
+     "avoided",
+     "the car",
+     "the obstacle",
+     "in",
+     "the road"
+    ]
+   ],
+   [
+    "We avoided talking about the topic.",
+    [
+     "we avoided",
+     "the talk",
+     "about",
+     "the topic"
+    ]
+   ]
+  ],
+  "1171": [
+   [
+    "The people gathered at the market.",
+    [
+     "gathered",
+     "the people",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The friends gathered around the table.",
+    [
+     "gathered",
+     "the friends",
+     "around",
+     "the table"
+    ]
+   ],
+   [
+    "The water collected in the vessel.",
+    [
+     "collected",
+     "the water",
+     "in",
+     "the container"
+    ]
+   ]
+  ],
+  "1172": [
+   [
+    "The rations were distributed among the soldiers.",
+    [
+     "were distributed",
+     "the rations",
+     "among",
+     "the soldiers"
+    ]
+   ],
+   [
+    "The profit was divided among the partners.",
+    [
+     "was distributed",
+     "the profit",
+     "among",
+     "the partners"
+    ]
+   ],
+   [
+    "The questions were distributed among the students.",
+    [
+     "were distributed",
+     "the questions",
+     "among",
+     "the students"
+    ]
+   ]
+  ],
+  "1173": [
+   [
+    "The man owned a house in the city.",
+    [
+     "owned",
+     "the man",
+     "a house",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The company owned many factories.",
+    [
+     "owned",
+     "the company",
+     "factories",
+     "many"
+    ]
+   ],
+   [
+    "The farmer owned a wide land.",
+    [
+     "owned",
+     "the farmer",
+     "a land",
+     "wide"
+    ]
+   ]
+  ],
+  "1174": [
+   [
+    "The man believed that the decision is just.",
+    [
+     "believed",
+     "the man",
+     "that",
+     "the decision",
+     "just"
+    ]
+   ],
+   [
+    "The student was convinced of the importance of the lesson.",
+    [
+     "was convinced",
+     "the student",
+     "of",
+     "the importance of",
+     "the lesson"
+    ]
+   ],
+   [
+    "The people believed the truth of the news.",
+    [
+     "believed",
+     "the people",
+     "in",
+     "the truth of",
+     "the news"
+    ]
+   ]
+  ],
+  "1175": [
+   [
+    "The boy joined the team.",
+    [
+     "joined",
+     "the boy",
+     "to",
+     "the team"
+    ]
+   ],
+   [
+    "The employee joined the union.",
+    [
+     "joined",
+     "the employee",
+     "to",
+     "the union"
+    ]
+   ],
+   [
+    "The friend joined the group.",
+    [
+     "joined",
+     "the friend",
+     "to",
+     "the group"
+    ]
+   ]
+  ],
+  "1176": [
+   [
+    "The man kept the old documents.",
+    [
+     "kept",
+     "the man",
+     "the documents",
+     "the old"
+    ]
+   ],
+   [
+    "The woman kept the valuable photos.",
+    [
+     "kept",
+     "the woman",
+     "the pictures",
+     "the valuable"
+    ]
+   ],
+   [
+    "We kept the keys in the drawer.",
+    [
+     "we kept",
+     "the keys",
+     "in",
+     "the drawer"
+    ]
+   ]
+  ],
+  "1177": [
+   [
+    "The man was annoyed by the noise.",
+    [
+     "was annoyed",
+     "the man",
+     "by",
+     "the noise"
+    ]
+   ],
+   [
+    "The boy was upset by the bad news.",
+    [
+     "was annoyed",
+     "the boy",
+     "by",
+     "the news",
+     "the bad"
+    ]
+   ],
+   [
+    "The woman was annoyed by the delay.",
+    [
+     "was annoyed",
+     "the woman",
+     "by",
+     "the delay"
+    ]
+   ]
+  ],
+  "1178": [
+   [
+    "The man got his money back from the bank.",
+    [
+     "got back",
+     "the man",
+     "his money",
+     "from",
+     "the bank"
+    ]
+   ],
+   [
+    "The company got the returned goods back.",
+    [
+     "got back",
+     "the company",
+     "the goods",
+     "the returned"
+    ]
+   ],
+   [
+    "We retrieved the bag from the train.",
+    [
+     "we retrieved",
+     "the bag",
+     "from",
+     "the train"
+    ]
+   ]
+  ],
+  "1179": [
+   [
+    "The man withdrew from public life.",
+    [
+     "withdrew",
+     "the man",
+     "the life",
+     "the public"
+    ]
+   ],
+   [
+    "The worker withdrew from work after the exhaustion.",
+    [
+     "withdrew",
+     "the worker",
+     "the work",
+     "after",
+     "the exhaustion"
+    ]
+   ],
+   [
+    "The woman withdrew from her friends in those days.",
+    [
+     "withdrew",
+     "the woman",
+     "the friends",
+     "in",
+     "these",
+     "the days"
+    ]
+   ]
+  ],
+  "1180": [
+   [
+    "The director underestimated the employee's talent.",
+    [
+     "underestimated",
+     "the director",
+     "the talent of",
+     "the employee"
+    ]
+   ],
+   [
+    "The man underestimated the danger of the trip.",
+    [
+     "underestimated",
+     "the man",
+     "the danger of",
+     "the travel"
+    ]
+   ],
+   [
+    "The boy disregarded his father's advice.",
+    [
+     "disregarded",
+     "the boy",
+     "the advice of",
+     "the father"
+    ]
+   ]
+  ],
+  "1181": [
+   [
+    "The man was careful on the long trip.",
+    [
+     "was careful",
+     "the man",
+     "on",
+     "the travel",
+     "the long"
+    ]
+   ],
+   [
+    "The commander took care in planning the battle.",
+    [
+     "took care",
+     "the commander",
+     "in",
+     "the planning of",
+     "the battle"
+    ]
+   ],
+   [
+    "The woman was careful to avoid the danger.",
+    [
+     "was careful",
+     "the woman",
+     "to avoid",
+     "the danger"
+    ]
+   ]
+  ],
+  "1182": [
+   [
+    "The road extended to the mountain.",
+    [
+     "extended",
+     "the road",
+     "to",
+     "the mountain"
+    ]
+   ],
+   [
+    "The garden stretched along the river's bank.",
+    [
+     "extended",
+     "the garden",
+     "on",
+     "the bank of",
+     "the river"
+    ]
+   ],
+   [
+    "The vacation lasted two weeks.",
+    [
+     "extended",
+     "the days of",
+     "the vacation",
+     "two weeks"
+    ]
+   ]
+  ],
+  "1183": [
+   [
+    "The car overturned on the road.",
+    [
+     "overturned",
+     "the car",
+     "in",
+     "the road"
+    ]
+   ],
+   [
+    "The glass tipped over on the table.",
+    [
+     "overturned",
+     "the glass",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "The decision was overturned at the end of the meeting.",
+    [
+     "was overturned",
+     "the decision",
+     "at",
+     "the end of",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1184": [
+   [
+    "The house burned in the big fire.",
+    [
+     "burned",
+     "the house",
+     "in",
+     "the fire",
+     "the big"
+    ]
+   ],
+   [
+    "The food burned in the kitchen.",
+    [
+     "burned",
+     "the food",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "The leaves burned in the fire.",
+    [
+     "burned",
+     "the leaves",
+     "in",
+     "the fire"
+    ]
+   ]
+  ],
+  "1185": [
+   [
+    "The man washed before prayer.",
+    [
+     "washed",
+     "the man",
+     "before",
+     "the prayer"
+    ]
+   ],
+   [
+    "The boy washed with cold water.",
+    [
+     "washed",
+     "the boy",
+     "with the water",
+     "the cold"
+    ]
+   ],
+   [
+    "We washed after the work in the field.",
+    [
+     "we washed",
+     "after",
+     "the work",
+     "in",
+     "the field"
+    ]
+   ]
+  ],
+  "1186": [
+   [
+    "The neighbors cooperated in building the wall.",
+    [
+     "cooperated",
+     "the neighbors",
+     "in",
+     "the building of",
+     "the wall"
+    ]
+   ],
+   [
+    "The students cooperated on the lesson.",
+    [
+     "cooperated",
+     "the students",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "The workers cooperated in the factory.",
+    [
+     "cooperated",
+     "the workers",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "1187": [
+   [
+    "The worker backed down from his decision.",
+    [
+     "retreated",
+     "the worker",
+     "from",
+     "his decision"
+    ]
+   ],
+   [
+    "The number fell at the market.",
+    [
+     "declined",
+     "the number",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "Strength declined after the illness.",
+    [
+     "declined",
+     "the strength",
+     "after",
+     "the illness"
+    ]
+   ]
+  ],
+  "1188": [
+   [
+    "The man acted wisely in the situation.",
+    [
+     "acted",
+     "the man",
+     "with wisdom",
+     "in",
+     "the situation"
+    ]
+   ],
+   [
+    "The employee behaved responsibly.",
+    [
+     "behaved",
+     "the employee",
+     "with responsibility"
+    ]
+   ],
+   [
+    "We acted quickly during the fire.",
+    [
+     "we acted",
+     "quickly",
+     "in",
+     "the fire"
+    ]
+   ]
+  ],
+  "1189": [
+   [
+    "The meaning imprinted itself on the student's mind.",
+    [
+     "was imprinted",
+     "the meaning",
+     "in",
+     "the mind of",
+     "the student"
+    ]
+   ],
+   [
+    "The film stuck in everyone's memory.",
+    [
+     "was imprinted",
+     "the film",
+     "in",
+     "the memory of",
+     "everyone"
+    ]
+   ],
+   [
+    "The image was printed on the paper.",
+    [
+     "was imprinted",
+     "the picture",
+     "on",
+     "the paper"
+    ]
+   ]
+  ],
+  "1190": [
+   [
+    "The judge investigated the truth fully.",
+    [
+     "investigated",
+     "the judge",
+     "the truth",
+     "completely"
+    ]
+   ],
+   [
+    "The doctor investigated the causes of the illness thoroughly.",
+    [
+     "investigated",
+     "the doctor",
+     "the causes of",
+     "the illness"
+    ]
+   ],
+   [
+    "The researcher examined the details in the lab.",
+    [
+     "investigated",
+     "the researcher",
+     "the details",
+     "in",
+     "the laboratory"
+    ]
+   ]
+  ],
+  "1191": [
+   [
+    "The two men turned to the judge.",
+    [
+     "appealed",
+     "the two men",
+     "to",
+     "the judge"
+    ]
+   ],
+   [
+    "The team deferred to the referee.",
+    [
+     "appealed",
+     "the team",
+     "to",
+     "the referee"
+    ]
+   ],
+   [
+    "We appealed to reason in the discussion.",
+    [
+     "we appealed",
+     "to",
+     "the reason",
+     "in",
+     "the discussion"
+    ]
+   ]
+  ],
+  "1192": [
+   [
+    "The soldier joined the new army.",
+    [
+     "joined",
+     "the soldier",
+     "to",
+     "the army",
+     "the new"
+    ]
+   ],
+   [
+    "The citizen joined the party.",
+    [
+     "joined",
+     "the citizen",
+     "to",
+     "the party"
+    ]
+   ],
+   [
+    "The companions joined one another.",
+    [
+     "joined",
+     "the companions",
+     "some of them",
+     "to",
+     "some"
+    ]
+   ]
+  ],
+  "1193": [
+   [
+    "The factory owner exploited the workers.",
+    [
+     "exploited",
+     "the owner of",
+     "the factory",
+     "the workers"
+    ]
+   ],
+   [
+    "The man took advantage of the opportunity for success.",
+    [
+     "took advantage of",
+     "the man",
+     "the opportunity",
+     "for the success"
+    ]
+   ],
+   [
+    "The farmer used the land in the spring.",
+    [
+     "used",
+     "the farmer",
+     "the land",
+     "in",
+     "the spring"
+    ]
+   ]
+  ],
+  "1194": [
+   [
+    "The man was amazed by the beautiful view.",
+    [
+     "was amazed",
+     "the man",
+     "by the view",
+     "the beautiful"
+    ]
+   ],
+   [
+    "The child was amazed by the new toys.",
+    [
+     "was amazed",
+     "the child",
+     "by the toys",
+     "the new"
+    ]
+   ],
+   [
+    "Those present were amazed by the speech.",
+    [
+     "were amazed",
+     "the attendees",
+     "by the speech"
+    ]
+   ]
+  ],
+  "1195": [
+   [
+    "The man took pride in his honesty.",
+    [
+     "took pride",
+     "the man",
+     "in his honesty"
+    ]
+   ],
+   [
+    "The worker took pride in his meticulous work.",
+    [
+     "took pride",
+     "the worker",
+     "in his work",
+     "the meticulous"
+    ]
+   ],
+   [
+    "The people took pride in their homeland.",
+    [
+     "took pride",
+     "the people",
+     "in their homeland"
+    ]
+   ]
+  ],
+  "1196": [
+   [
+    "The man relaxed after the long work.",
+    [
+     "relaxed",
+     "the man",
+     "after",
+     "the work",
+     "the long"
+    ]
+   ],
+   [
+    "The body relaxed in the warm water.",
+    [
+     "relaxed",
+     "the body",
+     "in",
+     "the water",
+     "the warm"
+    ]
+   ],
+   [
+    "The workers relaxed during the vacation.",
+    [
+     "relaxed",
+     "the workers",
+     "in",
+     "the vacation"
+    ]
+   ]
+  ],
+  "1197": [
+   [
+    "The man was alone in the room.",
+    [
+     "was alone",
+     "the man",
+     "in",
+     "the room"
+    ]
+   ],
+   [
+    "The artist was alone with his work in the studio.",
+    [
+     "was alone",
+     "the artist",
+     "with his work",
+     "in",
+     "the studio"
+    ]
+   ],
+   [
+    "The boy stayed apart from his friends in the evening.",
+    [
+     "stayed alone",
+     "the boy",
+     "from",
+     "his friends",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1198": [
+   [
+    "The man woke from deep sleep.",
+    [
+     "woke",
+     "the man",
+     "from",
+     "the sleep",
+     "the deep"
+    ]
+   ],
+   [
+    "The child woke from the dream.",
+    [
+     "woke",
+     "the child",
+     "from",
+     "the dream"
+    ]
+   ],
+   [
+    "The woman came to from the faint at the hospital.",
+    [
+     "came to",
+     "the woman",
+     "from",
+     "the fainting",
+     "in",
+     "the hospital"
+    ]
+   ]
+  ],
+  "1199": [
+   [
+    "The man resolved to learn the language.",
+    [
+     "resolved",
+     "the man",
+     "on",
+     "the learning of",
+     "the language"
+    ]
+   ],
+   [
+    "The student resolved to work hard in the lesson.",
+    [
+     "resolved",
+     "the student",
+     "on",
+     "the diligence",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "We resolved to travel in the summer.",
+    [
+     "we resolved",
+     "on",
+     "the travel",
+     "in",
+     "the summer"
+    ]
+   ]
+  ],
+  "1200": [
+   [
+    "The director liked the employee's idea.",
+    [
+     "approved",
+     "the director",
+     "the idea of",
+     "the employee"
+    ]
+   ],
+   [
+    "The audience applauded the performance in the theater.",
+    [
+     "approved",
+     "the audience",
+     "the performance",
+     "in",
+     "the theater"
+    ]
+   ],
+   [
+    "The father approved of his son's behavior.",
+    [
+     "approved",
+     "the father",
+     "the conduct of",
+     "his son"
+    ]
+   ]
+  ]
+ }
+}
