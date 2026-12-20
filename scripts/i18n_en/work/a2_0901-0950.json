@@ -1,0 +1,1645 @@
+{
+ "words": {
+  "901": [
+   "delicate / thin"
+  ],
+  "902": [
+   "thick / coarse"
+  ],
+  "903": [
+   "thin / slim"
+  ],
+  "904": [
+   "fat / stout"
+  ],
+  "905": [
+   "sluggish / inactive"
+  ],
+  "906": [
+   "loving / affectionate"
+  ],
+  "907": [
+   "severe / intense"
+  ],
+  "908": [
+   "easy / slight"
+  ],
+  "909": [
+   "venerable / great"
+  ],
+  "910": [
+   "take / adopt",
+   "taking"
+  ],
+  "911": [
+   "extract / take out",
+   "extraction"
+  ],
+  "912": [
+   "reach / comprehend",
+   "reaching"
+  ],
+  "913": [
+   "respond / answer",
+   "response"
+  ],
+  "914": [
+   "express",
+   "expression"
+  ],
+  "915": [
+   "regard as / consider",
+   "consideration"
+  ],
+  "916": [
+   "contain / comprise",
+   "containing"
+  ],
+  "917": [
+   "include / join together",
+   "joining"
+  ],
+  "918": [
+   "contain",
+   "containing"
+  ],
+  "919": [
+   "pull / draw",
+   "pulling"
+  ],
+  "920": [
+   "pull / attract",
+   "attraction"
+  ],
+  "921": [
+   "throw",
+   "throwing"
+  ],
+  "922": [
+   "publish / spread",
+   "publication"
+  ],
+  "923": [
+   "spread",
+   "spreading"
+  ],
+  "924": [
+   "rely on",
+   "reliance"
+  ],
+  "925": [
+   "lean on / be based on",
+   "support"
+  ],
+  "926": [
+   "face / confront",
+   "confrontation"
+  ],
+  "927": [
+   "dedicate / specialize",
+   "dedication"
+  ],
+  "928": [
+   "invest / make use of",
+   "investment"
+  ],
+  "929": [
+   "be content / suffice",
+   "sufficiency"
+  ],
+  "930": [
+   "decrease / lack",
+   "shortage"
+  ],
+  "931": [
+   "widen / expand",
+   "expansion"
+  ],
+  "932": [
+   "exceed",
+   "exceeding"
+  ],
+  "933": [
+   "cross",
+   "crossing"
+  ],
+  "934": [
+   "please / impress",
+   "pleasing"
+  ],
+  "935": [
+   "smile",
+   "smiling"
+  ],
+  "936": [
+   "bid farewell",
+   "farewell"
+  ],
+  "937": [
+   "celebrate",
+   "celebration"
+  ],
+  "938": [
+   "hunt / catch",
+   "hunting"
+  ],
+  "939": [
+   "host / invite",
+   "hospitality"
+  ],
+  "940": [
+   "discuss",
+   "discussion"
+  ],
+  "941": [
+   "consult",
+   "consultation"
+  ],
+  "942": [
+   "contribute",
+   "contribution"
+  ],
+  "943": [
+   "transform / redirect",
+   "transformation"
+  ],
+  "944": [
+   "airplane"
+  ],
+  "945": [
+   "currency"
+  ],
+  "946": [
+   "contract"
+  ],
+  "947": [
+   "agreement"
+  ],
+  "948": [
+   "loan / credit"
+  ],
+  "949": [
+   "equality"
+  ],
+  "950": [
+   "justice"
+  ]
+ },
+ "sentences": {
+  "901": [
+   [
+    "The fabric is thin.",
+    [
+     "the fabric",
+     "thin"
+    ]
+   ],
+   [
+    "The paper is thin.",
+    [
+     "the paper",
+     "thin"
+    ]
+   ],
+   [
+    "The young man was gentle.",
+    [
+     "was",
+     "the young man",
+     "gentle"
+    ]
+   ]
+  ],
+  "902": [
+   [
+    "The wall is thick.",
+    [
+     "the wall",
+     "thick"
+    ]
+   ],
+   [
+    "The rope is thick and strong.",
+    [
+     "the rope",
+     "thick",
+     "and strong"
+    ]
+   ],
+   [
+    "The man's voice is rough.",
+    [
+     "the voice of",
+     "the man",
+     "rough"
+    ]
+   ]
+  ],
+  "903": [
+   [
+    "The boy is slim.",
+    [
+     "the boy",
+     "slim"
+    ]
+   ],
+   [
+    "The slim young man runs fast.",
+    [
+     "the young man",
+     "the slim",
+     "runs",
+     "quickly"
+    ]
+   ],
+   [
+    "The man was thin from the trip.",
+    [
+     "was",
+     "the man",
+     "thin",
+     "from",
+     "the travel"
+    ]
+   ]
+  ],
+  "904": [
+   [
+    "The man is fat.",
+    [
+     "the man",
+     "fat"
+    ]
+   ],
+   [
+    "The fat cat eats a lot.",
+    [
+     "the cat",
+     "the fat",
+     "eats",
+     "a lot"
+    ]
+   ],
+   [
+    "The stout man needs exercise.",
+    [
+     "the man",
+     "the stout",
+     "needs",
+     "to",
+     "the sport"
+    ]
+   ]
+  ],
+  "905": [
+   [
+    "The worker is sluggish at work.",
+    [
+     "the worker",
+     "sluggish",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The lazy student does not succeed.",
+    [
+     "the student",
+     "the lazy",
+     "not",
+     "succeeds"
+    ]
+   ],
+   [
+    "People dislike the lazy person.",
+    [
+     "the people",
+     "dislike",
+     "the lazy one"
+    ]
+   ]
+  ],
+  "906": [
+   [
+    "The man is kind to people.",
+    [
+     "the man",
+     "kind",
+     "with",
+     "the people"
+    ]
+   ],
+   [
+    "The neighbor is affectionate with the children.",
+    [
+     "the neighbor",
+     "affectionate",
+     "with",
+     "the children"
+    ]
+   ],
+   [
+    "The mother is loving toward her child.",
+    [
+     "the mother",
+     "loving",
+     "with",
+     "her child"
+    ]
+   ]
+  ],
+  "907": [
+   [
+    "The cold is severe in winter.",
+    [
+     "the cold",
+     "severe",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The rain was heavy at night.",
+    [
+     "was",
+     "the rain",
+     "heavy",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The sick man's pain is severe.",
+    [
+     "the pain",
+     "severe",
+     "with",
+     "the sick man"
+    ]
+   ]
+  ],
+  "908": [
+   [
+    "The work is easy.",
+    [
+     "the work",
+     "easy"
+    ]
+   ],
+   [
+    "The matter is easy.",
+    [
+     "the matter",
+     "easy"
+    ]
+   ],
+   [
+    "This is not a small thing.",
+    [
+     "this",
+     "is not",
+     "a thing",
+     "small"
+    ]
+   ]
+  ],
+  "909": [
+   [
+    "The great deed impresses people.",
+    [
+     "the deed",
+     "the great",
+     "impresses",
+     "the people"
+    ]
+   ],
+   [
+    "The matter is grave in the eyes of the people.",
+    [
+     "the matter",
+     "grave",
+     "in",
+     "the eyes of",
+     "the people"
+    ]
+   ],
+   [
+    "The man was respected among the people.",
+    [
+     "was",
+     "the man",
+     "respected",
+     "among",
+     "the people"
+    ]
+   ]
+  ],
+  "910": [
+   [
+    "The man made a decision.",
+    [
+     "took",
+     "the man",
+     "a decision"
+    ]
+   ],
+   [
+    "The government took a new measure.",
+    [
+     "took",
+     "the government",
+     "a measure",
+     "new"
+    ]
+   ],
+   [
+    "We took this house as our home.",
+    [
+     "we took",
+     "this",
+     "the house",
+     "a dwelling"
+    ]
+   ]
+  ],
+  "911": [
+   [
+    "The man took the key out of his pocket.",
+    [
+     "took out",
+     "the man",
+     "the key",
+     "from",
+     "the pocket"
+    ]
+   ],
+   [
+    "The woman took the book out of the bag.",
+    [
+     "took out",
+     "the woman",
+     "the book",
+     "from",
+     "the bag"
+    ]
+   ],
+   [
+    "We drew water from the well.",
+    [
+     "we drew out",
+     "the water",
+     "from",
+     "the well"
+    ]
+   ]
+  ],
+  "912": [
+   [
+    "The man grasped the truth after reflection.",
+    [
+     "grasped",
+     "the man",
+     "the truth",
+     "after",
+     "the thought"
+    ]
+   ],
+   [
+    "We caught the train in time.",
+    [
+     "we caught",
+     "the train",
+     "on time"
+    ]
+   ],
+   [
+    "The student understood the meaning of the lesson.",
+    [
+     "understood",
+     "the student",
+     "the meaning of",
+     "the lesson"
+    ]
+   ]
+  ],
+  "913": [
+   [
+    "The man answered the call.",
+    [
+     "responded",
+     "the man",
+     "to the call"
+    ]
+   ],
+   [
+    "The government met the demands of the people.",
+    [
+     "responded",
+     "the government",
+     "to the demands of",
+     "the people"
+    ]
+   ],
+   [
+    "We accepted the friend’s invitation.",
+    [
+     "we responded",
+     "to the invitation of",
+     "the friend"
+    ]
+   ]
+  ],
+  "914": [
+   [
+    "The man expressed his idea.",
+    [
+     "expressed",
+     "the man",
+     "about",
+     "his idea"
+    ]
+   ],
+   [
+    "The girl expressed her happiness by laughing.",
+    [
+     "expressed",
+     "the girl",
+     "about",
+     "her happiness",
+     "with the laughter"
+    ]
+   ],
+   [
+    "We expressed our opinion in the meeting.",
+    [
+     "we expressed",
+     "about",
+     "our opinion",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "915": [
+   [
+    "The man considered the topic important.",
+    [
+     "considered",
+     "the man",
+     "the topic",
+     "important"
+    ]
+   ],
+   [
+    "We considered the trip necessary.",
+    [
+     "we considered",
+     "the travel",
+     "necessary"
+    ]
+   ],
+   [
+    "The people regarded the man as a leader.",
+    [
+     "regarded",
+     "the people",
+     "the man",
+     "a leader"
+    ]
+   ]
+  ],
+  "916": [
+   [
+    "The book contained five chapters.",
+    [
+     "contained",
+     "the book",
+     "upon",
+     "five",
+     "chapters"
+    ]
+   ],
+   [
+    "The meeting included a long discussion.",
+    [
+     "included",
+     "the meeting",
+     "upon",
+     "a discussion",
+     "long"
+    ]
+   ],
+   [
+    "The house comprised three rooms.",
+    [
+     "comprised",
+     "the house",
+     "upon",
+     "three",
+     "rooms"
+    ]
+   ]
+  ],
+  "917": [
+   [
+    "The book included many stories.",
+    [
+     "included",
+     "the book",
+     "stories",
+     "many"
+    ]
+   ],
+   [
+    "The group included five members.",
+    [
+     "included",
+     "the group",
+     "five",
+     "members"
+    ]
+   ],
+   [
+    "The man pressed his child to his chest.",
+    [
+     "embraced",
+     "the man",
+     "his child",
+     "to",
+     "his chest"
+    ]
+   ]
+  ],
+  "918": [
+   [
+    "The box contained valuable things.",
+    [
+     "contained",
+     "the box",
+     "upon",
+     "things",
+     "valuable"
+    ]
+   ],
+   [
+    "The garden contained many trees.",
+    [
+     "contained",
+     "the garden",
+     "upon",
+     "trees",
+     "many"
+    ]
+   ],
+   [
+    "The lesson contained clear examples.",
+    [
+     "contained",
+     "the lesson",
+     "upon",
+     "examples",
+     "clear"
+    ]
+   ]
+  ],
+  "919": [
+   [
+    "The man pulled the rope.",
+    [
+     "pulled",
+     "the man",
+     "the rope"
+    ]
+   ],
+   [
+    "The woman pulled the chair to the door.",
+    [
+     "pulled",
+     "the woman",
+     "the chair",
+     "to",
+     "the door"
+    ]
+   ],
+   [
+    "We withdrew the money from the bank.",
+    [
+     "we withdrew",
+     "the money",
+     "from",
+     "the bank"
+    ]
+   ]
+  ],
+  "920": [
+   [
+    "The man pulled the cart with the rope.",
+    [
+     "pulled",
+     "the man",
+     "the cart",
+     "with the rope"
+    ]
+   ],
+   [
+    "The magnet attracted the iron.",
+    [
+     "attracted",
+     "the magnet",
+     "the iron",
+     "to itself"
+    ]
+   ],
+   [
+    "The man pulled the child's hand toward himself.",
+    [
+     "pulled",
+     "the man",
+     "the hand of",
+     "the child",
+     "toward him"
+    ]
+   ]
+  ],
+  "921": [
+   [
+    "The boy threw the stone into the sea.",
+    [
+     "threw",
+     "the boy",
+     "the stone",
+     "into",
+     "the sea"
+    ]
+   ],
+   [
+    "The teacher put the question to the students.",
+    [
+     "put",
+     "the teacher",
+     "the question",
+     "to",
+     "the students"
+    ]
+   ],
+   [
+    "We threw the trash into the basket.",
+    [
+     "we threw",
+     "the trash",
+     "in",
+     "the basket"
+    ]
+   ]
+  ],
+  "922": [
+   [
+    "The author published a new book.",
+    [
+     "published",
+     "the author",
+     "a book",
+     "new"
+    ]
+   ],
+   [
+    "The newspaper published the news.",
+    [
+     "published",
+     "the newspaper",
+     "the news"
+    ]
+   ],
+   [
+    "We spread knowledge among the people.",
+    [
+     "we spread",
+     "the knowledge",
+     "among",
+     "the people"
+    ]
+   ]
+  ],
+  "923": [
+   [
+    "The news spread in the city.",
+    [
+     "spread",
+     "the news",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The culture spread among the youth.",
+    [
+     "spread",
+     "the culture",
+     "among",
+     "the youth"
+    ]
+   ],
+   [
+    "The light spread everywhere.",
+    [
+     "spread",
+     "the light",
+     "in",
+     "every",
+     "place"
+    ]
+   ]
+  ],
+  "924": [
+   [
+    "The man relied on himself.",
+    [
+     "relied",
+     "the man",
+     "on",
+     "himself"
+    ]
+   ],
+   [
+    "The family relied on farming.",
+    [
+     "relied",
+     "the family",
+     "on",
+     "the farming"
+    ]
+   ],
+   [
+    "We relied on the map during the trip.",
+    [
+     "we relied",
+     "on",
+     "the map",
+     "on",
+     "the travel"
+    ]
+   ]
+  ],
+  "925": [
+   [
+    "The man leaned on the wall.",
+    [
+     "leaned",
+     "the man",
+     "on",
+     "the wall"
+    ]
+   ],
+   [
+    "The woman leaned on the cane.",
+    [
+     "leaned",
+     "the woman",
+     "on",
+     "the cane"
+    ]
+   ],
+   [
+    "We drew on experience at work.",
+    [
+     "we relied",
+     "on",
+     "the experience",
+     "in",
+     "the work"
+    ]
+   ]
+  ],
+  "926": [
+   [
+    "The man faced the difficulties with patience.",
+    [
+     "faced",
+     "the man",
+     "the difficulties",
+     "with patience"
+    ]
+   ],
+   [
+    "The woman faced the problem with intelligence.",
+    [
+     "faced",
+     "the woman",
+     "the problem",
+     "with intelligence"
+    ]
+   ],
+   [
+    "We met the guest at the door.",
+    [
+     "we met",
+     "the guest",
+     "at",
+     "the door"
+    ]
+   ]
+  ],
+  "927": [
+   [
+    "The man set aside time for reading.",
+    [
+     "dedicated",
+     "the man",
+     "time",
+     "for reading"
+    ]
+   ],
+   [
+    "The government allocated money to the schools.",
+    [
+     "allocated",
+     "the government",
+     "money",
+     "to the schools"
+    ]
+   ],
+   [
+    "We set this room aside for guests.",
+    [
+     "we dedicated",
+     "this",
+     "the room",
+     "for the guests"
+    ]
+   ]
+  ],
+  "928": [
+   [
+    "The man invested his money in trade.",
+    [
+     "invested",
+     "the man",
+     "his money",
+     "in",
+     "the trade"
+    ]
+   ],
+   [
+    "The company invested in the factory.",
+    [
+     "invested",
+     "the company",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "We made good use of the time for learning.",
+    [
+     "we invested",
+     "the time",
+     "in",
+     "the learning"
+    ]
+   ]
+  ],
+  "929": [
+   [
+    "The man was content with little.",
+    [
+     "was content",
+     "the man",
+     "with the little"
+    ]
+   ],
+   [
+    "The woman was satisfied with this amount.",
+    [
+     "was satisfied",
+     "the woman",
+     "with this",
+     "the amount"
+    ]
+   ],
+   [
+    "We were satisfied with the short answer.",
+    [
+     "we were satisfied",
+     "with the answer",
+     "short"
+    ]
+   ]
+  ],
+  "930": [
+   [
+    "The water in the well decreased.",
+    [
+     "decreased",
+     "the water",
+     "in",
+     "the well"
+    ]
+   ],
+   [
+    "Prices fell after the holiday.",
+    [
+     "decreased",
+     "the prices",
+     "after",
+     "the holiday"
+    ]
+   ],
+   [
+    "We ran short of wheat this year.",
+    [
+     "was lacking",
+     "with us",
+     "the wheat",
+     "this",
+     "year"
+    ]
+   ]
+  ],
+  "931": [
+   [
+    "The road became wider after the repair.",
+    [
+     "became wider",
+     "the road",
+     "after",
+     "the repair"
+    ]
+   ],
+   [
+    "The city expanded in recent years.",
+    [
+     "expanded",
+     "the city",
+     "in",
+     "the years",
+     "the last"
+    ]
+   ],
+   [
+    "The house became more spacious after the extension.",
+    [
+     "became more spacious",
+     "the house",
+     "after",
+     "the addition"
+    ]
+   ]
+  ],
+  "932": [
+   [
+    "The number of students exceeded five hundred.",
+    [
+     "exceeded",
+     "the number of",
+     "the students",
+     "five hundred"
+    ]
+   ],
+   [
+    "Expenses exceeded income.",
+    [
+     "exceeded",
+     "the expenses",
+     "the income"
+    ]
+   ],
+   [
+    "We overcame the problems with patience.",
+    [
+     "we overcame",
+     "the problems",
+     "with patience"
+    ]
+   ]
+  ],
+  "933": [
+   [
+    "The man crossed the river by boat.",
+    [
+     "crossed",
+     "the man",
+     "the river",
+     "by boat"
+    ]
+   ],
+   [
+    "The car crossed the bridge.",
+    [
+     "crossed",
+     "the car",
+     "the bridge"
+    ]
+   ],
+   [
+    "We crossed the desert in three days.",
+    [
+     "we crossed",
+     "the desert",
+     "in",
+     "three",
+     "days"
+    ]
+   ]
+  ],
+  "934": [
+   [
+    "I liked this book.",
+    [
+     "this",
+     "the book",
+     "pleased me"
+    ]
+   ],
+   [
+    "The gift impressed the woman.",
+    [
+     "the gift",
+     "impressed",
+     "the woman"
+    ]
+   ],
+   [
+    "The beautiful view pleased us.",
+    [
+     "pleased us",
+     "the view",
+     "beautiful"
+    ]
+   ]
+  ],
+  "935": [
+   [
+    "The boy smiled at his mother.",
+    [
+     "smiled",
+     "the boy",
+     "at his mother"
+    ]
+   ],
+   [
+    "The woman smiled with happiness.",
+    [
+     "smiled",
+     "the woman",
+     "with happiness"
+    ]
+   ],
+   [
+    "We smiled at the meeting.",
+    [
+     "we smiled",
+     "at",
+     "the meeting"
+    ]
+   ]
+  ],
+  "936": [
+   [
+    "The man said goodbye to his friend at the airport.",
+    [
+     "said goodbye to",
+     "the man",
+     "his friend",
+     "in",
+     "the airport"
+    ]
+   ],
+   [
+    "The family saw the guests off at the door.",
+    [
+     "said goodbye to",
+     "the family",
+     "the guests",
+     "at",
+     "the door"
+    ]
+   ],
+   [
+    "We said goodbye to our friends at the station.",
+    [
+     "we said goodbye to",
+     "our friends",
+     "in",
+     "the station"
+    ]
+   ]
+  ],
+  "937": [
+   [
+    "The people celebrated the holiday in the square.",
+    [
+     "celebrated",
+     "the people",
+     "the holiday",
+     "in",
+     "the square"
+    ]
+   ],
+   [
+    "The family celebrated their son's wedding.",
+    [
+     "celebrated",
+     "the family",
+     "the wedding of",
+     "her son"
+    ]
+   ],
+   [
+    "We celebrated the success at school.",
+    [
+     "we celebrated",
+     "the success",
+     "in",
+     "the school"
+    ]
+   ]
+  ],
+  "938": [
+   [
+    "The fisherman caught fish from the sea.",
+    [
+     "caught",
+     "the fisherman",
+     "the fish",
+     "from",
+     "the sea"
+    ]
+   ],
+   [
+    "The cat caught the mouse at night.",
+    [
+     "caught",
+     "the cat",
+     "the mouse",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "We caught a bird in the forest.",
+    [
+     "we caught",
+     "a bird",
+     "in",
+     "the forest"
+    ]
+   ]
+  ],
+  "939": [
+   [
+    "The man hosted his guests in his house.",
+    [
+     "hosted",
+     "the man",
+     "his guests",
+     "in",
+     "his house"
+    ]
+   ],
+   [
+    "The family invited the neighbor to lunch.",
+    [
+     "invited",
+     "the family",
+     "the neighbor",
+     "to",
+     "the lunch"
+    ]
+   ],
+   [
+    "We hosted our friends during the vacation.",
+    [
+     "we hosted",
+     "the friends",
+     "in",
+     "the vacation"
+    ]
+   ]
+  ],
+  "940": [
+   [
+    "The scientists discussed the topic in the meeting.",
+    [
+     "discussed",
+     "the scientists",
+     "the topic",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The committee discussed the project carefully.",
+    [
+     "discussed",
+     "the committee",
+     "the project",
+     "with care"
+    ]
+   ],
+   [
+    "We discussed the matter with the director.",
+    [
+     "we discussed",
+     "the matter",
+     "with",
+     "the director"
+    ]
+   ]
+  ],
+  "941": [
+   [
+    "The man consulted the doctor about the illness.",
+    [
+     "consulted",
+     "the man",
+     "the doctor",
+     "about",
+     "the illness"
+    ]
+   ],
+   [
+    "The woman consulted the teacher about the book.",
+    [
+     "consulted",
+     "the woman",
+     "the teacher",
+     "about",
+     "the book"
+    ]
+   ],
+   [
+    "We consulted the expert before the decision.",
+    [
+     "we consulted",
+     "the expert",
+     "before",
+     "the decision"
+    ]
+   ]
+  ],
+  "942": [
+   [
+    "The man contributed to building the school.",
+    [
+     "contributed",
+     "the man",
+     "to",
+     "the building of",
+     "the school"
+    ]
+   ],
+   [
+    "The woman contributed to the charity work.",
+    [
+     "contributed",
+     "the woman",
+     "to",
+     "the work",
+     "the charitable"
+    ]
+   ],
+   [
+    "We contributed to the aid after the event.",
+    [
+     "we contributed",
+     "to",
+     "the aid",
+     "after",
+     "the event"
+    ]
+   ]
+  ],
+  "943": [
+   [
+    "The man turned the farm into a garden.",
+    [
+     "transformed",
+     "the man",
+     "the farm",
+     "into",
+     "a garden"
+    ]
+   ],
+   [
+    "The company diverted the road in another direction.",
+    [
+     "diverted",
+     "the company",
+     "the road",
+     "to",
+     "a direction",
+     "another"
+    ]
+   ],
+   [
+    "We turned words into action.",
+    [
+     "we turned",
+     "the talk",
+     "into",
+     "action"
+    ]
+   ]
+  ],
+  "944": [
+   [
+    "The airplane is big and beautiful.",
+    [
+     "the airplane",
+     "big",
+     "and beautiful"
+    ]
+   ],
+   [
+    "We flew to Cairo by plane.",
+    [
+     "we traveled",
+     "by plane",
+     "to",
+     "Cairo"
+    ]
+   ],
+   [
+    "The plane landed at the airport.",
+    [
+     "landed",
+     "the airplane",
+     "in",
+     "the airport"
+    ]
+   ]
+  ],
+  "945": [
+   [
+    "Currency is important in trade.",
+    [
+     "the currency",
+     "important",
+     "in",
+     "the trade"
+    ]
+   ],
+   [
+    "We exchanged the currency at the bank before the trip.",
+    [
+     "we exchanged",
+     "the currency",
+     "in",
+     "the bank",
+     "before",
+     "the travel"
+    ]
+   ],
+   [
+    "Every country has its own currency.",
+    [
+     "every",
+     "a country",
+     "it has",
+     "a currency",
+     "its own"
+    ]
+   ]
+  ],
+  "946": [
+   [
+    "The contract is new.",
+    [
+     "the contract",
+     "new"
+    ]
+   ],
+   [
+    "The man signed the contract with the company.",
+    [
+     "signed",
+     "the man",
+     "the contract",
+     "with",
+     "the company"
+    ]
+   ],
+   [
+    "We read the contract before signing.",
+    [
+     "we read",
+     "the contract",
+     "before",
+     "the signing"
+    ]
+   ]
+  ],
+  "947": [
+   [
+    "The agreement between them is new.",
+    [
+     "the agreement",
+     "new",
+     "between them"
+    ]
+   ],
+   [
+    "The workers acted according to the agreement.",
+    [
+     "worked",
+     "the workers",
+     "according to the agreement"
+    ]
+   ],
+   [
+    "The agreement was clear.",
+    [
+     "was",
+     "the agreement",
+     "clear"
+    ]
+   ]
+  ],
+  "948": [
+   [
+    "The loan comes from the bank.",
+    [
+     "the loan",
+     "from",
+     "the bank"
+    ]
+   ],
+   [
+    "The man took out a loan to buy the house.",
+    [
+     "took",
+     "the man",
+     "a loan",
+     "for the purchase of",
+     "the house"
+    ]
+   ],
+   [
+    "We repaid the loan on time.",
+    [
+     "we repaid",
+     "the loan",
+     "on time"
+    ]
+   ]
+  ],
+  "949": [
+   [
+    "Equality among people is important.",
+    [
+     "the equality",
+     "among",
+     "the people",
+     "important"
+    ]
+   ],
+   [
+    "People demand equality.",
+    [
+     "demand",
+     "the people",
+     "equality"
+    ]
+   ],
+   [
+    "Islam teaches equality among people.",
+    [
+     "Islam",
+     "teaches",
+     "the equality",
+     "among",
+     "the people"
+    ]
+   ]
+  ],
+  "950": [
+   [
+    "Justice is important in judgment.",
+    [
+     "the justice",
+     "important",
+     "in",
+     "the judgment"
+    ]
+   ],
+   [
+    "The judge rules with justice.",
+    [
+     "rules",
+     "the judge",
+     "with justice"
+    ]
+   ],
+   [
+    "We need justice everywhere.",
+    [
+     "we need",
+     "the justice",
+     "in",
+     "every",
+     "place"
+    ]
+   ]
+  ]
+ }
+}
