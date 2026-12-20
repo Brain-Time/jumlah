@@ -1,0 +1,1531 @@
+{
+ "words": {
+  "751": [
+   "revolution / uprising"
+  ],
+  "752": [
+   "society"
+  ],
+  "753": [
+   "state"
+  ],
+  "754": [
+   "government"
+  ],
+  "755": [
+   "trip / journey"
+  ],
+  "756": [
+   "travel"
+  ],
+  "757": [
+   "travel party / companions"
+  ],
+  "758": [
+   "visit"
+  ],
+  "759": [
+   "countries / land (pl.)"
+  ],
+  "760": [
+   "nation / community"
+  ],
+  "761": [
+   "people (nation)"
+  ],
+  "762": [
+   "group / community"
+  ],
+  "763": [
+   "center"
+  ],
+  "764": [
+   "occasion / opportunity"
+  ],
+  "765": [
+   "meeting / memo"
+  ],
+  "766": [
+   "match / competition"
+  ],
+  "767": [
+   "tourism"
+  ],
+  "768": [
+   "tourist"
+  ],
+  "769": [
+   "human being"
+  ],
+  "770": [
+   "people"
+  ],
+  "771": [
+   "generation"
+  ],
+  "772": [
+   "philosophy"
+  ],
+  "773": [
+   "habit / custom"
+  ],
+  "774": [
+   "industry / craft"
+  ],
+  "775": [
+   "agriculture"
+  ],
+  "776": [
+   "almond"
+  ],
+  "777": [
+   "century"
+  ],
+  "778": [
+   "clan / tribe"
+  ],
+  "779": [
+   "edge / rim"
+  ],
+  "780": [
+   "cucumber"
+  ],
+  "781": [
+   "vegetables"
+  ],
+  "782": [
+   "fruit"
+  ],
+  "783": [
+   "sweets / dessert"
+  ],
+  "784": [
+   "broth / soup"
+  ],
+  "785": [
+   "onion"
+  ],
+  "786": [
+   "garlic"
+  ],
+  "787": [
+   "butcher"
+  ],
+  "788": [
+   "baker"
+  ],
+  "789": [
+   "carpenter"
+  ],
+  "790": [
+   "blacksmith"
+  ],
+  "791": [
+   "tailor"
+  ],
+  "792": [
+   "hunter / fisherman"
+  ],
+  "793": [
+   "builder / mason"
+  ],
+  "794": [
+   "fishmonger"
+  ],
+  "795": [
+   "wide / spacious"
+  ],
+  "796": [
+   "narrow / tight"
+  ],
+  "797": [
+   "ready / prepared"
+  ],
+  "798": [
+   "personal"
+  ],
+  "799": [
+   "sir / master"
+  ],
+  "800": [
+   "original / genuine"
+  ]
+ },
+ "sentences": {
+  "751": [
+   [
+    "The revolution changed the country.",
+    [
+     "the revolution",
+     "changed",
+     "the country"
+    ]
+   ],
+   [
+    "The revolution began in the city.",
+    [
+     "began",
+     "the revolution",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The historian wrote about the revolution.",
+    [
+     "wrote",
+     "the historian",
+     "about",
+     "the revolution"
+    ]
+   ]
+  ],
+  "752": [
+   [
+    "The society in this city is large.",
+    [
+     "the society",
+     "large",
+     "in",
+     "this",
+     "city"
+    ]
+   ],
+   [
+    "The man serves society with his work.",
+    [
+     "serves",
+     "the man",
+     "the society",
+     "with his work"
+    ]
+   ],
+   [
+    "The law protects society.",
+    [
+     "the law",
+     "protects",
+     "upon",
+     "the society"
+    ]
+   ]
+  ],
+  "753": [
+   [
+    "The state is big and rich.",
+    [
+     "the state",
+     "big",
+     "and rich"
+    ]
+   ],
+   [
+    "We love our state.",
+    [
+     "we love",
+     "our state"
+    ]
+   ],
+   [
+    "The president traveled to another state.",
+    [
+     "traveled",
+     "the president",
+     "to",
+     "a state",
+     "another"
+    ]
+   ]
+  ],
+  "754": [
+   [
+    "The government is new.",
+    [
+     "the government",
+     "new"
+    ]
+   ],
+   [
+    "The man worked in the government.",
+    [
+     "worked",
+     "the man",
+     "in",
+     "the government"
+    ]
+   ],
+   [
+    "The government built new schools.",
+    [
+     "built",
+     "the government",
+     "schools",
+     "new"
+    ]
+   ]
+  ],
+  "755": [
+   [
+    "The trip is long and beautiful.",
+    [
+     "the trip",
+     "long",
+     "and beautiful"
+    ]
+   ],
+   [
+    "We began the trip in the morning.",
+    [
+     "we began",
+     "the trip",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "We love the sea voyage.",
+    [
+     "we love",
+     "the trip of",
+     "the sea"
+    ]
+   ]
+  ],
+  "756": [
+   [
+    "The trip is long this time.",
+    [
+     "the travel",
+     "long",
+     "this",
+     "time"
+    ]
+   ],
+   [
+    "The trip lasted three days.",
+    [
+     "lasted",
+     "the travel",
+     "three",
+     "days"
+    ]
+   ],
+   [
+    "We love traveling in spring.",
+    [
+     "we love",
+     "the travel",
+     "in",
+     "the spring"
+    ]
+   ]
+  ],
+  "757": [
+   [
+    "The man traveled in the company of Ahmad.",
+    [
+     "traveled",
+     "the man",
+     "in company of",
+     "Ahmad"
+    ]
+   ],
+   [
+    "The travel party was large on the journey.",
+    [
+     "was",
+     "the party",
+     "large",
+     "on",
+     "the travel"
+    ]
+   ],
+   [
+    "The travel party returned home.",
+    [
+     "returned",
+     "the party",
+     "to",
+     "the house"
+    ]
+   ]
+  ],
+  "758": [
+   [
+    "The visit of the family is lovely.",
+    [
+     "the visit of",
+     "the family",
+     "lovely"
+    ]
+   ],
+   [
+    "The visit was short.",
+    [
+     "was",
+     "the visit",
+     "short"
+    ]
+   ],
+   [
+    "We expect a visit from our friends.",
+    [
+     "we expect",
+     "a visit",
+     "from",
+     "the friends"
+    ]
+   ]
+  ],
+  "759": [
+   [
+    "The land is wide and beautiful.",
+    [
+     "the land",
+     "wide",
+     "and beautiful"
+    ]
+   ],
+   [
+    "The princes traveled to a distant land.",
+    [
+     "traveled",
+     "the princes",
+     "to",
+     "a land",
+     "distant"
+    ]
+   ],
+   [
+    "We love our country very much.",
+    [
+     "we love",
+     "our country",
+     "very much"
+    ]
+   ]
+  ],
+  "760": [
+   [
+    "The Muslim nation is one.",
+    [
+     "the nation",
+     "Muslim",
+     "one"
+    ]
+   ],
+   [
+    "The nation has a wise leader.",
+    [
+     "for the nation",
+     "a leader",
+     "wise"
+    ]
+   ],
+   [
+    "The woman served her nation with knowledge.",
+    [
+     "served",
+     "the woman",
+     "her nation",
+     "with knowledge"
+    ]
+   ]
+  ],
+  "761": [
+   [
+    "The people came to the square.",
+    [
+     "came",
+     "the people",
+     "to",
+     "the square"
+    ]
+   ],
+   [
+    "The people love peace.",
+    [
+     "the people",
+     "love",
+     "the peace"
+    ]
+   ],
+   [
+    "The people chose a new leader.",
+    [
+     "chose",
+     "the people",
+     "a leader",
+     "new"
+    ]
+   ]
+  ],
+  "762": [
+   [
+    "The group is small.",
+    [
+     "the group",
+     "small"
+    ]
+   ],
+   [
+    "The group worked together.",
+    [
+     "worked",
+     "the group",
+     "together"
+    ]
+   ],
+   [
+    "The group came to the mosque.",
+    [
+     "came",
+     "the group",
+     "to",
+     "the mosque"
+    ]
+   ]
+  ],
+  "763": [
+   [
+    "The center of the city is beautiful.",
+    [
+     "the center of",
+     "the city",
+     "beautiful"
+    ]
+   ],
+   [
+    "We went to the city center.",
+    [
+     "we went",
+     "to",
+     "the center of",
+     "the city"
+    ]
+   ],
+   [
+    "They built a center for the children.",
+    [
+     "they built",
+     "a center",
+     "for the children"
+    ]
+   ]
+  ],
+  "764": [
+   [
+    "This is a good occasion.",
+    [
+     "this is",
+     "an occasion",
+     "good"
+    ]
+   ],
+   [
+    "The occasion came at the right time.",
+    [
+     "came",
+     "the occasion",
+     "in",
+     "the time"
+    ]
+   ],
+   [
+    "We seized the opportunity to travel.",
+    [
+     "we seized",
+     "the opportunity",
+     "for the travel"
+    ]
+   ]
+  ],
+  "765": [
+   [
+    "The meeting is tomorrow.",
+    [
+     "the meeting",
+     "tomorrow"
+    ]
+   ],
+   [
+    "We attended the meeting in the morning.",
+    [
+     "we attended",
+     "the meeting",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The meeting began on time.",
+    [
+     "began",
+     "the meeting",
+     "in",
+     "the time"
+    ]
+   ]
+  ],
+  "766": [
+   [
+    "The match is hard.",
+    [
+     "the match",
+     "hard"
+    ]
+   ],
+   [
+    "We watched the match in the stadium.",
+    [
+     "we watched",
+     "the match",
+     "in",
+     "the stadium"
+    ]
+   ],
+   [
+    "The team won the match.",
+    [
+     "won",
+     "the team",
+     "in",
+     "the match"
+    ]
+   ]
+  ],
+  "767": [
+   [
+    "Tourism is important in the country.",
+    [
+     "the tourism",
+     "important",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "People love vacationing in summer.",
+    [
+     "love",
+     "the people",
+     "the tourism",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "Tourism has increased in recent years.",
+    [
+     "increased",
+     "the tourism",
+     "in",
+     "the years",
+     "the last"
+    ]
+   ]
+  ],
+  "768": [
+   [
+    "The tourist looks at the view.",
+    [
+     "the tourist",
+     "looks",
+     "at",
+     "the view"
+    ]
+   ],
+   [
+    "A tourist came from America.",
+    [
+     "came",
+     "a tourist",
+     "from",
+     "America"
+    ]
+   ],
+   [
+    "The tourist photographed the city.",
+    [
+     "photographed",
+     "the tourist",
+     "the city"
+    ]
+   ]
+  ],
+  "769": [
+   [
+    "Human beings love what is good.",
+    [
+     "the human being",
+     "loves",
+     "the good"
+    ]
+   ],
+   [
+    "Every person has a right to knowledge.",
+    [
+     "for every",
+     "person",
+     "a right",
+     "to",
+     "the knowledge"
+    ]
+   ],
+   [
+    "The righteous person is beloved.",
+    [
+     "the person",
+     "righteous",
+     "beloved"
+    ]
+   ]
+  ],
+  "770": [
+   [
+    "The people are eating at the restaurant.",
+    [
+     "the people",
+     "eat",
+     "in",
+     "the restaurant"
+    ]
+   ],
+   [
+    "People came from everywhere.",
+    [
+     "came",
+     "the people",
+     "from",
+     "every",
+     "place"
+    ]
+   ],
+   [
+    "Many people love traveling.",
+    [
+     "many",
+     "of",
+     "the people",
+     "love",
+     "the travel"
+    ]
+   ]
+  ],
+  "771": [
+   [
+    "The new generation learns quickly.",
+    [
+     "the generation",
+     "new",
+     "learns",
+     "quickly"
+    ]
+   ],
+   [
+    "This generation is hardworking.",
+    [
+     "this",
+     "generation",
+     "hardworking"
+    ]
+   ],
+   [
+    "The generation changed after the war.",
+    [
+     "changed",
+     "the generation",
+     "after",
+     "the war"
+    ]
+   ]
+  ],
+  "772": [
+   [
+    "Philosophy searches for the truth.",
+    [
+     "the philosophy",
+     "searches",
+     "for",
+     "the truth"
+    ]
+   ],
+   [
+    "The student read a book on philosophy.",
+    [
+     "read",
+     "the student",
+     "a book",
+     "on",
+     "the philosophy"
+    ]
+   ],
+   [
+    "Philosophy is an ancient science.",
+    [
+     "the philosophy",
+     "a science",
+     "ancient"
+    ]
+   ]
+  ],
+  "773": [
+   [
+    "The custom is old in this country.",
+    [
+     "the custom",
+     "old",
+     "in",
+     "this",
+     "country"
+    ]
+   ],
+   [
+    "It is the man’s habit to read.",
+    [
+     "from",
+     "the habit of",
+     "the man",
+     "to",
+     "read"
+    ]
+   ],
+   [
+    "Habit makes work easy.",
+    [
+     "the habit",
+     "makes",
+     "the work",
+     "easy"
+    ]
+   ]
+  ],
+  "774": [
+   [
+    "Industry is developing in the country.",
+    [
+     "the industry",
+     "develops",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "Iron is a material of industry.",
+    [
+     "the iron",
+     "a material of",
+     "the industry"
+    ]
+   ],
+   [
+    "We own a new industry.",
+    [
+     "we own",
+     "an industry",
+     "new"
+    ]
+   ]
+  ],
+  "775": [
+   [
+    "Agriculture is important in the village.",
+    [
+     "the agriculture",
+     "important",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The farmer works in agriculture.",
+    [
+     "works",
+     "the farmer",
+     "in",
+     "the agriculture"
+    ]
+   ],
+   [
+    "Agriculture has grown in our country.",
+    [
+     "increased",
+     "the agriculture",
+     "in",
+     "our country"
+    ]
+   ]
+  ],
+  "776": [
+   [
+    "The almond is delicious.",
+    [
+     "the almond",
+     "delicious"
+    ]
+   ],
+   [
+    "We ate almonds on the holiday.",
+    [
+     "we ate",
+     "almonds",
+     "on",
+     "the holiday"
+    ]
+   ],
+   [
+    "We sold the almonds at the market.",
+    [
+     "we sold",
+     "the almonds",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "777": [
+   [
+    "The past century was hard.",
+    [
+     "the century",
+     "past",
+     "was",
+     "hard"
+    ]
+   ],
+   [
+    "The city was built in the last century.",
+    [
+     "was built",
+     "the city",
+     "in",
+     "the century",
+     "past"
+    ]
+   ],
+   [
+    "We live in a new century.",
+    [
+     "we live",
+     "in",
+     "a century",
+     "new"
+    ]
+   ]
+  ],
+  "778": [
+   [
+    "The clan is large.",
+    [
+     "the clan",
+     "large"
+    ]
+   ],
+   [
+    "The clan gathered in the house.",
+    [
+     "gathered",
+     "the clan",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The man lived with his clan.",
+    [
+     "lived",
+     "the man",
+     "with",
+     "his clan"
+    ]
+   ]
+  ],
+  "779": [
+   [
+    "The edge is sharp.",
+    [
+     "the edge",
+     "sharp"
+    ]
+   ],
+   [
+    "We sat at the edge of the river.",
+    [
+     "we sat",
+     "on",
+     "the edge of",
+     "the river"
+    ]
+   ],
+   [
+    "The edge of the paper is clean.",
+    [
+     "the edge of",
+     "the paper",
+     "clean"
+    ]
+   ]
+  ],
+  "780": [
+   [
+    "The cucumber is green.",
+    [
+     "the cucumber",
+     "green"
+    ]
+   ],
+   [
+    "The woman cut a cucumber for the salad.",
+    [
+     "cut",
+     "the woman",
+     "a cucumber",
+     "for the salad"
+    ]
+   ],
+   [
+    "The cucumber is long.",
+    [
+     "the cucumber",
+     "long"
+    ]
+   ]
+  ],
+  "781": [
+   [
+    "The vegetables are fresh.",
+    [
+     "the vegetables",
+     "fresh"
+    ]
+   ],
+   [
+    "The woman bought vegetables at the market.",
+    [
+     "bought",
+     "the woman",
+     "vegetables",
+     "from",
+     "the market"
+    ]
+   ],
+   [
+    "We eat vegetables every day.",
+    [
+     "we eat",
+     "the vegetables",
+     "every",
+     "day"
+    ]
+   ]
+  ],
+  "782": [
+   [
+    "The fruit is sweet.",
+    [
+     "the fruit",
+     "sweet"
+    ]
+   ],
+   [
+    "We bought a lot of fruit.",
+    [
+     "we bought",
+     "fruit",
+     "a lot"
+    ]
+   ],
+   [
+    "We eat the fruit after the meal.",
+    [
+     "we eat",
+     "the fruit",
+     "after",
+     "the meal"
+    ]
+   ]
+  ],
+  "783": [
+   [
+    "The sweet is very delicious.",
+    [
+     "the sweet",
+     "delicious",
+     "very"
+    ]
+   ],
+   [
+    "We ate dessert after dinner.",
+    [
+     "we ate",
+     "dessert",
+     "after",
+     "the dinner"
+    ]
+   ],
+   [
+    "The mother brought the sweets to the guests.",
+    [
+     "brought",
+     "the mother",
+     "the sweets",
+     "to the guests"
+    ]
+   ]
+  ],
+  "784": [
+   [
+    "The broth is hot.",
+    [
+     "the broth",
+     "hot"
+    ]
+   ],
+   [
+    "We ate the broth with bread.",
+    [
+     "we ate",
+     "the broth",
+     "with",
+     "the bread"
+    ]
+   ],
+   [
+    "The woman put the broth in the bowl.",
+    [
+     "put",
+     "the woman",
+     "the broth",
+     "in",
+     "the bowl"
+    ]
+   ]
+  ],
+  "785": [
+   [
+    "The onion is white.",
+    [
+     "the onion",
+     "white"
+    ]
+   ],
+   [
+    "We cut the onion for the meal.",
+    [
+     "we cut",
+     "the onion",
+     "for the meal"
+    ]
+   ],
+   [
+    "We bought onions at the market.",
+    [
+     "we bought",
+     "onions",
+     "from",
+     "the market"
+    ]
+   ]
+  ],
+  "786": [
+   [
+    "Garlic is good for health.",
+    [
+     "the garlic",
+     "good",
+     "for the health"
+    ]
+   ],
+   [
+    "We put the garlic in the food.",
+    [
+     "we put",
+     "the garlic",
+     "in",
+     "the food"
+    ]
+   ],
+   [
+    "The smell of garlic is strong.",
+    [
+     "the smell of",
+     "the garlic",
+     "strong"
+    ]
+   ]
+  ],
+  "787": [
+   [
+    "The butcher sells the meat.",
+    [
+     "the butcher",
+     "sells",
+     "the meat"
+    ]
+   ],
+   [
+    "We bought the meat from the butcher.",
+    [
+     "we bought",
+     "the meat",
+     "from",
+     "the butcher"
+    ]
+   ],
+   [
+    "The butcher is energetic.",
+    [
+     "the butcher",
+     "energetic"
+    ]
+   ]
+  ],
+  "788": [
+   [
+    "The baker makes the bread.",
+    [
+     "the baker",
+     "makes",
+     "the bread"
+    ]
+   ],
+   [
+    "We bought the bread from the baker.",
+    [
+     "we bought",
+     "the bread",
+     "from",
+     "the baker"
+    ]
+   ],
+   [
+    "The baker works in the bakery.",
+    [
+     "the baker",
+     "works",
+     "in",
+     "the bakery"
+    ]
+   ]
+  ],
+  "789": [
+   [
+    "The carpenter makes the chair.",
+    [
+     "the carpenter",
+     "makes",
+     "the chair"
+    ]
+   ],
+   [
+    "The carpenter works with wood.",
+    [
+     "the carpenter",
+     "works",
+     "with the wood"
+    ]
+   ],
+   [
+    "The carpenter repaired the door.",
+    [
+     "repaired",
+     "the carpenter",
+     "the door"
+    ]
+   ]
+  ],
+  "790": [
+   [
+    "The blacksmith works the iron.",
+    [
+     "the blacksmith",
+     "works",
+     "the iron"
+    ]
+   ],
+   [
+    "The blacksmith works with fire.",
+    [
+     "the blacksmith",
+     "works",
+     "with the fire"
+    ]
+   ],
+   [
+    "The blacksmith made a new key.",
+    [
+     "made",
+     "the blacksmith",
+     "a key",
+     "new"
+    ]
+   ]
+  ],
+  "791": [
+   [
+    "The tailor sews the clothes.",
+    [
+     "the tailor",
+     "sews",
+     "the clothes"
+    ]
+   ],
+   [
+    "We gave the tailor the fabric.",
+    [
+     "we gave",
+     "the tailor",
+     "the fabric"
+    ]
+   ],
+   [
+    "The tailor works in his shop.",
+    [
+     "the tailor",
+     "works",
+     "in",
+     "his shop"
+    ]
+   ]
+  ],
+  "792": [
+   [
+    "The fisherman catches the fish.",
+    [
+     "the fisherman",
+     "catches",
+     "the fish"
+    ]
+   ],
+   [
+    "The fisherman is out at sea.",
+    [
+     "the fisherman",
+     "on",
+     "the sea"
+    ]
+   ],
+   [
+    "We saw the fisherman on the coast.",
+    [
+     "we saw",
+     "the fisherman",
+     "on",
+     "the coast"
+    ]
+   ]
+  ],
+  "793": [
+   [
+    "The mason builds the houses.",
+    [
+     "the mason",
+     "builds",
+     "the houses"
+    ]
+   ],
+   [
+    "The mason works at the building site.",
+    [
+     "the mason",
+     "works",
+     "at",
+     "the site"
+    ]
+   ],
+   [
+    "The mason built a high wall.",
+    [
+     "built",
+     "the mason",
+     "a wall",
+     "high"
+    ]
+   ]
+  ],
+  "794": [
+   [
+    "The fishmonger sells the fish.",
+    [
+     "the fishmonger",
+     "sells",
+     "the fish"
+    ]
+   ],
+   [
+    "We bought the fish from the fishmonger.",
+    [
+     "we bought",
+     "the fish",
+     "from",
+     "the fishmonger"
+    ]
+   ],
+   [
+    "The fishmonger works at the market.",
+    [
+     "the fishmonger",
+     "works",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "795": [
+   [
+    "The room is spacious.",
+    [
+     "the room",
+     "spacious"
+    ]
+   ],
+   [
+    "The street is wide.",
+    [
+     "the street",
+     "wide"
+    ]
+   ],
+   [
+    "The house was roomy.",
+    [
+     "was",
+     "the house",
+     "roomy"
+    ]
+   ]
+  ],
+  "796": [
+   [
+    "The passage is narrow.",
+    [
+     "the passage",
+     "narrow"
+    ]
+   ],
+   [
+    "The room is very small.",
+    [
+     "the room",
+     "narrow",
+     "very"
+    ]
+   ],
+   [
+    "The street was narrow.",
+    [
+     "was",
+     "the street",
+     "narrow"
+    ]
+   ]
+  ],
+  "797": [
+   [
+    "The student is ready for the exam.",
+    [
+     "the student",
+     "ready",
+     "for the exam"
+    ]
+   ],
+   [
+    "We are ready for the trip.",
+    [
+     "we",
+     "ready",
+     "for the travel"
+    ]
+   ],
+   [
+    "The director was ready to answer.",
+    [
+     "was",
+     "the director",
+     "ready",
+     "for the answer"
+    ]
+   ]
+  ],
+  "798": [
+   [
+    "This is a personal opinion.",
+    [
+     "this is",
+     "an opinion",
+     "personal"
+    ]
+   ],
+   [
+    "The decision is personal.",
+    [
+     "the decision",
+     "personal"
+    ]
+   ],
+   [
+    "This is a personal matter between us.",
+    [
+     "this is",
+     "a matter",
+     "personal",
+     "between us"
+    ]
+   ]
+  ],
+  "799": [
+   [
+    "Mr. Ahmad is at home.",
+    [
+     "Mr.",
+     "Ahmad",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The gentleman spoke with the workers.",
+    [
+     "spoke",
+     "the gentleman",
+     "with",
+     "the workers"
+    ]
+   ],
+   [
+    "The lord of the village is a good man.",
+    [
+     "the lord of",
+     "the village",
+     "a man",
+     "good"
+    ]
+   ]
+  ],
+  "800": [
+   [
+    "This painting is genuine.",
+    [
+     "this",
+     "painting",
+     "genuine"
+    ]
+   ],
+   [
+    "The goods are original.",
+    [
+     "the goods",
+     "original"
+    ]
+   ],
+   [
+    "The gold is genuine.",
+    [
+     "this",
+     "the gold",
+     "genuine"
+    ]
+   ]
+  ]
+ }
+}
