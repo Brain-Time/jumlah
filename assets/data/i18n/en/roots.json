@@ -12,6 +12,10 @@
 "definition": "to reward, pay, rent out – أَجْر (aǧr) “reward”"
 },
 {
+"root": "أ-ج-ل",
+"definition": "to postpone, defer – أَجَل (ʾaǧal) “deadline, term”, أَجَّلَ “to postpone”"
+},
+{
 "root": "أ-خ",
 "definition": "brother; sister – أَخ (aḫ) “brother”; أُخْت (uḫt) “sister”"
 },
@@ -20,16 +24,52 @@
 "definition": "to take, seize, take possession of; opposite of to give – أَخْذ (akhdh) “taking”"
 },
 {
+"root": "أ-خ-ر",
+"definition": "to be later / the last – آخِر (āḫir) “last”, تَأَخَّرَ “to be late, fall behind”"
+},
+{
+"root": "أ-د-ب",
+"definition": "to educate, make well-mannered – أَدَب (ʾadab) “literature, good manners”, أَدِيب (ʾadīb) “educated, man of letters”"
+},
+{
 "root": "أ-ذ-ن",
 "definition": "used mainly as a noun – أُذُن (uḏun) “ear”"
+},
+{
+"root": "أ-ر-خ",
+"definition": "to date; to record (history) – تَارِيخ (tārīḫ) “history, date”"
 },
 {
 "root": "أ-ر-ض",
 "definition": "earth, ground, land – أَرْض (arḍ) “earth”"
 },
 {
+"root": "أ-ر-ن-ب",
+"definition": "as hare/rabbit (noun root) – أَرْنَب (ʾarnab) “hare, rabbit”"
+},
+{
+"root": "أ-س-ت-ذ",
+"definition": "as professor/teacher (loanword from Persian) – أُسْتَاذ (ustāḏ) “professor, teacher”"
+},
+{
+"root": "أ-س-د",
+"definition": "as lion (noun root) – أَسَد (ʾasad) “lion”"
+},
+{
+"root": "أ-س-ر",
+"definition": "to bind, fetter, take captive – أُسْرَة (usra) “family” (the bound one)"
+},
+{
+"root": "أ-ص-ل",
+"definition": "to have a firm foundation, to be rooted – أَصْل (ʾaṣl) “origin, root”, أَصْلِيّ (aṣliyy) “original, genuine”"
+},
+{
 "root": "أ-ك-ل",
 "definition": "to eat, consume – أَكْل (akl) “food, eating”"
+},
+{
+"root": "أ-ل-ف",
+"definition": "to make familiar, to get used to – أَلْف (ʾalf) “thousand”, أَلِيف (ʾalīf) “familiar”"
 },
 {
 "root": "أ-م",
@@ -40,6 +80,14 @@
 "definition": "to command, order (opposite of نهى to forbid) – أَمْر (amr) “command, matter”"
 },
 {
+"root": "أ-م-س",
+"definition": "as yesterday (particle) – أَمْسِ (ʾamsi) “yesterday”"
+},
+{
+"root": "أ-م-ل",
+"definition": "to hope, to expect – أَمَل (ʾamal) “hope”"
+},
+{
 "root": "أ-م-م",
 "definition": "to go ahead, lead (basic meaning); hence إِمَام (imām) “model, leader, prayer leader” – someone whose example is followed"
 },
@@ -48,12 +96,24 @@
 "definition": "to be safe/secure, to trust, believe – أَمْن (amn) “security”, إِيمَان (īmān) “faith”"
 },
 {
+"root": "أ-ن-س",
+"definition": "to be familiar, to find company – إِنْسَان (insān) “human being”, أُنْس (uns) “sociability, familiarity”"
+},
+{
 "root": "أ-ن-ف",
 "definition": "used mainly as a noun – أَنْف (anf) “nose”"
 },
 {
+"root": "أ-ن-ي",
+"definition": "to delay, wait – إِنَاء (ināʾ) “vessel, pot”"
+},
+{
 "root": "أ-و",
 "definition": "conjunction: or — function word of Arabic grammar"
+},
+{
+"root": "أ-ي-ض",
+"definition": "to estrange, to go away; particle – أَيْضًا (ayḍan) “also”"
 },
 {
 "root": "أ-ي-ن",
@@ -80,12 +140,32 @@
 "definition": "sea, large body of water – بَحْر (baḥr) “sea”"
 },
 {
+"root": "ب-خ-ر",
+"definition": "to steam, evaporate – بُخَار (buḫār) “steam”, بَاخِرَة (bāḫira) “steamship”"
+},
+{
 "root": "ب-خ-ل",
 "definition": "to be stingy – بُخْل (buḫl) “stinginess”"
 },
 {
 "root": "ب-د-أ",
 "definition": "to begin, take precedence, put first – بَدْء (badʾ) “start, beginning”"
+},
+{
+"root": "ب-د-ل",
+"definition": "to change, replace – بَدِيل (badīl) “substitute”, بَدَّلَ “to exchange”"
+},
+{
+"root": "ب-د-ن",
+"definition": "as body (noun root) – بَدَن (badan) “body”"
+},
+{
+"root": "ب-ذ-ل",
+"definition": "to give up, expend (effort/money) – بَذْل (baḏl) “expending, spending”"
+},
+{
+"root": "ب-ر-ج",
+"definition": "as tower/constellation (noun root) – بُرْج (burǧ) “tower”"
 },
 {
 "root": "ب-ر-د",
@@ -96,8 +176,28 @@
 "definition": "to flash, gleam (basic meaning); used mainly as a noun – بَرْق (barq) “lightning, what flashes in the clouds”"
 },
 {
+"root": "ب-ر-ي",
+"definition": "to shape, form; to free from harm – مُبَارَاة (mubārāh) “match, competition”"
+},
+{
+"root": "ب-س-م",
+"definition": "to smile – اِبْتِسَام (ibtisām) “smile”, بَسْمَة (basma) “smile”"
+},
+{
+"root": "ب-ص-ل",
+"definition": "as onion (noun root) – بَصَل (baṣal) “onion”"
+},
+{
 "root": "ب-ط-أ",
 "definition": "to be slow, sluggish, hesitant — opposite of أَسْرَعَ – بُطْء (buṭʾ) “slowness”"
+},
+{
+"root": "ب-ط-ط",
+"definition": "as duck (noun root) – بَطّ (baṭṭ) “duck”"
+},
+{
+"root": "ب-ط-ل",
+"definition": "to be void/invalid; (to be a hero) – بَطَل (baṭal) “hero”, بَاطِل (bāṭil) “void, false”"
 },
 {
 "root": "ب-ط-ن",
@@ -112,6 +212,10 @@
 "definition": "preposition/adverb: after, afterwards (temporal) — function word of Arabic grammar; same root as بعيد “far, distant” (baʿīd) and بُعْد “distance” (buʿd)"
 },
 {
+"root": "ب-ق-ر",
+"definition": "to split, rip open – بَقَرَة (baqara) “cow”"
+},
+{
 "root": "ب-ق-ي",
 "definition": "to remain, endure, be left over – بَاقٍ (bāqin) “remaining, enduring”"
 },
@@ -120,8 +224,16 @@
 "definition": "to weep – بُكَاء (bukāʾ) “weeping”"
 },
 {
+"root": "ب-ل-د",
+"definition": "to inhabit a land, to feel at home – بَلَد (balad) “country”, بِلَاد (bilād) “countries”"
+},
+{
 "root": "ب-ل-غ",
 "definition": "to reach, arrive, attain the furthest point of something – بُلُوغ (bulūġ) “reaching”"
+},
+{
+"root": "ب-ن-و",
+"definition": "to build up, erect – اِبْن (ibn) “son” (the one who builds)"
 },
 {
 "root": "ب-ن-ي",
@@ -160,8 +272,16 @@
 "definition": "used mainly as a noun – تُرَاب (turāb) “dust, soil”"
 },
 {
+"root": "ت-ر-ج-م",
+"definition": "to translate – تَرْجَمَة (tarǧama) “translation”"
+},
+{
 "root": "ت-ر-ك",
 "definition": "to leave, leave behind, give up – تَرْك (tark) “leaving”"
+},
+{
+"root": "ت-س-ع",
+"definition": "to be nine – تِسْعَة (tisʿa) “nine”"
 },
 {
 "root": "ت-ع-ب",
@@ -172,6 +292,10 @@
 "definition": "used mainly as a noun – تُفَّاح (tuffāḥ) “apple”"
 },
 {
+"root": "ت-ل-م-ذ",
+"definition": "as pupil (loanword) – تِلْمِيذ (tilmīḏ) “pupil”"
+},
+{
 "root": "ت-م-ر",
 "definition": "used mainly as a noun – تَمْر (tamr) “dates”"
 },
@@ -180,8 +304,24 @@
 "definition": "used mainly as a noun – تَاج (tāǧ) “crown”, a headdress of kings made of gold and gemstones"
 },
 {
+"root": "ت-ي-ن",
+"definition": "as fig (noun root) – تِين (tīn) “fig”"
+},
+{
+"root": "ث-ع-ل-ب",
+"definition": "as fox (noun root) – ثَعْلَب (ṯaʿlab) “fox”"
+},
+{
+"root": "ث-ق-ف",
+"definition": "to grasp skillfully; to cultivate – ثَقَافَة (ṯaqāfa) “culture”"
+},
+{
 "root": "ث-ق-ل",
 "definition": "to be or become heavy, weighty – ثِقَل (ṯiqal) “heaviness”"
+},
+{
+"root": "ث-ل-ث",
+"definition": "to be three / the third – ثَلَاثَة (ṯalāṯa) “three”"
 },
 {
 "root": "ث-ل-ج",
@@ -190,6 +330,30 @@
 {
 "root": "ث-م",
 "definition": "conjunction: then, afterwards (with a time gap) — function word of Arabic grammar"
+},
+{
+"root": "ث-م-ر",
+"definition": "to bear fruit, produce fruit – ثَمَر (ṯamar) “fruit”, اِسْتَثْمَرَ “to invest, make use of”"
+},
+{
+"root": "ث-م-ن",
+"definition": "to be eight – ثَمَانِيَة (ṯamāniya) “eight”, ثَمَن (ṯaman) “price”"
+},
+{
+"root": "ث-ن-ي",
+"definition": "to fold, bend; to be the second – اِثْنَانِ (iṯnāni) “two”, ثَانِيَة (ṯāniya) “second”"
+},
+{
+"root": "ث-و-ب",
+"definition": "to return; to put on (clothing) – ثَوْب (ṯawb) “garment, robe”"
+},
+{
+"root": "ث-و-ر",
+"definition": "to flare up, get excited, rebel – ثَوْرَة (ṯawra) “revolution, uprising”, ثَوْر (ṯawr) “bull”"
+},
+{
+"root": "ث-و-م",
+"definition": "as garlic (noun root) – ثُوم (ṯūm) “garlic”"
 },
 {
 "root": "ج-ب-ل",
@@ -208,12 +372,40 @@
 "definition": "to be worthy/suitable (basic meaning); also: to surround with a wall – جِدَار (ǧidār) “wall”"
 },
 {
+"root": "ج-ذ-ب",
+"definition": "to pull, attract – جَذْب (ǧaḏb) “pulling”, جَذَّاب (ǧaḏḏāb) “attractive”"
+},
+{
+"root": "ج-ر-ب",
+"definition": "to try, test – تَجْرِبَة (taǧriba) “attempt, experience”"
+},
+{
+"root": "ج-ر-د",
+"definition": "to strip bare, lay bare; to smooth – جَرِيدَة (ǧarīda) “newspaper” (originally a rolled palm leaf)"
+},
+{
+"root": "ج-ر-س",
+"definition": "as bell (noun root) – جَرَس (ǧaras) “bell”"
+},
+{
+"root": "ج-ر-م",
+"definition": "to commit (a crime); to cut off – جَرِيمَة (ǧarīma) “crime”"
+},
+{
 "root": "ج-ر-ي",
 "definition": "to run, flow, move along (of water, horses, ships, celestial bodies) – جَرْي (jary) “running, flowing”"
 },
 {
+"root": "ج-ز-أ",
+"definition": "to substitute, suffice; to form a part – جُزْء (ǧuzʾ) “part”"
+},
+{
 "root": "ج-ز-ر",
 "definition": "to cut off, sever (basic meaning); hence جَزِيرَة (ǧazīra) “island” (land cut off from the mainland)"
+},
+{
+"root": "ج-س-د",
+"definition": "to have a body, to take bodily form – جَسَد (ǧasad) “body”"
 },
 {
 "root": "ج-س-ر",
@@ -236,12 +428,20 @@
 "definition": "to sit, sit down – مَجْلِس (majlis) “session, council, place of assembly”"
 },
 {
+"root": "ج-ل-ل",
+"definition": "to be great, exalted – جَلِيل (ǧalīl) “venerable, great”, جَلَال (ǧalāl) “majesty”"
+},
+{
 "root": "ج-م-ع",
 "definition": "to gather, assemble, bring together – جَمْع (ǧamʿ) “gathering, assembly”"
 },
 {
 "root": "ج-م-ل",
 "definition": "to be beautiful/good; also: camel (same root, different direction of meaning) – جَمِيل (ǧamīl) “beautiful”, جَمَال (ǧamāl) “beauty”"
+},
+{
+"root": "ج-ن-ب",
+"definition": "to turn/lead aside – جَنْب (ǧanb) “side, flank”, جَنُوب (ǧanūb) “south”"
 },
 {
 "root": "ج-ن-ح",
@@ -264,6 +464,10 @@
 "definition": "used mainly as a noun – جَوْهَر (ǧawhar) “jewel, gemstone” (any stone from which something valuable is obtained)"
 },
 {
+"root": "ج-ه-ز",
+"definition": "to equip, make ready – جَاهِز (ǧāhiz) “ready”"
+},
+{
 "root": "ج-ه-ل",
 "definition": "to be ignorant, not to know; also: to act recklessly/impetuously (basic meaning) – جَهْل (ǧahl) “ignorance” (hence الْجَاهِلِيَّة, al-ǧāhiliyya, the pre-Islamic period)"
 },
@@ -276,6 +480,18 @@
 "definition": "to be generous/good, be of high quality – جَيِّد (ǧayyid) “good”, جُود (ǧūd) “generosity”"
 },
 {
+"root": "ج-و-ر",
+"definition": "to live next to someone, to be a neighbor – جَار (ǧār) “neighbor”, جِوَار (ǧiwār) “neighborhood, protection”"
+},
+{
+"root": "ج-و-ر-ب",
+"definition": "as sock/stocking (loanword) – جَوْرَب (ǧawrab) “sock, stocking”"
+},
+{
+"root": "ج-و-ز",
+"definition": "to pass by, cross; to permit – جَوَاز (ǧawāz) “permission, passport”, جَائِزَة (ǧāʾiza) “prize, award”"
+},
+{
 "root": "ج-و-ع",
 "definition": "to be hungry, have an empty stomach – جَائِع (ǧāʾiʿ) “hungry”"
 },
@@ -286,6 +502,10 @@
 {
 "root": "ج-ي-ش",
 "definition": "to surge, well up (basic meaning, e.g. of the sea); used mainly as a noun – جَيْش (ǧayš) “army” (a surging, moving stream of people)"
+},
+{
+"root": "ج-ي-ل",
+"definition": "as generation (noun root) – جِيل (ǧīl) “generation”"
 },
 {
 "root": "ح-ب-ب",
@@ -304,6 +524,10 @@
 "definition": "preposition/conjunction: until, even — function word of Arabic grammar"
 },
 {
+"root": "ح-ج-ب",
+"definition": "to prevent, keep out; to form an eyebrow – حَاجِب (ḥāǧib) “eyebrow”"
+},
+{
 "root": "ح-ج-ج",
 "definition": "to turn toward something, to make one’s way to a place/venerated object – حَجّ (ḥajj) “the pilgrimage (to Mecca)”"
 },
@@ -316,12 +540,24 @@
 "definition": "to happen, occur, come into being; also: to narrate, report – حَدِيث (ḥadīṯ) “report, saying”"
 },
 {
+"root": "ح-د-د",
+"definition": "to sharpen; to delimit – حَدّ (ḥadd) “border”, حَدِيد (ḥadīd) “iron”, حَدَّاد (ḥaddād) “blacksmith”"
+},
+{
 "root": "ح-د-ق",
 "definition": "to surround, encircle; حَدِيقَة (ḥadīqa) “garden” (literally: the enclosed place)"
 },
 {
 "root": "ح-ذ-ر",
 "definition": "to be cautious; Form II حَذَّرَ (ḥaḏḏara) “to warn, put on guard” – تَحْذِير (taḥḏīr) “warning”"
+},
+{
+"root": "ح-ذ-ق",
+"definition": "to be skilled, capable – حَاذِق (ḥāḏiq) “skilled, capable”"
+},
+{
+"root": "ح-ذ-و",
+"definition": "to form a pair (to make shoes) – حِذَاء (ḥiḏāʾ) “shoe”"
 },
 {
 "root": "ح-ر-ب",
@@ -352,6 +588,10 @@
 "definition": "to calculate, count; to think, consider – حِسَاب (ḥisāb) “calculation, reckoning”"
 },
 {
+"root": "ح-س-ن",
+"definition": "to be good, beautiful – حَسَن (ḥasan) “good, beautiful”, حُسْن (ḥusn) “beauty”, إِحْسَان (ʾiḥsān) “charity”"
+},
+{
 "root": "ح-ص-د",
 "definition": "to harvest, reap (grain, plants) – حَصَاد (ḥaṣād) “harvest”"
 },
@@ -368,6 +608,10 @@
 "definition": "to be present, in attendance – حَاضِر (ḥāḍir) “present” (opposite of غَائِبٌ)"
 },
 {
+"root": "ح-ط-ط",
+"definition": "to descend, settle down – مُحَطَّة (muḥaṭṭa) “station”"
+},
+{
 "root": "ح-ف-د",
 "definition": "to serve, work zealously for someone (basic meaning); hence also: the grandchild, because (figuratively) it stands to the grandfather like a servant – حَفِيد (ḥafīd) “grandchild”"
 },
@@ -376,12 +620,36 @@
 "definition": "to preserve, guard; also to memorise – حِفْظ (ḥifẓ) “preservation, memorisation”"
 },
 {
+"root": "ح-ف-ف",
+"definition": "to surround, encircle – حَافَّة (ḥāffa) “edge, rim”"
+},
+{
+"root": "ح-ف-ل",
+"definition": "to celebrate, gather – حَفْل (ḥafl) “celebration, party”, اِحْتَفَلَ “to celebrate”"
+},
+{
+"root": "ح-ق-ب",
+"definition": "to span a period of time; (hip bag) – حَقِيبَة (ḥaqība) “bag, suitcase”"
+},
+{
 "root": "ح-ق-ق",
 "definition": "truth, right, entitlement (opposite of باطل falsehood) – حَقّ (ḥaqq) “truth, right”"
 },
 {
+"root": "ح-ق-ل",
+"definition": "as field (noun root) – حَقْل (ḥaql) “field”"
+},
+{
 "root": "ح-ك-م",
 "definition": "to judge, pass judgment, rule – حُكْم (ḥukm) “judgment, rule”; حِكْمَة (ḥikma) “wisdom”"
+},
+{
+"root": "ح-ك-ي",
+"definition": "to tell, imitate, relate – حِكَايَة (ḥikāya) “tale”"
+},
+{
+"root": "ح-ل-ق",
+"definition": "to shave, cut off (hair) – حَلْق (ḥalq) “throat”, حَلْقَة (ḥalqa) “ring, circle”"
 },
 {
 "root": "ح-ل-ل",
@@ -408,6 +676,10 @@
 "definition": "to carry, transport; also to be pregnant and to take on (a burden) – حَمْل (ḥaml) “carrying, burden”"
 },
 {
+"root": "ح-م-م",
+"definition": "to become hot (water), to heat – حَمَام (ḥamām) “bath”, حَمَّام (ḥammām) “bathroom”"
+},
+{
 "root": "ح-م-ي",
 "definition": "to forbid, prohibit; also: to protect, defend – حِمَايَة (ḥimāya) “protection”"
 },
@@ -416,8 +688,24 @@
 "definition": "to need, be in need; Form VIII احتاج “to need” – حَاجَة (ḥāǧa) “need”"
 },
 {
+"root": "ح-و-ل",
+"definition": "to turn, change; to be able – حَال (ḥāl) “condition, state”, حَوَّلَ “to transform, redirect”, حَوْل (ḥawl) “power, year”"
+},
+{
+"root": "ح-و-ي",
+"definition": "to contain, comprise, hold – مُحْتَوًى (muḥtawan) “content”, اِحْتَوَى “to contain”"
+},
+{
+"root": "ح-ي-ط",
+"definition": "to surround, encompass; to erect (a wall) – مُحِيط (muḥīṭ) “ocean, that which encompasses everything”"
+},
+{
 "root": "ح-ي-ي",
 "definition": "to live, be alive; also: to greet – حَيَاة (ḥayāh) “life”; تَحِيَّة (taḥiyya) “greeting”"
+},
+{
+"root": "خ-ب-ر",
+"definition": "to have knowledge, to experience; to inform – خَبَر (ḫabar) “news”, أَخْبَرَ “to inform”"
 },
 {
 "root": "خ-ب-ز",
@@ -432,6 +720,10 @@
 "definition": "to dig a furrow/groove in the earth (basic meaning); used mainly as a noun – خَدّ (ḫadd) “cheek”"
 },
 {
+"root": "خ-د-م",
+"definition": "to serve – خِدْمَة (ḫidma) “service”, خَادِم (ḫādim) “servant”, اِسْتَخْدَمَ “to use”"
+},
+{
 "root": "خ-ر-ج",
 "definition": "to go out, come out – خُرُوج (khurūj) “exit”; خَرَاج (kharāj) “yield, levy”"
 },
@@ -440,8 +732,16 @@
 "definition": "to pick fruit (basic meaning); خَرِيف (ḫarīf) “autumn” (the season when the fruit ripens)"
 },
 {
+"root": "خ-ز-ن",
+"definition": "to store, keep safe – خِزَانَة (ḫizāna) “cupboard”, خَزِينَة (ḫazīna) “treasury”"
+},
+{
 "root": "خ-س-ر",
 "definition": "to lose, suffer loss (especially in trade) – خُسْرَان (khusrān) “loss”"
+},
+{
+"root": "خ-ش-ب",
+"definition": "as wood (noun root) – خَشَب (ḫašab) “wood”"
 },
 {
 "root": "خ-ش-ن",
@@ -456,6 +756,10 @@
 "definition": "to be green, the colour green (ḫuḍra) – أَخْضَر (aḫḍar) “green”"
 },
 {
+"root": "خ-ط-أ",
+"definition": "to make a mistake, go astray – خَطَأ (ḫaṭaʾ) “mistake”, أَخْطَأَ “to make a mistake”"
+},
+{
 "root": "خ-ط-ر",
 "definition": "to come to mind (basic meaning); also: to be dangerous – خَطَر (ḫaṭar) “danger”"
 },
@@ -468,12 +772,36 @@
 "definition": "to be or become light — opposite of ثَقُلَ – خِفَّة (ḫiffa) “lightness”"
 },
 {
+"root": "خ-ف-ي",
+"definition": "to be hidden/secret – خَفِيّ (ḫafiyy) “hidden”, اِخْتَفَى “to disappear”"
+},
+{
+"root": "خ-ل-ج",
+"definition": "to pull apart, separate – خَلِيج (ḫalīǧ) “gulf, bay”"
+},
+{
+"root": "خ-ل-ع",
+"definition": "to take off (clothing), remove – خَلْع (ḫalʿ) “taking off”"
+},
+{
 "root": "خ-ل-ف",
 "definition": "to remain behind something, to succeed, to differ – خِلَاف (ḫilāf) “difference, disagreement”"
 },
 {
 "root": "خ-ل-ق",
 "definition": "to create, bring forth, shape – خَلْق (khalq) “creation”; خُلُق (khuluq) “character, disposition”"
+},
+{
+"root": "خ-م-س",
+"definition": "to be five – خَمْسَة (ḫamsa) “five”"
+},
+{
+"root": "خ-م-ل",
+"definition": "to be (quiet), to wither (plant) – خَامِل (ḫāmil) “sluggish, inactive”, خُمُول (ḫumūl) “sluggishness”"
+},
+{
+"root": "خ-و-خ",
+"definition": "as peach (noun root) – خَوْخ (ḫawḫ) “peach”"
 },
 {
 "root": "خ-و-ف",
@@ -492,36 +820,100 @@
 "definition": "to choose, prefer the better – خَيْر (ḫayr) “the good, excellence” (opposite of شر evil)"
 },
 {
+"root": "خ-ي-ط",
+"definition": "to sew (together), to thread – خَيْط (ḫayṭ) “thread”, خَيَّاط (ḫayyāṭ) “tailor”"
+},
+{
+"root": "د-ج-ج",
+"definition": "as chicken (noun root) – دَجَاجَة (daǧāǧa) “chicken”"
+},
+{
 "root": "د-خ-ل",
 "definition": "to enter, go in – دُخُول (dukhūl) “entry”; دَخْل (dakhl) “income”"
+},
+{
+"root": "د-ر-ج",
+"definition": "to ascend gradually, to step – دَرَجَة (daraǧa) “step, degree”, دُرْج (durǧ) “drawer”"
 },
 {
 "root": "د-ر-س",
 "definition": "to fade, wear away (of a trace); Form II درّس “to teach, instruct” – دَرْس (dars) “lesson, instruction”"
 },
 {
+"root": "د-ر-ك",
+"definition": "to catch up, reach, grasp – إِدْرَاك (idrāk) “reaching, understanding”, أَدْرَكَ “to reach”"
+},
+{
+"root": "د-ر-ه-م",
+"definition": "as dirham/coin (loanword) – دِرْهَم (dirham) “dirham (currency)”"
+},
+{
 "root": "د-ع-و",
 "definition": "to call, call upon, pray, invite – دُعَاء (duʿāʾ) “supplication, invocation”"
+},
+{
+"root": "د-ف-ت-ر",
+"definition": "as notebook (loanword) – دَفْتَر (daftar) “notebook”"
 },
 {
 "root": "د-ف-ع",
 "definition": "to push, push back, repel; Form III دافع “to defend” – دِفَاع (difāʿ) “defence”"
 },
 {
+"root": "د-ق-ق",
+"definition": "to pound fine; to tick (clock) – دَقِيقَة (daqīqa) “minute”"
+},
+{
+"root": "د-ك-ن",
+"definition": "as shop/store (noun root) – دُكَّان (dukkān) “shop, store”"
+},
+{
 "root": "د-م-ي",
 "definition": "to bleed – دَم (dam) “blood”"
+},
+{
+"root": "د-ن-ر",
+"definition": "as dinar/coin (loanword) – دِينَار (dīnār) “dinar (currency)”"
 },
 {
 "root": "د-ن-و",
 "definition": "to be near, to approach – دُنُوّ (dunuww) “approach”"
 },
 {
+"root": "د-و-ل",
+"definition": "to alternate, to circulate (of time) – دَوْلَة (dawla) “state” (the circulating one)"
+},
+{
+"root": "د-و-ي",
+"definition": "to resound, echo; to heal (apply medicine) – دَوَاء (dawāʾ) “medicine, remedy”"
+},
+{
+"root": "د-ي-ك",
+"definition": "as rooster (noun root) – دِيك (dīk) “rooster”"
+},
+{
 "root": "د-ي-ن",
 "definition": "religion, faith; also: debt, judgment (on the Last Day) – دِين (dīn) “religion”"
 },
 {
+"root": "ذ-ئ-ب",
+"definition": "as wolf (noun root) – ذِئْب (ḏiʾb) “wolf”"
+},
+{
+"root": "ذ-ب-ب",
+"definition": "to ward off, keep away (flies) – ذُبَاب (ḏubāb) “flies (insects)”, ذُبَابَة (ḏubāba) “fly”"
+},
+{
+"root": "ذ-ق-ن",
+"definition": "as chin (noun root) – ذَقَن (ḏaqan) “chin”"
+},
+{
 "root": "ذ-ك-ر",
 "definition": "to remember, mention, commemorate; also reputation/renown – ذِكْر (ḏikr) “mention, remembrance of Allah”"
+},
+{
+"root": "ذ-ك-ي",
+"definition": "to be clever/sharp-witted; to smell – ذَكِيّ (ḏakiyy) “smart”, ذَكَاء (ḏakāʾ) “sharp-wittedness”"
 },
 {
 "root": "ذ-ل-ل",
@@ -534,6 +926,10 @@
 {
 "root": "ذ-ه-ب",
 "definition": "to go away, depart, withdraw; separately also ذَهَب (dhahab) “gold” (same root, different direction of meaning)"
+},
+{
+"root": "ذ-ي-ع",
+"definition": "to spread, make known – إِذَاعَة (ʾiḏāʿa) “radio, broadcasting”"
 },
 {
 "root": "ر-أ-س",
@@ -560,6 +956,10 @@
 "definition": "to quarter, divide into four (basic meaning); رَبِيع (rabīʿ) “spring” (the season when herbs and blossoms come forth)"
 },
 {
+"root": "ر-ت-ب",
+"definition": "to be fixed, ordered; to arrange – رُتْبَة (rutba) “rank, grade”, رَتَّبَ “to arrange”"
+},
+{
 "root": "ر-ج-ع",
 "definition": "to return, turn back – رُجُوع (rujūʿ) “return”"
 },
@@ -570,6 +970,10 @@
 {
 "root": "ر-ج-و",
 "definition": "to hope, wish for – رَجَاء (rajāʾ) “hope”"
+},
+{
+"root": "ر-ح-ل",
+"definition": "to set out, travel, break camp – رِحْلَة (riḥla) “trip, journey”"
 },
 {
 "root": "ر-ح-م",
@@ -584,12 +988,24 @@
 "definition": "to give back, send back, reply – رَدّ (radd) “reply, return”"
 },
 {
+"root": "ر-د-ي",
+"definition": "to put on (clothing), to drape – رِدَاء (ridāʾ) “cloak, robe”, اِرْتَدَى “to wear”"
+},
+{
+"root": "ر-س-ب",
+"definition": "to sink, settle down; to fail an exam – رُسُوب (rusūb) “failing”"
+},
+{
 "root": "ر-س-ل",
 "definition": "to send, dispatch; to move calmly/at ease (basic meaning) – رَسُول (rasūl) “messenger”"
 },
 {
 "root": "ر-س-م",
 "definition": "to draw, sketch, record (in the same entry in Lane’s also the older basic meaning: to leave a trace/outline) – رَسْم (rasm) “drawing”"
+},
+{
+"root": "ر-ص-ف",
+"definition": "to arrange in a row / set into the ground – رَصِيف (raṣīf) “platform, sidewalk”"
 },
 {
 "root": "ر-ض-و",
@@ -608,8 +1024,32 @@
 "definition": "to raise, lift, elevate (opposite of وضع/خفض to lower) – رَفْع (rafʿ) “raising”"
 },
 {
+"root": "ر-ف-ق",
+"definition": "to be a companion; to be gentle – رَفِيق (rafīq) “companion”, مُرَافَقَة (murāfaqa) “accompaniment”"
+},
+{
+"root": "ر-ق-ب",
+"definition": "to observe, watch over, lie in wait – رَقَبَة (raqaba) “neck”"
+},
+{
 "root": "ر-ق-ص",
 "definition": "to dance, move playfully – رَقْص (raqṣ) “dancing”"
+},
+{
+"root": "ر-ق-ق",
+"definition": "to be thin, delicate – رَقِيق (raqīq) “delicate, thin”, رِقَّة (riqqa) “delicacy”"
+},
+{
+"root": "ر-ك-ب",
+"definition": "to ride, drive, board; also to put together – رَاكِب (rākib) “rider, passenger”, رُكْبَة (rukba) “knee”"
+},
+{
+"root": "ر-ك-ز",
+"definition": "to plant, set up, fix in place – مَرْكَز (markaz) “center, post”"
+},
+{
+"root": "ر-ك-ض",
+"definition": "to run, race – رَكْض (rakḍ) “running”"
 },
 {
 "root": "ر-م-ح",
@@ -618,6 +1058,10 @@
 {
 "root": "ر-م-ل",
 "definition": "used mainly as a noun – رَمْل (raml) “sand”"
+},
+{
+"root": "ر-م-ن",
+"definition": "as pomegranate (noun root) – رُمَّان (rummān) “pomegranate”"
 },
 {
 "root": "ر-م-ي",
@@ -630,6 +1074,18 @@
 {
 "root": "ر-و-د",
 "definition": "to want, intend, woo; to roam back and forth – إِرَادَة (irāda) “will, intention”"
+},
+{
+"root": "ر-و-ي",
+"definition": "to give to drink; to transmit/narrate – رِوَايَة (riwāya) “novel, transmission”, رَاوِي (rāwī) “narrator, transmitter”"
+},
+{
+"root": "ز-ب-د",
+"definition": "to foam; to skim off butter – زُبْدَة (zubda) “butter”, زَبَد (zabad) “foam”"
+},
+{
+"root": "ز-ج-ج",
+"definition": "as glass (noun root) – زُجَاج (zuǧāǧ) “glass (material)”, زُجَاجَة (zuǧāǧa) “bottle”"
 },
 {
 "root": "ز-ح-ف",
@@ -648,6 +1104,14 @@
 "definition": "to grow, increase; to thrive through Allah’s blessing – زَكَاة (zakāh) “growth, blessing”; also زَكَاة (zakāt) “the obligatory charity” (a separate noun entry)"
 },
 {
+"root": "ز-م-ن",
+"definition": "as time (noun root) – زَمَن (zaman) “time, period”"
+},
+{
+"root": "ز-ه-ر",
+"definition": "to bloom, shine, be bright – زَهْرَة (zahra) “flower”, أَزْهَر “radiant”"
+},
+{
 "root": "ز-و-ج",
 "definition": "to pair, join (basic meaning: one of two things that belong together); hence زَوْج (zawj) “spouse”"
 },
@@ -664,12 +1128,24 @@
 "definition": "to increase, multiply, add – زِيَادَة (ziyāda) “increase, addition”"
 },
 {
+"root": "ز-ي-ن",
+"definition": "to adorn, decorate – زِينَة (zīna) “adornment, decoration”"
+},
+{
 "root": "س-أ-ل",
 "definition": "to ask, request, demand – سُؤَال (suʾāl) “question”"
 },
 {
+"root": "س-ب-ب",
+"definition": "as rope/cord; to form a cause – سَبَب (sabab) “reason, cause”"
+},
+{
 "root": "س-ب-ح",
 "definition": "to swim – سِبَاحَة (sibāḥa) “swimming”"
+},
+{
+"root": "س-ب-ع",
+"definition": "to be seven – سَبْعَة (sabʿa) “seven”, أُسْبُوع (usbūʿ) “week”"
 },
 {
 "root": "س-ب-ق",
@@ -684,8 +1160,28 @@
 "definition": "to bow humbly, to bend down to the ground – سُجُود (suǧūd) “prostration”; مَسْجِد (masǧid) “place of prostration, mosque”"
 },
 {
+"root": "س-ج-ن",
+"definition": "to imprison, lock up – سِجْن (siǧn) “prison”"
+},
+{
 "root": "س-ح-ب",
 "definition": "to pull, drag (basic meaning); used mainly as a collective noun – سَحَاب (saḥāb) “cloud(s)”"
+},
+{
+"root": "س-ح-ل",
+"definition": "to smooth, rub off; (coast) – سَاحِل (sāḥil) “coast”"
+},
+{
+"root": "س-د-س",
+"definition": "to be six – سِتَّة (sitta) “six”"
+},
+{
+"root": "س-ر-ح",
+"definition": "to let (cattle) graze – مَسْرَح (masraḥ) “theater” (place of the stage), سَرْح (sarḥ) “letting graze”"
+},
+{
+"root": "س-ر-ر",
+"definition": "to gladden, delight; (secretly) to conceal – سُرَّة (surra) “navel”, سِرّ (sirr) “secret”"
 },
 {
 "root": "س-ر-ع",
@@ -696,6 +1192,14 @@
 "definition": "to steal – سَرِقَة (sariqa) “theft”"
 },
 {
+"root": "س-ر-و-ل",
+"definition": "as trousers (loanword) – سِرْوَال (sirwāl) “trousers”"
+},
+{
+"root": "س-ط-ح",
+"definition": "to spread out, flatten – سَطْح (saṭḥ) “roof, surface”"
+},
+{
 "root": "س-ع-د",
 "definition": "to be happy/delighted, to lend support – سَعَادَة (saʿāda) “happiness”"
 },
@@ -704,8 +1208,16 @@
 "definition": "(basic meaning: to sweep/uncover); Form III سافر “to travel, set out” – سَفَر (safar) “journey”"
 },
 {
+"root": "س-ف-ن",
+"definition": "to build (a ship), to skin – سَفِينَة (safīna) “ship”"
+},
+{
 "root": "س-ق-ط",
 "definition": "to fall, fall down – سُقُوط (suqūṭ) “falling”"
+},
+{
+"root": "س-ك-ت",
+"definition": "to be silent – سُكُوت (sukūt) “silence”"
 },
 {
 "root": "س-ك-ر",
@@ -720,6 +1232,26 @@
 "definition": "used mainly as a noun – سِلَاح (silāḥ) “weapon”, the implement with which one fights and defends oneself in war"
 },
 {
+"root": "س-ل-ح-ف",
+"definition": "as turtle (noun root) – سُلَحْفَاة (sulaḥfāh) “turtle”"
+},
+{
+"root": "س-ل-س-ل",
+"definition": "as chain (noun root) – سِلْسِلَة (silsila) “chain”"
+},
+{
+"root": "س-ل-ط",
+"definition": "to wield (power), to rule – سُلْطَان (sulṭān) “ruler, sultan”, سُلْطَة (sulṭa) “authority, power”"
+},
+{
+"root": "س-ل-ع",
+"definition": "as goods (noun root) – سِلْعَة (silʿa) “goods”"
+},
+{
+"root": "س-ل-ل",
+"definition": "to draw out (a sword); to weave (a basket) – سَلَّة (salla) “basket”"
+},
+{
 "root": "س-ل-م",
 "definition": "to be unharmed/intact, to submit, make peace – سِلْم/سَلَام (silm/salām) “peace, safety” (same root as إِسْلَام, islām “submission”)"
 },
@@ -728,8 +1260,24 @@
 "definition": "to hear, perceive, listen – سَمْع (samʿ) “hearing”"
 },
 {
+"root": "س-م-ك",
+"definition": "to dwell (in the earth); to grow fat – سَمَك (samak) “fish”, سَمَّاك (sammāk) “fishmonger”"
+},
+{
+"root": "س-م-ن",
+"definition": "to become fat/stout – سَمِين (samīn) “fat, stout”, سِمَن (siman) “obesity”"
+},
+{
 "root": "س-م-و",
 "definition": "to be high/exalted; sky (literally that which is exalted) – سَمَاء (samāʾ) “sky”"
+},
+{
+"root": "س-ن-د",
+"definition": "to lean, rest against – سَنَد (sanad) “support, document”, اِسْتَنَدَ “to lean on”"
+},
+{
+"root": "س-ن-ن",
+"definition": "to smooth, sharpen; tooth – سِنّ (sinn) “tooth”, سُنَّة (sunna) “custom, norm”"
 },
 {
 "root": "س-ن-و",
@@ -740,8 +1288,24 @@
 "definition": "to be easy/simple (opposite of صعب difficult) – سُهُولَة (suhūla) “ease”"
 },
 {
+"root": "س-ه-م",
+"definition": "(as a share) – سَهْم (sahm) “arrow; share, lot”, سَاهَمَ “to contribute”"
+},
+{
+"root": "س-و-أ",
+"definition": "to be bad, evil – سَيِّئ (sayyiʾ) “bad”, سُوء (sūʾ) “evil”, سَاءَ “to be bad”"
+},
+{
+"root": "س-و-ح",
+"definition": "to be wide/spacious, to spread out – سَاحَة (sāḥa) “square, courtyard”"
+},
+{
 "root": "س-و-د",
 "definition": "to be black, the colour black (sawād), opposite of بَيَاض – أَسْوَد (aswad) “black”"
+},
+{
+"root": "س-و-ر",
+"definition": "to surround, enclose; to build (a wall) – سُور (sūr) “wall (city wall)”"
 },
 {
 "root": "س-و-ع",
@@ -750,6 +1314,18 @@
 {
 "root": "س-و-ق",
 "definition": "to drive, urge on; سُوق (sūq) “market” (the place where goods are driven)"
+},
+{
+"root": "س-و-ي",
+"definition": "to be equal; to straighten – سَوَاء (sawāʾ) “equality, sameness”, مُسَاوَاة (musāwāh) “equality”"
+},
+{
+"root": "س-ي-ح",
+"definition": "to wander, roam (the land) – سِيَاحَة (siyāḥa) “tourism”, سَيَّاح (sayyāḥ) “tourist”"
+},
+{
+"root": "س-ي-ر",
+"definition": "to walk, travel, advance immediately – سَيْر (sayr) “walking”, سَيَّارَة (sayyāra) “car”"
 },
 {
 "root": "س-ي-ف",
@@ -772,6 +1348,14 @@
 "definition": "to be brave – شَجَاعَة (šaǧāʿa) “courage, bravery”"
 },
 {
+"root": "ش-خ-ص",
+"definition": "as (individual) person – شَخْص (šaḫṣ) “person”, شَخْصِيّ (šaḫṣiyy) “personal”"
+},
+{
+"root": "ش-د-د",
+"definition": "to tighten, tauten; to become intense – شِدَّة (šidda) “intensity, strength”, شَدِيد (šadīd) “severe, strong”"
+},
+{
 "root": "ش-ر-ب",
 "definition": "to drink – شَرَاب (sharāb) “drink”"
 },
@@ -780,12 +1364,36 @@
 "definition": "to explain, interpret; also: to open up (the chest) – شَرْح (šarḥ) “explanation, commentary”"
 },
 {
+"root": "ش-ر-ط",
+"definition": "to stipulate, set as a condition – شَرْط (šarṭ) “condition”, شُرْطِيّ (šurṭiyy) “policeman” (keeper of order)"
+},
+{
+"root": "ش-ر-ع",
+"definition": "to set out on a path; to lay down (a law) – شَارِع (šāriʿ) “street”, شَرِيعَة (šarīʿa) “law”"
+},
+{
 "root": "ش-ر-ف",
 "definition": "to be exalted/noble, to hold high rank – شَرَف (šaraf) “honour, high rank”"
 },
 {
+"root": "ش-ر-ق",
+"definition": "to rise (sun); to lie to the east – شَرْق (šarq) “east”, شَرْقِيّ (šarqiyy) “eastern”"
+},
+{
+"root": "ش-ر-ك",
+"definition": "to share, take part, be a partner – شَرِيك (šarīk) “partner, associate”, مُشْتَرَك (muštarak) “shared”"
+},
+{
 "root": "ش-ر-ي",
 "definition": "to buy (classically also, as an opposite meaning/aḍdād: to sell) – شِرَاء (shirāʾ) “purchase”"
+},
+{
+"root": "ش-ط-أ",
+"definition": "to reach the shore/beach – شَاطِئ (šāṭiʾ) “beach, shore”"
+},
+{
+"root": "ش-ع-ب",
+"definition": "to spread out, heap up; (to form a people) – شَعْب (šaʿb) “people”, شُعْبَة (šuʿba) “branch, department”"
 },
 {
 "root": "ش-ع-ر",
@@ -808,8 +1416,16 @@
 "definition": "to form, shape, resemble – شَكْل (šakl) “form, shape” (hence مُشْكِلَة, muškila “problem”, literally a case of unclear form)"
 },
 {
+"root": "ش-ك-و",
+"definition": "to complain, lament – شَكْوَى (šakwā) “complaint”"
+},
+{
 "root": "ش-م-س",
 "definition": "sun (always with the definite article, as it is unique) – شَمْس (šams) “sun”"
+},
+{
+"root": "ش-م-ل",
+"definition": "to encompass, include everything – شَامِل (šāmil) “comprehensive”, شَمَال (šamāl) “north”"
 },
 {
 "root": "ش-ه-د",
@@ -844,6 +1460,10 @@
 "definition": "to be healthy/correct/genuine – صَحِيح (ṣaḥīḥ) “healthy, correct, genuine (e.g. an authentic hadith)”"
 },
 {
+"root": "ص-ح-ف",
+"definition": "to write down; (pages) – صَحِيفَة (ṣaḥīfa) “sheet, page”, صَحَفِيّ (ṣaḥafiyy) “journalist”"
+},
+{
 "root": "ص-ح-ن",
 "definition": "used mainly as a noun – صَحْن (ṣaḥn) “bowl, vessel”, today also “plate”"
 },
@@ -856,12 +1476,24 @@
 "definition": "used mainly as a noun – صَدْر (ṣadr) “chest” (in Lane’s also figuratively for mind/heart)"
 },
 {
+"root": "ص-د-غ",
+"definition": "as temple (noun root) – صُدْغ (ṣudġ) “temple”"
+},
+{
 "root": "ص-د-ق",
 "definition": "to be truthful, sincere (opposite of كذب to lie) – صِدْق (ṣidq) “truthfulness”"
 },
 {
+"root": "ص-ر-ح",
+"definition": "to state plainly/clearly – صَرِيح (ṣarīḥ) “clear, frank”"
+},
+{
 "root": "ص-ر-خ",
 "definition": "to call out loudly or scream, especially in fright or distress – صُرَاخ (ṣurāḫ) “screaming”"
+},
+{
+"root": "ص-ر-ف",
+"definition": "to turn away; to change/exchange – صَرْف (ṣarf) “exchange, conversion”, مَصْرِف (maṣrif) “bank”"
 },
 {
 "root": "ص-ع-ب",
@@ -880,12 +1512,28 @@
 "definition": "to be yellow, the colour yellow (ṣufra) – أَصْفَر (aṣfar) “yellow”"
 },
 {
+"root": "ص-ف-ف",
+"definition": "to put in a row, arrange – صَفّ (ṣaff) “row, class”"
+},
+{
+"root": "ص-ف-و",
+"definition": "to be clear, pure; to select – صَافٍ (ṣāfin) “clear, pure”, صَفْوَة (ṣafwa) “the best, elite”"
+},
+{
+"root": "ص-ق-ر",
+"definition": "as falcon (noun root) – صَقْر (ṣaqr) “falcon”"
+},
+{
 "root": "ص-ل-ح",
 "definition": "to be good, right, fit, in order (opposite of فسد to be corrupt) – صَلَاح (ṣalāḥ) “righteousness, good condition”"
 },
 {
 "root": "ص-ل-و",
 "definition": "to pray, supplicate, perform the ritual prayer – صَلَاة (ṣalāh) “the (ritual) prayer”"
+},
+{
+"root": "ص-ن-د-ق",
+"definition": "as chest (loanword) – صُنْدُوق (ṣundūq) “chest, box”"
 },
 {
 "root": "ص-ن-ع",
@@ -896,32 +1544,80 @@
 "definition": "to sound, resound – صَوْت (ṣawt) “voice, sound, tone”"
 },
 {
+"root": "ص-و-ر",
+"definition": "to turn; to form (an image) – صُورَة (ṣūra) “picture, image”"
+},
+{
 "root": "ص-و-م",
 "definition": "to abstain (basic meaning); in religious usage: to observe a specific kind of abstinence – صَوْم (ṣawm) “fasting”"
+},
+{
+"root": "ص-ي-ح",
+"definition": "to shout, cry out – صِيَاح (ṣiyāḥ) “shouting, cry”"
+},
+{
+"root": "ص-ي-د",
+"definition": "to hunt, catch – صَيْد (ṣayd) “hunting, prey”, صَيَّاد (ṣayyād) “hunter”, اِصْطَادَ “to hunt”"
+},
+{
+"root": "ص-ي-ر",
+"definition": "to become, turn into – صَيْرُورَة (ṣayrūra) “becoming”, مَصِير (maṣīr) “end, fate”"
 },
 {
 "root": "ص-ي-ف",
 "definition": "used mainly as a noun – صَيْف (ṣayf) “summer” (one of the four seasons)"
 },
 {
+"root": "ض-ب-ب",
+"definition": "as fog/haze – ضَبَاب (ḍabāb) “fog”, ضَبّ (ḍabb) “lizard”"
+},
+{
+"root": "ض-ب-ط",
+"definition": "to seize, arrest; to regulate (precisely) – ضَبْط (ḍabṭ) “order, regulation”, ضَابِط (ḍābiṭ) “officer, official”"
+},
+{
 "root": "ض-ح-ك",
 "definition": "to laugh – ضَحِك (ḍaḥik) “laughter” (opposite of بكى to weep)"
+},
+{
+"root": "ض-خ-م",
+"definition": "to be big, thick, massive – ضَخْم (ḍaḫm) “huge, enormous”"
 },
 {
 "root": "ض-ر-ب",
 "definition": "to strike, hit; also to travel/march and to mint (coins) – ضَرْب (ḍarb) “blow”"
 },
 {
+"root": "ض-ر-ر",
+"definition": "to harm, damage – ضَرَر (ḍarar) “harm, damage”"
+},
+{
 "root": "ض-ع-ف",
 "definition": "to be weak, lack strength – ضَعْف (ḍaʿf) “weakness”"
+},
+{
+"root": "ض-ل-ع",
+"definition": "to lean, bend; (sideways) – ضِلْع (ḍilʿ) “rib, side”"
 },
 {
 "root": "ض-ل-ل",
 "definition": "to go astray, lose one’s way, err – ضَلَال (ḍalāl) “error, going astray”"
 },
 {
+"root": "ض-م-م",
+"definition": "to join together, include – ضَمّ (ḍamm) “joining, inclusion”"
+},
+{
 "root": "ض-و-ء",
 "definition": "to shine, radiate (basic meaning); ضَوْء (ḍawʾ) “light” (synonym of نُور)"
+},
+{
+"root": "ض-ي-ف",
+"definition": "to receive as a guest, to be a guest – ضَيْف (ḍayf) “guest”, اِسْتَضَافَ “to host”"
+},
+{
+"root": "ض-ي-ق",
+"definition": "to be narrow, tight – ضِيق (ḍīq) “narrowness”, ضَيِّق (ḍayyiq) “narrow, tight”"
 },
 {
 "root": "ط-ب-ب",
@@ -952,6 +1648,10 @@
 "definition": "to rise, appear (sun, moon, stars) – طُلُوع (ṭulūʿ) “rising”"
 },
 {
+"root": "ط-ل-ق",
+"definition": "to let go, release; to depart – اِنْطَلَقَ “to set off, start”, طَلِيق (ṭalīq) “free”"
+},
+{
 "root": "ط-ه-ر",
 "definition": "to be pure, to cleanse oneself – طَهَارَة (ṭahāra) “purity” (an important concept of Islamic ritual purity)"
 },
@@ -966,6 +1666,10 @@
 {
 "root": "ط-و-ل",
 "definition": "to be/become long – طَوِيل (ṭawīl) “long”, طُول (ṭūl) “length”"
+},
+{
+"root": "ط-ي-ب",
+"definition": "to be good, pleasant (also: to taste good) – طَيِّب (ṭayyib) “good, pleasant”"
 },
 {
 "root": "ط-ي-ر",
@@ -996,8 +1700,20 @@
 "definition": "to serve, worship, venerate – عَبْد (ʿabd) “servant, slave”"
 },
 {
+"root": "ع-ب-ر",
+"definition": "to cross, go over; (to express) – عُبُور (ʿubūr) “crossing”, عَبَّرَ “to express”, اِعْتَبَرَ “to regard as”"
+},
+{
 "root": "ع-ج-ب",
 "definition": "to be amazed, to find something unusual – عَجَب (ʿaǧab) “amazement”; عَجِيب (ʿaǧīb) “amazing, strange”"
+},
+{
+"root": "ع-ج-ل",
+"definition": "to be in a hurry – عَجَلَة (ʿaǧala) “haste”, اِسْتَعْجَلَ “to hurry”, عِجْل (ʿiǧl) “calf”"
+},
+{
+"root": "ع-د-د",
+"definition": "to count, to prepare – عَدّ (ʿadd) “counting”, مُسْتَعِدّ (mustaʿidd) “ready”"
 },
 {
 "root": "ع-د-ل",
@@ -1010,6 +1726,10 @@
 {
 "root": "ع-ذ-ر",
 "definition": "to excuse oneself, to offer a pretext or excuse for oneself – اِعْتِذَار (iʿtiḏār) “apology”"
+},
+{
+"root": "ع-ر-ب",
+"definition": "to speak clearly, distinctly; to be Arab – عَرَبِيّ (ʿarabiyy) “Arabic”, عَرَبَة (ʿaraba) “cart, carriage”"
 },
 {
 "root": "ع-ر-س",
@@ -1032,8 +1752,40 @@
 "definition": "to be sweet as honey, to provide with honey – عَسَل (ʿasal) “honey”"
 },
 {
+"root": "ع-ش-ب",
+"definition": "as grass (noun root) – عُشْب (ʿušb) “grass”"
+},
+{
+"root": "ع-ش-ر",
+"definition": "to be ten; to be related – عَشَرَة (ʿašara) “ten”, عَشِيرَة (ʿašīra) “clan, tribe”"
+},
+{
+"root": "ع-ص-ر",
+"definition": "to press out; to pass through a period of time – عَصْر (ʿaṣr) “afternoon, era”"
+},
+{
+"root": "ع-ص-ف",
+"definition": "to blow violently, to storm; to tear off (leaves) – عَاصِفَة (ʿāṣifa) “storm”"
+},
+{
+"root": "ع-ص-ف-ر",
+"definition": "as sparrow (noun root) – عُصْفُور (ʿuṣfūr) “sparrow”"
+},
+{
+"root": "ع-ص-م",
+"definition": "to protect, preserve, hold fast – عَاصِمَة (ʿāṣima) “capital city” (the protecting one)"
+},
+{
+"root": "ع-ض-ل",
+"definition": "as muscle (noun root) – عَضَلَة (ʿaḍala) “muscle”"
+},
+{
 "root": "ع-ط-ش",
 "definition": "used mainly as an adjective – عَطْشَان (ʿaṭšān) “thirsty”"
+},
+{
+"root": "ع-ط-ف",
+"definition": "to turn, incline; to arouse pity – عَطْف (ʿaṭf) “affection, sympathy”, مِعْطَف (miʿṭaf) “coat”"
 },
 {
 "root": "ع-ط-و",
@@ -1044,8 +1796,24 @@
 "definition": "to be great/mighty; also: bone (related direction of meaning) – عَظَمَة (ʿaẓama) “greatness”; عَظْم (ʿaẓm) “bone”"
 },
 {
+"root": "ع-ق-ب",
+"definition": "to follow, follow closely – عُقُوبَة (ʿuqūba) “punishment”, عَاقِبَة (ʿāqiba) “outcome, consequence”"
+},
+{
+"root": "ع-ق-د",
+"definition": "to tie together, knot firmly – عَقْد (ʿaqd) “contract, knot”, عُقْدَة (ʿuqda) “knot”"
+},
+{
+"root": "ع-ق-ر-ب",
+"definition": "as scorpion (noun root) – عَقْرَب (ʿaqrab) “scorpion”"
+},
+{
 "root": "ع-ق-ل",
 "definition": "to understand, grasp, comprehend with reason; also: to bind (basic meaning) – عَقْل (ʿaql) “intellect, reason”"
+},
+{
+"root": "ع-ل-ج",
+"definition": "to harden; to treat (a wound) – عِلَاج (ʿilāǧ) “treatment, therapy”"
 },
 {
 "root": "ع-ل-م",
@@ -1058,6 +1826,10 @@
 {
 "root": "ع-ل-ى",
 "definition": "preposition: on, over — function word of Arabic grammar"
+},
+{
+"root": "ع-م-د",
+"definition": "to support; to intend – عَمْد (ʿamd) “intention”, اِعْتَمَدَ “to rely on”"
 },
 {
 "root": "ع-م-ق",
@@ -1088,6 +1860,14 @@
 "definition": "used mainly as a noun – عُنُق (ʿunuq) “neck”"
 },
 {
+"root": "ع-ن-و",
+"definition": "to submit; (of a title) – عُنْوَان (ʿunwān) “address, title”, مَعْنًى (maʿnā) “meaning”"
+},
+{
+"root": "ع-ه-د",
+"definition": "to treat well, entrust; to make a covenant – عَهْد (ʿahd) “covenant, promise”, مَعْهَد (maʿhad) “institute”"
+},
+{
 "root": "ع-و-د",
 "definition": "to return, repeat, get used to – عَادَة (ʿāda) “habit”"
 },
@@ -1100,8 +1880,16 @@
 "definition": "eye; also: spring – عَيْن (ʿayn) “eye”"
 },
 {
+"root": "غ-ب-ي",
+"definition": "to be stupid/ignorant – غَبِيّ (ġabiyy) “stupid”, غَبَاء (ġabāʾ) “stupidity”"
+},
+{
 "root": "غ-د-ر",
 "definition": "to leave, leave behind; Form III غَادَرَ (ġādara) “to leave, depart” – مُغَادَرَة (muġādara) “leaving”"
+},
+{
+"root": "غ-د-و",
+"definition": "to go out in the morning – غَدًا (ġadan) “tomorrow”"
 },
 {
 "root": "غ-ر-ب",
@@ -1110,6 +1898,10 @@
 {
 "root": "غ-ر-ف",
 "definition": "to scoop (water with the hand); غُرْفَة (ġurfa) as a derived spatial term “room” (a “scooped-out”, partitioned space)"
+},
+{
+"root": "غ-ز-ل",
+"definition": "to spin; to flirt – غَزَال (ġazāl) “gazelle”, غَزْل (ġazl) “spinning”"
 },
 {
 "root": "غ-س-ل",
@@ -1124,8 +1916,16 @@
 "definition": "to cover, veil; hence to forgive – غُفْرَان (ghufrān) “forgiveness”"
 },
 {
+"root": "غ-ل-ظ",
+"definition": "to be thick, coarse – غَلِيظ (ġalīẓ) “thick, coarse”, غِلَظ (ġilaẓ) “coarseness”"
+},
+{
 "root": "غ-ل-ق",
 "definition": "to close, bolt – غَلْق (ghalq) “closing”"
+},
+{
+"root": "غ-ن-م",
+"definition": "to keep (small) livestock; to gain booty – غَنَم (ġanam) “sheep (small livestock)”"
 },
 {
 "root": "غ-ن-ي",
@@ -1156,8 +1956,16 @@
 "definition": "to break open, burst forth (basic meaning); فَجْر (faǧr) “dawn” (the breaking of light out of darkness)"
 },
 {
+"root": "ف-خ-ذ",
+"definition": "as thigh (noun root) – فَخِذ (faḫiḏ) “thigh”"
+},
+{
 "root": "ف-ر-ح",
 "definition": "to rejoice, be glad – فَرَح (faraḥ) “joy”"
+},
+{
+"root": "ف-ر-س",
+"definition": "to tear to pieces; (to keep a stallion) – فَرَس (faras) “horse (mare)”"
 },
 {
 "root": "ف-ر-ش",
@@ -1204,12 +2012,32 @@
 "definition": "to think, reflect, consider – فِكْر (fikr) “thought”"
 },
 {
+"root": "ف-ك-ه",
+"definition": "to be cheerful, joking – فَاكِهَة (fākiha) “fruit”, فُكَاهَة (fukāha) “joke”"
+},
+{
 "root": "ف-ل-ح",
 "definition": "to plough, till, break up the land (basic meaning); hence فَلَّاح (fallāḥ) “farmer, peasant”"
 },
 {
+"root": "ف-ل-س-ف",
+"definition": "philosophy (loanword from Greek) – فَلْسَفَة (falsafa) “philosophy”"
+},
+{
+"root": "ف-ل-ف-ل",
+"definition": "as pepper (loanword) – فُلْفُل (filfil) “pepper”"
+},
+{
 "root": "ف-م-م",
 "definition": "used mainly as a noun – فَم (fam) “mouth” (originally fawah, the و becomes م)"
+},
+{
+"root": "ف-ن-د-ق",
+"definition": "inn, lodging (foreign word) – فُنْدُق (funduq) “hotel, inn”"
+},
+{
+"root": "ف-ن-ن",
+"definition": "to branch out (branches) – فَنّ (fann) “art, discipline”"
 },
 {
 "root": "ف-ه-م",
@@ -1222,6 +2050,22 @@
 {
 "root": "ف-ي",
 "definition": "preposition: in, within — function word of Arabic grammar"
+},
+{
+"root": "ف-ي-د",
+"definition": "to be of use, to benefit – فَائِدَة (fāʾida) “benefit, advantage”"
+},
+{
+"root": "ف-ي-ل",
+"definition": "elephant (loanword) – فِيل (fīl) “elephant”"
+},
+{
+"root": "ق-ب-ح",
+"definition": "to be ugly, bad – قَبِيح (qabīḥ) “ugly”"
+},
+{
+"root": "ق-ب-ع",
+"definition": "as hat/cap (noun root) – قُبَّعَة (qubbaʿa) “hat, cap”"
 },
 {
 "root": "ق-ب-ل",
@@ -1252,12 +2096,60 @@
 "definition": "to be near, approach (opposite of بعد to be far) – قُرْب (qurb) “nearness”"
 },
 {
+"root": "ق-ر-د",
+"definition": "as monkey (noun root) – قِرْد (qird) “monkey”"
+},
+{
+"root": "ق-ر-ر",
+"definition": "to be firm/calm, to settle – قَرَار (qarār) “calm, decision”, اِسْتَقَرَّ “to settle, stay”"
+},
+{
+"root": "ق-ر-ض",
+"definition": "to bite off; to grant a loan – قَرْض (qarḍ) “loan, credit”"
+},
+{
+"root": "ق-ر-ع",
+"definition": "to knock/hammer (hollow) – قَرْع (qarʿ) “pumpkin”; قَرْعَة (qarʿa) “knock”"
+},
+{
+"root": "ق-ر-ن",
+"definition": "to bind, join together; (horn/century) – قَرْن (qarn) “century, horn”"
+},
+{
+"root": "ق-ر-ي",
+"definition": "to inhabit a village – قَرْيَة (qarya) “village”"
+},
+{
+"root": "ق-س-م",
+"definition": "to divide, apportion – قِسْم (qism) “department, part”, قَسَم (qasam) “oath”"
+},
+{
+"root": "ق-س-و",
+"definition": "to be hard, rough, severe – قَاسٍ (qāsin) “hard, harsh”"
+},
+{
 "root": "ق-ص-د",
 "definition": "to intend, aim at, turn toward something – قَصْد (qaṣd) “intention”"
 },
 {
 "root": "ق-ص-ر",
 "definition": "to be short (basic meaning); hence قَصِير (qaṣīr) “short” (opposite of طَوِيل, ṭawīl)"
+},
+{
+"root": "ق-ص-ص",
+"definition": "to narrate, report; to cut off – قِصَّة (qiṣṣa) “story, tale”, قَصَص (qaṣaṣ) “stories”"
+},
+{
+"root": "ق-ض-ي",
+"definition": "to decide, judge (legally) – قَاضٍ (qāḍin) “judge”, قَضَاء (qaḍāʾ) “jurisdiction”"
+},
+{
+"root": "ق-ط-ر",
+"definition": "to drip, trickle down – قِطَار (qiṭār) “train” (modern meaning)"
+},
+{
+"root": "ق-ط-ط",
+"definition": "as cat (noun root) – قِطّ (qiṭṭ) “cat”"
 },
 {
 "root": "ق-ط-ع",
@@ -1268,8 +2160,20 @@
 "definition": "to jump, leap, spring up – قَفْز (qafz) “jumping”"
 },
 {
+"root": "ق-ف-ل",
+"definition": "to close, lock; to return – قُفْل (qufl) “lock (on a door)”"
+},
+{
 "root": "ق-ل-ب",
 "definition": "heart; as a verb also: to turn, turn over – قَلْب (qalb) “heart”"
+},
+{
+"root": "ق-ل-ع",
+"definition": "to uproot, pull out; (to build a castle) – قَلْعَة (qalʿa) “castle, fortress”"
+},
+{
+"root": "ق-ل-ق",
+"definition": "to be restless, uneasy – قَلَق (qalaq) “unease, worry”"
 },
 {
 "root": "ق-ل-ل",
@@ -1288,6 +2192,18 @@
 "definition": "used mainly as a noun – قَمِيص (qamīṣ) “shirt”"
 },
 {
+"root": "ق-ن-ن",
+"definition": "as law (loanword from Greek) – قَانُون (qānūn) “law”"
+},
+{
+"root": "ق-ه-ي",
+"definition": "as coffee (loanword) – قَهْوَة (qahwa) “coffee”"
+},
+{
+"root": "ق-و-د",
+"definition": "to lead, steer – قَائِد (qāʾid) “leader”, قِيَادَة (qiyāda) “leadership”"
+},
+{
 "root": "ق-و-ل",
 "definition": "to say, speak, make a statement – قَوْل (qawl) “word, statement”"
 },
@@ -1298,6 +2214,18 @@
 {
 "root": "ق-و-ي",
 "definition": "to be strong/powerful – قُوَّة (quwwa) “power, strength”"
+},
+{
+"root": "ق-ي-س",
+"definition": "to measure, weigh up; to take as a model – قِيَاس (qiyās) “measure, analogy”"
+},
+{
+"root": "ك-أ-س",
+"definition": "as glass/cup (noun root) – كَأْس (kaʾs) “glass, cup”"
+},
+{
+"root": "ك-ب-د",
+"definition": "as liver (noun root) – كَبِد (kabid) “liver”"
 },
 {
 "root": "ك-ب-ر",
@@ -1336,6 +2264,10 @@
 "definition": "to hate, detest, be unwilling – كَرَاهِيَة (karāhiya) “dislike”"
 },
 {
+"root": "ك-س-ب",
+"definition": "to acquire, earn – كَسْب (kasb) “gain, earnings”"
+},
+{
 "root": "ك-س-ر",
 "definition": "to break, shatter; also to defeat (in battle) – كَسْر (kasr) “break”"
 },
@@ -1344,8 +2276,24 @@
 "definition": "to uncover, unveil, reveal – كَشْف (kašf) “unveiling, uncovering”"
 },
 {
+"root": "ك-ع-ب",
+"definition": "as ankle/dice (noun root) – كَعْب (kaʿb) “ankle”"
+},
+{
+"root": "ك-ع-ك",
+"definition": "as cake/pastry (noun root) – كَعْك (kaʿk) “cake, pastry”"
+},
+{
 "root": "ك-ف-ر",
 "definition": "to cover, conceal; to deny, be ungrateful/unbelieving – كُفْر (kufr) “disbelief”"
+},
+{
+"root": "ك-ف-ي",
+"definition": "to suffice, be enough – كِفَايَة (kifāya) “sufficiency”, اِكْتَفَى “to be content”"
+},
+{
+"root": "ك-ل-ب",
+"definition": "as dog (noun root); to be at the dam – كَلْب (kalb) “dog”"
 },
 {
 "root": "ك-ل-ل",
@@ -1354,6 +2302,10 @@
 {
 "root": "ك-ل-م",
 "definition": "word, expression, statement – كَلِمَة (kalima) “word”"
+},
+{
+"root": "ك-ل-ي",
+"definition": "as kidney (noun root) – كُلْيَة (kulya) “kidney”"
 },
 {
 "root": "ك-م-ل",
@@ -1368,8 +2320,16 @@
 "definition": "used mainly as a noun – كُوب (kūb) “cup, drinking vessel without a handle”"
 },
 {
+"root": "ك-و-ك-ب",
+"definition": "as planet/star (noun root) – كَوْكَب (kawkab) “planet, celestial body”"
+},
+{
 "root": "ك-و-ن",
 "definition": "to be, exist, happen, become – كَوْن (kawn) “being, existence”"
+},
+{
+"root": "ك-ي-س",
+"definition": "to be clever/refined; (bag) – كِيس (kīs) “bag, sack”"
 },
 {
 "root": "ك-ي-ف",
@@ -1388,12 +2348,20 @@
 "definition": "to put on (clothing); also to mix up/confuse – لِبَاس (libās) “clothing”"
 },
 {
+"root": "ل-ب-ن",
+"definition": "to give milk (animal), to provide with milk – لَبَن (laban) “milk”"
+},
+{
 "root": "ل-ح-ظ",
 "definition": "to notice, glance – لَحْظَة (laḥẓa) “moment, glance”"
 },
 {
 "root": "ل-ح-م",
 "definition": "to join together, connect (basic meaning); also: meat – لَحْم (laḥm) “meat”"
+},
+{
+"root": "ل-ح-ي",
+"definition": "to grow a beard – لِحْيَة (liḥya) “beard”"
 },
 {
 "root": "ل-س-ن",
@@ -1408,6 +2376,14 @@
 "definition": "to play, jest – لَعِب (laʿib) “play” (opposite of جدّ to be serious)"
 },
 {
+"root": "ل-ع-ق",
+"definition": "to lick; to take up (with a spoon) – مِلْعَقَة (milʿaqa) “spoon”"
+},
+{
+"root": "ل-غ-و",
+"definition": "to stray (in speech), to talk nonsense – لُغَة (luġa) “language”"
+},
+{
 "root": "ل-ق-ي",
 "definition": "to meet, encounter, come across – لِقَاء (liqāʾ) “meeting”"
 },
@@ -1420,16 +2396,52 @@
 "definition": "question particle: why (composed of لِ + مَا + ذَا) — function word of Arabic grammar"
 },
 {
+"root": "ل-و-ح",
+"definition": "to appear (repeatedly), to flutter – لَوْح (lawḥ) “board”, لَوْحَة (lawḥa) “board, painting”"
+},
+{
+"root": "ل-و-ز",
+"definition": "as almond (noun root) – لَوْز (lawz) “almond”"
+},
+{
+"root": "ل-و-ن",
+"definition": "to dye, to have a color – لَوْن (lawn) “color”"
+},
+{
 "root": "ل-ي-ل",
 "definition": "night (opposite of نهار day) – لَيْل (layl) “night”"
+},
+{
+"root": "ل-ي-ن",
+"definition": "to be soft, supple – لَيِّن (layyin) “soft”"
+},
+{
+"root": "م-ئ-ي",
+"definition": "to be a hundred – مِئَة (miʾa) “hundred”"
 },
 {
 "root": "م-ا-ذ-ا",
 "definition": "question particle: what (composed of مَا + ذَا) — function word of Arabic grammar"
 },
 {
+"root": "م-ت-ع",
+"definition": "to enjoy, delight in – مَتَاع (matāʿ) “object, equipment”, أَمْتِعَة (amtiʿa) “luggage”"
+},
+{
 "root": "م-ت-ى",
 "definition": "interrogative/adverbial particle: when — function word of Arabic grammar"
+},
+{
+"root": "م-ث-ل",
+"definition": "to be similar; to stand as a model – مِثْل (miṯl) “parable, example”, تَمْثَال (timṯāl) “statue”, مُمَثِّل (mumaṯṯil) “actor”"
+},
+{
+"root": "م-ح-ن",
+"definition": "to test, try, afflict – اِمْتِحَان (imtiḥān) “exam”"
+},
+{
+"root": "م-د-د",
+"definition": "to stretch out, extend – مَادَّة (mādda) “material, matter, subject”"
 },
 {
 "root": "م-د-ن",
@@ -1448,12 +2460,24 @@
 "definition": "to be ill, to be in an altered state – مَرِيض (marīḍ) “ill”"
 },
 {
+"root": "م-ر-ق",
+"definition": "(of broth) to come out (into the pot) – مَرَق (maraq) “broth, soup”"
+},
+{
 "root": "م-س-و",
 "definition": "used mainly as a noun – مَسَاء (masāʾ) “evening”, opposite of صَبَاح"
 },
 {
+"root": "م-س-ي",
+"definition": "to reach the evening – مَسَاء (masāʾ) “evening”, أَمْسَى “to become (in the evening)”"
+},
+{
 "root": "م-ش-ي",
 "definition": "to walk, stride, go on foot – مَشْي (mashy) “walking”"
+},
+{
+"root": "م-ض-ي",
+"definition": "to pass by, go by (of time) – مَاضٍ (māḍin) “past”, أَمْضَى “to spend (time)”"
 },
 {
 "root": "م-ط-ر",
@@ -1484,8 +2508,20 @@
 "definition": "preposition: from, out of, since — not a verb/noun root in the lexical sense, but a function word of Arabic grammar"
 },
 {
+"root": "م-ن-ح",
+"definition": "to give, grant – مَنِيحَة (manīḥa) “gifted (milk animal); gift”, مَنْح (manḥ) “granting”"
+},
+{
+"root": "م-ن-د-ل",
+"definition": "as cloth (loanword) – مِنْدِيل (mindīl) “handkerchief, cloth”"
+},
+{
 "root": "م-ن-ع",
 "definition": "to prevent, hinder, refuse (opposite of أعطى to give) – مَنْع (manʿ) “prevention”"
+},
+{
+"root": "م-ه-ن",
+"definition": "to disdain; to practice (a trade) – مِهْنَة (mihna) “profession, trade”"
 },
 {
 "root": "م-و-ت",
@@ -1504,8 +2540,20 @@
 "definition": "used mainly as a noun – مَائِدَة (māʾida) “table with food on it”"
 },
 {
+"root": "ن-ب-ه",
+"definition": "to wake up, become alert – نَبِيه (nabīh) “alert, attentive”, اِنْتَبَهَ “to pay attention”"
+},
+{
+"root": "ن-ت-ج",
+"definition": "to bring forth, yield – نَتِيجَة (natīǧa) “result”"
+},
+{
 "root": "ن-ج-ح",
 "definition": "to be successful, to achieve one’s aim – إِنْجَاح (inǧāḥ) “success”"
+},
+{
+"root": "ن-ج-ر",
+"definition": "to hew, work (wood) – نَجَّار (naǧǧār) “carpenter”"
 },
 {
 "root": "ن-ج-م",
@@ -1520,6 +2568,14 @@
 "definition": "to carve, hew, work out of wood or stone – نَحْت (naḥt) “carving”"
 },
 {
+"root": "ن-ح-ف",
+"definition": "to become thin, lean – نَحِيف (naḥīf) “thin, slim”, نُحُوف “leanness”"
+},
+{
+"root": "ن-ح-ل",
+"definition": "to keep honeybees; to expose – نَحْلَة (naḥla) “bee”"
+},
+{
 "root": "ن-د-و",
 "definition": "to call, call out; to assemble – نَادِي (nādī) “meeting place, club”"
 },
@@ -1532,12 +2588,32 @@
 "definition": "to descend, come down, alight as a guest – مَنْزِل (manzil) “dwelling, resting place”"
 },
 {
+"root": "ن-س-ب",
+"definition": "to relate, attribute – نِسْبَة (nisba) “relation, ratio”, مُنَاسَبَة (munāsaba) “occasion”"
+},
+{
+"root": "ن-س-ر",
+"definition": "as eagle (noun root) – نَسْر (nasr) “eagle”"
+},
+{
+"root": "ن-س-م",
+"definition": "to blow gently – نَسِيم (nasīm) “breeze, gentle wind”"
+},
+{
 "root": "ن-س-ي",
 "definition": "to forget; also to neglect (something) – نِسْيَان (nisyān) “forgetting”"
 },
 {
+"root": "ن-ش-ر",
+"definition": "to spread out, publish – نَشْر (našr) “publication”, نَشْرَة (našra) “bulletin”, اِنْتَشَرَ “to spread”"
+},
+{
 "root": "ن-ش-ط",
 "definition": "to be lively, brisk, energetic – نَشِيط (našīṭ) “active, lively”"
+},
+{
+"root": "ن-ص-ح",
+"definition": "to advise sincerely, give good counsel – نَصِيحَة (naṣīḥa) “advice, counsel”"
 },
 {
 "root": "ن-ص-ر",
@@ -1556,6 +2632,10 @@
 "definition": "to pierce and string together (e.g. pearls on a thread); hence figuratively: to arrange, put in order – نَظْم (naẓm) “stringing, arranging”"
 },
 {
+"root": "ن-ع-ج",
+"definition": "as sheep/ewe (noun root) – نَعْجَة (naʿǧa) “ewe”"
+},
+{
 "root": "ن-ع-م",
 "definition": "to fare well, live in comfort/ease; as an answer particle: yes – نَعِيم (naʿīm) “bliss, delight”; نِعْمَة (niʿma) “blessing, favour”"
 },
@@ -1566,6 +2646,30 @@
 {
 "root": "ن-ف-س",
 "definition": "soul, self, person, breath – نَفْس (nafs) “soul, self”"
+},
+{
+"root": "ن-ف-ق",
+"definition": "to spend (money), use up – نَفَقَة (nafaqa) “expense, maintenance”, أَنْفَقَ “to spend”"
+},
+{
+"root": "ن-ق-د",
+"definition": "to pay out (money); to examine critically – نَقْد (naqd) “cash, cash box”, نُقُود (nuqūd) “money”"
+},
+{
+"root": "ن-ق-ص",
+"definition": "to decrease, lack, be missing – نَقْص (naqṣ) “lack, decrease”"
+},
+{
+"root": "ن-ق-ل",
+"definition": "to transfer, transport; to report – نَقْل (naql) “transport, transmission”"
+},
+{
+"root": "ن-ق-ي",
+"definition": "to be pure, clean – نَقَاء (naqāʾ) “purity”, نَقِيّ (naqiyy) “pure, clean”"
+},
+{
+"root": "ن-م-و",
+"definition": "to grow, thrive – نُمُوّ (numuww) “growth”"
 },
 {
 "root": "ن-ه-ر",
@@ -1580,6 +2684,18 @@
 "definition": "fire; same root as نور “light” – نَار (nār) “fire”"
 },
 {
+"root": "ن-و-س",
+"definition": "to move, sway – نَاس (nās) “people”"
+},
+{
+"root": "ن-و-ق",
+"definition": "as she-camel (noun root) – نَاقَة (nāqa) “she-camel”"
+},
+{
+"root": "ن-و-ل",
+"definition": "to attain, to hand over – نَوَال (nawāl) “gift, attainment”, نَاوَلَ “to hand over”"
+},
+{
 "root": "ن-و-م",
 "definition": "to sleep – نَوْم (nawm) “sleep”"
 },
@@ -1588,12 +2704,24 @@
 "definition": "to leave, turn away, emigrate – هِجْرَة (hiǧra) “emigration” (hence the Islamic calendar, al-hiǧra)"
 },
 {
+"root": "ه-د-أ",
+"definition": "to become calm, settle down – هَادِئ (hādiʾ) “calm”"
+},
+{
+"root": "ه-د-ف",
+"definition": "to aim at, strive to hit – هَدَف (hadaf) “goal, target”"
+},
+{
 "root": "ه-د-م",
 "definition": "to tear down, demolish, destroy (a building) – هَدْم (hadm) “demolition”"
 },
 {
 "root": "ه-د-ي",
 "definition": "to lead, guide, direct rightly – هُدًى (hudā) “guidance”; هَدِيَّة (hadiyya) “gift”"
+},
+{
+"root": "ه-ذ-ب",
+"definition": "to educate, refine, teach (manners) – مُهَذَّب (muhaḏḏab) “polite, well-mannered”"
 },
 {
 "root": "ه-ر-ب",
@@ -1624,6 +2752,18 @@
 "definition": "root borrowed from Persian (handāz, “to take measure”) – مُهَنْدِس (muhandis) “engineer, architect, geometer”"
 },
 {
+"root": "ه-و-ن",
+"definition": "to be easy, slight – هَوْن (hawn) “gentleness, calm”, هَيِّن (hayyin) “easy, slight”"
+},
+{
+"root": "ه-و-ي",
+"definition": "to fall (into the depths); to love, desire – هَوَاء (hawāʾ) “air”, هَوًى (hawā) “inclination, love”"
+},
+{
+"root": "و-ث-ق",
+"definition": "to be firm, secure; to trust – وَثِيق (waṯīq) “firm”, وَاثِق (wāṯiq) “confident”"
+},
+{
 "root": "و-ج-ب",
 "definition": "to be obligatory/necessary, be established; also: to fall, fall down (basic meaning) – وَاجِب (wāǧib) “duty, necessary”"
 },
@@ -1636,8 +2776,64 @@
 "definition": "face, countenance; also: direction, intention – وَجْه (waǧh) “face”"
 },
 {
+"root": "و-ح-د",
+"definition": "to be one, to be alone – وَاحِد (wāḥid) “one, sole”"
+},
+{
+"root": "و-د-د",
+"definition": "to love, be fond of – وَدَاد (wadād) “love, affection”, وَدُود (wadūd) “loving, affectionate”"
+},
+{
+"root": "و-د-ع",
+"definition": "to leave in peace; to bid farewell – وَدَاع (wadāʿ) “farewell”, وَدَّعَ “to bid farewell”"
+},
+{
+"root": "و-ر-د",
+"definition": "to arrive; (roses) – وَرْد (ward) “roses”, وَرْدَة (warda) “rose”"
+},
+{
+"root": "و-ر-ق",
+"definition": "to put out leaves; (paper) – وَرَق (waraq) “leaves, paper”, وَرَقَة (waraqa) “sheet”"
+},
+{
+"root": "و-ر-ك",
+"definition": "as hip (noun root) – وَرِك (warik) “hip”"
+},
+{
+"root": "و-ز-ر",
+"definition": "to bear (a heavy load), to support – وَزِير (wazīr) “minister, helper”"
+},
+{
+"root": "و-ز-ع",
+"definition": "to distribute, apportion – وَزْع (wazʿ) “distribution”, وَزَّعَ “to distribute”"
+},
+{
+"root": "و-ز-ن",
+"definition": "to weigh, balance – وَزْن (wazn) “weight”, مِيزَان (mīzān) “scale, balance”"
+},
+{
 "root": "و-س-خ",
 "definition": "to be dirty, soiled (from lack of care) – وَسِخ (wasiḫ) “dirty”"
+},
+{
+"root": "و-س-د",
+"definition": "as pillow/cushion – وَسَادَة (wasāda) “pillow”"
+},
+{
+"root": "و-س-ط",
+"definition": "to be in the middle – وَسَط (wasaṭ) “middle”, وَاسِط (wāsiṭ) “center”"
+},
+{
+"root": "و-س-ع",
+"definition": "to be wide/spacious, to hold – وَاسِع (wāsiʿ) “wide, broad”, اِتَّسَعَ “to expand”, وُسْع (wusʿ) “capacity”"
+},
+{
+"root": "و-س-م",
+"definition": "to brand, mark – وَسِيم (wasīm) “handsome, beautifully marked”"
+},
+{
+"root": "و-ص-ف",
+"definition": "to describe; to be right/worthy – وَصْف (waṣf) “description”"
 },
 {
 "root": "و-ص-ل",
@@ -1656,8 +2852,20 @@
 "definition": "to promise (good, or also to announce something bad as a threat) – وَعْد (waʿd) “promise”"
 },
 {
+"root": "و-ع-ي",
+"definition": "to grasp, understand; to preserve – وِعَاء (wiʿāʾ) “container, vessel”"
+},
+{
+"root": "و-ف-ق",
+"definition": "to agree, be fitting/compliant – وَفْق (wafq) “agreement”, اِتِّفَاق (ittifāq) “agreement, accord”"
+},
+{
 "root": "و-ق-ت",
 "definition": "time, appointed moment – وَقْت (waqt) “time”"
+},
+{
+"root": "و-ق-ع",
+"definition": "to fall, happen; to strike – وَقْع (waqʿ) “fall, event”, وَقَّعَ “to sign”"
 },
 {
 "root": "و-ق-ف",
@@ -1674,6 +2882,10 @@
 {
 "root": "و-ه-ب",
 "definition": "to give, grant (without return) – هِبَة (hiba) “gift”"
+},
+{
+"root": "ي-أ-س",
+"definition": "to despair – يَأْس (yaʾs) “despair”"
 },
 {
 "root": "ي-ب-س",

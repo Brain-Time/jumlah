@@ -2201,5 +2201,2114 @@
 {
 "id": 500,
 "translation": "calm / still"
+},
+{
+"id": 501,
+"translation": "ride",
+"masdar_translation": "riding"
+},
+{
+"id": 502,
+"translation": "wait",
+"masdar_translation": "waiting"
+},
+{
+"id": 503,
+"translation": "speak",
+"masdar_translation": "speaking"
+},
+{
+"id": 504,
+"translation": "arrive",
+"masdar_translation": "arrival"
+},
+{
+"id": 505,
+"translation": "pay",
+"masdar_translation": "paying"
+},
+{
+"id": 506,
+"translation": "attend",
+"masdar_translation": "attendance"
+},
+{
+"id": 507,
+"translation": "try out",
+"masdar_translation": "trying out"
+},
+{
+"id": 508,
+"translation": "inform",
+"masdar_translation": "informing"
+},
+{
+"id": 509,
+"translation": "lead",
+"masdar_translation": "leadership"
+},
+{
+"id": 510,
+"translation": "rent",
+"masdar_translation": "renting"
+},
+{
+"id": 511,
+"translation": "approach",
+"masdar_translation": "approaching"
+},
+{
+"id": 512,
+"translation": "be absent",
+"masdar_translation": "absence"
+},
+{
+"id": 513,
+"translation": "discover",
+"masdar_translation": "discovery"
+},
+{
+"id": 514,
+"translation": "fail (an exam)",
+"masdar_translation": "failing"
+},
+{
+"id": 515,
+"translation": "spend (time)",
+"masdar_translation": "spending"
+},
+{
+"id": 516,
+"translation": "country"
+},
+{
+"id": 517,
+"translation": "village"
+},
+{
+"id": 518,
+"translation": "language"
+},
+{
+"id": 519,
+"translation": "question"
+},
+{
+"id": 520,
+"translation": "answer"
+},
+{
+"id": 521,
+"translation": "news"
+},
+{
+"id": 522,
+"translation": "appointment"
+},
+{
+"id": 523,
+"translation": "family"
+},
+{
+"id": 524,
+"translation": "son"
+},
+{
+"id": 525,
+"translation": "daughter / girl"
+},
+{
+"id": 526,
+"translation": "color"
+},
+{
+"id": 527,
+"translation": "street"
+},
+{
+"id": 528,
+"translation": "hotel / inn"
+},
+{
+"id": 529,
+"translation": "kitchen"
+},
+{
+"id": 530,
+"translation": "bathroom / bath"
+},
+{
+"id": 531,
+"translation": "office / desk"
+},
+{
+"id": 532,
+"translation": "ship"
+},
+{
+"id": 533,
+"translation": "boat"
+},
+{
+"id": 534,
+"translation": "camel"
+},
+{
+"id": 535,
+"translation": "cow"
+},
+{
+"id": 536,
+"translation": "lion"
+},
+{
+"id": 537,
+"translation": "medicine"
+},
+{
+"id": 538,
+"translation": "hope"
+},
+{
+"id": 539,
+"translation": "letter / message"
+},
+{
+"id": 540,
+"translation": "address / title"
+},
+{
+"id": 541,
+"translation": "gift"
+},
+{
+"id": 542,
+"translation": "ticket"
+},
+{
+"id": 543,
+"translation": "newspaper"
+},
+{
+"id": 544,
+"translation": "peace / greeting"
+},
+{
+"id": 545,
+"translation": "thousand"
+},
+{
+"id": 546,
+"translation": "honest / truthful"
+},
+{
+"id": 547,
+"translation": "good / pleasant"
+},
+{
+"id": 548,
+"translation": "light (weight)"
+},
+{
+"id": 549,
+"translation": "ugly"
+},
+{
+"id": 550,
+"translation": "sweet"
+},
+{
+"id": 551,
+"translation": "one"
+},
+{
+"id": 552,
+"translation": "two"
+},
+{
+"id": 553,
+"translation": "three"
+},
+{
+"id": 554,
+"translation": "four"
+},
+{
+"id": 555,
+"translation": "five"
+},
+{
+"id": 556,
+"translation": "six"
+},
+{
+"id": 557,
+"translation": "seven"
+},
+{
+"id": 558,
+"translation": "eight"
+},
+{
+"id": 559,
+"translation": "nine"
+},
+{
+"id": 560,
+"translation": "ten"
+},
+{
+"id": 561,
+"translation": "hundred"
+},
+{
+"id": 562,
+"translation": "be silent",
+"masdar_translation": "silence"
+},
+{
+"id": 563,
+"translation": "use",
+"masdar_translation": "use"
+},
+{
+"id": 564,
+"translation": "call / get in touch",
+"masdar_translation": "contact"
+},
+{
+"id": 565,
+"translation": "work",
+"masdar_translation": "work"
+},
+{
+"id": 566,
+"translation": "become",
+"masdar_translation": "becoming"
+},
+{
+"id": 567,
+"translation": "transport",
+"masdar_translation": "transporting"
+},
+{
+"id": 568,
+"translation": "count",
+"masdar_translation": "counting"
+},
+{
+"id": 569,
+"translation": "change / exchange",
+"masdar_translation": "exchange"
+},
+{
+"id": 570,
+"translation": "measure",
+"masdar_translation": "measuring"
+},
+{
+"id": 571,
+"translation": "set off / start",
+"masdar_translation": "start"
+},
+{
+"id": 572,
+"translation": "complain",
+"masdar_translation": "complaint"
+},
+{
+"id": 573,
+"translation": "cross / pass",
+"masdar_translation": "passing"
+},
+{
+"id": 574,
+"translation": "continue / last",
+"masdar_translation": "continuation"
+},
+{
+"id": 575,
+"translation": "spend (money)",
+"masdar_translation": "spending"
+},
+{
+"id": 576,
+"translation": "test",
+"masdar_translation": "test"
+},
+{
+"id": 577,
+"translation": "residence / home"
+},
+{
+"id": 578,
+"translation": "square / courtyard"
+},
+{
+"id": 579,
+"translation": "drink"
+},
+{
+"id": 580,
+"translation": "egg"
+},
+{
+"id": 581,
+"translation": "milk"
+},
+{
+"id": 582,
+"translation": "cheese"
+},
+{
+"id": 583,
+"translation": "garment"
+},
+{
+"id": 584,
+"translation": "body"
+},
+{
+"id": 585,
+"translation": "foot"
+},
+{
+"id": 586,
+"translation": "knee"
+},
+{
+"id": 587,
+"translation": "tooth"
+},
+{
+"id": 588,
+"translation": "illness"
+},
+{
+"id": 589,
+"translation": "health"
+},
+{
+"id": 590,
+"translation": "treatment / therapy"
+},
+{
+"id": 591,
+"translation": "morning"
+},
+{
+"id": 592,
+"translation": "afternoon / era"
+},
+{
+"id": 593,
+"translation": "tomorrow"
+},
+{
+"id": 594,
+"translation": "week"
+},
+{
+"id": 595,
+"translation": "minute"
+},
+{
+"id": 596,
+"translation": "moment"
+},
+{
+"id": 597,
+"translation": "end"
+},
+{
+"id": 598,
+"translation": "beginning"
+},
+{
+"id": 599,
+"translation": "time / once"
+},
+{
+"id": 600,
+"translation": "airport"
+},
+{
+"id": 601,
+"translation": "train"
+},
+{
+"id": 602,
+"translation": "car"
+},
+{
+"id": 603,
+"translation": "vehicle / boat"
+},
+{
+"id": 604,
+"translation": "luggage"
+},
+{
+"id": 605,
+"translation": "bag / suitcase"
+},
+{
+"id": 606,
+"translation": "neighbor"
+},
+{
+"id": 607,
+"translation": "guest"
+},
+{
+"id": 608,
+"translation": "certificate / diploma"
+},
+{
+"id": 609,
+"translation": "library"
+},
+{
+"id": 610,
+"translation": "homework / duty"
+},
+{
+"id": 611,
+"translation": "meaning"
+},
+{
+"id": 612,
+"translation": "translation"
+},
+{
+"id": 613,
+"translation": "rest"
+},
+{
+"id": 614,
+"translation": "happiness"
+},
+{
+"id": 615,
+"translation": "fatigue / effort"
+},
+{
+"id": 616,
+"translation": "idea"
+},
+{
+"id": 617,
+"translation": "goal / target"
+},
+{
+"id": 618,
+"translation": "factory"
+},
+{
+"id": 619,
+"translation": "farm"
+},
+{
+"id": 620,
+"translation": "teacher"
+},
+{
+"id": 621,
+"translation": "writer"
+},
+{
+"id": 622,
+"translation": "wolf"
+},
+{
+"id": 623,
+"translation": "elephant"
+},
+{
+"id": 624,
+"translation": "sheep"
+},
+{
+"id": 625,
+"translation": "chicken"
+},
+{
+"id": 626,
+"translation": "donkey"
+},
+{
+"id": 627,
+"translation": "fish"
+},
+{
+"id": 628,
+"translation": "lake"
+},
+{
+"id": 629,
+"translation": "calm"
+},
+{
+"id": 630,
+"translation": "ready"
+},
+{
+"id": 631,
+"translation": "well-known / famous"
+},
+{
+"id": 632,
+"translation": "soft"
+},
+{
+"id": 633,
+"translation": "hard / harsh"
+},
+{
+"id": 634,
+"translation": "also"
+},
+{
+"id": 635,
+"translation": "together"
+},
+{
+"id": 636,
+"translation": "tell",
+"masdar_translation": "telling"
+},
+{
+"id": 637,
+"translation": "shout / call out",
+"masdar_translation": "shouting"
+},
+{
+"id": 638,
+"translation": "take part",
+"masdar_translation": "participation"
+},
+{
+"id": 639,
+"translation": "divide / distribute",
+"masdar_translation": "division"
+},
+{
+"id": 640,
+"translation": "improve",
+"masdar_translation": "improvement"
+},
+{
+"id": 641,
+"translation": "open / inaugurate",
+"masdar_translation": "opening"
+},
+{
+"id": 642,
+"translation": "advance / step forward",
+"masdar_translation": "progress"
+},
+{
+"id": 643,
+"translation": "be late / fall behind",
+"masdar_translation": "delay"
+},
+{
+"id": 644,
+"translation": "care about / be interested",
+"masdar_translation": "interest"
+},
+{
+"id": 645,
+"translation": "grant / award",
+"masdar_translation": "granting"
+},
+{
+"id": 646,
+"translation": "make a mistake",
+"masdar_translation": "mistake"
+},
+{
+"id": 647,
+"translation": "be good / pleasant",
+"masdar_translation": "goodness"
+},
+{
+"id": 648,
+"translation": "be bad",
+"masdar_translation": "badness"
+},
+{
+"id": 649,
+"translation": "settle / stay",
+"masdar_translation": "settling"
+},
+{
+"id": 650,
+"translation": "move / transfer",
+"masdar_translation": "move"
+},
+{
+"id": 651,
+"translation": "place"
+},
+{
+"id": 652,
+"translation": "topic / subject"
+},
+{
+"id": 653,
+"translation": "restaurant"
+},
+{
+"id": 654,
+"translation": "coffee"
+},
+{
+"id": 655,
+"translation": "pillow"
+},
+{
+"id": 656,
+"translation": "shoe"
+},
+{
+"id": 657,
+"translation": "beard"
+},
+{
+"id": 658,
+"translation": "thigh"
+},
+{
+"id": 659,
+"translation": "rib"
+},
+{
+"id": 660,
+"translation": "dog"
+},
+{
+"id": 661,
+"translation": "cat"
+},
+{
+"id": 662,
+"translation": "raven"
+},
+{
+"id": 663,
+"translation": "rooster"
+},
+{
+"id": 664,
+"translation": "hare / rabbit"
+},
+{
+"id": 665,
+"translation": "fox"
+},
+{
+"id": 666,
+"translation": "bee"
+},
+{
+"id": 667,
+"translation": "monkey"
+},
+{
+"id": 668,
+"translation": "gazelle"
+},
+{
+"id": 669,
+"translation": "sparrow"
+},
+{
+"id": 670,
+"translation": "beach"
+},
+{
+"id": 671,
+"translation": "coast"
+},
+{
+"id": 672,
+"translation": "gulf / bay"
+},
+{
+"id": 673,
+"translation": "ocean"
+},
+{
+"id": 674,
+"translation": "fog"
+},
+{
+"id": 675,
+"translation": "storm"
+},
+{
+"id": 676,
+"translation": "breeze"
+},
+{
+"id": 677,
+"translation": "roof / surface"
+},
+{
+"id": 678,
+"translation": "air"
+},
+{
+"id": 679,
+"translation": "glass (material)"
+},
+{
+"id": 680,
+"translation": "iron"
+},
+{
+"id": 681,
+"translation": "wood"
+},
+{
+"id": 682,
+"translation": "chain"
+},
+{
+"id": 683,
+"translation": "wall (city)"
+},
+{
+"id": 684,
+"translation": "lock"
+},
+{
+"id": 685,
+"translation": "class / row"
+},
+{
+"id": 686,
+"translation": "pupil"
+},
+{
+"id": 687,
+"translation": "exam"
+},
+{
+"id": 688,
+"translation": "result"
+},
+{
+"id": 689,
+"translation": "subject / material"
+},
+{
+"id": 690,
+"translation": "picture"
+},
+{
+"id": 691,
+"translation": "stop / parking lot"
+},
+{
+"id": 692,
+"translation": "tower"
+},
+{
+"id": 693,
+"translation": "station"
+},
+{
+"id": 694,
+"translation": "square (city)"
+},
+{
+"id": 695,
+"translation": "courage / bravery"
+},
+{
+"id": 696,
+"translation": "freedom"
+},
+{
+"id": 697,
+"translation": "crime"
+},
+{
+"id": 698,
+"translation": "truth / fact"
+},
+{
+"id": 699,
+"translation": "profession / trade"
+},
+{
+"id": 700,
+"translation": "good / beautiful"
+},
+{
+"id": 701,
+"translation": "bad"
+},
+{
+"id": 702,
+"translation": "rested / content"
+},
+{
+"id": 703,
+"translation": "tired / exhausted"
+},
+{
+"id": 704,
+"translation": "righteous / suitable"
+},
+{
+"id": 705,
+"translation": "complete / perfect"
+},
+{
+"id": 706,
+"translation": "handsome"
+},
+{
+"id": 707,
+"translation": "clear / frank"
+},
+{
+"id": 708,
+"translation": "huge / enormous"
+},
+{
+"id": 709,
+"translation": "skilled / capable"
+},
+{
+"id": 710,
+"translation": "describe",
+"masdar_translation": "description"
+},
+{
+"id": 711,
+"translation": "exert (effort)",
+"masdar_translation": "exerting"
+},
+{
+"id": 712,
+"translation": "arrange / organize",
+"masdar_translation": "arrangement"
+},
+{
+"id": 713,
+"translation": "take off (clothes)",
+"masdar_translation": "taking off"
+},
+{
+"id": 714,
+"translation": "wear (clothes)",
+"masdar_translation": "wearing"
+},
+{
+"id": 715,
+"translation": "sign",
+"masdar_translation": "signature"
+},
+{
+"id": 716,
+"translation": "postpone / delay",
+"masdar_translation": "postponement"
+},
+{
+"id": 717,
+"translation": "agree / arrange",
+"masdar_translation": "agreement"
+},
+{
+"id": 718,
+"translation": "rest / relax",
+"masdar_translation": "rest"
+},
+{
+"id": 719,
+"translation": "pay attention / be careful",
+"masdar_translation": "attention"
+},
+{
+"id": 720,
+"translation": "head toward",
+"masdar_translation": "direction"
+},
+{
+"id": 721,
+"translation": "acquire / earn",
+"masdar_translation": "acquisition"
+},
+{
+"id": 722,
+"translation": "respect",
+"masdar_translation": "respect"
+},
+{
+"id": 723,
+"translation": "resume",
+"masdar_translation": "resumption"
+},
+{
+"id": 724,
+"translation": "mail / postal service"
+},
+{
+"id": 725,
+"translation": "capital city"
+},
+{
+"id": 726,
+"translation": "world"
+},
+{
+"id": 727,
+"translation": "planet"
+},
+{
+"id": 728,
+"translation": "castle / fortress"
+},
+{
+"id": 729,
+"translation": "container / vessel"
+},
+{
+"id": 730,
+"translation": "spoon"
+},
+{
+"id": 731,
+"translation": "vessel / pot"
+},
+{
+"id": 732,
+"translation": "field"
+},
+{
+"id": 733,
+"translation": "sultan / ruler"
+},
+{
+"id": 734,
+"translation": "minister"
+},
+{
+"id": 735,
+"translation": "judge"
+},
+{
+"id": 736,
+"translation": "court"
+},
+{
+"id": 737,
+"translation": "law"
+},
+{
+"id": 738,
+"translation": "punishment"
+},
+{
+"id": 739,
+"translation": "prison"
+},
+{
+"id": 740,
+"translation": "border / limit"
+},
+{
+"id": 741,
+"translation": "history / date"
+},
+{
+"id": 742,
+"translation": "event / accident"
+},
+{
+"id": 743,
+"translation": "reason / cause"
+},
+{
+"id": 744,
+"translation": "condition"
+},
+{
+"id": 745,
+"translation": "benefit / advantage"
+},
+{
+"id": 746,
+"translation": "harm / damage"
+},
+{
+"id": 747,
+"translation": "price"
+},
+{
+"id": 748,
+"translation": "neck"
+},
+{
+"id": 749,
+"translation": "middle / center"
+},
+{
+"id": 750,
+"translation": "intensity / severity"
+},
+{
+"id": 751,
+"translation": "revolution / uprising"
+},
+{
+"id": 752,
+"translation": "society"
+},
+{
+"id": 753,
+"translation": "state"
+},
+{
+"id": 754,
+"translation": "government"
+},
+{
+"id": 755,
+"translation": "trip / journey"
+},
+{
+"id": 756,
+"translation": "travel"
+},
+{
+"id": 757,
+"translation": "travel party / companions"
+},
+{
+"id": 758,
+"translation": "visit"
+},
+{
+"id": 759,
+"translation": "countries / land (pl.)"
+},
+{
+"id": 760,
+"translation": "nation / community"
+},
+{
+"id": 761,
+"translation": "people (nation)"
+},
+{
+"id": 762,
+"translation": "group / community"
+},
+{
+"id": 763,
+"translation": "center"
+},
+{
+"id": 764,
+"translation": "occasion / opportunity"
+},
+{
+"id": 765,
+"translation": "meeting / memo"
+},
+{
+"id": 766,
+"translation": "match / competition"
+},
+{
+"id": 767,
+"translation": "tourism"
+},
+{
+"id": 768,
+"translation": "tourist"
+},
+{
+"id": 769,
+"translation": "human being"
+},
+{
+"id": 770,
+"translation": "people"
+},
+{
+"id": 771,
+"translation": "generation"
+},
+{
+"id": 772,
+"translation": "philosophy"
+},
+{
+"id": 773,
+"translation": "habit / custom"
+},
+{
+"id": 774,
+"translation": "industry / craft"
+},
+{
+"id": 775,
+"translation": "agriculture"
+},
+{
+"id": 776,
+"translation": "almond"
+},
+{
+"id": 777,
+"translation": "century"
+},
+{
+"id": 778,
+"translation": "clan / tribe"
+},
+{
+"id": 779,
+"translation": "edge / rim"
+},
+{
+"id": 780,
+"translation": "cucumber"
+},
+{
+"id": 781,
+"translation": "vegetables"
+},
+{
+"id": 782,
+"translation": "fruit"
+},
+{
+"id": 783,
+"translation": "sweets / dessert"
+},
+{
+"id": 784,
+"translation": "broth / soup"
+},
+{
+"id": 785,
+"translation": "onion"
+},
+{
+"id": 786,
+"translation": "garlic"
+},
+{
+"id": 787,
+"translation": "butcher"
+},
+{
+"id": 788,
+"translation": "baker"
+},
+{
+"id": 789,
+"translation": "carpenter"
+},
+{
+"id": 790,
+"translation": "blacksmith"
+},
+{
+"id": 791,
+"translation": "tailor"
+},
+{
+"id": 792,
+"translation": "hunter / fisherman"
+},
+{
+"id": 793,
+"translation": "builder / mason"
+},
+{
+"id": 794,
+"translation": "fishmonger"
+},
+{
+"id": 795,
+"translation": "wide / spacious"
+},
+{
+"id": 796,
+"translation": "narrow / tight"
+},
+{
+"id": 797,
+"translation": "ready / prepared"
+},
+{
+"id": 798,
+"translation": "personal"
+},
+{
+"id": 799,
+"translation": "sir / master"
+},
+{
+"id": 800,
+"translation": "original / genuine"
+},
+{
+"id": 801,
+"translation": "confident"
+},
+{
+"id": 802,
+"translation": "polite / well-mannered"
+},
+{
+"id": 803,
+"translation": "pure / clean"
+},
+{
+"id": 804,
+"translation": "clear / pure"
+},
+{
+"id": 805,
+"translation": "free"
+},
+{
+"id": 806,
+"translation": "love",
+"masdar_translation": "love"
+},
+{
+"id": 807,
+"translation": "increase",
+"masdar_translation": "increase"
+},
+{
+"id": 808,
+"translation": "disappear",
+"masdar_translation": "disappearance"
+},
+{
+"id": 809,
+"translation": "hurry",
+"masdar_translation": "haste"
+},
+{
+"id": 810,
+"translation": "run",
+"masdar_translation": "running"
+},
+{
+"id": 811,
+"translation": "walk / travel along",
+"masdar_translation": "walking"
+},
+{
+"id": 812,
+"translation": "become (in the morning)",
+"masdar_translation": "becoming"
+},
+{
+"id": 813,
+"translation": "stay / reside",
+"masdar_translation": "stay"
+},
+{
+"id": 814,
+"translation": "hand over / give",
+"masdar_translation": "handing over"
+},
+{
+"id": 815,
+"translation": "receive",
+"masdar_translation": "receipt"
+},
+{
+"id": 816,
+"translation": "use",
+"masdar_translation": "use"
+},
+{
+"id": 817,
+"translation": "serve",
+"masdar_translation": "service"
+},
+{
+"id": 818,
+"translation": "advise",
+"masdar_translation": "advice"
+},
+{
+"id": 819,
+"translation": "show / reveal",
+"masdar_translation": "showing"
+},
+{
+"id": 820,
+"translation": "distribute",
+"masdar_translation": "distribution"
+},
+{
+"id": 821,
+"translation": "become (in the evening)",
+"masdar_translation": "becoming (evening)"
+},
+{
+"id": 822,
+"translation": "yesterday"
+},
+{
+"id": 823,
+"translation": "second (time)"
+},
+{
+"id": 824,
+"translation": "future"
+},
+{
+"id": 825,
+"translation": "past"
+},
+{
+"id": 826,
+"translation": "condition / state"
+},
+{
+"id": 827,
+"translation": "time / era"
+},
+{
+"id": 828,
+"translation": "sadness"
+},
+{
+"id": 829,
+"translation": "unease / worry"
+},
+{
+"id": 830,
+"translation": "worry / concern"
+},
+{
+"id": 831,
+"translation": "despair"
+},
+{
+"id": 832,
+"translation": "adornment / decoration"
+},
+{
+"id": 833,
+"translation": "money (pl.)"
+},
+{
+"id": 834,
+"translation": "cash"
+},
+{
+"id": 835,
+"translation": "arithmetic / account"
+},
+{
+"id": 836,
+"translation": "bank"
+},
+{
+"id": 837,
+"translation": "notebook"
+},
+{
+"id": 838,
+"translation": "cupboard"
+},
+{
+"id": 839,
+"translation": "drawer"
+},
+{
+"id": 840,
+"translation": "rug / prayer mat"
+},
+{
+"id": 841,
+"translation": "curtain"
+},
+{
+"id": 842,
+"translation": "glass / cup"
+},
+{
+"id": 843,
+"translation": "bottle"
+},
+{
+"id": 844,
+"translation": "chest / box"
+},
+{
+"id": 845,
+"translation": "basket"
+},
+{
+"id": 846,
+"translation": "bag / sack"
+},
+{
+"id": 847,
+"translation": "bottle / vial"
+},
+{
+"id": 848,
+"translation": "coat"
+},
+{
+"id": 849,
+"translation": "trousers"
+},
+{
+"id": 850,
+"translation": "sock"
+},
+{
+"id": 851,
+"translation": "hat / cap"
+},
+{
+"id": 852,
+"translation": "umbrella"
+},
+{
+"id": 853,
+"translation": "liver"
+},
+{
+"id": 854,
+"translation": "kidney"
+},
+{
+"id": 855,
+"translation": "muscle"
+},
+{
+"id": 856,
+"translation": "navel"
+},
+{
+"id": 857,
+"translation": "throat"
+},
+{
+"id": 858,
+"translation": "chin"
+},
+{
+"id": 859,
+"translation": "eyebrow"
+},
+{
+"id": 860,
+"translation": "handkerchief / cloth"
+},
+{
+"id": 861,
+"translation": "horse (mare)"
+},
+{
+"id": 862,
+"translation": "she-camel"
+},
+{
+"id": 863,
+"translation": "bull / ox"
+},
+{
+"id": 864,
+"translation": "calf"
+},
+{
+"id": 865,
+"translation": "ewe"
+},
+{
+"id": 866,
+"translation": "duck"
+},
+{
+"id": 867,
+"translation": "ostrich"
+},
+{
+"id": 868,
+"translation": "falcon"
+},
+{
+"id": 869,
+"translation": "eagle"
+},
+{
+"id": 870,
+"translation": "scorpion"
+},
+{
+"id": 871,
+"translation": "turtle"
+},
+{
+"id": 872,
+"translation": "fly (insect)"
+},
+{
+"id": 873,
+"translation": "flower"
+},
+{
+"id": 874,
+"translation": "rose"
+},
+{
+"id": 875,
+"translation": "grass"
+},
+{
+"id": 876,
+"translation": "east"
+},
+{
+"id": 877,
+"translation": "north"
+},
+{
+"id": 878,
+"translation": "south"
+},
+{
+"id": 879,
+"translation": "platform / sidewalk"
+},
+{
+"id": 880,
+"translation": "shop / store"
+},
+{
+"id": 881,
+"translation": "shop"
+},
+{
+"id": 882,
+"translation": "nurse"
+},
+{
+"id": 883,
+"translation": "journalist"
+},
+{
+"id": 884,
+"translation": "driver"
+},
+{
+"id": 885,
+"translation": "officer"
+},
+{
+"id": 886,
+"translation": "policeman"
+},
+{
+"id": 887,
+"translation": "lawyer"
+},
+{
+"id": 888,
+"translation": "actor"
+},
+{
+"id": 889,
+"translation": "singer"
+},
+{
+"id": 890,
+"translation": "professor / teacher"
+},
+{
+"id": 891,
+"translation": "faculty / college"
+},
+{
+"id": 892,
+"translation": "institute"
+},
+{
+"id": 893,
+"translation": "sheet (of paper)"
+},
+{
+"id": 894,
+"translation": "cart / carriage"
+},
+{
+"id": 895,
+"translation": "sentence / phrase / sum"
+},
+{
+"id": 896,
+"translation": "growth"
+},
+{
+"id": 897,
+"translation": "accompaniment / escort"
+},
+{
+"id": 898,
+"translation": "diligent / hardworking"
+},
+{
+"id": 899,
+"translation": "smart / intelligent"
+},
+{
+"id": 900,
+"translation": "stupid / foolish"
+},
+{
+"id": 901,
+"translation": "delicate / thin"
+},
+{
+"id": 902,
+"translation": "thick / coarse"
+},
+{
+"id": 903,
+"translation": "thin / slim"
+},
+{
+"id": 904,
+"translation": "fat / stout"
+},
+{
+"id": 905,
+"translation": "sluggish / inactive"
+},
+{
+"id": 906,
+"translation": "loving / affectionate"
+},
+{
+"id": 907,
+"translation": "severe / intense"
+},
+{
+"id": 908,
+"translation": "easy / slight"
+},
+{
+"id": 909,
+"translation": "venerable / great"
+},
+{
+"id": 910,
+"translation": "take / adopt",
+"masdar_translation": "taking"
+},
+{
+"id": 911,
+"translation": "extract / take out",
+"masdar_translation": "extraction"
+},
+{
+"id": 912,
+"translation": "reach / comprehend",
+"masdar_translation": "reaching"
+},
+{
+"id": 913,
+"translation": "respond / answer",
+"masdar_translation": "response"
+},
+{
+"id": 914,
+"translation": "express",
+"masdar_translation": "expression"
+},
+{
+"id": 915,
+"translation": "regard as / consider",
+"masdar_translation": "consideration"
+},
+{
+"id": 916,
+"translation": "contain / comprise",
+"masdar_translation": "containing"
+},
+{
+"id": 917,
+"translation": "include / join together",
+"masdar_translation": "joining"
+},
+{
+"id": 918,
+"translation": "contain",
+"masdar_translation": "containing"
+},
+{
+"id": 919,
+"translation": "pull / draw",
+"masdar_translation": "pulling"
+},
+{
+"id": 920,
+"translation": "pull / attract",
+"masdar_translation": "attraction"
+},
+{
+"id": 921,
+"translation": "throw",
+"masdar_translation": "throwing"
+},
+{
+"id": 922,
+"translation": "publish / spread",
+"masdar_translation": "publication"
+},
+{
+"id": 923,
+"translation": "spread",
+"masdar_translation": "spreading"
+},
+{
+"id": 924,
+"translation": "rely on",
+"masdar_translation": "reliance"
+},
+{
+"id": 925,
+"translation": "lean on / be based on",
+"masdar_translation": "support"
+},
+{
+"id": 926,
+"translation": "face / confront",
+"masdar_translation": "confrontation"
+},
+{
+"id": 927,
+"translation": "dedicate / specialize",
+"masdar_translation": "dedication"
+},
+{
+"id": 928,
+"translation": "invest / make use of",
+"masdar_translation": "investment"
+},
+{
+"id": 929,
+"translation": "be content / suffice",
+"masdar_translation": "sufficiency"
+},
+{
+"id": 930,
+"translation": "decrease / lack",
+"masdar_translation": "shortage"
+},
+{
+"id": 931,
+"translation": "widen / expand",
+"masdar_translation": "expansion"
+},
+{
+"id": 932,
+"translation": "exceed",
+"masdar_translation": "exceeding"
+},
+{
+"id": 933,
+"translation": "cross",
+"masdar_translation": "crossing"
+},
+{
+"id": 934,
+"translation": "please / impress",
+"masdar_translation": "pleasing"
+},
+{
+"id": 935,
+"translation": "smile",
+"masdar_translation": "smiling"
+},
+{
+"id": 936,
+"translation": "bid farewell",
+"masdar_translation": "farewell"
+},
+{
+"id": 937,
+"translation": "celebrate",
+"masdar_translation": "celebration"
+},
+{
+"id": 938,
+"translation": "hunt / catch",
+"masdar_translation": "hunting"
+},
+{
+"id": 939,
+"translation": "host / invite",
+"masdar_translation": "hospitality"
+},
+{
+"id": 940,
+"translation": "discuss",
+"masdar_translation": "discussion"
+},
+{
+"id": 941,
+"translation": "consult",
+"masdar_translation": "consultation"
+},
+{
+"id": 942,
+"translation": "contribute",
+"masdar_translation": "contribution"
+},
+{
+"id": 943,
+"translation": "transform / redirect",
+"masdar_translation": "transformation"
+},
+{
+"id": 944,
+"translation": "airplane"
+},
+{
+"id": 945,
+"translation": "currency"
+},
+{
+"id": 946,
+"translation": "contract"
+},
+{
+"id": 947,
+"translation": "agreement"
+},
+{
+"id": 948,
+"translation": "loan / credit"
+},
+{
+"id": 949,
+"translation": "equality"
+},
+{
+"id": 950,
+"translation": "justice"
+},
+{
+"id": 951,
+"translation": "kindness / charity"
+},
+{
+"id": 952,
+"translation": "dinar (currency)"
+},
+{
+"id": 953,
+"translation": "dirham (currency)"
+},
+{
+"id": 954,
+"translation": "culture"
+},
+{
+"id": 955,
+"translation": "art"
+},
+{
+"id": 956,
+"translation": "singing"
+},
+{
+"id": 957,
+"translation": "board / painting"
+},
+{
+"id": 958,
+"translation": "theater"
+},
+{
+"id": 959,
+"translation": "statue"
+},
+{
+"id": 960,
+"translation": "bell"
+},
+{
+"id": 961,
+"translation": "magazine"
+},
+{
+"id": 962,
+"translation": "bulletin / circular"
+},
+{
+"id": 963,
+"translation": "radio / broadcasting"
+},
+{
+"id": 964,
+"translation": "article"
+},
+{
+"id": 965,
+"translation": "part"
+},
+{
+"id": 966,
+"translation": "question / problem"
+},
+{
+"id": 967,
+"translation": "commodity / goods"
+},
+{
+"id": 968,
+"translation": "treatment / transaction"
+},
+{
+"id": 969,
+"translation": "authority / power"
+},
+{
+"id": 970,
+"translation": "view / scene"
+},
+{
+"id": 971,
+"translation": "scene"
+},
+{
+"id": 972,
+"translation": "player"
+},
+{
+"id": 973,
+"translation": "team / troupe"
+},
+{
+"id": 974,
+"translation": "playing field"
+},
+{
+"id": 975,
+"translation": "club"
+},
+{
+"id": 976,
+"translation": "hero"
+},
+{
+"id": 977,
+"translation": "prize / award"
+},
+{
+"id": 978,
+"translation": "poet"
+},
+{
+"id": 979,
+"translation": "literature / manners"
+},
+{
+"id": 980,
+"translation": "story / tale"
+},
+{
+"id": 981,
+"translation": "novel"
+},
+{
+"id": 982,
+"translation": "butter"
+},
+{
+"id": 983,
+"translation": "cake / pastry"
+},
+{
+"id": 984,
+"translation": "fig"
+},
+{
+"id": 985,
+"translation": "pomegranate"
+},
+{
+"id": 986,
+"translation": "peach"
+},
+{
+"id": 987,
+"translation": "carrot"
+},
+{
+"id": 988,
+"translation": "pepper"
+},
+{
+"id": 989,
+"translation": "pumpkin"
+},
+{
+"id": 990,
+"translation": "body"
+},
+{
+"id": 991,
+"translation": "ankle"
+},
+{
+"id": 992,
+"translation": "temple"
+},
+{
+"id": 993,
+"translation": "hip"
+},
+{
+"id": 994,
+"translation": "side / flank"
+},
+{
+"id": 995,
+"translation": "steamship"
+},
+{
+"id": 996,
+"translation": "exhibition"
+},
+{
+"id": 997,
+"translation": "scale / balance"
+},
+{
+"id": 998,
+"translation": "beloved"
+},
+{
+"id": 999,
+"translation": "shared / joint"
+},
+{
+"id": 1000,
+"translation": "straight / upright"
 }
 ]
