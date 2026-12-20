@@ -1,0 +1,1857 @@
+{
+ "words": {
+  "1551": [
+   "dodge / evade",
+   "the evasion"
+  ],
+  "1552": [
+   "match / harmonize",
+   "the harmony"
+  ],
+  "1553": [
+   "work / be busy",
+   "the working"
+  ],
+  "1554": [
+   "fear",
+   "the fear"
+  ],
+  "1555": [
+   "last / continue",
+   "the duration"
+  ],
+  "1556": [
+   "do well",
+   "the doing well / good deed"
+  ],
+  "1557": [
+   "adopt (a path)",
+   "the adopting (of a path)"
+  ],
+  "1558": [
+   "occupy / keep busy",
+   "the occupation"
+  ],
+  "1559": [
+   "decide",
+   "the decision / report"
+  ],
+  "1560": [
+   "rise / ascend",
+   "the rise"
+  ],
+  "1561": [
+   "flow / pour",
+   "the flowing"
+  ],
+  "1562": [
+   "glide / flow smoothly",
+   "the gliding"
+  ],
+  "1563": [
+   "take off / pull out",
+   "the takeoff"
+  ],
+  "1564": [
+   "repeat / echo",
+   "the repetition"
+  ],
+  "1565": [
+   "repeat",
+   "the repetition"
+  ],
+  "1566": [
+   "boil",
+   "the boiling"
+  ],
+  "1567": [
+   "wonder / ask oneself",
+   "the wondering"
+  ],
+  "1568": [
+   "infer / conclude",
+   "the inference"
+  ],
+  "1569": [
+   "analyze",
+   "the analysis"
+  ],
+  "1570": [
+   "decide / settle",
+   "the decision / settling"
+  ],
+  "1571": [
+   "destroy",
+   "the destruction"
+  ],
+  "1572": [
+   "draw inspiration / take from",
+   "the inspiration"
+  ],
+  "1573": [
+   "fail",
+   "the failure"
+  ],
+  "1574": [
+   "stumble",
+   "the stumbling"
+  ],
+  "1575": [
+   "collapse",
+   "the collapse"
+  ],
+  "1576": [
+   "be agitated / sway",
+   "the unrest / swaying"
+  ],
+  "1577": [
+   "bequeath / recommend",
+   "the bequest"
+  ],
+  "1578": [
+   "hold fast / take refuge",
+   "the clinging"
+  ],
+  "1579": [
+   "preserve / safeguard",
+   "the preservation"
+  ],
+  "1580": [
+   "calm down / subside",
+   "the calm"
+  ],
+  "1581": [
+   "collapse / fall down",
+   "the collapse"
+  ],
+  "1582": [
+   "dig",
+   "the digging"
+  ],
+  "1583": [
+   "descend / slope down",
+   "the descent"
+  ],
+  "1584": [
+   "scatter",
+   "the scattering"
+  ],
+  "1585": [
+   "disperse",
+   "the dispersal"
+  ],
+  "1586": [
+   "seize / grasp",
+   "the seizure / grip"
+  ],
+  "1587": [
+   "inhale",
+   "the inhalation"
+  ],
+  "1588": [
+   "sneeze",
+   "the sneezing"
+  ],
+  "1589": [
+   "cough",
+   "the cough"
+  ],
+  "1590": [
+   "pull / drag",
+   "the pulling"
+  ],
+  "1591": [
+   "wake up",
+   "the waking up"
+  ],
+  "1592": [
+   "close",
+   "the closing"
+  ],
+  "1593": [
+   "freeze",
+   "the freezing"
+  ],
+  "1594": [
+   "freeze / solidify",
+   "the solidifying"
+  ],
+  "1595": [
+   "evaporate",
+   "the evaporation"
+  ],
+  "1596": [
+   "return / come back",
+   "the return"
+  ],
+  "1597": [
+   "tear up",
+   "the tearing"
+  ],
+  "1598": [
+   "ravage / ruin",
+   "the ravaging"
+  ],
+  "1599": [
+   "lift / carry",
+   "the lifting"
+  ],
+  "1600": [
+   "plunge / fall down",
+   "the plunge"
+  ]
+ },
+ "sentences": {
+  "1551": [
+   [
+    "The worker shirked the task in the factory.",
+    [
+     "dodged",
+     "the worker",
+     "from",
+     "the task",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The driver evaded paying the fine.",
+    [
+     "evaded",
+     "the driver",
+     "from",
+     "the payment",
+     "of the fine"
+    ]
+   ],
+   [
+    "The young man evaded responsibility at home.",
+    [
+     "evaded",
+     "the young man",
+     "the",
+     "responsibility",
+     "in",
+     "the house"
+    ]
+   ]
+  ],
+  "1552": [
+   [
+    "The dress's color matched the bag.",
+    [
+     "matched",
+     "the color",
+     "of the dress",
+     "with",
+     "the bag"
+    ]
+   ],
+   [
+    "The workers got along well at work in the factory.",
+    [
+     "harmonized",
+     "the workers",
+     "in",
+     "the work",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The conversation fit the meeting's topic.",
+    [
+     "fit",
+     "the conversation",
+     "to the",
+     "topic",
+     "of the meeting"
+    ]
+   ]
+  ],
+  "1553": [
+   [
+    "The worker worked all day in the factory.",
+    [
+     "worked",
+     "the worker",
+     "in",
+     "the factory",
+     "the whole",
+     "day"
+    ]
+   ],
+   [
+    "The blacksmith worked at the iron craft.",
+    [
+     "worked",
+     "the blacksmith",
+     "at",
+     "the craft",
+     "of iron"
+    ]
+   ],
+   [
+    "The doctor worked seriously in the hospital.",
+    [
+     "worked",
+     "the doctor",
+     "seriously",
+     "in",
+     "the hospital"
+    ]
+   ]
+  ],
+  "1554": [
+   [
+    "The boy feared the dark at night.",
+    [
+     "feared",
+     "the boy",
+     "the dark",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The director feared the failure of the new project.",
+    [
+     "feared",
+     "the director",
+     "the failure",
+     "of the project",
+     "new"
+    ]
+   ],
+   [
+    "The employee feared the director's anger in the office.",
+    [
+     "feared",
+     "the employee",
+     "the anger",
+     "of the director",
+     "in",
+     "the office"
+    ]
+   ]
+  ],
+  "1555": [
+   [
+    "The rain lasted all night in the village.",
+    [
+     "lasted",
+     "the rain",
+     "the whole",
+     "night",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The war lasted long years between the countries.",
+    [
+     "lasted",
+     "the war",
+     "years",
+     "long",
+     "between",
+     "the countries"
+    ]
+   ],
+   [
+    "The work in the factory lasted until the evening.",
+    [
+     "lasted",
+     "the work",
+     "in",
+     "the factory",
+     "until",
+     "the evening"
+    ]
+   ]
+  ],
+  "1556": [
+   [
+    "The boy did well in the game with his friends.",
+    [
+     "did well",
+     "the boy",
+     "in",
+     "the game",
+     "with",
+     "his friends"
+    ]
+   ],
+   [
+    "The student spoke Arabic well in class.",
+    [
+     "did well",
+     "the student",
+     "the speaking",
+     "Arabic",
+     "in",
+     "the class"
+    ]
+   ],
+   [
+    "He cooked well in the new kitchen.",
+    [
+     "did well",
+     "the cooking",
+     "in",
+     "the kitchen",
+     "new"
+    ]
+   ]
+  ],
+  "1557": [
+   [
+    "The army took a new path in the war.",
+    [
+     "adopted",
+     "the army",
+     "a way",
+     "new",
+     "in",
+     "the war"
+    ]
+   ],
+   [
+    "The teacher adopted the modern method in the lesson.",
+    [
+     "adopted",
+     "the teacher",
+     "the method",
+     "modern",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "The doctor took a cautious approach in the treatment.",
+    [
+     "adopted",
+     "the doctor",
+     "a manner",
+     "cautious",
+     "in",
+     "the treatment"
+    ]
+   ]
+  ],
+  "1558": [
+   [
+    "The engineer employed the workers in the project.",
+    [
+     "employed",
+     "the engineer",
+     "the workers",
+     "in",
+     "the project"
+    ]
+   ],
+   [
+    "The work took up a lot of the employee's time.",
+    [
+     "occupied",
+     "the work",
+     "much",
+     "of",
+     "the time",
+     "of the employee"
+    ]
+   ],
+   [
+    "The music filled the heart in the evening.",
+    [
+     "filled",
+     "the music",
+     "the heart",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1559": [
+   [
+    "The director decided to start work early.",
+    [
+     "decided",
+     "the director",
+     "to",
+     "begin",
+     "the work",
+     "early"
+    ]
+   ],
+   [
+    "The judge finally decided in court.",
+    [
+     "decided",
+     "the judge",
+     "in",
+     "the court",
+     "finally"
+    ]
+   ],
+   [
+    "The family decided to travel in the summer.",
+    [
+     "decided",
+     "the family",
+     "the travel",
+     "in",
+     "the summer"
+    ]
+   ]
+  ],
+  "1560": [
+   [
+    "The employee rose to a high position during the year.",
+    [
+     "rose",
+     "the employee",
+     "to a",
+     "post",
+     "high",
+     "in",
+     "the year"
+    ]
+   ],
+   [
+    "The bird soared to the high sky.",
+    [
+     "rose",
+     "the bird",
+     "to",
+     "the sky",
+     "high"
+    ]
+   ],
+   [
+    "Civilization rose through constant education.",
+    [
+     "rose",
+     "the civilization",
+     "through the education",
+     "constant"
+    ]
+   ]
+  ],
+  "1561": [
+   [
+    "The water poured strongly from the tap.",
+    [
+     "flowed",
+     "the water",
+     "from",
+     "the tap",
+     "strongly"
+    ]
+   ],
+   [
+    "The crowd streamed to the stadium before the game.",
+    [
+     "streamed",
+     "the audience",
+     "to",
+     "the stadium",
+     "before",
+     "the match"
+    ]
+   ],
+   [
+    "The poems flowed from the poet's heart.",
+    [
+     "flowed",
+     "the poems",
+     "from",
+     "the heart",
+     "of the poet"
+    ]
+   ]
+  ],
+  "1562": [
+   [
+    "The river flowed between the green fields.",
+    [
+     "flowed",
+     "the river",
+     "between",
+     "the fields",
+     "green"
+    ]
+   ],
+   [
+    "The car glided along the main road.",
+    [
+     "glided",
+     "the car",
+     "on",
+     "the road",
+     "main"
+    ]
+   ],
+   [
+    "The beautiful sound poured through the hall.",
+    [
+     "poured",
+     "the sound",
+     "beautiful",
+     "in",
+     "the hall"
+    ]
+   ]
+  ],
+  "1563": [
+   [
+    "The plane took off from the airport on time.",
+    [
+     "took off",
+     "the airplane",
+     "from",
+     "the airport",
+     "in",
+     "the time"
+    ]
+   ],
+   [
+    "The farmer pulled the old tree out of the field.",
+    [
+     "uprooted",
+     "the farmer",
+     "the tree",
+     "old",
+     "from",
+     "the field"
+    ]
+   ],
+   [
+    "The rain stopped after an hour of the night.",
+    [
+     "stopped",
+     "the rain",
+     "after",
+     "an hour",
+     "of",
+     "the night"
+    ]
+   ]
+  ],
+  "1564": [
+   [
+    "The teacher repeated the lesson to the students once more.",
+    [
+     "repeated",
+     "the teacher",
+     "the lesson",
+     "to the students",
+     "once",
+     "again"
+    ]
+   ],
+   [
+    "He repeated the recitation in the mosque every morning.",
+    [
+     "repeated",
+     "the recitation",
+     "in",
+     "the mosque",
+     "every",
+     "morning"
+    ]
+   ],
+   [
+    "The man repeated his words in the office in a loud voice.",
+    [
+     "repeated",
+     "the man",
+     "his words",
+     "in",
+     "the office",
+     "with a voice",
+     "loud"
+    ]
+   ]
+  ],
+  "1565": [
+   [
+    "The student repeated the lesson three times.",
+    [
+     "repeated",
+     "the student",
+     "the lesson",
+     "three",
+     "times"
+    ]
+   ],
+   [
+    "The announcer repeated the news in the main bulletin.",
+    [
+     "repeated",
+     "the announcer",
+     "the news",
+     "in",
+     "the edition",
+     "main"
+    ]
+   ],
+   [
+    "The director repeated his orders in the meeting.",
+    [
+     "repeated",
+     "the director",
+     "his orders",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1566": [
+   [
+    "The water boiled quickly in the pot.",
+    [
+     "boiled",
+     "the water",
+     "in",
+     "the pot",
+     "quickly"
+    ]
+   ],
+   [
+    "The milk boiled, so the mother added the sugar.",
+    [
+     "boiled",
+     "the milk",
+     "so added",
+     "the mother",
+     "the sugar"
+    ]
+   ],
+   [
+    "The feelings surged in the poet's heart.",
+    [
+     "surged",
+     "the feelings",
+     "in",
+     "the heart",
+     "of the poet"
+    ]
+   ]
+  ],
+  "1567": [
+   [
+    "The people wondered about the reason for the delay.",
+    [
+     "wondered",
+     "the people",
+     "about",
+     "the reason",
+     "of the delay"
+    ]
+   ],
+   [
+    "The employees wondered about the project's fate.",
+    [
+     "wondered",
+     "the employees",
+     "about",
+     "the fate",
+     "of the project"
+    ]
+   ],
+   [
+    "The student asked himself inwardly before the exam.",
+    [
+     "asked himself",
+     "the student",
+     "in",
+     "his inside",
+     "before",
+     "the exam"
+    ]
+   ]
+  ],
+  "1568": [
+   [
+    "The investigator inferred the thief from the traces.",
+    [
+     "inferred",
+     "the investigator",
+     "the",
+     "thief",
+     "from the traces"
+    ]
+   ],
+   [
+    "The doctor inferred the illness from the symptoms.",
+    [
+     "inferred",
+     "the doctor",
+     "the",
+     "illness",
+     "from",
+     "the symptoms"
+    ]
+   ],
+   [
+    "The scientist inferred the answer from the experiment.",
+    [
+     "inferred",
+     "the scientist",
+     "the",
+     "answer",
+     "from",
+     "the experiment"
+    ]
+   ]
+  ],
+  "1569": [
+   [
+    "The chemist analyzed the water in the lab.",
+    [
+     "analyzed",
+     "the chemist",
+     "the water",
+     "in",
+     "the laboratory"
+    ]
+   ],
+   [
+    "The analyst carefully analyzed the election result.",
+    [
+     "analyzed",
+     "the analyst",
+     "the result",
+     "of the elections",
+     "carefully"
+    ]
+   ],
+   [
+    "The director analyzed the situation before making the decision.",
+    [
+     "analyzed",
+     "the director",
+     "the situation",
+     "before",
+     "the making",
+     "of the decision"
+    ]
+   ]
+  ],
+  "1570": [
+   [
+    "The judge decided the case definitively in court.",
+    [
+     "decided definitively",
+     "the judge",
+     "the case",
+     "in",
+     "the court"
+    ]
+   ],
+   [
+    "The director ended the dispute between the workers.",
+    [
+     "ended",
+     "the director",
+     "the dispute",
+     "between",
+     "the workers"
+    ]
+   ],
+   [
+    "The game decided the first team's precedence.",
+    [
+     "decided",
+     "the game",
+     "the precedence",
+     "of the team",
+     "first"
+    ]
+   ]
+  ],
+  "1571": [
+   [
+    "The earthquake destroyed the houses in the village.",
+    [
+     "destroyed",
+     "the earthquake",
+     "the houses",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The war completely destroyed the old city.",
+    [
+     "destroyed",
+     "the war",
+     "the city",
+     "old",
+     "completely"
+    ]
+   ],
+   [
+    "The rain destroyed the crops in the fields.",
+    [
+     "destroyed",
+     "the rain",
+     "the crops",
+     "in",
+     "the fields"
+    ]
+   ]
+  ],
+  "1572": [
+   [
+    "The writer drew his idea from life.",
+    [
+     "drew",
+     "the writer",
+     "his idea",
+     "from",
+     "the life"
+    ]
+   ],
+   [
+    "The engineer took the design from nature.",
+    [
+     "took",
+     "the engineer",
+     "the design",
+     "from the",
+     "nature"
+    ]
+   ],
+   [
+    "The poet drew the poem from history.",
+    [
+     "drew",
+     "the poet",
+     "the poem",
+     "from",
+     "the history"
+    ]
+   ]
+  ],
+  "1573": [
+   [
+    "The student failed the final exam.",
+    [
+     "failed",
+     "the student",
+     "in",
+     "the exam",
+     "final"
+    ]
+   ],
+   [
+    "The project failed on the market because of competition.",
+    [
+     "failed",
+     "the project",
+     "in",
+     "the market",
+     "because of",
+     "the competition"
+    ]
+   ],
+   [
+    "The engineer's attempt failed the first time.",
+    [
+     "failed",
+     "the attempt",
+     "for the engineer",
+     "in",
+     "the time",
+     "first"
+    ]
+   ]
+  ],
+  "1574": [
+   [
+    "The boy tripped over the stone and fell.",
+    [
+     "stumbled",
+     "the boy",
+     "over",
+     "the stone",
+     "and fell"
+    ]
+   ],
+   [
+    "The discussion stalled in the meeting because of confusion.",
+    [
+     "stalled",
+     "the discussion",
+     "in",
+     "the meeting",
+     "because of",
+     "the confusion"
+    ]
+   ],
+   [
+    "The employee faltered while presenting the report.",
+    [
+     "faltered",
+     "the employee",
+     "in",
+     "the presenting",
+     "of the report"
+    ]
+   ]
+  ],
+  "1575": [
+   [
+    "The old building collapsed in the storm.",
+    [
+     "collapsed",
+     "the building",
+     "old",
+     "in",
+     "the storm"
+    ]
+   ],
+   [
+    "The room's ceiling caved in after the rain.",
+    [
+     "caved in",
+     "the ceiling",
+     "of the room",
+     "after",
+     "the rain"
+    ]
+   ],
+   [
+    "The man collapsed from exhaustion at the end of the day.",
+    [
+     "collapsed",
+     "the man",
+     "from",
+     "exhaustion",
+     "at",
+     "the end",
+     "of the day"
+    ]
+   ]
+  ],
+  "1576": [
+   [
+    "The people were suddenly alarmed by the news.",
+    [
+     "became agitated",
+     "the people",
+     "by",
+     "the news",
+     "suddenly"
+    ]
+   ],
+   [
+    "The ship rocked in the raging sea.",
+    [
+     "swayed",
+     "the ship",
+     "in",
+     "the sea",
+     "raging"
+    ]
+   ],
+   [
+    "The patient's heart beat restlessly during the examination.",
+    [
+     "beat restlessly",
+     "the heart",
+     "of the patient",
+     "during",
+     "the examination"
+    ]
+   ]
+  ],
+  "1577": [
+   [
+    "The father left his house to his eldest son.",
+    [
+     "bequeathed",
+     "the father",
+     "his house",
+     "to his son",
+     "eldest"
+    ]
+   ],
+   [
+    "The doctor recommended rest to the patient.",
+    [
+     "recommended",
+     "the doctor",
+     "to the patient",
+     "the rest"
+    ]
+   ],
+   [
+    "The teacher urged the students to be diligent.",
+    [
+     "urged",
+     "the teacher",
+     "the students",
+     "the diligence"
+    ]
+   ]
+  ],
+  "1578": [
+   [
+    "The accused held firm to the denial of the accusation.",
+    [
+     "held fast",
+     "the accused",
+     "to the denial",
+     "of the accusation"
+    ]
+   ],
+   [
+    "The soldiers took refuge in the fortress all night.",
+    [
+     "took refuge",
+     "the soldiers",
+     "in",
+     "the fortress",
+     "the whole",
+     "night"
+    ]
+   ],
+   [
+    "People clung to hope in hard times.",
+    [
+     "clung",
+     "the people",
+     "to hope",
+     "in",
+     "the time",
+     "hard"
+    ]
+   ]
+  ],
+  "1579": [
+   [
+    "The soldier safeguarded the security of the country.",
+    [
+     "safeguarded",
+     "the soldier",
+     "the",
+     "security",
+     "of the country"
+    ]
+   ],
+   [
+    "The depositor kept the important documents.",
+    [
+     "preserved",
+     "the depositor",
+     "the",
+     "documents",
+     "important"
+    ]
+   ],
+   [
+    "The boy kept the house clean.",
+    [
+     "kept",
+     "the boy",
+     "the",
+     "cleanliness",
+     "of the house"
+    ]
+   ]
+  ],
+  "1580": [
+   [
+    "The rain subsided after two hours.",
+    [
+     "subsided",
+     "the rain",
+     "after",
+     "two hours"
+    ]
+   ],
+   [
+    "The people calmed down after the director's speech.",
+    [
+     "calmed down",
+     "the people",
+     "after",
+     "the speech",
+     "of the director"
+    ]
+   ],
+   [
+    "The sea calmed on the quiet evening.",
+    [
+     "calmed",
+     "the sea",
+     "in",
+     "the evening",
+     "quiet"
+    ]
+   ]
+  ],
+  "1581": [
+   [
+    "The old wall collapsed in the night.",
+    [
+     "collapsed",
+     "the wall",
+     "old",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The tower collapsed because of the earthquake.",
+    [
+     "collapsed",
+     "the tower",
+     "because of",
+     "the earthquake"
+    ]
+   ],
+   [
+    "His hope for work was shattered after the failure.",
+    [
+     "shattered",
+     "his hope",
+     "for",
+     "the work",
+     "after",
+     "the failure"
+    ]
+   ]
+  ],
+  "1582": [
+   [
+    "The workers dug a well in the middle of the village.",
+    [
+     "dug",
+     "the workers",
+     "a well",
+     "in",
+     "the middle",
+     "of the village"
+    ]
+   ],
+   [
+    "The farmer dug the pit for planting.",
+    [
+     "dug",
+     "the farmer",
+     "the pit",
+     "for the planting"
+    ]
+   ],
+   [
+    "The guard dug a trench around the camp.",
+    [
+     "dug",
+     "the guard",
+     "a trench",
+     "around",
+     "the camp"
+    ]
+   ]
+  ],
+  "1583": [
+   [
+    "The stream came down from the high mountain.",
+    [
+     "descended",
+     "the stream",
+     "from",
+     "the mountain",
+     "high"
+    ]
+   ],
+   [
+    "The price dropped in the market in winter.",
+    [
+     "fell",
+     "the price",
+     "in",
+     "the market",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The bus went down the mountain road.",
+    [
+     "descended",
+     "the bus",
+     "the",
+     "road",
+     "mountain"
+    ]
+   ]
+  ],
+  "1584": [
+   [
+    "The leaves scattered on the ground in autumn.",
+    [
+     "scattered",
+     "the leaves",
+     "on",
+     "the ground",
+     "in",
+     "the autumn"
+    ]
+   ],
+   [
+    "The grains scattered in the field from the sack.",
+    [
+     "scattered",
+     "the grains",
+     "in",
+     "the field",
+     "from",
+     "the sack"
+    ]
+   ],
+   [
+    "The news spread quickly through the city.",
+    [
+     "spread",
+     "the news",
+     "in",
+     "the city",
+     "quickly"
+    ]
+   ]
+  ],
+  "1585": [
+   [
+    "The crowd dispersed after the game.",
+    [
+     "dispersed",
+     "the audience",
+     "after",
+     "the match"
+    ]
+   ],
+   [
+    "The secrets were scattered after the meeting.",
+    [
+     "scattered",
+     "the secrets",
+     "after",
+     "the meeting"
+    ]
+   ],
+   [
+    "The children split up in the garden to play.",
+    [
+     "split up",
+     "the children",
+     "in",
+     "the garden",
+     "for the playing"
+    ]
+   ]
+  ],
+  "1586": [
+   [
+    "The policeman seized the thief at the market.",
+    [
+     "seized",
+     "the policeman",
+     "the",
+     "thief",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "He grasped a pen with his hand in the office.",
+    [
+     "grasped",
+     "with the hand",
+     "a",
+     "pen",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The collector collected the amount due from the merchant.",
+    [
+     "collected",
+     "the collector",
+     "the amount due",
+     "from",
+     "the merchant"
+    ]
+   ]
+  ],
+  "1587": [
+   [
+    "The man breathed in the pure air on the mountain.",
+    [
+     "inhaled",
+     "the man",
+     "the air",
+     "pure",
+     "on",
+     "the mountain"
+    ]
+   ],
+   [
+    "The boy smelled the scent of roses in the garden.",
+    [
+     "inhaled",
+     "the boy",
+     "the scent",
+     "of the roses",
+     "in",
+     "the garden"
+    ]
+   ],
+   [
+    "The doctor sniffed the medicine in the lab.",
+    [
+     "sniffed",
+     "the doctor",
+     "the medicine",
+     "in",
+     "the laboratory"
+    ]
+   ]
+  ],
+  "1588": [
+   [
+    "The man sneezed in the crowded room.",
+    [
+     "sneezed",
+     "the man",
+     "in",
+     "the room",
+     "crowded"
+    ]
+   ],
+   [
+    "The boy sneezed three times in the morning.",
+    [
+     "sneezed",
+     "the boy",
+     "three",
+     "times",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The sick man sneezed without tissues in front of people.",
+    [
+     "sneezed",
+     "the sick man",
+     "without",
+     "tissues",
+     "in front of",
+     "the people"
+    ]
+   ]
+  ],
+  "1589": [
+   [
+    "The worker coughed in the dusty factory.",
+    [
+     "coughed",
+     "the worker",
+     "in",
+     "the factory",
+     "dusty"
+    ]
+   ],
+   [
+    "The patient coughed all night in the hospital.",
+    [
+     "coughed",
+     "the patient",
+     "the whole",
+     "night",
+     "in",
+     "the hospital"
+    ]
+   ],
+   [
+    "The old man coughed after the long walk.",
+    [
+     "coughed",
+     "the old man",
+     "after",
+     "the walking",
+     "long"
+    ]
+   ]
+  ],
+  "1590": [
+   [
+    "The farmer pulled the plow in the field.",
+    [
+     "pulled",
+     "the farmer",
+     "the plow",
+     "in",
+     "the field"
+    ]
+   ],
+   [
+    "The boy pulled the long rope in the stadium.",
+    [
+     "pulled",
+     "the boy",
+     "the rope",
+     "long",
+     "in",
+     "the stadium"
+    ]
+   ],
+   [
+    "The cloud drew the rain to the village.",
+    [
+     "drew",
+     "the cloud",
+     "the rain",
+     "to",
+     "the village"
+    ]
+   ]
+  ],
+  "1591": [
+   [
+    "The worker woke up at six o’clock.",
+    [
+     "woke up",
+     "the worker",
+     "at",
+     "the hour",
+     "six"
+    ]
+   ],
+   [
+    "The boy woke up frightened from the dream.",
+    [
+     "woke up",
+     "the boy",
+     "frightened",
+     "from",
+     "the dream"
+    ]
+   ],
+   [
+    "The patient woke up in the morning at the hospital.",
+    [
+     "woke up",
+     "the patient",
+     "in",
+     "the hospital",
+     "in the morning"
+    ]
+   ]
+  ],
+  "1592": [
+   [
+    "The doorman closed the door at ten o’clock.",
+    [
+     "closed",
+     "the doorman",
+     "the door",
+     "at",
+     "the hour",
+     "ten"
+    ]
+   ],
+   [
+    "The company closed the factory during the holidays.",
+    [
+     "closed",
+     "the company",
+     "the factory",
+     "in",
+     "the holidays"
+    ]
+   ],
+   [
+    "The merchant closed the accounts at the end of the day.",
+    [
+     "closed",
+     "the merchant",
+     "the account",
+     "at",
+     "the end",
+     "of the day"
+    ]
+   ]
+  ],
+  "1593": [
+   [
+    "The water froze in the pipe in winter.",
+    [
+     "froze",
+     "the water",
+     "in",
+     "the pipe",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The heart froze in the night from fear.",
+    [
+     "froze",
+     "the heart",
+     "from",
+     "fear",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The discussion froze after the director's question.",
+    [
+     "froze",
+     "the discussion",
+     "after",
+     "the question",
+     "of the director"
+    ]
+   ]
+  ],
+  "1594": [
+   [
+    "The wound stiffened in the night from the cold.",
+    [
+     "froze",
+     "the wound",
+     "from",
+     "cold",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The snow froze on the mountain peak.",
+    [
+     "froze",
+     "the snow",
+     "on",
+     "the peak",
+     "of the mountain"
+    ]
+   ],
+   [
+    "Traffic froze on the road at noon.",
+    [
+     "froze",
+     "the movement",
+     "on",
+     "the road",
+     "at",
+     "the noon"
+    ]
+   ]
+  ],
+  "1595": [
+   [
+    "The water evaporated from the ground in the sun.",
+    [
+     "evaporated",
+     "the water",
+     "from",
+     "the ground",
+     "in",
+     "the sun"
+    ]
+   ],
+   [
+    "The sweat evaporated after the long run.",
+    [
+     "evaporated",
+     "the sweat",
+     "after",
+     "the running",
+     "long"
+    ]
+   ],
+   [
+    "The money evaporated in the failed project.",
+    [
+     "evaporated",
+     "the money",
+     "in",
+     "the project",
+     "loss-making"
+    ]
+   ]
+  ],
+  "1596": [
+   [
+    "The soldier returned from the battle to the camp.",
+    [
+     "returned",
+     "the soldier",
+     "from",
+     "the battle",
+     "to the",
+     "camp"
+    ]
+   ],
+   [
+    "The question came back to its owner without an answer.",
+    [
+     "returned",
+     "the question",
+     "to",
+     "its owner",
+     "without",
+     "answer"
+    ]
+   ],
+   [
+    "The merchant finally withdrew from the sale.",
+    [
+     "withdrew",
+     "the merchant",
+     "from",
+     "the sale",
+     "at",
+     "the end"
+    ]
+   ]
+  ],
+  "1597": [
+   [
+    "The boy tore the paper in anger.",
+    [
+     "tore",
+     "the boy",
+     "the paper",
+     "from anger"
+    ]
+   ],
+   [
+    "The thief tore the documents in the office.",
+    [
+     "tore",
+     "the thief",
+     "the documents",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The wind tore the sails at sea.",
+    [
+     "tore",
+     "the wind",
+     "the sails",
+     "in",
+     "the sea"
+    ]
+   ]
+  ],
+  "1598": [
+   [
+    "The soldier ravaged the villages in the war.",
+    [
+     "ravaged",
+     "the soldier",
+     "the villages",
+     "in",
+     "the war"
+    ]
+   ],
+   [
+    "The flood ravaged the fields in winter.",
+    [
+     "ravaged",
+     "the flood",
+     "the fields",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The rain destroyed the old bridge.",
+    [
+     "destroyed",
+     "the rain",
+     "the bridge",
+     "old"
+    ]
+   ]
+  ],
+  "1599": [
+   [
+    "The worker lifted the heavy crate with strength.",
+    [
+     "lifted",
+     "the worker",
+     "the crate",
+     "heavy",
+     "with strength"
+    ]
+   ],
+   [
+    "The man lifted the sack of wheat onto his shoulder.",
+    [
+     "lifted",
+     "the man",
+     "the sack",
+     "wheat",
+     "onto",
+     "his shoulder"
+    ]
+   ],
+   [
+    "The cloud rose over the mountain.",
+    [
+     "rose",
+     "the cloud",
+     "itself",
+     "over",
+     "the mountain"
+    ]
+   ]
+  ],
+  "1600": [
+   [
+    "The stone plunged from the high mountain.",
+    [
+     "plunged",
+     "the stone",
+     "from",
+     "the mountain",
+     "high"
+    ]
+   ],
+   [
+    "The economy plunged after the big crisis.",
+    [
+     "plunged",
+     "the economy",
+     "after",
+     "the crisis",
+     "big"
+    ]
+   ],
+   [
+    "Trust fell among the people during the year.",
+    [
+     "fell",
+     "the trust",
+     "among",
+     "the people",
+     "in",
+     "the year"
+    ]
+   ]
+  ]
+ }
+}
