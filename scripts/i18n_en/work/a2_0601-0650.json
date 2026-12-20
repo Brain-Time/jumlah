@@ -1,0 +1,1522 @@
+{
+ "words": {
+  "601": [
+   "train"
+  ],
+  "602": [
+   "car"
+  ],
+  "603": [
+   "vehicle / boat"
+  ],
+  "604": [
+   "luggage"
+  ],
+  "605": [
+   "bag / suitcase"
+  ],
+  "606": [
+   "neighbor"
+  ],
+  "607": [
+   "guest"
+  ],
+  "608": [
+   "certificate / diploma"
+  ],
+  "609": [
+   "library"
+  ],
+  "610": [
+   "homework / duty"
+  ],
+  "611": [
+   "meaning"
+  ],
+  "612": [
+   "translation"
+  ],
+  "613": [
+   "rest"
+  ],
+  "614": [
+   "happiness"
+  ],
+  "615": [
+   "fatigue / effort"
+  ],
+  "616": [
+   "idea"
+  ],
+  "617": [
+   "goal / target"
+  ],
+  "618": [
+   "factory"
+  ],
+  "619": [
+   "farm"
+  ],
+  "620": [
+   "teacher"
+  ],
+  "621": [
+   "writer"
+  ],
+  "622": [
+   "wolf"
+  ],
+  "623": [
+   "elephant"
+  ],
+  "624": [
+   "sheep"
+  ],
+  "625": [
+   "chicken"
+  ],
+  "626": [
+   "donkey"
+  ],
+  "627": [
+   "fish"
+  ],
+  "628": [
+   "lake"
+  ],
+  "629": [
+   "calm"
+  ],
+  "630": [
+   "ready"
+  ],
+  "631": [
+   "well-known / famous"
+  ],
+  "632": [
+   "soft"
+  ],
+  "633": [
+   "hard / harsh"
+  ],
+  "634": [
+   "also"
+  ],
+  "635": [
+   "together"
+  ],
+  "636": [
+   "tell",
+   "telling"
+  ],
+  "637": [
+   "shout / call out",
+   "shouting"
+  ],
+  "638": [
+   "take part",
+   "participation"
+  ],
+  "639": [
+   "divide / distribute",
+   "division"
+  ],
+  "640": [
+   "improve",
+   "improvement"
+  ],
+  "641": [
+   "open / inaugurate",
+   "opening"
+  ],
+  "642": [
+   "advance / step forward",
+   "progress"
+  ],
+  "643": [
+   "be late / fall behind",
+   "delay"
+  ],
+  "644": [
+   "care about / be interested",
+   "interest"
+  ],
+  "645": [
+   "grant / award",
+   "granting"
+  ],
+  "646": [
+   "make a mistake",
+   "mistake"
+  ],
+  "647": [
+   "be good / pleasant",
+   "goodness"
+  ],
+  "648": [
+   "be bad",
+   "badness"
+  ],
+  "649": [
+   "settle / stay",
+   "settling"
+  ],
+  "650": [
+   "move / transfer",
+   "move"
+  ]
+ },
+ "sentences": {
+  "601": [
+   [
+    "The train is fast.",
+    [
+     "the train",
+     "fast"
+    ]
+   ],
+   [
+    "We waited for the train at the station.",
+    [
+     "we waited",
+     "for the train",
+     "in",
+     "the station"
+    ]
+   ],
+   [
+    "People wait for the train at the station.",
+    [
+     "wait",
+     "the people",
+     "for the train",
+     "in",
+     "the station"
+    ]
+   ]
+  ],
+  "602": [
+   [
+    "The car is new.",
+    [
+     "the car",
+     "new"
+    ]
+   ],
+   [
+    "The man drives the car.",
+    [
+     "drives",
+     "the man",
+     "the car"
+    ]
+   ],
+   [
+    "We bought a big car.",
+    [
+     "we bought",
+     "a car",
+     "big"
+    ]
+   ]
+  ],
+  "603": [
+   [
+    "The boat is small.",
+    [
+     "the boat",
+     "small"
+    ]
+   ],
+   [
+    "The boat crosses the river.",
+    [
+     "crosses",
+     "the boat",
+     "the river"
+    ]
+   ],
+   [
+    "We boarded the boat together.",
+    [
+     "we boarded",
+     "the boat",
+     "together"
+    ]
+   ]
+  ],
+  "604": [
+   [
+    "The luggage is heavy.",
+    [
+     "the luggage",
+     "heavy"
+    ]
+   ],
+   [
+    "The man carried the luggage.",
+    [
+     "carried",
+     "the man",
+     "the luggage"
+    ]
+   ],
+   [
+    "We left the luggage at the hotel.",
+    [
+     "we left",
+     "the luggage",
+     "in",
+     "the hotel"
+    ]
+   ]
+  ],
+  "605": [
+   [
+    "The bag is small.",
+    [
+     "the bag",
+     "small"
+    ]
+   ],
+   [
+    "The woman bought a new bag.",
+    [
+     "bought",
+     "the woman",
+     "a bag",
+     "new"
+    ]
+   ],
+   [
+    "The man put the books in the bag.",
+    [
+     "put",
+     "the man",
+     "the books",
+     "in",
+     "the bag"
+    ]
+   ]
+  ],
+  "606": [
+   [
+    "Our neighbor is kind.",
+    [
+     "our neighbor",
+     "kind"
+    ]
+   ],
+   [
+    "The neighbor visited us on the holiday.",
+    [
+     "visited us",
+     "the neighbor",
+     "on",
+     "the holiday"
+    ]
+   ],
+   [
+    "The neighbor helped the neighbor.",
+    [
+     "helped",
+     "the neighbor",
+     "the neighbor"
+    ]
+   ]
+  ],
+  "607": [
+   [
+    "The guest came in the evening.",
+    [
+     "the guest",
+     "came",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "We honored the guest.",
+    [
+     "we honored",
+     "the guest"
+    ]
+   ],
+   [
+    "We had a guest last week.",
+    [
+     "was",
+     "we had",
+     "a guest",
+     "in",
+     "the week",
+     "the last"
+    ]
+   ]
+  ],
+  "608": [
+   [
+    "The certificate is important.",
+    [
+     "the certificate",
+     "important"
+    ]
+   ],
+   [
+    "The student received a certificate.",
+    [
+     "received",
+     "the student",
+     "a",
+     "certificate"
+    ]
+   ],
+   [
+    "The certificate is proof of knowledge.",
+    [
+     "the certificate",
+     "proof of",
+     "knowledge"
+    ]
+   ]
+  ],
+  "609": [
+   [
+    "The library is big.",
+    [
+     "the library",
+     "big"
+    ]
+   ],
+   [
+    "We read books in the library.",
+    [
+     "we read",
+     "the books",
+     "in",
+     "the library"
+    ]
+   ],
+   [
+    "The library is near the school.",
+    [
+     "the library",
+     "near",
+     "to",
+     "the school"
+    ]
+   ]
+  ],
+  "610": [
+   [
+    "The homework is important.",
+    [
+     "the homework",
+     "important"
+    ]
+   ],
+   [
+    "The student wrote the homework.",
+    [
+     "wrote",
+     "the student",
+     "the homework"
+    ]
+   ],
+   [
+    "The man fulfilled his duty.",
+    [
+     "fulfilled",
+     "the man",
+     "his duty"
+    ]
+   ]
+  ],
+  "611": [
+   [
+    "The meaning of the word is clear.",
+    [
+     "the meaning of",
+     "the word",
+     "clear"
+    ]
+   ],
+   [
+    "I understand the meaning of the sentence.",
+    [
+     "I understand",
+     "the meaning of",
+     "the sentence"
+    ]
+   ],
+   [
+    "What does this word mean?",
+    [
+     "what",
+     "the meaning of",
+     "this",
+     "word"
+    ]
+   ]
+  ],
+  "612": [
+   [
+    "The translation is correct.",
+    [
+     "the translation",
+     "correct"
+    ]
+   ],
+   [
+    "We read the translation of the book.",
+    [
+     "we read",
+     "the translation of",
+     "the book"
+    ]
+   ],
+   [
+    "The man works in translation.",
+    [
+     "works",
+     "the man",
+     "in",
+     "the translation"
+    ]
+   ]
+  ],
+  "613": [
+   [
+    "Rest comes after work.",
+    [
+     "the rest",
+     "after",
+     "the work"
+    ]
+   ],
+   [
+    "The body needs rest.",
+    [
+     "needs",
+     "the body",
+     "to",
+     "the rest"
+    ]
+   ],
+   [
+    "We sat in the garden to rest.",
+    [
+     "we sat",
+     "in",
+     "the garden",
+     "for the rest"
+    ]
+   ]
+  ],
+  "614": [
+   [
+    "Happiness is a blessing.",
+    [
+     "the happiness",
+     "a blessing"
+    ]
+   ],
+   [
+    "People want happiness.",
+    [
+     "wants",
+     "the human being",
+     "the happiness"
+    ]
+   ],
+   [
+    "Happiness is necessary for life.",
+    [
+     "the happiness",
+     "necessary",
+     "for the life"
+    ]
+   ]
+  ],
+  "615": [
+   [
+    "The fatigue is severe.",
+    [
+     "the fatigue",
+     "severe"
+    ]
+   ],
+   [
+    "The man felt the fatigue.",
+    [
+     "felt",
+     "the man",
+     "the fatigue"
+    ]
+   ],
+   [
+    "After fatigue comes rest.",
+    [
+     "after",
+     "the fatigue",
+     "comes",
+     "the rest"
+    ]
+   ]
+  ],
+  "616": [
+   [
+    "The idea is good.",
+    [
+     "the idea",
+     "good"
+    ]
+   ],
+   [
+    "I have a new idea.",
+    [
+     "I have",
+     "an idea",
+     "new"
+    ]
+   ],
+   [
+    "I liked your idea.",
+    [
+     "pleased me",
+     "your idea"
+    ]
+   ]
+  ],
+  "617": [
+   [
+    "The goal is clear.",
+    [
+     "the goal",
+     "clear"
+    ]
+   ],
+   [
+    "The man reached his goal.",
+    [
+     "reached",
+     "the man",
+     "to",
+     "his goal"
+    ]
+   ],
+   [
+    "We want to achieve the goal.",
+    [
+     "we want",
+     "to",
+     "achieve",
+     "the goal"
+    ]
+   ]
+  ],
+  "618": [
+   [
+    "The factory is big.",
+    [
+     "the factory",
+     "big"
+    ]
+   ],
+   [
+    "The workers work in the factory.",
+    [
+     "work",
+     "the workers",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "We saw a new factory.",
+    [
+     "we saw",
+     "a factory",
+     "new"
+    ]
+   ]
+  ],
+  "619": [
+   [
+    "The farm is spacious.",
+    [
+     "the farm",
+     "spacious"
+    ]
+   ],
+   [
+    "The farmer lives on the farm.",
+    [
+     "lives",
+     "the farmer",
+     "on",
+     "the farm"
+    ]
+   ],
+   [
+    "There are many animals on the farm.",
+    [
+     "on",
+     "the farm",
+     "animals",
+     "many"
+    ]
+   ]
+  ],
+  "620": [
+   [
+    "The teacher is kind.",
+    [
+     "the teacher",
+     "kind"
+    ]
+   ],
+   [
+    "The teacher teaches the students.",
+    [
+     "teaches",
+     "the teacher",
+     "the students"
+    ]
+   ],
+   [
+    "The teacher reads the book in the classroom.",
+    [
+     "the teacher",
+     "reads",
+     "the book",
+     "in",
+     "the classroom"
+    ]
+   ]
+  ],
+  "621": [
+   [
+    "The writer is famous.",
+    [
+     "the writer",
+     "famous"
+    ]
+   ],
+   [
+    "The writer is writing a new story.",
+    [
+     "writes",
+     "the writer",
+     "a story",
+     "new"
+    ]
+   ],
+   [
+    "The writer is in the library.",
+    [
+     "the writer",
+     "in",
+     "the library"
+    ]
+   ]
+  ],
+  "622": [
+   [
+    "The wolf is a fierce animal.",
+    [
+     "the wolf",
+     "an animal",
+     "fierce"
+    ]
+   ],
+   [
+    "The wolf lives in the forest.",
+    [
+     "lives",
+     "the wolf",
+     "in",
+     "the forest"
+    ]
+   ],
+   [
+    "We heard the howl of the wolf at night.",
+    [
+     "we heard",
+     "the sound of",
+     "the wolf",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "623": [
+   [
+    "The elephant is a huge animal.",
+    [
+     "the elephant",
+     "an animal",
+     "huge"
+    ]
+   ],
+   [
+    "The elephant lives in the forest.",
+    [
+     "lives",
+     "the elephant",
+     "in",
+     "the forest"
+    ]
+   ],
+   [
+    "We saw an elephant at the zoo.",
+    [
+     "we saw",
+     "an elephant",
+     "in",
+     "the garden of",
+     "the animals (zoo)"
+    ]
+   ]
+  ],
+  "624": [
+   [
+    "The sheep are many.",
+    [
+     "the sheep",
+     "many"
+    ]
+   ],
+   [
+    "The farmer tends the sheep.",
+    [
+     "tends",
+     "the farmer",
+     "the sheep"
+    ]
+   ],
+   [
+    "The sheep are in the nearby field.",
+    [
+     "the sheep",
+     "in",
+     "the field",
+     "nearby"
+    ]
+   ]
+  ],
+  "625": [
+   [
+    "We bought a chicken at the market.",
+    [
+     "we bought",
+     "a chicken",
+     "from",
+     "the market"
+    ]
+   ],
+   [
+    "The farmer has many chickens.",
+    [
+     "the farmer has",
+     "chickens",
+     "many"
+    ]
+   ],
+   [
+    "The chicken is in the yard.",
+    [
+     "the chicken",
+     "in",
+     "the yard"
+    ]
+   ]
+  ],
+  "626": [
+   [
+    "The donkey is a patient animal.",
+    [
+     "the donkey",
+     "an animal",
+     "patient"
+    ]
+   ],
+   [
+    "The farmer rides the donkey.",
+    [
+     "rides",
+     "the farmer",
+     "the donkey"
+    ]
+   ],
+   [
+    "The donkey is on the farm.",
+    [
+     "the donkey",
+     "on",
+     "the farm"
+    ]
+   ]
+  ],
+  "627": [
+   [
+    "The fish is in the sea.",
+    [
+     "the fish",
+     "in",
+     "the sea"
+    ]
+   ],
+   [
+    "We ate delicious fish.",
+    [
+     "we ate",
+     "fish",
+     "delicious"
+    ]
+   ],
+   [
+    "The fisherman catches fish.",
+    [
+     "catches",
+     "the fisherman",
+     "the fish"
+    ]
+   ]
+  ],
+  "628": [
+   [
+    "The lake is beautiful.",
+    [
+     "the lake",
+     "beautiful"
+    ]
+   ],
+   [
+    "We swim in the lake.",
+    [
+     "we swim",
+     "in",
+     "the lake"
+    ]
+   ],
+   [
+    "There is a lot of water in the lake.",
+    [
+     "in",
+     "the lake",
+     "water",
+     "a lot"
+    ]
+   ]
+  ],
+  "629": [
+   [
+    "The sea is calm.",
+    [
+     "the sea",
+     "calm"
+    ]
+   ],
+   [
+    "The night is quiet.",
+    [
+     "the night",
+     "quiet"
+    ]
+   ],
+   [
+    "The place is quiet.",
+    [
+     "the place",
+     "quiet"
+    ]
+   ]
+  ],
+  "630": [
+   [
+    "The food is ready.",
+    [
+     "the food",
+     "ready"
+    ]
+   ],
+   [
+    "The students are ready for the exam.",
+    [
+     "the students",
+     "ready",
+     "for the exam"
+    ]
+   ],
+   [
+    "I am ready for the trip.",
+    [
+     "I",
+     "ready",
+     "for the travel"
+    ]
+   ]
+  ],
+  "631": [
+   [
+    "The writer is famous around the world.",
+    [
+     "the writer",
+     "famous",
+     "in",
+     "the world"
+    ]
+   ],
+   [
+    "This restaurant is famous.",
+    [
+     "this",
+     "restaurant",
+     "famous"
+    ]
+   ],
+   [
+    "The singer is well known among the people.",
+    [
+     "the singer",
+     "well known",
+     "among",
+     "the people"
+    ]
+   ]
+  ],
+  "632": [
+   [
+    "The pillow is soft.",
+    [
+     "the pillow",
+     "soft"
+    ]
+   ],
+   [
+    "The bread is soft.",
+    [
+     "the bread",
+     "soft"
+    ]
+   ],
+   [
+    "The fabric is soft.",
+    [
+     "the fabric",
+     "soft"
+    ]
+   ]
+  ],
+  "633": [
+   [
+    "The stone is hard.",
+    [
+     "the stone",
+     "hard"
+    ]
+   ],
+   [
+    "The man was harsh in his words.",
+    [
+     "was",
+     "the man",
+     "harsh",
+     "in",
+     "his words"
+    ]
+   ],
+   [
+    "The wind is harsh today.",
+    [
+     "the wind",
+     "harsh",
+     "today"
+    ]
+   ]
+  ],
+  "634": [
+   [
+    "She is a teacher and also a writer.",
+    [
+     "she is",
+     "a teacher",
+     "and also",
+     "a writer"
+    ]
+   ],
+   [
+    "We visited the city and also the village.",
+    [
+     "we visited",
+     "the city",
+     "and also",
+     "the village"
+    ]
+   ],
+   [
+    "I will buy the book and also the pen.",
+    [
+     "I will buy",
+     "the book",
+     "and also",
+     "the pen"
+    ]
+   ]
+  ],
+  "635": [
+   [
+    "We eat together at the restaurant.",
+    [
+     "we eat",
+     "together",
+     "in",
+     "the restaurant"
+    ]
+   ],
+   [
+    "The students study together.",
+    [
+     "study",
+     "the students",
+     "together"
+    ]
+   ],
+   [
+    "We walk to school together.",
+    [
+     "we walk",
+     "together",
+     "to",
+     "the school"
+    ]
+   ]
+  ],
+  "636": [
+   [
+    "The grandfather told a beautiful story.",
+    [
+     "told",
+     "the grandfather",
+     "a story",
+     "beautiful"
+    ]
+   ],
+   [
+    "The mother told her son a story.",
+    [
+     "told",
+     "the mother",
+     "to her son",
+     "a story"
+    ]
+   ],
+   [
+    "The man told what he saw.",
+    [
+     "told",
+     "the man",
+     "what",
+     "he saw"
+    ]
+   ]
+  ],
+  "637": [
+   [
+    "The man called out in a loud voice.",
+    [
+     "shouted",
+     "the man",
+     "in a voice",
+     "loud"
+    ]
+   ],
+   [
+    "The boy shouted in the market.",
+    [
+     "shouted",
+     "the boy",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The woman cried out with joy.",
+    [
+     "shouted",
+     "the woman",
+     "from",
+     "the joy"
+    ]
+   ]
+  ],
+  "638": [
+   [
+    "The man took part in the competition.",
+    [
+     "took part",
+     "the man",
+     "in",
+     "the competition"
+    ]
+   ],
+   [
+    "The students took part in the match.",
+    [
+     "took part",
+     "the students",
+     "in",
+     "the match"
+    ]
+   ],
+   [
+    "We took part in the meeting.",
+    [
+     "we took part",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "639": [
+   [
+    "The teacher divided the students into groups.",
+    [
+     "divided",
+     "the teacher",
+     "the students",
+     "into",
+     "groups"
+    ]
+   ],
+   [
+    "The woman distributed the bread among the children.",
+    [
+     "distributed",
+     "the woman",
+     "the bread",
+     "among",
+     "the children"
+    ]
+   ],
+   [
+    "We divided the work among ourselves.",
+    [
+     "we divided",
+     "the work",
+     "among us"
+    ]
+   ]
+  ],
+  "640": [
+   [
+    "The student improved his handwriting.",
+    [
+     "improved",
+     "the student",
+     "his handwriting"
+    ]
+   ],
+   [
+    "The man improved his work.",
+    [
+     "improved",
+     "the man",
+     "his work"
+    ]
+   ],
+   [
+    "I improved my Arabic pronunciation.",
+    [
+     "I improved",
+     "my pronunciation",
+     "in Arabic"
+    ]
+   ]
+  ],
+  "641": [
+   [
+    "The president opened the exhibition.",
+    [
+     "opened",
+     "the president",
+     "the exhibition"
+    ]
+   ],
+   [
+    "The merchant opened a new shop.",
+    [
+     "opened",
+     "the merchant",
+     "a shop",
+     "new"
+    ]
+   ],
+   [
+    "The teacher opened the lesson with the question.",
+    [
+     "opened",
+     "the teacher",
+     "the lesson",
+     "with the question"
+    ]
+   ]
+  ],
+  "642": [
+   [
+    "The man advanced in his work.",
+    [
+     "advanced",
+     "the man",
+     "in",
+     "his work"
+    ]
+   ],
+   [
+    "The student came forward for the exam.",
+    [
+     "came forward",
+     "the student",
+     "to",
+     "the exam"
+    ]
+   ],
+   [
+    "We make progress day after day.",
+    [
+     "we progress",
+     "day",
+     "after",
+     "day"
+    ]
+   ]
+  ],
+  "643": [
+   [
+    "The train was behind schedule.",
+    [
+     "was late",
+     "the train",
+     "from",
+     "the schedule"
+    ]
+   ],
+   [
+    "The student was late for school.",
+    [
+     "was late",
+     "the student",
+     "for",
+     "the school"
+    ]
+   ],
+   [
+    "Don't be late for work.",
+    [
+     "not",
+     "be late",
+     "for",
+     "the work"
+    ]
+   ]
+  ],
+  "644": [
+   [
+    "The man took care of his health.",
+    [
+     "cared",
+     "the man",
+     "about his health"
+    ]
+   ],
+   [
+    "The teacher cared about the students.",
+    [
+     "cared",
+     "the teacher",
+     "about the students"
+    ]
+   ],
+   [
+    "We are interested in knowledge.",
+    [
+     "we",
+     "are interested",
+     "in knowledge"
+    ]
+   ]
+  ],
+  "645": [
+   [
+    "The director awarded the employee a prize.",
+    [
+     "awarded",
+     "the director",
+     "the employee",
+     "a prize"
+    ]
+   ],
+   [
+    "The man gave his son money.",
+    [
+     "gave",
+     "the man",
+     "his son",
+     "money"
+    ]
+   ],
+   [
+    "The director granted us leave.",
+    [
+     "granted us",
+     "the director",
+     "leave"
+    ]
+   ]
+  ],
+  "646": [
+   [
+    "The boy made a mistake in the calculation.",
+    [
+     "made a mistake",
+     "the boy",
+     "in",
+     "the calculation"
+    ]
+   ],
+   [
+    "The driver took a wrong turn.",
+    [
+     "made a mistake",
+     "the driver",
+     "in",
+     "the road"
+    ]
+   ],
+   [
+    "The man made a mistake in his answer.",
+    [
+     "made a mistake",
+     "the man",
+     "in",
+     "his answer"
+    ]
+   ]
+  ],
+  "647": [
+   [
+    "The air became pleasant after the rain.",
+    [
+     "became pleasant",
+     "the air",
+     "after",
+     "the rain"
+    ]
+   ],
+   [
+    "The juice tasted good.",
+    [
+     "tasted good",
+     "the juice"
+    ]
+   ],
+   [
+    "The smell was pleasant.",
+    [
+     "was pleasant",
+     "the smell"
+    ]
+   ]
+  ],
+  "648": [
+   [
+    "The weather was bad today.",
+    [
+     "was bad",
+     "the weather",
+     "today"
+    ]
+   ],
+   [
+    "The student's answer was poor on the exam.",
+    [
+     "was bad",
+     "the answer of",
+     "the student",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "The news upset us.",
+    [
+     "upset us",
+     "the news"
+    ]
+   ]
+  ],
+  "649": [
+   [
+    "The man settled in the city.",
+    [
+     "settled",
+     "the man",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The family settled in the new house.",
+    [
+     "settled",
+     "the family",
+     "in",
+     "the house",
+     "new"
+    ]
+   ],
+   [
+    "Things calmed down after the discussion.",
+    [
+     "settled",
+     "the matter",
+     "after",
+     "the discussion"
+    ]
+   ]
+  ],
+  "650": [
+   [
+    "The man moved to the big city.",
+    [
+     "moved",
+     "the man",
+     "to",
+     "the city",
+     "big"
+    ]
+   ],
+   [
+    "The family moved into a new house.",
+    [
+     "moved",
+     "the family",
+     "to",
+     "a house",
+     "new"
+    ]
+   ],
+   [
+    "We moved from the village to the city.",
+    [
+     "we moved",
+     "from",
+     "the village",
+     "to",
+     "the city"
+    ]
+   ]
+  ]
+ }
+}

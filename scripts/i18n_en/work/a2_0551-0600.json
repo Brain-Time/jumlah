@@ -1,0 +1,1527 @@
+{
+ "words": {
+  "551": [
+   "one"
+  ],
+  "552": [
+   "two"
+  ],
+  "553": [
+   "three"
+  ],
+  "554": [
+   "four"
+  ],
+  "555": [
+   "five"
+  ],
+  "556": [
+   "six"
+  ],
+  "557": [
+   "seven"
+  ],
+  "558": [
+   "eight"
+  ],
+  "559": [
+   "nine"
+  ],
+  "560": [
+   "ten"
+  ],
+  "561": [
+   "hundred"
+  ],
+  "562": [
+   "be silent",
+   "silence"
+  ],
+  "563": [
+   "use",
+   "use"
+  ],
+  "564": [
+   "call / get in touch",
+   "contact"
+  ],
+  "565": [
+   "work",
+   "work"
+  ],
+  "566": [
+   "become",
+   "becoming"
+  ],
+  "567": [
+   "transport",
+   "transporting"
+  ],
+  "568": [
+   "count",
+   "counting"
+  ],
+  "569": [
+   "change / exchange",
+   "exchange"
+  ],
+  "570": [
+   "measure",
+   "measuring"
+  ],
+  "571": [
+   "set off / start",
+   "start"
+  ],
+  "572": [
+   "complain",
+   "complaint"
+  ],
+  "573": [
+   "cross / pass",
+   "passing"
+  ],
+  "574": [
+   "continue / last",
+   "continuation"
+  ],
+  "575": [
+   "spend (money)",
+   "spending"
+  ],
+  "576": [
+   "test",
+   "test"
+  ],
+  "577": [
+   "residence / home"
+  ],
+  "578": [
+   "square / courtyard"
+  ],
+  "579": [
+   "drink"
+  ],
+  "580": [
+   "egg"
+  ],
+  "581": [
+   "milk"
+  ],
+  "582": [
+   "cheese"
+  ],
+  "583": [
+   "garment"
+  ],
+  "584": [
+   "body"
+  ],
+  "585": [
+   "foot"
+  ],
+  "586": [
+   "knee"
+  ],
+  "587": [
+   "tooth"
+  ],
+  "588": [
+   "illness"
+  ],
+  "589": [
+   "health"
+  ],
+  "590": [
+   "treatment / therapy"
+  ],
+  "591": [
+   "morning"
+  ],
+  "592": [
+   "afternoon / era"
+  ],
+  "593": [
+   "tomorrow"
+  ],
+  "594": [
+   "week"
+  ],
+  "595": [
+   "minute"
+  ],
+  "596": [
+   "moment"
+  ],
+  "597": [
+   "end"
+  ],
+  "598": [
+   "beginning"
+  ],
+  "599": [
+   "time / once"
+  ],
+  "600": [
+   "airport"
+  ]
+ },
+ "sentences": {
+  "551": [
+   [
+    "I have one son.",
+    [
+     "I have",
+     "a son",
+     "one"
+    ]
+   ],
+   [
+    "There is one student in the class.",
+    [
+     "in",
+     "the class",
+     "a student",
+     "one"
+    ]
+   ],
+   [
+    "One and one is two.",
+    [
+     "one",
+     "one",
+     "two"
+    ]
+   ]
+  ],
+  "552": [
+   [
+    "The students are two.",
+    [
+     "the students",
+     "two"
+    ]
+   ],
+   [
+    "I have two of the books.",
+    [
+     "I have",
+     "two",
+     "of",
+     "the books"
+    ]
+   ],
+   [
+    "Two and three is five.",
+    [
+     "two",
+     "three",
+     "five"
+    ]
+   ]
+  ],
+  "553": [
+   [
+    "I have three brothers.",
+    [
+     "I have",
+     "three",
+     "brothers"
+    ]
+   ],
+   [
+    "There are three roses in the garden.",
+    [
+     "in",
+     "the garden",
+     "three",
+     "roses"
+    ]
+   ],
+   [
+    "Three and four is seven.",
+    [
+     "three",
+     "four",
+     "seven"
+    ]
+   ]
+  ],
+  "554": [
+   [
+    "There are four seasons in a year.",
+    [
+     "in",
+     "the year",
+     "four",
+     "seasons"
+    ]
+   ],
+   [
+    "The house has four doors.",
+    [
+     "the house has",
+     "four",
+     "doors"
+    ]
+   ],
+   [
+    "Four and five is nine.",
+    [
+     "four",
+     "five",
+     "nine"
+    ]
+   ]
+  ],
+  "555": [
+   [
+    "There are five students in the class.",
+    [
+     "in",
+     "the class",
+     "five",
+     "students"
+    ]
+   ],
+   [
+    "I have five dinars.",
+    [
+     "I have",
+     "five",
+     "dinars"
+    ]
+   ],
+   [
+    "Five and six is eleven.",
+    [
+     "five",
+     "six",
+     "eleven"
+    ]
+   ]
+  ],
+  "556": [
+   [
+    "There are six people in the house.",
+    [
+     "in",
+     "the house",
+     "six",
+     "people"
+    ]
+   ],
+   [
+    "I have six books.",
+    [
+     "I have",
+     "six",
+     "books"
+    ]
+   ],
+   [
+    "Six and seven is thirteen.",
+    [
+     "six",
+     "seven",
+     "thirteen"
+    ]
+   ]
+  ],
+  "557": [
+   [
+    "There are seven cows in the field.",
+    [
+     "in",
+     "the field",
+     "seven",
+     "cows"
+    ]
+   ],
+   [
+    "The week has seven days.",
+    [
+     "the week has",
+     "seven",
+     "days"
+    ]
+   ],
+   [
+    "Seven and eight is fifteen.",
+    [
+     "seven",
+     "eight",
+     "fifteen"
+    ]
+   ]
+  ],
+  "558": [
+   [
+    "There are eight houses in the village.",
+    [
+     "in",
+     "the village",
+     "eight",
+     "houses"
+    ]
+   ],
+   [
+    "The man has eight children.",
+    [
+     "has",
+     "the man",
+     "eight",
+     "children"
+    ]
+   ],
+   [
+    "Eight and nine is seventeen.",
+    [
+     "eight",
+     "nine",
+     "seventeen"
+    ]
+   ]
+  ],
+  "559": [
+   [
+    "There are nine students in the classroom.",
+    [
+     "in",
+     "the classroom",
+     "nine",
+     "students"
+    ]
+   ],
+   [
+    "I have nine dirhams.",
+    [
+     "I have",
+     "nine",
+     "dirhams"
+    ]
+   ],
+   [
+    "Nine and ten is nineteen.",
+    [
+     "nine",
+     "ten",
+     "nineteen"
+    ]
+   ]
+  ],
+  "560": [
+   [
+    "There are ten students in the class.",
+    [
+     "in",
+     "the class",
+     "ten",
+     "students"
+    ]
+   ],
+   [
+    "I have ten dinars.",
+    [
+     "I have",
+     "ten",
+     "dinars"
+    ]
+   ],
+   [
+    "We took ten books.",
+    [
+     "we took",
+     "ten",
+     "books"
+    ]
+   ]
+  ],
+  "561": [
+   [
+    "There are a hundred houses in the city.",
+    [
+     "in",
+     "the city",
+     "a hundred",
+     "houses"
+    ]
+   ],
+   [
+    "The price is a hundred dirhams.",
+    [
+     "the price",
+     "a hundred",
+     "dirhams"
+    ]
+   ],
+   [
+    "The man lived a hundred years.",
+    [
+     "lived",
+     "the man",
+     "a hundred",
+     "years"
+    ]
+   ]
+  ],
+  "562": [
+   [
+    "The man stayed silent in the meeting.",
+    [
+     "was silent",
+     "the man",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The woman stayed silent about his question.",
+    [
+     "was silent",
+     "the woman",
+     "about",
+     "his question"
+    ]
+   ],
+   [
+    "Please be quiet.",
+    [
+     "be quiet",
+     "from",
+     "your kindness (please)"
+    ]
+   ]
+  ],
+  "563": [
+   [
+    "The man used the pen.",
+    [
+     "used",
+     "the man",
+     "the pen"
+    ]
+   ],
+   [
+    "The woman used the water.",
+    [
+     "used",
+     "the woman",
+     "the water"
+    ]
+   ],
+   [
+    "We used the car.",
+    [
+     "we used",
+     "the car"
+    ]
+   ]
+  ],
+  "564": [
+   [
+    "The man called his friend.",
+    [
+     "called",
+     "the man",
+     "his friend"
+    ]
+   ],
+   [
+    "The woman called the doctor.",
+    [
+     "called",
+     "the woman",
+     "the doctor"
+    ]
+   ],
+   [
+    "We called the teacher.",
+    [
+     "we called",
+     "the teacher"
+    ]
+   ]
+  ],
+  "565": [
+   [
+    "The man worked in the factory.",
+    [
+     "worked",
+     "the man",
+     "in",
+     "the factory"
+    ]
+   ],
+   [
+    "The woman worked at home.",
+    [
+     "worked",
+     "the woman",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "We worked until evening.",
+    [
+     "we worked",
+     "until",
+     "the evening"
+    ]
+   ]
+  ],
+  "566": [
+   [
+    "The boy grew up.",
+    [
+     "became",
+     "the boy",
+     "big"
+    ]
+   ],
+   [
+    "The city became big.",
+    [
+     "became",
+     "the city",
+     "big"
+    ]
+   ],
+   [
+    "The weather turned cold.",
+    [
+     "became",
+     "the weather",
+     "cold"
+    ]
+   ]
+  ],
+  "567": [
+   [
+    "The man moved the furniture.",
+    [
+     "moved",
+     "the man",
+     "the furniture"
+    ]
+   ],
+   [
+    "The ship transported the goods.",
+    [
+     "transported",
+     "the ship",
+     "the goods"
+    ]
+   ],
+   [
+    "We moved the desk into the room.",
+    [
+     "we moved",
+     "the desk",
+     "to",
+     "the room"
+    ]
+   ]
+  ],
+  "568": [
+   [
+    "The boy counted the books.",
+    [
+     "counted",
+     "the boy",
+     "the books"
+    ]
+   ],
+   [
+    "The man counted the money.",
+    [
+     "counted",
+     "the man",
+     "the money"
+    ]
+   ],
+   [
+    "We counted the days until the holiday.",
+    [
+     "we counted",
+     "the days",
+     "until",
+     "the holiday"
+    ]
+   ]
+  ],
+  "569": [
+   [
+    "The man changed his shirt.",
+    [
+     "changed",
+     "the man",
+     "his shirt"
+    ]
+   ],
+   [
+    "The worker changed the tire.",
+    [
+     "changed",
+     "the worker",
+     "the tire"
+    ]
+   ],
+   [
+    "We changed the place.",
+    [
+     "we changed",
+     "the place"
+    ]
+   ]
+  ],
+  "570": [
+   [
+    "The man measured the road.",
+    [
+     "measured",
+     "the man",
+     "the road"
+    ]
+   ],
+   [
+    "The tailor measured the cloth.",
+    [
+     "measured",
+     "the tailor",
+     "the cloth"
+    ]
+   ],
+   [
+    "The worker measured the length.",
+    [
+     "measured",
+     "the worker",
+     "the length"
+    ]
+   ]
+  ],
+  "571": [
+   [
+    "The train left the station.",
+    [
+     "set off",
+     "the train",
+     "from",
+     "the station"
+    ]
+   ],
+   [
+    "The man set off for work.",
+    [
+     "set off",
+     "the man",
+     "to",
+     "the work"
+    ]
+   ],
+   [
+    "We set off on the trip.",
+    [
+     "we set off",
+     "on",
+     "the trip"
+    ]
+   ]
+  ],
+  "572": [
+   [
+    "The man complained about the pain.",
+    [
+     "complained",
+     "the man",
+     "about",
+     "the pain"
+    ]
+   ],
+   [
+    "The woman complained of tiredness.",
+    [
+     "complained",
+     "the woman",
+     "of",
+     "tiredness"
+    ]
+   ],
+   [
+    "The boy complained to his teacher.",
+    [
+     "complained",
+     "the boy",
+     "to",
+     "his teacher"
+    ]
+   ]
+  ],
+  "573": [
+   [
+    "The student passed the exam.",
+    [
+     "passed",
+     "the student",
+     "the exam"
+    ]
+   ],
+   [
+    "The ship crossed the sea.",
+    [
+     "crossed",
+     "the ship",
+     "the sea"
+    ]
+   ],
+   [
+    "We crossed the bridge.",
+    [
+     "we crossed",
+     "the bridge"
+    ]
+   ]
+  ],
+  "574": [
+   [
+    "The rain lasted all night.",
+    [
+     "lasted",
+     "the rain",
+     "all",
+     "the night"
+    ]
+   ],
+   [
+    "The work continued until evening.",
+    [
+     "continued",
+     "the work",
+     "until",
+     "the evening"
+    ]
+   ],
+   [
+    "The trip lasted three days.",
+    [
+     "lasted",
+     "the trip",
+     "three",
+     "days"
+    ]
+   ]
+  ],
+  "575": [
+   [
+    "The man spent the money.",
+    [
+     "spent",
+     "the man",
+     "the money"
+    ]
+   ],
+   [
+    "The woman spent money on the children.",
+    [
+     "spent",
+     "the woman",
+     "on",
+     "the children"
+    ]
+   ],
+   [
+    "We spent a thousand dinars on the house.",
+    [
+     "we spent",
+     "a thousand",
+     "dinars",
+     "on",
+     "the house"
+    ]
+   ]
+  ],
+  "576": [
+   [
+    "The teacher tested the students.",
+    [
+     "tested",
+     "the teacher",
+     "the students"
+    ]
+   ],
+   [
+    "The man tested the car.",
+    [
+     "tested",
+     "the man",
+     "the car"
+    ]
+   ],
+   [
+    "We tried out the new food.",
+    [
+     "we tested",
+     "the food",
+     "new"
+    ]
+   ]
+  ],
+  "577": [
+   [
+    "The home is beautiful.",
+    [
+     "the home",
+     "beautiful"
+    ]
+   ],
+   [
+    "He has a big home.",
+    [
+     "he has",
+     "a home",
+     "big"
+    ]
+   ],
+   [
+    "We live in a nearby home.",
+    [
+     "we live",
+     "in",
+     "a home",
+     "nearby"
+    ]
+   ]
+  ],
+  "578": [
+   [
+    "The square is spacious.",
+    [
+     "the square",
+     "spacious"
+    ]
+   ],
+   [
+    "The boys play in the square.",
+    [
+     "play",
+     "the boys",
+     "in",
+     "the square"
+    ]
+   ],
+   [
+    "The square is in front of the mosque.",
+    [
+     "the square",
+     "in front of",
+     "the mosque"
+    ]
+   ]
+  ],
+  "579": [
+   [
+    "The drink is cold.",
+    [
+     "the drink",
+     "cold"
+    ]
+   ],
+   [
+    "We bought a drink from the shop.",
+    [
+     "we bought",
+     "a drink",
+     "from",
+     "the shop"
+    ]
+   ],
+   [
+    "The man gave us a drink.",
+    [
+     "gave us",
+     "the man",
+     "a drink"
+    ]
+   ]
+  ],
+  "580": [
+   [
+    "The eggs are at the market.",
+    [
+     "the eggs",
+     "at",
+     "the market"
+    ]
+   ],
+   [
+    "We ate eggs in the morning.",
+    [
+     "we ate",
+     "eggs",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The hen lays eggs.",
+    [
+     "the hen",
+     "lays",
+     "eggs"
+    ]
+   ]
+  ],
+  "581": [
+   [
+    "The milk is white.",
+    [
+     "the milk",
+     "white"
+    ]
+   ],
+   [
+    "The boy drank the milk.",
+    [
+     "drank",
+     "the boy",
+     "the milk"
+    ]
+   ],
+   [
+    "We get milk from the cow.",
+    [
+     "we get",
+     "the milk",
+     "from",
+     "the cow"
+    ]
+   ]
+  ],
+  "582": [
+   [
+    "Cheese is made from milk.",
+    [
+     "the cheese",
+     "from",
+     "milk"
+    ]
+   ],
+   [
+    "The man bought cheese at the market.",
+    [
+     "bought",
+     "the man",
+     "cheese",
+     "from",
+     "the market"
+    ]
+   ],
+   [
+    "Bread and cheese make a good meal.",
+    [
+     "the bread",
+     "and the cheese",
+     "a meal",
+     "good"
+    ]
+   ]
+  ],
+  "583": [
+   [
+    "The garment is clean.",
+    [
+     "the garment",
+     "clean"
+    ]
+   ],
+   [
+    "The woman bought a new garment.",
+    [
+     "bought",
+     "the woman",
+     "a garment",
+     "new"
+    ]
+   ],
+   [
+    "The garment is made of cotton.",
+    [
+     "the garment",
+     "from",
+     "cotton"
+    ]
+   ]
+  ],
+  "584": [
+   [
+    "The body is strong.",
+    [
+     "the body",
+     "strong"
+    ]
+   ],
+   [
+    "The body needs sleep.",
+    [
+     "needs",
+     "the body",
+     "sleep",
+     "(of) the sleep"
+    ]
+   ],
+   [
+    "The man took care of his body.",
+    [
+     "took care",
+     "the man",
+     "of his body"
+    ]
+   ]
+  ],
+  "585": [
+   [
+    "The boy put his foot in the water.",
+    [
+     "put",
+     "the boy",
+     "his foot",
+     "in",
+     "the water"
+    ]
+   ],
+   [
+    "The man went on foot.",
+    [
+     "walked",
+     "the man",
+     "on",
+     "his feet"
+    ]
+   ],
+   [
+    "Pain in his foot.",
+    [
+     "pain",
+     "in",
+     "his foot"
+    ]
+   ]
+  ],
+  "586": [
+   [
+    "My knee hurts.",
+    [
+     "my knee",
+     "hurts me"
+    ]
+   ],
+   [
+    "The man sat on his knees.",
+    [
+     "sat",
+     "the man",
+     "on",
+     "his knees"
+    ]
+   ],
+   [
+    "The knee is near the foot.",
+    [
+     "the knee",
+     "near",
+     "to",
+     "the foot"
+    ]
+   ]
+  ],
+  "587": [
+   [
+    "The boy brushes his tooth every morning.",
+    [
+     "brushes",
+     "the boy",
+     "his tooth",
+     "every",
+     "morning"
+    ]
+   ],
+   [
+    "The man felt pain in his tooth.",
+    [
+     "felt",
+     "the man",
+     "pain",
+     "in",
+     "his tooth"
+    ]
+   ],
+   [
+    "The boy has a new tooth.",
+    [
+     "the boy has",
+     "a tooth",
+     "new"
+    ]
+   ]
+  ],
+  "588": [
+   [
+    "The illness is dangerous.",
+    [
+     "the illness",
+     "dangerous"
+    ]
+   ],
+   [
+    "The doctor treated the illness.",
+    [
+     "treated",
+     "the doctor",
+     "the illness"
+    ]
+   ],
+   [
+    "The boy's illness is mild.",
+    [
+     "the illness of",
+     "the boy",
+     "mild"
+    ]
+   ]
+  ],
+  "589": [
+   [
+    "Health is a great blessing.",
+    [
+     "the health",
+     "a blessing",
+     "great"
+    ]
+   ],
+   [
+    "The man looks after his health.",
+    [
+     "looks after",
+     "the man",
+     "(his) health",
+     "his health"
+    ]
+   ],
+   [
+    "Health is better than money.",
+    [
+     "health",
+     "better",
+     "than",
+     "the money"
+    ]
+   ]
+  ],
+  "590": [
+   [
+    "The treatment is successful.",
+    [
+     "the treatment",
+     "successful"
+    ]
+   ],
+   [
+    "The man began treatment at the hospital.",
+    [
+     "began",
+     "the man",
+     "the treatment",
+     "in",
+     "the hospital"
+    ]
+   ],
+   [
+    "The treatment takes time.",
+    [
+     "the treatment",
+     "needs",
+     "time",
+     "time"
+    ]
+   ]
+  ],
+  "591": [
+   [
+    "The morning is beautiful.",
+    [
+     "the morning",
+     "beautiful"
+    ]
+   ],
+   [
+    "We wake up in the morning.",
+    [
+     "we wake up",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "I met my friend in the morning.",
+    [
+     "I met",
+     "my friend",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "592": [
+   [
+    "In the afternoon we return home.",
+    [
+     "in",
+     "the afternoon",
+     "we return",
+     "to",
+     "the house"
+    ]
+   ],
+   [
+    "The afternoon comes after noon.",
+    [
+     "the afternoon",
+     "after",
+     "the noon"
+    ]
+   ],
+   [
+    "We spent the afternoon in the garden.",
+    [
+     "we spent",
+     "the afternoon",
+     "in",
+     "the garden"
+    ]
+   ]
+  ],
+  "593": [
+   [
+    "Tomorrow we are traveling to the city.",
+    [
+     "tomorrow",
+     "we travel",
+     "to",
+     "the city"
+    ]
+   ],
+   [
+    "The exam is tomorrow.",
+    [
+     "the exam",
+     "tomorrow"
+    ]
+   ],
+   [
+    "I will visit you tomorrow.",
+    [
+     "I will visit you",
+     "tomorrow"
+    ]
+   ]
+  ],
+  "594": [
+   [
+    "The week has seven days.",
+    [
+     "the week",
+     "seven",
+     "days"
+    ]
+   ],
+   [
+    "We are staying here for a week.",
+    [
+     "we stay",
+     "here",
+     "a week",
+     "one"
+    ]
+   ],
+   [
+    "The work starts at the beginning of the week.",
+    [
+     "starts",
+     "the work",
+     "at",
+     "the beginning of",
+     "the week"
+    ]
+   ]
+  ],
+  "595": [
+   [
+    "The minute has sixty seconds.",
+    [
+     "the minute",
+     "sixty",
+     "seconds"
+    ]
+   ],
+   [
+    "We waited a minute.",
+    [
+     "we waited",
+     "a minute",
+     "one"
+    ]
+   ],
+   [
+    "The train comes in two minutes.",
+    [
+     "comes",
+     "the train",
+     "in",
+     "two minutes"
+    ]
+   ]
+  ],
+  "596": [
+   [
+    "Wait a moment, please.",
+    [
+     "wait",
+     "a moment",
+     "please"
+    ]
+   ],
+   [
+    "The man stopped for a moment.",
+    [
+     "stopped",
+     "the man",
+     "a moment"
+    ]
+   ],
+   [
+    "The answer was ready in a moment.",
+    [
+     "was",
+     "the answer",
+     "ready",
+     "in",
+     "a moment"
+    ]
+   ]
+  ],
+  "597": [
+   [
+    "The end of the story is beautiful.",
+    [
+     "the end of",
+     "the story",
+     "beautiful"
+    ]
+   ],
+   [
+    "The weekend is a day of rest.",
+    [
+     "the end of",
+     "the week",
+     "a day of",
+     "rest"
+    ]
+   ],
+   [
+    "Every beginning has an end.",
+    [
+     "every",
+     "beginning",
+     "it has",
+     "an end"
+    ]
+   ]
+  ],
+  "598": [
+   [
+    "The start of work is in the morning.",
+    [
+     "the start of",
+     "the work",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "At the beginning of the month we pay the rent.",
+    [
+     "in",
+     "the beginning of",
+     "the month",
+     "we pay",
+     "the rent"
+    ]
+   ],
+   [
+    "The beginning is always hard.",
+    [
+     "the beginning",
+     "always",
+     "hard"
+    ]
+   ]
+  ],
+  "599": [
+   [
+    "We visited the city once.",
+    [
+     "we visited",
+     "the city",
+     "once",
+     "one"
+    ]
+   ],
+   [
+    "We met once a month.",
+    [
+     "we met",
+     "once",
+     "in",
+     "the month"
+    ]
+   ],
+   [
+    "I'll try one more time.",
+    [
+     "I will try",
+     "once",
+     "another"
+    ]
+   ]
+  ],
+  "600": [
+   [
+    "The airport is big.",
+    [
+     "the airport",
+     "big"
+    ]
+   ],
+   [
+    "We arrived early at the airport.",
+    [
+     "we arrived",
+     "at",
+     "the airport",
+     "early"
+    ]
+   ],
+   [
+    "We saw the plane at the airport.",
+    [
+     "we saw",
+     "the plane",
+     "at",
+     "the airport"
+    ]
+   ]
+  ]
+ }
+}

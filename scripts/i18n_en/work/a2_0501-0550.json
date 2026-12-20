@@ -1,0 +1,1502 @@
+{
+ "words": {
+  "501": [
+   "ride",
+   "riding"
+  ],
+  "502": [
+   "wait",
+   "waiting"
+  ],
+  "503": [
+   "speak",
+   "speaking"
+  ],
+  "504": [
+   "arrive",
+   "arrival"
+  ],
+  "505": [
+   "pay",
+   "paying"
+  ],
+  "506": [
+   "attend",
+   "attendance"
+  ],
+  "507": [
+   "try out",
+   "trying out"
+  ],
+  "508": [
+   "inform",
+   "informing"
+  ],
+  "509": [
+   "lead",
+   "leadership"
+  ],
+  "510": [
+   "rent",
+   "renting"
+  ],
+  "511": [
+   "approach",
+   "approaching"
+  ],
+  "512": [
+   "be absent",
+   "absence"
+  ],
+  "513": [
+   "discover",
+   "discovery"
+  ],
+  "514": [
+   "fail (an exam)",
+   "failing"
+  ],
+  "515": [
+   "spend (time)",
+   "spending"
+  ],
+  "516": [
+   "country"
+  ],
+  "517": [
+   "village"
+  ],
+  "518": [
+   "language"
+  ],
+  "519": [
+   "question"
+  ],
+  "520": [
+   "answer"
+  ],
+  "521": [
+   "news"
+  ],
+  "522": [
+   "appointment"
+  ],
+  "523": [
+   "family"
+  ],
+  "524": [
+   "son"
+  ],
+  "525": [
+   "daughter / girl"
+  ],
+  "526": [
+   "color"
+  ],
+  "527": [
+   "street"
+  ],
+  "528": [
+   "hotel / inn"
+  ],
+  "529": [
+   "kitchen"
+  ],
+  "530": [
+   "bathroom / bath"
+  ],
+  "531": [
+   "office / desk"
+  ],
+  "532": [
+   "ship"
+  ],
+  "533": [
+   "boat"
+  ],
+  "534": [
+   "camel"
+  ],
+  "535": [
+   "cow"
+  ],
+  "536": [
+   "lion"
+  ],
+  "537": [
+   "medicine"
+  ],
+  "538": [
+   "hope"
+  ],
+  "539": [
+   "letter / message"
+  ],
+  "540": [
+   "address / title"
+  ],
+  "541": [
+   "gift"
+  ],
+  "542": [
+   "ticket"
+  ],
+  "543": [
+   "newspaper"
+  ],
+  "544": [
+   "peace / greeting"
+  ],
+  "545": [
+   "thousand"
+  ],
+  "546": [
+   "honest / truthful"
+  ],
+  "547": [
+   "good / pleasant"
+  ],
+  "548": [
+   "light (weight)"
+  ],
+  "549": [
+   "ugly"
+  ],
+  "550": [
+   "sweet"
+  ]
+ },
+ "sentences": {
+  "501": [
+   [
+    "The man rode the camel.",
+    [
+     "rode",
+     "the man",
+     "the camel"
+    ]
+   ],
+   [
+    "We took the train to the city.",
+    [
+     "we took",
+     "the train",
+     "to",
+     "the city"
+    ]
+   ],
+   [
+    "The woman rode the horse.",
+    [
+     "rode",
+     "the woman",
+     "the horse"
+    ]
+   ]
+  ],
+  "502": [
+   [
+    "The man waited for the bus.",
+    [
+     "waited",
+     "the man",
+     "for the bus"
+    ]
+   ],
+   [
+    "We waited for the doctor at the clinic.",
+    [
+     "we waited",
+     "for the doctor",
+     "in",
+     "the clinic"
+    ]
+   ],
+   [
+    "The girl waited for her mother.",
+    [
+     "waited",
+     "the girl",
+     "for her mother"
+    ]
+   ]
+  ],
+  "503": [
+   [
+    "The man spoke Arabic.",
+    [
+     "spoke",
+     "the man",
+     "Arabic"
+    ]
+   ],
+   [
+    "The woman talked with her friend.",
+    [
+     "talked",
+     "the woman",
+     "with",
+     "her friend"
+    ]
+   ],
+   [
+    "The teacher spoke about the lesson.",
+    [
+     "spoke",
+     "the teacher",
+     "about",
+     "the lesson"
+    ]
+   ]
+  ],
+  "504": [
+   [
+    "The guest came to the house.",
+    [
+     "arrived",
+     "the guest",
+     "to",
+     "the house"
+    ]
+   ],
+   [
+    "The caravan came from the desert.",
+    [
+     "arrived",
+     "the caravan",
+     "from",
+     "the desert"
+    ]
+   ],
+   [
+    "We arrived early in the city.",
+    [
+     "we arrived",
+     "in",
+     "the city",
+     "early"
+    ]
+   ]
+  ],
+  "505": [
+   [
+    "The man paid the price.",
+    [
+     "paid",
+     "the man",
+     "the price"
+    ]
+   ],
+   [
+    "The woman paid the money.",
+    [
+     "paid",
+     "the woman",
+     "the money"
+    ]
+   ],
+   [
+    "We paid the rent on time.",
+    [
+     "we paid",
+     "the rent",
+     "at",
+     "the deadline"
+    ]
+   ]
+  ],
+  "506": [
+   [
+    "The students attended the class.",
+    [
+     "attended",
+     "the students",
+     "the lesson"
+    ]
+   ],
+   [
+    "The woman attended the meeting.",
+    [
+     "attended",
+     "the woman",
+     "the meeting"
+    ]
+   ],
+   [
+    "We attended the celebration together.",
+    [
+     "we attended",
+     "the celebration",
+     "together"
+    ]
+   ]
+  ],
+  "507": [
+   [
+    "The man tried the new food.",
+    [
+     "tried",
+     "the man",
+     "the food",
+     "the new"
+    ]
+   ],
+   [
+    "The girl tried on the shirt.",
+    [
+     "tried on",
+     "the girl",
+     "the shirt"
+    ]
+   ],
+   [
+    "We tried this pen.",
+    [
+     "we tried",
+     "this",
+     "pen"
+    ]
+   ]
+  ],
+  "508": [
+   [
+    "The man told his friend the news.",
+    [
+     "informed",
+     "the man",
+     "his friend",
+     "the news"
+    ]
+   ],
+   [
+    "The woman reported the mistake to her mother.",
+    [
+     "reported",
+     "the woman",
+     "her mother",
+     "the mistake"
+    ]
+   ],
+   [
+    "The teacher told us the exam date.",
+    [
+     "told us",
+     "the teacher",
+     "the date of",
+     "the exam"
+    ]
+   ]
+  ],
+  "509": [
+   [
+    "The man drove the car.",
+    [
+     "drove",
+     "the man",
+     "the car"
+    ]
+   ],
+   [
+    "The woman led the team.",
+    [
+     "led",
+     "the woman",
+     "the team"
+    ]
+   ],
+   [
+    "The guide led us to the mountain.",
+    [
+     "led us",
+     "the guide",
+     "to",
+     "the mountain"
+    ]
+   ]
+  ],
+  "510": [
+   [
+    "The man rented an apartment.",
+    [
+     "rented",
+     "the man",
+     "an apartment"
+    ]
+   ],
+   [
+    "The family rented a car.",
+    [
+     "rented",
+     "the family",
+     "a car"
+    ]
+   ],
+   [
+    "We rented a room in the hotel.",
+    [
+     "we rented",
+     "a room",
+     "in",
+     "the hotel"
+    ]
+   ]
+  ],
+  "511": [
+   [
+    "The train approached the station.",
+    [
+     "approached",
+     "the train",
+     "the",
+     "station"
+    ]
+   ],
+   [
+    "The ship approached the shore.",
+    [
+     "approached",
+     "the ship",
+     "the",
+     "shore"
+    ]
+   ],
+   [
+    "We approached the village.",
+    [
+     "we approached",
+     "the",
+     "village"
+    ]
+   ]
+  ],
+  "512": [
+   [
+    "The student was absent from school.",
+    [
+     "was absent",
+     "the student",
+     "from",
+     "the school"
+    ]
+   ],
+   [
+    "The sun set in the evening.",
+    [
+     "set",
+     "the sun",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The man was absent from work yesterday.",
+    [
+     "was absent",
+     "the man",
+     "from",
+     "the work",
+     "yesterday"
+    ]
+   ]
+  ],
+  "513": [
+   [
+    "The scientists discovered a new way.",
+    [
+     "discovered",
+     "the scientists",
+     "a way",
+     "new"
+    ]
+   ],
+   [
+    "The boy discovered a secret.",
+    [
+     "discovered",
+     "the boy",
+     "a secret"
+    ]
+   ],
+   [
+    "We discovered a beautiful place.",
+    [
+     "we discovered",
+     "a place",
+     "beautiful"
+    ]
+   ]
+  ],
+  "514": [
+   [
+    "The student failed the exam.",
+    [
+     "failed",
+     "the student",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "The boy failed math.",
+    [
+     "failed",
+     "the boy",
+     "in",
+     "math"
+    ]
+   ],
+   [
+    "The worker failed the test.",
+    [
+     "failed",
+     "the worker",
+     "in",
+     "the test"
+    ]
+   ]
+  ],
+  "515": [
+   [
+    "The man spent the vacation in the village.",
+    [
+     "spent",
+     "the man",
+     "the vacation",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The family spent the evening at home.",
+    [
+     "spent",
+     "the family",
+     "the evening",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "We spent an hour in the garden.",
+    [
+     "we spent",
+     "an hour",
+     "in",
+     "the garden"
+    ]
+   ]
+  ],
+  "516": [
+   [
+    "My country is big.",
+    [
+     "my country",
+     "big"
+    ]
+   ],
+   [
+    "This is a beautiful country.",
+    [
+     "this",
+     "a country",
+     "beautiful"
+    ]
+   ],
+   [
+    "I love my country.",
+    [
+     "I love",
+     "my country"
+    ]
+   ]
+  ],
+  "517": [
+   [
+    "The village is small.",
+    [
+     "the village",
+     "small"
+    ]
+   ],
+   [
+    "We lived in the village.",
+    [
+     "we lived",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "My village is beautiful.",
+    [
+     "my village",
+     "beautiful"
+    ]
+   ]
+  ],
+  "518": [
+   [
+    "The Arabic language is beautiful.",
+    [
+     "the language",
+     "Arabic",
+     "beautiful"
+    ]
+   ],
+   [
+    "I am learning a new language.",
+    [
+     "I learn",
+     "a language",
+     "new"
+    ]
+   ],
+   [
+    "The language of the Quran is Arabic.",
+    [
+     "the language of",
+     "the Quran",
+     "Arabic"
+    ]
+   ]
+  ],
+  "519": [
+   [
+    "The question is easy.",
+    [
+     "the question",
+     "easy"
+    ]
+   ],
+   [
+    "The student asked a question.",
+    [
+     "asked",
+     "the student",
+     "a question"
+    ]
+   ],
+   [
+    "I have a question.",
+    [
+     "I have",
+     "a question",
+     "one"
+    ]
+   ]
+  ],
+  "520": [
+   [
+    "The answer is correct.",
+    [
+     "the answer",
+     "correct"
+    ]
+   ],
+   [
+    "The man gave a clear answer.",
+    [
+     "gave",
+     "the man",
+     "an answer",
+     "clear"
+    ]
+   ],
+   [
+    "The students looked at the answer.",
+    [
+     "looked",
+     "the students",
+     "at",
+     "the answer"
+    ]
+   ]
+  ],
+  "521": [
+   [
+    "The news is true.",
+    [
+     "the news",
+     "true"
+    ]
+   ],
+   [
+    "We heard some new news.",
+    [
+     "we heard",
+     "news",
+     "new"
+    ]
+   ],
+   [
+    "The good news makes us happy.",
+    [
+     "the news",
+     "good",
+     "makes us happy"
+    ]
+   ]
+  ],
+  "522": [
+   [
+    "The appointment is in the morning.",
+    [
+     "the appointment",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "I have an appointment with the doctor.",
+    [
+     "I have",
+     "an appointment",
+     "with",
+     "the doctor"
+    ]
+   ],
+   [
+    "The man changed his appointment.",
+    [
+     "changed",
+     "the man",
+     "his appointment"
+    ]
+   ]
+  ],
+  "523": [
+   [
+    "My family is big.",
+    [
+     "my family",
+     "big"
+    ]
+   ],
+   [
+    "The family lives in the house.",
+    [
+     "lives",
+     "the family",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "I love my family.",
+    [
+     "I love",
+     "my family"
+    ]
+   ]
+  ],
+  "524": [
+   [
+    "The son is small.",
+    [
+     "the son",
+     "small"
+    ]
+   ],
+   [
+    "The man has two sons.",
+    [
+     "has",
+     "the man",
+     "two sons"
+    ]
+   ],
+   [
+    "My son studies at school.",
+    [
+     "my son",
+     "studies",
+     "in",
+     "the school"
+    ]
+   ]
+  ],
+  "525": [
+   [
+    "The girl is nice.",
+    [
+     "the girl",
+     "nice"
+    ]
+   ],
+   [
+    "The man has a daughter.",
+    [
+     "the man has",
+     "a daughter",
+     "one"
+    ]
+   ],
+   [
+    "My daughter loves reading.",
+    [
+     "my daughter",
+     "loves",
+     "reading"
+    ]
+   ]
+  ],
+  "526": [
+   [
+    "This color is beautiful.",
+    [
+     "this",
+     "color",
+     "beautiful"
+    ]
+   ],
+   [
+    "The color of the sky is blue.",
+    [
+     "the color of",
+     "the sky",
+     "blue"
+    ]
+   ],
+   [
+    "I love this color.",
+    [
+     "I love",
+     "this",
+     "color"
+    ]
+   ]
+  ],
+  "527": [
+   [
+    "The street is wide.",
+    [
+     "the street",
+     "wide"
+    ]
+   ],
+   [
+    "The man walks in the street.",
+    [
+     "walks",
+     "the man",
+     "in",
+     "the street"
+    ]
+   ],
+   [
+    "There are many people in the street.",
+    [
+     "in",
+     "the street",
+     "people",
+     "many"
+    ]
+   ]
+  ],
+  "528": [
+   [
+    "The hotel is big.",
+    [
+     "the hotel",
+     "big"
+    ]
+   ],
+   [
+    "The man slept in the hotel.",
+    [
+     "slept",
+     "the man",
+     "in",
+     "the hotel"
+    ]
+   ],
+   [
+    "We stayed in a nearby hotel.",
+    [
+     "we stayed",
+     "in",
+     "a hotel",
+     "nearby"
+    ]
+   ]
+  ],
+  "529": [
+   [
+    "The kitchen is clean.",
+    [
+     "the kitchen",
+     "clean"
+    ]
+   ],
+   [
+    "The mother cooks in the kitchen.",
+    [
+     "cooks",
+     "the mother",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "Our kitchen is small.",
+    [
+     "our kitchen",
+     "small"
+    ]
+   ]
+  ],
+  "530": [
+   [
+    "The bathroom is clean.",
+    [
+     "the bathroom",
+     "clean"
+    ]
+   ],
+   [
+    "The man washes in the bathroom.",
+    [
+     "washes",
+     "the man",
+     "in",
+     "the bathroom"
+    ]
+   ],
+   [
+    "The bathroom is near the room.",
+    [
+     "the bathroom",
+     "near",
+     "to",
+     "the room"
+    ]
+   ]
+  ],
+  "531": [
+   [
+    "The office is new.",
+    [
+     "the office",
+     "new"
+    ]
+   ],
+   [
+    "The man works in the office.",
+    [
+     "works",
+     "the man",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "He put the book on the desk.",
+    [
+     "put",
+     "the book",
+     "on",
+     "the desk"
+    ]
+   ]
+  ],
+  "532": [
+   [
+    "The ship is big.",
+    [
+     "the ship",
+     "big"
+    ]
+   ],
+   [
+    "The ship crosses the sea.",
+    [
+     "crosses",
+     "the ship",
+     "the sea"
+    ]
+   ],
+   [
+    "We boarded the ship.",
+    [
+     "we boarded",
+     "the ship"
+    ]
+   ]
+  ],
+  "533": [
+   [
+    "The boat is small.",
+    [
+     "the boat",
+     "small"
+    ]
+   ],
+   [
+    "The fisherman rides the boat.",
+    [
+     "rides",
+     "the fisherman",
+     "the boat"
+    ]
+   ],
+   [
+    "The boat is on the water.",
+    [
+     "the boat",
+     "on",
+     "the water"
+    ]
+   ]
+  ],
+  "534": [
+   [
+    "The camel walks in the desert.",
+    [
+     "the camel",
+     "walks",
+     "in",
+     "the desert"
+    ]
+   ],
+   [
+    "The camel carried the goods.",
+    [
+     "carried",
+     "the camel",
+     "the goods"
+    ]
+   ],
+   [
+    "The camel is a big animal.",
+    [
+     "the camel",
+     "an animal",
+     "big"
+    ]
+   ]
+  ],
+  "535": [
+   [
+    "The cow gives milk.",
+    [
+     "the cow",
+     "gives",
+     "milk"
+    ]
+   ],
+   [
+    "The farmer tended the cow.",
+    [
+     "tended",
+     "the farmer",
+     "the cow"
+    ]
+   ],
+   [
+    "The cow is in the field.",
+    [
+     "the cow",
+     "in",
+     "the field"
+    ]
+   ]
+  ],
+  "536": [
+   [
+    "The lion is a strong animal.",
+    [
+     "the lion",
+     "an animal",
+     "strong"
+    ]
+   ],
+   [
+    "The lion lives in the forest.",
+    [
+     "lives",
+     "the lion",
+     "in",
+     "the forest"
+    ]
+   ],
+   [
+    "We saw a lion in the park.",
+    [
+     "we saw",
+     "a lion",
+     "in",
+     "the park"
+    ]
+   ]
+  ],
+  "537": [
+   [
+    "The medicine is bitter.",
+    [
+     "the medicine",
+     "bitter"
+    ]
+   ],
+   [
+    "The man took the medicine.",
+    [
+     "took",
+     "the man",
+     "the medicine"
+    ]
+   ],
+   [
+    "The woman bought medicine at the pharmacy.",
+    [
+     "bought",
+     "the woman",
+     "medicine",
+     "from",
+     "the pharmacy"
+    ]
+   ]
+  ],
+  "538": [
+   [
+    "Hope is great in the heart.",
+    [
+     "the hope",
+     "great",
+     "in",
+     "the heart"
+    ]
+   ],
+   [
+    "We have hope for the future.",
+    [
+     "we have",
+     "hope",
+     "in",
+     "the future"
+    ]
+   ],
+   [
+    "Hope helps us in life.",
+    [
+     "the hope",
+     "helps us",
+     "in",
+     "the life"
+    ]
+   ]
+  ],
+  "539": [
+   [
+    "The letter is from my friend.",
+    [
+     "the letter",
+     "from",
+     "my friend"
+    ]
+   ],
+   [
+    "The woman wrote a long letter.",
+    [
+     "wrote",
+     "the woman",
+     "a letter",
+     "long"
+    ]
+   ],
+   [
+    "The letter arrived by mail.",
+    [
+     "arrived",
+     "the letter",
+     "by mail"
+    ]
+   ]
+  ],
+  "540": [
+   [
+    "The address is on the envelope.",
+    [
+     "the address",
+     "on",
+     "the envelope"
+    ]
+   ],
+   [
+    "The man wrote his address.",
+    [
+     "wrote",
+     "the man",
+     "his address"
+    ]
+   ],
+   [
+    "What is your address?",
+    [
+     "what is",
+     "your address"
+    ]
+   ]
+  ],
+  "541": [
+   [
+    "The gift is beautiful.",
+    [
+     "the gift",
+     "beautiful"
+    ]
+   ],
+   [
+    "My friend gave me a gift.",
+    [
+     "gave me",
+     "my friend",
+     "a gift"
+    ]
+   ],
+   [
+    "The holiday gift is big.",
+    [
+     "the gift of",
+     "the holiday",
+     "big"
+    ]
+   ]
+  ],
+  "542": [
+   [
+    "The ticket is expensive.",
+    [
+     "the ticket",
+     "expensive"
+    ]
+   ],
+   [
+    "We bought two tickets for the train.",
+    [
+     "we bought",
+     "two tickets",
+     "for the train"
+    ]
+   ],
+   [
+    "The man lost his ticket.",
+    [
+     "lost",
+     "the man",
+     "his ticket"
+    ]
+   ]
+  ],
+  "543": [
+   [
+    "The newspaper is new.",
+    [
+     "the newspaper",
+     "new"
+    ]
+   ],
+   [
+    "The man reads the newspaper every morning.",
+    [
+     "reads",
+     "the man",
+     "the newspaper",
+     "every",
+     "morning"
+    ]
+   ],
+   [
+    "The news was written in the newspaper.",
+    [
+     "was written",
+     "the news",
+     "in",
+     "the newspaper"
+    ]
+   ]
+  ],
+  "544": [
+   [
+    "Peace is good for the people.",
+    [
+     "the peace",
+     "good",
+     "for the people"
+    ]
+   ],
+   [
+    "People want peace.",
+    [
+     "want",
+     "the people",
+     "peace"
+    ]
+   ],
+   [
+    "The peace of Allah be upon you.",
+    [
+     "the peace of",
+     "Allah",
+     "be upon you"
+    ]
+   ]
+  ],
+  "545": [
+   [
+    "The price is a thousand dinars.",
+    [
+     "the price",
+     "a thousand",
+     "dinars"
+    ]
+   ],
+   [
+    "We read a thousand books.",
+    [
+     "we read",
+     "a thousand",
+     "books"
+    ]
+   ],
+   [
+    "This is a house that is a thousand years old.",
+    [
+     "this",
+     "a house",
+     "its age",
+     "a thousand",
+     "years"
+    ]
+   ]
+  ],
+  "546": [
+   [
+    "The man is honest.",
+    [
+     "the man",
+     "honest"
+    ]
+   ],
+   [
+    "My friend is honest in his words.",
+    [
+     "my friend",
+     "honest",
+     "in",
+     "his words"
+    ]
+   ],
+   [
+    "The honest boy is beloved.",
+    [
+     "the boy",
+     "honest",
+     "beloved"
+    ]
+   ]
+  ],
+  "547": [
+   [
+    "This man is good.",
+    [
+     "this",
+     "man",
+     "good"
+    ]
+   ],
+   [
+    "The food is good.",
+    [
+     "the food",
+     "good"
+    ]
+   ],
+   [
+    "He does good deeds.",
+    [
+     "does",
+     "the deed",
+     "good"
+    ]
+   ]
+  ],
+  "548": [
+   [
+    "The bag is light.",
+    [
+     "the bag",
+     "light"
+    ]
+   ],
+   [
+    "The boy carried a light load.",
+    [
+     "carried",
+     "the boy",
+     "a load",
+     "light"
+    ]
+   ],
+   [
+    "This fabric is light.",
+    [
+     "this",
+     "fabric",
+     "light"
+    ]
+   ]
+  ],
+  "549": [
+   [
+    "This sight is ugly.",
+    [
+     "this",
+     "sight",
+     "ugly"
+    ]
+   ],
+   [
+    "The ugly deed is not accepted.",
+    [
+     "the deed",
+     "ugly",
+     "not",
+     "is accepted"
+    ]
+   ],
+   [
+    "It is ugly to lie.",
+    [
+     "ugly",
+     "to",
+     "lie"
+    ]
+   ]
+  ],
+  "550": [
+   [
+    "The taste of honey is sweet.",
+    [
+     "the taste of",
+     "honey",
+     "is sweet"
+    ]
+   ],
+   [
+    "The apple is sweet.",
+    [
+     "the apple",
+     "sweet"
+    ]
+   ],
+   [
+    "We drank sweet tea.",
+    [
+     "we drank",
+     "tea",
+     "sweet"
+    ]
+   ]
+  ]
+ }
+}
