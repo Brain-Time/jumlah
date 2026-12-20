@@ -1,0 +1,1544 @@
+{
+ "words": {
+  "701": [
+   "bad"
+  ],
+  "702": [
+   "rested / content"
+  ],
+  "703": [
+   "tired / exhausted"
+  ],
+  "704": [
+   "righteous / suitable"
+  ],
+  "705": [
+   "complete / perfect"
+  ],
+  "706": [
+   "handsome"
+  ],
+  "707": [
+   "clear / frank"
+  ],
+  "708": [
+   "huge / enormous"
+  ],
+  "709": [
+   "skilled / capable"
+  ],
+  "710": [
+   "describe",
+   "description"
+  ],
+  "711": [
+   "exert (effort)",
+   "exerting"
+  ],
+  "712": [
+   "arrange / organize",
+   "arrangement"
+  ],
+  "713": [
+   "take off (clothes)",
+   "taking off"
+  ],
+  "714": [
+   "wear (clothes)",
+   "wearing"
+  ],
+  "715": [
+   "sign",
+   "signature"
+  ],
+  "716": [
+   "postpone / delay",
+   "postponement"
+  ],
+  "717": [
+   "agree / arrange",
+   "agreement"
+  ],
+  "718": [
+   "rest / relax",
+   "rest"
+  ],
+  "719": [
+   "pay attention / be careful",
+   "attention"
+  ],
+  "720": [
+   "head toward",
+   "direction"
+  ],
+  "721": [
+   "acquire / earn",
+   "acquisition"
+  ],
+  "722": [
+   "respect",
+   "respect"
+  ],
+  "723": [
+   "resume",
+   "resumption"
+  ],
+  "724": [
+   "mail / postal service"
+  ],
+  "725": [
+   "capital city"
+  ],
+  "726": [
+   "world"
+  ],
+  "727": [
+   "planet"
+  ],
+  "728": [
+   "castle / fortress"
+  ],
+  "729": [
+   "container / vessel"
+  ],
+  "730": [
+   "spoon"
+  ],
+  "731": [
+   "vessel / pot"
+  ],
+  "732": [
+   "field"
+  ],
+  "733": [
+   "sultan / ruler"
+  ],
+  "734": [
+   "minister"
+  ],
+  "735": [
+   "judge"
+  ],
+  "736": [
+   "court"
+  ],
+  "737": [
+   "law"
+  ],
+  "738": [
+   "punishment"
+  ],
+  "739": [
+   "prison"
+  ],
+  "740": [
+   "border / limit"
+  ],
+  "741": [
+   "history / date"
+  ],
+  "742": [
+   "event / accident"
+  ],
+  "743": [
+   "reason / cause"
+  ],
+  "744": [
+   "condition"
+  ],
+  "745": [
+   "benefit / advantage"
+  ],
+  "746": [
+   "harm / damage"
+  ],
+  "747": [
+   "price"
+  ],
+  "748": [
+   "neck"
+  ],
+  "749": [
+   "middle / center"
+  ],
+  "750": [
+   "intensity / severity"
+  ]
+ },
+ "sentences": {
+  "701": [
+   [
+    "The weather is bad today.",
+    [
+     "the weather",
+     "bad",
+     "today"
+    ]
+   ],
+   [
+    "Bad behavior is not accepted.",
+    [
+     "the behavior",
+     "bad",
+     "not accepted"
+    ]
+   ],
+   [
+    "This is bad news.",
+    [
+     "this is",
+     "news",
+     "bad"
+    ]
+   ]
+  ],
+  "702": [
+   [
+    "The man is rested after work.",
+    [
+     "the man",
+     "rested",
+     "after",
+     "the work"
+    ]
+   ],
+   [
+    "I feel comfortable today.",
+    [
+     "I feel",
+     "comfortable",
+     "today"
+    ]
+   ],
+   [
+    "The woman feels comfortable in her house.",
+    [
+     "the woman",
+     "comfortable",
+     "in",
+     "her house"
+    ]
+   ]
+  ],
+  "703": [
+   [
+    "The worker is tired after the long day.",
+    [
+     "the worker",
+     "tired",
+     "after",
+     "the day",
+     "long"
+    ]
+   ],
+   [
+    "I am tired from the trip.",
+    [
+     "I",
+     "tired",
+     "from",
+     "the travel"
+    ]
+   ],
+   [
+    "The boy was tired and fell asleep.",
+    [
+     "was",
+     "the boy",
+     "tired",
+     "and slept"
+    ]
+   ]
+  ],
+  "704": [
+   [
+    "The man is righteous.",
+    [
+     "the man",
+     "righteous"
+    ]
+   ],
+   [
+    "The water is fit for drinking.",
+    [
+     "the water",
+     "fit",
+     "for drinking"
+    ]
+   ],
+   [
+    "The man was righteous in all his deeds.",
+    [
+     "was",
+     "the man",
+     "righteous",
+     "in",
+     "all",
+     "his deeds"
+    ]
+   ]
+  ],
+  "705": [
+   [
+    "The work is complete.",
+    [
+     "the work",
+     "complete"
+    ]
+   ],
+   [
+    "The number of students is complete.",
+    [
+     "the number of",
+     "the students",
+     "complete"
+    ]
+   ],
+   [
+    "The students came in full number.",
+    [
+     "attended",
+     "the students",
+     "in number",
+     "full"
+    ]
+   ]
+  ],
+  "706": [
+   [
+    "The boy is handsome.",
+    [
+     "the boy",
+     "handsome"
+    ]
+   ],
+   [
+    "The young man is handsome.",
+    [
+     "the young man",
+     "handsome"
+    ]
+   ],
+   [
+    "The teacher is handsome.",
+    [
+     "the teacher",
+     "handsome"
+    ]
+   ]
+  ],
+  "707": [
+   [
+    "The man is frank in his words.",
+    [
+     "the man",
+     "frank",
+     "in",
+     "his words"
+    ]
+   ],
+   [
+    "The answer is clear.",
+    [
+     "the answer",
+     "clear"
+    ]
+   ],
+   [
+    "He was frank with his friend.",
+    [
+     "was",
+     "frank",
+     "with",
+     "his friend"
+    ]
+   ]
+  ],
+  "708": [
+   [
+    "The elephant is huge.",
+    [
+     "the elephant",
+     "huge"
+    ]
+   ],
+   [
+    "The mountain is enormous.",
+    [
+     "the mountain",
+     "enormous"
+    ]
+   ],
+   [
+    "The building is enormous.",
+    [
+     "the building",
+     "enormous"
+    ]
+   ]
+  ],
+  "709": [
+   [
+    "The doctor is skilled.",
+    [
+     "the doctor",
+     "skilled"
+    ]
+   ],
+   [
+    "The worker is capable in his work.",
+    [
+     "the worker",
+     "capable",
+     "in",
+     "his work"
+    ]
+   ],
+   [
+    "The blacksmith is skilled in his craft.",
+    [
+     "the blacksmith",
+     "skilled",
+     "in",
+     "his craft"
+    ]
+   ]
+  ],
+  "710": [
+   [
+    "The doctor described the illness.",
+    [
+     "described",
+     "the doctor",
+     "the illness"
+    ]
+   ],
+   [
+    "The man described his house.",
+    [
+     "described",
+     "the man",
+     "his house"
+    ]
+   ],
+   [
+    "We described the way to him.",
+    [
+     "we described",
+     "to him",
+     "the way"
+    ]
+   ]
+  ],
+  "711": [
+   [
+    "The man put in great effort.",
+    [
+     "put in",
+     "the man",
+     "effort",
+     "great"
+    ]
+   ],
+   [
+    "The workers gave their effort.",
+    [
+     "put in",
+     "the workers",
+     "their effort"
+    ]
+   ],
+   [
+    "We put all our effort into the work.",
+    [
+     "we put in",
+     "all",
+     "the effort",
+     "in",
+     "the work"
+    ]
+   ]
+  ],
+  "712": [
+   [
+    "The man arranged the books on the shelf.",
+    [
+     "arranged",
+     "the man",
+     "the books",
+     "on",
+     "the shelf"
+    ]
+   ],
+   [
+    "The woman tidied up the room.",
+    [
+     "tidied",
+     "the woman",
+     "the room"
+    ]
+   ],
+   [
+    "We arranged the things in the bag.",
+    [
+     "we arranged",
+     "the things",
+     "in",
+     "the bag"
+    ]
+   ]
+  ],
+  "713": [
+   [
+    "The man took off his coat.",
+    [
+     "took off",
+     "the man",
+     "his coat"
+    ]
+   ],
+   [
+    "The woman took off her shoes before entering.",
+    [
+     "took off",
+     "the woman",
+     "her shoes",
+     "before",
+     "the entering"
+    ]
+   ],
+   [
+    "The boy took off his shirt.",
+    [
+     "took off",
+     "the boy",
+     "his shirt"
+    ]
+   ]
+  ],
+  "714": [
+   [
+    "The man wore a new coat.",
+    [
+     "wore",
+     "the man",
+     "a coat",
+     "new"
+    ]
+   ],
+   [
+    "The woman wore a white dress.",
+    [
+     "wore",
+     "the woman",
+     "a dress",
+     "white"
+    ]
+   ],
+   [
+    "I wear my glasses for reading.",
+    [
+     "I wear",
+     "my glasses",
+     "for reading"
+    ]
+   ]
+  ],
+  "715": [
+   [
+    "The man signed the contract.",
+    [
+     "signed",
+     "the man",
+     "the contract"
+    ]
+   ],
+   [
+    "The director signed the paper.",
+    [
+     "signed",
+     "the director",
+     "the paper"
+    ]
+   ],
+   [
+    "We signed an agreement.",
+    [
+     "we signed",
+     "on",
+     "an agreement"
+    ]
+   ]
+  ],
+  "716": [
+   [
+    "The man postponed the meeting.",
+    [
+     "postponed",
+     "the man",
+     "the meeting"
+    ]
+   ],
+   [
+    "The woman postponed her appointment.",
+    [
+     "postponed",
+     "the woman",
+     "her appointment"
+    ]
+   ],
+   [
+    "We postponed the trip until tomorrow.",
+    [
+     "we postponed",
+     "the trip",
+     "to",
+     "tomorrow"
+    ]
+   ]
+  ],
+  "717": [
+   [
+    "The two men agreed on the price.",
+    [
+     "agreed",
+     "the two men",
+     "on",
+     "the price"
+    ]
+   ],
+   [
+    "The family agreed on the trip.",
+    [
+     "agreed",
+     "the family",
+     "on",
+     "the travel"
+    ]
+   ],
+   [
+    "We agreed on an appointment.",
+    [
+     "we agreed",
+     "on",
+     "an appointment"
+    ]
+   ]
+  ],
+  "718": [
+   [
+    "The man rested after work.",
+    [
+     "rested",
+     "the man",
+     "after",
+     "the work"
+    ]
+   ],
+   [
+    "The woman relaxed in the garden.",
+    [
+     "relaxed",
+     "the woman",
+     "in",
+     "the garden"
+    ]
+   ],
+   [
+    "We relaxed during the vacation.",
+    [
+     "we relaxed",
+     "in",
+     "the vacation"
+    ]
+   ]
+  ],
+  "719": [
+   [
+    "The boy paid attention to the teacher.",
+    [
+     "paid attention",
+     "the boy",
+     "to",
+     "the teacher"
+    ]
+   ],
+   [
+    "The girl noticed the danger.",
+    [
+     "paid attention",
+     "the girl",
+     "to",
+     "the danger"
+    ]
+   ],
+   [
+    "We noticed the noise.",
+    [
+     "we paid attention",
+     "to",
+     "the sound"
+    ]
+   ]
+  ],
+  "720": [
+   [
+    "The man headed to the market.",
+    [
+     "headed",
+     "the man",
+     "to",
+     "the market"
+    ]
+   ],
+   [
+    "The car drove toward the city.",
+    [
+     "headed",
+     "the car",
+     "toward",
+     "the city"
+    ]
+   ],
+   [
+    "We headed toward the sea.",
+    [
+     "we headed",
+     "toward",
+     "the sea"
+    ]
+   ]
+  ],
+  "721": [
+   [
+    "The man earned the money.",
+    [
+     "earned",
+     "the man",
+     "the money"
+    ]
+   ],
+   [
+    "The woman gained new experience.",
+    [
+     "gained",
+     "the woman",
+     "experience",
+     "new"
+    ]
+   ],
+   [
+    "We gained fame through our work.",
+    [
+     "we gained",
+     "the fame",
+     "through the work"
+    ]
+   ]
+  ],
+  "722": [
+   [
+    "The boy respected his father.",
+    [
+     "respected",
+     "the boy",
+     "his father"
+    ]
+   ],
+   [
+    "The woman respected her neighbor.",
+    [
+     "respected",
+     "the woman",
+     "her neighbor"
+    ]
+   ],
+   [
+    "We respected the teacher.",
+    [
+     "we respected",
+     "the teacher"
+    ]
+   ]
+  ],
+  "723": [
+   [
+    "The teacher resumed the lesson.",
+    [
+     "resumed",
+     "the teacher",
+     "the lesson"
+    ]
+   ],
+   [
+    "The woman resumed her work.",
+    [
+     "resumed",
+     "the woman",
+     "her work"
+    ]
+   ],
+   [
+    "We continued the trip.",
+    [
+     "we resumed",
+     "the trip"
+    ]
+   ]
+  ],
+  "724": [
+   [
+    "The mail arrives in the morning.",
+    [
+     "the mail",
+     "arrives",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "We sent the letter by mail.",
+    [
+     "we sent",
+     "the letter",
+     "by mail"
+    ]
+   ],
+   [
+    "I had mail today.",
+    [
+     "was",
+     "I have",
+     "mail",
+     "today"
+    ]
+   ]
+  ],
+  "725": [
+   [
+    "Cairo is the capital of Egypt.",
+    [
+     "Cairo",
+     "the capital of",
+     "Egypt"
+    ]
+   ],
+   [
+    "We visited the capital in the summer.",
+    [
+     "we visited",
+     "the capital",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "The capital is big and beautiful.",
+    [
+     "the capital",
+     "big",
+     "and beautiful"
+    ]
+   ]
+  ],
+  "726": [
+   [
+    "The world is big and wide.",
+    [
+     "the world",
+     "big",
+     "wide"
+    ]
+   ],
+   [
+    "The man traveled around the world.",
+    [
+     "traveled",
+     "the man",
+     "around",
+     "the world"
+    ]
+   ],
+   [
+    "We love peace in the world.",
+    [
+     "we love",
+     "the peace",
+     "in",
+     "the world"
+    ]
+   ]
+  ],
+  "727": [
+   [
+    "The Earth is a green planet.",
+    [
+     "the earth",
+     "a planet",
+     "green"
+    ]
+   ],
+   [
+    "The planet revolves around the sun.",
+    [
+     "revolves",
+     "the planet",
+     "around",
+     "the sun"
+    ]
+   ],
+   [
+    "We saw a planet in the sky.",
+    [
+     "we saw",
+     "a planet",
+     "in",
+     "the sky"
+    ]
+   ]
+  ],
+  "728": [
+   [
+    "The castle is old and big.",
+    [
+     "the castle",
+     "old",
+     "big"
+    ]
+   ],
+   [
+    "We visited the castle in the city.",
+    [
+     "we visited",
+     "the castle",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The man built a tall castle.",
+    [
+     "built",
+     "the man",
+     "a castle",
+     "tall"
+    ]
+   ]
+  ],
+  "729": [
+   [
+    "The container is full of water.",
+    [
+     "the container",
+     "full",
+     "of water"
+    ]
+   ],
+   [
+    "The man put the food in a container.",
+    [
+     "put",
+     "the man",
+     "the food",
+     "in",
+     "a container"
+    ]
+   ],
+   [
+    "This container is empty.",
+    [
+     "this",
+     "container",
+     "is empty"
+    ]
+   ]
+  ],
+  "730": [
+   [
+    "The spoon is on the table.",
+    [
+     "the spoon",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "We ate the soup with the spoon.",
+    [
+     "we ate",
+     "the soup",
+     "with the spoon"
+    ]
+   ],
+   [
+    "We bought two new spoons.",
+    [
+     "we bought",
+     "two spoons",
+     "new"
+    ]
+   ]
+  ],
+  "731": [
+   [
+    "The vessel is clean.",
+    [
+     "the vessel",
+     "is clean"
+    ]
+   ],
+   [
+    "The man filled the vessel with water.",
+    [
+     "filled",
+     "the man",
+     "the vessel",
+     "with water"
+    ]
+   ],
+   [
+    "The woman bought a new vessel.",
+    [
+     "bought",
+     "the woman",
+     "a vessel",
+     "new"
+    ]
+   ]
+  ],
+  "732": [
+   [
+    "The farmer works in the field.",
+    [
+     "the farmer",
+     "works",
+     "in",
+     "the field"
+    ]
+   ],
+   [
+    "The field is green in spring.",
+    [
+     "the field",
+     "green",
+     "in",
+     "the spring"
+    ]
+   ],
+   [
+    "We planted wheat in a wide field.",
+    [
+     "we planted",
+     "the wheat",
+     "in",
+     "a field",
+     "wide"
+    ]
+   ]
+  ],
+  "733": [
+   [
+    "The sultan was just.",
+    [
+     "was",
+     "the sultan",
+     "just"
+    ]
+   ],
+   [
+    "The sultan ruled the country.",
+    [
+     "ruled",
+     "the sultan",
+     "the country"
+    ]
+   ],
+   [
+    "The sultan visited the city.",
+    [
+     "visited",
+     "the sultan",
+     "the city"
+    ]
+   ]
+  ],
+  "734": [
+   [
+    "The minister is new in the government.",
+    [
+     "the minister",
+     "new",
+     "in",
+     "the government"
+    ]
+   ],
+   [
+    "The minister met with the president.",
+    [
+     "met",
+     "the minister",
+     "with the president"
+    ]
+   ],
+   [
+    "The minister spoke about the future.",
+    [
+     "spoke",
+     "the minister",
+     "about",
+     "the future"
+    ]
+   ]
+  ],
+  "735": [
+   [
+    "The judge is fair.",
+    [
+     "the judge",
+     "fair"
+    ]
+   ],
+   [
+    "The judge is looking into the case.",
+    [
+     "the judge",
+     "looks",
+     "into",
+     "the case"
+    ]
+   ],
+   [
+    "The man asked the judge a question.",
+    [
+     "asked",
+     "the man",
+     "the judge",
+     "a question"
+    ]
+   ]
+  ],
+  "736": [
+   [
+    "The court is near the house.",
+    [
+     "the court",
+     "near",
+     "to",
+     "the house"
+    ]
+   ],
+   [
+    "The man went to the court.",
+    [
+     "went",
+     "the man",
+     "to",
+     "the court"
+    ]
+   ],
+   [
+    "The judge works at the court.",
+    [
+     "the judge",
+     "works",
+     "in",
+     "the court"
+    ]
+   ]
+  ],
+  "737": [
+   [
+    "The law is important in society.",
+    [
+     "the law",
+     "important",
+     "in",
+     "the society"
+    ]
+   ],
+   [
+    "The people respected the law.",
+    [
+     "respected",
+     "the people",
+     "the law"
+    ]
+   ],
+   [
+    "The judge wrote a new law.",
+    [
+     "wrote",
+     "the judge",
+     "a law",
+     "new"
+    ]
+   ]
+  ],
+  "738": [
+   [
+    "The punishment is severe for the criminal.",
+    [
+     "the punishment",
+     "severe",
+     "for the criminal"
+    ]
+   ],
+   [
+    "The punishment fell on the thief.",
+    [
+     "fell",
+     "the punishment",
+     "on the thief"
+    ]
+   ],
+   [
+    "The punishment was light.",
+    [
+     "was",
+     "the punishment",
+     "light"
+    ]
+   ]
+  ],
+  "739": [
+   [
+    "The prison is in the old city.",
+    [
+     "the prison",
+     "in",
+     "the city",
+     "old"
+    ]
+   ],
+   [
+    "They put the thief in prison.",
+    [
+     "they put",
+     "the thief",
+     "in",
+     "the prison"
+    ]
+   ],
+   [
+    "The man got out of prison yesterday.",
+    [
+     "left",
+     "the man",
+     "from",
+     "the prison",
+     "yesterday"
+    ]
+   ]
+  ],
+  "740": [
+   [
+    "The border between the two countries is clear.",
+    [
+     "the border",
+     "between",
+     "the two countries",
+     "clear"
+    ]
+   ],
+   [
+    "The border is far from the village.",
+    [
+     "the border",
+     "far",
+     "from",
+     "the village"
+    ]
+   ],
+   [
+    "The man crossed the border between the two countries.",
+    [
+     "crossed",
+     "the man",
+     "the border",
+     "between",
+     "the two countries"
+    ]
+   ]
+  ],
+  "741": [
+   [
+    "History is an important science.",
+    [
+     "the history",
+     "a science",
+     "important"
+    ]
+   ],
+   [
+    "We study history at school.",
+    [
+     "we study",
+     "the history",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "What is today's date?",
+    [
+     "what",
+     "is",
+     "the date of",
+     "the day"
+    ]
+   ]
+  ],
+  "742": [
+   [
+    "An accident happened in the market.",
+    [
+     "happened",
+     "an accident",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The accident was dangerous.",
+    [
+     "the accident",
+     "was",
+     "dangerous"
+    ]
+   ],
+   [
+    "We heard about an incident on the street.",
+    [
+     "we heard",
+     "an incident",
+     "in",
+     "the street"
+    ]
+   ]
+  ],
+  "743": [
+   [
+    "The cause of the mistake is clear.",
+    [
+     "the cause of",
+     "the mistake",
+     "clear"
+    ]
+   ],
+   [
+    "The reason was important.",
+    [
+     "was",
+     "the reason",
+     "important"
+    ]
+   ],
+   [
+    "The man was absent because of the rain.",
+    [
+     "was absent",
+     "the man",
+     "because of",
+     "the rain"
+    ]
+   ]
+  ],
+  "744": [
+   [
+    "There is a condition for the trip.",
+    [
+     "there is",
+     "a condition",
+     "for the travel"
+    ]
+   ],
+   [
+    "The man accepted the condition.",
+    [
+     "accepted",
+     "the man",
+     "the condition"
+    ]
+   ],
+   [
+    "The condition is simple.",
+    [
+     "the condition",
+     "simple"
+    ]
+   ]
+  ],
+  "745": [
+   [
+    "Reading has a great benefit.",
+    [
+     "for reading",
+     "a benefit",
+     "great"
+    ]
+   ],
+   [
+    "The benefit of sports is great.",
+    [
+     "the benefit",
+     "from",
+     "the sports",
+     "great"
+    ]
+   ],
+   [
+    "We benefit from experience.",
+    [
+     "we benefit",
+     "a benefit",
+     "from",
+     "the experience"
+    ]
+   ]
+  ],
+  "746": [
+   [
+    "The damage from the fire is great.",
+    [
+     "the damage",
+     "great",
+     "from",
+     "the fire"
+    ]
+   ],
+   [
+    "The accident caused great damage.",
+    [
+     "caused",
+     "the accident",
+     "damage",
+     "great"
+    ]
+   ],
+   [
+    "The damage from the theft is clear.",
+    [
+     "the damage",
+     "from",
+     "the theft",
+     "clear"
+    ]
+   ]
+  ],
+  "747": [
+   [
+    "The price of the book is high.",
+    [
+     "the price of",
+     "the book",
+     "high"
+    ]
+   ],
+   [
+    "The seller named the price.",
+    [
+     "the seller",
+     "said",
+     "the price"
+    ]
+   ],
+   [
+    "We looked at the price of the house.",
+    [
+     "we looked",
+     "at",
+     "the price of",
+     "the house"
+    ]
+   ]
+  ],
+  "748": [
+   [
+    "The man's neck is long.",
+    [
+     "the neck of",
+     "the man",
+     "long"
+    ]
+   ],
+   [
+    "The man felt pain in his neck.",
+    [
+     "felt",
+     "the man",
+     "pain",
+     "in",
+     "his neck"
+    ]
+   ],
+   [
+    "The man wrapped a scarf around his neck.",
+    [
+     "wrapped",
+     "the man",
+     "a scarf",
+     "around",
+     "his neck"
+    ]
+   ]
+  ],
+  "749": [
+   [
+    "There is a big clock in the middle of the city.",
+    [
+     "in",
+     "the middle of",
+     "the city",
+     "a clock",
+     "big"
+    ]
+   ],
+   [
+    "We sat in the middle of the garden.",
+    [
+     "we sat",
+     "in",
+     "the middle of",
+     "the garden"
+    ]
+   ],
+   [
+    "The middle is the center.",
+    [
+     "the middle",
+     "is",
+     "the center"
+    ]
+   ]
+  ],
+  "750": [
+   [
+    "The heat is intense in summer.",
+    [
+     "the intensity of",
+     "the heat",
+     "great",
+     "in",
+     "summer"
+    ]
+   ],
+   [
+    "The director spoke sternly.",
+    [
+     "spoke",
+     "the director",
+     "with sternness"
+    ]
+   ],
+   [
+    "The wind was very strong.",
+    [
+     "was",
+     "the wind",
+     "with intensity",
+     "great"
+    ]
+   ]
+  ]
+ }
+}
