@@ -1,0 +1,1624 @@
+{
+ "words": {
+  "1201": [
+   "open (intrans.)",
+   "the opening"
+  ],
+  "1202": [
+   "count / take into account",
+   "the counting / consideration"
+  ],
+  "1203": [
+   "be surprised",
+   "the surprise"
+  ],
+  "1204": [
+   "arrest",
+   "the arrest"
+  ],
+  "1205": [
+   "leave / depart",
+   "the departure"
+  ],
+  "1206": [
+   "object",
+   "the objection"
+  ],
+  "1207": [
+   "be absorbed / take (time)",
+   "the absorption"
+  ],
+  "1208": [
+   "population / inhabitants"
+  ],
+  "1209": [
+   "reality"
+  ],
+  "1210": [
+   "queen"
+  ],
+  "1211": [
+   "prince / emir"
+  ],
+  "1212": [
+   "battle"
+  ],
+  "1213": [
+   "defeat"
+  ],
+  "1214": [
+   "danger"
+  ],
+  "1215": [
+   "company"
+  ],
+  "1216": [
+   "goods / belongings"
+  ],
+  "1217": [
+   "goods"
+  ],
+  "1218": [
+   "loss"
+  ],
+  "1219": [
+   "rent"
+  ],
+  "1220": [
+   "merchandise / ware"
+  ],
+  "1221": [
+   "budget"
+  ],
+  "1222": [
+   "tax"
+  ],
+  "1223": [
+   "wallet"
+  ],
+  "1224": [
+   "prayer beads / necklace"
+  ],
+  "1225": [
+   "field / scope"
+  ],
+  "1226": [
+   "system / order"
+  ],
+  "1227": [
+   "institution / foundation"
+  ],
+  "1228": [
+   "body / authority"
+  ],
+  "1229": [
+   "embassy"
+  ],
+  "1230": [
+   "association"
+  ],
+  "1231": [
+   "trade union"
+  ],
+  "1232": [
+   "party"
+  ],
+  "1233": [
+   "elections"
+  ],
+  "1234": [
+   "vote"
+  ],
+  "1235": [
+   "candidate"
+  ],
+  "1236": [
+   "politics / policy"
+  ],
+  "1237": [
+   "case / cause / lawsuit"
+  ],
+  "1238": [
+   "province / governorate"
+  ],
+  "1239": [
+   "neighborhood / proximity"
+  ],
+  "1240": [
+   "quarter / district"
+  ],
+  "1241": [
+   "period"
+  ],
+  "1242": [
+   "duration / period"
+  ],
+  "1243": [
+   "confirmation / proof"
+  ],
+  "1244": [
+   "role / turn"
+  ],
+  "1245": [
+   "responsibility"
+  ],
+  "1246": [
+   "possibility"
+  ],
+  "1247": [
+   "ability / capacity"
+  ],
+  "1248": [
+   "capacity / capability"
+  ],
+  "1249": [
+   "talents"
+  ],
+  "1250": [
+   "talent / gift"
+  ]
+ },
+ "sentences": {
+  "1201": [
+   [
+    "The door opened in the morning.",
+    [
+     "opened",
+     "the door",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The window opened because of the wind.",
+    [
+     "opened",
+     "the window",
+     "because of",
+     "the wind"
+    ]
+   ],
+   [
+    "The new shop opened at the market.",
+    [
+     "opened",
+     "the shop",
+     "the new",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "1202": [
+   [
+    "The accountant counted the money precisely.",
+    [
+     "counted",
+     "the accountant",
+     "the money",
+     "with precision"
+    ]
+   ],
+   [
+    "The director took the employee's talent into account.",
+    [
+     "took into account",
+     "the director",
+     "the talent of",
+     "the employee"
+    ]
+   ],
+   [
+    "The judge took the evidence into account in the verdict.",
+    [
+     "took into account",
+     "the judge",
+     "the evidence",
+     "in",
+     "the verdict"
+    ]
+   ]
+  ],
+  "1203": [
+   [
+    "The man was surprised by the strange news.",
+    [
+     "was surprised",
+     "the man",
+     "at",
+     "the news",
+     "the strange"
+    ]
+   ],
+   [
+    "The child was surprised by the elephant's sound.",
+    [
+     "was surprised",
+     "the child",
+     "at",
+     "the sound of",
+     "the elephant"
+    ]
+   ],
+   [
+    "Everyone was surprised by the silence.",
+    [
+     "were surprised",
+     "everyone",
+     "at",
+     "the silence"
+    ]
+   ]
+  ],
+  "1204": [
+   [
+    "The police arrested the thief at night.",
+    [
+     "arrested",
+     "the police",
+     "the thief",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The army arrested the spy.",
+    [
+     "arrested",
+     "the army",
+     "the spy"
+    ]
+   ],
+   [
+    "The government arrested the opponents.",
+    [
+     "arrested",
+     "the government",
+     "the opponents"
+    ]
+   ]
+  ],
+  "1205": [
+   [
+    "The worker left the factory in the evening.",
+    [
+     "left",
+     "the worker",
+     "from",
+     "the factory",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The guests left after dinner.",
+    [
+     "left",
+     "the guests",
+     "after",
+     "the dinner"
+    ]
+   ],
+   [
+    "We left the meeting in the evening.",
+    [
+     "we left",
+     "from",
+     "the meeting",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1206": [
+   [
+    "The man objected to the decision.",
+    [
+     "objected",
+     "the man",
+     "to",
+     "the decision"
+    ]
+   ],
+   [
+    "The student objected to the result.",
+    [
+     "objected",
+     "the student",
+     "to",
+     "the result"
+    ]
+   ],
+   [
+    "The tourist objected to the high price.",
+    [
+     "objected",
+     "the tourist",
+     "to",
+     "the price",
+     "the high"
+    ]
+   ]
+  ],
+  "1207": [
+   [
+    "The student was absorbed in reading the book.",
+    [
+     "was absorbed",
+     "the student",
+     "in",
+     "the reading of",
+     "the book"
+    ]
+   ],
+   [
+    "The work took a long time.",
+    [
+     "took",
+     "the work",
+     "time",
+     "long"
+    ]
+   ],
+   [
+    "The scholar was absorbed in his thinking.",
+    [
+     "was absorbed",
+     "the scholar",
+     "in",
+     "his thinking"
+    ]
+   ]
+  ],
+  "1208": [
+   [
+    "The population is large in the city.",
+    [
+     "the population",
+     "many",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The inhabitants of the village are calm.",
+    [
+     "the inhabitants of",
+     "the village",
+     "calm"
+    ]
+   ],
+   [
+    "The population grows in the country every year.",
+    [
+     "increases",
+     "the population",
+     "in",
+     "the country",
+     "every",
+     "year"
+    ]
+   ]
+  ],
+  "1209": [
+   [
+    "Reality differs from the dream.",
+    [
+     "the reality",
+     "differs",
+     "from",
+     "the dream"
+    ]
+   ],
+   [
+    "The reality of life is sometimes harsh.",
+    [
+     "the reality of",
+     "the life",
+     "harsh",
+     "sometimes"
+    ]
+   ],
+   [
+    "We looked at reality with a clear eye.",
+    [
+     "we looked",
+     "at",
+     "the reality",
+     "with an eye",
+     "clear"
+    ]
+   ]
+  ],
+  "1210": [
+   [
+    "The queen rules with justice.",
+    [
+     "the queen",
+     "rules",
+     "with justice"
+    ]
+   ],
+   [
+    "The beauty queen was crowned in the competition.",
+    [
+     "the queen of",
+     "the beauty",
+     "was crowned",
+     "in",
+     "the competition"
+    ]
+   ],
+   [
+    "The queen was beloved by the people.",
+    [
+     "was",
+     "the queen",
+     "beloved",
+     "among",
+     "the people"
+    ]
+   ]
+  ],
+  "1211": [
+   [
+    "The prince led the soldiers in the war.",
+    [
+     "the prince",
+     "led",
+     "the soldiers",
+     "in",
+     "the war"
+    ]
+   ],
+   [
+    "The prince of the country is wise.",
+    [
+     "the prince of",
+     "the country",
+     "wise"
+    ]
+   ],
+   [
+    "The prince received the guests in the palace.",
+    [
+     "received",
+     "the prince",
+     "the guests",
+     "in",
+     "the palace"
+    ]
+   ]
+  ],
+  "1212": [
+   [
+    "The battle was fierce in the war.",
+    [
+     "the battle",
+     "was",
+     "fierce",
+     "in",
+     "the war"
+    ]
+   ],
+   [
+    "The battle of the seasons is near.",
+    [
+     "the battle of",
+     "the seasons",
+     "near"
+    ]
+   ],
+   [
+    "The battle ended in victory in the morning.",
+    [
+     "ended",
+     "the battle",
+     "with the victory",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1213": [
+   [
+    "The defeat is sad for the army.",
+    [
+     "the defeat",
+     "sad",
+     "for the army"
+    ]
+   ],
+   [
+    "The team's defeat in the match is clear.",
+    [
+     "the defeat of",
+     "the team",
+     "in",
+     "the match",
+     "clear"
+    ]
+   ],
+   [
+    "The soldiers accepted the defeat with patience.",
+    [
+     "accepted",
+     "the soldiers",
+     "the defeat",
+     "with patience"
+    ]
+   ]
+  ],
+  "1214": [
+   [
+    "The danger is great on the mountain trip.",
+    [
+     "the danger",
+     "great",
+     "on",
+     "the trip",
+     "the mountain"
+    ]
+   ],
+   [
+    "The danger of fire is threatening in summer.",
+    [
+     "the danger of",
+     "the fire",
+     "threatening",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "We avoided the danger on the road.",
+    [
+     "we avoided",
+     "the danger",
+     "in",
+     "the road"
+    ]
+   ]
+  ],
+  "1215": [
+   [
+    "The company is big in the city.",
+    [
+     "the company",
+     "big",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The trading company is successful.",
+    [
+     "the company of",
+     "the trade",
+     "successful"
+    ]
+   ],
+   [
+    "The man founded a new company.",
+    [
+     "founded",
+     "the man",
+     "a company",
+     "new"
+    ]
+   ]
+  ],
+  "1216": [
+   [
+    "The goods are expensive at the market today.",
+    [
+     "the goods",
+     "expensive",
+     "in",
+     "the market",
+     "today"
+    ]
+   ],
+   [
+    "The household's belongings are old.",
+    [
+     "the belongings of",
+     "the house",
+     "old"
+    ]
+   ],
+   [
+    "We bought the goods from the far-off country.",
+    [
+     "we bought",
+     "the goods",
+     "from",
+     "the country",
+     "the distant"
+    ]
+   ]
+  ],
+  "1217": [
+   [
+    "The goods have arrived at the market.",
+    [
+     "the goods",
+     "arrived",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The company's goods are numerous.",
+    [
+     "the goods of",
+     "the company",
+     "numerous"
+    ]
+   ],
+   [
+    "The goods came from the port.",
+    [
+     "arrived",
+     "the goods",
+     "from",
+     "the port"
+    ]
+   ]
+  ],
+  "1218": [
+   [
+    "The loss is big in trade.",
+    [
+     "the loss",
+     "big",
+     "in",
+     "the trade"
+    ]
+   ],
+   [
+    "The company's loss is clear this year.",
+    [
+     "the loss of",
+     "the company",
+     "clear",
+     "this",
+     "the year"
+    ]
+   ],
+   [
+    "We suffered a loss in the project.",
+    [
+     "we suffered",
+     "a loss",
+     "in",
+     "the project"
+    ]
+   ]
+  ],
+  "1219": [
+   [
+    "The rent is expensive in the big city.",
+    [
+     "the rent",
+     "expensive",
+     "in",
+     "the city",
+     "the big"
+    ]
+   ],
+   [
+    "The house's rent is paid every month.",
+    [
+     "the rent of",
+     "the house",
+     "is paid",
+     "every",
+     "month"
+    ]
+   ],
+   [
+    "We paid the rent on time.",
+    [
+     "we paid",
+     "the rent",
+     "in",
+     "the time"
+    ]
+   ]
+  ],
+  "1220": [
+   [
+    "The merchandise is good in the shop.",
+    [
+     "the ware",
+     "good",
+     "in",
+     "the shop"
+    ]
+   ],
+   [
+    "The market ware is known for its quality.",
+    [
+     "the ware of",
+     "the market",
+     "known",
+     "for its quality"
+    ]
+   ],
+   [
+    "The man bought a valuable item.",
+    [
+     "bought",
+     "the man",
+     "a ware",
+     "precious"
+    ]
+   ]
+  ],
+  "1221": [
+   [
+    "The budget is balanced in the government.",
+    [
+     "the budget",
+     "balanced",
+     "in",
+     "the government"
+    ]
+   ],
+   [
+    "The state budget is large this year.",
+    [
+     "the budget of",
+     "the state",
+     "large",
+     "this",
+     "the year"
+    ]
+   ],
+   [
+    "Parliament discussed the budget in the session.",
+    [
+     "discussed",
+     "the council",
+     "the budget",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1222": [
+   [
+    "The tax is high in the country.",
+    [
+     "the tax",
+     "high",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "The income tax is paid annually.",
+    [
+     "the tax of",
+     "the income",
+     "is paid",
+     "annually"
+    ]
+   ],
+   [
+    "The citizen paid the tax to the state.",
+    [
+     "paid",
+     "the citizen",
+     "the tax",
+     "to",
+     "the state"
+    ]
+   ]
+  ],
+  "1223": [
+   [
+    "The wallet is full of money.",
+    [
+     "the wallet",
+     "full",
+     "with the cash"
+    ]
+   ],
+   [
+    "The man's wallet is new.",
+    [
+     "the wallet of",
+     "the man",
+     "new"
+    ]
+   ],
+   [
+    "The man put the wallet in his pocket.",
+    [
+     "put",
+     "the man",
+     "the wallet",
+     "in",
+     "his pocket"
+    ]
+   ]
+  ],
+  "1224": [
+   [
+    "The bead string is beautiful on the hand.",
+    [
+     "the beads",
+     "beautiful",
+     "on",
+     "the hand"
+    ]
+   ],
+   [
+    "The grandfather's prayer beads are old and valuable.",
+    [
+     "the beads of",
+     "the grandfather",
+     "old",
+     "and valuable"
+    ]
+   ],
+   [
+    "The man took the prayer beads in his hand.",
+    [
+     "took",
+     "the man",
+     "the beads",
+     "in his hand"
+    ]
+   ]
+  ],
+  "1225": [
+   [
+    "The field is wide in science.",
+    [
+     "the field",
+     "wide",
+     "in",
+     "the science"
+    ]
+   ],
+   [
+    "The field of work is big in the city.",
+    [
+     "the field of",
+     "the work",
+     "big",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "We widened the scope in the research.",
+    [
+     "we widened",
+     "the field",
+     "in",
+     "the research"
+    ]
+   ]
+  ],
+  "1226": [
+   [
+    "The order is clear at the school.",
+    [
+     "the order",
+     "clear",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "The country's system is strong.",
+    [
+     "the system of",
+     "the country",
+     "strong"
+    ]
+   ],
+   [
+    "We followed the order at work.",
+    [
+     "we followed",
+     "the order",
+     "in",
+     "the work"
+    ]
+   ]
+  ],
+  "1227": [
+   [
+    "The institution is big in the city.",
+    [
+     "the institution",
+     "big",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The educational institution is important.",
+    [
+     "the institution of",
+     "the education",
+     "important"
+    ]
+   ],
+   [
+    "The man founded a foundation for charity.",
+    [
+     "founded",
+     "the man",
+     "a foundation",
+     "for the good"
+    ]
+   ]
+  ],
+  "1228": [
+   [
+    "The authority manages the affairs in the country.",
+    [
+     "the authority",
+     "manages",
+     "the affairs",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "The teaching institution is near the market.",
+    [
+     "the body of",
+     "the teaching",
+     "near",
+     "from",
+     "the market"
+    ]
+   ],
+   [
+    "The commission met in the hall.",
+    [
+     "met",
+     "the commission",
+     "in",
+     "the hall"
+    ]
+   ]
+  ],
+  "1229": [
+   [
+    "The embassy is near the royal palace.",
+    [
+     "the embassy",
+     "near",
+     "from",
+     "the palace of",
+     "the king"
+    ]
+   ],
+   [
+    "Our country's embassy is new in the city.",
+    [
+     "the embassy of",
+     "our country",
+     "new",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The ambassador visited the embassy in the morning.",
+    [
+     "visited",
+     "the ambassador",
+     "the embassy",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1230": [
+   [
+    "The association works for the poor.",
+    [
+     "the association",
+     "works",
+     "for the poor"
+    ]
+   ],
+   [
+    "The neighborhood association is active.",
+    [
+     "the association of",
+     "the neighborhood",
+     "active"
+    ]
+   ],
+   [
+    "The man joined the charity association.",
+    [
+     "joined",
+     "the man",
+     "to",
+     "the association",
+     "the charitable"
+    ]
+   ]
+  ],
+  "1231": [
+   [
+    "The union stands up for the workers.",
+    [
+     "the union",
+     "defends",
+     "of",
+     "the workers"
+    ]
+   ],
+   [
+    "The teachers' union is big.",
+    [
+     "the union of",
+     "the teachers",
+     "big"
+    ]
+   ],
+   [
+    "The worker joined the union.",
+    [
+     "joined",
+     "the worker",
+     "to",
+     "the union"
+    ]
+   ]
+  ],
+  "1232": [
+   [
+    "The party wins in the elections.",
+    [
+     "the party",
+     "wins",
+     "in",
+     "the elections"
+    ]
+   ],
+   [
+    "The workers’ party is old in the country.",
+    [
+     "the party of",
+     "the workers",
+     "old",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "The people voted for the new party.",
+    [
+     "elected",
+     "the people",
+     "the party",
+     "the new"
+    ]
+   ]
+  ],
+  "1233": [
+   [
+    "The elections are near in the country.",
+    [
+     "the elections",
+     "near",
+     "in",
+     "the country"
+    ]
+   ],
+   [
+    "The parliamentary elections are important.",
+    [
+     "the elections of",
+     "the parliament",
+     "important"
+    ]
+   ],
+   [
+    "The elections took place in spring.",
+    [
+     "followed",
+     "the elections",
+     "in",
+     "the spring"
+    ]
+   ]
+  ],
+  "1234": [
+   [
+    "The vote is clear in the meeting.",
+    [
+     "the vote",
+     "clear",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The vote of the people is important in a democracy.",
+    [
+     "the vote of",
+     "the people",
+     "important",
+     "in",
+     "the democracy"
+    ]
+   ],
+   [
+    "The voting ended in the evening.",
+    [
+     "ended",
+     "the voting",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1235": [
+   [
+    "The candidate is good in the elections.",
+    [
+     "the candidate",
+     "good",
+     "in",
+     "the elections"
+    ]
+   ],
+   [
+    "The party's candidate is well known.",
+    [
+     "the candidate of",
+     "the party",
+     "known"
+    ]
+   ],
+   [
+    "They nominated the candidate in the meeting.",
+    [
+     "they nominated",
+     "the candidate",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1236": [
+   [
+    "Politics manages the country's affairs.",
+    [
+     "the politics",
+     "manages",
+     "the affairs of",
+     "the country"
+    ]
+   ],
+   [
+    "The government's policy is clear.",
+    [
+     "the policy of",
+     "the government",
+     "clear"
+    ]
+   ],
+   [
+    "The discussion of politics is in parliament.",
+    [
+     "the discussion of",
+     "the politics",
+     "in",
+     "the parliament"
+    ]
+   ]
+  ],
+  "1237": [
+   [
+    "The case is complicated in court.",
+    [
+     "the case",
+     "complicated",
+     "in",
+     "the court"
+    ]
+   ],
+   [
+    "The worker's cause is clear.",
+    [
+     "the cause of",
+     "the worker",
+     "clear"
+    ]
+   ],
+   [
+    "The judge examined the case carefully.",
+    [
+     "examined",
+     "the judge",
+     "the case",
+     "with precision"
+    ]
+   ]
+  ],
+  "1238": [
+   [
+    "The governorate is big in the east.",
+    [
+     "the governorate",
+     "big",
+     "in",
+     "the east"
+    ]
+   ],
+   [
+    "Cairo Governorate is famous.",
+    [
+     "the governorate of",
+     "Cairo",
+     "famous"
+    ]
+   ],
+   [
+    "We visited the governorate in the summer.",
+    [
+     "we visited",
+     "the governorate",
+     "in",
+     "the summer"
+    ]
+   ]
+  ],
+  "1239": [
+   [
+    "The neighborliness between the two families is good.",
+    [
+     "the neighborliness",
+     "good",
+     "between",
+     "the two families"
+    ]
+   ],
+   [
+    "The house's surroundings are quiet.",
+    [
+     "the surroundings of",
+     "the house",
+     "quiet"
+    ]
+   ],
+   [
+    "We maintain good relations with the neighbors.",
+    [
+     "we deal",
+     "with the neighborliness",
+     "with",
+     "the neighbors"
+    ]
+   ]
+  ],
+  "1240": [
+   [
+    "The district is old in the city.",
+    [
+     "the quarter",
+     "old",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The market district is well known.",
+    [
+     "the quarter of",
+     "the market",
+     "known"
+    ]
+   ],
+   [
+    "We live in a beautiful neighborhood.",
+    [
+     "we live",
+     "in",
+     "a quarter",
+     "beautiful"
+    ]
+   ]
+  ],
+  "1241": [
+   [
+    "The period is short in the year.",
+    [
+     "the period",
+     "short",
+     "in",
+     "the year"
+    ]
+   ],
+   [
+    "The waiting time is long.",
+    [
+     "the period of",
+     "the waiting",
+     "long"
+    ]
+   ],
+   [
+    "We spent a nice time in the mountains.",
+    [
+     "we spent",
+     "a period",
+     "beautiful",
+     "in",
+     "the mountains"
+    ]
+   ]
+  ],
+  "1242": [
+   [
+    "The duration is enough to finish the work.",
+    [
+     "the period",
+     "sufficient",
+     "for the finishing of",
+     "the work"
+    ]
+   ],
+   [
+    "The trip takes three days.",
+    [
+     "the duration of",
+     "the travel",
+     "three",
+     "days"
+    ]
+   ],
+   [
+    "We fixed the duration in the contract.",
+    [
+     "we fixed",
+     "the duration",
+     "in",
+     "the contract"
+    ]
+   ]
+  ],
+  "1243": [
+   [
+    "The proof has been provided in the matter.",
+    [
+     "the proof",
+     "furnished",
+     "in",
+     "the matter"
+    ]
+   ],
+   [
+    "The proof of his words is his deed.",
+    [
+     "the proof of",
+     "his speech",
+     "his deed"
+    ]
+   ],
+   [
+    "We cited the confirmation in the research.",
+    [
+     "we mentioned",
+     "the confirmation",
+     "in",
+     "the research"
+    ]
+   ]
+  ],
+  "1244": [
+   [
+    "The role is important in the play.",
+    [
+     "the role",
+     "important",
+     "in",
+     "the play"
+    ]
+   ],
+   [
+    "The employee's role in the company is clear.",
+    [
+     "the role of",
+     "the employee",
+     "clear",
+     "in",
+     "the company"
+    ]
+   ],
+   [
+    "The actor played a big role.",
+    [
+     "played",
+     "the actor",
+     "a role",
+     "big"
+    ]
+   ]
+  ],
+  "1245": [
+   [
+    "The responsibility is great for the director.",
+    [
+     "the responsibility",
+     "great",
+     "on",
+     "the director"
+    ]
+   ],
+   [
+    "The parents' responsibility lies in upbringing.",
+    [
+     "the responsibility of",
+     "the parents",
+     "in",
+     "the upbringing"
+    ]
+   ],
+   [
+    "The man accepted the responsibility bravely.",
+    [
+     "accepted",
+     "the man",
+     "the responsibility",
+     "with courage"
+    ]
+   ]
+  ],
+  "1246": [
+   [
+    "The possibility to learn exists.",
+    [
+     "the possibility",
+     "available",
+     "for the learning"
+    ]
+   ],
+   [
+    "The possibility of travel is near.",
+    [
+     "the possibility of",
+     "the travel",
+     "near"
+    ]
+   ],
+   [
+    "He mentioned the possibility in the speech.",
+    [
+     "he mentioned",
+     "the possibility",
+     "in",
+     "the speech"
+    ]
+   ]
+  ],
+  "1247": [
+   [
+    "The ability is great at work.",
+    [
+     "the ability",
+     "great",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The army's capability is strong.",
+    [
+     "the capability of",
+     "the army",
+     "strong"
+    ]
+   ],
+   [
+    "The ability increased after the training.",
+    [
+     "increased",
+     "the ability",
+     "after",
+     "the training"
+    ]
+   ]
+  ],
+  "1248": [
+   [
+    "The capacity is broad in the institution.",
+    [
+     "the capacity",
+     "wide",
+     "in",
+     "the institution"
+    ]
+   ],
+   [
+    "The worker's capability is known.",
+    [
+     "the capability of",
+     "the worker",
+     "known"
+    ]
+   ],
+   [
+    "The capability showed itself in the exam.",
+    [
+     "appeared",
+     "the capability",
+     "in",
+     "the exam"
+    ]
+   ]
+  ],
+  "1249": [
+   [
+    "The talents are numerous in the child.",
+    [
+     "the talents",
+     "many",
+     "in",
+     "the child"
+    ]
+   ],
+   [
+    "The artist's talents are clear.",
+    [
+     "the talents of",
+     "the artist",
+     "clear"
+    ]
+   ],
+   [
+    "We developed the talents through training.",
+    [
+     "we developed",
+     "the talents",
+     "through the training"
+    ]
+   ]
+  ],
+  "1250": [
+   [
+    "Talent is rare among people.",
+    [
+     "the talent",
+     "rare",
+     "in",
+     "the people"
+    ]
+   ],
+   [
+    "His reading talent is clear.",
+    [
+     "the talent of",
+     "the reading",
+     "clear",
+     "in him"
+    ]
+   ],
+   [
+    "The teacher discovered the talent in the child.",
+    [
+     "discovered",
+     "the teacher",
+     "the talent",
+     "in",
+     "the child"
+    ]
+   ]
+  ]
+ }
+}
