@@ -1,0 +1,1641 @@
+{
+ "words": {
+  "1101": [
+   "ministry"
+  ],
+  "1102": [
+   "matter / affair"
+  ],
+  "1103": [
+   "attribute / quality"
+  ],
+  "1104": [
+   "hall"
+  ],
+  "1105": [
+   "bucket"
+  ],
+  "1106": [
+   "broom"
+  ],
+  "1107": [
+   "hail"
+  ],
+  "1108": [
+   "flood"
+  ],
+  "1109": [
+   "earthquake"
+  ],
+  "1110": [
+   "merchant"
+  ],
+  "1111": [
+   "butcher"
+  ],
+  "1112": [
+   "neighbors"
+  ],
+  "1113": [
+   "companion"
+  ],
+  "1114": [
+   "colleague"
+  ],
+  "1115": [
+   "partner"
+  ],
+  "1116": [
+   "tourist"
+  ],
+  "1117": [
+   "traveler"
+  ],
+  "1118": [
+   "passport"
+  ],
+  "1119": [
+   "port / harbor"
+  ],
+  "1120": [
+   "half"
+  ],
+  "1121": [
+   "third"
+  ],
+  "1122": [
+   "useful"
+  ],
+  "1123": [
+   "necessary"
+  ],
+  "1124": [
+   "suitable / appropriate"
+  ],
+  "1125": [
+   "modern / new"
+  ],
+  "1126": [
+   "entertaining / enjoyable"
+  ],
+  "1127": [
+   "wonderful / splendid"
+  ],
+  "1128": [
+   "capable / able"
+  ],
+  "1129": [
+   "wrong / mistaken"
+  ],
+  "1130": [
+   "high / raised"
+  ],
+  "1131": [
+   "sufficient / enough"
+  ],
+  "1132": [
+   "incomplete / deficient"
+  ],
+  "1133": [
+   "late / delayed"
+  ],
+  "1134": [
+   "unclear / mysterious"
+  ],
+  "1135": [
+   "alone / only"
+  ],
+  "1136": [
+   "specific / definite"
+  ],
+  "1137": [
+   "general"
+  ],
+  "1138": [
+   "external / foreign"
+  ],
+  "1139": [
+   "official"
+  ],
+  "1140": [
+   "lazy / sluggish"
+  ],
+  "1141": [
+   "valuable / precious"
+  ],
+  "1142": [
+   "impossible"
+  ],
+  "1143": [
+   "final / definitive"
+  ],
+  "1144": [
+   "last"
+  ],
+  "1145": [
+   "first"
+  ],
+  "1146": [
+   "always"
+  ],
+  "1147": [
+   "sometimes"
+  ],
+  "1148": [
+   "rarely"
+  ],
+  "1149": [
+   "behind"
+  ],
+  "1150": [
+   "behind / beyond"
+  ]
+ },
+ "sentences": {
+  "1101": [
+   [
+    "The ministry is near the market.",
+    [
+     "the ministry",
+     "near",
+     "from",
+     "the market"
+    ]
+   ],
+   [
+    "The Foreign Ministry runs the policy.",
+    [
+     "the ministry of",
+     "the foreign affairs",
+     "runs",
+     "the policy"
+    ]
+   ],
+   [
+    "The ministry worked diligently during the year.",
+    [
+     "worked",
+     "the ministry",
+     "with diligence",
+     "in",
+     "the year"
+    ]
+   ]
+  ],
+  "1102": [
+   [
+    "The private matter belongs to the citizen.",
+    [
+     "the matter",
+     "the private",
+     "to the citizen"
+    ]
+   ],
+   [
+    "The country's affairs matter to everyone.",
+    [
+     "the affair of",
+     "the country",
+     "important",
+     "to everyone"
+    ]
+   ],
+   [
+    "We discussed the matter in the meeting.",
+    [
+     "we discussed",
+     "the matter",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1103": [
+   [
+    "The attribute is clear in the book.",
+    [
+     "the attribute",
+     "clear",
+     "in",
+     "the book"
+    ]
+   ],
+   [
+    "The team's quality is strong in the game.",
+    [
+     "the quality of",
+     "the team",
+     "strong",
+     "in",
+     "the playing"
+    ]
+   ],
+   [
+    "We mentioned the attribute in the description.",
+    [
+     "we mentioned",
+     "the attribute",
+     "in",
+     "the description"
+    ]
+   ]
+  ],
+  "1104": [
+   [
+    "The hall is big in the center.",
+    [
+     "the hall",
+     "big",
+     "in",
+     "the center"
+    ]
+   ],
+   [
+    "The meeting hall is bright.",
+    [
+     "the hall of",
+     "the meeting",
+     "bright"
+    ]
+   ],
+   [
+    "We gathered in the big hall.",
+    [
+     "we gathered",
+     "in",
+     "the hall",
+     "the big"
+    ]
+   ]
+  ],
+  "1105": [
+   [
+    "The bucket is full of water.",
+    [
+     "the bucket",
+     "full",
+     "with the water"
+    ]
+   ],
+   [
+    "The well bucket is old.",
+    [
+     "the bucket of",
+     "the well",
+     "old"
+    ]
+   ],
+   [
+    "We filled the bucket from the well.",
+    [
+     "we filled",
+     "the bucket",
+     "from",
+     "the well"
+    ]
+   ]
+  ],
+  "1106": [
+   [
+    "The broom is in the corner.",
+    [
+     "the broom",
+     "in",
+     "the corner"
+    ]
+   ],
+   [
+    "The street broom is new.",
+    [
+     "the broom of",
+     "the road",
+     "new"
+    ]
+   ],
+   [
+    "We swept the house with the broom.",
+    [
+     "we swept",
+     "the house",
+     "with the broom"
+    ]
+   ]
+  ],
+  "1107": [
+   [
+    "The hail is big in winter.",
+    [
+     "the hail",
+     "big",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "Today's hail from the sky is heavy.",
+    [
+     "the hail of",
+     "the sky",
+     "strong",
+     "today"
+    ]
+   ],
+   [
+    "The hail fell on the ground.",
+    [
+     "fell",
+     "the hail",
+     "on",
+     "the earth"
+    ]
+   ]
+  ],
+  "1108": [
+   [
+    "The flood is dangerous in the village.",
+    [
+     "the flood",
+     "dangerous",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "This year's river flood is big.",
+    [
+     "the flood of",
+     "the river",
+     "big",
+     "this",
+     "the year"
+    ]
+   ],
+   [
+    "The flood reached the fields.",
+    [
+     "extended",
+     "the flood",
+     "to",
+     "the fields"
+    ]
+   ]
+  ],
+  "1109": [
+   [
+    "The earthquake is strong in the city.",
+    [
+     "the earthquake",
+     "strong",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The morning earthquake frightened the people.",
+    [
+     "the earthquake of",
+     "the morning",
+     "frightened",
+     "the people"
+    ]
+   ],
+   [
+    "The scientists recorded the earthquake with the instruments.",
+    [
+     "recorded",
+     "the scientists",
+     "the earthquake",
+     "with the instruments"
+    ]
+   ]
+  ],
+  "1110": [
+   [
+    "The merchant sells goods at the market.",
+    [
+     "the merchant",
+     "sells",
+     "the goods",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The wheat merchant is rich.",
+    [
+     "the merchant of",
+     "the wheat",
+     "rich"
+    ]
+   ],
+   [
+    "The merchant drank coffee in the café.",
+    [
+     "drank",
+     "the merchant",
+     "the coffee",
+     "in",
+     "the café"
+    ]
+   ]
+  ],
+  "1111": [
+   [
+    "The butcher cuts the meat in the shop.",
+    [
+     "the butcher",
+     "cuts",
+     "the meat",
+     "in",
+     "the shop"
+    ]
+   ],
+   [
+    "The market butcher is well known.",
+    [
+     "the butcher of",
+     "the market",
+     "known"
+    ]
+   ],
+   [
+    "We bought the meat from the butcher.",
+    [
+     "we bought",
+     "the meat",
+     "from",
+     "the butcher"
+    ]
+   ]
+  ],
+  "1112": [
+   [
+    "The neighbors visit us at the festival.",
+    [
+     "the neighbors",
+     "visit us",
+     "in",
+     "the festival"
+    ]
+   ],
+   [
+    "The house neighbors are friendly.",
+    [
+     "the neighbors of",
+     "the house",
+     "welcoming"
+    ]
+   ],
+   [
+    "We cooperate with the neighbors in the neighborhood.",
+    [
+     "we cooperate",
+     "with",
+     "the neighbors",
+     "in",
+     "the neighborhood"
+    ]
+   ]
+  ],
+  "1113": [
+   [
+    "The companion is loyal in hardship.",
+    [
+     "the companion",
+     "loyal",
+     "in",
+     "the hardship"
+    ]
+   ],
+   [
+    "The travel companion is pleasant.",
+    [
+     "the companion of",
+     "the travel",
+     "enjoyable"
+    ]
+   ],
+   [
+    "The companion lived with us in the house.",
+    [
+     "lived",
+     "the companion",
+     "with us",
+     "in",
+     "the house"
+    ]
+   ]
+  ],
+  "1114": [
+   [
+    "The colleague is sick today.",
+    [
+     "the colleague",
+     "sick",
+     "today"
+    ]
+   ],
+   [
+    "The work colleague is diligent.",
+    [
+     "the colleague of",
+     "the work",
+     "diligent"
+    ]
+   ],
+   [
+    "The colleague met the director in the morning.",
+    [
+     "met",
+     "the colleague",
+     "the director",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1115": [
+   [
+    "The partner works with the farmer.",
+    [
+     "the partner",
+     "works",
+     "with",
+     "the farmer"
+    ]
+   ],
+   [
+    "The project partner is active.",
+    [
+     "the partner of",
+     "the project",
+     "active"
+    ]
+   ],
+   [
+    "The man chose a trustworthy partner.",
+    [
+     "chose",
+     "the man",
+     "a partner",
+     "trustworthy"
+    ]
+   ]
+  ],
+  "1116": [
+   [
+    "The tourist strolls through the city.",
+    [
+     "the tourist",
+     "strolls",
+     "through",
+     "the city"
+    ]
+   ],
+   [
+    "The tourist from Japan arrived in summer.",
+    [
+     "the tourist",
+     "from Japan",
+     "arrived",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "We saw the tourist in the museum.",
+    [
+     "we saw",
+     "the tourist",
+     "in",
+     "the museum"
+    ]
+   ]
+  ],
+  "1117": [
+   [
+    "The traveler waits for the train at the station.",
+    [
+     "the traveler",
+     "waits",
+     "the train",
+     "in",
+     "the station"
+    ]
+   ],
+   [
+    "The morning traveler arrived early.",
+    [
+     "the traveler of",
+     "the morning",
+     "arrived",
+     "early"
+    ]
+   ],
+   [
+    "We helped the traveler carry the bag.",
+    [
+     "we helped",
+     "the traveler",
+     "in",
+     "the carrying of",
+     "the bag"
+    ]
+   ]
+  ],
+  "1118": [
+   [
+    "The passport is necessary for the trip.",
+    [
+     "the passport",
+     "necessary",
+     "for the travel"
+    ]
+   ],
+   [
+    "The passport is new.",
+    [
+     "the passport of",
+     "the travel",
+     "new"
+    ]
+   ],
+   [
+    "We showed the passport to the official.",
+    [
+     "we showed",
+     "the passport",
+     "to the official"
+    ]
+   ]
+  ],
+  "1119": [
+   [
+    "The port is full of ships.",
+    [
+     "the port",
+     "busy",
+     "with the ships"
+    ]
+   ],
+   [
+    "The ship's port is big.",
+    [
+     "the port of",
+     "the steamer",
+     "big"
+    ]
+   ],
+   [
+    "The ship docked in the port.",
+    [
+     "anchored",
+     "the ship",
+     "in",
+     "the port"
+    ]
+   ]
+  ],
+  "1120": [
+   [
+    "The first half of the book is good.",
+    [
+     "the half",
+     "the first",
+     "of",
+     "the book",
+     "good"
+    ]
+   ],
+   [
+    "Half of the order came in the morning.",
+    [
+     "the half of",
+     "the order",
+     "came",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "We ate half of the fruit.",
+    [
+     "we ate",
+     "the half",
+     "of",
+     "the fruit"
+    ]
+   ]
+  ],
+  "1121": [
+   [
+    "The last third of the lesson is hard.",
+    [
+     "the third",
+     "the last",
+     "hard",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "A third of the semester passed quickly.",
+    [
+     "a third of",
+     "the semester",
+     "passed",
+     "quickly"
+    ]
+   ],
+   [
+    "We read a third of the book at night.",
+    [
+     "we read",
+     "a third of",
+     "the book",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "1122": [
+   [
+    "The book is useful to the students.",
+    [
+     "the book",
+     "useful",
+     "for the students"
+    ]
+   ],
+   [
+    "The lesson was very useful.",
+    [
+     "was",
+     "the lesson",
+     "useful",
+     "very"
+    ]
+   ],
+   [
+    "This project is useful for everyone.",
+    [
+     "this",
+     "the project",
+     "useful",
+     "for everyone"
+    ]
+   ]
+  ],
+  "1123": [
+   [
+    "Water is necessary for life.",
+    [
+     "the water",
+     "necessary",
+     "for the life"
+    ]
+   ],
+   [
+    "The passport was necessary for the trip.",
+    [
+     "was",
+     "the passport",
+     "necessary",
+     "for the travel"
+    ]
+   ],
+   [
+    "This work is necessary for success.",
+    [
+     "this",
+     "the work",
+     "necessary",
+     "for the success"
+    ]
+   ]
+  ],
+  "1124": [
+   [
+    "The time is suitable for the meeting.",
+    [
+     "the time",
+     "suitable",
+     "for the meeting"
+    ]
+   ],
+   [
+    "The clothing was appropriate for the weather.",
+    [
+     "was",
+     "the garment",
+     "suitable",
+     "for the weather"
+    ]
+   ],
+   [
+    "This topic is suitable for the lesson.",
+    [
+     "this",
+     "the topic",
+     "suitable",
+     "for the lesson"
+    ]
+   ]
+  ],
+  "1125": [
+   [
+    "The house is modern in the neighborhood.",
+    [
+     "the house",
+     "modern",
+     "in",
+     "the neighborhood"
+    ]
+   ],
+   [
+    "The phone was modern and fast.",
+    [
+     "was",
+     "the phone",
+     "modern",
+     "and fast"
+    ]
+   ],
+   [
+    "This shopping center is modern.",
+    [
+     "this",
+     "the center",
+     "the commercial",
+     "modern"
+    ]
+   ]
+  ],
+  "1126": [
+   [
+    "The story is entertaining for the children.",
+    [
+     "the story",
+     "entertaining",
+     "for the children"
+    ]
+   ],
+   [
+    "The film was very entertaining.",
+    [
+     "was",
+     "the film",
+     "entertaining",
+     "very"
+    ]
+   ],
+   [
+    "This book is enjoyable to read.",
+    [
+     "this",
+     "the book",
+     "enjoyable",
+     "in",
+     "the reading"
+    ]
+   ]
+  ],
+  "1127": [
+   [
+    "The view from the mountain is wonderful.",
+    [
+     "the view",
+     "wonderful",
+     "from",
+     "the mountain"
+    ]
+   ],
+   [
+    "The work was splendid at the exhibition.",
+    [
+     "was",
+     "the work",
+     "splendid",
+     "in",
+     "the exhibition"
+    ]
+   ],
+   [
+    "This day is wonderful on the trip.",
+    [
+     "this",
+     "the day",
+     "wonderful",
+     "in",
+     "the trip"
+    ]
+   ]
+  ],
+  "1128": [
+   [
+    "The man is capable of working.",
+    [
+     "the man",
+     "capable",
+     "of",
+     "the work"
+    ]
+   ],
+   [
+    "The doctor was able to treat.",
+    [
+     "was",
+     "the doctor",
+     "capable",
+     "of",
+     "the treating"
+    ]
+   ],
+   [
+    "This employee is able to bear responsibility.",
+    [
+     "this",
+     "the employee",
+     "capable",
+     "of",
+     "the bearing"
+    ]
+   ]
+  ],
+  "1129": [
+   [
+    "The answer is wrong in the exam.",
+    [
+     "the answer",
+     "wrong",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "The opinion was wrong at the beginning.",
+    [
+     "was",
+     "the opinion",
+     "wrong",
+     "in",
+     "the beginning"
+    ]
+   ],
+   [
+    "This road is wrong for the trip.",
+    [
+     "this",
+     "the road",
+     "wrong",
+     "for the travel"
+    ]
+   ]
+  ],
+  "1130": [
+   [
+    "The building is tall in the city.",
+    [
+     "the building",
+     "tall",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The price was high this month.",
+    [
+     "was",
+     "the price",
+     "high",
+     "this",
+     "the month"
+    ]
+   ],
+   [
+    "This spot is elevated above the ground.",
+    [
+     "this",
+     "the place",
+     "elevated",
+     "above",
+     "the ground"
+    ]
+   ]
+  ],
+  "1131": [
+   [
+    "The time is enough for the work.",
+    [
+     "the time",
+     "sufficient",
+     "for the work"
+    ]
+   ],
+   [
+    "The food was enough for everyone.",
+    [
+     "was",
+     "the food",
+     "sufficient",
+     "for everyone"
+    ]
+   ],
+   [
+    "This answer is sufficient for the question.",
+    [
+     "this",
+     "the answer",
+     "sufficient",
+     "for the question"
+    ]
+   ]
+  ],
+  "1132": [
+   [
+    "The answer is incomplete on the sheet.",
+    [
+     "the answer",
+     "incomplete",
+     "on",
+     "the sheet"
+    ]
+   ],
+   [
+    "The number was incomplete in the list.",
+    [
+     "was",
+     "the number",
+     "incomplete",
+     "in",
+     "the list"
+    ]
+   ],
+   [
+    "This book is incomplete in the library.",
+    [
+     "this",
+     "the book",
+     "incomplete",
+     "in",
+     "the library"
+    ]
+   ]
+  ],
+  "1133": [
+   [
+    "The train is delayed at the station.",
+    [
+     "the train",
+     "late",
+     "in",
+     "the station"
+    ]
+   ],
+   [
+    "The student was late to the lesson.",
+    [
+     "was",
+     "the student",
+     "late",
+     "for",
+     "the lesson"
+    ]
+   ],
+   [
+    "This news is late in the newspaper.",
+    [
+     "this",
+     "the news",
+     "late",
+     "in",
+     "the newspaper"
+    ]
+   ]
+  ],
+  "1134": [
+   [
+    "The matter is unclear to everyone.",
+    [
+     "the matter",
+     "unclear",
+     "for everyone"
+    ]
+   ],
+   [
+    "The speech was unclear in the sermon.",
+    [
+     "was",
+     "the speech",
+     "unclear",
+     "in",
+     "the sermon"
+    ]
+   ],
+   [
+    "This topic is mysterious in the book.",
+    [
+     "this",
+     "the topic",
+     "mysterious",
+     "in",
+     "the book"
+    ]
+   ]
+  ],
+  "1135": [
+   [
+    "The man is alone in the house.",
+    [
+     "the man",
+     "alone",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "The child was alone in the garden.",
+    [
+     "was",
+     "the child",
+     "alone",
+     "in",
+     "the garden"
+    ]
+   ],
+   [
+    "This seat is the only one in the row.",
+    [
+     "this",
+     "the seat",
+     "the only",
+     "in",
+     "the row"
+    ]
+   ]
+  ],
+  "1136": [
+   [
+    "The time is set for the meeting.",
+    [
+     "the time",
+     "fixed",
+     "for the meeting"
+    ]
+   ],
+   [
+    "The topic was specified in the program.",
+    [
+     "was",
+     "the topic",
+     "specified",
+     "in",
+     "the program"
+    ]
+   ],
+   [
+    "This amount is specified in the document.",
+    [
+     "this",
+     "the amount",
+     "specified",
+     "in",
+     "the document"
+    ]
+   ]
+  ],
+  "1137": [
+   [
+    "The statement is general in the speech.",
+    [
+     "the statement",
+     "general",
+     "in",
+     "the speech"
+    ]
+   ],
+   [
+    "The opinion was general in the discussion.",
+    [
+     "was",
+     "the opinion",
+     "general",
+     "in",
+     "the discussion"
+    ]
+   ],
+   [
+    "This matter is general for all people.",
+    [
+     "this",
+     "the matter",
+     "general",
+     "for all",
+     "the people"
+    ]
+   ]
+  ],
+  "1138": [
+   [
+    "The wall is on the outside of the building.",
+    [
+     "the wall",
+     "external",
+     "in",
+     "the building"
+    ]
+   ],
+   [
+    "The student was an external student at the school.",
+    [
+     "was",
+     "the student",
+     "external",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "This matter concerns foreign countries.",
+    [
+     "this",
+     "the matter",
+     "external",
+     "from",
+     "the country"
+    ]
+   ]
+  ],
+  "1139": [
+   [
+    "The news is official from the government.",
+    [
+     "the news",
+     "official",
+     "from",
+     "the government"
+    ]
+   ],
+   [
+    "The decision was official in the meeting.",
+    [
+     "was",
+     "the decision",
+     "official",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "This book is official at the school.",
+    [
+     "this",
+     "the book",
+     "official",
+     "in",
+     "the school"
+    ]
+   ]
+  ],
+  "1140": [
+   [
+    "The student is lazy in the lesson.",
+    [
+     "the student",
+     "lazy",
+     "in",
+     "the lesson"
+    ]
+   ],
+   [
+    "The worker was sluggish these days.",
+    [
+     "was",
+     "the worker",
+     "sluggish",
+     "these",
+     "the days"
+    ]
+   ],
+   [
+    "This boy is lazy at home.",
+    [
+     "this",
+     "the boy",
+     "lazy",
+     "in",
+     "the house"
+    ]
+   ]
+  ],
+  "1141": [
+   [
+    "The book is valuable in the library.",
+    [
+     "the book",
+     "valuable",
+     "in",
+     "the library"
+    ]
+   ],
+   [
+    "Time was precious on the trip.",
+    [
+     "was",
+     "the time",
+     "precious",
+     "in",
+     "the travel"
+    ]
+   ],
+   [
+    "This gift is valuable at the festival.",
+    [
+     "this",
+     "the gift",
+     "valuable",
+     "in",
+     "the festival"
+    ]
+   ]
+  ],
+  "1142": [
+   [
+    "The thing is impossible at work.",
+    [
+     "the matter",
+     "impossible",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The trip was impossible in the storm.",
+    [
+     "was",
+     "the travel",
+     "impossible",
+     "in",
+     "the storm"
+    ]
+   ],
+   [
+    "This solution is impossible at the beginning.",
+    [
+     "this",
+     "the solution",
+     "impossible",
+     "in",
+     "the beginning"
+    ]
+   ]
+  ],
+  "1143": [
+   [
+    "The decision is final in the meeting.",
+    [
+     "the decision",
+     "final",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The answer was final in the speech.",
+    [
+     "was",
+     "the answer",
+     "final",
+     "in",
+     "the speech"
+    ]
+   ],
+   [
+    "This position is final in the war.",
+    [
+     "this",
+     "the stance",
+     "final",
+     "in",
+     "the war"
+    ]
+   ]
+  ],
+  "1144": [
+   [
+    "The day is the last of the festival days.",
+    [
+     "the day",
+     "the last of",
+     "days of",
+     "the festival"
+    ]
+   ],
+   [
+    "The class was the last at the school.",
+    [
+     "was",
+     "the class",
+     "the last",
+     "class",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "This is the last house in the neighborhood.",
+    [
+     "this",
+     "is",
+     "the house",
+     "the last",
+     "in",
+     "the neighborhood"
+    ]
+   ]
+  ],
+  "1145": [
+   [
+    "The day is the first of the spring days.",
+    [
+     "the day",
+     "the first of",
+     "days of",
+     "the spring"
+    ]
+   ],
+   [
+    "The student was the first winner in the competition.",
+    [
+     "was",
+     "the student",
+     "the first",
+     "winner",
+     "in",
+     "the competition"
+    ]
+   ],
+   [
+    "This is the first lesson in the book.",
+    [
+     "this",
+     "is",
+     "the lesson",
+     "the first",
+     "in",
+     "the book"
+    ]
+   ]
+  ],
+  "1146": [
+   [
+    "The man always works in the field.",
+    [
+     "works",
+     "the man",
+     "always",
+     "in",
+     "the field"
+    ]
+   ],
+   [
+    "The woman was always in the kitchen.",
+    [
+     "was",
+     "the woman",
+     "always",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "We always take care of cleanliness.",
+    [
+     "we take care",
+     "always",
+     "of",
+     "the cleanliness"
+    ]
+   ]
+  ],
+  "1147": [
+   [
+    "He sometimes visits us on vacation.",
+    [
+     "he visits us",
+     "sometimes",
+     "in",
+     "the vacation"
+    ]
+   ],
+   [
+    "We sometimes step back at work.",
+    [
+     "we step back",
+     "sometimes",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The man sometimes forgot the time.",
+    [
+     "was",
+     "the man",
+     "sometimes",
+     "forgot",
+     "the time"
+    ]
+   ]
+  ],
+  "1148": [
+   [
+    "It rarely rains in this town.",
+    [
+     "it rains",
+     "rarely",
+     "in",
+     "this",
+     "the town"
+    ]
+   ],
+   [
+    "We rarely visit grandfather in winter.",
+    [
+     "we visit",
+     "the grandfather",
+     "rarely",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "He rarely spoke in the meeting.",
+    [
+     "used to",
+     "speak",
+     "rarely",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1149": [
+   [
+    "The house is behind the garden.",
+    [
+     "the house",
+     "behind",
+     "the garden"
+    ]
+   ],
+   [
+    "The man stood behind the door.",
+    [
+     "stood",
+     "the man",
+     "behind",
+     "the door"
+    ]
+   ],
+   [
+    "Behind the mountain is a small village.",
+    [
+     "behind",
+     "the mountain",
+     "a village",
+     "small"
+    ]
+   ]
+  ],
+  "1150": [
+   [
+    "Behind the river are many trees.",
+    [
+     "behind",
+     "the river",
+     "trees",
+     "many"
+    ]
+   ],
+   [
+    "The boy stood behind his father.",
+    [
+     "stood",
+     "the boy",
+     "behind",
+     "his father"
+    ]
+   ],
+   [
+    "Behind the door are many keys.",
+    [
+     "behind",
+     "the door",
+     "keys",
+     "many"
+    ]
+   ]
+  ]
+ }
+}

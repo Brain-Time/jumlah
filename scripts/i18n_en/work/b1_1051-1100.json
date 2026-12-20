@@ -1,0 +1,1571 @@
+{
+ "words": {
+  "1051": [
+   "method / way"
+  ],
+  "1052": [
+   "relationship"
+  ],
+  "1053": [
+   "friendship"
+  ],
+  "1054": [
+   "enmity"
+  ],
+  "1055": [
+   "product"
+  ],
+  "1056": [
+   "telephone"
+  ],
+  "1057": [
+   "test / exam"
+  ],
+  "1058": [
+   "advice"
+  ],
+  "1059": [
+   "newspaper"
+  ],
+  "1060": [
+   "council / assembly"
+  ],
+  "1061": [
+   "meeting / gathering"
+  ],
+  "1062": [
+   "citizen"
+  ],
+  "1063": [
+   "invitation"
+  ],
+  "1064": [
+   "dinner"
+  ],
+  "1065": [
+   "breakfast"
+  ],
+  "1066": [
+   "party / celebration"
+  ],
+  "1067": [
+   "wedding"
+  ],
+  "1068": [
+   "knife"
+  ],
+  "1069": [
+   "fork"
+  ],
+  "1070": [
+   "plate / dish"
+  ],
+  "1071": [
+   "fan"
+  ],
+  "1072": [
+   "meal"
+  ],
+  "1073": [
+   "cup"
+  ],
+  "1074": [
+   "milk"
+  ],
+  "1075": [
+   "juice"
+  ],
+  "1076": [
+   "concept"
+  ],
+  "1077": [
+   "piece of information"
+  ],
+  "1078": [
+   "experience"
+  ],
+  "1079": [
+   "rule / base"
+  ],
+  "1080": [
+   "principle"
+  ],
+  "1081": [
+   "theory"
+  ],
+  "1082": [
+   "experiment / experience"
+  ],
+  "1083": [
+   "step / degree"
+  ],
+  "1084": [
+   "phase / stage"
+  ],
+  "1085": [
+   "unit / unity"
+  ],
+  "1086": [
+   "kind / type"
+  ],
+  "1087": [
+   "amount / quantity"
+  ],
+  "1088": [
+   "number"
+  ],
+  "1089": [
+   "source"
+  ],
+  "1090": [
+   "value"
+  ],
+  "1091": [
+   "ceiling / roof"
+  ],
+  "1092": [
+   "floor / storey"
+  ],
+  "1093": [
+   "direction"
+  ],
+  "1094": [
+   "height / altitude"
+  ],
+  "1095": [
+   "horizon"
+  ],
+  "1096": [
+   "space"
+  ],
+  "1097": [
+   "stomach"
+  ],
+  "1098": [
+   "strength / power"
+  ],
+  "1099": [
+   "pain"
+  ],
+  "1100": [
+   "sleep"
+  ]
+ },
+ "sentences": {
+  "1051": [
+   [
+    "The method is easy to learn.",
+    [
+     "the method",
+     "easy",
+     "for the learning"
+    ]
+   ],
+   [
+    "The teaching method is important.",
+    [
+     "the method of",
+     "the teaching",
+     "important"
+    ]
+   ],
+   [
+    "We looked for a better method.",
+    [
+     "we looked",
+     "for",
+     "a method",
+     "better"
+    ]
+   ]
+  ],
+  "1052": [
+   [
+    "The relationship between the two is strong.",
+    [
+     "the relationship",
+     "between the two of them",
+     "strong"
+    ]
+   ],
+   [
+    "The friendship lasts.",
+    [
+     "the relationship of",
+     "the friendship",
+     "lasts"
+    ]
+   ],
+   [
+    "The relationship between the neighbors improved.",
+    [
+     "improved",
+     "the relationship",
+     "between",
+     "the neighbors"
+    ]
+   ]
+  ],
+  "1053": [
+   [
+    "Friendship is precious in life.",
+    [
+     "the friendship",
+     "precious",
+     "in",
+     "the life"
+    ]
+   ],
+   [
+    "The friendship between the students is strong.",
+    [
+     "the friendship",
+     "between",
+     "the students",
+     "strong"
+    ]
+   ],
+   [
+    "We build friendship on trust.",
+    [
+     "we build",
+     "the friendship",
+     "on",
+     "the trust"
+    ]
+   ]
+  ],
+  "1054": [
+   [
+    "Enmity is harmful to everyone.",
+    [
+     "the enmity",
+     "harmful",
+     "to everyone"
+    ]
+   ],
+   [
+    "The enmity between the two families is old.",
+    [
+     "the enmity",
+     "between",
+     "the two families",
+     "old"
+    ]
+   ],
+   [
+    "The enmity ended after the reconciliation.",
+    [
+     "ended",
+     "the enmity",
+     "after",
+     "the reconciliation"
+    ]
+   ]
+  ],
+  "1055": [
+   [
+    "The product is new on the market.",
+    [
+     "the product",
+     "new",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The company made a good product.",
+    [
+     "produced",
+     "the company",
+     "a product",
+     "good"
+    ]
+   ],
+   [
+    "The product is sold in all shops.",
+    [
+     "the product",
+     "is sold",
+     "in",
+     "all",
+     "the shops"
+    ]
+   ]
+  ],
+  "1056": [
+   [
+    "The phone rings in the morning.",
+    [
+     "the phone",
+     "rings",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The phone is new and fast.",
+    [
+     "the phone",
+     "new",
+     "and fast"
+    ]
+   ],
+   [
+    "The house phone is in the office.",
+    [
+     "the phone of",
+     "the house",
+     "in",
+     "the administration"
+    ]
+   ]
+  ],
+  "1057": [
+   [
+    "The test is easy this time.",
+    [
+     "the test",
+     "easy",
+     "this",
+     "the time"
+    ]
+   ],
+   [
+    "The language test is long.",
+    [
+     "the test of",
+     "the language",
+     "long"
+    ]
+   ],
+   [
+    "We passed the test with great effort.",
+    [
+     "we passed",
+     "in",
+     "the test",
+     "with effort",
+     "great"
+    ]
+   ]
+  ],
+  "1058": [
+   [
+    "The advice is useful to the student.",
+    [
+     "the advice",
+     "useful",
+     "to the student"
+    ]
+   ],
+   [
+    "The doctor's advice is important.",
+    [
+     "the advice of",
+     "the doctor",
+     "important"
+    ]
+   ],
+   [
+    "We took the advice in time.",
+    [
+     "we took",
+     "the advice",
+     "in",
+     "the time"
+    ]
+   ]
+  ],
+  "1059": [
+   [
+    "The newspaper comes out every day.",
+    [
+     "the newspaper",
+     "comes out",
+     "every",
+     "day"
+    ]
+   ],
+   [
+    "The new newspaper is important.",
+    [
+     "the newspaper",
+     "the new",
+     "important"
+    ]
+   ],
+   [
+    "We read the news in the newspaper.",
+    [
+     "we read",
+     "the news",
+     "in",
+     "the newspaper"
+    ]
+   ]
+  ],
+  "1060": [
+   [
+    "The council meets in the city.",
+    [
+     "the council",
+     "meets",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The town council is near the market.",
+    [
+     "the council of",
+     "the municipality",
+     "near",
+     "from",
+     "the market"
+    ]
+   ],
+   [
+    "The council met in the hall.",
+    [
+     "met",
+     "the council",
+     "in",
+     "the hall"
+    ]
+   ]
+  ],
+  "1061": [
+   [
+    "The meeting was long today.",
+    [
+     "the meeting",
+     "was",
+     "long",
+     "today"
+    ]
+   ],
+   [
+    "The family gathering is at home.",
+    [
+     "the gathering of",
+     "the family",
+     "in",
+     "the house"
+    ]
+   ],
+   [
+    "We attended the meeting in the morning.",
+    [
+     "we attended",
+     "the meeting",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1062": [
+   [
+    "The citizen pays the tax.",
+    [
+     "the citizen",
+     "pays",
+     "the tax"
+    ]
+   ],
+   [
+    "The citizens love their country.",
+    [
+     "the citizens",
+     "love",
+     "their country"
+    ]
+   ],
+   [
+    "The good citizen advises others.",
+    [
+     "the citizen",
+     "the good",
+     "advises",
+     "others"
+    ]
+   ]
+  ],
+  "1063": [
+   [
+    "The wedding invitation is old.",
+    [
+     "the invitation",
+     "to",
+     "the wedding",
+     "old"
+    ]
+   ],
+   [
+    "The friend's invitation came yesterday.",
+    [
+     "the invitation of",
+     "the friend",
+     "came",
+     "yesterday"
+    ]
+   ],
+   [
+    "We accepted the invitation without hesitation.",
+    [
+     "we accepted",
+     "the invitation",
+     "without",
+     "hesitation"
+    ]
+   ]
+  ],
+  "1064": [
+   [
+    "Dinner is ready in the kitchen.",
+    [
+     "the dinner",
+     "ready",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "The family's dinner is at seven.",
+    [
+     "the dinner of",
+     "the family",
+     "at",
+     "the seventh"
+    ]
+   ],
+   [
+    "The mother prepared dinner quickly.",
+    [
+     "prepared",
+     "the mother",
+     "the dinner",
+     "quickly"
+    ]
+   ]
+  ],
+  "1065": [
+   [
+    "Breakfast is early in the morning.",
+    [
+     "the breakfast",
+     "in",
+     "the morning",
+     "the early"
+    ]
+   ],
+   [
+    "The children's breakfast is at school.",
+    [
+     "the breakfast of",
+     "the children",
+     "in",
+     "the school"
+    ]
+   ],
+   [
+    "We ate breakfast together.",
+    [
+     "we ate",
+     "the breakfast",
+     "together"
+    ]
+   ]
+  ],
+  "1066": [
+   [
+    "The party is on the weekend.",
+    [
+     "the party",
+     "at",
+     "the end of",
+     "the week"
+    ]
+   ],
+   [
+    "The birthday party is lovely.",
+    [
+     "the party of",
+     "the festival of",
+     "the birth",
+     "beautiful"
+    ]
+   ],
+   [
+    "The friends' party is in the evening.",
+    [
+     "the party of",
+     "the friends",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1067": [
+   [
+    "The wedding is in a beautiful village.",
+    [
+     "the wedding",
+     "in",
+     "a village",
+     "beautiful"
+    ]
+   ],
+   [
+    "The brother's wedding is old and blessed.",
+    [
+     "the wedding of",
+     "the brother",
+     "old",
+     "and blessed"
+    ]
+   ],
+   [
+    "The wedding was in the summer month.",
+    [
+     "was",
+     "the wedding",
+     "in",
+     "the month of",
+     "the summer"
+    ]
+   ]
+  ],
+  "1068": [
+   [
+    "The knife is sharp in the kitchen.",
+    [
+     "the knife",
+     "sharp",
+     "in",
+     "the kitchen"
+    ]
+   ],
+   [
+    "The bread knife is big.",
+    [
+     "the knife of",
+     "the bread",
+     "big"
+    ]
+   ],
+   [
+    "We cut the bread with the knife.",
+    [
+     "we cut",
+     "the bread",
+     "with the knife"
+    ]
+   ]
+  ],
+  "1069": [
+   [
+    "The fork was put on the plate.",
+    [
+     "the fork",
+     "was put",
+     "on",
+     "the plate"
+    ]
+   ],
+   [
+    "The dinner fork is small.",
+    [
+     "the fork of",
+     "the eating",
+     "small"
+    ]
+   ],
+   [
+    "We ate with a fork in the restaurant.",
+    [
+     "we ate",
+     "with the fork",
+     "in",
+     "the restaurant"
+    ]
+   ]
+  ],
+  "1070": [
+   [
+    "The plate is full of food.",
+    [
+     "the plate",
+     "full",
+     "with the food"
+    ]
+   ],
+   [
+    "The fruit bowl is on the table.",
+    [
+     "the plate of",
+     "the fruit",
+     "on",
+     "the table"
+    ]
+   ],
+   [
+    "We put the plate in the sink.",
+    [
+     "we put",
+     "the plate",
+     "in",
+     "the sink"
+    ]
+   ]
+  ],
+  "1071": [
+   [
+    "The fan cools the room.",
+    [
+     "the fan",
+     "cools",
+     "the room"
+    ]
+   ],
+   [
+    "The ceiling fan spins fast.",
+    [
+     "the fan of",
+     "the ceiling",
+     "spins",
+     "quickly"
+    ]
+   ],
+   [
+    "We turned on the fan in the summer.",
+    [
+     "we turned on",
+     "the fan",
+     "in",
+     "the summer"
+    ]
+   ]
+  ],
+  "1072": [
+   [
+    "The meal is lunch at noon.",
+    [
+     "the meal",
+     "lunch",
+     "at",
+     "the noon"
+    ]
+   ],
+   [
+    "The evening meal is light.",
+    [
+     "the meal of",
+     "the evening",
+     "light"
+    ]
+   ],
+   [
+    "We bought a meal at the market.",
+    [
+     "we bought",
+     "a meal",
+     "from",
+     "the market"
+    ]
+   ]
+  ],
+  "1073": [
+   [
+    "The cup is small and beautiful.",
+    [
+     "the cup",
+     "small",
+     "and beautiful"
+    ]
+   ],
+   [
+    "The coffee cup is hot.",
+    [
+     "the cup of",
+     "the coffee",
+     "hot"
+    ]
+   ],
+   [
+    "We put the cup on the saucer.",
+    [
+     "we put",
+     "the cup",
+     "on",
+     "the tray"
+    ]
+   ]
+  ],
+  "1074": [
+   [
+    "The milk is fresh in the morning.",
+    [
+     "the milk",
+     "fresh",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "Cow's milk is good for children.",
+    [
+     "the milk of",
+     "the cow",
+     "useful",
+     "for the children"
+    ]
+   ],
+   [
+    "We drank milk with breakfast.",
+    [
+     "we drank",
+     "the milk",
+     "with",
+     "the breakfast"
+    ]
+   ]
+  ],
+  "1075": [
+   [
+    "The juice is cold in the fridge.",
+    [
+     "the juice",
+     "cold",
+     "in",
+     "the fridge"
+    ]
+   ],
+   [
+    "The orange juice is delicious.",
+    [
+     "the juice of",
+     "the oranges",
+     "delicious"
+    ]
+   ],
+   [
+    "We drank the juice in the summer.",
+    [
+     "we drank",
+     "the juice",
+     "in",
+     "the summer"
+    ]
+   ]
+  ],
+  "1076": [
+   [
+    "The concept is clear to the students.",
+    [
+     "the concept",
+     "clear",
+     "for",
+     "the students"
+    ]
+   ],
+   [
+    "The concept of freedom is broad.",
+    [
+     "the concept of",
+     "the freedom",
+     "broad"
+    ]
+   ],
+   [
+    "We explained the concept with examples.",
+    [
+     "we explained",
+     "the concept",
+     "with examples"
+    ]
+   ]
+  ],
+  "1077": [
+   [
+    "The information is correct and important.",
+    [
+     "the information",
+     "correct",
+     "and important"
+    ]
+   ],
+   [
+    "The travel information came early.",
+    [
+     "the information of",
+     "the travel",
+     "came",
+     "early"
+    ]
+   ],
+   [
+    "We collected the information from the internet.",
+    [
+     "we collected",
+     "the information",
+     "from",
+     "the internet"
+    ]
+   ]
+  ],
+  "1078": [
+   [
+    "Experience is important at work.",
+    [
+     "the experience",
+     "important",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The doctor's experience is long.",
+    [
+     "the experience of",
+     "the doctor",
+     "long"
+    ]
+   ],
+   [
+    "We gained experience from daily work.",
+    [
+     "we gained",
+     "the experience",
+     "from",
+     "the work",
+     "the daily"
+    ]
+   ]
+  ],
+  "1079": [
+   [
+    "The rule is written in the book.",
+    [
+     "the rule",
+     "written",
+     "in",
+     "the book"
+    ]
+   ],
+   [
+    "The grammar rule is clear.",
+    [
+     "the rule of",
+     "the grammar",
+     "clear"
+    ]
+   ],
+   [
+    "We understood the rule with an example.",
+    [
+     "we understood",
+     "the rule",
+     "with an example"
+    ]
+   ]
+  ],
+  "1080": [
+   [
+    "The principle is the basis of every job.",
+    [
+     "the principle",
+     "the basis of",
+     "every",
+     "work"
+    ]
+   ],
+   [
+    "The director's principle is clear to everyone.",
+    [
+     "the principle of",
+     "the director",
+     "clear",
+     "to everyone"
+    ]
+   ],
+   [
+    "We follow the principle at work.",
+    [
+     "we follow",
+     "the principle",
+     "in",
+     "the work"
+    ]
+   ]
+  ],
+  "1081": [
+   [
+    "The theory is old in the sciences.",
+    [
+     "the theory",
+     "old",
+     "in",
+     "the sciences"
+    ]
+   ],
+   [
+    "The learning theory is important.",
+    [
+     "the theory of",
+     "the learning",
+     "important"
+    ]
+   ],
+   [
+    "We studied the theory at the university.",
+    [
+     "we studied",
+     "the theory",
+     "at",
+     "the university"
+    ]
+   ]
+  ],
+  "1082": [
+   [
+    "The experiment is successful in the lab.",
+    [
+     "the experiment",
+     "successful",
+     "in",
+     "the laboratory"
+    ]
+   ],
+   [
+    "Work experience benefits young people.",
+    [
+     "the experience of",
+     "the work",
+     "benefits",
+     "the youth"
+    ]
+   ],
+   [
+    "We boldly took the plunge.",
+    [
+     "we plunged into",
+     "the experience",
+     "with courage"
+    ]
+   ]
+  ],
+  "1083": [
+   [
+    "The grade is high in the exam.",
+    [
+     "the grade",
+     "high",
+     "in",
+     "the exam"
+    ]
+   ],
+   [
+    "Today's temperature is high.",
+    [
+     "the degree of",
+     "the heat",
+     "high",
+     "today"
+    ]
+   ],
+   [
+    "We went down a step on the staircase.",
+    [
+     "we went down",
+     "a step",
+     "in",
+     "the staircase"
+    ]
+   ]
+  ],
+  "1084": [
+   [
+    "The first phase is important.",
+    [
+     "the phase",
+     "the first",
+     "important"
+    ]
+   ],
+   [
+    "The project phase is long.",
+    [
+     "the phase of",
+     "the project",
+     "long"
+    ]
+   ],
+   [
+    "The phase ended in success.",
+    [
+     "ended",
+     "the phase",
+     "with the success"
+    ]
+   ]
+  ],
+  "1085": [
+   [
+    "Unity is strong at work.",
+    [
+     "the unity",
+     "strong",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The medical unit is at the market.",
+    [
+     "the unit of",
+     "the medicine",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "We took part in the unit sincerely.",
+    [
+     "we took part",
+     "in",
+     "the unit",
+     "with sincerity"
+    ]
+   ]
+  ],
+  "1086": [
+   [
+    "The new type is in demand on the market.",
+    [
+     "the type",
+     "the new",
+     "in demand",
+     "in",
+     "the market"
+    ]
+   ],
+   [
+    "The fruit variety is delicious.",
+    [
+     "the type of",
+     "the fruit",
+     "delicious"
+    ]
+   ],
+   [
+    "What kind of animal is this?",
+    [
+     "what",
+     "this",
+     "the type",
+     "of",
+     "the animals"
+    ]
+   ]
+  ],
+  "1087": [
+   [
+    "The amount is known in the document.",
+    [
+     "the amount",
+     "known",
+     "in",
+     "the document"
+    ]
+   ],
+   [
+    "The sum of money is large.",
+    [
+     "the amount of",
+     "the money",
+     "large"
+    ]
+   ],
+   [
+    "We determined the amount precisely.",
+    [
+     "we determined",
+     "the amount",
+     "with precision"
+    ]
+   ]
+  ],
+  "1088": [
+   [
+    "The number is large in the week.",
+    [
+     "the number",
+     "large",
+     "in",
+     "the week"
+    ]
+   ],
+   [
+    "The number of students grows every year.",
+    [
+     "the number of",
+     "the students",
+     "increases",
+     "every",
+     "year"
+    ]
+   ],
+   [
+    "He told us the number of those present.",
+    [
+     "he told us",
+     "about the number of",
+     "the attendees"
+    ]
+   ]
+  ],
+  "1089": [
+   [
+    "The source in the news is reliable.",
+    [
+     "the source",
+     "reliable",
+     "about it",
+     "in",
+     "the news"
+    ]
+   ],
+   [
+    "The water source is clean.",
+    [
+     "the source of",
+     "the water",
+     "clean"
+    ]
+   ],
+   [
+    "We cited the source in the research.",
+    [
+     "we cited",
+     "the source",
+     "in",
+     "the research"
+    ]
+   ]
+  ],
+  "1090": [
+   [
+    "Value is important in life.",
+    [
+     "the value",
+     "important",
+     "in",
+     "the life"
+    ]
+   ],
+   [
+    "The value of the book is high.",
+    [
+     "the value of",
+     "the book",
+     "high"
+    ]
+   ],
+   [
+    "We estimated the value with a careful calculation.",
+    [
+     "we estimated",
+     "the value",
+     "with a calculation",
+     "careful"
+    ]
+   ]
+  ],
+  "1091": [
+   [
+    "The ceiling is high in the hall.",
+    [
+     "the ceiling",
+     "high",
+     "in",
+     "the hall"
+    ]
+   ],
+   [
+    "The roof of the house is solid.",
+    [
+     "the roof of",
+     "the house",
+     "solid"
+    ]
+   ],
+   [
+    "We painted the ceiling white.",
+    [
+     "we painted",
+     "the ceiling",
+     "with the color",
+     "white"
+    ]
+   ]
+  ],
+  "1092": [
+   [
+    "The first floor is for the employees.",
+    [
+     "the floor",
+     "the first",
+     "reserved",
+     "for the employees"
+    ]
+   ],
+   [
+    "The residential floor is upstairs.",
+    [
+     "the floor of",
+     "the residence",
+     "in",
+     "the height"
+    ]
+   ],
+   [
+    "We went down to the lower floor.",
+    [
+     "we went down",
+     "to",
+     "the floor",
+     "the lower"
+    ]
+   ]
+  ],
+  "1093": [
+   [
+    "The direction is east.",
+    [
+     "the direction",
+     "to",
+     "the east"
+    ]
+   ],
+   [
+    "Today's wind direction is north.",
+    [
+     "the direction of",
+     "the wind",
+     "northern",
+     "today"
+    ]
+   ],
+   [
+    "The direction changed after the exhibition.",
+    [
+     "changed",
+     "the direction",
+     "after",
+     "the exhibition"
+    ]
+   ]
+  ],
+  "1094": [
+   [
+    "The altitude increases on the mountain.",
+    [
+     "the height",
+     "increases",
+     "in",
+     "the mountain"
+    ]
+   ],
+   [
+    "The height of the building is great.",
+    [
+     "the height of",
+     "the building",
+     "great"
+    ]
+   ],
+   [
+    "We measured the height in meters.",
+    [
+     "we measured",
+     "the height",
+     "in meters"
+    ]
+   ]
+  ],
+  "1095": [
+   [
+    "The horizon is wide from the mountain.",
+    [
+     "the horizon",
+     "wide",
+     "from",
+     "the mountain"
+    ]
+   ],
+   [
+    "The ship's horizon stretches over the sea.",
+    [
+     "the horizon of",
+     "the ship",
+     "stretching",
+     "in",
+     "the sea"
+    ]
+   ],
+   [
+    "We saw the horizon from the window.",
+    [
+     "we saw",
+     "the horizon",
+     "from",
+     "the window"
+    ]
+   ]
+  ],
+  "1096": [
+   [
+    "Space is vast without limits.",
+    [
+     "the space",
+     "vast",
+     "without",
+     "limits"
+    ]
+   ],
+   [
+    "The space of the room is spacious.",
+    [
+     "the space of",
+     "the room",
+     "spacious"
+    ]
+   ],
+   [
+    "The plane flies in the airspace.",
+    [
+     "flies",
+     "the airplane",
+     "in",
+     "the space"
+    ]
+   ]
+  ],
+  "1097": [
+   [
+    "The stomach takes in food calmly.",
+    [
+     "the stomach",
+     "accepts",
+     "the food",
+     "calmly"
+    ]
+   ],
+   [
+    "The man's stomach is strong.",
+    [
+     "the stomach of",
+     "the man",
+     "strong"
+    ]
+   ],
+   [
+    "The stomach hurt the man at night.",
+    [
+     "hurt",
+     "the stomach",
+     "the man",
+     "in",
+     "the night"
+    ]
+   ]
+  ],
+  "1098": [
+   [
+    "Strength helps with work.",
+    [
+     "the strength",
+     "helps",
+     "with",
+     "the work"
+    ]
+   ],
+   [
+    "The strength of the army is great.",
+    [
+     "the strength of",
+     "the army",
+     "great"
+    ]
+   ],
+   [
+    "We gained strength through sport.",
+    [
+     "we gained",
+     "the strength",
+     "from",
+     "the sport"
+    ]
+   ]
+  ],
+  "1099": [
+   [
+    "The pain is strong in the hand.",
+    [
+     "the pain",
+     "severe",
+     "in",
+     "the hand"
+    ]
+   ],
+   [
+    "A headache prevents sleep.",
+    [
+     "the pain of",
+     "the head",
+     "prevents",
+     "the sleep"
+    ]
+   ],
+   [
+    "The man felt pain in his side.",
+    [
+     "felt",
+     "the man",
+     "the pain",
+     "in",
+     "the side"
+    ]
+   ]
+  ],
+  "1100": [
+   [
+    "Sleep is important for health.",
+    [
+     "the sleep",
+     "important",
+     "for the health"
+    ]
+   ],
+   [
+    "The child's sleep is deep at night.",
+    [
+     "the sleep of",
+     "the child",
+     "deep",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "We rested through quiet sleep.",
+    [
+     "we rested",
+     "with the sleep",
+     "the quiet"
+    ]
+   ]
+  ]
+ }
+}

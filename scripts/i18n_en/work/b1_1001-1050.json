@@ -1,0 +1,1654 @@
+{
+ "words": {
+  "1001": [
+   "try",
+   "the attempt"
+  ],
+  "1002": [
+   "offer / present",
+   "the offer / presentation"
+  ],
+  "1003": [
+   "decide / intend",
+   "the decision / resolve"
+  ],
+  "1004": [
+   "wish / desire",
+   "the wish / desire"
+  ],
+  "1005": [
+   "explode",
+   "the explosion"
+  ],
+  "1006": [
+   "drown / sink",
+   "the drowning"
+  ],
+  "1007": [
+   "perform / carry out",
+   "the performance / fulfillment"
+  ],
+  "1008": [
+   "prepare",
+   "the preparation"
+  ],
+  "1009": [
+   "allow / permit",
+   "the permission"
+  ],
+  "1010": [
+   "differ",
+   "the difference"
+  ],
+  "1011": [
+   "spend (money)",
+   "the spending (of money)"
+  ],
+  "1012": [
+   "watch",
+   "the watching"
+  ],
+  "1013": [
+   "confess / admit",
+   "the confession"
+  ],
+  "1014": [
+   "begin",
+   "the beginning"
+  ],
+  "1015": [
+   "announce",
+   "the announcement"
+  ],
+  "1016": [
+   "suggest / propose",
+   "the suggestion"
+  ],
+  "1017": [
+   "participate",
+   "the participation"
+  ],
+  "1018": [
+   "add",
+   "the addition"
+  ],
+  "1019": [
+   "benefit",
+   "the benefit"
+  ],
+  "1020": [
+   "descend",
+   "the descent"
+  ],
+  "1021": [
+   "dry / dry up",
+   "the drying / dryness"
+  ],
+  "1022": [
+   "fill up",
+   "the filling up"
+  ],
+  "1023": [
+   "deserve",
+   "the deserving"
+  ],
+  "1024": [
+   "break off / end",
+   "the breaking off / end"
+  ],
+  "1025": [
+   "change",
+   "the change"
+  ],
+  "1026": [
+   "refuse / reject",
+   "the refusal"
+  ],
+  "1027": [
+   "break",
+   "the breaking"
+  ],
+  "1028": [
+   "take care",
+   "the care"
+  ],
+  "1029": [
+   "threaten",
+   "the threat"
+  ],
+  "1030": [
+   "accomplish / complete",
+   "the accomplishment"
+  ],
+  "1031": [
+   "complete / round off",
+   "the completion"
+  ],
+  "1032": [
+   "influence / affect",
+   "the influence"
+  ],
+  "1033": [
+   "treat",
+   "the treatment"
+  ],
+  "1034": [
+   "test / examine",
+   "the examination"
+  ],
+  "1035": [
+   "clarify / explain",
+   "the clarification / explanation"
+  ],
+  "1036": [
+   "fate / destiny"
+  ],
+  "1037": [
+   "wealth"
+  ],
+  "1038": [
+   "job / position"
+  ],
+  "1039": [
+   "borders"
+  ],
+  "1040": [
+   "competition"
+  ],
+  "1041": [
+   "guide / proof"
+  ],
+  "1042": [
+   "ambassador"
+  ],
+  "1043": [
+   "opinion"
+  ],
+  "1044": [
+   "police"
+  ],
+  "1045": [
+   "employee"
+  ],
+  "1046": [
+   "nature"
+  ],
+  "1047": [
+   "animal"
+  ],
+  "1048": [
+   "plant"
+  ],
+  "1049": [
+   "hospital"
+  ],
+  "1050": [
+   "means / way"
+  ]
+ },
+ "sentences": {
+  "1001": [
+   [
+    "The man tried to open the door.",
+    [
+     "tried",
+     "the man",
+     "to",
+     "open",
+     "the door"
+    ]
+   ],
+   [
+    "The student tried to understand the lesson.",
+    [
+     "tried",
+     "the student",
+     "the understanding of",
+     "the lesson"
+    ]
+   ],
+   [
+    "We tried to leave the house.",
+    [
+     "we tried",
+     "the leaving",
+     "from",
+     "the house"
+    ]
+   ]
+  ],
+  "1002": [
+   [
+    "The seller offered the goods at the market.",
+    [
+     "offered",
+     "the seller",
+     "the goods",
+     "at",
+     "the market"
+    ]
+   ],
+   [
+    "The director presented a new plan.",
+    [
+     "presented",
+     "the director",
+     "a plan",
+     "new"
+    ]
+   ],
+   [
+    "The teacher showed us an exercise.",
+    [
+     "showed",
+     "us",
+     "the teacher",
+     "an exercise"
+    ]
+   ]
+  ],
+  "1003": [
+   [
+    "The man decided to travel tomorrow.",
+    [
+     "decided",
+     "the man",
+     "on",
+     "the travel",
+     "tomorrow"
+    ]
+   ],
+   [
+    "The woman intended to change her job.",
+    [
+     "intended",
+     "the woman",
+     "on",
+     "the changing of",
+     "her job"
+    ]
+   ],
+   [
+    "We decided to visit the grandfather.",
+    [
+     "we decided",
+     "on",
+     "the visiting of",
+     "the grandfather"
+    ]
+   ]
+  ],
+  "1004": [
+   [
+    "The student wished to learn Arabic.",
+    [
+     "wished",
+     "the student",
+     "in",
+     "the learning of",
+     "Arabic"
+    ]
+   ],
+   [
+    "The woman wanted to buy the house.",
+    [
+     "wanted",
+     "the woman",
+     "in",
+     "the buying of",
+     "the house"
+    ]
+   ],
+   [
+    "We wished to see the film.",
+    [
+     "we wished",
+     "in",
+     "the watching of",
+     "the film"
+    ]
+   ]
+  ],
+  "1005": [
+   [
+    "The bomb exploded in the city.",
+    [
+     "exploded",
+     "the bomb",
+     "in",
+     "the city"
+    ]
+   ],
+   [
+    "The tire burst on the road.",
+    [
+     "burst",
+     "the tire",
+     "on",
+     "the road"
+    ]
+   ],
+   [
+    "The factory exploded because of the fire.",
+    [
+     "exploded",
+     "the factory",
+     "because of",
+     "the fire"
+    ]
+   ]
+  ],
+  "1006": [
+   [
+    "The man drowned in the river.",
+    [
+     "drowned",
+     "the man",
+     "in",
+     "the river"
+    ]
+   ],
+   [
+    "The ship sank near the coast.",
+    [
+     "sank",
+     "the ship",
+     "near",
+     "from",
+     "the coast"
+    ]
+   ],
+   [
+    "The child drowned in the deep water.",
+    [
+     "drowned",
+     "the child",
+     "in",
+     "the water",
+     "the deep"
+    ]
+   ]
+  ],
+  "1007": [
+   [
+    "The student carried out the task skillfully.",
+    [
+     "carried out",
+     "the student",
+     "the task",
+     "with skill"
+    ]
+   ],
+   [
+    "The man fulfilled the trust completely.",
+    [
+     "fulfilled",
+     "the man",
+     "the trust",
+     "fully"
+    ]
+   ],
+   [
+    "The soldier did his duty in the war.",
+    [
+     "did",
+     "the soldier",
+     "his duty",
+     "in",
+     "the war"
+    ]
+   ]
+  ],
+  "1008": [
+   [
+    "The mother prepared dinner for the family.",
+    [
+     "prepared",
+     "the mother",
+     "the dinner",
+     "for the family"
+    ]
+   ],
+   [
+    "The student prepared for the exam.",
+    [
+     "prepared",
+     "the student",
+     "himself",
+     "for the exam"
+    ]
+   ],
+   [
+    "The man prepared a plan for the future.",
+    [
+     "prepared",
+     "the man",
+     "a plan",
+     "for the future"
+    ]
+   ]
+  ],
+  "1009": [
+   [
+    "The father allowed his son to go out.",
+    [
+     "allowed",
+     "the father",
+     "to his son",
+     "to go out"
+    ]
+   ],
+   [
+    "The director granted the leave.",
+    [
+     "granted",
+     "the director",
+     "the leave"
+    ]
+   ],
+   [
+    "We allowed the guest to enter.",
+    [
+     "we allowed",
+     "to the guest",
+     "to enter"
+    ]
+   ]
+  ],
+  "1010": [
+   [
+    "The two men disagreed in opinion.",
+    [
+     "differed",
+     "the two men",
+     "in",
+     "the opinion"
+    ]
+   ],
+   [
+    "Prices differed from one market to another.",
+    [
+     "differed",
+     "the prices",
+     "from",
+     "a market",
+     "to",
+     "another"
+    ]
+   ],
+   [
+    "The two boys quarreled while playing.",
+    [
+     "quarreled",
+     "the two boys",
+     "in",
+     "the playing"
+    ]
+   ]
+  ],
+  "1011": [
+   [
+    "The man spent the money at the market.",
+    [
+     "spent",
+     "the man",
+     "the money",
+     "at",
+     "the market"
+    ]
+   ],
+   [
+    "The woman spent her time reading.",
+    [
+     "spent",
+     "the woman",
+     "her time",
+     "in",
+     "the reading"
+    ]
+   ],
+   [
+    "We spent a lot of money on the trip.",
+    [
+     "we spent",
+     "money",
+     "a lot",
+     "on",
+     "the trip"
+    ]
+   ]
+  ],
+  "1012": [
+   [
+    "The boy watched the film at the cinema.",
+    [
+     "watched",
+     "the boy",
+     "the film",
+     "in",
+     "the cinema"
+    ]
+   ],
+   [
+    "We watched the match in the evening.",
+    [
+     "we watched",
+     "the match",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The audience saw the beautiful scene.",
+    [
+     "watched",
+     "the audience",
+     "the scene",
+     "the beautiful"
+    ]
+   ]
+  ],
+  "1013": [
+   [
+    "The man admitted his mistake.",
+    [
+     "admitted",
+     "the man",
+     "his mistake"
+    ]
+   ],
+   [
+    "The thief confessed to the theft.",
+    [
+     "confessed",
+     "the thief",
+     "to the theft"
+    ]
+   ],
+   [
+    "We admitted the truth in front of everyone.",
+    [
+     "we admitted",
+     "the truth",
+     "in front of",
+     "everyone"
+    ]
+   ]
+  ],
+  "1014": [
+   [
+    "The class began at eight o’clock.",
+    [
+     "began",
+     "the lesson",
+     "at",
+     "the hour",
+     "the eighth"
+    ]
+   ],
+   [
+    "The worker began the new job.",
+    [
+     "began",
+     "the worker",
+     "the work",
+     "the new"
+    ]
+   ],
+   [
+    "We began the lesson in the morning.",
+    [
+     "we began",
+     "the lesson",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1015": [
+   [
+    "The government announced a new decision.",
+    [
+     "announced",
+     "the government",
+     "a decision",
+     "new"
+    ]
+   ],
+   [
+    "The coach announced the winner’s name.",
+    [
+     "announced",
+     "the coach",
+     "the name of",
+     "the winner"
+    ]
+   ],
+   [
+    "The chairman announced the start of the meeting.",
+    [
+     "announced",
+     "the chairman",
+     "the start of",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1016": [
+   [
+    "The student suggested a new idea.",
+    [
+     "suggested",
+     "the student",
+     "an idea",
+     "new"
+    ]
+   ],
+   [
+    "The director proposed changing the schedule.",
+    [
+     "proposed",
+     "the director",
+     "the changing of",
+     "the schedule"
+    ]
+   ],
+   [
+    "We suggested the trip to the mountains.",
+    [
+     "we suggested",
+     "the trip",
+     "to",
+     "the mountains"
+    ]
+   ]
+  ],
+  "1017": [
+   [
+    "The worker took part in the meeting.",
+    [
+     "participated",
+     "the worker",
+     "in",
+     "the meeting"
+    ]
+   ],
+   [
+    "The girl took part in the games.",
+    [
+     "participated",
+     "the girl",
+     "in",
+     "the games"
+    ]
+   ],
+   [
+    "We took part in the big competition.",
+    [
+     "we participated",
+     "in",
+     "the competition",
+     "the big"
+    ]
+   ]
+  ],
+  "1018": [
+   [
+    "The cook added salt to the food.",
+    [
+     "added",
+     "the cook",
+     "the salt",
+     "to",
+     "the food"
+    ]
+   ],
+   [
+    "The woman added a thought to the conversation.",
+    [
+     "added",
+     "the woman",
+     "an idea",
+     "to",
+     "the speech"
+    ]
+   ],
+   [
+    "We added a new name to the list.",
+    [
+     "we added",
+     "a name",
+     "new",
+     "to",
+     "the list"
+    ]
+   ]
+  ],
+  "1019": [
+   [
+    "The student benefited from the lesson.",
+    [
+     "benefited",
+     "the student",
+     "from",
+     "the lesson"
+    ]
+   ],
+   [
+    "The company profited from the project.",
+    [
+     "benefited",
+     "the company",
+     "from",
+     "the project"
+    ]
+   ],
+   [
+    "Many benefited from the advice.",
+    [
+     "benefited",
+     "the many",
+     "from",
+     "the advice"
+    ]
+   ]
+  ],
+  "1020": [
+   [
+    "The bird descended to the ground.",
+    [
+     "descended",
+     "the bird",
+     "to",
+     "the earth"
+    ]
+   ],
+   [
+    "The man came down from the mountain.",
+    [
+     "descended",
+     "the man",
+     "from",
+     "the mountain"
+    ]
+   ],
+   [
+    "The plane landed in the evening.",
+    [
+     "landed",
+     "the airplane",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1021": [
+   [
+    "The land dried up after the drought.",
+    [
+     "dried up",
+     "the land",
+     "after",
+     "the drought"
+    ]
+   ],
+   [
+    "The garment dried in the sun.",
+    [
+     "dried",
+     "the garment",
+     "in",
+     "the sun"
+    ]
+   ],
+   [
+    "The trees withered in autumn.",
+    [
+     "withered",
+     "the trees",
+     "in",
+     "the autumn"
+    ]
+   ]
+  ],
+  "1022": [
+   [
+    "The glass filled with water.",
+    [
+     "filled",
+     "the glass",
+     "with water"
+    ]
+   ],
+   [
+    "The market filled with people.",
+    [
+     "filled",
+     "the market",
+     "with the people"
+    ]
+   ],
+   [
+    "The house filled with light.",
+    [
+     "filled",
+     "the house",
+     "with the light"
+    ]
+   ]
+  ],
+  "1023": [
+   [
+    "The student deserved the prize.",
+    [
+     "deserved",
+     "the student",
+     "the prize"
+    ]
+   ],
+   [
+    "The man deserved respect.",
+    [
+     "deserved",
+     "the man",
+     "the respect"
+    ]
+   ],
+   [
+    "The woman deserved praise for her work.",
+    [
+     "deserved",
+     "the woman",
+     "the praise",
+     "for her work"
+    ]
+   ]
+  ],
+  "1024": [
+   [
+    "The rope snapped in the middle.",
+    [
+     "snapped",
+     "the rope",
+     "in",
+     "the middle"
+    ]
+   ],
+   [
+    "The electricity went out in the village.",
+    [
+     "went out",
+     "the electricity",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The rope snapped in the middle of the night.",
+    [
+     "snapped",
+     "the rope",
+     "the middle of",
+     "the night"
+    ]
+   ]
+  ],
+  "1025": [
+   [
+    "The weather changed in the evening.",
+    [
+     "changed",
+     "the weather",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "Life in the village changed.",
+    [
+     "changed",
+     "the life",
+     "in",
+     "the village"
+    ]
+   ],
+   [
+    "The man's opinion changed after the dialogue.",
+    [
+     "changed",
+     "the opinion of",
+     "the man",
+     "after",
+     "the dialogue"
+    ]
+   ]
+  ],
+  "1026": [
+   [
+    "The man rejected the proposal.",
+    [
+     "rejected",
+     "the man",
+     "the proposal"
+    ]
+   ],
+   [
+    "The woman refused the unjust treatment.",
+    [
+     "refused",
+     "the woman",
+     "the treatment",
+     "the unjust"
+    ]
+   ],
+   [
+    "We unanimously rejected the decision.",
+    [
+     "we rejected",
+     "the decision",
+     "by consensus"
+    ]
+   ]
+  ],
+  "1027": [
+   [
+    "The glass broke on the floor.",
+    [
+     "broke",
+     "the glass",
+     "on",
+     "the floor"
+    ]
+   ],
+   [
+    "The child's leg broke.",
+    [
+     "broke",
+     "the leg of",
+     "the child"
+    ]
+   ],
+   [
+    "The pen broke in the bag.",
+    [
+     "broke",
+     "the pen",
+     "in",
+     "the bag"
+    ]
+   ]
+  ],
+  "1028": [
+   [
+    "The doctor took care of the patient.",
+    [
+     "took care",
+     "the doctor",
+     "of the patient"
+    ]
+   ],
+   [
+    "The mother took care of raising her children.",
+    [
+     "took care",
+     "the mother",
+     "of the raising of",
+     "her children"
+    ]
+   ],
+   [
+    "The man devoted himself to the precise work.",
+    [
+     "took care",
+     "the man",
+     "of the work",
+     "the precise"
+    ]
+   ]
+  ],
+  "1029": [
+   [
+    "The man threatened the thief with the police.",
+    [
+     "threatened",
+     "the man",
+     "the thief",
+     "with the police"
+    ]
+   ],
+   [
+    "The storm threatened the village.",
+    [
+     "threatened",
+     "the storm",
+     "the village"
+    ]
+   ],
+   [
+    "The director threatened the worker with dismissal.",
+    [
+     "threatened",
+     "the director",
+     "the worker",
+     "with the dismissal"
+    ]
+   ]
+  ],
+  "1030": [
+   [
+    "The worker finished the work on time.",
+    [
+     "finished",
+     "the worker",
+     "the work",
+     "in",
+     "the time"
+    ]
+   ],
+   [
+    "The company completed the big project.",
+    [
+     "completed",
+     "the company",
+     "the project",
+     "the big"
+    ]
+   ],
+   [
+    "We finished the work quickly.",
+    [
+     "we finished",
+     "the work",
+     "quickly"
+    ]
+   ]
+  ],
+  "1031": [
+   [
+    "The student completed his education abroad.",
+    [
+     "completed",
+     "the student",
+     "his education",
+     "in",
+     "abroad"
+    ]
+   ],
+   [
+    "The woman finished buying the necessities.",
+    [
+     "completed",
+     "the woman",
+     "the buying of",
+     "the necessities"
+    ]
+   ],
+   [
+    "The team completed the required number.",
+    [
+     "completed",
+     "the team",
+     "the number",
+     "the required"
+    ]
+   ]
+  ],
+  "1032": [
+   [
+    "The weather affected health.",
+    [
+     "affected",
+     "the weather",
+     "in",
+     "the health"
+    ]
+   ],
+   [
+    "The word impressed everyone.",
+    [
+     "affected",
+     "the word",
+     "in",
+     "everyone"
+    ]
+   ],
+   [
+    "The decision affected the future of the country.",
+    [
+     "affected",
+     "the decision",
+     "in",
+     "the future of",
+     "the country"
+    ]
+   ]
+  ],
+  "1033": [
+   [
+    "The doctor treated the patient skillfully.",
+    [
+     "treated",
+     "the doctor",
+     "the patient",
+     "with skill"
+    ]
+   ],
+   [
+    "The institution handled the problem calmly.",
+    [
+     "handled",
+     "the institution",
+     "the problem",
+     "with calm"
+    ]
+   ],
+   [
+    "We dealt with the topic in the meeting.",
+    [
+     "we dealt with",
+     "the topic",
+     "in",
+     "the meeting"
+    ]
+   ]
+  ],
+  "1034": [
+   [
+    "The teacher tested the students in Arabic.",
+    [
+     "tested",
+     "the teacher",
+     "the students",
+     "in",
+     "Arabic"
+    ]
+   ],
+   [
+    "The company tested the new employee.",
+    [
+     "tested",
+     "the company",
+     "the employee",
+     "the new"
+    ]
+   ],
+   [
+    "The man tested his strength in sports.",
+    [
+     "tested",
+     "the man",
+     "his strength",
+     "in",
+     "the sport"
+    ]
+   ]
+  ],
+  "1035": [
+   [
+    "The teacher explained the rule to the students.",
+    [
+     "explained",
+     "the teacher",
+     "the rule",
+     "to the students"
+    ]
+   ],
+   [
+    "The woman made her position clear in a few words.",
+    [
+     "clarified",
+     "the woman",
+     "her position",
+     "with words",
+     "few"
+    ]
+   ],
+   [
+    "We explained the meaning with an example.",
+    [
+     "we explained",
+     "the meaning",
+     "with an example"
+    ]
+   ]
+  ],
+  "1036": [
+   [
+    "Fate is unknown to man.",
+    [
+     "the fate",
+     "unknown",
+     "to the human"
+    ]
+   ],
+   [
+    "The fate of the country is in the hands of the people.",
+    [
+     "the fate of",
+     "the country",
+     "in",
+     "the hands of",
+     "the people"
+    ]
+   ],
+   [
+    "No one knows the fate.",
+    [
+     "no",
+     "one",
+     "knows",
+     "the fate"
+    ]
+   ]
+  ],
+  "1037": [
+   [
+    "Wealth does not buy happiness.",
+    [
+     "the wealth",
+     "not",
+     "buys",
+     "the happiness"
+    ]
+   ],
+   [
+    "The man's fortune comes from his work.",
+    [
+     "the fortune of",
+     "the man",
+     "from",
+     "his work"
+    ]
+   ],
+   [
+    "The country is rich in natural resources.",
+    [
+     "the country",
+     "rich",
+     "in the wealth",
+     "the natural"
+    ]
+   ]
+  ],
+  "1038": [
+   [
+    "The job suits the employee.",
+    [
+     "the job",
+     "suitable",
+     "for the employee"
+    ]
+   ],
+   [
+    "The man looked for a new job.",
+    [
+     "looked",
+     "the man",
+     "for",
+     "a job",
+     "new"
+    ]
+   ],
+   [
+    "His job is at the factory.",
+    [
+     "his job",
+     "in",
+     "the factory"
+    ]
+   ]
+  ],
+  "1039": [
+   [
+    "The border between the two countries is long.",
+    [
+     "the border",
+     "between",
+     "the two countries",
+     "long"
+    ]
+   ],
+   [
+    "The border is open in the morning.",
+    [
+     "the border",
+     "open",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The soldier stood at the border of the country.",
+    [
+     "stood",
+     "the soldier",
+     "at",
+     "the border of",
+     "the country"
+    ]
+   ]
+  ],
+  "1040": [
+   [
+    "The competition was strong.",
+    [
+     "the competition",
+     "was",
+     "strong"
+    ]
+   ],
+   [
+    "The team won the competition.",
+    [
+     "won",
+     "the team",
+     "in",
+     "the competition"
+    ]
+   ],
+   [
+    "We took part in the competition.",
+    [
+     "we took part",
+     "in",
+     "the competition"
+    ]
+   ]
+  ],
+  "1041": [
+   [
+    "The guide shows the tourist the way.",
+    [
+     "the guide",
+     "shows",
+     "the tourist",
+     "the road"
+    ]
+   ],
+   [
+    "This is strong proof of his honesty.",
+    [
+     "this",
+     "proof",
+     "strong",
+     "of",
+     "his honesty"
+    ]
+   ],
+   [
+    "We bought the city guidebook.",
+    [
+     "we bought",
+     "the guide of",
+     "the city"
+    ]
+   ]
+  ],
+  "1042": [
+   [
+    "The ambassador represents his country abroad.",
+    [
+     "the ambassador",
+     "represents",
+     "his country",
+     "in",
+     "abroad"
+    ]
+   ],
+   [
+    "The ambassador is new in this country.",
+    [
+     "the ambassador",
+     "new",
+     "in",
+     "this",
+     "the country"
+    ]
+   ],
+   [
+    "The ambassadors met in the city.",
+    [
+     "met",
+     "the ambassadors",
+     "in",
+     "the city"
+    ]
+   ]
+  ],
+  "1043": [
+   [
+    "Public opinion is important in a democracy.",
+    [
+     "the opinion",
+     "the public",
+     "important",
+     "in",
+     "the democracy"
+    ]
+   ],
+   [
+    "I have a different opinion on this matter.",
+    [
+     "to me",
+     "an opinion",
+     "other",
+     "on",
+     "this",
+     "the matter"
+    ]
+   ],
+   [
+    "My opinion changed after the discussion.",
+    [
+     "changed",
+     "my opinion",
+     "after",
+     "the discussion"
+    ]
+   ]
+  ],
+  "1044": [
+   [
+    "The police protect the city.",
+    [
+     "the police",
+     "protect",
+     "the city"
+    ]
+   ],
+   [
+    "The police are near the house.",
+    [
+     "the police",
+     "near",
+     "from",
+     "the house"
+    ]
+   ],
+   [
+    "The man called the police for help.",
+    [
+     "called",
+     "the man",
+     "the police",
+     "for help"
+    ]
+   ]
+  ],
+  "1045": [
+   [
+    "The employee works in the office.",
+    [
+     "the employee",
+     "works",
+     "in",
+     "the office"
+    ]
+   ],
+   [
+    "The employee is diligent in his work.",
+    [
+     "the employee",
+     "diligent",
+     "in",
+     "his work"
+    ]
+   ],
+   [
+    "The director summoned the employee.",
+    [
+     "summoned",
+     "the director",
+     "the employee"
+    ]
+   ]
+  ],
+  "1046": [
+   [
+    "Nature is beautiful in spring.",
+    [
+     "the nature",
+     "beautiful",
+     "in",
+     "the spring"
+    ]
+   ],
+   [
+    "We love nature and its trees.",
+    [
+     "we love",
+     "the nature",
+     "and its trees"
+    ]
+   ],
+   [
+    "Nature gives us clean air.",
+    [
+     "the nature",
+     "gives us",
+     "the air",
+     "the clean"
+    ]
+   ]
+  ],
+  "1047": [
+   [
+    "The animal eats the grass in the field.",
+    [
+     "the animal",
+     "eats",
+     "the grass",
+     "in",
+     "the field"
+    ]
+   ],
+   [
+    "The animal is a newborn in the barn.",
+    [
+     "the animal",
+     "a newborn",
+     "in",
+     "the barn"
+    ]
+   ],
+   [
+    "The forest animal is big and strong.",
+    [
+     "the animal of",
+     "the forest",
+     "big",
+     "and strong"
+    ]
+   ]
+  ],
+  "1048": [
+   [
+    "The plant needs water.",
+    [
+     "the plant",
+     "needs",
+     "to",
+     "the water"
+    ]
+   ],
+   [
+    "The garden plant is green in summer.",
+    [
+     "the plant of",
+     "the garden",
+     "green",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "The farmer planted the plant in the soil.",
+    [
+     "planted",
+     "the farmer",
+     "the plant",
+     "in",
+     "the soil"
+    ]
+   ]
+  ],
+  "1049": [
+   [
+    "The hospital is far from the city.",
+    [
+     "the hospital",
+     "far",
+     "from",
+     "the city"
+    ]
+   ],
+   [
+    "The hospital is full of patients.",
+    [
+     "the hospital",
+     "full",
+     "with the patients"
+    ]
+   ],
+   [
+    "We went to the hospital in the morning.",
+    [
+     "we went",
+     "to",
+     "the hospital",
+     "in",
+     "the morning"
+    ]
+   ]
+  ],
+  "1050": [
+   [
+    "Conversation is a means of understanding.",
+    [
+     "the conversation",
+     "a means",
+     "for the understanding"
+    ]
+   ],
+   [
+    "The means of transport is faster than the train.",
+    [
+     "the means",
+     "faster",
+     "than",
+     "the train"
+    ]
+   ],
+   [
+    "The man looked for a way to success.",
+    [
+     "looked",
+     "the man",
+     "for",
+     "a means",
+     "for the success"
+    ]
+   ]
+  ]
+ }
+}
