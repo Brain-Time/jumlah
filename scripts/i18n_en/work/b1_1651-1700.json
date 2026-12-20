@@ -1,0 +1,1831 @@
+{
+ "words": {
+  "1651": [
+   "verify / double-check",
+   "the verification"
+  ],
+  "1652": [
+   "examine",
+   "the examination"
+  ],
+  "1653": [
+   "claim / allege",
+   "the claim"
+  ],
+  "1654": [
+   "swear",
+   "the oath"
+  ],
+  "1655": [
+   "swear / take an oath",
+   "the swearing"
+  ],
+  "1656": [
+   "implement / carry out",
+   "the implementation / execution"
+  ],
+  "1657": [
+   "exaggerate",
+   "the exaggeration"
+  ],
+  "1658": [
+   "greet",
+   "the greeting"
+  ],
+  "1659": [
+   "welcome",
+   "the welcome"
+  ],
+  "1660": [
+   "press / push",
+   "the pressure"
+  ],
+  "1661": [
+   "get stuck / cling",
+   "the getting stuck / attachment"
+  ],
+  "1662": [
+   "hide",
+   "the hiding"
+  ],
+  "1663": [
+   "pour",
+   "the pouring"
+  ],
+  "1664": [
+   "pour",
+   "the pouring"
+  ],
+  "1665": [
+   "consult",
+   "the consultation"
+  ],
+  "1666": [
+   "swallow",
+   "the swallowing"
+  ],
+  "1667": [
+   "count / tally",
+   "the counting / census"
+  ],
+  "1668": [
+   "equip / prepare",
+   "the equipment / preparation"
+  ],
+  "1669": [
+   "avoid",
+   "the avoidance"
+  ],
+  "1670": [
+   "guard against / prevent",
+   "the prevention / caution"
+  ],
+  "1671": [
+   "beware / guard oneself",
+   "the guarding oneself"
+  ],
+  "1672": [
+   "alert / remind",
+   "the warning / admonition"
+  ],
+  "1673": [
+   "warn",
+   "the warning"
+  ],
+  "1674": [
+   "risk",
+   "the risk"
+  ],
+  "1675": [
+   "fire / release",
+   "the release / firing"
+  ],
+  "1676": [
+   "lend",
+   "the lending"
+  ],
+  "1677": [
+   "borrow money / go into debt",
+   "the borrowing"
+  ],
+  "1678": [
+   "fulfill / keep",
+   "the fulfillment"
+  ],
+  "1679": [
+   "fulfill / honor",
+   "the fulfillment / redemption"
+  ],
+  "1680": [
+   "rush / surge",
+   "the rush / momentum"
+  ],
+  "1681": [
+   "stay up at night",
+   "the staying up"
+  ],
+  "1682": [
+   "close (intrans.)",
+   "the closing"
+  ],
+  "1683": [
+   "lock",
+   "the locking"
+  ],
+  "1684": [
+   "take shelter",
+   "the taking shelter"
+  ],
+  "1685": [
+   "double",
+   "the doubling"
+  ],
+  "1686": [
+   "grow weak",
+   "the weakness"
+  ],
+  "1687": [
+   "go out / be extinguished",
+   "the going out"
+  ],
+  "1688": [
+   "extinguish",
+   "the extinguishing"
+  ],
+  "1689": [
+   "light / ignite",
+   "the lighting"
+  ],
+  "1690": [
+   "burn / catch fire",
+   "the burning / blaze"
+  ],
+  "1691": [
+   "warm oneself",
+   "the warming oneself"
+  ],
+  "1692": [
+   "seek shade",
+   "the seeking of shade"
+  ],
+  "1693": [
+   "slip",
+   "the slipping"
+  ],
+  "1694": [
+   "slide / slip",
+   "the sliding"
+  ],
+  "1695": [
+   "stumble / come across",
+   "the stumbling"
+  ],
+  "1696": [
+   "become clear",
+   "the clarity"
+  ],
+  "1697": [
+   "depict / photograph",
+   "the depiction / photography"
+  ],
+  "1698": [
+   "be optimistic",
+   "the optimism"
+  ],
+  "1699": [
+   "be pessimistic",
+   "the pessimism"
+  ],
+  "1700": [
+   "long for",
+   "the longing"
+  ]
+ },
+ "sentences": {
+  "1651": [
+   [
+    "The accountant carefully checked the figures in the report.",
+    [
+     "checked",
+     "the accountant",
+     "the",
+     "figures",
+     "in",
+     "the report"
+    ]
+   ],
+   [
+    "The editor carefully went over the article before printing.",
+    [
+     "went over",
+     "the editor",
+     "the",
+     "article",
+     "before",
+     "the printing"
+    ]
+   ],
+   [
+    "The engineer carefully checked the map's drawing.",
+    [
+     "checked carefully",
+     "the engineer",
+     "the",
+     "drawing",
+     "of the map"
+    ]
+   ]
+  ],
+  "1652": [
+   [
+    "The doctor examined the patient during office hours.",
+    [
+     "examined",
+     "the doctor",
+     "the patient",
+     "in",
+     "the clinic"
+    ]
+   ],
+   [
+    "The investigator examined the traces at the scene of the event.",
+    [
+     "examined",
+     "the investigator",
+     "the traces",
+     "at",
+     "the place",
+     "of the event"
+    ]
+   ],
+   [
+    "The engineer inspected the machine before its use.",
+    [
+     "inspected",
+     "the engineer",
+     "the machine",
+     "before",
+     "its use"
+    ]
+   ]
+  ],
+  "1653": [
+   [
+    "The man claimed ownership of the land before the judge.",
+    [
+     "claimed",
+     "the man",
+     "the ownership",
+     "of the land",
+     "before",
+     "the judge"
+    ]
+   ],
+   [
+    "The merchant claimed that the price is fair.",
+    [
+     "claimed",
+     "the merchant",
+     "that",
+     "the price",
+     "is fair"
+    ]
+   ],
+   [
+    "The player claimed that he had not lost.",
+    [
+     "claimed",
+     "the player",
+     "that he",
+     "not",
+     "lost"
+    ]
+   ]
+  ],
+  "1654": [
+   [
+    "The soldier swore loyalty before the commander.",
+    [
+     "swore",
+     "the soldier",
+     "before",
+     "the commander",
+     "the loyalty"
+    ]
+   ],
+   [
+    "The witness swore to tell the truth.",
+    [
+     "swore",
+     "the witness",
+     "the",
+     "telling",
+     "of the truth"
+    ]
+   ],
+   [
+    "The two friends swore loyalty to one another.",
+    [
+     "swore",
+     "the two friends",
+     "the",
+     "loyalty",
+     "each",
+     "other"
+    ]
+   ]
+  ],
+  "1655": [
+   [
+    "The employee swore to be honest at work.",
+    [
+     "swore",
+     "the employee",
+     "to",
+     "be",
+     "honest",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The accused swore that he is innocent.",
+    [
+     "swore",
+     "the accused",
+     "that",
+     "he",
+     "is innocent"
+    ]
+   ],
+   [
+    "The man took an oath before the judge.",
+    [
+     "swore",
+     "the man",
+     "an oath",
+     "before",
+     "the judge"
+    ]
+   ]
+  ],
+  "1656": [
+   [
+    "The director carried out the plan at the set time.",
+    [
+     "implemented",
+     "the director",
+     "the plan",
+     "at",
+     "the time",
+     "set"
+    ]
+   ],
+   [
+    "The soldier carried out the orders precisely.",
+    [
+     "carried out",
+     "the soldier",
+     "the orders",
+     "precisely"
+    ]
+   ],
+   [
+    "The company finally implemented its project.",
+    [
+     "implemented",
+     "the company",
+     "its project",
+     "in",
+     "the end"
+    ]
+   ]
+  ],
+  "1657": [
+   [
+    "The merchant exaggerated in describing the goods.",
+    [
+     "exaggerated",
+     "the merchant",
+     "in",
+     "the description",
+     "of the goods"
+    ]
+   ],
+   [
+    "The boy exaggerated when telling about the trip.",
+    [
+     "exaggerated",
+     "the boy",
+     "in the",
+     "telling",
+     "about",
+     "the trip"
+    ]
+   ],
+   [
+    "The price rose excessively in the market during the year.",
+    [
+     "rose excessively",
+     "the price",
+     "in",
+     "the market",
+     "in",
+     "the year"
+    ]
+   ]
+  ],
+  "1658": [
+   [
+    "The soldier saluted his officer in the camp.",
+    [
+     "greeted",
+     "the soldier",
+     "his officer",
+     "in",
+     "the camp"
+    ]
+   ],
+   [
+    "The guest greeted the host upon entering.",
+    [
+     "greeted",
+     "the guest",
+     "the host",
+     "at",
+     "the entering"
+    ]
+   ],
+   [
+    "The president greeted the people from the balcony.",
+    [
+     "greeted",
+     "the president",
+     "the people",
+     "from",
+     "the balcony"
+    ]
+   ]
+  ],
+  "1659": [
+   [
+    "The director welcomed the guests at the entrance.",
+    [
+     "welcomed",
+     "the director",
+     "the guests",
+     "at",
+     "the entrance"
+    ]
+   ],
+   [
+    "The village welcomed the visitors in summer.",
+    [
+     "welcomed",
+     "the village",
+     "the visitors",
+     "in",
+     "the summer"
+    ]
+   ],
+   [
+    "The teacher welcomed the question in class.",
+    [
+     "welcomed",
+     "the teacher",
+     "the question",
+     "in",
+     "the class"
+    ]
+   ]
+  ],
+  "1660": [
+   [
+    "The worker pressed the button on the machine.",
+    [
+     "pressed",
+     "the worker",
+     "on",
+     "the button",
+     "on",
+     "the machine"
+    ]
+   ],
+   [
+    "The doctor pressed on the wound with force.",
+    [
+     "pressed",
+     "the doctor",
+     "on",
+     "the wound",
+     "with force"
+    ]
+   ],
+   [
+    "The price burdened the poor at the market.",
+    [
+     "pressed",
+     "the price",
+     "the",
+     "poor",
+     "in",
+     "the market"
+    ]
+   ]
+  ],
+  "1661": [
+   [
+    "The fish got caught in the fisherman's net.",
+    [
+     "got caught",
+     "the fish",
+     "in",
+     "the net",
+     "of the fisherman"
+    ]
+   ],
+   [
+    "The dress snagged on the protruding nail.",
+    [
+     "got caught",
+     "the dress",
+     "on",
+     "the nail",
+     "protruding"
+    ]
+   ],
+   [
+    "The student got stuck on the difficult question.",
+    [
+     "got stuck",
+     "the student",
+     "on",
+     "the question",
+     "difficult"
+    ]
+   ]
+  ],
+  "1662": [
+   [
+    "The boy hid the toy under the bed.",
+    [
+     "hid",
+     "the boy",
+     "the toy",
+     "under",
+     "the bed"
+    ]
+   ],
+   [
+    "The woman hid the money in the drawer.",
+    [
+     "hid",
+     "the woman",
+     "the money",
+     "in",
+     "the drawer"
+    ]
+   ],
+   [
+    "The thief hid the stolen goods in the cellar.",
+    [
+     "hid",
+     "the thief",
+     "the stolen goods",
+     "in",
+     "the cellar"
+    ]
+   ]
+  ],
+  "1663": [
+   [
+    "The boy poured the water on the floor.",
+    [
+     "poured",
+     "the boy",
+     "the water",
+     "on",
+     "the ground"
+    ]
+   ],
+   [
+    "The woman poured the milk into the cup.",
+    [
+     "poured",
+     "the woman",
+     "the milk",
+     "into",
+     "the cup"
+    ]
+   ],
+   [
+    "The cook poured the oil into the pot.",
+    [
+     "poured",
+     "the cook",
+     "the oil",
+     "into",
+     "the pot"
+    ]
+   ]
+  ],
+  "1664": [
+   [
+    "The worker poured the water into the basin.",
+    [
+     "poured",
+     "the worker",
+     "the water",
+     "into",
+     "the basin"
+    ]
+   ],
+   [
+    "He poured the tea into the cups for the guests.",
+    [
+     "poured",
+     "the tea",
+     "into",
+     "the cups",
+     "for the guests"
+    ]
+   ],
+   [
+    "The heavy rain poured over the field.",
+    [
+     "poured down",
+     "the rain",
+     "heavy",
+     "over",
+     "the field"
+    ]
+   ]
+  ],
+  "1665": [
+   [
+    "The director consulted the experts about the project.",
+    [
+     "consulted",
+     "the director",
+     "with the experts",
+     "about",
+     "the project"
+    ]
+   ],
+   [
+    "The doctor consulted his colleagues about the case.",
+    [
+     "consulted",
+     "the doctor",
+     "with his colleagues",
+     "about",
+     "the case"
+    ]
+   ],
+   [
+    "The father consulted his son about buying the house.",
+    [
+     "consulted",
+     "the father",
+     "with his son",
+     "about",
+     "the purchase",
+     "of the house"
+    ]
+   ]
+  ],
+  "1666": [
+   [
+    "The boy swallowed the medicine with water.",
+    [
+     "swallowed",
+     "the boy",
+     "the medicine",
+     "with water"
+    ]
+   ],
+   [
+    "The gazelle swallowed the grass in the field.",
+    [
+     "swallowed",
+     "the gazelle",
+     "the grass",
+     "in",
+     "the field"
+    ]
+   ],
+   [
+    "The man swallowed hard at the news.",
+    [
+     "swallowed",
+     "the man",
+     "a lump",
+     "at",
+     "the hearing",
+     "of the news"
+    ]
+   ]
+  ],
+  "1667": [
+   [
+    "The accountant counted the money in the till.",
+    [
+     "counted",
+     "the accountant",
+     "the money",
+     "in",
+     "the cash box"
+    ]
+   ],
+   [
+    "The government counted the inhabitants during the year.",
+    [
+     "counted",
+     "the government",
+     "the inhabitants",
+     "in",
+     "the year"
+    ]
+   ],
+   [
+    "The scientist cataloged the species in the region.",
+    [
+     "counted",
+     "the scientist",
+     "the species",
+     "in",
+     "the region"
+    ]
+   ]
+  ],
+  "1668": [
+   [
+    "The commander equipped the soldiers for the battle.",
+    [
+     "equipped",
+     "the commander",
+     "the soldiers",
+     "for the battle"
+    ]
+   ],
+   [
+    "The mother set the table for the guests.",
+    [
+     "prepared",
+     "the mother",
+     "the table",
+     "for the guests"
+    ]
+   ],
+   [
+    "The traveler packed the suitcase before the trip.",
+    [
+     "prepared",
+     "the traveler",
+     "the suitcase",
+     "before",
+     "the trip"
+    ]
+   ]
+  ],
+  "1669": [
+   [
+    "The driver avoided the crowded road.",
+    [
+     "avoided",
+     "the driver",
+     "the road",
+     "crowded"
+    ]
+   ],
+   [
+    "The patient avoided fatty foods.",
+    [
+     "avoided",
+     "the patient",
+     "the foods",
+     "fatty"
+    ]
+   ],
+   [
+    "The young man avoided angry words in the discussion.",
+    [
+     "avoided",
+     "the young man",
+     "the words",
+     "angry",
+     "in",
+     "the discussion"
+    ]
+   ]
+  ],
+  "1670": [
+   [
+    "The man guarded against the danger on the road.",
+    [
+     "guarded against",
+     "the man",
+     "the danger",
+     "in",
+     "the road"
+    ]
+   ],
+   [
+    "The doctor prevented the disease with vaccination.",
+    [
+     "prevented",
+     "the doctor",
+     "the illness",
+     "with the vaccination"
+    ]
+   ],
+   [
+    "The director prevented the problem with organization.",
+    [
+     "prevented",
+     "the director",
+     "the problem",
+     "with the organization"
+    ]
+   ]
+  ],
+  "1671": [
+   [
+    "The man shielded himself from the sun at noon.",
+    [
+     "guarded against",
+     "the man",
+     "the sun",
+     "at",
+     "the noon"
+    ]
+   ],
+   [
+    "The believer guarded himself against sins in his work.",
+    [
+     "guarded against",
+     "the believer",
+     "the sins",
+     "in",
+     "his work"
+    ]
+   ],
+   [
+    "The worker avoided punishment through the rules.",
+    [
+     "guarded against",
+     "the worker",
+     "the punishment",
+     "through the order"
+    ]
+   ]
+  ],
+  "1672": [
+   [
+    "The teacher alerted the students to the exam.",
+    [
+     "alerted",
+     "the teacher",
+     "the students",
+     "to",
+     "the exam"
+    ]
+   ],
+   [
+    "The policeman cautioned the driver about his speed.",
+    [
+     "admonished",
+     "the policeman",
+     "the driver",
+     "because of",
+     "the speed"
+    ]
+   ],
+   [
+    "The doctor reminded the patient about the new medicine.",
+    [
+     "reminded",
+     "the doctor",
+     "the patient",
+     "of",
+     "the medicine",
+     "new"
+    ]
+   ]
+  ],
+  "1673": [
+   [
+    "The director warned the worker about being late.",
+    [
+     "warned",
+     "the director",
+     "the worker",
+     "of",
+     "the lateness"
+    ]
+   ],
+   [
+    "The government warned the company about pollution.",
+    [
+     "warned",
+     "the government",
+     "the company",
+     "of",
+     "the pollution"
+    ]
+   ],
+   [
+    "The mountain warned those coming of the collapse.",
+    [
+     "warned",
+     "the mountain",
+     "those coming",
+     "of",
+     "the collapse"
+    ]
+   ]
+  ],
+  "1674": [
+   [
+    "The engineer risked his life at work.",
+    [
+     "risked",
+     "the engineer",
+     "his life",
+     "in",
+     "the work"
+    ]
+   ],
+   [
+    "The merchant risked his money in trade.",
+    [
+     "risked",
+     "the merchant",
+     "his money",
+     "in",
+     "the trade"
+    ]
+   ],
+   [
+    "The boy risked climbing down into the river.",
+    [
+     "risked",
+     "the boy",
+     "the climbing down",
+     "into",
+     "the river"
+    ]
+   ]
+  ],
+  "1675": [
+   [
+    "The hunter fired into the air.",
+    [
+     "fired",
+     "the hunter",
+     "the shot",
+     "into",
+     "the air"
+    ]
+   ],
+   [
+    "The prison guard released the prisoner from prison.",
+    [
+     "released",
+     "the guard",
+     "the prisoner",
+     "from",
+     "the prison"
+    ]
+   ],
+   [
+    "The teacher dismissed the students after class.",
+    [
+     "dismissed",
+     "the teacher",
+     "the freedom",
+     "of the students",
+     "after",
+     "the lesson"
+    ]
+   ]
+  ],
+  "1676": [
+   [
+    "The bank lent the merchant a large sum.",
+    [
+     "lent",
+     "the bank",
+     "to the merchant",
+     "an amount",
+     "large"
+    ]
+   ],
+   [
+    "The friend lent his friend a valuable book.",
+    [
+     "lent",
+     "the friend",
+     "to his friend",
+     "a book",
+     "valuable"
+    ]
+   ],
+   [
+    "The government lent money to the farmers for farming.",
+    [
+     "lent",
+     "the government",
+     "to the farmers",
+     "money",
+     "for the cultivation"
+    ]
+   ]
+  ],
+  "1677": [
+   [
+    "The merchant borrowed money from the bank for trade.",
+    [
+     "borrowed",
+     "the merchant",
+     "from",
+     "the bank",
+     "for the trade"
+    ]
+   ],
+   [
+    "The young man borrowed money to buy the house.",
+    [
+     "borrowed money",
+     "the young man",
+     "for the purchase",
+     "of the house"
+    ]
+   ],
+   [
+    "The company borrowed money to expand the factory.",
+    [
+     "borrowed money",
+     "the company",
+     "for the expansion",
+     "of the factory"
+    ]
+   ]
+  ],
+  "1678": [
+   [
+    "The director kept his promise to the workers.",
+    [
+     "fulfilled",
+     "the director",
+     "his promise",
+     "to the workers"
+    ]
+   ],
+   [
+    "The employee carried out the task on time.",
+    [
+     "fulfilled",
+     "the employee",
+     "the task",
+     "at",
+     "the time"
+    ]
+   ],
+   [
+    "He paid the debt to its owner at the set time.",
+    [
+     "paid",
+     "the debt",
+     "to its owner",
+     "at",
+     "its time",
+     "set"
+    ]
+   ]
+  ],
+  "1679": [
+   [
+    "The bank paid out the installment at the end of the month.",
+    [
+     "paid out",
+     "the bank",
+     "the installment",
+     "at",
+     "the end",
+     "of the month"
+    ]
+   ],
+   [
+    "The soldier kept his oath before the commander.",
+    [
+     "fulfilled",
+     "the soldier",
+     "the oath",
+     "before",
+     "the commander"
+    ]
+   ],
+   [
+    "The company fully met the terms of the contract.",
+    [
+     "fulfilled",
+     "the company",
+     "the conditions",
+     "of the contract",
+     "fully"
+    ]
+   ]
+  ],
+  "1680": [
+   [
+    "The soldier rushed bravely at the enemy.",
+    [
+     "rushed",
+     "the soldier",
+     "at",
+     "the enemy",
+     "bravely"
+    ]
+   ],
+   [
+    "The water gushed forcefully out of the dam.",
+    [
+     "gushed",
+     "the water",
+     "from",
+     "the dam",
+     "with force"
+    ]
+   ],
+   [
+    "The boy rushed into the garden to play.",
+    [
+     "rushed",
+     "the boy",
+     "for the",
+     "playing",
+     "into",
+     "the garden"
+    ]
+   ]
+  ],
+  "1681": [
+   [
+    "The worker stayed awake preparing for the exam.",
+    [
+     "stayed up",
+     "the worker",
+     "in",
+     "the preparation",
+     "for the exam"
+    ]
+   ],
+   [
+    "The doctor kept watch over the patient all night.",
+    [
+     "kept watch",
+     "the doctor",
+     "over",
+     "the patient",
+     "the whole",
+     "night"
+    ]
+   ],
+   [
+    "The guard stayed awake in the camp until morning.",
+    [
+     "stayed awake",
+     "the guard",
+     "in",
+     "the camp",
+     "until",
+     "the morning"
+    ]
+   ]
+  ],
+  "1682": [
+   [
+    "The door slammed shut in the night.",
+    [
+     "closed",
+     "the door",
+     "with force",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The window shut because of the wind.",
+    [
+     "closed",
+     "the window",
+     "because of",
+     "the wind"
+    ]
+   ],
+   [
+    "The topic closed without a result.",
+    [
+     "closed",
+     "the topic",
+     "without",
+     "result"
+    ]
+   ]
+  ],
+  "1683": [
+   [
+    "The shop owner locked the door in the evening.",
+    [
+     "locked",
+     "the owner",
+     "of the shop",
+     "the door",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The employee locked the drawer with a small key.",
+    [
+     "locked",
+     "the employee",
+     "the drawer",
+     "with a key",
+     "small"
+    ]
+   ],
+   [
+    "The woman locked the chest with the jewelry.",
+    [
+     "locked",
+     "the woman",
+     "the chest",
+     "over",
+     "the jewelry"
+    ]
+   ]
+  ],
+  "1684": [
+   [
+    "The traveler took shelter in the hotel at night.",
+    [
+     "took shelter",
+     "the traveler",
+     "in",
+     "the hotel",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The bird returned to its nest in the evening.",
+    [
+     "returned",
+     "the bird",
+     "to",
+     "its nest",
+     "in",
+     "the evening"
+    ]
+   ],
+   [
+    "The refugees found shelter in a safe refuge.",
+    [
+     "took shelter",
+     "the refugees",
+     "in a",
+     "refuge",
+     "safe"
+    ]
+   ]
+  ],
+  "1685": [
+   [
+    "The director doubled the diligent worker's salary.",
+    [
+     "doubled",
+     "the director",
+     "the salary",
+     "of the worker",
+     "diligent"
+    ]
+   ],
+   [
+    "The company doubled its production during the year.",
+    [
+     "doubled",
+     "the company",
+     "its production",
+     "in",
+     "the year"
+    ]
+   ],
+   [
+    "The effort doubled the exertion on the task.",
+    [
+     "doubled",
+     "the effort",
+     "the exertion",
+     "in",
+     "the task"
+    ]
+   ]
+  ],
+  "1686": [
+   [
+    "The worker grew weak after the long illness.",
+    [
+     "grew weak",
+     "the worker",
+     "after",
+     "the illness",
+     "long"
+    ]
+   ],
+   [
+    "The voice grew weak at the end of the speech.",
+    [
+     "grew weak",
+     "the voice",
+     "at",
+     "the end",
+     "of the speech"
+    ]
+   ],
+   [
+    "The economy weakened in recent years.",
+    [
+     "weakened",
+     "the economy",
+     "in",
+     "the years",
+     "last"
+    ]
+   ]
+  ],
+  "1687": [
+   [
+    "The lamp suddenly went out in the room.",
+    [
+     "went out",
+     "the lamp",
+     "in",
+     "the room",
+     "suddenly"
+    ]
+   ],
+   [
+    "The fire in the stove went out from the rain.",
+    [
+     "went out",
+     "the fire",
+     "in",
+     "the stove",
+     "from the rain"
+    ]
+   ],
+   [
+    "Hope died in the heart of the poor man.",
+    [
+     "died",
+     "the hope",
+     "in",
+     "the heart",
+     "of the poor man"
+    ]
+   ]
+  ],
+  "1688": [
+   [
+    "The boy turned off the lamp before sleep.",
+    [
+     "turned off",
+     "the boy",
+     "the lamp",
+     "before",
+     "the sleep"
+    ]
+   ],
+   [
+    "The soldier put out the fire in the camp.",
+    [
+     "extinguished",
+     "the soldier",
+     "the fire",
+     "in",
+     "the camp"
+    ]
+   ],
+   [
+    "He put out the spark before reaching the field.",
+    [
+     "extinguished",
+     "the spark",
+     "before",
+     "his arrival",
+     "to",
+     "the field"
+    ]
+   ]
+  ],
+  "1689": [
+   [
+    "The boy lit the candle at the party.",
+    [
+     "lit",
+     "the boy",
+     "the candle",
+     "at",
+     "the celebration"
+    ]
+   ],
+   [
+    "The worker lit the fire in the stove.",
+    [
+     "lit",
+     "the worker",
+     "the fire",
+     "in",
+     "the stove"
+    ]
+   ],
+   [
+    "The news fanned the anger in the people.",
+    [
+     "ignited",
+     "the news",
+     "the anger",
+     "in",
+     "the people"
+    ]
+   ]
+  ],
+  "1690": [
+   [
+    "The fire suddenly broke out in the factory.",
+    [
+     "ignited",
+     "the fire",
+     "in",
+     "the factory",
+     "suddenly"
+    ]
+   ],
+   [
+    "Anger flared in the young man's heart.",
+    [
+     "flared",
+     "the anger",
+     "in",
+     "the heart",
+     "of the young man"
+    ]
+   ],
+   [
+    "Enthusiasm flared among the crowd in the stadium.",
+    [
+     "flared up",
+     "the enthusiasm",
+     "among",
+     "the audience",
+     "in",
+     "the stadium"
+    ]
+   ]
+  ],
+  "1691": [
+   [
+    "The boy warmed himself by the heater in winter.",
+    [
+     "warmed himself",
+     "the boy",
+     "at",
+     "the heater",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The traveler warmed himself with the blanket at night.",
+    [
+     "warmed himself",
+     "the traveler",
+     "with the blanket",
+     "in",
+     "the night"
+    ]
+   ],
+   [
+    "The family warmed themselves around the fire in the evening.",
+    [
+     "warmed themselves",
+     "the family",
+     "around",
+     "the fire",
+     "in",
+     "the evening"
+    ]
+   ]
+  ],
+  "1692": [
+   [
+    "The traveler sought shade from the sun under the tree.",
+    [
+     "sought shade",
+     "the traveler",
+     "under",
+     "the tree",
+     "from",
+     "the sun"
+    ]
+   ],
+   [
+    "The shepherd took shelter from the rain by the rock.",
+    [
+     "sought shelter",
+     "the shepherd",
+     "by the rock",
+     "in",
+     "the rain"
+    ]
+   ],
+   [
+    "The farmer sought shade in the shadow of the tree at noon.",
+    [
+     "sought shade",
+     "the farmer",
+     "in the shade",
+     "of the tree",
+     "at",
+     "the noon"
+    ]
+   ]
+  ],
+  "1693": [
+   [
+    "The boy slipped on the snow in winter.",
+    [
+     "slipped",
+     "the boy",
+     "on",
+     "the snow",
+     "in",
+     "the winter"
+    ]
+   ],
+   [
+    "The man slipped on the rain-wet path.",
+    [
+     "slipped",
+     "the man",
+     "on",
+     "the path",
+     "rain-soaked"
+    ]
+   ],
+   [
+    "His tongue slipped while speaking in front of the director.",
+    [
+     "slipped",
+     "his tongue",
+     "in",
+     "the speaking",
+     "before",
+     "the director"
+    ]
+   ]
+  ],
+  "1694": [
+   [
+    "The stone slipped from the boy's hand.",
+    [
+     "slipped",
+     "the stone",
+     "from",
+     "the hand",
+     "of the boy"
+    ]
+   ],
+   [
+    "The driver skidded on the slippery road.",
+    [
+     "skidded",
+     "the driver",
+     "on",
+     "the road",
+     "slippery"
+    ]
+   ],
+   [
+    "The books slid from the shelf onto the floor.",
+    [
+     "slid",
+     "the books",
+     "from",
+     "the shelf",
+     "onto",
+     "the floor"
+    ]
+   ]
+  ],
+  "1695": [
+   [
+    "The boy tripped on the high staircase.",
+    [
+     "stumbled",
+     "the boy",
+     "on",
+     "the staircase",
+     "high"
+    ]
+   ],
+   [
+    "The investigator came across an important piece of evidence in the case.",
+    [
+     "came across",
+     "the investigator",
+     "an",
+     "evidence",
+     "important",
+     "in",
+     "the case"
+    ]
+   ],
+   [
+    "The pedestrian tripped over the stretched rope.",
+    [
+     "stumbled",
+     "the pedestrian",
+     "over",
+     "the rope",
+     "stretched"
+    ]
+   ]
+  ],
+  "1696": [
+   [
+    "The matter became clear after the long discussion.",
+    [
+     "became clear",
+     "the matter",
+     "after",
+     "the discussion",
+     "long"
+    ]
+   ],
+   [
+    "The truth finally became clear in court.",
+    [
+     "became clear",
+     "the truth",
+     "in",
+     "the court",
+     "finally"
+    ]
+   ],
+   [
+    "It became clear from the report that the work is successful.",
+    [
+     "became clear",
+     "from",
+     "the report",
+     "that",
+     "the work",
+     "is successful"
+    ]
+   ]
+  ],
+  "1697": [
+   [
+    "The photographer photographed the mountain in the morning.",
+    [
+     "photographed",
+     "the photographer",
+     "the mountain",
+     "in",
+     "the morning"
+    ]
+   ],
+   [
+    "The artist depicted life in the painting.",
+    [
+     "depicted",
+     "the artist",
+     "the life",
+     "in",
+     "the painting"
+    ]
+   ],
+   [
+    "The doctor imaged the heart with a special device.",
+    [
+     "imaged",
+     "the doctor",
+     "the heart",
+     "with a device",
+     "special"
+    ]
+   ]
+  ],
+  "1698": [
+   [
+    "The worker was optimistic about the future of work.",
+    [
+     "was optimistic",
+     "the worker",
+     "about the future",
+     "of the work"
+    ]
+   ],
+   [
+    "The people were optimistic about the new year.",
+    [
+     "were optimistic",
+     "the people",
+     "about the year",
+     "new"
+    ]
+   ],
+   [
+    "The fisherman was optimistic about the catch on the new day.",
+    [
+     "was optimistic",
+     "the fisherman",
+     "about the catch",
+     "on",
+     "the day",
+     "new"
+    ]
+   ]
+  ],
+  "1699": [
+   [
+    "The employee was pessimistic about the expected result.",
+    [
+     "was pessimistic",
+     "the employee",
+     "about",
+     "the result",
+     "expected"
+    ]
+   ],
+   [
+    "The merchant was pessimistic about the sluggish market.",
+    [
+     "was pessimistic",
+     "the merchant",
+     "about",
+     "the market",
+     "sluggish"
+    ]
+   ],
+   [
+    "The student was pessimistic about the hard exam.",
+    [
+     "was pessimistic",
+     "the student",
+     "about",
+     "the exam",
+     "hard"
+    ]
+   ]
+  ],
+  "1700": [
+   [
+    "The boy longed for his mother on the trip.",
+    [
+     "longed",
+     "the boy",
+     "for",
+     "his mother",
+     "on",
+     "the trip"
+    ]
+   ],
+   [
+    "The traveler longed for his homeland after years.",
+    [
+     "longed",
+     "the traveler",
+     "for",
+     "his homeland",
+     "after",
+     "the years"
+    ]
+   ],
+   [
+    "The people longed for peace after the war.",
+    [
+     "longed",
+     "the people",
+     "for",
+     "the peace",
+     "after",
+     "the war"
+    ]
+   ]
+  ]
+ }
+}
